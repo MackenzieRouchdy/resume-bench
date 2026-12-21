@@ -1,0 +1,141 @@
+{
+	"$schema": "https://raw.githubusercontent.com/jsonresume/resume-schema/v1.0.0/schema.json",
+	"basics": {
+		"name": "Meryem İriş",
+		"label": "Software Developer",
+		"email": "[email redacted]",
+		"phone": "[redacted]",
+
+		"summary": "I'm a Frontend Developer with skills in React(Next.js), Vue.js, and TypeScript, building dynamic web apps. I've recently explored React Native.",
+		"location": {
+			"address": "",
+			"postalCode": "",
+			"city": "İstanbul",
+			"countryCode": "",
+			"region": "Turkey"
+		},
+		"profiles": [
+			{
+				"network": "LinkedIn",
+				"username": "meryemiris",
+				"url": "https://www.linkedin.com/in/meryemiris/"
+			},
+			{
+				"network": "GitHub",
+				"username": "meryemiris",
+				"url": "https://www.github.com/meryemiris/"
+			}
+		]
+	},
+	"work": [],
+	"volunteer": [],
+	"education": [
+		{
+			"institution": "Bogazici University",
+
+			"area": "",
+			"studyType": "Bachelor of Art",
+			"startDate": "2014-10-17",
+			"endDate": "2022-06-01",
+			"score": "",
+			"courses": []
+		},
+		{
+			"institution": "Udemy",
+
+			"courses": [
+				"The Web Developer Bootcamp ",
+				"React - The Complete Guide 2023 (incl. React Router & Redux)",
+				"git and GitHub- Practical Guide"
+			]
+		}
+	],
+	"awards": [],
+	"publications": [],
+
+	"languages": [
+		{
+			"language": "Turkish",
+			"fluency": "Native"
+		},
+		{
+			"language": "English",
+			"fluency": "Advanced"
+		}
+	],
+	"interests": [],
+	"references": [],
+	"projects": [
+		{
+			"name": "Useless Facts Viewer",
+			"description": "A Single-page application uses Useless Facts API and Next.js App Router",
+			"highlights": [
+				"To demonstrate the functionality of the app feel free to sign in or here's an existed user credantials: Email: [email redacted] Password: test123",
+				"Fact viewer; Fetches random facts from the Useless Facts API using Axios",
+				"User Authentication; Utilizes Supabase server-side Auth for user creation",
+				"Save facts; Fact basket feature; enables users to add both random and today's facts to the basket. Saved facts feature; retrieves facts from the database, permanent storage."
+			],
+
+			"keywords": ["Next.js App Router", "Axios", "Supabase"],
+			"url": "https://useless-facts-two.vercel.app/",
+			"type": "web-app"
+		},
+		{
+			"name": "Marketing Metrics Chart App",
+			"description": "A Chart App displays marketing metrics built with Vue.js, TailwindCSS, and Chart.js",
+			"highlights": [
+				"Responsive design for desktop, tablet, and mobile devices.",
+				"Select different accounts and metrics",
+				"Infinite scroll animation."
+			],
+
+			"keywords": ["Vue.js", "TailwindCSS", "Chart.js"],
+			"url": "https://wask-case-two.vercel.app/",
+			"type": "web-app"
+		},
+		{
+			"name": "Flight Search App",
+			"description": "A Flight Search App built with Next.js, React, and TypeScript.",
+			"highlights": [
+				"Sample Search Data: departureAirport: Amsterdam, arrivalAirport: Frankfurt, departureTime: 12.12.2024, returnTime: 12.12.2024",
+				"Search flight based on airports, departure, arrival, and dates",
+				"Sort flights by price, duration, departure, and arrival."
+			],
+
+			"keywords": ["Next.js", "TypeScript"],
+			"url": "https://flight-search-app-ten.vercel.app/",
+			"type": "web-app"
+		}
+	],
+	"skills": [
+		{
+			"name": "Web Development",
+			"level": "",
+			"keywords": [
+				"HTML",
+				"CSS",
+				"Javascript",
+				"React",
+				"VueJS",
+				"NextJS",
+				"TypeScript",
+				"React Native",
+				"Redux",
+				"TailwindCSS"
+			]
+		}
+	],
+	"meta": {
+		"version": "v1.0.0",
+		"canonical": "https://github.com/jsonresume/resume-schema/blob/v1.0.0/schema.json",
+		"themeOptions": {
+			"colors": {
+				"background": ["#fbfbfc"],
+				"dimmed": ["#e5e5e5"],
+				"primary": ["#191e23"],
+				"secondary": ["#23282d"],
+				"accent": ["#00a0d2"]
+			}
+		}
+	}
+}

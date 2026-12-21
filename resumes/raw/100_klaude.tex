@@ -1,0 +1,395 @@
+% Use the moderncv class.
+\documentclass[11pt,a4paper,sans]{moderncv}
+
+% Use FontAwesome to load icons unsupported by moderncv into the document.
+\RequirePackage{fontawesome5}
+
+% Prevent hyphenation on word wrap.
+\usepackage[none]{hyphenat}
+
+% Character encoding
+\usepackage[utf8]{inputenc}
+
+% moderncv themes
+% style options are 'casual' (default), 'classic', 'banking', 'oldstyle' and
+% 'fancy'
+\moderncvstyle{classic}
+% color options 'black', 'blue' (default), 'burgundy', 'green', 'grey',
+% 'orange', 'purple' and 'red'
+\moderncvcolor{grey}
+% To set the default font; use '\sfdefault' for the default sans serif font,
+% '\rmdefault' for the default roman one, or any tex font name
+%\renewcommand{\familydefault}{\sfdefault}
+% Uncomment to suppress automatic page numbering for CVs longer than one page
+\nopagenumbers{}
+
+% Page style
+% Set page margins
+\usepackage[scale=0.906]{geometry}
+% if you want to change the width of the column with the dates
+\setlength{\hintscolumnwidth}{3cm}
+% For the 'classic' style, if you want to force the width allocated to your
+% name and avoid line breaks. be careful though, the length is normally
+% calculated to avoid any overlap with your personal info; use this at your own
+% typographical risks...
+%\setlength{\makecvtitlenamewidth}{10cm}
+
+% Personal data
+\name{Kevin}{Laude}
+\title{Principal developer, engineering manager}
+\address{{\small\faMap} Boulogne-Billancourt, France}
+\phone[mobile]{[redacted]}
+\email{[redacted]}
+\social[github]{klaude}
+\social[linkedin]{kevinlaude}
+% Use the extra info field to say my pronouns along with a handy FontAwesome
+% icon.
+\extrainfo{{\small\faMale} {\httpslink[he/him]{en.pronouns.page/he}}}
+
+\begin{document}
+  % Personal Data
+  \makecvtitle
+  \cvitem{}{\textit{Software engineer with over 20 years experience across the stack with a specialty in API governance seeks opportunity to use their skills to continue their journey and help others along the way.}}
+
+  \section{Languages}
+  \begin{cvcolumns}
+    \cvcolumn{}{\small
+      \cvskill{4} Go\newline
+      \cvskill{4} PHP\newline
+      \cvskill{3} Perl\newline
+      \cvskill{3} Python
+    }
+    \cvcolumn{}{\small
+      \cvskill{3} TypeScript\newline
+      \cvskill{3} Node.js\newline
+      \cvskill{3} SQL\newline
+      \cvskill{3} CSS
+    }
+    \cvcolumn{}{\small
+      \cvskill{3} Bash\newline
+      \cvskill{1} Csharp\newline
+      \cvskill{1} Scala\newline
+      \cvskill{1} Ruby
+    }
+  \end{cvcolumns}
+
+  \section{Technologies}
+  \begin{cvcolumns}
+    \cvcolumn{}{\small
+      \cvskill{5} \textbf{OpenAPI}\newline
+      \cvskill{4} FreeBSD\newline
+      \cvskill{4} GitHub\newline
+      \cvskill{4} HTTP\newline
+      \cvskill{4} IBM Cloud\newline
+      \cvskill{4} Linux\newline
+      \cvskill{4} Microservices\newline
+      \cvskill{4} Nginx\newline
+      \cvskill{4} OAuth/OIDC\newline
+      \cvskill{3} AWS\newline
+      \cvskill{3} Azure DevOps\newline
+      \cvskill{3} CircleCI\newline
+      \cvskill{3} Digital Ocean\newline
+      \cvskill{3} DNS
+    }
+    \cvcolumn{}{\small
+      \cvskill{3} Docker\newline
+      \cvskill{3} Google Cloud\newline
+      \cvskill{3} Grafana\newline
+      \cvskill{3} gRPC\newline
+      \cvskill{3} Jenkins\newline
+      \cvskill{3} Kong\newline
+      \cvskill{3} Kubernetes\newline
+      \cvskill{3} Helm\newline
+      \cvskill{3} Heroku\newline
+      \cvskill{3} LetsEncrypt\newline
+      \cvskill{3} Memcache\newline
+      \cvskill{3} MySQL/MariaDB\newline
+      \cvskill{3} OpenTelemetry\newline
+      \cvskill{3} PostgreSQL
+    }
+    \cvcolumn{}{\small
+      \cvskill{3} Prometheus\newline
+      \cvskill{3} Protobuf\newline
+      \cvskill{3} SOAP\newline
+      \cvskill{3} SQLite\newline
+      \cvskill{3} SSL\newline
+      \cvskill{3} Terraform\newline
+      \cvskill{2} Bamboo\newline
+      \cvskill{2} CockroachDB\newline
+      \cvskill{2} Cloudflare\newline
+      \cvskill{2} Flux\newline
+      \cvskill{2} Netlify\newline
+      \cvskill{2} SCIM\newline
+      \cvskill{1} AsyncAPI
+    }
+  \end{cvcolumns}
+
+  \section{Concepts}
+  \begin{cvcolumns}
+    \cvcolumn{}{\small
+      \cvskill{5} \textbf{API design}\newline
+      \cvskill{5} \textbf{API governance}\newline
+      \cvskill{4} Backend development\newline
+      \cvskill{4} Best practices\newline
+      \cvskill{4} CI/CD\newline
+      \cvskill{4} CDN\newline
+      \cvskill{4} Developer experience
+    }
+    \cvcolumn{}{\small
+      \cvskill{4} OSS development\newline
+      \cvskill{4} Static analysis\newline
+      \cvskill{4} Software architecture\newline
+      \cvskill{4} Software testing\newline
+      \cvskill{4} System administration\newline
+      \cvskill{4} Version control\newline
+      \cvskill{4} Web app firewalls
+    }
+    \cvcolumn{}{\small
+      \cvskill{3} Application security\newline
+      \cvskill{3} Data governance\newline
+      \cvskill{3} Domain-driven design\newline
+      \cvskill{3} Frontend development\newline
+      \cvskill{3} Identity and access\newline
+      \cvskill{3} Observability
+    }
+  \end{cvcolumns}
+
+  \section{Soft skills}
+  \begin{cvcolumns}
+    \cvcolumn{}{\small
+      \cvskill{5} \textbf{Troubleshooting}\newline
+      \cvskill{4} Code review\newline
+      \cvskill{4} Customer relationships\newline
+      \cvskill{4} Documentation\newline
+      \cvskill{4} Facilitation\newline
+      \newline
+      Legend\newline
+      \cvskill{1} I'm familiar\newline
+      \cvskill{2} I have some experience\newline
+      \cvskill{3} I'm proficient
+    }
+    \cvcolumn{}{\small
+      \cvskill{4} Mentorship\newline
+      \cvskill{4} Training\newline
+      \cvskill{3} Agile methodologies\newline
+      \cvskill{3} Conflict resolution\newline
+      \cvskill{3} Pre-sales engineering\newline
+      \newline
+      \newline
+      \cvskill{4} I have a lot of experience\newline
+      \cvskill{5} I'm an expert
+    }
+    \cvcolumn{}{\small
+      \cvskill{3} Public speaking\newline
+      \cvskill{3} Task prioritization\newline
+      \cvskill{2} Engineering management
+    }
+  \end{cvcolumns}
+  \pagebreak
+
+  % Experience
+  \section{Experience}
+
+  % Datagalaxy
+  \cventry
+    {2025--present}
+    {Engineering Manager - Core Development - CDI}
+    {DataGalaxy}
+    {Paris, FR / Lyon, FR / remote}
+    {\httpslink[datagalaxy.com]{datagalaxy.com}}
+    {
+      \begin{itemize}
+        \item Currently managing a team of senior and principal software engineers that are responsible for the foundation of a large-scale data governance platform
+        \item Organized a loose team with varying disciplines into a cohesive unit
+        \item Prioritizing critical fixes and platform evolution while assisting feature and operational teams
+      \end{itemize}
+    }
+
+  \cventry
+    {2024--2025}
+    {Principal Engineer - APIs - CDI}
+    {DataGalaxy}
+    {Paris, FR / Lyon, FR / remote}
+    {\httpslink[datagalaxy.com]{datagalaxy.com}}
+    {
+      \begin{itemize}
+        \item Took ownership of the developer API, an Express framework based RESTful frontend, applying fixes and features to architecture, deployments, observability, and functionality
+        \item Introduced OpenTelemetry infrastructure, automatic, and manual instrumentation to record backend traces through numerous systems
+        \item Led OpenAPI-based sessions to design new features along domain-driven design and RESTful best practices
+        \item Advised feature teams on topics ranging from architecture to the SDLC, identity and access management, DevOps, testing, and CI/CD
+      \end{itemize}
+    }
+
+  % Back Market
+  \cventry
+    {2022--2024}
+    {Staff Backend Engineer, API Advocate - CDI}
+    {Back Market}
+    {Paris, FR}
+    {\httpslink[backmarket.fr]{backmarket.fr}}
+    {
+      \begin{itemize}
+        \item Introduced OpenAPI consistency tooling across a system of dozens of microservices and a legacy monolith
+        \item Evaluated standalone and Google Cloud based API applicances for the engineering organization
+        \item Provided guidance on synchronous HTTP and asynchronous event microservice communication
+        \item Worked with senior and staff engineers to define RESTful best practices
+        \item Assisted internal development support teams with software catalog, deployment, and quality assurance
+      \end{itemize}
+    }
+
+  % Substantial
+  \cventry
+    {2021--2022}
+    {Senior Software Developer}
+    {Substantial}
+    {Seattle, WA, US / remote}
+    {\httpslink[substantial.com]{substantial.com}}
+    {
+      \begin{itemize}
+        \item Developed contracted React and Ruby based solutions for clients, focusing on infrastructure, devops, and building administrative interfaces
+      \end{itemize}
+    }
+
+  % StackPath
+  \cventry
+    {2016--2021}
+    {Developer III - Systems}
+    {StackPath, LLC}
+    {Dallas, TX, US / remote}
+    {\httpslink[stackpath.com]{web.archive.org/web/20240425034030/stackpath.com}}
+    {
+      \begin{itemize}
+        \item Integrated multiple acqusitions into a world-wide edge services platform
+        \item Developed features, fixes, tooling, and procedures around legacy monoliths and an interconnected Golang microservices backend
+        \item Administered and maintained content of the StackPath developer site at \httpslink[stackpath.dev]{https://web.archive.org/web/20211119140124/https://stackpath.dev/docs/stackpath-api-quick-start}
+        \item Built a translation system in JavaScript to modify microservice Swagger specifications and publish them to an API reference at \httpslink[stackpath.dev/reference]{shttps://web.archive.org/web/20220522230057/https://stackpath.dev/reference/getaccount}
+        \item Curated StackPath's open source presence at \httpslink[github.com/stackpath]{https://web.archive.org/web/20231209010733/https://github.com/StackPath}
+        \item Developed and maintained multiple open source projects including a Terraform provider, NPM packages, WordPress plugin, cPanel DNS plugin, numerous serverless-scripting examples, a serverless CLI app, a Homebrew tap, and prospective hire development tests
+        \item Provided code review for multiple teams and enforced API surface and documentation consistency
+        \item Served as an internal and external point of contact around StackPath's public API and the services behind it
+        \item Acted as the team's scrummaster, facilitating sprint planning, retrospectives, and stand-ups
+      \end{itemize}
+    }
+
+  % WHMCS
+  \cventry
+    {2013--2016}
+    {Developer III}
+    {WHMCS, Ltd.}
+    {Houston, TX, US / remote}
+    {\httpslink[whmcs.com]{whmcs.com}}
+    {
+      \begin{itemize}
+        \item Introduced modern design principles and concepts to the hosting industry's most popular billing platform
+        \item Designed and launched the WHMCS marketplace, a Laravel application at \httpslink[marketplace.whmcs.com]{marketplace.whmcs.com}
+        \item Provided code review and mentoring for the development team
+        \item Represented WHMCS at industry and technology conferences
+      \end{itemize}
+    }
+
+  % Cinsay
+  \cventry
+    {2013}
+    {Lead PHP Engineer}
+    {Cinsay, Inc.}
+    {Dallas, TX, US / Austin, TX, US}
+    {\httpslink[cinsay.com]{web.archive.org/web/20130401031119/http://www.cinsay.com/}}
+    {
+      \begin{itemize}
+        \item Lead a small team to deliver product launches ahead of schedule
+      \end{itemize}
+    }
+
+  % SingleHop
+  \cventry
+    {2012--2013}
+    {Lead Developer}
+    {SingleHop LLC}
+    {Chicago, IL, US}
+    {\httpslink[singlehop.com]{web.archive.org/web/20130805152546/http://www.singlehop.com/}}
+    {
+      \begin{itemize}
+        \item Implemented scalable development environments and standards for all internal projects
+        \item Assisted the development and support teams with current projects
+      \end{itemize}
+    }
+  \pagebreak
+
+  \section{Experience (cont.)}
+
+  % cPanel
+  \cventry
+    {2011--2012}
+    {Quality Assurance Analyst}
+    {cPanel, Inc.}
+    {Houston, TX}
+    {\httpslink[cpanel.net]{cpanel.net}}
+    {
+      \begin{itemize}
+        \item Performed functional testing of the world's largest hosting automation platform
+        \item Designed and developed cPanel's in-house testing suite framework
+        \item Represented cPanel at industry and technology conferences
+      \end{itemize}
+    }
+
+  % SoftLayer
+  \cventry
+    {2007--2010}
+    {Senior Application Developer, API Evangelist}
+    {SoftLayer Technologies, Inc.}
+    {Dallas, TX, US}
+    {\httpslink[softlayer.com]{web.archive.org/web/20100406163706/http://www.softlayer.com/}}
+    {
+      \begin{itemize}
+        \item Acted as the primary point of contact and one of the principle developers of the SoftLayer API
+        \item Developed language-specific libraries and examples using the SoftLayer API
+        \item Created the SoftLayer Developer Network, an auto-generated MediaWiki-based API reference
+        \item Assisted the SoftLayer development team in creating platform and mobile features
+        \item Represented SoftLayer at industry and technology conferences
+        \item Administered and moderated SoftLayer's customer forums
+      \end{itemize}
+    }
+
+  % The Planet - Insomnia365
+  \cventry
+    {2004--2007}
+    {Application Developer}
+    {The Planet Internet Services}
+    {Dallas, TX, US}
+    {\httpslink[theplanet.com]{web.archive.org/web/20070703121053/http://www.theplanet.com/}}
+    {
+      \begin{itemize}
+        \item Designed, managed, maintained, and provided support for a product line focused on the dedicated game server hosting industry
+        \item Provided services and support for strategic partners in the online gaming and professional gaming tournament industries
+        \item Represented The Planet and Insomnia365 at industry and technology conferences
+      \end{itemize}
+    }
+
+  % The Planet - NOC Technician
+  \cventry
+    {2003--2004}
+    {Network Operations Center Technician}
+    {The Planet Internet Services}
+    {Dallas, TX, US}
+    {\httpslink[theplanet.com]{web.archive.org/web/20041103014039/http://theplanet.com/}}
+    {
+      \begin{itemize}
+        \item Provided support and maintenance for an enterprise-class datacenter facility
+        \item Administered and moderated The Planet's customer forums
+      \end{itemize}
+    }
+
+  % Projects
+  \section{Projects}
+  \cvline{The Jedi Academy}{\httpslink[www.thejediacademy.net]{www.thejediacademy.net}, This was my first major project, an online community that taught how to play the online games Star Wars: Jedi Outcast and Star Wars: Jedi Academy. It's defunct now, but at its peak in 2004 it was an online community with over 10,000 active users and was featured in PC Gamer UK. It was built from the ground up in PHP with news feeds, forums, commenting systems, online class scheduling and attendance, student/instructor hierarchies, and limited game server interactivity. Working on this site and with this community gave me my career. The skills I learned here got noticed by the right people and pulled me out of the tech support world into software development. I've made life-long friends, and the community management skills I learned here have carried into my professional life. Some day I'll re-implement this site using modern best practices.}
+  \cvline{Occupy Houston}{\httpslink[www.occupyhouston.org]{web.archive.org/web/20111004234028/http://occupyhouston.org/} (via archive.org), I was a core organizer in the Occupy Houston movement, a local offshoot of the Occupy Wall Street political movement. I was their primary IT person and responsible for maintaining the website, content, note taking, social media, mailing lists, document storage, internet access in the camp, and comunication with other local Occupy movements. I helped organize marches and rallies attended by hundreds of people and facilitated many of our general assemblies. Occupy Houston taught me about consensus-based decision making, working with diverse groups of people, large scale coordination, and informed me on a number of political, social, and economic issues.}
+  \cvline{The Organization for Ethical Source}{\httpslink[ethicalsource.dev]{ethicalsource.dev}, I'm proud to work as an operations volunteer and administrator for the Ethical Source movement. I assist working groups in deployments, project hosting, and other operational needs. We're a diverse team of technologists, scholars, researchers, and lawyers, and I learn something new from them every day.}
+
+  % Education
+  \section{Education}
+  \cventry{2014}{Scrum Master Certification}{}{}{}{}
+  \cventry{2002--2003}{The University of Texas at Dallas}{}{Computer Science, Electrical Engineering}{\textit{degree not earned}}{}
+  \cventry{2001}{Cisco Certified Network Associate}{}{}{}{}
+  \cventry{1996--2000}{The University of Texas at Austin}{}{Computer Science, Studio Art, Design}{\textit{degree not earned}}{}
+  \cventry{1995}{The School of the Art Institute}{Chicago, IL}{Studio Art}{\textit{degree not earned}}{}
+\end{document}

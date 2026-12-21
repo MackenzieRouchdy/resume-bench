@@ -1,0 +1,305 @@
+{
+  "meta": {
+    "theme": "professional"
+  },
+  "basics": {
+    "name": "Velmurugan Velayutham",
+    "label": "Technical Lead | Java | Spring Boot | ReactJS | NextJS | Cloud-Native Solutions",
+    "email": "[email redacted]",
+    "picture": "https://velmuruganvelayutham.github.io/assets/img/prof_pic-800.webp",
+    "phone": "[redacted]",
+    "website": "https://velmuruganvelayutham.github.io/",
+    "summary": "Results-driven Technical Lead with 14+ years of experience in web application development. Expert in Java 17, Spring Boot, and ReactJS, consistently delivering scalable, high-performance cloud-native solutions. Proven ability to lead and mentor teams (5-10 engineers), drive innovation, and optimize system reliability.",
+    "location": {
+      "address": "[redacted]",
+      "postalCode": "[redacted]",
+      "city": "Bengaluru",
+      "countryCode": "IN",
+      "region": "Karnataka"
+    },
+    "profiles": [
+      {
+        "network": "LinkedIn",
+        "username": "velmuruganv",
+        "url": "https://www.linkedin.com/in/velmuruganv/"
+      },
+      {
+        "network": "GitHub",
+        "username": "velmuruganvelayutham",
+        "url": "https://github.com/velmuruganvelayutham"
+      }
+    ]
+  },
+  "work": [
+    {
+      "company": "Juniper Networks",
+      "position": "Technical System Analyst Staff - [Juniper Networks]",
+      "website": "https://www.juniper.net",
+      "startDate": "2017-12-01",
+      "endDate": "2025-08-19",
+      "summary": "Technical System Analyst at Juniper Networks leading full-stack development, cloud-native architectures, and team management for critical enterprise systems.",
+      "highlights": [
+        "Led a 10-member engineering team in designing and delivering scalable microservices.",
+        "Championed critical system optimizations, achieving a 40% reduction in response times through Redis caching.",
+        "Achieved 99.9% system uptime by successfully migrating legacy systems to AWS cloud-native architectures.",
+        "Automated CI/CD pipelines with GitHub Actions and Terraform, resulting in a 75% reduction in deployment time.",
+        "Proficient in ReactJS/NextJS for full-stack development and cloud-native architectures.",
+        "Optimized API Gateway integration, enabling support for large file uploads with S3 pre-signed URLs.",
+        "Boosted system reliability by 20% through proactive monitoring and root cause analysis."
+      ]
+    },
+    {
+      "company": "Mobile Programming LLC.",
+      "position": "Senior Software Engineer - [Mobile Programming LLC.]",
+      "website": "",
+      "startDate": "2016-11-01",
+      "endDate": "2017-12-01",
+      "summary": "Worked as a Senior Full Stack Developer - Mobile Programming LLC., responsible for designing and implementing scalable web applications using modern frameworks and technologies.",
+      "highlights": [
+        "Designed and implemented scalable web applications using ReactJS and Spring Boot frameworks.",
+        "Collaborated with cross-functional teams to deliver high-quality software solutions.",
+        "Optimized application performance and ensured responsiveness across devices.",
+        "Participated in code reviews and provided mentorship to junior developers."
+      ]
+    },
+    {
+      "company": "Infinite Computer Solutions",
+      "position": "Senior Software Engineer - [Infinite Computer Solutions]",
+      "website": "",
+      "startDate": "2015-03-01",
+      "endDate": "2016-11-01",
+      "summary": "Developed and integrated the underlying logic for specific software components, ensuring robust and efficient functionality.",
+      "highlights": [
+        "Contributed to full-stack web development, focusing on JSP, Struts, and early Spring MVC."
+      ]
+    },
+    {
+      "company": "Sigma Infosolutions",
+      "position": "Software Engineer - [Sigma Infosolutions]",
+      "website": "",
+      "startDate": "2011-07-01",
+      "endDate": "2015-03-01",
+      "summary": "Developed and integrated the underlying logic for specific software components, ensuring robust and efficient functionality.",
+      "highlights": [
+        "Contributed to full-stack web development, focusing on JSP, Struts, and early Spring MVC."
+      ]
+    }
+  ],
+  "volunteer": [],
+  "education": [
+    {
+      "institution": "St. Xaviers - SXCCE, Anna University",
+      "area": "Information Technology",
+      "studyType": "B.Tech",
+      "startDate": "2005-01-01",
+      "endDate": "2009-01-01",
+      "gpa": "7.8 GPA",
+      "courses": []
+    }
+  ],
+  "awards": [],
+  "publications": [],
+  "skills": [
+    {
+      "name": "Frontend",
+      "level": "Advanced",
+      "keywords": [
+        "Expert-level ReactJS",
+        "JavaScript/TypeScript",
+        "HTML5 & CSS3",
+        "Tailwind CSS",
+        "NextJS",
+        "Redux",
+        "Jest",
+        "Cypress"
+      ]
+    },
+    {
+      "name": "Backend",
+      "level": "Expert",
+      "keywords": [
+        "Java",
+        "Python",
+        "Go",
+        "NodeJS",
+        "ExpressJS",
+        "Spring Security",
+        "Spring Web",
+        "Service Discovery",
+        "API Gateway",
+        "Load Balancing",
+        "Circuit Breakers",
+        "Kafka",
+        "RabbitMQ",
+        "SQS",
+        "JUnit",
+        "Mockito",
+        "Spring Boot Test",
+        "PostgreSQL",
+        "MySQL",
+        "Hibernate/JPA",
+        "MongoDB",
+        "Redis"
+      ]
+    },
+    {
+      "name": "Cloud Platform (AWS)",
+      "level": "Expert",
+      "keywords": [
+        "EC2",
+        "Elastic Kubernetes Service (EKS)",
+        "Bedrock",
+        "Lambda",
+        "S3",
+        "SQS",
+        "SNS",
+        "Cloudwatch"
+      ]
+    },
+    {
+      "name": "Architectural & Design Skills",
+      "level": "Expert",
+      "keywords": [
+        "System Design",
+        "Microservices Architecture",
+        "Cloud-Native Principles",
+        "Domain-Driven Design (DDD)",
+        "API Design",
+        "Enterprise Integration Patterns"
+      ]
+    },
+    {
+      "name": "DevOps & Automation Skills",
+      "level": "Expert",
+      "keywords": [
+        "CI/CD - GitHub Actions",
+        "Infrastructure as Code (IaC) - Terraform",
+        "Containerization & Orchestration - Docker & Kubernetes",
+        "Monitoring & Logging - ELK & Prometheus/Grafana",
+        "Scripting - Python/Bash"
+      ]
+    }
+  ],
+  "languages": [
+    {
+      "language": "English",
+      "fluency": "Professional working proficiency"
+    },
+    {
+      "language": "Tamil",
+      "fluency": "Native speaker"
+    }
+  ],
+  "interests": [
+    {
+      "name": "Sports",
+      "keywords": [
+        "Cricket",
+        "Running"
+      ]
+    }
+  ],
+  "references": [],
+  "projects": [
+    {
+      "name": "SWDL - Software Downloads",
+      "startDate": "2023-03-01",
+      "endDate": "2025-07-01",
+      "description": "Customer facing applications to help download software packages and updates through Juniper Single Sign-On (SSO).",
+      "highlights": [
+        "Facilitates legal and efficient software distribution by integrating with Juniper's internal systems for license validation and entitlement checks.",
+        "Validates customer IP addresses to ensure compliance.",
+        "Leverages Akamai CDN for accelerated content delivery.",
+        "Includes robust logging and reporting of download activity for comprehensive auditing."
+      ],
+      "url": "https://webdownload.juniper.net"
+    },
+    {
+      "name": "BAM",
+      "startDate": "2022-03-01",
+      "endDate": "2023-02-28",
+      "description": "Business Application Monitoring",
+      "highlights": [
+        "Provides real-time visibility and management of transactions across thousands of middleware interfaces (SAP, IBM, Oracle, Salesforce, etc.).",
+        "Empowers business teams to monitor transaction health, performance, and reprocess failed transactions.",
+        "Offers a unified dashboard for comprehensive insights."
+      ],
+      "url": "https://bam.juniper.net"
+    },
+    {
+      "name": "IP Validation Service",
+      "startDate": "2021-03-01",
+      "endDate": "2022-02-28",
+      "description": "IP address lookup and Geolocation service for Juniper's customer-facing applications.",
+      "highlights": [
+        "Ensures legal compliance and regional access control by validating IP addresses against geolocation data (e.g., MaxMind DB) to identify origin and restrict access from embargoed countries.",
+        "Provides real-time feedback to users.",
+        "Integrates with all customer-facing applications for a seamless experience.",
+        "All validation requests are logged and centrally monitored using the ELK stack for auditing and reporting."
+      ],
+      "url": "https://apigateway.juniper.net/ip"
+    }
+  ],
+  "certificates": [
+    {
+      "name": "Java SE 6 Programmer Certified Professional",
+      "date": "2011-07-01",
+      "issuer": "Oracle",
+      "url": "https://www.credly.com/badges/8593b08d-accf-458a-8fb5-d0181fd76551"
+    },
+    {
+      "name": "Oracle Certified Expert, Java EE 6 Web Component Developer",
+      "date": "2013-08-01",
+      "issuer": "Oracle",
+      "url": "https://www.credly.com/badges/816c70ac-4771-4f1b-a5c7-71fbc280e1d8"
+    },
+    {
+      "name": "Oracle Certified Expert, Java EE 6 Java Persistence API Developer",
+      "date": "2013-11-01",
+      "issuer": "Oracle",
+      "url": "https://www.credly.com/badges/cf91b616-ab8f-4c06-9631-4d86f070b90b"
+    },
+    {
+      "name": "Spring Professional v5.0",
+      "date": "2019-07-01",
+      "issuer": "Pivotal Software, Inc",
+      "url": "https://bcert.me/syetumgwa"
+    },
+    {
+      "name": "CKAD: Certified Kubernetes Application Developer",
+      "date": "2020-01-01",
+      "issuer": "The Linux Foundation",
+      "url": "https://www.credly.com/badges/65ba21d4-b7b8-422a-be20-cb856ddc2d48"
+    },
+    {
+      "name": "CKA: Certified Kubernetes Administrator",
+      "date": "2021-04-01",
+      "issuer": "The Linux Foundation",
+      "url": "https://www.credly.com/badges/fa8c9af4-4bb0-4f83-a93d-a06dc2ddef0f"
+    },
+    {
+      "name": "AWS Certified Solutions Architect – Associate",
+      "date": "2021-05-01",
+      "issuer": "Amazon Web Services (AWS)",
+      "url": "https://www.credly.com/earner/earned/badge/f2804d82-f43a-4030-8a69-83790e066fd2"
+    },
+    {
+      "name": "CKS: Certified Kubernetes Security Specialist",
+      "date": "2021-12-01",
+      "issuer": "The Linux Foundation",
+      "url": "https://www.credly.com/badges/8a49788f-e34e-4ba5-917b-1b0beaf83624?source=linked_in_profile"
+    },
+    {
+      "name": "LFCS: Linux Foundation Certified Systems Administrator",
+      "date": "2022-05-01",
+      "issuer": "The Linux Foundation",
+      "url": "https://www.credly.com/earner/earned/badge/3860f43b-8ba5-423d-a2d4-299218135baf"
+    },
+    {
+      "name": "LFCA: Linux Foundation Certified IT Associate",
+      "date": "2022-02-01",
+      "issuer": "The Linux Foundation",
+      "url": "https://www.credly.com/earner/earned/badge/4d5c9c31-6bed-4681-b2c4-197c74383516"
+    }
+  ]
+}

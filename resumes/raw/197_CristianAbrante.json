@@ -1,0 +1,401 @@
+{
+  "$schema": "https://raw.githubusercontent.com/jsonresume/resume-schema/v1.0.0/schema.json",
+  "basics": {
+    "name": "Cristian Abrante",
+    "label": "Data Engineer",
+    "image": "",
+    "email": "[email redacted]",
+    "phone": "[redacted]",
+    "url": "https://cristianabrante.com",
+    "summary": "Data Engineer with experience across big corporations (Unity Technologies) and startups, spanning both data engineering and analytics engineering. I build scalable data platforms end to end, from ingestion and orchestration to modeling and the semantic layer, and leverage AI-assisted development to deliver high-quality results.",
+    "location": {
+      "address": "",
+      "postalCode": "",
+      "city": "Barcelona",
+      "countryCode": "ES",
+      "region": "Spain"
+    },
+    "profiles": [
+      {
+        "network": "LinkedIn",
+        "username": "cristianabrante",
+        "url": "https://www.linkedin.com/in/cristianabrante/"
+      },
+      {
+        "network": "GitHub",
+        "username": "CristianAbrante",
+        "url": "https://github.com/CristianAbrante"
+      }
+    ]
+  },
+  "work": [
+    {
+      "name": "ALOHAS",
+      "position": "Data Engineer",
+      "location": "Barcelona, Catalonia, Spain",
+      "url": "https://github.com/ALOHAS2020",
+      "startDate": "2025-03-01",
+      "summary": "Built data capabilities in the company from scratch. As the first data hire, I started a modern data platform that centralized analytics across the company, all powered by AI.",
+      "highlights": [
+        "First data hire — bootstrapped the entire data function from scratch",
+        "Built a modern data platform with Airbyte, Dagster, dbt, BigQuery, and Lightdash",
+        "Centralized analytics across the company to enable data-driven decision-making",
+        "Leveraged AI-assisted development (OpenCode + Claude) to accelerate delivery"
+      ],
+      "technologies": [
+        "Airbyte",
+        "Dagster",
+        "dbt",
+        "BigQuery",
+        "Lightdash",
+        "OpenCode",
+        "Claude"
+      ],
+      "logo": "logos/alohas.png",
+      "visibility": ["readme", "pdf", "website"]
+    },
+    {
+      "name": "Foodello - Fiksuruoka.fi",
+      "position": "Data Engineer",
+      "location": "Helsinki, Finland",
+      "url": "https://github.com/Fiksuruoka-fi",
+      "startDate": "2023-10-01",
+      "endDate": "2025-02-28",
+      "summary": "Data engineering role focused on building and maintaining data pipelines and infrastructure.",
+      "highlights": [
+        "Developed and maintained data pipelines using dbt and Dagster",
+        "Implemented data transformations in Snowflake data warehouse",
+        "Built infrastructure as code using Terraform on GCP",
+        "Created business intelligence dashboards using Tableau"
+      ],
+      "technologies": [
+        "dbt",
+        "Snowflake",
+        "Dagster",
+        "Terraform",
+        "GCP",
+        "Tableau"
+      ],
+      "logo": "logos/foodello.png",
+      "visibility": ["readme", "pdf", "website"]
+    },
+    {
+      "name": "Unity Technologies",
+      "position": "Software Engineer",
+      "location": "Helsinki, Finland",
+      "url": "https://github.com/Unity-Technologies",
+      "startDate": "2021-09-01",
+      "endDate": "2023-10-31",
+      "summary": "Software engineering role working with data engineering technologies and distributed systems.",
+      "highlights": [
+        "Built data pipelines using Apache Spark and Apache Druid for large-scale data processing",
+        "Implemented data transformations and models using dbt and Snowflake",
+        "Developed workflow orchestration solutions with Apache Airflow",
+        "Managed cloud infrastructure on GCP using Terraform"
+      ],
+      "technologies": [
+        "Scala",
+        "Apache Spark",
+        "Apache Druid",
+        "Airflow",
+        "dbt",
+        "Snowflake"
+      ],
+      "logo": "logos/unity.png",
+      "visibility": ["readme", "pdf", "website"]
+    },
+    {
+      "name": "Unity Technologies",
+      "position": "Software Engineer Intern",
+      "location": "Helsinki, Finland",
+      "url": "https://github.com/Unity-Technologies",
+      "startDate": "2021-04-01",
+      "endDate": "2021-09-30",
+      "summary": "Software engineering internship focused on web development and API design.",
+      "highlights": [
+        "Developed JavaScript and TypeScript applications",
+        "Implemented automated testing using Jest",
+        "Designed and documented APIs using OpenAPI Specification"
+      ],
+      "technologies": ["JavaScript", "TypeScript", "Jest", "OpenAPI"],
+      "logo": "logos/unity.png",
+      "visibility": ["readme", "website"]
+    },
+    {
+      "name": "Aalto University",
+      "position": "Teacher Assistant (Grader)",
+      "location": "Helsinki, Finland",
+      "url": "https://www.aalto.fi/",
+      "startDate": "2020-10-01",
+      "endDate": "2021-01-31",
+      "summary": "Graded student assignments in Methods of Data Mining course taught by PhD Wilhelmiina Hämäläinen, providing feedback and ensuring fair grading.",
+      "highlights": [
+        "Graded assignments for Methods of Data Mining course",
+        "Provided constructive feedback to students",
+        "Collaborated with PhD Wilhelmiina Hämäläinen"
+      ],
+      "technologies": [],
+      "logo": "logos/aalto.png",
+      "visibility": ["website"]
+    },
+    {
+      "name": "ATECRESA",
+      "position": "Full Stack Engineer",
+      "location": "San Cristóbal de La Laguna, Canary Islands, Spain",
+      "url": "https://atecresa.com/",
+      "startDate": "2019-03-01",
+      "endDate": "2020-01-31",
+      "summary": "Designed and developed a scalable e-commerce platform for the restaurant sector in the Canary Islands.",
+      "highlights": [
+        "Designed and developed scalable e-commerce platform",
+        "Built solutions for restaurant sector in Canary Islands",
+        "Full-stack development role"
+      ],
+      "technologies": ["React", "TypeScript", "Node.js", "GraphQL"],
+      "logo": "logos/atecresa.png",
+      "visibility": ["website"]
+    },
+    {
+      "name": "Universidad de La Laguna",
+      "position": "Research Intern (Evolutionary Algorithms)",
+      "location": "San Cristóbal de La Laguna, Canary Islands, Spain",
+      "url": "https://www.ull.es/",
+      "startDate": "2018-11-01",
+      "endDate": "2019-06-30",
+      "summary": "Research intern at the Languages and Computer Systems Group, funded by the Spanish Education Ministry's national university collaboration grant, under the tutelage of PhD Eduardo M. Segredo González and PhD Coromoto A. León Hernández.",
+      "highlights": [
+        "Researched evolutionary algorithms and multi-objective optimization",
+        "Developed GeneticsJS, an open-source framework for evolutionary algorithms",
+        "Funded by Spanish Education Ministry national collaboration grant",
+        "Worked under PhD supervision on software engineering research"
+      ],
+      "technologies": ["TypeScript", "Evolutionary Algorithms", "Optimization"],
+      "logo": "logos/ull.png",
+      "visibility": ["website"]
+    }
+  ],
+  "volunteer": [],
+  "education": [
+    {
+      "institution": "Aalto University",
+      "url": "https://www.aalto.fi/",
+      "area": "Data Science & Digital Innovation",
+      "studyType": "Master of Science",
+      "startDate": "2020-09-01",
+      "endDate": "2022-11-30",
+      "score": "4.27 / 5.0",
+      "summary": "Second year of master's studies organized by EIT Digital. Deepened knowledge of data science subjects and studied entrepreneurship topics.",
+      "courses": [
+        "Machine Learning, Supervised methods",
+        "Methods for Data Mining",
+        "Reinforcement learning",
+        "Master's thesis"
+      ],
+      "logo": "logos/aalto.png",
+      "keywords": ["LaTeX", "Machine Learning", "Data Science", "Python"],
+      "highlights": [
+        "Grade: 4.27/5.0 (highest in program)",
+        "Part of EIT Digital master's program",
+        "Completed thesis: https://github.com/CristianAbrante/masters-thesis-data-science",
+        "Course projects on GitHub: Machine Learning, Data Mining, Reinforcement Learning"
+      ],
+      "visibility": ["pdf", "website"]
+    },
+    {
+      "institution": "Coventry University",
+      "url": "https://www.coventry.ac.uk/",
+      "area": "Data, Visualization and Connectivity for Healthcare",
+      "studyType": "EIT Digital Summer School",
+      "startDate": "2020-08-01",
+      "endDate": "2020-08-31",
+      "score": "9 / 10",
+      "summary": "Two-week summer program working on a business case provided by WCS Care Services (UK), focused on elderly care homes sector. Developed an innovative solution including business model specification.",
+      "courses": [],
+      "keywords": ["Healthcare", "Business Innovation", "EIT Digital"],
+      "highlights": [
+        "Grade: 9/10",
+        "Worked on real-world healthcare business case",
+        "Collaborated with WCS Care Services (UK)",
+        "Developed complete business model for proposed solution"
+      ],
+      "visibility": ["website"]
+    },
+    {
+      "institution": "Universidad Politécnica de Madrid",
+      "url": "https://www.upm.es/",
+      "area": "Data Science & Digital Innovation",
+      "studyType": "Master of Science",
+      "startDate": "2019-09-01",
+      "endDate": "2020-06-30",
+      "score": "3.48 / 4.00",
+      "summary": "First year of master's program organized by EIT Digital. Gained strong foundation in data science and engineering while learning business and entrepreneurship concepts.",
+      "courses": [
+        "Statistical data analysis",
+        "Data processes",
+        "Deep learning",
+        "Big Data"
+      ],
+      "logo": "logos/upm.png",
+      "keywords": ["Statistics", "LaTeX", "Data Science", "Big Data", "R"],
+      "highlights": [
+        "Grade: 3.48/4.0",
+        "Part of EIT Digital master's program (Year 1)",
+        "Combined technical data science with business/entrepreneurship",
+        "Foundation in statistical analysis and big data technologies"
+      ],
+      "visibility": ["pdf", "website"]
+    },
+    {
+      "institution": "Universidad de La Laguna",
+      "url": "https://www.ull.es/",
+      "area": "Computer Science",
+      "studyType": "Bachelor of Science",
+      "startDate": "2014-09-01",
+      "endDate": "2019-07-31",
+      "score": "3.86 / 4.00",
+      "summary": "Honored with the extraordinary award for bachelor's degree students in Computer Science in recognition of outstanding performance. Gained solid foundation in algorithms and data structures, software engineering, and data science.",
+      "courses": [
+        "Algorithms and Data Structures",
+        "Software Engineering",
+        "Data Science fundamentals"
+      ],
+      "keywords": [
+        "Software Engineering",
+        "Algorithms",
+        "JavaScript",
+        "Java",
+        "C++",
+        "HTML5",
+        "CSS3",
+        "Git"
+      ],
+      "highlights": [
+        "Grade: 3.86/4.0",
+        "Extraordinary Award for Academic Performance",
+        "Best academic record of promotion",
+        "Strong foundation in algorithms, software engineering, and data science",
+        "Technologies: Java, C++, JavaScript, HTML5, CSS3, Git"
+      ],
+      "logo": "logos/ull.png",
+      "visibility": ["website"]
+    },
+    {
+      "institution": "I.E.S. Lucas Martín Espino",
+      "area": "Science and Technology",
+      "studyType": "General Certificate of Education",
+      "startDate": "2014-09-01",
+      "endDate": "2015-06-30",
+      "score": "9.81 / 10",
+      "summary": "Obtained with honors, awarded best academic record of the class.",
+      "courses": [],
+      "keywords": ["Science", "Technology"],
+      "highlights": [
+        "Grade: 9.81/10 (highest grade)",
+        "Obtained with honors",
+        "Best academic record of promotion"
+      ],
+      "visibility": ["website"]
+    },
+    {
+      "institution": "I.E.S. San Marcos",
+      "area": "Science and Technology",
+      "studyType": "General Certificate of Education",
+      "startDate": "2013-09-01",
+      "endDate": "2014-06-30",
+      "score": "",
+      "summary": "Science and technology track in secondary education.",
+      "courses": [],
+      "keywords": ["Science", "Technology"],
+      "highlights": [],
+      "visibility": ["website"]
+    },
+    {
+      "institution": "I.E.S. El Tanque",
+      "area": "General Secondary Education",
+      "studyType": "General Certificate of Secondary Education",
+      "startDate": "2009-09-01",
+      "endDate": "2012-06-30",
+      "score": "9.55 / 10",
+      "summary": "Obtained with honors, awarded best academic record of the class.",
+      "courses": [],
+      "keywords": [],
+      "highlights": [
+        "Grade: 9.55/10 (highest grade)",
+        "Obtained with honors",
+        "Best academic record of promotion"
+      ],
+      "visibility": ["website"]
+    }
+  ],
+  "awards": [
+    {
+      "title": "Extraordinary Award for Academic Performance in Bachelor's Degree",
+      "date": "2019-11-01",
+      "awarder": "Universidad de La Laguna",
+      "summary": "Award obtained for exceptional academic performance in the Bachelor's degree in Computer Science at La Laguna University.",
+      "visibility": ["pdf", "website"]
+    },
+    {
+      "title": "Best Project Award - GeneticJS",
+      "date": "2019-04-01",
+      "awarder": "Oficina de Software Libre - Universidad de La Laguna",
+      "summary": "Special award for best project in the local phase of the Spanish University free software contest, given to the project GeneticJS.",
+      "visibility": ["website"]
+    }
+  ],
+  "certificates": [],
+  "publications": [],
+  "skills": [
+    {
+      "name": "AI Development",
+      "level": "Advanced",
+      "keywords": ["OpenCode", "Claude Code", "Agents", "MCPs", "Skills"],
+      "visibility": ["pdf", "website"]
+    },
+    {
+      "name": "Data Engineering",
+      "level": "Advanced",
+      "keywords": [
+        "Apache Spark",
+        "Apache Druid",
+        "Dataproc",
+        "Dagster",
+        "Airflow"
+      ],
+      "visibility": ["pdf", "website"]
+    },
+    {
+      "name": "Analytics Engineering",
+      "level": "Advanced",
+      "keywords": ["BigQuery", "Snowflake", "dbt", "SQL", "semantic layer"],
+      "visibility": ["pdf", "website"]
+    },
+    {
+      "name": "Data Visualization",
+      "level": "Advanced",
+      "keywords": ["Lightdash", "Looker"],
+      "visibility": ["pdf", "website"]
+    },
+    {
+      "name": "Cloud & Infrastructure",
+      "level": "Advanced",
+      "keywords": ["GCP", "Terraform"],
+      "visibility": ["pdf", "website"]
+    }
+  ],
+  "languages": [
+    {
+      "language": "Spanish",
+      "fluency": "Native speaker",
+      "visibility": ["website"]
+    },
+    {
+      "language": "English",
+      "fluency": "Full professional proficiency",
+      "visibility": ["website"]
+    }
+  ],
+  "interests": [],
+  "references": [],
+  "projects": []
+}

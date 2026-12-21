@@ -1,0 +1,177 @@
+{
+  "$schema": "https://raw.githubusercontent.com/jsonresume/resume-schema/v1.0.0/schema.json",
+  "basics": {
+    "name": "Nick Herrig",
+    "label": "Software Engineer",
+    "image": "https://avatars.githubusercontent.com/u/33797354?v=4",
+    "email": "[email redacted]",
+    "phone": "[redacted]",
+    "url": "http://nickherrig.com",
+    "summary": "",
+    "location": {
+      "address": "[redacted]",
+      "postalCode": "[redacted]",
+      "city": "Ames",
+      "countryCode": "US",
+      "region": "Iowa"
+    },
+    "profiles": [
+      {
+        "network": "Twitter",
+        "username": "nickherrig",
+        "url": "https://twitter.com/NickHerrig"
+      },
+      {
+        "network": "Github",
+        "username": "NickHerrig",
+        "url": "https://github.com/NickHerrig"
+      },
+      {
+        "network": "LinkedIn",
+        "username": "NickHerrig",
+        "url": "https://www.linkedin.com/in/nickherrig/"
+      }
+    ]
+  },
+  "work": [
+    {
+      "name": "Nebullam",
+      "position": "Lead Software Engineer",
+      "description": "Nebullam, Inc.",
+      "location": "Ames, IA",
+      "url": "https://claytonfarms.com",
+      "startDate": "2021-01-01",
+      "endDate": null,
+      "summary": "Nebullam Inc. is a Y-Combinator backed startup specializing in in direct-to-consumer indoor farming. As Lead Software Engineer, I oversee the development and maintenance of software and hardware systems, collaborating with the CEO and CTO on technical strategy.",
+      "highlights": [
+        "Developed and deployed a computer vision application on a Nvidia Jetson, enabling data collection and analytics.",
+        "Implemented a Slack bot using LangChain and OpenAI APIs for team engagement and adaptability to Large Language Models (LLMs), fostering a collaborative and tech-savvy work environment.",
+        "Developed a Shopify store for subscription produce, generating $250,000 in first-year revenue and expanding our direct-to-consumer market.",
+        "Rapidly designed and deployed a tech stack for drive-thru restaurants, including IoT and POS systems, yielding $650,000 projected first-year revenue and immediate profitability."
+      ]
+    },
+    {
+      "name": "Principal Financial Group",
+      "location": "Des Moines, IA",
+      "position": "Software Engineer",
+      "description":"Principal Financial Group",
+      "url": "https://www.principal.com/",
+      "startDate": "2017-07-01",
+      "endDate": "2020-12-31",
+      "highlights": [
+        "Increased iteration speed of Ansible development by introducing Molecule and Docker to the Linux infrastructure as code development process.",
+        "Collaborated in designing company wide web infrastructure, enhancing system efficiency across various products and services.",
+        "Played a key role in the IT Recruitment Committee, strategizing to attract and develop a pipeline of over 100 top-tier IT interns annually."
+      ]
+    },
+    {
+      "name": "Midest Beer Club",
+      "location": "Ames, IA",
+      "position": "Co-founder and COO",
+      "description": "Midwest Beer Club",
+      "url": "https://www.isupjcenter.org/2016/10/cystarters-spotlight-story-with-midwest-beer-club/",
+      "startDate": "2015-10-01",
+      "endDate": "2016-10-31",
+      "highlights": [
+        "Secured $12,000 in startup funding through Cystarters, demonstrating persuasive pitch skills and strategic planning, essential for launching our business concept.",
+        "Efficiently developed and launched a user-friendly beer subscription website within a 12-week program, demonstrating rapid project execution and technical expertise.",
+        "Established partnerships with over 8 Iowa craft breweries, leveraging strong relationship-building and negotiation skills for successful business collaboration."
+      ]
+    }
+  ],
+  "volunteer": [
+    {
+      "organization": "Kreative Horizon Hackathons",
+      "position": "Hackathon Judge",
+      "url": "https://kreativehorizon.com/",
+      "startDate": "2023-07-01",
+      "endDate": null,
+      "summary": "As a judge, I provide guidance to participants in developing their technical skills and reward the most innovative and effective solutions."
+    },
+    {
+      "organization": "Iowa State University Pappajohn Center for Entrepreneurship",
+      "position": "Pitch Competition Judge",
+      "url": "https://www.isupjcenter.org/competitions/fall-startup-pitch-competition/",
+      "startDate": "2022-01-01",
+      "endDate": null,
+      "summary": "As a judge, I combine my technical and business skillsets, offering insights to participants' pitches, selecting the most promising projects for startup funding."
+    }
+  ],
+  "education": [
+    {
+      "institution": "Iowa State University",
+      "url": "https://www.iastate.edu/",
+      "area": "Industrial Engineering",
+      "studyType": "Bachelor of Engineering",
+      "startDate": "2012",
+      "endDate": "2017",
+      "score": "3.65"
+    }
+  ],
+  "skills": [
+    {
+      "name": "Programming Languages",
+      "keywords": [
+        "Python",
+        "Go",
+        "JavaScript"
+      ]
+    },
+    {
+      "name": "Databases",
+      "keywords": [
+        "Postgres",
+        "SQLite",
+        "Supabase",
+        "Pinecone"
+      ]
+    },
+    {
+      "name": "Tooling",
+      "keywords": [
+        "Linux",
+        "Docker",
+        "Ansible",
+        "Terraform",
+        "Wireguard",
+        "Caddy/Nginx",
+        "Prometheus",
+        "Grafana",
+        "Git",
+        "Github Actions",
+        "Tailscale"
+      ]
+    },
+    {
+      "name": "Models",
+      "keywords": [
+        "YOLOv8",
+        "OpenAI CLIP",
+        "OpenAI GPT-4",
+        "OpenAI Embeddings"
+      ]
+    }
+  ],
+  "languages": [
+    {
+      "language": "English",
+      "fluency": "Native speaker"
+    }
+  ],
+  "interests": [
+    {
+      "name": "Golf"
+    },
+    {
+      "name": "Fishing"
+    },
+    {
+      "name": "Health And Fitness"
+    }
+  ],
+  "meta": {
+    "canonical": "https://raw.githubusercontent.com/jsonresume/resume-schema/master/resume.json",
+    "version": "v1.0.0",
+    "lastModified": "2017-12-24T15:53:00"
+  }
+}

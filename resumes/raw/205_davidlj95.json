@@ -1,0 +1,709 @@
+{
+  "basics": {
+    "name": "David Lozano Jarque",
+    "label": "Full stack software engineer: from scratch to production",
+    "image": "https://davidlj95.com/images/misc/profile.png",
+    "email": "[email redacted]",
+    "phone": "[redacted]",
+    "url": "https://davidlj95.com",
+    "summary": "Passionate about bringing ideas to life through code, I’ve been developing software since elementary school. Starting as a hobby, then alternating between freelance work and in-house development roles. I’m driven by the goal of contributing meaningfully to impactful projects that improve users' lives. I value transparency, attention to detail, collaboration and pragmatic solutions that deliver real results",
+    "location": {
+      "address": "",
+      "postalCode": "",
+      "city": "Barcelona",
+      "countryCode": "ES",
+      "region": ""
+    },
+    "profiles": [
+      {
+        "network": "Github",
+        "username": "davidlj95",
+        "url": "https://github.com/davidlj95"
+      },
+      {
+        "network": "Linkedin",
+        "username": "davidlj95",
+        "url": "https://www.linkedin.com/in/davidlj95"
+      },
+      {
+        "network": "StackOverflow",
+        "username": "davidlj95",
+        "url": "https://stackoverflow.com/users/3263250/davidlj95"
+      },
+      {
+        "network": "X",
+        "username": "davidlj95",
+        "url": "https://x.com/davidlj95"
+      }
+    ]
+  },
+  "languages": [
+    {
+      "language": "Spanish",
+      "fluency": "Native",
+      "tag": "es"
+    },
+    {
+      "language": "Catalan",
+      "fluency": "Native",
+      "tag": "ca"
+    },
+    {
+      "language": "English",
+      "fluency": "Advanced",
+      "comment": "Certified B2 CEFR level",
+      "tag": "en"
+    }
+  ],
+  "work": [
+    {
+      "name": "Glovo",
+      "position": "Software Engineer",
+      "startDate": "2025-10-20",
+      "summary": "Backend mainly. With occasional frontend work",
+      "tags": ["employee"],
+      "image": "https://davidlj95.com/images/companies/glovo.png"
+    },
+    {
+      "name": "Rakuten International",
+      "position": "Software Engineer",
+      "startDate": "2025-07-15",
+      "endDate": "2025-10-17",
+      "summary": "Full stack engineer in the Europe's auth platform team",
+      "tags": ["employee"],
+      "image": "https://davidlj95.com/images/companies/rakuten.png"
+    },
+    {
+      "name": "Self-employed",
+      "position": "Software Engineer",
+      "startDate": "2023-05-15",
+      "endDate": "2025-07-15",
+      "summary": "Stepped away from full-time corporate roles to focus on in-depth technical knowledge. Explored topics such as deepening my Angular expertise, Semantic Release, creation and maintenance of JS libraries and JS/TS bundling optimizations. Complemented this technical growth with learning about team culture and engineering management, reading several key books on leadership and collaboration.",
+      "highlights": [
+        "Created an [open-source library](https://www.npmjs.com/package/@davidlj95/ngx-meta) for managing site metadata (SEO, social sharing) [publicly endorsed by an Angular Google Developer Expert](https://x.com/Enea_Jahollari/status/1872579775732310502)",
+        "Built a high-performance [fashion stylist portfolio](https://christianlazaro.es), leveraging images CDNs to optimize loading speed and [achieve 95%+ scores in Core Web Vitals](https://pagespeed.web.dev/analysis?url=https%3A%2F%2Fchristianlazaro.es%2F)",
+        "Contributed to open source through numerous [pull requests, issue reports, and other public contributions](https://www.notion.so/davidlj95/9f766c2fe57e4a9ebf0bc571b62ec446?v=9db04a3147ec4323883403873a13c05d): for example, by helping others in communities such as Discord, Reddit, and Stack Overflow",
+        "Designed and launched a [personal website](https://davidlj95.com) on the internet"
+      ],
+      "image": "https://davidlj95.com/images/companies/davidlj95.png",
+      "tags": ["freelance"]
+    },
+    {
+      "name": "Vesto",
+      "position": "Senior Backend Engineer",
+      "url": "https://www.vestoapp.com",
+      "startDate": "2022-10-10",
+      "endDate": "2023-07-14",
+      "summary": "Backend: web APIs and background processing. Led, engineered and assisted many product features. Proposed and implemented a strategy to improve app stability by reducing error rates. Focused on enhancing observability to enable for data-driven decision-making. Optimized internal processes to reduce customer support workload",
+      "highlights": [
+        "Led initiative that reduced wallet synchronization issues from 69% to 6%",
+        "Developed direct batch buy feature to allow purchasing multiple stocks at once",
+        "Introduced 'Learning Fridays' to foster knowledge sharing within the engineering team",
+        "Authored several backend and company-wide initiatives: promoting technical refinements, distinguishing bugs from complaints, and tracking estimation accuracy",
+        "Integrated New Relic to improve system observability and monitoring"
+      ],
+      "image": "https://davidlj95.com/images/companies/vesto.png",
+      "tags": ["freelance"]
+    },
+    {
+      "name": "Koa Health",
+      "position": "Senior Software Engineer",
+      "url": "https://www.koahealth.com",
+      "startDate": "2020-10-01",
+      "endDate": "2022-05-01",
+      "summary": "Full stack: web APIs backend, web and mobile app. Joined to build the Mindset product within a small squad from the ground up. Led, developed and supported several of its features. Worked cross-functionally with product, design, QA, DevOps, cybersecurity, research and other products teams. Enhanced the company's design system library",
+      "highlights": [
+        "Joined as mid-level engineer; promoted to senior after first year's performance review",
+        "Led development of key features such as in-app messaging between the web and mobile app, push notifications and guided audio exercises",
+        "Two years later, the product was licensed for a €1M clinical trial with a major customer",
+        "Developed and maintain many authZ/N features. Created a proof of concept for Single Sign-On (SSO) using AWS Cognito to federate with third-party identity providers",
+        "Maintained backend infrastructure in collaboration with the DevOps team",
+        "Managed CI/CD pipelines",
+        "Supported company spin-off by automating the setup of new email signatures for all employees"
+      ],
+      "image": "https://davidlj95.com/images/companies/koa-health.png",
+      "tags": ["employee", "promotions"]
+    },
+    {
+      "name": "Telefónica Alpha",
+      "url": "https://web.archive.org/web/20200426164320/https://www.alpha.company/",
+      "position": "Software Engineer",
+      "startDate": "2020-03-01",
+      "endDate": "2020-10-01",
+      "summary": "Belonged to the health moonshot unit, which later spun off into a standalone company. For more details on projects and responsibilities during this period, please refer to the Koa Health entry",
+      "image": "https://davidlj95.com/images/companies/telefonica-alpha.png",
+      "tags": ["employee"]
+    },
+    {
+      "name": "BTC Assessors",
+      "url": "https://btcassessors.gitlab.io/",
+      "position": "Software Engineer",
+      "startDate": "2018-06-01",
+      "endDate": "2019-12-31",
+      "summary": "Full stack: web apps and peer to peer / web API backends. Served as the lead software engineer across all company projects. Acted as blockchain/distributed ledger technologies (DLT) consultant and researcher. Served as a board member in a technical advisor role for a planned in-house cryptocurrency investment fund",
+      "highlights": [
+        "Led multiple software projects, including a Bitcoin library and wallet and a verifiable credentials platform",
+        "Provided technical consulting on Bitcoin, blockchain and DLT technologies to clients",
+        "Delivered several talks and presentations about Bitcoin and blockchain technologies",
+        "Supported project management and delivery across several software initiatives"
+      ],
+      "image": "https://davidlj95.com/images/companies/btc-assessors.png",
+      "tags": ["employee", "more-positions"]
+    },
+    {
+      "name": "SEAT",
+      "url": "https://www.seat.com",
+      "position": "Software Engineer",
+      "startDate": "2017-03-13",
+      "endDate": "2017-06-19",
+      "summary": "Coordinated integration of IBC Biomechanics software into SEAT's internal IT systems for use in their biomechanical laboratory at the CARS center, located within the Martorell headquarters",
+      "image": "https://davidlj95.com/images/companies/seat.png",
+      "tags": ["freelance", "internship"]
+    },
+    {
+      "name": "Meditrauma",
+      "url": "https://meditrauma.com",
+      "position": "IT Manager",
+      "startDate": "2015-01-15",
+      "endDate": "2018-06-01",
+      "summary": "Managed IT systems and infrastructure across all three company branches. Responsible for systems administration and general IT consulting, ensuring smooth operation of hardware, software, and network resources",
+      "highlights": [
+        "Maintained local and wireless area networks of devices, including cybersecurity measures such as traffic filtering",
+        "Operated on-premises company servers, including shared file systems (Samba), databases (Microsoft SQL and Borland BDE); ensured regular data backups",
+        "Supported and maintained network-connected printers and scanners",
+        "Managed workstations, including software installation, endpoint protection, and user permissions",
+        "Oversaw hardware and service maintenance for occupational risk prevention and medical devices, such as audiometers, X-ray machines and ECGs"
+      ],
+      "image": "https://davidlj95.com/images/companies/meditrauma.png",
+      "tags": ["freelance"]
+    },
+    {
+      "name": "IBC Biomechanics",
+      "url": "https://ibc.bio",
+      "position": "Software Engineer",
+      "startDate": "2014-09-15",
+      "endDate": "2018-06-01",
+      "summary": "Developed a reporting application and several proof-of-concept apps for interfacing with biomechanical using Bluetooth. Also managed the IT systems of the company, supporting day-to-day operations",
+      "highlights": [
+        "Automated the reporting process, reducing turnaround time from several hours to just seconds",
+        "Developed and tested in-house biomechanical data capture and processing software to eliminate third-party software dependencies and enable a more integrated analysis experience",
+        "Managed the company IT infrastructure, including workstations, office software, endpoint protection and data backup systems"
+      ],
+      "image": "https://davidlj95.com/images/companies/ibc-biomechanics.png",
+      "tags": ["freelance", "more-positions"]
+    }
+  ],
+  "education": [
+    {
+      "institution": "Universitat Oberta de Catalunya",
+      "url": "https://uoc.edu",
+      "area": "MISTIC (Cybersecurity)",
+      "studyType": "Master's degree",
+      "startDate": "2017-09-20",
+      "endDate": "2018-09-20",
+      "score": "Completed coursework with a 8.14/10 grade (3.38 over 4 GPA). Unfinished degree",
+      "courses": [
+        "Digital Identity",
+        "Legislation and Regulation",
+        "Security vulnerabilities",
+        "Networks' security",
+        "Databases' security"
+      ],
+      "shortName": "UOC",
+      "image": "https://davidlj95.com/images/education/uoc.png"
+    },
+    {
+      "institution": "Universitat Autònoma de Barcelona",
+      "url": "https://uab.cat",
+      "area": "Computer Science",
+      "studyType": "University degree",
+      "startDate": "2013-09-13",
+      "endDate": "2017-06-20",
+      "score": "Graduated Cum laude with an 8.86 / 10 grade (3.85 over 4 GPA)",
+      "courses": [
+        "Algebra and Calculus",
+        "Electricity and Electronics",
+        "Computer Architecture",
+        "Operating Systems",
+        "Software Development",
+        "Database Management (RDBMS and NoSQL)",
+        "Agile Methodologies",
+        "Computer Networks (Advanced)",
+        "Distributed Systems",
+        "Systems Administration",
+        "Information and Security (Advanced)",
+        "PKI",
+        "Big Data",
+        "Web Services",
+        "DevOps",
+        "Blockchain technology (Advanced)",
+        "Bitcoin development (Advanced)"
+      ],
+      "shortName": "UAB",
+      "image": "https://davidlj95.com/images/education/uab.png",
+      "tags": ["cum-laude"]
+    },
+    {
+      "institution": "Institut de Mollet del Vallès",
+      "url": "http://www.insmollet.cat",
+      "area": "Science and Technology",
+      "studyType": "High school",
+      "startDate": "2011-09-13",
+      "endDate": "2013-06-01",
+      "score": "Graduated Cum laude with a 9.76 over 10 grade (3.96 over 4 GPA)",
+      "courses": [
+        "Catalan",
+        "Spanish",
+        "English",
+        "Industrial technology",
+        "Maths",
+        "Physics",
+        "Technical Design (and CAID)",
+        "Entrepreneurship",
+        "Internship (as computer technician)"
+      ],
+      "shortName": "IES Mollet",
+      "image": "https://davidlj95.com/images/education/ies-mollet.png",
+      "tags": ["cum-laude"],
+      "printHidden": true
+    }
+  ],
+  "awards": [
+    {
+      "title": "2nd place at University degree's gamification program",
+      "date": "2016-06-25",
+      "awarder": "dEIC.UAB.cat",
+      "summary": "'TOP Enginyeria' is an engineering gamification program implemented in several engineering degrees that aims students to go further than classes with extra projects,  competitions, challenges and games apart from traditional classes, awarding the best students with symbolic rewards and extra activities to motivate them in their studies and improve their rivalry to get the best performance possible"
+    }
+  ],
+  "skills": [
+    {
+      "name": "Frontend: web & hybrid mobile",
+      "level": "Advanced",
+      "keywords": [
+        "Flutter",
+        "Angular 11",
+        "Redux (flux architecture)",
+        "Typescript",
+        "Responsive design",
+        "Material Design 2",
+        "Bootstrap",
+        "Jekyll",
+        "HTML5",
+        "CSS3",
+        "Javascript"
+      ]
+    },
+    {
+      "name": "Backend",
+      "level": "Advanced",
+      "keywords": [
+        "Ruby on Rails",
+        "Sidekiq",
+        "Typescript",
+        "Node.js",
+        "Express",
+        "OpenAPI",
+        "PostgreSQL",
+        "Spring Framework (Boot)",
+        "Kotlin",
+        "Java",
+        "Python",
+        "PHP",
+        "J2EE",
+        "Gradle",
+        "Maven",
+        "Liquibase",
+        "MongoDB"
+      ]
+    },
+    {
+      "name": "DevOps",
+      "level": "Advanced",
+      "keywords": [
+        "Docker",
+        "Terraform",
+        "GitHub CI/CD",
+        "Shell scripting",
+        "Travis CI",
+        "GitLab CI/CD",
+        "Apache JMeter",
+        "Heroku"
+      ]
+    },
+    {
+      "name": "Software architecture",
+      "level": "Advanced",
+      "keywords": [
+        "Clean Code",
+        "Clean Architecture",
+        "DDD",
+        "TDD",
+        "Design patterns"
+      ]
+    },
+    {
+      "name": "Systems administration",
+      "level": "Advanced",
+      "keywords": [
+        "Linux",
+        "Arch Linux",
+        "Debian/Ubuntu",
+        "Bash",
+        "Zsh",
+        "iptables",
+        "OpenVPN",
+        "WireGuard",
+        "Windows XP+"
+      ]
+    },
+    {
+      "name": "Project management",
+      "level": "Competent",
+      "keywords": [
+        "4+1 Architecture",
+        "Agile methodologies",
+        "Requirements specification",
+        "Use cases diagrams"
+      ]
+    }
+  ],
+  "volunteer": [],
+  "publications": [],
+  "references": [],
+  "projects": [
+    {
+      "name": "ngx-meta",
+      "description": "Angular library to set meta tags, Open Graph, Twitter Cards, JSON-LD structured data and more",
+      "startDate": "2023-11-21",
+      "url": "https://ngx-meta.dev",
+      "roles": ["Creator", "Software Engineer"],
+      "entity": "Self-employed",
+      "image": "https://davidlj95.com/images/projects/ngx-meta.png",
+      "tags": ["stack-front"],
+      "technologies": [
+        "angular",
+        "typescript",
+        "githubactions",
+        "cypress",
+        "cloudflarepages",
+        "materialformkdocs",
+        "semanticrelease",
+        "jest",
+        "esbuild",
+        "conventionalcommits",
+        "jasmine",
+        "karmarunner",
+        "webstorm",
+        "git",
+        "github",
+        "codecov",
+        "contributorcovenant",
+        "prettier",
+        "eslint",
+        "pnpm",
+        "npm",
+        "renovate"
+      ]
+    },
+    {
+      "name": "Christian Lazaro",
+      "description": "Fashion portfolio website featuring responsive images delivery",
+      "startDate": "2023-10-16",
+      "endDate": "2025-04-16",
+      "url": "https://christianlazaro.es",
+      "roles": ["Software Engineer", "Designer"],
+      "entity": "Self-employed",
+      "image": "https://davidlj95.com/images/projects/chrislb.png",
+      "tags": ["stack-front"],
+      "technologies": [
+        "angular",
+        "typescript",
+        "githubactions",
+        "cloudinary",
+        "imagekit",
+        "html",
+        "css",
+        "sass",
+        "cloudflarepages",
+        "webstorm",
+        "git",
+        "github",
+        "prettier",
+        "eslint",
+        "pnpm",
+        "npm",
+        "renovate"
+      ]
+    },
+    {
+      "name": "Vesto app",
+      "description": "Worked on backend stack. Mobile app to introduce users to the world of financial investments. Enables seamless investing in US stock market via card or Bizum payments. Targeted specifically at the Spanish market",
+      "startDate": "2022-10-10",
+      "endDate": "2023-07-14",
+      "url": "https://vestoapp.com",
+      "roles": ["Senior Backend Engineer"],
+      "entity": "Vesto",
+      "image": "https://davidlj95.com/images/projects/vesto.png",
+      "tags": ["stack-back"],
+      "technologies": [
+        "rubyonrails",
+        "sidekiq",
+        "postgresql",
+        "amazonrds",
+        "docker",
+        "terraform",
+        "redsys",
+        "githubactions",
+        "openapiinitiative",
+        "ruby",
+        "http",
+        "httprest",
+        "json",
+        "rspec",
+        "redis",
+        "amazonec2",
+        "amazonecs",
+        "amazonelasticache",
+        "amazons3",
+        "awselasticloadbalancing",
+        "newrelic",
+        "rubymine",
+        "sentry",
+        "redash",
+        "slack",
+        "github",
+        "git",
+        "notion",
+        "zoom",
+        "graphite"
+      ]
+    },
+    {
+      "name": "Mindset",
+      "description": "Worked in full stack. Mobile app providing Cognitive Behavioral Therapy (CBT) exercises to help patients manage depression. Web app enabling therapists to track and improve patient outcomes",
+      "startDate": "2020-03-01",
+      "endDate": "2022-06-07",
+      "url": "https://apps.apple.com/us/app/koa-mindset-depression/id1497894017",
+      "roles": ["Senior Software Engineer"],
+      "entity": "Koa Health",
+      "image": "https://davidlj95.com/images/projects/mindset.png",
+      "tags": ["stack-full"],
+      "technologies": [
+        "typescript",
+        "nodedotjs",
+        "postgresql",
+        "flutter",
+        "angular",
+        "docker",
+        "githubactions",
+        "terraform",
+        "express",
+        "http",
+        "httprest",
+        "json",
+        "openapiinitiative",
+        "oauth2",
+        "jsonwebtokens",
+        "jest",
+        "android",
+        "ios",
+        "xcode",
+        "html",
+        "css",
+        "sass",
+        "pwa",
+        "cypress",
+        "amazoneks",
+        "amazoncognito",
+        "amazonapigateway",
+        "amazoniam",
+        "amazonrds",
+        "amazons3",
+        "awselasticloadbalancing",
+        "awssecretsmanager",
+        "kubernetes",
+        "helm",
+        "datadog",
+        "github",
+        "git",
+        "visualstudiocode",
+        "webstorm",
+        "androidstudio",
+        "slack",
+        "jira",
+        "zenqms",
+        "googleworkspace"
+      ]
+    },
+    {
+      "name": "Cowstamp",
+      "description": "Worked in full stack. SaaS web app for creating, issuing, receiving and verifying blockchain-signed credentials with a user-centric design. Leverages an in-house Java library to canonize JSON-LD graphs",
+      "startDate": "2019-07-29",
+      "endDate": "2019-12-17",
+      "url": "https://cowstamp.com",
+      "roles": ["Lead Software Engineer"],
+      "entity": "BTC Assessors",
+      "image": "https://davidlj95.com/images/projects/cowstamp.png",
+      "tags": ["stack-full"],
+      "technologies": [
+        "angular",
+        "html",
+        "css",
+        "typescript",
+        "pwa",
+        "http",
+        "httprest",
+        "openapiinitiative",
+        "springboot",
+        "kotlin",
+        "apachejmeter",
+        "junit",
+        "liquibase",
+        "mongodb",
+        "postgresql",
+        "gradle",
+        "jhipster",
+        "docker",
+        "heroku",
+        "linux",
+        "gitlabcicd",
+        "ethereum",
+        "jsonld",
+        "blockcerts",
+        "gitlab",
+        "git"
+      ]
+    },
+    {
+      "name": "Kowbucha",
+      "description": "Web app enabling independent verification of Blockcerts verifiable credentials based on user trust decisions. Uses a custom companion Node.js & browser Javascript library created to perform the verifications.",
+      "startDate": "2019-11-14",
+      "endDate": "2019-12-17",
+      "url": "https://kowbucha.org",
+      "roles": ["Lead Software Engineer"],
+      "entity": "BTC Assessors",
+      "tags": ["stack-front"],
+      "technologies": [
+        "angular",
+        "typescript",
+        "webcomponents",
+        "rollupdotjs",
+        "redux",
+        "jsonld",
+        "html",
+        "css",
+        "sass",
+        "pwa",
+        "karmarunner",
+        "jasmine",
+        "jest",
+        "nodedotjs",
+        "npm",
+        "gitlab",
+        "gitlabcicd",
+        "gitlabpages",
+        "bitcoin",
+        "ethereum",
+        "blockcerts",
+        "git"
+      ]
+    },
+    {
+      "name": "NodeCenter",
+      "description": "Worked in full stack. App to manage blockchain / DLT node deployments via an easy to use web interface that uses a REST API exposed by a companion daemon",
+      "startDate": "2019-01-15",
+      "endDate": "2019-09-10",
+      "url": "https://github.com/nodecenter/app",
+      "roles": ["Software Engineer"],
+      "entity": "BTC Assessors",
+      "image": "https://davidlj95.com/images/projects/nodecenter.png",
+      "tags": ["stack-full"],
+      "technologies": [
+        "docker",
+        "http",
+        "httprest",
+        "openapiinitiative",
+        "python",
+        "flask",
+        "angular",
+        "html",
+        "css",
+        "sass",
+        "typescript",
+        "gitlabcicd",
+        "gitlab",
+        "git"
+      ]
+    },
+    {
+      "name": "Bitcoin Framework",
+      "description": "Bitcoin library to create transactions with smart contracts (scripts) using puzzle-friendly design and object-oriented programming (OOP)",
+      "keywords": ["cryptography"],
+      "startDate": "2017-07-04",
+      "endDate": "2018-12-03",
+      "url": "https://gitlab.com/btcalabs/bitcoin-framework",
+      "roles": ["Lead Software Engineer"],
+      "entity": "BTC Assessors & UAB",
+      "image": "https://davidlj95.com/images/projects/bitcoin-framework.png",
+      "tags": ["stack-back"],
+      "technologies": [
+        "bitcoin",
+        "python",
+        "python-unittest",
+        "sphinx",
+        "readthedocs",
+        "travisci",
+        "gitlabcicd",
+        "pypi",
+        "gitlab",
+        "git"
+      ]
+    },
+    {
+      "name": "IBC Report Generator",
+      "description": "Worked in full stack. Desktop app that generates biomechanics reports using data from third-party applications and devices and customizable user-defined report templates",
+      "startDate": "2015-09-25",
+      "endDate": "2018-02-17",
+      "roles": ["Lead Software Engineer"],
+      "entity": "IBC Biomechanics",
+      "image": "https://davidlj95.com/images/projects/ibc-report-generator.png",
+      "tags": ["stack-full"],
+      "technologies": [
+        "anaconda",
+        "python",
+        "pyqt",
+        "microsoftword",
+        "sqlalchemy",
+        "mariadb",
+        "docker",
+        "bitbucket",
+        "git",
+        "java",
+        "bluetooth"
+      ]
+    },
+    {
+      "name": "Police Translator",
+      "description": "Worked in full stack. Hybrid mobile application offering English-Catalan police phrases with audio pronunciation and offline support. Web-based content management system",
+      "keywords": ["jQuery", "Apache Cordova", "HTML4", "CSS2", "JavaScript"],
+      "startDate": "2014-06-27",
+      "endDate": "2015-11-18",
+      "roles": ["Lead Software Engineer"],
+      "entity": "Institut de Seguretat Pública de Catalunya (ISPC)",
+      "image": "https://davidlj95.com/images/projects/police-translator.png",
+      "tags": ["stack-full"],
+      "technologies": [
+        "linux",
+        "php",
+        "mysql",
+        "apachecordova",
+        "android",
+        "html",
+        "css",
+        "javascript",
+        "jquery"
+      ]
+    }
+  ]
+}

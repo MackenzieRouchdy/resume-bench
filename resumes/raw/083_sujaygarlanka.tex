@@ -1,0 +1,266 @@
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+% PlushCV - One Page Two Column Resume
+% LaTeX Template
+% Version 1.0 (11/28/2021)
+%
+% Author:
+% Shubham Mazumder (http://mazumder.me)
+%
+% Hacked together from:
+% https://github.com/deedydas/Deedy-Resume
+%
+% IMPORTANT: THIS TEMPLATE NEEDS TO BE COMPILED WITH XeLaTeX
+%
+% 
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+% 
+% TODO:
+% 1. Figure out a smoother way for the document to flow onto the next page.
+% 3. Add more icon options 
+% 4. Fix hacky left alignment on contact line
+% 5. Remove Hacky fix for awkward extra vertical space
+% 
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+%
+% CHANGELOG:
+%
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+%
+% Known Issues:
+% 1. Overflows onto second page if any column's contents are more than the vertical limit.
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+%%Icons:
+%%Main: https://icons8.com/icons/carbon-copy
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+\documentclass[]{plushcv}
+\usepackage{fancyhdr}
+\pagestyle{fancy}
+\fancyhf{}
+\begin{document}
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+%
+%     TITLE NAME
+%
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+\namesection{Sujay}{Garlanka}{Software Engineer}{\contactline{\href{https://sujaygarlanka.com/}{sujaygarlanka.com}}{\href{https://github.com/sujaygarlanka}{sujaygarlanka}}{\href{https://www.linkedin.com/in/sujay-garlanka/}{in/sujaygarlanka}}
+{\href{mailto:[email redacted]}{[email redacted]}}}
+\vspace{-1.0em}
+
+% \namesection{Firstname}{Lastname}{Full Stack Software Engineer}{\contactline{\href{https://www.mazumder.me}{mazumder.me}}{\href{https://www.github.com/sansquoi}{sansquoi}}{\href{https://www.linkedin.com/mazumders}{mazumders}}{\href{mailto:[email redacted]}{[email redacted]}}{\href{tel:[phone redacted]}{[phone redacted]}}}
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+%
+%     COLUMN ONE
+%
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+\begin{minipage}[t]{0.74\textwidth} 
+
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+%     EXPERIENCE
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+\section{Summary}
+A Software Engineer who has experience in robotics research through the development of action primitives for robots using algorithmic and
+distributed reinforcement learning approaches in simulation. Also, has 3 years of experience working with enterprise scale data
+processing, developing APIs and building heavily used open source SDKs. \textbf{A U.S. citizen and authorized to work for any U.S. employer.}
+
+\section{Experience}
+\runsubsection{Stanford Vision Lab}
+\descript{Graduate Student Researcher}
+\location{May 2023 - August 2024 | Palo Alto/Los Angeles, CA}
+\location{\underline{\href{https://sujaygarlanka.com/experience/svl/}{Detailed Write Up ...}}}
+\vspace{\topsep} % Hacky fix for awkward extra vertical space
+\begin{tightemize}
+\sectionsep
+\item Developed functionality for the open-source robotics simulator, \href{https://behavior.stanford.edu/}{\underline{OmniGibson}}, built on Nvidia's IsaacSim simulation platform
+\item Sped up collision detection for robots in simulation by 20x, from 0.01 second per detection to 0.005, using IsaacSim low-level simulation primitives and forward kinematics when necessary. This feature is foundational to other features in OmniGibson.
+\item Developed algorithmic action primitives that use privileged information in the simulator for navigation and manipulation (grasping, placing inside/on top, opening and closing for prismatic and revolute joints)
+\item Developed action primitives using reinforcement learning. I helped create a distributed learning setup using gRPC and Docker. The setup includes a vector client environment running on a node for the RL learner that connects over the network to an $N$ number of OmniGibson containerized environments on other nodes.
+\item Used the distributed setup to deploy RL experiments on a Slurm cluster with Stables Baselines 3 to train a policy and used Weights and Biases to track policy and computational performance
+\item Work used in publications BEHAVIOR-1K [1] and MoMaGen [2]
+\end{tightemize}
+
+\sectionsep
+
+\runsubsection{Box}
+\descript{Software Engineer}
+\location{August 2019 - June 2022 | Redwood City, CA}
+\begin{tightemize}
+\sectionsep
+\item Co-lead the migration and re-architecture of Box API data collection and report generation of 3.8 to 114 billion rows of data daily from cron jobs to Apache Spark jobs. This decreased compute time per cluster and increased system fault tolerance.
+\item Developed and maintained the open source Box SDKs in Github to allow developers to integrate with Box's API. Over 1.3 million API calls are made every minute through these SDKs.
+\item Worked with the Java, .NET, Python, Node.js, iOS content, iOS preview SDKs and a CLI.
+\item Worked on networking in the iOS content SDK by rewriting the network layer to reduce the SDK size by 70\%, reducing writes to disk and adding support for video streaming.
+\end{tightemize}
+
+\section{Publications}
+\runsubsection{[1] Behavior-1K: A human-centered, embodied ai benchmark with 1,000 everyday activities and realistic simulation}
+\\
+\descript{Chengshu Li, Ruohan Zhang, Josiah Wong, ... \textbf{Sujay Garlanka}, Li Fei-Fei, et al. }
+\location{Best Paper Nominee in Conference on Robot Learning (CoRL), 2022 - \textsc{\underline{\href{https://arxiv.org/abs/2403.09227}{Paper}}}, \textsc{\underline{\href{https://behavior.stanford.edu/index.html}{Website}}}}
+\sectionsep
+\runsubsection{[2] MoMaGen: Generating Demonstrations under Soft and Hard Constraints for Multi-Step Bimanual Mobile Manipulation}
+\\
+\descript{Chengshu Li, Mengdi Xu, Arpit Bahety, ... \textbf{Sujay Garlanka}, Li Fei-Fei, et al.}
+\location{Robotics: Science and Systems (RSS) – Mobile Manipulation Workshop, 2025 - \textsc{\underline{\href{https://openreview.net/pdf?id=qQZUkpAYKX}{Paper}}}, \textsc{\underline{\href{https://momagen-rss.github.io/}{Website}}}}
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+%     Projects
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+% \section{Projects}
+
+% \runsubsection{Chess Engine}
+% \descript{| C++}
+% \location{2018}
+% \begin{tightemize}
+% \item Lorem ipsum dolor sit amet, consectetur adipiscing elit. Proin ullamcorper venenatis nisi at suscipit. Vestibulum vel odio in diam ultrices posuere. Cras suscipit faucibus ullamcorper.
+% \item Lorem ipsum dolor sit amet, consectetur adipiscing elit. Proin ullamcorper venenatis nisi at suscipit.
+% \end{tightemize}
+% \sectionsep
+
+% \runsubsection{Speech-enabled Chatbot}
+% \descript{| C\#, Microsoft Bot Framework}
+% \location{2018}
+% \begin{tightemize}
+% \item Lorem ipsum dolor sit amet, consectetur adipiscing elit. Proin ullamcorper venenatis nisi at suscipit. Vestibulum vel odio in diam ultrices posuere. Cras suscipit faucibus ullamcorper. 
+% \item Lorem ipsum dolor sit amet, consectetur adipiscing elit. Proin ullamcorper venenatis nisi at suscipit.
+% \end{tightemize}
+% \sectionsep
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+%     AWARDS
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+% \section{Awards} 
+% \begin{tabular}{rll}
+% 2020	     & Finalist & Lorem Ipsum\\
+% 2018	     & $2^{nd}$ & Dolor Sit Amet\\
+% 2015	     & Finalist  & Cras posuere\\
+% \\
+% \end{tabular}
+% \sectionsep
+
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+%
+%     COLUMN TWO
+%
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+\end{minipage} 
+\hfill
+\begin{minipage}[t]{0.25\textwidth} 
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+%     SKILLS
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+\section{Skills}
+\subsection{Programming}
+\sectionsep
+Python \textbullet{} JavaScript \textbullet{} C++ \textbullet{} Java \textbullet{} Swift \textbullet{} SQL \textbullet{} MATLAB \textbullet{} Bash
+
+\sectionsep
+\sectionsep
+
+\subsection{Libraries/Frameworks}
+\sectionsep
+ROS2 \textbullet{} PyTorch \textbullet{} NumPy \textbullet{} Stable Baselines 3 \textbullet{} gRPC \textbullet{} Apache Spark \textbullet{} oclif CLI Framework \textbullet{} Mocha Testing Framework 
+
+\sectionsep
+\sectionsep
+
+\subsection{Tools/Platforms}
+\sectionsep
+Git \textbullet{} Travis CI \textbullet{} Jenkins \textbullet{}  IsaacSim \textbullet{} Slurm \textbullet{} Weights and Biases \textbullet{} Docker 
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+%     EDUCATION
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+\section{Education} 
+\subsection{University of Southern California}
+\descript{Master of Science in Computer Science (Robotics)}
+\location{Aug. 2022 - Aug. 2024 | Los Angeles, CA}
+
+\sectionsep
+\sectionsep
+
+\subsection{Duke University}
+\descript{Bachelor of Science in Electrical and Computer Engineering}
+\location{Aug. 2015 - May 2019 | Durham, NC}
+
+\sectionsep
+\sectionsep
+
+\subsection{Selected Coursework}
+Robotics and Dynamics \textbullet{} Autonomous Cyber-Physical Systems \textbullet{} Machine Learning \textbullet{} Artificial Intelligence \textbullet{} Analysis of Algorithms \textbullet{} Operating Systems \textbullet{} Advanced Computer Architecture \textbullet{} Embedded Systems \textbullet{} Ordinary and Partial Differential Equations
+
+% %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+% %     REFERENCES
+% %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+\section{References} 
+\href{https://www.linkedin.com/in/cgokmen/}{\textbf{Cem Gokmen}, Ph.D, Stanford}
+\begingroup
+\setbox0=\hbox{
+\includegraphics[scale=0.1,trim={0 1cm 0cm 0cm}]{icons/main/mail.png}\hspace{0.3cm}\href{mailto:[email redacted]}{[email redacted]}
+}
+\parbox{\wd0}{\box0}
+\endgroup
+
+\begingroup
+\setbox0=\hbox{
+\includegraphics[scale=0.1,trim={0 1.25cm -0.4cm 0cm}]{icons/main/home.png}\hspace{0.26cm}\href{https://www.cemgokmen.com/}{cemgokmen.com}
+}
+\parbox{\wd0}{\box0}
+\endgroup
+
+\sectionsep
+
+\href{https://www.linkedin.com/in/carycheng/}{\textbf{Cary Cheng}, Software Architect, Stripe}
+\begingroup
+\setbox0=\hbox{
+\includegraphics[scale=0.1,trim={0 1cm 0cm 0cm}]{icons/main/mail.png}\hspace{0.3cm}\href{mailto:[email redacted]}{[email redacted]}
+}
+\parbox{\wd0}{\box0}
+\endgroup
+
+\begingroup
+\setbox0=\hbox{
+\includegraphics[scale=0.1,trim={0 1.25cm -0.4cm 0cm}]{icons/main/linkedin.png}\hspace{0.3cm}\href{https://www.linkedin.com/in/carycheng/}{in/carycheng}
+}
+\parbox{\wd0}{\box0}
+\endgroup
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+%     COURSEWORK
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+% \section{Coursework}
+
+% \subsection{Graduate}
+% Graduate Algorithms \textbullet{}\\ 
+% Advanced Computer Architecture \textbullet{}\\ 
+% Operating Systems \textbullet{}\\ 
+% Artificial Intelligence \textbullet{}\\
+% Visualization For Scientific Data \\
+% \sectionsep
+
+% \subsection{Undergraduate}
+
+% Database Management Systems \textbullet{}\\
+% Object Oriented Analysis and Design \textbullet{}\\
+% Artificial Intelligence and Expert Systems \textbullet{}\\
+% Scripting Languages and Web Tech \textbullet{}\\
+% Software Engineering \\
+
+\end{minipage} 
+\end{document}  \documentclass[]{article}
+

@@ -1,0 +1,97 @@
+{
+    "basics": {
+      "name": "Àlex Fernández",
+      "label": "Software Engineer and Full stack developer",
+      "image": "https://media.licdn.com/dms/image/D4D03AQGzQYvFSdoJKg/profile-displayphoto-shrink_800_800/0/1683811318641?e=1712793600&v=beta&t=79tRnplCd2wAeqwXZqdgSMbdi1q5MeEeAGe_KC22LH8",
+      "email": "[email redacted]",
+      "linkedin": {
+        "network": "LinkedIn",
+        "username": "alexfdezl",
+        "url": "https://www.linkedin.com/in/alex-fernandez-lopez/"
+      },
+      "github": {
+        "network": "GitHub",
+        "username": "alexfdezl",
+        "url": "https://github.com/alexfdezl"
+      },
+      "summary1": "My name is Àlex, I am 24, and I live in Barcelona. I love going to the gym, to have dinner with my friends, and being up-to-date of the news around the developing world.",
+      "summary2": "I have a Computer Engineering Bachelor Degree, specialized in Software Engineering. I enjoy building all kind of applications and discovering new ways to create solutions for all of us.",
+      "summary3": "My goal is to grow as a professional and as a person, and to be able to contribute to the world with my knowledge and my work. I am always open to new opportunities and exciting challenges.",
+      "location": {
+        "city": "Barcelona",
+        "countryCode": "ES",
+        "region": "Spain"
+      }
+    },
+    "work": [
+      {
+        "name": "NTT DATA",
+        "position": "Software Engineer",
+        "startDate": "Dec 2023",
+        "endDate": null,
+        "summary1": "Member of a development team in the consultancy, building applications for our clients using the latest technologies and methodologies.",
+        "summary2": "Partaking in frontend and backend development, as well as lending a hand on the architecture and design of the applications.",
+        "summary3": ""
+      },
+      {
+        "name": "ITeC",
+        "position": "Full stack developer",
+        "startDate": "Jun 2022",
+        "endDate": "Dec 2023",
+        "summary1": "Developer in the IT team of the construction company and working in the SaaS app of the company.",
+        "summary2": "Assigned in few projects developing new functionalities to different app's modules. Using AngularJS/Angular, Java, Spring, and PostgreSQL.",
+        "summary3": "Worked through all the life cycle of the projects, from the requirements to the deployment."
+      }
+    ],
+    "education": [{
+      "institution": "Universitat Politecnica de Catalunya",
+      "url": "https://www.upc.edu/ca",
+      "area": "Software Engineering",
+      "studyType": "Bachelor",
+      "startDate": "2023",
+      "endDate": "2017"
+    }],
+    "skills": [
+      "JavaScript",
+      "TypeScript",
+      "Angular",
+      "Java",
+      "Spring",
+      "Python",
+      "C++",
+      "Astro",
+      "HTML",
+      "CSS",
+      "Tailwind",
+      "Bootstrap",
+      "NodeJS",
+      "Git",
+      "GitHub"
+    ],
+    "projects": [
+      {
+        "title": "svgl",
+        "description": "Historia interactiva con retos de programación para viajar a Marte",
+        "url": "https://mars.codes",
+        "image": "/projects/svgl.webp",
+        "github": "",
+        "techs": ["Angular", "Tailwind CSS"]
+      },
+      {
+        "title": "svgl",
+        "description": "Historia interactiva con retos de programación para viajar a Marte",
+        "url": "https://mars.codes",
+        "image": "/projects/svgl.webp",
+        "github": "",
+        "techs": ["Angular"]
+      },
+      {
+        "title": "svgl",
+        "description": "Historia interactiva con retos de programación para viajar a Marte",
+        "url": "https://mars.codes",
+        "image": "/projects/svgl.webp",
+        "github": "",
+        "techs": ["Angular"]
+      }
+    ]
+  }

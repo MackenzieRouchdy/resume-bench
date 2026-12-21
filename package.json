@@ -1,0 +1,21 @@
+{
+  "name": "resume-bench",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Benchmark your software engineering CV against 1,000 real public CVs using an agentic AI recruiter powered by OpenAI Codex SDK.",
+  "scripts": {
+    "cli": "tsx src/cli.ts",
+    "web": "tsx src/server.ts",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@openai/codex-sdk": "latest",
+    "pdf-parse": "^1.1.1"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "tsx": "^4.19.2",
+    "typescript": "^5.7.3"
+  }
+}

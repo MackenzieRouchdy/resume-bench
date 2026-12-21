@@ -1,0 +1,177 @@
+{
+  "basics": {
+    "name": "Benjamín Alberto Jorquera Jorquera",
+    "label": "Computer and Informatics Engineer",
+    "image": "",
+    "email": "[email redacted]",
+    "phone": "[redacted]",
+    "url": "https://benjajorquera.github.io/",
+    "summary": "Computer and Informatics Engineer with three years of software development experience, skilled in data science, algorithms, and agile teamwork, active in communities like GitHub and StackOverflow, and known for being proactive, adaptable, and solution-oriented.",
+    "location": {
+      "address": "[redacted]",
+      "postalCode": "",
+      "city": "Santiago",
+      "countryCode": "CL",
+      "region": "RM"
+    },
+    "profiles": [
+      {
+        "network": "",
+        "username": "",
+        "url": ""
+      }
+    ]
+  },
+  "work": [
+    {
+      "name": "Principal Cuprum AFP",
+      "position": "Engineer",
+      "location": "Las Condes, RM. Chile",
+      "url": "https://www6.cuprum.cl/",
+      "startDate": "2022",
+      "endDate": "Present",
+      "summary": "At Cuprum AFP, I work as an Engineer in digital experience services. Initially part of the Customer Support team, I developed digital products for the private website with JavaScript, C# Vue, and .NET. Following a restructuring, I joined the Advice team, where I now work with AWS, GitHub, and TypeScript, continuously expanding my skills.",
+      "highlights": [
+        "Digital Experience",
+        "Software Engineering",
+        "Finances and pensions"
+      ]
+    },
+    {
+      "name": "Centry",
+      "position": "Junior Software Developer",
+      "location": "Vitacura, RM. Chile",
+      "url": "https://home.centry.cl/",
+      "startDate": "2017",
+      "endDate": "2018",
+      "summary": "At Centry, I started as an intern developing a product importer for Mercado Libre. Then, as a Junior Software Developer, I worked in Full Stack development and documentation. I collaborated in the creation of a synchronization error viewer using technologies such as Python, Ruby on Rails, and MongoDB, and integrated services such as BSale.",
+      "highlights": [
+        "Full Stack Development",
+        "E-Commerce",
+        "Internship"
+      ]
+    }
+  ],
+  "education": [
+    {
+      "institution": "University of Santiago de Chile",
+      "location": "Santiago, Chile",
+      "url": "https://informatica.usach.cl/",
+      "area": "Degree in Applied Engineering",
+      "studyType": "Computer Science and Informatics Engineering",
+      "startDate": "2021",
+      "endDate": "2023",
+      "score": "",
+      "courses": [
+        "Computer Science"
+      ]
+    },
+    {
+      "institution": "Federico Santa María Technical University",
+      "location": "San Joaquín, Chile",
+      "url": "https://informatica.usm.cl/",
+      "area": "Bachelor's Degree",
+      "studyType": "Civil Computer Engineering (Partial)",
+      "startDate": "2014",
+      "endDate": "2019",
+      "score": "",
+      "courses": [
+        "Computer Science"
+      ]
+    }
+  ],
+  "publications": [
+    {
+      "name": "Particle Swarm Optimization of Hyperparameters for Support Vector Machine Regression Models in the Analysis of Cerebral Autoregulation",
+      "publisher": "University of Santiago de Chile",
+      "releaseDate": "2023",
+      "url": "https://usach.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma992122741006116&context=L&vid=56USACH_INST:56USACH_INST&lang=es&search_scope=MyInst_and_CI&adaptor=Local%20Search%20Engine&tab=Everything&query=any,contains,%22Optimizaci%C3%B3n%20de%20hiper%20par%C3%A1metros%20basada%20en%20enjambre%20de%20part%C3%ADculas%20para%20modelos%20de%20regresi%C3%B3n%20de%20m%C3%A1quinas%20de%20vectores%20de%20soporte%20en%20el%20%20an%C3%A1lisis%20de%20la%20autorregulaci%C3%B3n%20cerebral%22&offset=0",
+      "summary": "Cerebral blood autoregulation is the brain's ability to maintain adequate flow despite changes in blood pressure. There is no standardized protocol for assessing it, leading to various modeling approaches. This study explores using particle swarm optimization (PSO) to improve model selection, comparing it with traditional methods. It focused on FIR and ARX models, both linear and nonlinear. PSO performed well, especially with ARX models, improving search time and yielding results similar to exhaustive searches."
+    }
+  ],
+  "skills": [
+    {
+      "name": "Languages & Development",
+      "level": "",
+      "icon": "fa-solid fa-hashtag",
+      "keywords": [
+        "C/C++, C#, Java, JavaScript, TypeScript",
+        "Ruby On Rails, SQL, MongoDB",
+        "React, Vue.js, Node.js, .NET",
+        "HTML/CSS, Webpack, Jest, Vite/Vitest, Babel, AWS"
+      ]
+    },
+    {
+      "name": "Data Science",
+      "level": "",
+      "icon": "fa-solid fa-hashtag",
+      "keywords": [
+        "R, RStudio, Python",
+        "Jupyter Notebooks"
+      ]
+    },
+    {
+      "name": "Technologies",
+      "level": "",
+      "icon": "fa-solid fa-hashtag",
+      "keywords": [
+        "GitHub, Robo3T",
+        "Postman, Target Process",
+        "Bitbucket, Figma, Dynatrace",
+        "SonarQube"
+      ]
+    },
+    {
+      "name": "Additional Experience",
+      "level": "",
+      "icon": "fa-solid fa-hashtag",
+      "keywords": [
+        "Part-time Waiter at an Italian Restaurant",
+        "Retail Sales at Detogni and Ripley"
+      ]
+    }
+  ],
+  "languages": [
+    {
+      "language": "Spanish",
+      "fluency": "Native speaker",
+      "icon": ""
+    },
+    {
+      "language": "English",
+      "fluency": "Intermediate/Advanced",
+      "icon": ""
+    }
+  ],
+  "interests": [
+    {
+      "name": "Hobbies",
+      "icon": "fa-solid fa-tag",
+      "keywords": [
+        "Videogames",
+        "Books",
+        "Sports"
+      ]
+    }
+  ],
+  "references": [
+    {
+      "name": "Sebastian Rozas ([phone redacted])",
+      "icon": "fa-solid fa-laptop",
+      "reference": "Seba is Product Owner (or Product Manager) of Cuprum Advice team, I have been working with him for more than a year, we have developed a great variety of projects together."
+    }
+  ],
+  "projects": [
+    {
+      "name": "Interpino App",
+      "summary": "InterPino is a local desktop application designed for the Patient Management Unit at El Pino Hospital. It automates the process of sending interconsultations from service emails to specialty emails stored in a database, considering factors such as patient service origin, age, and attention status (open or closed).",
+      "highlights": [
+        "Hospital Management System",
+        "Healthcare Software"
+      ],
+      "startDate": "2022.1",
+      "endDate": "2022.2",
+      "url": "https://github.com/benjajorquera/interpinoAppBackup"
+    }
+  ]
+}

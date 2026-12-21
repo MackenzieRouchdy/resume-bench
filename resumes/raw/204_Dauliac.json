@@ -1,0 +1,283 @@
+{
+  "$schema": "https://raw.githubusercontent.com/jsonresume/resume-schema/v1.0.0/schema.json",
+  "basics": {
+    "name": "Julien Dauliac",
+    "label": "Senior Platform Engineer  -  Developer Experience",
+    "image": "",
+    "email": "[email redacted]",
+    "phone": "[redacted]",
+    "url": "https://github.com/Dauliac",
+    "summary": "Senior platform engineer (7+ years across SRE, DevOps and backend) who treats the platform as a product: developer-facing abstractions hiding Kubernetes, cloud and pipeline complexity behind declarative, self-service interfaces. GitOps delivery (ArgoCD, Crossplane), ephemeral review environments, CI/CD telemetry and performance, agentic automation that keeps platforms up to date without human toil. Open source author and contributor in the Nix and cloud-native ecosystems. Rust and Go by preference, TypeScript and Python in practice.",
+    "location": {
+      "city": "Bordeaux",
+      "countryCode": "FR"
+    },
+    "profiles": [
+      {
+        "network": "LinkedIn",
+        "username": "Julien Dauliac",
+        "url": "https://www.linkedin.com/in/julien-dauliac-26a577135/"
+      },
+      {
+        "network": "GitHub",
+        "username": "Dauliac",
+        "url": "https://github.com/Dauliac"
+      }
+    ]
+  },
+  "work": [
+    {
+      "name": "ManoMano",
+      "position": "Site Reliability Engineer  -  Observability & Delivery, Cloud Platform",
+      "url": "https://www.manomano.fr/",
+      "startDate": "2025-01-01",
+      "tags": ["Delivery", "DX", "Observability", "Compute"],
+      "summary": "Platform engineering and developer experience for the cloud platform: CI/CD at scale, telemetry, custom self-service developer tooling.",
+      "highlights": [
+        "Maintain and evolve the company-wide CI/CD platform used daily by every engineering team: pipeline performance, telemetry, reliability",
+        "Built tooling to monitor and validate GitLab CI pipelines, and filled in the features the stack itself was missing",
+        "Leading the migration from push-based deployments to a GitOps pull model on ArgoCD, AWS ACK and Crossplane, exposing infrastructure to developers as declarative, self-service resources",
+        "Built an at-scale git repo configuration manager, a bleeding-edge internal tool giving teams one declarative interface over their software delivery best practices (Go, cue, UX and love)",
+        "Developed an internal log archiving and consultation service meeting legal retention requirements at a fraction of the previous cost, with no loss of query performance",
+        "Assembled a post-agentic automated update stack and drove toil reduction through cloud native workflows"
+      ]
+    },
+    {
+      "name": "Ynov Informatique",
+      "position": "Lecturer  -  Cyber Security",
+      "url": "https://www.ynov.com/",
+      "startDate": "2024",
+      "endDate": "2026",
+      "tags": ["Security", "Teaching"],
+      "summary": "Taught a Master's-level module on software supply chain attacks and defenses."
+    },
+    {
+      "name": "Sellsy",
+      "position": "SRE | DevOps",
+      "url": "https://www.sellsy.com",
+      "startDate": "2021-01-01",
+      "endDate": "2024",
+      "tags": ["Delivery", "DX", "Compute", "Storage", "Observability"],
+      "summary": "Technical co-lead of a SaaS product's migration from legacy on-premise VMs to Kubernetes with ArgoCD GitOps delivery, then built the internal developer platform on top.",
+      "highlights": [
+        "Migrated production databases to the cloud with cnpg",
+        "Designed and operated CI/CD pipelines across all engineering teams",
+        "Designed declarative on-demand cloud review environments: isolated, ephemeral test environments per change",
+        "Built the internal developer platform, its golden paths and ArgoWorkflows automation for devs",
+        "Rolled out an advanced monitoring and observability stack",
+        "Drove cross-team collaboration for platform adoption"
+      ]
+    },
+    {
+      "name": "Ubiwan",
+      "position": "DevOps",
+      "url": "https://www.ubiwan.net/",
+      "startDate": "2019",
+      "endDate": "2021",
+      "tags": ["Delivery", "Compute"],
+      "summary": "Embeded software development, CI/CD pipelines, migration to a multi-cloud environment, container management and infrastructure as code."
+    },
+    {
+      "name": "SimforHealth",
+      "position": "DevOps, Web Development",
+      "url": "https://simforhealth.fr/",
+      "startDate": "2018",
+      "endDate": "2019",
+      "tags": ["Delivery", "Web"],
+      "summary": "Web development and DevOps practices: CI/CD, Containers and infrastructure as code."
+    },
+    {
+      "name": "Sewan",
+      "position": "R&D Infrastructure (internship)",
+      "url": "https://www.sewan.fr/",
+      "startDate": "2018",
+      "endDate": "2018",
+      "tags": ["Compute"],
+      "summary": "Internal infrastructure management and optimization."
+    }
+  ],
+  "projects": [
+    {
+      "name": "nix-oci",
+      "description": "Author and maintainer. Flake-parts module to build and manage OCI container repositories declaratively with Nix  -  reproducible container supply chain for CI. 119+ stars.",
+      "url": "https://github.com/Dauliac/nix-oci",
+      "keywords": [
+        "Nix",
+        "OCI",
+        "Containers",
+        "CI",
+        "Supply chain"
+      ]
+    },
+    {
+      "name": "xi",
+      "description": "Author and maintainer. Unified Nix CLI written in Rust (fork of nh): one ergonomic interface for NixOS, Home Manager, Darwin, devshells, deploy, cache and search  -  a DevEx tool for the Nix ecosystem.",
+      "url": "https://github.com/Dauliac/xi",
+      "keywords": [
+        "Rust",
+        "Nix",
+        "CLI",
+        "Developer Experience"
+      ]
+    },
+    {
+      "name": "Open source contributions",
+      "description": "Regular contributor to open source projects across the Nix and cloud-native ecosystems.",
+      "url": "https://github.com/Dauliac"
+    }
+  ],
+  "volunteer": [
+    {
+      "organization": "Tekno collective (Bordeaux)",
+      "position": "Volunteer",
+      "summary": "Active volunteer in a Bordeaux tekno music association: event organization and logistics."
+    },
+    {
+      "organization": "Marathon de Bordeaux, Fondation des Femmes",
+      "position": "Volunteer",
+      "url": "https://www.semidebordeaux.fr/",
+      "startDate": "2020",
+      "endDate": "2024",
+      "summary": "Open source contributions and logistics support during events."
+    },
+    {
+      "organization": "Fly'in Club festival",
+      "position": "Web Developer",
+      "url": "https://flyinclub.fr/",
+      "startDate": "2023",
+      "endDate": "2024",
+      "summary": "Built the website of a 7000-attendee festival in Vue.js and Figma, using design tokens for visual consistency."
+    }
+  ],
+  "education": [
+    {
+      "institution": "Université de Bordeaux",
+      "url": "https://www.u-bordeaux.fr/",
+      "area": "Computer Science",
+      "studyType": "Master",
+      "startDate": "2019-01-01",
+      "endDate": "2020-01-01",
+      "score": "",
+      "courses": []
+    },
+    {
+      "institution": "Ynov Informatique",
+      "url": "https://www.ynov.com/",
+      "area": "Computer Science",
+      "studyType": "Bachelor",
+      "startDate": "2016-01-01",
+      "endDate": "2019-01-01",
+      "score": "",
+      "courses": []
+    }
+  ],
+  "skills": [
+    {
+      "name": "Platform Engineering & DevEx",
+      "level": "Expert",
+      "keywords": [
+        "GitOps (ArgoCD, Crossplane, AWS ACK)",
+        "Kubernetes",
+        "CI/CD & pipeline-as-code",
+        "Ephemeral review environments",
+        "Internal developer tooling",
+        "Infrastructure as Code",
+        "Nix",
+        "Build systems",
+        "Containers",
+        "Linux"
+      ]
+    },
+    {
+      "name": "Observability & Performance",
+      "level": "Expert",
+      "keywords": [
+        "Telemetry",
+        "Monitoring",
+        "Log archiving at scale",
+        "Pipeline performance optimization"
+      ]
+    },
+    {
+      "name": "Agentic Engineering",
+      "level": "Advanced",
+      "keywords": [
+        "AI coding agents",
+        "Agent-driven automated updates",
+        "Agent-friendly tooling and workflows"
+      ]
+    },
+    {
+      "name": "Programming",
+      "level": "Advanced",
+      "keywords": [
+        "Rust",
+        "Go",
+        "TypeScript",
+        "Python",
+        "Nix"
+      ]
+    },
+    {
+      "name": "UX/UI",
+      "level": "Advanced",
+      "keywords": [
+        "Developer ergonomics",
+        "UX/UI design",
+        "Figma",
+        "Design tokens",
+        "Vue.js",
+        "React"
+      ]
+    },
+    {
+      "name": "Software Architecture",
+      "level": "Advanced",
+      "keywords": [
+        "DDD",
+        "Software craftsmanship",
+        "Microservices",
+        "Refactoring",
+        "Design patterns"
+      ]
+    }
+  ],
+  "languages": [
+    {
+      "language": "French",
+      "fluency": "Native speaker"
+    },
+    {
+      "language": "English",
+      "fluency": "Professional"
+    }
+  ],
+  "interests": [
+    {
+      "name": "Sports",
+      "keywords": [
+        "Climbing",
+        "Yoga",
+        "Weight training",
+        "Trekking"
+      ]
+    },
+    {
+      "name": "Gastronomy",
+      "keywords": []
+    },
+    {
+      "name": "Music",
+      "keywords": [
+        "Tekno (acid, gabber)",
+        "Metal",
+        "and more"
+      ]
+    }
+  ],
+  "meta": {
+    "canonical": "https://raw.githubusercontent.com/jsonresume/resume-schema/v1.0.0/sample.resume.json",
+    "version": "v1.0.0",
+    "theme": "jsonresume-theme-kitty-catppuccin"
+  }
+}

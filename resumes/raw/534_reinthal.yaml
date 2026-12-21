@@ -1,0 +1,357 @@
+cv:
+  name: Alexander Reinthal
+  location: Gothenburg, Sweden
+  email: [email redacted]
+  phone: "[redacted]"
+  website: https://reinthal.me/
+  social_networks:
+    - network: LinkedIn
+      username: alexander-reinthal
+    - network: GitHub
+      username: reinthal
+  sections:
+    _:
+      - Senior cyber security practitioner and data engineer switching careers to mitigate loss of control risks through AI control research. 
+    research_projects:
+      - name: "[Out of Control Arena](https://github.com/reinthal/out-of-control-arena)"
+        date:
+        start_date: 2026-09-20
+        end_date: present
+        summary: "Developed a control arena setting to compare AI's capability in  cyber defense compared to offense."
+        highlights: 
+          - Ported BashArena to a VM setting (Proxmox)
+          - Extended monitors to perform agentic forensics on victim machines
+      - name: "[Aletheia's Quest: Lie detection Hackathon](https://aletheias-quest.github.io/)"
+        date:
+        start_date: 2026-07-01
+        end_date: 2026-08-05
+        summary: "Developed a hybrid lie detector with EleutherAI that generalized over 27 different datasets, 3 different model families and many different types of lies."
+        highlights:
+          - Contributed to new datasets and validating data generation, labeling of data and writing the blog post. 
+          - Awarded 2nd place on the validation set. 
+      - name: "[Can lying probes flag a Chinese model's deceptive answers?](https://github.com/reinthal/deception-detection-in-chinese-models)"
+        date:
+        start_date: 2026-01
+        end_date: 2026-06
+        location:
+        summary: "Found that some Chinese models think they are honest when answering politically censored questions."
+        highlights:
+          - "Extension of ARENA 7.0 weekend hackathon, 1st place. Supported by Bluedot Impact rapid grant."
+      - name: "[About Emergent Misalignment](https://github.com/reinthal/about-emergent-misalignment)"
+        date:
+        start_date: 2026-06
+        end_date: present
+        location:
+        summary: "Found that emergent misalignment (EM) rate is negatively correlated with the capability benchmarks GSM8K (Pearson −0.98) and MMLU (Pearson −0.94)."
+        highlights:
+          - "Extension of ARENA 7.0 capstone, 3rd place."
+      - name: "[Changing the prompt for instrumental convergence evals](https://reinthal.github.io/scheming_drivers/)"
+        date:
+        start_date: 2026-05
+        end_date: 2026-06
+        location:
+        summary: "Removing pressure phrases increases misalignment rate for capability prompts [(He et al. 2025)](https://arxiv.org/pdf/2502.12206) but decreases it for propensity prompts [(Hopman et al. 2026)](https://arxiv.org/pdf/2603.01608) for Gemini 3.1 Pro Preview."
+      - name: "[Detecting Piecewise Cyber Espionage in Model APIs](https://apartresearch.com/project/detecting-piecewise-cyber-espionage-in-model-apis-a8gx)"
+        date:
+        start_date: 2025-11
+        end_date: 2025-11
+        location:
+        summary: "Proof of concept for detecting malicious activity across multiple agent sessions."
+        highlights:
+          - "Research continued through SPAR by David Williams-King (ERA) and Linh Le (Mila). Apart Research sprint, 4th place of 641 submissions."
+    experience:
+      - company: Independent
+        position: Career Transition Grantee
+        date:
+        start_date: 2026-05-01
+        end_date: present
+        summary:
+        highlights:
+          - "Supported by Coefficient Giving's Career Transition grant for reducing global catastrophic risks. Currently researching lie detection with a broader interest in AI control and scalable oversight agendas."
+      - company: SPAR
+        position: Research fellow
+        date:
+        start_date: 2026-09
+        end_date: 2026-12
+        summary:
+        highlights:
+          - "Researching Lie detection under Walter Laurito and Kieron Kretschmar (Cadenza Labs)."
+      - company: AI Security Bootcamp
+        position: Alum
+        date:
+        start_date: 2026-09-01
+        end_date: 2026-09-08
+        summary:
+        highlights:
+          - "Studied an intense curriculum across AI Safety, AI security and Technical AI governence."
+      - company: Bluedot Impact/AI Security Bootcamp
+        position: Contractor
+        date:
+        start_date: 2026-03-16
+        end_date: present
+        summary:
+        highlights:
+          - "Interviewed applicants for AI Security bootcamp"
+          - "Facilitator and research mentor for the Technical AI Safety course and project."
+      - company: ARENA 7.0
+        position: Alum
+        date:
+        start_date: 2026-01
+        end_date: 2026-02
+        summary:
+        highlights:
+          - "Five-week intensive curriculum on transformer internals, mechanistic interpretability, RLHF, evals, JAX, and the Inspect framework."
+      - company: Knowit Solutions Cocreate
+        position: Forward-deployed Engineer / DevSecOps / Tech Lead / Data Scientist
+        date:
+        start_date: 2022-02
+        end_date: present
+        location: Gothenburg, Sweden
+        summary:
+        highlights:
+          - Lead secure deployment of data platforms across multiple clients, some under protective security contracts ([Säkerhetsskyddslagen 2018:585](https://www.riksdagen.se/sv/dokument-och-lagar/dokument/svensk-forfattningssamling/sakerhetsskyddslag-2018585_sfs-2018-585/)).
+          - "Pioneered LLM evals at the company. Implemented an OAuth-authenticated MCP gateway to secure agentic workflows."
+      - company: NTT Security
+        position: Cyber Security Analyst
+        date:
+        start_date: 2019-04
+        end_date: 2022-01
+        location: Gothenburg, Sweden
+        summary:
+        highlights:
+          - "Wrote calibrated cyber incidents reports based on available evidence. Deployed an ML classifier that reduced analysis time of malicious domains from 2 hours to 10 minutes per analyst per shift."
+      - company: Ericsson
+        position: Python Software Engineer
+        date:
+        start_date: 2017-06
+        end_date: 2018-10
+        location: Gothenburg, Sweden
+        summary:
+        highlights:
+          - "First job where I led a team building a log-parsing and analytics tool that got funded and grew into a dedicated engineering team."
+    publications:
+      - title: Data Modeling for Predicting Software Exploits
+        authors:
+          - "Reinthal, A."
+          - "Filippakis, E."
+          - "Almgren, M."
+        doi: 10.1007/978-3-030-03638-6_21
+        url: https://link.springer.com/chapter/10.1007/978-3-030-03638-6_21
+        journal: "Springer LNCS: Nordic Conference on Secure IT Systems"
+        date: 2018-11
+        summary: "Peer-reviewed paper predicting which CVEs become exploited in the wild. Adopted by Recorded Future's Vulnerability Intelligence product."
+        highlights:
+          - "." # not rendered in cv
+    open_source_and_personal_projects:
+      - name: "[Casually Jailbreaking Gemini 2.5 Flash](https://www.reinthal.me/posts/casually-jailbreaking-gemini25-flash/)"
+        date:
+        start_date: 2026
+        end_date: 2026
+        location:
+        summary: "Jailbroke Gemini 2.5 Flash with a few-shot in-context continuation attack, eliciting harmful recommendations."
+      - name: "Open Source Contributions"
+        date:
+        start_date:
+        end_date:
+        location:
+        summary: "[github.com/reinthal](https://github.com/reinthal)"
+        highlights:
+          - "[Inspect AI PR #3987](https://github.com/UKGovernmentBEIS/inspect_ai/pull/3987) Fixed Gemini 3.1 Pro + OpenRouter + Reasoning issue"
+          - "[Dagster PR #24188](https://github.com/dagster-io/dagster/pull/24188) (ML pipeline orchestration) and [DLT Hub PR #594](https://github.com/dlt-hub/verified-sources/pull/594) (ingestion reliability)"
+    skills:
+      - label: Machine Learning & AI
+        details: "Inspect, PyTorch, JAX, linear probes, SFT, RL*"
+      - label: Programming Languages
+        details: "Nix, Python, JavaScript, SQL, Terraform"
+      - label: Platforms & Tools
+        details: "Tinker, Modal, Weights & Biases, Spark, Docker, Kubernetes, AWS, Azure"
+      - label: Certifications
+        details: "Bluedot Impact — Technical AI Safety (2026-03); AGI Strategy (2025-10)"
+    education:
+      - institution: Chalmers University of Technology
+        area: Engineering Physics
+        degree: MS
+        date:
+        start_date: 2016-09
+        end_date: 2018-06
+        location: Gothenburg, Sweden
+        summary:
+        highlights:
+          - "Master thesis got published and put into production at Recorded Future."
+          - "Switched from computer science undergraduate to engineering physics graduate program and performed better."
+      - institution: Gothenburg University
+        area: Computer Science
+        degree: BS
+        date:
+        start_date: 2013-09
+        end_date: 2016-06
+        location: Gothenburg, Sweden
+        summary:
+        highlights:
+          - "Thesis on finding common dense subgraphs using linear programming has 4 citations."
+
+design:
+  theme: sb2nov
+  page:
+    size: us-letter
+    top_margin: 2cm
+    bottom_margin: 2cm
+    left_margin: 2cm
+    right_margin: 2cm
+    show_footer: true
+    show_top_note: true
+  colors:
+    body: rgb(0, 0, 0)
+    name: rgb(0, 0, 0)
+    headline: rgb(0, 0, 0)
+    connections: rgb(0, 0, 0)
+    section_titles: rgb(0, 0, 0)
+    links: rgb(0, 79, 144)
+    footer: rgb(128, 128, 128)
+    top_note: rgb(128, 128, 128)
+  typography:
+    line_spacing: 0.6em
+    alignment: justified
+    date_and_location_column_alignment: right
+    font_family:
+      body: New Computer Modern
+      name: New Computer Modern
+      headline: New Computer Modern
+      connections: New Computer Modern
+      section_titles: New Computer Modern
+    font_size:
+      body: 10pt
+      name: 30pt
+      headline: 10pt
+      connections: 10pt
+      section_titles: 1.4em
+    small_caps:
+      name: false
+      headline: false
+      connections: false
+      section_titles: false
+    bold:
+      name: true
+      headline: false
+      connections: false
+      section_titles: true
+  links:
+    underline: true
+    show_external_link_icon: false
+  header:
+    alignment: center
+    photo_width: 3.5cm
+    space_below_name: 0.7cm
+    space_below_headline: 0.7cm
+    space_below_connections: 0.7cm
+    connections:
+      phone_number_format: national
+      hyperlink: true
+      show_icons: true
+      display_urls_instead_of_usernames: false
+      separator: ""
+      space_between_connections: 0.5cm
+  section_titles:
+    type: with_partial_line
+    line_thickness: 0.5pt
+    space_above: 0.5cm
+    space_below: 0.3cm
+  sections:
+    allow_page_break: true
+    space_between_regular_entries: 1.2em
+    space_between_text_based_entries: 0.3em
+    show_time_spans_in: []
+  entries:
+    date_and_location_width: 4.15cm
+    side_space: 0.2cm
+    space_between_columns: 0.1cm
+    allow_page_break: true
+    short_second_row: false
+    degree_width: 1cm
+    summary:
+      space_above: 0cm
+      space_left: 0cm
+    highlights:
+      bullet: ◦
+      nested_bullet: ◦
+      space_left: 0.4cm
+      space_above: 0.25cm
+      space_between_items: 0.25cm
+      space_between_bullet_and_text: 0.5em
+  templates:
+    footer: "*NAME - Page PAGE_NUMBER of TOTAL_PAGES*"
+    top_note: "*Last updated in CURRENT_DATE*"
+    single_date: MONTH_ABBREVIATION YEAR
+    date_range: START_DATE – END_DATE
+    one_line_entry:
+      main_column: "**LABEL:** DETAILS"
+    education_entry:
+      main_column: |-
+        **INSTITUTION**
+        *DEGREE in AREA*
+        SUMMARY
+        HIGHLIGHTS
+      degree_column: "~"
+      date_and_location_column: |-
+        *LOCATION*
+        *DATE*
+    normal_entry:
+      main_column: |-
+        **NAME**
+        SUMMARY
+        HIGHLIGHTS
+      date_and_location_column: |-
+        *LOCATION*
+        *DATE*
+    experience_entry:
+      main_column: |-
+        **POSITION**
+        *COMPANY*
+        SUMMARY
+        HIGHLIGHTS
+      date_and_location_column: |-
+        *LOCATION*
+        *DATE*
+    publication_entry:
+      main_column: |-
+        **TITLE**
+        SUMMARY
+        *AUTHORS. URL (JOURNAL)*
+      date_and_location_column: DATE
+locale:
+  language: english
+  last_updated: Last updated in
+  month: month
+  months: months
+  year: year
+  years: years
+  present: present
+  month_abbreviations:
+    - Jan
+    - Feb
+    - Mar
+    - Apr
+    - May
+    - June
+    - July
+    - Aug
+    - Sept
+    - Oct
+    - Nov
+    - Dec
+  month_names:
+    - January
+    - February
+    - March
+    - April
+    - May
+    - June
+    - July
+    - August
+    - September
+    - October
+    - November
+    - December
+settings:
+  current_date: "2026-05-17"
+  bold_keywords: []

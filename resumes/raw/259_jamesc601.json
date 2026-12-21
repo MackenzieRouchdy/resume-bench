@@ -1,0 +1,232 @@
+{
+  "meta": {
+    "theme": "professional",
+    "showProfilePhoto": false
+  },
+  "basics": {
+    "name": "James Coates",
+    "label": "Software Engineer & Technology Leader",
+    "email": "[email redacted]",
+    "phone": "[redacted]",
+    "url": "https://jamescoates.me",
+    "image": "/Headshot.jpg",
+    "summary": "Software engineer and technology leader with experience spanning healthcare, fintech, and consultancy. Skilled in C#, .NET, Python, TypeScript, Vue.js, Azure, SQL, and LLM integration, with a track record of combining technical execution, product leadership, and stakeholder collaboration to deliver measurable impact.",
+    "location": {
+      "address": "",
+      "postalCode": "",
+      "city": "London",
+      "countryCode": "UK",
+      "region": ""
+    },
+    "profiles": [
+      {
+        "network": "LinkedIn",
+        "username": "james-coates-820429157",
+        "url": "https://www.linkedin.com/in/james-coates-820429157"
+      }
+    ]
+  },
+  "work": [
+    {
+      "name": "Sentra Health",
+      "position": "Chief Technical Officer",
+      "url": "https://sentrahealth.ai",
+      "startDate": "2023-10-01",
+      "summary": "Sentra is a healthtech start-up transforming the transition of elderly care in the U.S., a $400B+ sector constrained by outdated systems and inefficient workflows. The platform automates clinical review for Skilled Nursing Facilities (SNFs), streamlining referrals and reducing cognitive load for clinicians. I joined as Founding Engineer and later CTO, and led the product from inception through MVP, successful pilots, and market launch.",
+      "highlights": [
+        {
+          "title": "Mission-driven product leadership",
+          "description": "Built an AI-powered platform to transform post-acute referral management, addressing inefficiencies in SNF admissions where delays, errors, and fragmented workflows directly impacted patient outcomes."
+        },
+        {
+          "title": "Product ownership",
+          "description": "Led the product journey from discovery (embedding in the SNF industry to map admissions workflows) through MVP launch, successful initial pilots, and full roadmap execution as we went to market."
+        },
+        {
+          "title": "Technical leadership",
+          "description": "Delivered the platform as both a sole developer and leading a small engineering team, overseeing product architecture, technical direction, and customer-driven iteration."
+        },
+        {
+          "title": "Impact",
+          "description": "Reduced average referral review time from ~30 minutes to 3 minutes, increased facility census by ~5% on average (a significant gain in this industry), directly delivered tens of thousands of dollars in monthly savings per client facility by flagging high-cost medications, enabled admissions teams to reduce staffing needs by up to 50% through workflow efficiency gains."
+        },
+        {
+          "title": "LLM-powered automation",
+          "description": "Integrated foundational Large Language Models (LLMs) to automate referral reviews, developing a robust testing strategy to stabilise non-deterministic LLM outputs, and an architecture designed to anticipate rapid advances in LLM economics and capacity."
+        },
+        {
+          "title": "Security & compliance",
+          "description": "Directed and achieved both HIPAA compliance and SOC 2 Type II certification, ensuring enterprise-grade security and trustworthiness."
+        }
+      ]
+    },
+    {
+      "name": "DrDoctor",
+      "position": "Software Engineer",
+      "url": "https://drdoctor.co.uk",
+      "startDate": "2023-01-01",
+      "endDate": "2023-10-01",
+      "summary": "DrDoctor is a healthtech company partnering with the NHS to digitise patient communication and outpatient management. As a Software Engineer, I worked within a cross-functional squad to deliver products that improved patient engagement and hospital efficiency.",
+      "highlights": [
+        {
+          "title": "Product development",
+          "description": "Developed patient list management and digital patient-initiated follow-up (PIFU) products, enabling hospitals to manage demand more effectively, reduce unnecessary appointments, and improve patient autonomy in their care."
+        },
+        {
+          "title": "System modernisation",
+          "description": "Led the migration of the team's codebase from a legacy monolith into a microservice and micro-frontend architecture, improving scalability and maintainability."
+        },
+        {
+          "title": "Engineering quality",
+          "description": "Drove the engineering-wide rollout of automated visual testing, safeguarding products against regressions and strengthening release confidence."
+        }
+      ]
+    },
+    {
+      "name": "Sinara Consultants",
+      "position": "Software Engineer",
+      "url": "https://sinara.com",
+      "startDate": "2021-09-01",
+      "endDate": "2023-01-01",
+      "summary": "Sinara Consultants is a software consultancy building bespoke trading, market data, and risk management systems for global financial institutions. I worked on the company's flagship Trading & Lifecycle Control (TLC) platform, a modular system used by brokers and exchanges to manage trading workflows, market data, and regulatory compliance.",
+      "highlights": [
+        {
+          "title": "Platform development",
+          "description": "Built and enhanced features within the TLC trading platform, focusing on order management and market data modules."
+        },
+        {
+          "title": "Data visualisation",
+          "description": "Led the design and implementation of interactive financial charts and dashboards using D3.js."
+        }
+      ]
+    },
+    {
+      "name": "Waterstons",
+      "position": "Software Consultant",
+      "url": "https://waterstons.com",
+      "startDate": "2019-07-01",
+      "endDate": "2020-09-01",
+      "summary": "Waterstons is an IT and business consultancy, delivering bespoke software solutions and digital transformation projects across industries. As a Software Consultant, I worked with clients to design and implement tailored applications, contributing to projects that improved business efficiency and supported strategic growth."
+    }
+  ],
+  "volunteer": [],
+  "education": [
+    {
+      "institution": "Newcastle University",
+      "area": "Computer Science",
+      "studyType": "Bachelor of Science",
+      "startDate": "",
+      "endDate": "",
+      "score": "First Class Honours",
+      "courses": []
+    }
+  ],
+  "skills": [
+    {
+      "name": "C#",
+      "level": "",
+      "keywords": []
+    },
+    {
+      "name": ".NET",
+      "level": "",
+      "keywords": []
+    },
+    {
+      "name": "Python",
+      "level": "",
+      "keywords": []
+    },
+    {
+      "name": "TypeScript",
+      "level": "",
+      "keywords": []
+    },
+    {
+      "name": "Vue.js",
+      "level": "",
+      "keywords": []
+    },
+    {
+      "name": "Azure",
+      "level": "",
+      "keywords": []
+    },
+    {
+      "name": "CI/CD",
+      "level": "",
+      "keywords": []
+    },
+    {
+      "name": "GitHub Actions",
+      "level": "",
+      "keywords": []
+    },
+    {
+      "name": "Azure DevOps",
+      "level": "",
+      "keywords": []
+    },
+    {
+      "name": "Docker",
+      "level": "",
+      "keywords": []
+    },
+    {
+      "name": "PostgreSQL",
+      "level": "",
+      "keywords": []
+    },
+    {
+      "name": "Azure SQL",
+      "level": "",
+      "keywords": []
+    },
+    {
+      "name": "LLM integration",
+      "level": "",
+      "keywords": []
+    },
+    {
+      "name": "RPA",
+      "level": "",
+      "keywords": []
+    },
+    {
+      "name": "Storybook",
+      "level": "",
+      "keywords": []
+    },
+    {
+      "name": "Pytest",
+      "level": "",
+      "keywords": []
+    },
+    {
+      "name": "Cypress",
+      "level": "",
+      "keywords": []
+    },
+    {
+      "name": "xUnit",
+      "level": "",
+      "keywords": []
+    },
+    {
+      "name": "NUnit",
+      "level": "",
+      "keywords": []
+    },
+    {
+      "name": "Vitest",
+      "level": "",
+      "keywords": []
+    },
+    {
+      "name": "Testcontainers",
+      "level": "",
+      "keywords": []
+    }
+  ],
+  "projects": []
+}

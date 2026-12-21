@@ -1,0 +1,81 @@
+cv:
+  name: Prithaj Nath
+  location: Burlington, VT
+  email: [email redacted]
+  phone: "[redacted]"
+  website: https://www.prithaj.dev/
+  social_networks:
+    - network: LinkedIn
+      username: iamprithaj
+    - network: GitHub
+      username: prithajnath
+    - network: StackOverflow
+      username: 3007613/prithajnath
+  sections:
+    technologies:
+      - label: Languages
+        details: Python, SQL, Bash, Ruby, JavaScript
+      - label: ML/AI
+        details: Pandas, NumPy, scikit-learn, matplotlib, seaborn
+      - label: DevOps/Cloud
+        details: Docker, Terraform, Kubernetes, AWS EC2/Lambda/ELB/EKS/SNS/SQS
+      - label: Databases
+        details: PostgreSQL, BigQuery, Snowflake, Redshift
+    education:
+      - institution: University Of Vermont
+        area: Computer Science with a specialization in complex systems
+        degree: M.S.
+        start_date: 2024-08
+      - institution: SUNY Plattsburgh
+        area: Computer Science
+        degree: B.S.
+        start_date: 2013-08
+        end_date: 2017-05
+    experience:
+      - company: Singuli, Inc
+        position: Software Engineer
+        location: New York, New York
+        start_date: 2022-05
+        end_date: 2024-05
+        highlights:
+          - Reduced median client onboarding time by 80% by impleneting ETL pipelines to daily ingest sales, inventory and revenue data using Apache Airflow, Python and SQL
+          - Improved forecast quality by 20% by adding sanity checks to ensure data quality for machine learning algorithms like k-means clustering and time-series regression
+          - Increased number of prospective clients by 30% by implementing a competitor dashboard by analayzing inventory, revenue and sales data from clients' competitors using Flask, SQL, PostgreSQL and Redshift
+          - Improved API response time by 50% (10s to 4.8s) through PostgreSQL query optimization that enabled real-time reports on historical sales and inventory data
+          - Reduced Redis memory footprint by 60% by re-factoring background job module
+      - company: Faraday, Inc
+        position: Integration Engineer
+        location: Burlington, VT
+        start_date: 2019-06
+        end_date: 2022-05
+        highlights:
+          - Implemented ETL pipelines on Kubernetes (EKS) to ingest customer data and geospatial data from 50+ data sources using Python, Ruby, SQL and BigQuery
+          - Implemented micro-services in Python and Ruby to seed Facebook lookalike audiences with AI powered cohorts and increased client ROAS by 50%
+          - Implemented a micro-serivce in Python to deploy AI powered bid modifiers to Google Ads at the zip code level and increased clients' ad campaign
+            conversion rates by 38%
+      - company: IXIS Digital
+        position: Jr Data Scientist
+        location: Burlington, VT
+        start_date: 2017-08
+        end_date: 2019-09
+        highlights:
+          - Analyzed e-commerce data from Google Analytics and Adobe Analytics and generated ad-hoc reports using R, SQL and Python
+          - Implemented CI/CD pipelines for bare metal servers using Docker and GitLab CI
+          - Built a Python tool to concurrently scrape 100+ sites and keep track of changes in critical DOM elements
+
+    projects:
+      - name: My Secret Santa
+        highlights:
+          - Launched a top 20 web app on Product Hunt for highly randomized Secret Santa draws that reached 100+ users from US, Canada, India, Ukraine, France and more
+          - Implemented features like OAuth login, notifcations, anonymous messaging etc using Flask, SQLAlchemy, Celery, Redis and PostgreSQL
+design:
+  theme: sb2nov
+  font_size: 10pt
+  margins:
+    highlights_area:
+      top: 0.2 cm
+      left: 0.4 cm
+      vertical_between_bullet_points: 0.1 cm
+    section_title:
+      top: 0.1 cm
+      bottom: 0.1 cm

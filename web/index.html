@@ -1,0 +1,242 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>resume-bench: Recruiter screening bench</title>
+    <meta
+      name="description"
+      content="Benchmark your software engineering CV against 1,000 real public CVs using a read-only Codex recruiter agent."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Host+Grotesk:wght@400;500&family=Atkinson+Hyperlegible+Mono:wght@400;500&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="/styles.css" />
+  </head>
+  <body>
+    <header class="topbar">
+      <div class="topbar__inner">
+        <div class="topbar__brand">
+          <span class="wordmark">resume-bench</span>
+          <span class="topbar__sub">Blind AI recruiter screening against real peer CVs</span>
+        </div>
+        <div class="topbar__meta">
+          <span class="chip chip--cool">
+            <span class="measured" id="pool-total">1000</span> indexed CVs
+          </span>
+          <span class="chip">Codex SDK</span>
+        </div>
+      </div>
+    </header>
+
+    <main class="shell">
+      <div class="bench">
+        <!-- Left column: Inputs & cohort controls -->
+        <section class="panel panel--inputs" aria-label="Screening configuration">
+          <div class="panel__head">
+            <h1 class="panel__title">Screening inputs</h1>
+            <span class="measured panel__meta" id="matched-counter">1000 peers match</span>
+          </div>
+
+          <form id="screen-form" class="form" novalidate>
+            <div class="field">
+              <div class="field__row">
+                <label class="label" for="cv-text">Your CV</label>
+                <label class="file-trigger" for="cv-file">
+                  Upload PDF, MD, or TXT
+                  <input id="cv-file" type="file" accept=".pdf,.md,.markdown,.txt" />
+                </label>
+              </div>
+              <div id="file-pill" class="file-pill" hidden>
+                <span class="measured" id="file-name"></span>
+                <button type="button" class="link-btn" id="clear-file">Clear</button>
+              </div>
+              <textarea
+                id="cv-text"
+                class="textarea"
+                rows="7"
+                placeholder="Paste your CV in plain text or Markdown, or upload a PDF above..."
+              ></textarea>
+            </div>
+
+            <div class="field">
+              <label class="label" for="jd-text">Job description</label>
+              <textarea
+                id="jd-text"
+                class="textarea"
+                rows="6"
+                placeholder="Paste the role title, responsibilities, and required qualifications..."
+              ></textarea>
+            </div>
+
+            <div class="field">
+              <span class="label">Seniority cohort (leave empty for all)</span>
+              <div id="level-chips" class="chip-group" role="group" aria-label="Seniority levels"></div>
+            </div>
+
+            <div class="field">
+              <span class="label">Engineering track (leave empty for all)</span>
+              <div id="track-chips" class="chip-group" role="group" aria-label="Engineering tracks"></div>
+            </div>
+
+            <div class="controls-grid">
+              <div class="field">
+                <label class="label" for="pool-size">Pool size</label>
+                <input id="pool-size" class="input measured" type="number" min="5" max="150" value="40" />
+              </div>
+              <div class="field">
+                <label class="label" for="top-k">Shortlist size</label>
+                <input id="top-k" class="input measured" type="number" min="1" max="20" value="5" />
+              </div>
+              <div class="field">
+                <label class="label" for="trials">Trials</label>
+                <select id="trials" class="select measured">
+                  <option value="1" selected>1 trial</option>
+                  <option value="3">3 trials</option>
+                  <option value="5">5 trials</option>
+                </select>
+              </div>
+              <div class="field">
+                <label class="label" for="effort">Reasoning effort</label>
+                <select id="effort" class="select">
+                  <option value="low" selected>Low (fast)</option>
+                  <option value="medium">Medium</option>
+                  <option value="high">High</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="checkbox-row">
+              <input id="include-feedback" type="checkbox" checked />
+              <label for="include-feedback">Include comparative feedback against winning peers</label>
+            </div>
+
+            <div class="actions">
+              <button type="submit" id="run-btn" class="btn btn--primary">Run recruiter screen</button>
+              <button type="button" id="stop-btn" class="btn" hidden>Stop run</button>
+            </div>
+
+            <div id="form-error" class="banner banner--bad" role="alert" hidden></div>
+          </form>
+        </section>
+
+        <!-- Right column: Live recruiter trace & verdict -->
+        <section class="panel panel--output" aria-label="Screening output and live trace">
+          <div class="panel__head">
+            <h2 class="panel__title">Recruiter bench</h2>
+            <div class="tabs" role="tablist" aria-label="Output views">
+              <button type="button" class="tab is-active" role="tab" aria-selected="true" data-tab="verdict">Verdict</button>
+              <button type="button" class="tab" role="tab" aria-selected="false" data-tab="trace">
+                Live trace <span class="measured tab__count" id="trace-count">0</span>
+              </button>
+            </div>
+          </div>
+
+          <!-- Empty state -->
+          <div id="state-empty" class="state-empty">
+            <p class="state-empty__lead">
+              Your CV is shuffled blindly into a folder of peer CVs and screened by a read-only Codex recruiter agent.
+            </p>
+            <p class="state-empty__hint">
+              Add your CV and a job description on the left, pick a seniority cohort, and start a run to watch every search command and see whether your CV makes the shortlist.
+            </p>
+          </div>
+
+          <!-- Error state -->
+          <div id="state-error" class="banner banner--bad state-error" role="alert" hidden></div>
+
+          <!-- Verdict tab -->
+          <div id="view-verdict" class="view" hidden>
+            <div id="loading-banner" class="loading-bar" hidden>
+              <span class="measured" id="loading-status">Initializing blind cohort…</span>
+            </div>
+
+            <div id="summary-strip" class="summary-strip" hidden>
+              <div class="stat">
+                <span class="label">Shortlist rate</span>
+                <span class="reading" id="stat-pass-rate">-</span>
+                <span class="stat__sub measured" id="stat-pass-sub"></span>
+              </div>
+              <div class="stat">
+                <span class="label">Your CV opened</span>
+                <span class="reading" id="stat-opened">-</span>
+                <span class="stat__sub measured" id="stat-opened-sub"></span>
+              </div>
+              <div class="stat">
+                <span class="label">Best rank</span>
+                <span class="reading" id="stat-rank">-</span>
+                <span class="stat__sub measured" id="stat-rank-sub"></span>
+              </div>
+            </div>
+
+            <div id="shortlist-block" class="block" hidden>
+              <div class="block__head">
+                <h3 class="block__title">Shortlisted candidates</h3>
+                <span class="measured block__sub" id="strategy-meta"></span>
+              </div>
+              <p class="strategy-text" id="strategy-text"></p>
+              <div class="table-wrap">
+                <table class="table">
+                  <thead>
+                    <tr>
+                      <th>Rank</th>
+                      <th>Candidate</th>
+                      <th>Score</th>
+                      <th>Standout signal</th>
+                    </tr>
+                  </thead>
+                  <tbody id="shortlist-tbody"></tbody>
+                </table>
+              </div>
+            </div>
+
+            <div id="feedback-block" class="block" hidden>
+              <div class="block__head">
+                <h3 class="block__title">Comparative feedback</h3>
+                <span class="chip chip--cool">Competitors anonymized</span>
+              </div>
+              <p class="feedback-summary" id="feedback-summary"></p>
+
+              <div class="feedback-cols">
+                <div class="feedback-col">
+                  <h4 class="subhead">Why shortlisted peers won</h4>
+                  <ul class="list" id="feedback-winners"></ul>
+                </div>
+                <div class="feedback-col">
+                  <h4 class="subhead">Gaps in your CV</h4>
+                  <ul class="list" id="feedback-gaps"></ul>
+                </div>
+              </div>
+
+              <div class="edits-wrap">
+                <h4 class="subhead">Targeted edits</h4>
+                <div class="table-wrap">
+                  <table class="table">
+                    <thead>
+                      <tr>
+                        <th>Section</th>
+                        <th>Suggested change</th>
+                        <th>Why it matters</th>
+                      </tr>
+                    </thead>
+                    <tbody id="feedback-edits"></tbody>
+                  </table>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Trace tab -->
+          <div id="view-trace" class="view" hidden>
+            <ol id="trace-list" class="trail" aria-live="polite"></ol>
+          </div>
+        </section>
+      </div>
+    </main>
+
+    <script type="module" src="/app.js"></script>
+  </body>
+</html>

@@ -1,0 +1,403 @@
+{
+  "$schema": "./cv.schema.json",
+  "basics": {
+    "name": "Edenys Denis González",
+    "label": "Computer Scientist | Software Engineer",
+    "image": "/profile.png",
+    "email": "[email redacted]",
+    "phone": "",
+    "url": "https://johndoe.dev",
+    "summary": "Experienced in the web ecosystem as a software engineer.\nWorked with a large variety of legacy and emerging technologies.\nAdditionally, a big enthusiast of AI/ML and Rust.",
+    "theme": "default",
+    "location": {
+      "address": "",
+      "postalCode": "",
+      "city": "Milan",
+      "countryCode": "IT",
+      "region": "Italy"
+    },
+    "profiles": [
+      {
+        "network": "LinkedIn",
+        "username": "edenys-deniz-gonzalez",
+        "url": "https://linkedin.com/in/edenys-deniz-gonzalez"
+      },
+      {
+        "network": "X",
+        "username": "denizedenis99",
+        "url": "https://x.com/denizedenis99"
+      },
+      {
+        "network": "GitHub",
+        "username": "edenysd",
+        "url": "https://github.com/edenysd"
+      }
+    ]
+  },
+  "work": [
+    {
+      "name": "Tropipay",
+      "position": "Backend Developer",
+      "location_type": "Remote",
+      "location": "Madrid, Spain",
+      "url": "https://tropipay.com",
+      "startDate": "2024-10-01",
+      "endDate": null,
+      "summary": "As a Backend Developer at Tropipay, I focused on designing and maintaining scalable backend solutions for payment services. My work involved creating innovative systems like Senda, enhancing user experience, and collaborating with cross-functional teams to resolve technical challenges efficiently.",
+      "responsibilities": [
+        "Designed and implemented the Senda backend, a suite of services enabling users to support their families through a variety of options.",
+        "Provided technical assistance to the support team, enabling the resolution of tickets promptly and efficiently.",
+        "Collaborated with frontend developers to integrate APIs and ensure a seamless user experience.",
+        "Designed integration schedules and documentation for new service providers."
+      ],
+      "achievements": [
+        "Increased Senda's user base by 43% through the development of new modules, including voucher, recharge and utilities functionalities.",
+        "Established infrastructure to monitor all Senda modules with a high level of detail, ensuring reliability and proactive issue resolution.",
+        "Designed and implemented new ETL workflows for service providers to enable data import and synchronization across the supply chain, resulting in two new partnerships and the addition of over 5,000 new products to the platform."
+      ],
+      "skills": ["REST APIs", "NestJS", "Payment Services", "Grafana"]
+    },
+    {
+      "name": "SUBZERO ICE SERVICES INC",
+      "position": "Senior Frontend Developer",
+      "location_type": "Remote",
+      "location": "Miami, Florida, United States",
+      "url": "https://subzero-order.com/",
+      "startDate": "2023-06-01",
+      "endDate": "2025-01-01",
+      "summary": "At Subzero Ice Services, I have been deeply involved in enhancing the performance and functionality of the company's website. My primary responsibilities revolve around implementing optimized design patterns to ensure efficient data fetching, processing, and presentation.",
+      "responsibilities": [
+        "Assisted in debugging and optimizing front-end code to ensure smooth user experiences.",
+        "Participated in code reviews and contributed to improving coding standards within the team."
+      ],
+      "achievements": [
+        "Enhanced website performance through the implementation of optimized design patterns for efficient data fetching, processing, and presentation.",
+        "Implemented mechanisms to synchronize users' information across sessions.",
+        "Established a customer store to automate sales, billing, and delivery processes, increasing sales by 57%.",
+        "Led learning sessions to improve the team's understanding of key business topics."
+      ],
+      "skills": [
+        "React",
+        "Tailwind",
+        "GitHub",
+        "Vite",
+        "Babel",
+        "React Router",
+        "Google Maps"
+      ]
+    },
+    {
+      "name": "Alegra",
+      "position": "Frontend Developer",
+      "location_type": "Remote",
+      "location": "Colombia",
+      "url": "https://alegra.com",
+      "startDate": "2022-01-01",
+      "endDate": "2023-02-01",
+      "summary": "At Alegra, I collaborated closely with cross-functional teams, including backend developers, designers, and QA engineers, to deliver high-quality software solutions that met the company's objectives and exceeded customer expectations. Leveraging my expertise in front-end development and my dedication to delivering excellence, I contributed to Alegra's position as a leading software provider for Latino entrepreneurs.",
+      "responsibilities": [
+        "Developed and maintained frontend services using Vue 2.",
+        "Conducted UX experiments with different users to identify strengths and weaknesses.",
+        "Participated in daily stand-ups and bi-weekly sprint planning meetings to ensure alignment with project goals."
+      ],
+      "achievements": [
+        "Increased customer base by 28% by creating a home section for Alegra-NE.",
+        "Created new dashboard and onboarding modules for the payroll ecosystem.",
+        "Migrated the codebase to TypeScript + Vue3 + microfrontends architecture, enabling the payroll module to be embedded in the Alegra Platform.",
+        "Implemented a system to improve user document signing and reinforced this process."
+      ],
+      "skills": ["JavaScript", "TypeScript", "Vue", "SQL", "Git", "AWS"]
+    },
+    {
+      "name": "Localpower.io",
+      "position": "Software Developer",
+      "location_type": "Remote | Part Time",
+      "location": "Texas, United States",
+      "url": "https://localpower.io",
+      "startDate": "2021-12-01",
+      "endDate": "2022-06-01",
+      "summary": "At Localpower.io, I gained valuable insights into the renewable energy sector and further refined my skills as a Front End Developer. By contributing to the development of a platform aimed at promoting sustainable energy solutions, I aligned my passion for technology with the broader societal goal of environmental sustainability.",
+      "responsibilities": [
+        "Developed and maintained frontend services using React.",
+        "Improved and added custom components following Material UI 2 directives.",
+        "Researched mathematical issues related to the Localpower Editor Tool."
+      ],
+      "achievements": [
+        "Integrated Google Maps JS API with React to create a design tool used to configure and present sales proposals, reducing workflow time by 34%.",
+        "Created a set of custom drag-and-drop widgets, improving the overall platform UX.",
+        "Optimized/migrated legacy components to meet new industry standards."
+      ],
+      "skills": [
+        "JavaScript",
+        "React",
+        "Algorithms",
+        "Spatial Geometry",
+        "Google Maps"
+      ]
+    },
+    {
+      "name": "General Software Inc",
+      "position": "Backend Developer",
+      "location_type": "Remote",
+      "location": "Havana, Cuba",
+      "url": "https://generalsoftwareinc.com/",
+      "startDate": "2020-07-01",
+      "endDate": "2021-01-01",
+      "summary": "At GSI, I developed a strong passion for the Python language. I worked with ERPNext, creating new custom modules, themes, and handcrafted vanilla JS field extensions.",
+      "responsibilities": [
+        "Researched existing solutions in other ERPs for commonly requested features.",
+        "Participated in code reviews with senior developers.",
+        "Maintained services using the ERPNext framework in Python.",
+        "Ensured platform performance and security."
+      ],
+      "achievements": [
+        "Implemented a new applicant workflow for the ERP, reducing hiring costs in the early stages by 80%.",
+        "Created custom widgets with corresponding data models to improve UI/UX/DX, extending the base toolkit and allowing for more complex use cases.",
+        "Created and optimized database migrations, reducing server downtime by ~20%."
+      ],
+      "skills": ["Python", "JavaScript", "ERPNext", "Django", "Gitlab", "CSS"]
+    }
+  ],
+  "education": [
+    {
+      "institution": "Universidad Central Marta Abreu de Las Villas",
+      "url": "https://www.uclv.edu.cu",
+      "area": "Lic. Computer Science",
+      "studyType": "Bachelor",
+      "startDate": "2018-09-01",
+      "endDate": "2023-12-01",
+      "score": "4.78",
+      "courses": []
+    }
+  ],
+  "certificates": [],
+  "skills": [
+    {
+      "name": "Figma",
+      "level": "Expert",
+      "keywords": ["Design", "UI"]
+    },
+    {
+      "name": "Gitlab",
+      "level": "Intermediate",
+      "keywords": ["Version Control", "Collaboration", "Source Code"]
+    },
+    {
+      "name": "HTML",
+      "level": "Intermediate",
+      "keywords": ["Web Development", "Frontend"]
+    },
+    {
+      "name": "CSS",
+      "level": "Intermediate",
+      "keywords": ["Web Development", "Frontend", "Responsive Design"]
+    },
+    {
+      "name": "JavaScript",
+      "level": "Intermediate",
+      "keywords": ["Web Development", "Frontend", "Backend", "Fullstack"]
+    },
+    {
+      "name": "Tailwind",
+      "level": "Intermediate",
+      "keywords": [
+        "Web Development",
+        "Frontend",
+        "CSS Framework",
+        "Responsive Design"
+      ]
+    },
+    {
+      "name": "TypeScript",
+      "level": "Intermediate",
+      "keywords": [
+        "Web Development",
+        "Frontend",
+        "Backend",
+        "JavaScript Superset"
+      ]
+    },
+    {
+      "name": "Node",
+      "level": "Intermediate",
+      "keywords": ["Web Development", "Backend", "JavaScript", "Server"]
+    },
+    {
+      "name": "MySQL",
+      "level": "Intermediate",
+      "keywords": ["Databases", "SQL", "Data Storage", "Backend"]
+    },
+    {
+      "name": "Git",
+      "level": "Intermediate",
+      "keywords": ["Version Control", "Collaboration", "Source Code"]
+    },
+    {
+      "name": "GitHub",
+      "level": "Intermediate",
+      "keywords": ["Version Control", "Collaboration", "Source Code", "Git"]
+    },
+    {
+      "name": "Next.js",
+      "level": "Beginner",
+      "keywords": [
+        "Web Development",
+        "Frontend",
+        "React Framework",
+        "SSR",
+        "Static Generation"
+      ]
+    },
+    {
+      "name": "React",
+      "level": "Intermediate",
+      "keywords": ["Web Development", "Frontend", "JavaScript Library", "UI"]
+    },
+    {
+      "name": "Rust",
+      "level": "Intermediate",
+      "keywords": ["Backend Development", "Systems"]
+    },
+    {
+      "name": "SQL",
+      "level": "Intermediate",
+      "keywords": ["Backend Development", "Databases"]
+    },
+    {
+      "name": "Python",
+      "level": "Intermediate",
+      "keywords": ["Backend Development", "Databases"]
+    },
+    {
+      "name": "NestJS",
+      "level": "Intermediate",
+      "keywords": ["Backend Development", "Databases"]
+    },
+    {
+      "name": "AI/ML",
+      "level": "Intermediate",
+      "keywords": ["Machine Learning"]
+    }
+  ],
+  "languages": [
+    {
+      "language": "English",
+      "fluency": "Limited to Work"
+    },
+    {
+      "language": "Spanish",
+      "fluency": "Native Speaker"
+    }
+  ],
+  "interests": [
+    {
+      "name": "Rust",
+      "keywords": ["Programming Language", "Rust"]
+    },
+    {
+      "name": "AI/ML",
+      "keywords": []
+    },
+    {
+      "name": "React",
+      "keywords": []
+    }
+  ],
+  "references": [
+    {
+      "name": "Jane Smith",
+      "reference": "Reference…"
+    }
+  ],
+  "projects": [
+    {
+      "name": "Quickie Form",
+      "isActive": true,
+      "description": "Manage your form creation, publication, and analysis in one place, every step powered by specialized AI agents.",
+      "highlights": [
+        "Built with Remix, Supabase, Vercel AI SDK, and Material UI 5",
+        "Multiple AI agents for content generation and processing",
+        "Adaptive Design",
+        "Authentication & authorization with strict rules"
+      ],
+      "url": "https://quickieform.com",
+      "github": "https://github.com/edenysd/quickie-form"
+    },
+    {
+      "name": "Weather Pipe",
+      "isActive": false,
+      "description": "Real-time weather monitor with seamless user interactions.",
+      "highlights": [
+        "Built with MeteorJS, OpenWeatherMap API, SolidJS, and OpenStreetMap",
+        "Interactive layered maps displaying various weather-related data.",
+        "Dashboard customization for custom tracked data",
+        "Real-time weather updates",
+        "Custom cache policies for 3rd party APIs"
+      ],
+      "github": "https://github.com/edenysd/weather-pipe"
+    },
+    {
+      "name": "El Gato y el Ratón",
+      "isActive": false,
+      "description": "Adaptation of the classic board game for Android.",
+      "highlights": [
+        "Built only using the skia wrapper for Android and some concurrency utilities",
+        "Custom mini game engine with generic primitives",
+        "Based on learnings from 'The Beginner's Guide to Android Game Development' by James S. Cho"
+      ],
+      "github": "https://github.com/edenysd/El-Gato-y-el-Raton"
+    },
+    {
+      "name": "Histlog",
+      "isActive": false,
+      "description": "Didactic role-play chat game using ISO Prolog as a logic engine.",
+      "highlights": [
+        "Built with VueJS and Tau Prolog as a Prolog interpreter in JavaScript",
+        "Gamify Prolog learning with extensible histories"
+      ],
+      "github": "https://github.com/edenysd/histlog"
+    }
+  ],
+  "awards": [
+    {
+      "awarder": "Vercel Hackathon",
+      "date": "2024-09-13",
+      "summary": "For the outstanding quality of the Quickie Form platform and the seamless integration of UI/UX with AI/ML features in the presented workflows.",
+      "title": "Honorable Mention Vercel AI Hackathon"
+    },
+    {
+      "awarder": "Universidad Central Marta Abreu de Las Villas",
+      "date": "2023-12-23",
+      "summary": "For the research work throughout the degree.",
+      "title": "Scientific Merit Award"
+    },
+    {
+      "awarder": "Universidad Central Marta Abreu de Las Villas",
+      "date": "2023-12-23",
+      "summary": "",
+      "title": "Cum Laude"
+    },
+    {
+      "awarder": "International Collegiate Programming Contest (ICPC)",
+      "date": "2019-06-14",
+      "summary": "Team: 3N1?M4",
+      "title": "ICPC Caribbean Finals 2019 4th Place"
+    }
+  ],
+  "publications": [
+    {
+      "name": "Author Name Disambiguation in LAGOS-AND using a Hybrid Approach",
+      "publisher": "UCLV",
+      "releaseDate": "2023-12-03",
+      "summary": "The disambiguation of author names focuses mainly on studying the problems of synonyms and homonyms. Using multiple AI/ML techniques, plus Rust-powered algorithms at critical points, we achieved best-in-class results in the LAGOS-AND dataset.",
+      "url": ""
+    },
+    {
+      "name": "Procedure for Preparing Bibliographic Metadata Records in Author Name Disambiguation",
+      "publisher": "Journal of Library Metadata",
+      "releaseDate": "2025-07-03",
+      "summary": "The quality of metadata in bibliographic records can be compromised by issues of incompleteness and inaccuracy. One of the most significant challenges is the inaccurate representation of author names. In the specific case of metadata in the MARC21 format, the MARCQuality tool—developed by researchers at the Central University “Marta Abreu” of Las Villas—partially addresses these issues by unifying variations of the same author's name and resolving, to some extent, synonymy. However, limitations remain concerning homonymy, where multiple authors have the same name. This study aims to implement a solution that optimizes the preparation of MARC21 record fields for future use in neural network models designed for author name disambiguation. As these models are not yet available, the proposed approach focuses on structuring and adapting the fields to improve prediction accuracy. The solution is based on disambiguation techniques using LAGOS AND (Large, Gold Standard Dataset for Scholarly Author Name Disambiguation), as established in HFAND (Hybrid Framework for Author Name Disambiguation). Given the differences between MARC21 cataloged records and LAGOS AND publications, an analysis is necessary to establish correspondences between their fields. This analysis also incorporates the Dublin Core format, used by UCLV’s DSpace repository, to explore its potential integration into the MARCQuality tool. As a result, a structured procedure is developed to organize record fields for preprocessing and similarity metric calculations, facilitating their application in neural network models for author name disambiguation.",
+      "url": "https://doi.org/10.1080/19386389.2025.2523715"
+    }
+  ]
+}

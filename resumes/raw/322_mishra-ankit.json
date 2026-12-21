@@ -1,0 +1,159 @@
+{
+  "basics": {
+    "name": "Ankit Mishra",
+    "label": "Software Developer",
+    "email": "[email redacted]",
+    "phone": "[redacted]",
+    "summary": "A programmer with 7+ years experience developing applications from frontend to backend, working primarily with frontend technologies. I enjoy building interesting products, with emphasis on good engineering principles and clean code.",
+    "points": [
+      "Proficient in creating responsive UI/UX design, aligned with latest standards and accessibility at its core",
+      "Expertise in creating/designing scalable & secure RESTful web services from scratch",
+      "Strong Object Oriented skills with knowledge of design patterns and data structures",
+      "Open source contributions in Chromium, Solidarity & webpack.",
+      "Also an active contributor at StackOverflow.com, among top 30% in JS"
+    ],
+    "location": {
+      "city": "Oslo",
+      "countryCode": "NO"
+    },
+    "profiles": [
+      {
+        "network": "email",
+        "username": "[email redacted]",
+        "url": "mailto:[email redacted]"
+      },
+      {
+        "network": "phone",
+        "username": "[phone redacted]",
+        "url": "tel:[phone redacted]"
+      },
+      {
+        "network": "Github",
+        "url": "https://github.com/mishra-ankit"
+      },
+      {
+        "network": "Stackoverflow",
+        "url": "https://stackoverflow.com/users/1150183/ankit"
+      },
+      {
+        "network": "Linkedin",
+        "url": "https://www.linkedin.com/in/amishra13"
+      }
+    ]
+  },
+  "work": [
+    {
+      "company": "Kongsberg Digital, Oslo",
+      "position": "Full Stack Developer",
+      "website": "https://www.kongsberg.com/digital/#",
+      "startDate": "2021-06-01",
+      "summary": "Angular, Typescript, NodeJS, Azure",
+      "highlights": [
+        "Reported and fixed 3 major XSS vulnerability in web application",
+        "Building reusable components with Angular, completely config driven",
+        "Performed code refactoring to reduce the size by 30% of a core UI component"
+      ]
+    },
+    {
+      "company": "Confirmit AS, Oslo",
+      "position": "Software Engineer (R&D)",
+      "website": "https://confirmit.com",
+      "startDate": "2018-08-01",
+      "endDate": "2021-05-30",
+      "summary": "React, Typescript, Express",
+      "highlights": [
+        "Building React component library to ensure uniform UX across products",
+        "Increased system capacity by 3.5x on the same hardware, by rectifying critical JavaScript memory leaks",
+        "Closely working with the UX team, involved in design decision to convert existing application to WYSIWYG interface"
+      ]
+    },
+    {
+      "company": "DNB, Oslo",
+      "position": "Software Engineer",
+      "website": "https://www.dnb.no/en",
+      "startDate": "2017-06-01",
+      "endDate": "2018-07-01",
+      "summary": "Angular, Javascript, Java",
+      "highlights": [
+        "Added multi user real-time collaboration using web sockets, with in-built conflict resolution",
+        "Added static analysis measures in the build pipeline to prevent known vulnerabilities getting into source code"
+      ]
+    },
+    {
+      "company": "TATA Consultation Services, India",
+      "position": "Software Engineer",
+      "website": "https://www.tcs.com",
+      "startDate": "2015-11-01",
+      "endDate": "2018-07-01",
+      "summary": "Javascript, Angular, Java",
+      "highlights": [
+        "Created reusable AngularJS components, with responsiveness and accessibility inbuilt",
+        "Designed and architectured large scale single page application with i18n support which served ~ 50k req/sec",
+        "Mentored multiple colleagues to gain proficiency in NodeJS and Grunt"
+      ]
+    },
+    {
+      "company": "Computer Science Corporation, India",
+      "position": "Associate Application Developer",
+      "website": "https://www.dnb.no/en",
+      "endDate": "2015-10-01",
+      "startDate": "2013-09-01",
+      "summary": "C#, ASP, jQuery",
+      "highlights": [
+        "Improved web app performance by 12% by optimizing critical rendering path and introducing caching layer",
+        "Added multi-browser support in a legacy application, also created utility for reducing repetitive efforts",
+        "Conducted multiple organization level training on JavaScript, jQuery and Bootstrap"
+      ]
+    }
+  ],
+  "education": [
+    {
+      "institution": "Rajiv Gandhi Technological University",
+      "area": "Computer Science",
+      "studyType": "Bachelor of Engineering",
+      "startDate": "2009-10-01",
+      "endDate": "2013-06-01"
+    },
+    {
+      "institution": "Calarts (Coursera)",
+      "area": "Visual Elements of User Interface Design",
+      "studyType": "Online"
+    },
+    {
+      "institution": "Georgia Tech (Coursera)",
+      "area": "Introduction to User Experience Design",
+      "studyType": "Online"
+    }
+  ],
+  "skills": [
+    {
+      "keywords": [
+        "React",
+        "Javascript",
+        "Typescript",
+        "UX",
+        "Angular",
+        "Web Security",
+        "NodeJS",
+        "NoSQL",
+        "Express",
+        "Python",
+        "Azure",
+        "Kubernetes",
+        "Docker"
+      ]
+    }
+  ],
+  "projects": [
+    {
+      "name": "ddg-bulk-image-downloader (7k downloads/week)",
+      "website": "https://www.npmjs.com/package/ddg-bulk-image-downloader",
+      "summary": "CLI tool for automating downloading images from Duck Duck Go search results in bulk"
+    },
+    {
+      "name": "JSONEditor-standalone (13k downloads/week)",
+      "website": "https://www.npmjs.com/package/jsoneditor-standalone",
+      "summary": "Quick and easy JSON editor, available as standalone npm cli utility. Built for privacy first"
+    }
+  ]
+}

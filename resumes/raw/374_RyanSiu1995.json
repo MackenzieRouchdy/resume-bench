@@ -1,0 +1,178 @@
+{
+  "$schema": "https://raw.githubusercontent.com/jsonresume/resume-schema/v1.0.0/schema.json",
+  "basics": {
+    "name": "Ryan Siu",
+    "label": "Site Reliability Engineer",
+    "image": "https://media-exp1.licdn.com/dms/image/C5103AQHUrMA7sHu7Uw/profile-displayphoto-shrink_400_400/0/1571293195004?e=1640822400&v=beta&t=-AVwDqP0K625VxKrIfmpEirxLjLKg-tRbmUv03eUlnc",
+    "email": "[email redacted]",
+    "phone": "[redacted]",
+    "url": "http://www.ryansiulw.com",
+    "summary": "A passionate SRE aiming at bringing better place for all engineers",
+    "location": {
+      "city": "Hong Kong"
+    },
+    "profiles": [
+      {
+        "network": "LinkedIn",
+        "username": "ryansiu1995",
+        "url": "https://www.linkedin.com/in/ryansiu1995/"
+      },
+      {
+        "network": "GitHub",
+        "username": "ryansiu1995",
+        "url": "https://github.com/ryansiu1995/"
+      }
+    ]
+  },
+  "work": [
+    {
+      "name": "Clover Health",
+      "location": "Hong Kong",
+      "position": "Site Reliability Engineer IV",
+      "url": "http://www.cloverhealth.com",
+      "startDate": "2021-08",
+      "summary": "Developing the culture of DevSecOps and IaC",
+      "highlights": [
+        "Led the team to bring the high reliable observability system",
+        "Tuning the system to support over 300k membership",
+        "Reduced the CI pipeline building time over 50%"
+      ]
+    },
+    {
+      "name": "Clover Health",
+      "location": "Hong Kong",
+      "position": "Site Reliability Engineer III",
+      "url": "http://www.cloverhealth.com",
+      "startDate": "2021-07",
+      "endDate": "2019-07",
+      "summary": "Revamped the infrastructure and SDLC in Clover",
+      "highlights": [
+        "Migrated the infrastructure from simple container runtime to Kubernetes within 3 months",
+        "Implemented practice to fillful the HIPAA compliance",
+        "Rebuilt CI/CD pipeline"
+      ]
+    },
+    {
+      "name": "TFI Digital Media",
+      "location": "Hong Kong",
+      "position": "Senior Programmer",
+      "url": "http://www.cloverhealth.com",
+      "startDate": "2018-07",
+      "endDate": "2019-06",
+      "summary": "A full stack developer focusing on cloud technology",
+      "highlights": [
+        "Built video encoder control plane with Java and Elixir to serve over 10k concurrent users",
+        "Customized and minimized CentOS OS image for rack server",
+        "Implemented the infrastructure with Kubernetes and Docker Swarm"
+      ]
+    }
+  ],
+  "education": [
+    {
+      "institution": "Georgia Institute of Technology",
+      "url": "https://www.gatech.edu/",
+      "area": "Computer Science - Computing Systems Stream",
+      "studyType": "Master of Science",
+      "startDate": "2021-08",
+      "courses": [
+        "CS6290 High-Performance Computer Architecture",
+        "CS6340 Software Analysis and Testing"
+      ]
+    },
+    {
+      "institution": "The Chinese University of Hong Kong",
+      "url": "https://www.cuhk.edu/",
+      "area": "Physics",
+      "studyType": "Bachelor of Science",
+      "startDate": "2018",
+      "endDate": "2013"
+    }
+  ],
+  "skills": [
+    {
+      "name": "Cloud Technology",
+      "keywords": [
+        "Google Cloud Platform",
+        "Amazon Web Services",
+        "Kubernetes",
+        "Docker",
+        "Containerd",
+        "Docker Compose",
+        "Infrastructure As Code",
+        "Terraform"
+      ]
+    },
+    {
+      "name": "Software Engineering",
+      "keywords": [
+        "Test Driven Development",
+        "Scrum Development",
+        "Chaos Engineering",
+        "Pair Programming"
+      ]
+    }
+  ],
+  "languages": [
+    {
+      "language": "Cantonese",
+      "fluency": "Native"
+    },
+    {
+      "language": "Mandarin",
+      "fluency": "Fluent"
+    },
+    {
+      "language": "English",
+      "fluency": "Fluent"
+    },
+    {
+      "language": "French",
+      "fluency": "Beginner"
+    },
+    {
+      "language": "Japanese",
+      "fluency": "Beginner"
+    }
+  ],
+  "certificates": [
+    {
+      "name": "Certified Kubernetes Security Specialist (CKS)",
+      "date": "2021-03",
+      "url": "https://ti-user-certificates.s3.amazonaws.com/e0df7fbf-a057-42af-8a1f-590912be5460/029d6a7d-9067-4dc8-b0de-de9c5e945cf3-siu-long-wa-certified-kubernetes-security-specialist-cks-certificate.pdf",
+      "issuer": "The Linux Foundation"
+    },
+    {
+      "name": "Certified Kubernetes Administrator (CKA)",
+      "date": "2021-01",
+      "url": "https://ti-user-certificates.s3.amazonaws.com/e0df7fbf-a057-42af-8a1f-590912be5460/029d6a7d-9067-4dc8-b0de-de9c5e945cf3-siu-long-wa-certified-kubernetes-administrator-cka-certificate.pdf",
+      "issuer": "The Linux Foundation"
+    },
+    {
+      "name": "Certified Kubernetes Application Developer (CKAD)",
+      "date": "2020-12",
+      "url": "https://ti-user-certificates.s3.amazonaws.com/e0df7fbf-a057-42af-8a1f-590912be5460/029d6a7d-9067-4dc8-b0de-de9c5e945cf3-siu-long-wa-certified-kubernetes-application-developer-ckad-certificate.pdf",
+      "issuer": "The Linux Foundation"
+    }
+  ],
+  "interests": [
+    {
+      "name": "Functional Programming",
+      "keywords": [
+        "Elixir"
+      ]
+    },
+    {
+      "name": "Kubernetes",
+      "keywords": [
+        "Operator Development"
+      ]
+    }
+  ],
+  "projects": [],
+  "meta": {
+    "canonical": "https://raw.githubusercontent.com/jsonresume/resume-schema/master/resume.json",
+    "version": "v1.0.0",
+    "theme": "elegant",
+    "lastModified": "2017-12-24T15:53:00"
+  }
+}

@@ -1,0 +1,74 @@
+# yaml-language-server: $schema=https://raw.githubusercontent.com/rendercv/rendercv/refs/tags/v2.8/schema.json
+cv:
+  name: Mustafa Tariq
+  email: [email redacted]
+  website:
+  social_networks:
+    - network: LinkedIn
+      username: "[linkedin.com/in/mustafa-tariqk](https://www.linkedin.com/in/mustafa-tariqk/)"
+    - network: GitHub
+      username: "[github.com/mustafa-tariqk](https://www.github.com/mustafa-tariqk)"
+  sections:
+    experience:
+      - company: HubSpot
+        position: Software Engineer
+        start_date: 2024-10
+        end_date: present
+        location: San Francisco, CA
+        highlights:
+          - Software Engineer
+      - company: Neuma
+        position: Undergraduate Capstone Project
+        location: Kingston, ON
+        start_date: 2023-07
+        end_date: 2024-04
+        highlights:
+          - Undergraduate capstone project; led a team of 4 to build an immersive tool to collect and analyze psychedelic experiences
+          - Constructed fast and minimal system with <300ms second response times using Flask and SQLite
+          - Architected React frontend based on Figma designs, following client preferences
+          - Accomplished curation of high quality data by creating retrieval augmented generation chatbot to engage with psychedelic users, extracting valuable information for researchers
+      - company: Canadian Imperial Bank of Commerce
+        position: Software Developer Intern
+        start_date: 2022-05
+        end_date: 2022-08
+        location: Toronto, ON
+        highlights:
+          - Empowered refinancing sales team to find better leads by developing house price prediction model with 90% accuracy within 10% of true price
+          - Enhanced code quality with 10% reduction in bug-fixing time and accelerated dev cycles by 5-10% by running workshops on Continuous Integration and Deployment
+          - Boosted client convenience cutting account creation time from 1 hour in person to 10 mins online via backend integration with experimental government digital ID program
+          - Identified critical network exploit on CIBC network, meticulously documented reproducible steps, and promptly escalated to InfoSec for swift resolution, safeguarding user financial data
+      - company: Queen's University
+        position: Teaching Assistant
+        start_date: 2021-09
+        end_date: 2022-04
+        location: Kingston, ON
+        highlights:
+          - Reviewed an average of 2500 lines of Python code weekly, delivering comprehensive feedback that consistently raised subsequent assignment grades by an average of 6%
+          - Led interactive office hours for 3 hours weekly, resulting in a remarkable 20% average improvement in assignment scores for participating students
+          - Guided over 250 students through email inquiries, resolving complex Python and discrete math problems and contributing to their academic success
+    education:
+      - institution: Queen's University
+        area: Bachelor of Computing (Honors)
+        highlights:
+          - "**Queen's University**, Bachelor of Computing (Honors), GPA: 3.84"
+    skills:
+      - bullet: "**Languages:** Python, Java, Javascript, Go, C, SQL"
+      - bullet: "**Technologies:** Amazon SQS, Kafka, HBase, Memcached, MySQL, Pinot, Spark, Iceberg, Elasticsearch, Vitess"
+      - bullet: "**Other:** Idk"
+design:
+  theme: harvard
+  typography:
+    alignment: left
+  entries:
+    highlights:
+      space_left: 0cm
+  templates:
+    education_entry:
+      main_column: "HIGHLIGHTS"
+      degree_column:
+      date_and_location_column: ''
+  page:
+    show_footer: false
+settings:
+  current_date: today
+  bold_keywords: []

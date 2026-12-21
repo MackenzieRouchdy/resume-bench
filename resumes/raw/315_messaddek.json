@@ -1,0 +1,440 @@
+{
+  "$schema": "https://raw.githubusercontent.com/jsonresume/resume-schema/v1.0.0/schema.json",
+  "basics": {
+    "name": "Mohammed Essaddek",
+    "label": "Ingénieur logiciel senior | Expert Technique .NET",
+    "image": "",
+    "email": "[email redacted]",
+    "phone": "[redacted]",
+    "url": "https://essaddek.com",
+    "summary": "👋 Welcome to my interactive terminal resume!\n\n🚀 I am an accomplished Senior Software Engineer and .NET Technical Expert with 10+ years of experience specializing in .NET technologies, cloud architecture, and DevOps practices. Currently leading technical initiatives at Teal Technology Services (OCP Subsidiary), I excel in architecting scalable solutions and mentoring development teams.\n\n💡 Core Expertise:\n• Languages & Frameworks: C#, .NET Core, ASP.NET MVC, Entity Framework, Angular, TypeScript, JavaScript, Next.js, Hono.js\n• Cloud & DevOps: Microsoft Azure (IoT Hub, Functions, App Services, DevOps), CI/CD, Docker, Infrastructure as Code\n• Database: SQL Server, PostgreSQL, MongoDB, Oracle, MySQL\n• Architecture: Microservices, REST APIs, Event-Driven Design, Feature-Based Architecture\n• Monitoring & Observability: Grafana, Prometheus, Loki\n• Leadership: Technical Architecture, Code Review, Team Mentoring, Agile/Scrum\n• Tools: Visual Studio, VS Code, Azure DevOps, Git, Docker\n\n🎯 Proven track record of delivering mission-critical applications including IoT tracking systems, government portals, enterprise-scale solutions, and SaaS platforms. Passionate about clean code, best practices, and continuous learning.\n\n📍 Based in Morocco | Open to remote opportunities worldwide | Fluent in French, Arabic, and English",
+    "location": {
+      "countryCode": "MA",
+      "address": "[redacted]",
+      "city": "Casablanca",
+      "region": "Casablanca-Settat"
+    },
+    "profiles": [
+      {
+        "network": "LinkedIn",
+        "username": "ACoAAA1Mo44BQvVi8ztw0krJL8dKyacuNTQnQL4",
+        "url": "https://www.linkedin.com/in/ACoAAA1Mo44BQvVi8ztw0krJL8dKyacuNTQnQL4/"
+      }
+    ]
+  },
+  "work": [
+    {
+      "company": "Teal Technology Services (OCP Subsidiary)",
+      "position": "Lead Architecte & Développeur Full Stack",
+      "startDate": "2025-03-01",
+      "endDate": "",
+      "highlights": [
+        "🏗️ Architecture Moderne: Conception d'une architecture Feature-Based haute performance",
+        "🚀 DevOps & Observabilité: Mise en place d'une infrastructure conteneurisée robuste et d'une stack de monitoring complète pour assurer la haute disponibilité",
+        "🔒 Sécurité & Logique Métier: Implémentation de workflows d'approbation complexes, moteur de calcul de jours ouvrés, et gestion avancée des droits (RBAC)",
+        "💻 Expérience Utilisateur: Développement d'une interface réactive pour une gestion fluide des états"
+      ],
+      "summary": "Conception de bout en bout d'une plateforme SaaS modulaire pour la digitalisation des processus RH (Leave Management System). Environnement technique: Next.js 14, TypeScript, Hono.js, Docker, Grafana, Prometheus, Loki, Azure AD, Tailwind CSS.",
+      "url": "https://www.linkedin.com/company/teal-technology-services/",
+      "location": "Casablanca, Morocco"
+    },
+    {
+      "company": "Teal Technology Services (OCP Subsidiary)",
+      "position": "Expert Technique .NET",
+      "startDate": "2024-09-01",
+      "endDate": "2025-02-28",
+      "highlights": [
+        "🎯 Apporter une expertise technique pour les projets complexes et fournir des solutions techniques avancées",
+        "💰 Participer à l'estimation des charges de travail et des coûts liés aux projets",
+        "👥 Assister les équipes dans la conception, le développement, et la mise en œuvre des solutions techniques",
+        "🤝 Collaborer avec les parties prenantes pour garantir la conformité aux exigences techniques"
+      ],
+      "summary": "Assurer l'expertise technique, chiffrage, et assistance des équipes sur les projets en cours. Client: OCP. Environnement technique: .NET Core, .NET Standard, C#, ASP.NET, Azure (App Services, Functions), Docker, DevOps, SQLServer, GIT.",
+      "url": "https://www.linkedin.com/company/teal-technology-services/",
+      "location": "Casablanca, Morocco"
+    },
+    {
+      "company": "Teal Technology Services (OCP Subsidiary)",
+      "position": "Team Lead .NET",
+      "startDate": "2022-01-01",
+      "endDate": "2024-08-31",
+      "highlights": [
+        "👥 Gestion et suivi de la productivité de l'équipe conformément aux SLA des clients",
+        "🔧 Offrir des conseils techniques à l'équipe, y compris le dépannage et la résolution de problèmes",
+        "💡 Fournir une assistance technique sur la pile technologique (infrastructure et applicatif)",
+        "🔗 Liaison entre l'équipe et les parties prenantes"
+      ],
+      "summary": "Diriger l'équipe Custom Build, garantir le respect des SLA, et fournir un leadership technique. Client: OCP. Environnement technique: .NET Core, .NET Standard, Azure, Docker, DevOps, SQLServer.",
+      "url": "https://www.linkedin.com/company/teal-technology-services/",
+      "location": "Casablanca, Morocco"
+    },
+    {
+      "company": "AKKA Technologies",
+      "position": "Ingénieur logiciel senior",
+      "startDate": "2021-02-01",
+      "endDate": "2021-12-31",
+      "highlights": [
+        "🔗 Développement des fonctionnalités principales et intégration fluide (Connexion avec marketplaces internationales)",
+        "🧪 Rédaction et exécution des tests unitaires et tests d'intégration (Pacts et Gherkin)"
+      ],
+      "summary": "Client: Cdiscount | Projet: Marketplace As A Service (MAAS). Environnement technique: .NET Core, .NET Standard, Azure DevOps, Docker, KafkaStream, MongoDb.",
+      "url": "https://www.linkedin.com/company/akka-technologies/",
+      "location": "Casablanca Metropolitan Area"
+    },
+    {
+      "company": "Prestige Informatique",
+      "position": "Senior Software Engineer",
+      "startDate": "2020-06-01",
+      "endDate": "2021-02-28",
+      "highlights": [
+        "🏗️ Réalisation de l'architecture applicative en .NET Core MVC et API",
+        "💻 Développement des applications et implémentation du pipeline DevOps"
+      ],
+      "summary": "Client: Ministère des Affaires Étrangères Maroc | Projet: Portail rdv.consulat.ma - Spearheaded the complete modernization of Morocco's consular appointment platform (https://rdv.consulat.ma/). Environnement technique: .NET Core, .NET Standard, Azure DevOps, Linux RedHat.",
+      "url": "https://rdv.consulat.ma/",
+      "location": "Skhirate Témara, Rabat-Salé-Kénitra, Morocco"
+    },
+    {
+      "company": "Accenture",
+      "position": "Technical Architect, Senior Delivery Analyst",
+      "startDate": "2016-09-01",
+      "endDate": "2020-06-30",
+      "highlights": [
+        "🎯 Led technical architecture for Nexans TMA (.NET scope)",
+        "📡 Architected 'Connected Drums' (Tourets Connectés) IoT GPS tracking platform for industrial cable management",
+        "☁️ Implemented Azure IoT Hub for real-time device telemetry and management",
+        "⚡ Developed serverless solutions using Azure Functions",
+        "🔧 Built RESTful APIs with ASP.NET Web API",
+        "📊 Created Angular 5 dashboard for real-time tracking and analytics",
+        "💼 Maintenance applicative, analyse des besoins, support client, chiffrage et développement de nouvelles fonctionnalités",
+        "🔧 Responsable des périmètres Mantis et PopTs, Administration SharePoint"
+      ],
+      "summary": "Client: Nexans - Served as Technical Architect and Business Analyst, responsible for the entire .NET technology stack. Led development of 'Tourets Connectés' (Connected Drums) IoT solution. Environnement technique: Azure IoT Hub, Azure Functions, ASP.NET MVC Web API, EF, Angular 5, Azure DevOps. Also responsible for TMA Nexans projects (Mantis, PopTs, SharePoint Administration).",
+      "url": "https://www.linkedin.com/company/accenture/",
+      "location": "Casablanca Prefecture, Morocco"
+    },
+    {
+      "company": "OCP SA",
+      "position": "Consultant .NET",
+      "startDate": "2015-12-01",
+      "endDate": "2016-05-31",
+      "highlights": [],
+      "summary": "Projet: Plateforme de reporting environnemental. Développement d'une Application Reporting Environnemental sous l'environnement ASP.NET MVC 5, SQL Server 2008. Mission: Étude du besoin, Conception, Mise en place de l'architecture applicative, réalisation de la solution.",
+      "url": "https://www.linkedin.com/company/ocp/",
+      "location": "Casablanca"
+    },
+    {
+      "company": "Algo Consulting Group",
+      "position": "Consultant .NET",
+      "startDate": "2014-12-01",
+      "endDate": "2015-11-30",
+      "highlights": [],
+      "summary": "Projet: SIV pour LGV ONCF - Participation à la mise en place du Système Informations Voyageurs, pour l'Office National des Chemins de Fer. Environnement technique: WPF, MVVM, SQL Server 2012, Telerik, TFS.",
+      "url": "https://www.linkedin.com/company/algo-consulting-group/",
+      "location": "Rabat"
+    },
+    {
+      "company": "Direction Générale des Impôts",
+      "position": "Stagiaire",
+      "startDate": "2014-02-28",
+      "endDate": "2014-06-30",
+      "highlights": [],
+      "summary": "Etude Conception Réalisation d'une plateforme de gestion des carrières.",
+      "url": "https://www.linkedin.com/company/direction-g-n-rale-des-imp-ts/",
+      "location": "Rabat"
+    },
+    {
+      "company": "Ministère de l'économie et des Finances",
+      "position": "Stagiaire",
+      "startDate": "2013-07-31",
+      "endDate": "2013-09-30",
+      "highlights": [],
+      "summary": "Etude, conception et réalisation d'un portail intranet.",
+      "url": "https://www.linkedin.com/company/emff/",
+      "location": "Rabat"
+    },
+    {
+      "company": "Centrale Laitière",
+      "position": "Stagiaire",
+      "startDate": "2012-07-31",
+      "endDate": "2012-09-30",
+      "highlights": [],
+      "url": "https://www.linkedin.com/company/centrale-laitiere/",
+      "location": "Casablanca"
+    }
+  ],
+  "volunteer": [],
+  "education": [
+    {
+      "institution": "École Nationale des Sciences Appliquées de Oujda-ENSAO",
+      "area": "Qualité du Logiciel",
+      "studyType": "Diplôme d'ingénieur",
+      "startDate": "2011-12-31",
+      "endDate": "2014-12-31",
+      "score": "",
+      "courses": []
+    },
+    {
+      "institution": "Ecole Nationale des Sciences Appliquées d'Al Hoceima",
+      "area": "",
+      "studyType": "Cycle préparatoire",
+      "startDate": "2009-12-31",
+      "endDate": "2011-12-31",
+      "score": "",
+      "courses": []
+    },
+    {
+      "institution": "Lycé Omar Ibn Abdelaziz",
+      "area": "Sciences Mathématiques B",
+      "studyType": "Baccalauréat",
+      "startDate": "2008-12-31",
+      "endDate": "2009-12-31",
+      "score": "",
+      "courses": []
+    }
+  ],
+  "awards": [],
+  "certificates": [
+    {
+      "name": "Microsoft Certified: Azure Developer Associate (AZ-204)",
+      "issuer": "Microsoft",
+      "startDate": "2024-12-31"
+    },
+    {
+      "name": "Microsoft Certified: Azure Fundamentals (AZ-900)",
+      "issuer": "Microsoft",
+      "startDate": "2023-12-31"
+    },
+    {
+      "name": "Scrum Foundation Professional Certificate",
+      "issuer": "CertiProf",
+      "startDate": "2020-06-30"
+    },
+    {
+      "name": "MCSA: Web Applications - Certified 2018",
+      "issuer": "Microsoft",
+      "startDate": "2018-05-31",
+      "url": "https://www.youracclaim.com/badges/172bf91f-e6a0-4986-b3cb-013772ff5e7c/linked_in_profile"
+    },
+    {
+      "name": "Exam 483: Programming in C#",
+      "issuer": "Microsoft",
+      "startDate": "2018-06-30",
+      "url": "https://www.youracclaim.com/badges/60d8016a-c510-4f60-9445-0d0cf89a9f10/linked_in_profile"
+    },
+    {
+      "name": "Exam 480: Programming in HTML5 with JavaScript and CSS3",
+      "issuer": "Microsoft",
+      "startDate": "2018-05-31",
+      "url": "https://www.youracclaim.com/badges/249b3ce5-3ffb-4e0e-9e20-6437ca660fde/linked_in_profile"
+    },
+    {
+      "name": "Les fondamentaux d’ASP.NET MVC 5",
+      "issuer": "LinkedIn",
+      "startDate": "2017-03-31",
+      "url": "http://www.linkedin.com/learning/les-fondamentaux-d-asp-net-mvc-5?trk=flagship-lil_details_certification"
+    },
+    {
+      "name": "Microsoft Certified Solution Developper (Exam : 70 - 486) Developing ASP.NET MVC Web Applications",
+      "issuer": "Microsoft",
+      "startDate": "2015-02-28",
+      "url": "https://www.microsoft.com/learning/en-us/exam-70-486.aspx"
+    }
+  ],
+  "publications": [],
+  "skills": [
+    {
+      "name": "HTML5",
+      "level": "",
+      "keywords": []
+    },
+    {
+      "name": "CSS",
+      "level": "",
+      "keywords": []
+    },
+    {
+      "name": "JavaScript",
+      "level": "",
+      "keywords": []
+    },
+    {
+      "name": "TypeScript",
+      "level": "",
+      "keywords": []
+    },
+    {
+      "name": "Next.js",
+      "level": "",
+      "keywords": []
+    },
+    {
+      "name": "Angular",
+      "level": "",
+      "keywords": []
+    },
+    {
+      "name": "Hono.js",
+      "level": "",
+      "keywords": []
+    },
+    {
+      "name": "Bootstrap",
+      "level": "",
+      "keywords": []
+    },
+    {
+      "name": "ASP.NET Core",
+      "level": "",
+      "keywords": []
+    },
+    {
+      "name": "C#",
+      "level": "",
+      "keywords": []
+    },
+    {
+      "name": "WPF (MVVM)",
+      "level": "",
+      "keywords": []
+    },
+    {
+      "name": "Entity Framework",
+      "level": "",
+      "keywords": []
+    },
+    {
+      "name": "Blazor",
+      "level": "",
+      "keywords": []
+    },
+    {
+      "name": "SharePoint",
+      "level": "",
+      "keywords": []
+    },
+    {
+      "name": "SQL Server",
+      "level": "",
+      "keywords": []
+    },
+    {
+      "name": "PostgreSQL",
+      "level": "",
+      "keywords": []
+    },
+    {
+      "name": "Docker",
+      "level": "",
+      "keywords": []
+    },
+    {
+      "name": "Azure DevOps",
+      "level": "",
+      "keywords": []
+    },
+    {
+      "name": "GIT",
+      "level": "",
+      "keywords": []
+    },
+    {
+      "name": "Grafana",
+      "level": "",
+      "keywords": []
+    },
+    {
+      "name": "Prometheus",
+      "level": "",
+      "keywords": []
+    },
+    {
+      "name": "UML",
+      "level": "",
+      "keywords": []
+    },
+    {
+      "name": "Architecture logicielle",
+      "level": "",
+      "keywords": []
+    },
+    {
+      "name": "ALM",
+      "level": "",
+      "keywords": []
+    },
+    {
+      "name": "Scrum",
+      "level": "",
+      "keywords": []
+    },
+    {
+      "name": "Microsoft Azure",
+      "level": "",
+      "keywords": []
+    }
+  ],
+  "languages": [
+    {
+      "language": "Arabe",
+      "fluency": "Maternelle"
+    },
+    {
+      "language": "Français",
+      "fluency": "Bilingue"
+    },
+    {
+      "language": "Anglais",
+      "fluency": "Technique"
+    },
+    {
+      "language": "Berbère",
+      "fluency": "Conversationnel"
+    }
+  ],
+  "interests": [],
+  "references": [
+    {
+      "name": "Yassine  AIT ELBAZ",
+      "reference": "Il est difficile de décrire comment le travail de Mohamed m'a impressionné quand j'ai eu la chance de travailler avec lui. \nJe ne saurais mieux faire que de recommander vivement Mohamed pour ses talents."
+    },
+    {
+      "name": "Tarik Fadli",
+      "reference": "Par la présente, je désire recommander Mohammed ESSADDEK.\r\n                  Ayant eu l’occasion de diriger Monsieur ESSADDEK dans ses fonctions de Consultant Développeur depuis plus d’une année, je témoignes de sa remarquable compétence, de sa capacité d’adaptation et de la qualité de ses rapports avec les clients. Celui-ci sait aussi faire preuve d’un professionnalisme exceptionnel dans ses contacts avec ses pairs et dans sa collaboration avec la direction. En progression professionnelle constante, Mohammed est toujours à la recherche de moyens pertinents pour assurer la réussite dans son travail. Il représente un atout certain pour toute organisation.\r\nC’est donc avec empressement que je le recommande."
+    }
+  ],
+  "projects": [
+    {
+      "name": "Intranet",
+      "startDate": "2013-07-31",
+      "summary": "Mise en place d'une architecture de domaine, réalisation d'une plateforme Intranet en SharePoint Services Foundation",
+      "url": null,
+      "endDate": "2013-09-30"
+    },
+    {
+      "name": "Open € Commerce",
+      "startDate": "2012-10-31",
+      "summary": "Plateforme €Commerce en Symfony",
+      "url": null,
+      "endDate": "2013-02-28"
+    },
+    {
+      "name": "jSQLEditor",
+      "startDate": "2012-09-30",
+      "summary": "Application GUI pour la gestion et l'administration des bases de données.",
+      "url": null,
+      "endDate": "2012-12-31"
+    },
+    {
+      "name": "Flotte Mobile",
+      "startDate": "2012-07-31",
+      "summary": "Interface Web pour la gestion de la flotte mobile",
+      "url": null,
+      "endDate": "2012-09-30"
+    }
+  ],
+  "meta": {
+    "version": "v1.0.0",
+    "canonical": "https://github.com/jsonresume/resume-schema/blob/v1.0.0/schema.json"
+  }
+}

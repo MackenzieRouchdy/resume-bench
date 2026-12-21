@@ -1,0 +1,434 @@
+---
+# yamllint disable rule:line-length
+
+meta:
+  theme: actual
+  version: v1.0.0
+  canonical: https://github.com/jsonresume/resume-schema/blob/v1.0.0/schema.json
+basics:
+  name: Germán Ignacio Fodino
+  label: DevOps & Cloud Engineer - Platform Engineer - GameDev - Dev
+  image: https://github.com/gif30/cv/raw/main/me.jpg
+
+  summary: |
+    I've been working as a DevOps engineer for several years, continuously honing my skills and knowledge. While I'm mostly self-taught, I've also pursued certifications because I genuinely enjoy learning and staying up to date with the latest technologies. Teaching, contributing, and helping others innovate? That's my thing. Technology is my passion, and I approach it with excitement and curiosity. I bring an analytical, transparent, and open-minded mindset, which makes collaborating with others a seamless and rewarding experience.
+
+    In terms of expertise, I'm particularly passionate about Docker and Kubernetes, with strong programming skills. I have a solid grasp of DevOps, Agile methodologies, and organizational best practices, and I love helping teams restructure to reach optimal performance without unnecessary stress. I've worked extensively in both Cloud and On-Premises environments and have experience in Security, QA, Observability, and Communication.
+
+    If you'd like to know more or find my profile interesting, feel free to reach out! I'm always eager to connect and explore new opportunities.
+
+  website: https://german.fodino.net/
+  email: [email redacted]
+
+  # location:
+  #   city: Buenos Aires City
+  #   countryCode: CABA
+  #   address: "[redacted]"
+  #   postalCode: "[redacted]"
+  #   region: Buenos Aires
+  location:
+    city: Málaga
+    countryCode: ES
+    address: "[redacted]"
+    postalCode: "[redacted]"
+    region: Andalucía
+
+  profiles:
+    - network: GitHub
+      url: https://github.com/gif30
+      username: "@gif30"
+
+    - network: LinkedIn
+      url: https://www.linkedin.com/in/gifodino
+      username: "@gifodino"
+
+skills:
+  - name: DevOps
+    level: Master # Very Advanced
+    keywords:
+      - Continous Integration (Tekton, Github Actions, Gitlab CI )
+      # - Continous Integration (Tekton, Github actions, Gitlab CI )
+      - Continous Deployment (ArgoCD)
+      - IaC (Terraform, CDK, Pulumi)
+      - GitOps & GitFlow
+      - Cloud & On-Prem
+      - Scripting (Python, Shell)
+      - VMs, Containers & Serverless
+      - Security and QA integrations
+      - Agile (Scrum/Kanban)
+      # - Observability (Prometheus, Grafana, Loki, AlertManager)
+      # - Networking (Service Mesh, API Gateway)
+      # - Automation (Ansible, Puppet, Chef)
+      # - Monitoring (Prometheus, Grafana, Loki, AlertManager)
+      # - Logging (Loki, ElasticSearch (ELK), Fluentd)
+      # - Alerting (AlertManager, Alerta.io, Slack)
+
+  - name: Containers
+    level: Master
+    keywords:
+      - Docker
+      - docker-compose
+      - Kubernetes (K8s, Openshift, AWS, GKE, EKS)
+      - Elastic Container Service (ECS)
+      - Cluster Administration
+      - App Deployment (Helm, ArgoCD, Kustomize, Skaffold, Tekton)
+      - Networking - Service Mesh - API Gateway
+
+  - name: Cloud Computing
+    level: Very Advanced
+    keywords:
+      - Amazon Web Services (AWS)
+      - Microsoft Azure
+      - Google Cloud Platform (GCP)
+      - Serverless (Lambda)
+      - VMs (EC2)
+      - Containers (EKS, ECS)
+      - Internet of Things (IoT)
+      - Databases (RDS, Aurora, SQL/NoSQL)
+      - Search Engines (OpenSearch/ElasticSearch)
+      - AWS Amplify
+      - AWS Api-Gateway
+      - AWS CloudFront
+
+  - name: System Administration (SRE)
+    level: Intermediate
+    keywords:
+      - Linux/UNIX (Debian, Ubuntu, Arch, etc.)
+      # - Linux/UNIX (RedHat, Debian, Ubuntu, Arch, Fedora)
+      - Web servers (Nginx, Envoy) & app hosting
+      - Config Automation (Ansible)
+      - Automation System Management
+      - Kubernetes/Openshift Cluster Administrator
+      # - name: Observability
+      #   level: Intermediate
+      #   keywords:
+      - Monitoring (Grafana, Prometheus, InfluxDB)
+      - Logging (Loki, ElasticSearch (ELK), Fluentd)
+      - Alerting (AlertManager, Alerta.io, Slack)
+
+  - name: Programming
+    level: Intermediate
+    keywords:
+      - Python
+      - TypeScript
+      - Node.js (JavaScript)
+      - Mobile - Flutter (Dart)
+      - Golang (Go)
+      - C | C++ | C#
+      - Open source
+      - Version control & management (git)
+      - Game Development
+      - Web Scraping
+      - RobotFramework & Selenium (Testing)
+      - SQL and NoSQL Databases (MongoDB, Postgres)
+      - Arduino and other embedded systems.
+      - Some knowledge on electronics.
+
+  - name: Soft Skills
+    level: Personal
+    keywords:
+      - Teamwork
+      - Communication skills
+      - Transparecy
+      - Strategic planificacion
+      - Team/Chapter Lead
+      - Management
+      - Flexibility
+      - Growth Mindset
+      - Quick Lerner
+      - Creaitve
+      - Self-taught
+
+education:
+  # Pestalozzi
+  - institution: Colegio Pestalozzi / Pestalozzi Schule
+    url: https://www.pestalozzi.edu.ar/
+    area: elementary, secondary and high school
+    studyType: Baccalaureate specialized in natural sciences, literature and languages
+    startDate: "2011.12.31"
+    endDate: "2016.12.31"
+  - institution: BBZ - BerufsBildungsZentrum # - Professional Training Center (Ballester Institute)
+    url: https://bbz.iballester.edu.ar/
+    area: Business, management, marketing and related disciplines
+    studyType: Junior Manager in industrial administration (Industriekaufmann)
+    startDate: "2017.12.31"
+    endDate: "2018.12.31"
+  # UTN
+  - institution: Universidad Tecnológica Nacional (UTN FRBA)
+    url: https://utn.edu.ar/
+    area: Electronic engineering (not finished)
+    studyType: Engineering degree
+    startDate: "2017.12.31"
+    endDate: "2020.12.31"
+    # endDate: null
+  # - institution: Universidad Tecnológica Nacional
+  #   url: https://utn.edu.ar/
+  #   area: Sistemas / Software engineering
+  #   studyType: Engineering degree
+  #   startDate: "2020.12.31"
+  #   # endDate: null
+  # DaVinci
+  - institution: DaVinci
+    url: https://davinci.edu.ar/
+    area: Design and Programming of Virtual Simulators
+    studyType: Multimedia design (Videogames)
+    startDate: "2020.12.31"
+    # endDate: null
+
+work:
+  - name: Santander (via Talan)
+    position: DevOps Engineer
+    startDate: "2023.04.15"
+    endDate: "2025.01.28"
+    url: https://www.linkedin.com/company/banco-santander/
+    location: Málaga, Spain
+    highlights:
+      - Usage of technologies such as containers (Docker), Python and Ansible.
+      - Automation and management of deployments and instances in Cloud AWS and Azure.
+      - Infrastructure Testing and QA.
+      - CMDB and ticketing system management for compliance and integration.
+      - Worked also on automation and infrastructure for the Networking and Communications area.
+      # - Worked with F5 Balancers, ServiceNow, Infoblox and Cisco routers and switches.
+      # - Large scale certificates rotation and management.
+      # - Large scale DNS, DHCP and enrouting management.
+    summary: |
+      Santander is one of the largest (if not the largest) Bank in Spain and one of the biggest in the world.
+      I've worked here for the Networking and Communications area and in Production Shared Services at Santander CIB Global division (Corporate & Investment Banking)
+
+  - name: Telecom Argentina
+    position: DevOps Engineer
+    startDate: "2021.07.01"
+    endDate: "2023.06.09"
+    url: https://www.linkedin.com/company/telecom-argentina/
+    # url: https://www.linkedin.com/company/209495
+    location: Ciudad Autónoma de Buenos Aires, Argentina
+    highlights:
+      - Worked on a massive streaming service on the frontend and backend.
+      - Usage of technologies such as container orquestration (EKS y Openshift, ECS).
+      - Usage of serverless technologies (Lambda, S3, ApiGW, Amplify)
+      - Cloud and on premise.
+      - Migration of multiple applications to the cloud (AWS) with infrastructure as code (IaC)
+      - Usage of CI/CD tooling such as Tekton, ArgoCD, CodePipelines and Gitlab CI.
+    summary: |
+      Telecom is one of the largest (if not the largest) telecomunication enterprise in Argentina.
+      I've worked here for the streaming and television industry on FLOW (the biggest streaming platform in Argentina)
+
+  - name: Iquall Networks
+    position: DevOps Engineer
+    startDate: "2019.09.01"
+    endDate: "2021.07.30"
+    url: https://www.linkedin.com/company/iquall-networks/
+    # url: https://www.linkedin.com/company/206170
+    location: Ciudad Autónoma de Buenos Aires, Argentina
+    highlights:
+      - Worked on an IoT proyect intended to check the quality of experience (QoE) and the quality of service (QoS) on the telecomunication Business (Mobiprobe Sonar). I've automated the whole deployment procedure and update of the equipment, to work with them remotelly without human intervention.
+      - Worked on a very flexible platfor to automate networking equipment configuration (MAT).
+      - Worked on the server side deployment deployment on both proyects (frontend and backend).
+      - Adquire some experience with scripting and templating tooling like Python, shell, Jinja2 y  Ansible.
+      - Use of containers tecnologies such as Kubernetes, Docker and docker-compose.
+      - Use of monitoring tooling such as Prometheus, Influx y Grafana and alerting systems.
+    summary: |
+      My first working experience as DevOps.
+      Worked for the telecomunication Industry. Mostly IoT, monitoring and automation.
+
+  - name: Sartorius
+    position: Intern
+    startDate: "2017.02.28"
+    endDate: "2018.12.31"
+    url: https://www.linkedin.com/company/sartorius/
+    # url: https://www.linkedin.com/company/15749
+    location: Buenos Aires, Argentina
+    highlights:
+      - Technical service
+      - Sales
+      - Finance - Collections and Treasury
+      - Commercial Operations - Foreign Trade, Customer Service, Bidding and Billing
+      - Quality Assurance and Quality Control
+      - Warehouse and Logistics
+      - Reception
+    summary: |
+      My first working experience in the sales business.
+      Internship with rotation through different sectors within the company, through the "learning-by-doing" principle to obtain an overview of all sectors of a company.
+
+certificates:
+  # Colegio
+
+  # TODO agregar titulo del colegio
+  # - name: Titulo escolar
+  # TODO: add titulo de robotica (UTN)
+  # - name: el de robotica del colegio?
+
+  # Languages
+
+  - name: "First Certificate in English (FCE) - ESOL International"
+    issuer: University of Cambridge
+    date: "2016.12.31"
+
+  - name: "Deutsches Sprachdiplom II (DSD II)"
+    issuer: Kultusministerkonferenz (KMK)
+    date: "2016.10.27"
+
+  - name: "Wirtschaftsdeutsch International"
+    issuer: Deutsch-Argentinische Industrie- und Handelskammer (AHK)
+    date: "2018.12.12"
+
+  # BBZ
+
+  - name: "Industriekaufmann (Junior Manager in industrial administration)"
+    issuer: Deutscher Industrie- und Handelskammertag (DIHK) und DE Berufsbildungszentrum (BBZ Instituto Ballerster)
+    date: "2018.11.27"
+
+  - name: "Fachhochschulreife"
+    issuer: Botschaft der Bundesrepublik Deutschland und Ballester Institut (Buenos Aires)
+    date: "2018.12.31"
+
+  # Red Hat
+
+  - name: "Red Hat OpenShift Development II: Containerizing Applications (DO288)"
+    issuer: RedHat
+    date: "2021.10.15"
+    url: https://rol.redhat.com/rol/api/certificates/attendance/uuid/da66954b-c582-4e9a-9e6a-b43e4e557568
+
+  - name: "Red Hat OpenShift Administration II: Operating a Production Kubernetes Cluster (DO280)"
+    issuer: RedHat
+    date: "2021.09.23"
+    url: https://rol.redhat.com/rol/api/certificates/attendance/uuid/6fe"57225.4683.4630"-840b-332db995ee94
+
+  - name: "Building Resilient Microservices with Istio and Red Hat OpenShift Service Mesh (DO328)"
+    issuer: RedHat
+    date: "2021.12.02"
+    url: https://rol.redhat.com/rol/api/certificates/attendance/uuid/d4d0c7e8-f4e8-4f4e-aba9-11ffebcebc92
+
+  # DevSecOps Academy
+
+  - name: "Secure Container Images in CI/CD (Advanced)"
+    issuer: DevSecOps Academy
+    date: "2022.02.12"
+    url: https://www.devsecops-academy.com/certificate-of-progress/8f"165594.2974.4986"-8d35-fd8fffa3b0a2
+
+  - name: "Building Secure Container Images in CI/CD with Clair"
+    issuer: DevSecOps Academy
+    date: "2022.02.12"
+    url: https://certificates.devsecops-academy.com/certificate_of_German_Fodino_c750233a-c205-4478-a8b7-136caef35b9c.png
+
+  - name: "Building Secure Container Images in CI/CD with Trivy"
+    issuer: DevSecOps Academy
+    date: "2022.02.12"
+    url: https://certificates.devsecops-academy.com/certificate_of_German_Fodino_c558ffe7-1d67-48de-a747-cafe15c267d7.png
+
+  - name: "Anchore for Secure Container Images"
+    issuer: DevSecOps Academy
+    date: "2022.02.12"
+    url: https://certificates.devsecops-academy.com/certificate_of_German_Fodino_07f0b511-049e-4683-8ea4-88670b90fda4.png
+
+  # AWS
+
+  - name: "AWS Cloud Practitioner"
+    issuer: EducacionIT
+    date: "2021.06.30"
+    url: https://certificados.educacionit.com/api/German-Fodino-1A624322/1A50732
+
+  # TODO: subir archivos a un s3 o drive y agregarlos
+  - name: "AWS Technical Essentials"
+    issuer: Amazon Web Services - AWS Training & Certification
+    date: "2022.03.07"
+    # url: https://certificates.devsecops-academy.com/certificate_of_German_Fodino_07f0b511-049e-4683-8ea4-88670b90fda4.png
+
+  - name: "Architecting on AWS"
+    issuer: Amazon Web Services - AWS Training & Certification
+    date: "2022.03.17"
+    # url: https://certificates.devsecops-academy.com/certificate_of_German_Fodino_07f0b511-049e-4683-8ea4-88670b90fda4.png
+
+languages:
+  - fluency: Native Speaker
+    language: Español (ES)
+  - fluency: Advanced (C1)
+    language: Deutsch (DE)
+  - fluency: Advanced (C1)
+    language: English (EN)
+
+projects:
+  - name: Student exchange in Alzey, Germany
+    summary: |
+      I had the oportunity and luck to realize an student exchange with an amazing family.
+      This experience had 2 parts: 3 months in Germany and 3 mounths where my german partner came to my home in Argentina.
+      It was an amazing experience that allowed me to experience a new culture and language from an inner perspective.
+    startDate: "2014.12.31"
+    endDate: "2015.02.28"
+    # url: null
+
+  - name: 3D Printer from scratch
+    summary: |
+      It all started with 2 friends with desire and curiosity to build a CNC router. Being the boom of 3D printing it ending beeing a proyect to build a printer.
+      Most people buys a preasembled kit but in this case it took hours to design, forge and build piece by piece.
+      It had many iterations and versions, until we finaly achieved our goal.
+      We learnt a lot with this proyect which took a lot of work of investigation, efford, countless hours and teamwork.
+    startDate: 2016
+    endDate: 2020
+    # url: null
+
+  - name: Barcode scanner and shoplist
+    summary: |
+      For my personal use y bought a barcode scanner (like the ones on the supermarket) and programmed it so that every time a product gets scanned, it gets added to my shoplist.
+      This way, every time I went to the supermarket, I had my shopping list effortless.
+      I used linux, python and learnt web scraping. for this proyect.
+    startDate: "2021.01.01"
+    endDate: "2021.12.31"
+    # url: null
+
+  - name: TANKs
+    summary: |
+      This was a proyect I've built at the University with some partners.
+      The idea was to build a robot to deliver goods autonomously in a predefined area (an office, a Warehouse or an open space).
+      It consisted on a landmarked area and a robot with a compartment, some access control, proximity and light sensors and a remote connection
+      Basically after loading the payload, you indicated the waypoint, and the robot realizes the delivery.
+      By the way it worked, you could add or remove the routes easily which made it scalable and flexible to implement.
+    startDate: "2019.01.01"
+    endDate: "2019.12.31"
+    # url: null
+
+  - name: Domotics
+    summary: |
+      I worked on an interactive model of a home,and programmed it with multiple sensors and Arduino boards.
+      It involved demonstration of automated lighting, openings and smart refrigeration.
+    startDate: "2016.01.01"
+    endDate: "2016.12.31"
+    # url: null
+
+  - name: Other Projects
+    summary: |
+      I'm used to work in countless projects without counting on the previous mentioned projects.
+      Web Pages, Phone Apps, IoT, electronics and domotics.
+      Also homemade expriments, handmade stuff y aand a little gardening.
+      I'm restless and every time I see an issue a problem or just something to learn about I want to get involved and kill that curiosity.
+
+interests:
+  - name: Wildlife
+    keywords:
+      - Animals
+      - Landscapes
+      - Nature
+      - sea life
+  - name: Nautic sports
+    keywords:
+      - Sailing
+      - Diving
+      - Swimming
+  - name: Music
+    keywords:
+      - 80's music
+      - Rock
+      - Electro dance music
+
+  - name: Technology
+    keywords:
+      - 3D printing
+      - open source
+      - robotics
+
+  - name: Gaming
+    keywords:
+      - Shooters
+      - Open World
+      - Party
+      - BoardGames

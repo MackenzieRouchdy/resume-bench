@@ -1,0 +1,224 @@
+{
+  "basics": {
+    "name": "Mahdi Gheidi",
+    "label": "MSc Student in AI, University of Freiburg",
+    "image": "",
+    "email": "[email redacted]",
+    "phone": "",
+    "url": "https://mahdigheidi.github.io",
+    "summary": "MSc student in Computer Science (AI specialization) at the University of Freiburg, researching neural network plasticity, reinforcement learning, and NLP. Previously a software engineer at Divar and Cafe Bazaar.",
+    "location": {
+      "address": "",
+      "postalCode": "",
+      "city": "Freiburg",
+      "countryCode": "DE",
+      "region": "Baden-Württemberg"
+    },
+    "profiles": [
+      {
+        "network": "LinkedIn",
+        "username": "mahdi-gheidi",
+        "url": "https://www.linkedin.com/in/mahdi-gheidi/"
+      },
+      {
+        "network": "GitHub",
+        "username": "mahdigheidi",
+        "url": "https://github.com/mahdigheidi"
+      }
+    ]
+  },
+  "work": [
+    {
+      "name": "Serity",
+      "position": "AI Ambassador / Senior Technical Consultant",
+      "url": "",
+      "startDate": "2024-11-01",
+      "endDate": "",
+      "summary": "Created AI-driven workflows based on ServiceNow principles, delivering consultancy and custom implementations for the company's customers.",
+      "highlights": []
+    },
+    {
+      "name": "IMBIT Freiburg, BrainLinks-BrainTools",
+      "position": "Scientific Research Assistant",
+      "url": "https://www.imbit.uni-freiburg.de/",
+      "startDate": "2025-10-01",
+      "endDate": "",
+      "summary": "Researching the loss of plasticity in neural network architectures, under supervision of Prof. Dr. Joschka Bödecker and Dr. Shengchao Yan.",
+      "highlights": []
+    },
+    {
+      "name": "Divar",
+      "position": "Software Engineer",
+      "url": "https://divar.ir",
+      "startDate": "2023-05-01",
+      "endDate": "2024-10-01",
+      "summary": "Search and discovery team, improving the main page and shipping features for Iran's leading classified ads platform.",
+      "highlights": []
+    },
+    {
+      "name": "NLP & DH Lab, Sharif University of Technology",
+      "position": "Research Assistant",
+      "url": "",
+      "startDate": "2023-09-01",
+      "endDate": "2024-07-01",
+      "summary": "Contributed to and optimized the Farsi OCR project using NLP and computer vision modules, under supervision of Dr. Ehsaneddin Asgari.",
+      "highlights": []
+    },
+    {
+      "name": "Cafe Bazaar",
+      "position": "Software Engineer",
+      "url": "https://cafebazaar.ir",
+      "startDate": "2022-08-01",
+      "endDate": "2023-05-01",
+      "summary": "Worked on a new e-commerce platform using mainly Python & Django. Worked extensively with Unix-based systems, git, docker, and software design architectures.",
+      "highlights": []
+    },
+    {
+      "name": "Qatar Computing Research Institute (QCRI)",
+      "position": "Research Assistant (Remote)",
+      "url": "https://www.hbku.edu.qa/en/qcri",
+      "startDate": "2022-05-01",
+      "endDate": "2022-10-01",
+      "summary": "Under supervision of Dr. Amin Sadeghi and Dr. Mahdi Safarnejad, worked on a novel approach to sequence the human genome using deep learning and transformer models.",
+      "highlights": []
+    },
+    {
+      "name": "Mofid Securities",
+      "position": "MLOps Engineer / Software Engineer",
+      "url": "",
+      "startDate": "2021-07-01",
+      "endDate": "2022-02-01",
+      "summary": "Automated the ML pipeline for the AI team using frameworks including MLflow and DVC. Automated scripts, benchmarks, and integration tests for server-side products.",
+      "highlights": []
+    },
+    {
+      "name": "Sharif University of Technology — Artificial Intelligence",
+      "position": "Teaching Assistant",
+      "url": "",
+      "startDate": "2022-10-01",
+      "endDate": "2023-06-01",
+      "summary": "Course by Dr. MohammadHossein Rohban (Fall 2022, Spring 2023).",
+      "highlights": []
+    },
+    {
+      "name": "Sharif University of Technology — Design of Algorithms",
+      "position": "Teaching Assistant",
+      "url": "",
+      "startDate": "2022-02-01",
+      "endDate": "2023-06-01",
+      "summary": "Course by Dr. MohammadAli Abam (Spring 2022, Spring 2023).",
+      "highlights": []
+    },
+    {
+      "name": "Sharif University of Technology — Advanced Programming",
+      "position": "Teaching Assistant",
+      "url": "",
+      "startDate": "2023-02-01",
+      "endDate": "2023-06-01",
+      "summary": "Course by Dr. MohammadAmin Fazli (Spring 2023).",
+      "highlights": []
+    },
+    {
+      "name": "Sharif University of Technology — Data Structures and Algorithms",
+      "position": "Head Teaching Assistant",
+      "url": "",
+      "startDate": "2021-10-01",
+      "endDate": "2022-06-01",
+      "summary": "Course by Dr. Mahdi SafarNejad (Fall 2021, Spring 2022).",
+      "highlights": []
+    }
+  ],
+  "volunteer": [],
+  "education": [
+    {
+      "institution": "University of Freiburg",
+      "location": "Freiburg, Germany",
+      "url": "https://uni-freiburg.de",
+      "area": "Computer Science, AI Specialization",
+      "studyType": "MSc",
+      "startDate": "2024-10-01",
+      "endDate": "",
+      "score": "",
+      "courses": ["Reinforcement Learning", "Machine Learning", "Deep Learning"]
+    },
+    {
+      "institution": "Sharif University of Technology",
+      "location": "Tehran, Iran",
+      "url": "https://sharif.edu",
+      "area": "Computer Engineering",
+      "studyType": "BSc",
+      "startDate": "2019-09-01",
+      "endDate": "2024-06-01",
+      "score": "18.35/20",
+      "courses": ["Natural Language Processing", "Signals & Systems", "Artificial Intelligence", "Linear Algebra", "Data Structures and Algorithms"]
+    }
+  ],
+  "awards": [
+    {
+      "title": "Ranked 29th of 200,000+ participants (Top 0.01%), Mathematics and Physics major",
+      "date": "2019-08-01",
+      "awarder": "National University Entrance Exam (Konkoor)",
+      "url": "",
+      "summary": "Qualified to study Computer Engineering at Sharif University of Technology."
+    },
+    {
+      "title": "Ranked 25th of 100,000+ participants (Top 0.02%), English Language major",
+      "date": "2019-08-01",
+      "awarder": "National University Entrance Exam (Konkoor)",
+      "url": "",
+      "summary": ""
+    }
+  ],
+  "certificates": [],
+  "publications": [],
+  "skills": [
+    {
+      "name": "Advanced",
+      "level": "Advanced",
+      "icon": "fa-solid fa-code",
+      "keywords": ["Python", "Django", "Git", "SQL", "NumPy", "Scikit-learn"]
+    },
+    {
+      "name": "Intermediate",
+      "level": "Intermediate",
+      "icon": "fa-solid fa-microchip",
+      "keywords": ["GoLang", "Elasticsearch", "HTML", "CSS", "PyTorch", "TensorFlow"]
+    }
+  ],
+  "languages": [
+    {
+      "language": "Persian/Farsi",
+      "fluency": "Native proficiency",
+      "icon": ""
+    },
+    {
+      "language": "English",
+      "fluency": "Full professional proficiency (CEFR C1)",
+      "icon": ""
+    },
+    {
+      "language": "German",
+      "fluency": "Professional working proficiency (CEFR B2)",
+      "icon": ""
+    }
+  ],
+  "interests": [
+    {
+      "name": "Computational Neuroscience",
+      "icon": "fa-solid fa-brain",
+      "keywords": ["Language acquisition", "Neural plasticity", "Critical period hypothesis", "Primacy bias"]
+    },
+    {
+      "name": "Reinforcement Learning",
+      "icon": "fa-solid fa-robot",
+      "keywords": ["AGI", "Human-like decision making"]
+    },
+    {
+      "name": "NLP",
+      "icon": "fa-solid fa-comments",
+      "keywords": ["Deep learning", "Social/medical/human-related applications"]
+    }
+  ],
+  "references": [],
+  "projects": []
+}

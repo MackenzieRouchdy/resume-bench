@@ -1,0 +1,268 @@
+{
+  "basics": {
+    "name": "Simón Restrepo Montoya",
+    "label": "Software Engineer",
+    "email": "[email redacted]",
+    "phone": "[redacted]",
+    "url": "https://portfolio-simonmontoya.vercel.app/",
+    "summary": "Soy un ingeniero apasionado con un enfoque colaborativo y una fuerte inclinación por la programación, el diseño y la innovación. Entusiasta y extrovertido, disfruto enfrentar nuevos retos y adquirir habilidades continuamente. Mi pasión por la ingeniería se refleja en la resolución creativa de problemas y la creación de soluciones innovadoras. Comprometido con el aprendizaje constante, el trabajo en equipo y el crecimiento personal.",
+    "location": {
+      "address": "[redacted]",
+      "postalCode": "[redacted]",
+      "city": "Santa Rosa de Osos",
+      "countryCode": "COL",
+      "region": "Antioquia"
+    },
+    "profiles": [
+      {
+        "network": "Github",
+        "username": "montoyitadevelp",
+        "url": "https://github.com/montoyitadevelp"
+      },
+      {
+        "network": "Linkedin",
+        "username": "simón-restrepo-montoya-071244249",
+        "url": "https://www.linkedin.com/in/sim%C3%B3n-restrepo-montoya-071244249/"
+      },
+      {
+        "network": "TikTok",
+        "username": "@bastardosss_",
+        "url": "https://www.tiktok.com/@bastardosss_"
+      },
+      {
+        "network": "Website",
+        "username": "Simon Montoya",
+        "url": "https://porfolio-simonmontoya.netlify.app"
+      }
+    ]
+  },
+  "work": [
+    {
+      "name": "Innovapues",
+      "position": "Software Engineer",
+      "url": "https://innovapues.com/",
+      "startDate": "Mayo 2024",
+      "endDate": "Mayo 2025",
+      "summary": "Gestioné y diseñé un sistema de estudios tributarios orientado a proveer soluciones de información actualizadas y confiables en los ámbitos tributario, contable y afines, implementando una arquitectura integral que incluyó un frontend desarrollado en React y React Native, una capa backend en Python con base de datos PostgreSQL, y sistemas de almacenamiento en caché utilizando Memcached para optimizar el rendimiento. Se mejoró en un 55% la entrega de contenido mediante la integración de un CDN y políticas de cacheo avanzadas en AWS CloudFront, logrando además una reducción del 30% en los costos de infraestructura gracias al uso eficiente de servidores EC2 con balanceo de carga y escalado automático. El sistema fue gestionado bajo prácticas de CI/CD con GitHub Actions y despliegues automatizados, garantizando alta disponibilidad y despliegues seguros.",
+      "highlights": ["Started the company"]
+    },
+    {
+      "name": "Bancolombia - GRC",
+      "position": "Fullstack Developer",
+      "url": "https://company.com",
+      "startDate": "Septiembre 2023",
+      "endDate": "Enero 2024",
+      "summary": "Desarrollo y soporte de herramientas automatizadas (RPAs) para la generación eficiente de informes, junto con el diseño integral de soluciones Front-end y Back-end para un proyecto de identificación automática de riesgos, utilizando fine-tuning de GPT-2 (modelos de lenguaje avanzados).",
+      "highlights": ["Started the company"]
+    },
+    {
+      "name": "NoCountry",
+      "position": "Lead Frontend Architect",
+      "url": "https://www.nocountry.tech/",
+      "startDate": "Agosto 2023",
+      "endDate": "Diciembre 2023",
+      "summary": "Lidere la incorporación y mantenibilidad del código del cliente, fine SOLID principles, consumo de APIs, manejador estado global, autentificación, seguridad e intérprete componentización en los sides projects.",
+      "highlights": ["Started the company"],
+      "location": "Remote"
+    },
+    {
+      "name": "WebDevHunt",
+      "position": "Frontend Developer",
+      "url": "https://company.com",
+      "startDate": "Mayo 2023",
+      "endDate": "Agosto 2023",
+      "summary": "Integre el enrutamiento, modo adaptable para móviles y filtrados de búsqueda para ordenamiento de datos. La optimización integrada mejoró la carga lazy para los usuarios. Fomenté buenas prácticas y mejoras en la cultura de rendimiento, además de la entrega rápida de valor a los usuarios.",
+      "highlights": ["Started the company"],
+      "location": "Remote"
+    }
+  ],
+  "volunteer": [
+    {
+      "organization": "Organization",
+      "position": "Volunteer",
+      "url": "https://organization.com/",
+      "startDate": "2012-01-01",
+      "endDate": "2013-01-01",
+      "summary": "Description…",
+      "highlights": ["Awarded 'Volunteer of the Month'"]
+    }
+  ],
+  "education": [
+    {
+      "institution": "Coursera",
+      "url": "https://institution.com/",
+      "area": "Ciencias de la computación.",
+      "studyType": "Bachelor",
+      "startDate": "Febrero 2021",
+      "endDate": "Enero 2025",
+      "score": "4.0",
+      "courses": ["DB1101 - Basic SQL"]
+    }
+  ],
+  "awards": [
+    {
+      "title": "Award",
+      "date": "2014-11-01",
+      "awarder": "Company",
+      "summary": "There is no spoon."
+    }
+  ],
+  "certificates": [
+    {
+      "name": "Certificate",
+      "date": "2021-11-07",
+      "issuer": "Company",
+      "url": "https://certificate.com"
+    }
+  ],
+  "publications": [
+    {
+      "name": "Publication",
+      "publisher": "Company",
+      "releaseDate": "2014-10-01",
+      "url": "https://publication.com",
+      "summary": "Description…"
+    }
+  ],
+  "skills": [
+    {
+      "keywords": ["HTML"]
+    },
+    {
+      "keywords": ["CSS"]
+    },
+    {
+      "keywords": ["Tailwind CSS"]
+    },
+    {
+      "keywords": ["JavaScript"]
+    },
+    {
+      "keywords": ["TypeScript"]
+    },
+    {
+      "keywords": ["Python"]
+    },
+    {
+      "keywords": ["Node.js"]
+    },
+    {
+      "keywords": ["Express.js"]
+    },
+    {
+      "keywords": ["MySQL"]
+    },
+    {
+      "keywords": ["MongoDB"]
+    },
+    {
+      "keywords": ["Git"]
+    },
+    {
+      "keywords": ["React/Next.js/Astro"]
+    },
+    {
+      "keywords": ["React Native"]
+    },
+    {
+      "keywords": ["FastAPI"]
+    },
+    {
+      "keywords": ["AWS/CloudFront/EC2/S3"]
+    }
+  ],
+  "languages": [
+    {
+      "language": "English",
+      "fluency": "Fluent"
+    }
+  ],
+  "interests": [
+    {
+      "name": "Wildlife",
+      "keywords": ["Ferrets", "Unicorns"]
+    }
+  ],
+  "references": [
+    {
+      "name": "Jane Doe",
+      "reference": "Reference…"
+    }
+  ],
+  "projects": [
+    {
+      "name": "CETAPP",
+      "isActive": true,
+      "startDate": "2024-05-15",
+      "endDate": "2025-05-19",
+      "description": "Centro de Estudios Tributarios.",
+      "highlights": ["React", "React Native", "Expo", "Typescript", "Next.js", "Python", "FastAPI"],
+      "url": "https://cetapp.ceta.org.co/"
+    },
+    {
+      "name": "BoaVista",
+      "isActive": true,
+      "startDate": "2023-12-10",
+      "endDate": "2023-12-13",
+      "description": "Landing Page enfocada en la atracción de turistas del extranjero.",
+      "highlights": ["Astro", "Typescript", "Tailwind CSS"],
+      "url": "https://project.com/"
+    },
+    {
+      "name": "POV",
+      "isActive": true,
+      "startDate": "2023-10-05",
+      "endDate": "2023-11-01",
+      "description": "¡POV la plataforma que transforma la interacción social!",
+      "highlights": [
+        "React",
+        "Javascript",
+        "Next.js",
+        "Node.js",
+        "Express.js",
+        "Socket.io"
+      ],
+      "url": "https://pov-chat.netlify.app/"
+    },
+    {
+      "name": "Dashboard",
+      "isActive": true,
+      "startDate": "2023-12-07",
+      "endDate": "2023-12-31",
+      "description": "Gestion de control de ventas y compras personalizadas.",
+      "highlights": [
+        "Next.js",
+        "React",
+        "Typescript",
+        "Tailwind CSS",
+        "PostgreSQL"
+      ],
+      "url": "https://github.com/montoyitadevelp/nextjs-dashboard"
+    },
+    {
+      "name": "ChatApp",
+      "isActive": true,
+      "startDate": "2019-01-01",
+      "endDate": "2021-01-01",
+      "description": "Aplicación de mensajeria en tiempo real y registro de usuarios.",
+      "highlights": [
+        "React",
+        "Javascript",
+        "Tailwind CSS",
+        "Node.js",
+        "MongoDB",
+        "Socket.io"
+      ],
+      "url": "https://github.com/montoyitadevelp/Mongo-Socket-React"
+    },
+    {
+      "name": "Teletubbie",
+      "isActive": true,
+      "startDate": "2019-01-01",
+      "endDate": "2021-01-01",
+      "description": "Alquilar tu lugar favorito para tus pasatiempos, ahora no es problema con Teletubbie",
+      "highlights": ["React", "Typescript", "NextUI", "Supabase"],
+      "url": "https://github.com/montoyitadevelp/Teletubie"
+    }
+  ]
+}

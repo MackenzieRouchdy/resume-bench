@@ -1,0 +1,256 @@
+{
+  "$schema": "https://raw.githubusercontent.com/jsonresume/resume-schema/v1.0.0/schema.json",
+  "basics": {
+    "name": "Konrad Odell",
+    "label": "Staff Engineer, Architecture · Applied AI & Healthcare Data",
+    "email": "[email redacted]",
+    "url": "https://konradodell.com",
+    "summary": "I've been shipping software for twenty years and setting technical direction since 2018. I'm on the architecture team at Moxe Health, a HIPAA-regulated clinical data exchange (joined 2022, architecture team since 2024), working on the Databricks lakehouse, FHIR pipelines, and evaluating LLM and agent approaches against real clinical and billing workloads. On my own time I built and run ElectricityFinder, which runs an LLM extraction pipeline in production in a regulated market, and the tooling I build with: MCP servers, agent skills, and evaluation harnesses. I build with coding agents in a worker and verifier loop: a separate agent with fresh context has to prove the work runs before I accept it.",
+    "location": {
+      "city": "Dallas-Fort Worth",
+      "region": "TX",
+      "country": "US"
+    },
+    "profiles": [
+      {
+        "network": "GitHub",
+        "username": "konradish",
+        "url": "https://github.com/konradish"
+      },
+      {
+        "network": "LinkedIn",
+        "username": "konrad-odell",
+        "url": "https://www.linkedin.com/in/konrad-odell/"
+      }
+    ]
+  },
+  "skills": [
+    {
+      "name": "Applied AI & Evaluation",
+      "keywords": [
+        "Production LLM pipelines",
+        "AI coding agents as production build tools",
+        "Multi-agent orchestration",
+        "MCP servers & tool integrations",
+        "Reusable agent skills / sub-agents",
+        "Retrieval & hybrid semantic search",
+        "Multi-provider routing (Anthropic, AWS Bedrock, Google, local open-weight)",
+        "Custom eval harnesses",
+        "LLM-as-judge gates",
+        "Worker/verifier separation",
+        "Local inference & LoRA fine-tuning"
+      ]
+    },
+    {
+      "name": "Healthcare & Regulated Domains",
+      "keywords": [
+        "HIPAA",
+        "FHIR",
+        "quality measures",
+        "Clinical data processing",
+        "PII governance",
+        "PUCT / CAN-SPAM / TDPSA"
+      ]
+    },
+    {
+      "name": "Languages",
+      "keywords": [
+        "Python",
+        "TypeScript",
+        "Java",
+        "SQL",
+        "JavaScript",
+        "Bash"
+      ]
+    },
+    {
+      "name": "Data, Cloud & Delivery",
+      "keywords": [
+        "Databricks (Unity Catalog, Genie, Lakehouse)",
+        "Iceberg",
+        "DuckDB",
+        "Vector databases",
+        "AWS (API Gateway, Lambda, EKS, RDS, S3)",
+        "Cloudflare (Workers, D1, Tunnels)",
+        "Event-driven architecture (NATS)",
+        "Docker",
+        "Kubernetes",
+        "GitHub Actions",
+        "Blue/green deploys"
+      ]
+    },
+    {
+      "name": "Working familiarity",
+      "keywords": [
+        "Trino",
+        "dbt",
+        "HL7 v2",
+        "Supabase"
+      ]
+    }
+  ],
+  "work": [
+    {
+      "name": "Moxe Health",
+      "position": "Staff Engineer, Architecture",
+      "url": "https://moxehealth.com",
+      "startDate": "2024-01",
+      "summary": "Architect for a B2B healthcare data interchange platform (HIPAA-regulated clinical data at scale), focused on data-platform capability, applied-AI evaluation, and cross-team technical coordination.",
+      "highlights": [
+        "Identified, scoped, and validated applied-AI opportunities against real clinical and financial workloads, including a multimodal LLM proof of concept that recovered $300K in invoices that would otherwise have taken manual review to find",
+        "Published a Claude Code skill that diagnoses production incidents from Grafana logs and traces, including a Jira template that requests the production observability access it needs; adopted by multiple teammates",
+        "At an executive's request, evaluated moving a production document-ingestion LLM pipeline to another model provider: benchmarked alternatives on sampled documents and documented the migration path",
+        "Designed a FHIR-to-template clinical document generation pipeline",
+        "Partnered on the Databricks lakehouse (Unity Catalog governance, self-service analysis tooling) and coordinated architecture reviews for a large-scale clinical lakehouse migration off a legacy external provider",
+        "Coordinated architecture decisions across data platform, clinical retrieval, and revenue-operations functions, presenting tradeoffs to engineers and senior leadership; coached senior engineers on architectural thinking and mentored across disciplines",
+        "Driving canary deploys, smoke tests, and auto-rollback as first-class patterns in the new platform architecture (in progress)"
+      ],
+      "keywords": [
+        "Healthcare",
+        "HIPAA",
+        "FHIR",
+        "Applied AI",
+        "Databricks",
+        "Lakehouse",
+        "Java",
+        "Python",
+        "NATS",
+        "AWS",
+        "CI/CD"
+      ]
+    },
+    {
+      "name": "Moxe Health",
+      "position": "Senior Software Engineer / Team Lead",
+      "url": "https://moxehealth.com",
+      "startDate": "2022-09",
+      "endDate": "2024-01",
+      "summary": "Led the consent-management service team on a HIPAA-regulated B2B clinical data interchange platform; owned delivery and deploy safety, and co-owned the service architecture.",
+      "keywords": [
+        "Java",
+        "Spring Boot",
+        "NATS",
+        "Blue/green deployment",
+        "CI/CD",
+        "HIPAA"
+      ],
+      "highlights": [
+        "Led consent-management service team (Java, Spring Boot, NATS) with zero-downtime blue/green deployment",
+        "Ran the team's delivery cadence and code reviews"
+      ]
+    },
+    {
+      "name": "Cognizant Softvision → Discover Financial Services",
+      "position": "Senior Software Engineer II",
+      "startDate": "2021-08",
+      "endDate": "2022-09",
+      "summary": "Built card-tracking API ingesting USPS and internal events on Spring Boot microservices in a regulated financial-services environment.",
+      "highlights": [
+        "Introduced contract-test pipeline (WireMock + Pact) to catch breaking API changes pre-production",
+        "Partnered with DevOps on Helm-based release process, reducing deploy time from 40 to 8 minutes"
+      ],
+      "keywords": [
+        "Spring Boot",
+        "OpenShift",
+        "Helm",
+        "Elasticsearch",
+        "Contract Testing"
+      ]
+    },
+    {
+      "name": "Nearstar Inc.",
+      "position": "Senior Software Engineer → VP of Research",
+      "startDate": "2010-09",
+      "endDate": "2021-08",
+      "summary": "Legacy modernization, Docker adoption, CI/CD implementation, and performance optimization; grew from senior IC to leading technical direction as VP of Research (2018-2021).",
+      "highlights": [
+        "Dockerized monolith suite enabling per-customer configuration and a SaaS pivot",
+        "Optimized multithreaded PDF loader during COVID spike: +260% throughput, backlog cleared in 36 hours"
+      ],
+      "keywords": [
+        "Java",
+        "Spring",
+        "Docker",
+        "Jenkins",
+        "Legacy Modernization"
+      ]
+    },
+    {
+      "name": "ClubCorp",
+      "position": "Software Developer",
+      "startDate": "2001-06",
+      "endDate": "2008-07",
+      "summary": "Mainframe to Oracle migration; built authentication framework with salted password hashing."
+    }
+  ],
+  "projects": [
+    {
+      "name": "ElectricityFinder",
+      "url": "https://electricityfinder.online",
+      "summary": "Solo-built service that helps Texans find an electricity plan: identified the niche, wrote the spec, obtained the broker license, and shipped it to production in a regulated domain.",
+      "highlights": [
+        "LLM plan-document extraction pipeline with checks at ingest: extractions that fail cross-contamination or confidence checks are rejected or flagged before they can be priced",
+        "Full stack solo: Cloudflare Workers + D1, React/TypeScript frontend, Smart Meter Texas usage integration",
+        "Registered PUCT electricity broker (BR260062); PUCT disclosure, CAN-SPAM, and TDPSA retention compliance implemented and tested",
+        "Golden set of hand-checked EFL PDFs that extraction changes are re-run against, plus a price check of every plan at 500, 1,000 and 2,000 kWh against its Power to Choose listing"
+      ],
+      "keywords": [
+        "LLM Extraction",
+        "Cloudflare Workers",
+        "D1",
+        "TypeScript",
+        "Regulated Domain",
+        "Product Ownership"
+      ]
+    },
+    {
+      "name": "Agentic Engineering Estate",
+      "summary": "A working multi-agent development system used daily to build and verify the projects on this page: the practice behind treating AI coding agents as production build tools.",
+      "highlights": [
+        "Reusable building blocks: a library of agent skills (usage-instrumented and pruned by how often each one fires), deterministic hooks, MCP servers and tool adapters in daily production use, and sub-agent/workflow orchestration patterns",
+        "Custom eval harnesses rather than vibes: an own-commit SWE-bench-style benchmark for scoring local and frontier models on real repository work, plus adversarial-eval and domain-specific benches. Caught a model reading the answer from git history, closed the leak, and re-audited all 122 prior runs",
+        "Deterministic orchestration with worker/verifier separation: a separate agent with fresh context has to prove a fix runs before it's accepted; deploys stayed human-approved",
+        "Belief-state engine pairing LLM extraction with deterministic code judges, over a hybrid lexical + semantic search layer",
+        "Multi-provider routing in practice (Anthropic, AWS Bedrock, Google, and local open-weight models behind one gateway), plus local serving and LoRA fine-tuning on consumer hardware"
+      ],
+      "keywords": [
+        "Claude Code",
+        "MCP",
+        "Multi-Agent Orchestration",
+        "Eval Harnesses",
+        "LLM-as-Judge",
+        "Python",
+        "llama.cpp"
+      ]
+    }
+  ],
+  "education": [
+    {
+      "institution": "UT Dallas",
+      "area": "Computer Science",
+      "studyType": "B.S.",
+      "honors": "Cum Laude",
+      "endDate": "2010-08"
+    }
+  ],
+  "publications": [
+    {
+      "name": "I Built a Factory Control Plane for AI Agents in One Afternoon",
+      "publisher": "konradodell.com",
+      "releaseDate": "2026-03-22",
+      "url": "https://konradodell.com/blog/dispatch-factory-dashboard.html"
+    },
+    {
+      "name": "Stop Getting Attached to Your AI Tooling",
+      "publisher": "konradodell.com",
+      "releaseDate": "2026-02-07",
+      "url": "https://konradodell.com/blog/compostable-patterns.html"
+    },
+    {
+      "name": "The Rutter Pattern: AI Memory Through Continuous Refinement",
+      "publisher": "konradodell.com",
+      "releaseDate": "2025-12-21",
+      "url": "https://konradodell.com/blog/rutter-pattern.html"
+    }
+  ]
+}

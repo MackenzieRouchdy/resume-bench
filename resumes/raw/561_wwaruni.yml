@@ -1,0 +1,167 @@
+# If you have a `resume.json` file, copy it into `_data` and delete this file.
+# If you don't have a JSON Resume you can just edit this YAML file instead.
+# See also: <https://jsonresume.org/>.
+basics:
+  name: "Waruni Wickramanayake"
+  label: "Senior Full Stack Developer"
+  picture: "http://waruniwickramanayake.com/assets/img/Waruni.jpg"
+  email: "[email redacted]"
+  phone: "[redacted]"
+  website: "http://waruniwickramanayake.com"
+  summary: >
+    A Web Development professional with more than 10 years experience in the design, programming, delivery and 
+    implementation of solutions and new products, functionality, customisations and optimisations for clients 
+    in the Banking, Telecommunication, Media, HR, Employment, Education industries.
+    Passionate about improving customer experience through technologies, I enjoy using NodeJs, ReactJs to develop web applications. 
+    I am a proven performer who is prepared to go the extra mile, eager to learn and confident in my ability and 
+    experience. I’m a continuous learner. 
+
+  location:
+    address: "[redacted]"
+    postalCode: "[redacted]"
+    city: "Melbourne"
+    countryCode: "AUS"
+    region: "VIC"
+  profiles:
+    - network: "Twitter"
+      username: "WaruniWick"
+      url: ""
+    - network: "LinkedIn"
+      username: "Waruni Wickramanayake"
+      url: ""
+work:
+  - company: "Nutrien Ag Solutions"
+    position: "Senior Software Engineer"
+    website: "https://www.nutrienagsolutions.com.au/"
+    startDate: "2021-08-23"
+    endDate: ""
+    summary: >
+      Nutrien Ag Solutions Australia is an integral part of the Australian agricultural industry operating for more than 150 years.
+    highlights:
+      - "Work on frontend development"
+      - "Create APIS to support new features"
+      - "Create Hasura mutations"
+
+  - company: "Payright"
+    position: "Senior Software Engineer"
+    website: "https://www.payright.com.au/"
+    startDate: "2019-07-01"
+    endDate: "2021-08-20"
+    summary: >
+      Payright is an Australian payment plan provider developed for merchants to accelerate return-on-effort and 
+      for making things more affordable to consumers, by spreading the cost of purchases over time.
+    highlights:
+      - "Built a customer portal both backend and frontend"
+      - "Adding functionality & bug fixes to the existing merchant portal"
+      - "Enhancements to the existing Ecommerce modules"
+
+  - company: "Catch Group Pvt Ltd"
+    position: "Senior Software Engineer"
+    website: "https://www.catch.com.au"
+    startDate: "2018-06-01"
+    endDate: "2019-07-01"
+    summary: >
+      The Catch Group provides online shopping stores and operates a customized delivery platform. It’s an online retailer.
+    highlights:
+      - "Maintain and add new features to existing back end systems"
+      - "Create maintainable APIs"
+      - "Support and help team members when needed"  
+
+  - company: "TIC Group Pvt Ltd – Solvup"
+    position: "Senior Software Engineer"
+    website: "https://ticgroup.com.au/"
+    startDate: "2015-06-01"
+    endDate: "2018-06-01"
+    summary: >
+      TIC Group has been providing services to the retail industry for over 25 years. 
+      Solvup is one of their product. Solvup is a platform which handles returned products at store counter, online and phone. Solvup provides services to vendors and repair agents to manage those returns easily and manage troubleshooting.
+    highlights:
+      - "Introduced event driven architecture and carried out the core development for the communication pack module by implementing 
+        front-end and back-end functionalities"
+      - "Provide support to Customer handling Team by fixing bugs and adding admin features to the legacy system"
+      - "Improve the performance of the legacy system"
+      - "Introduced SELENIUM testing tool and automated major sections in the case creation process" 
+      - "Knowledge sharing with team members by doing presentations"
+      - "Held meetings with Account Managers to gather requirements"
+      - "Extensive research carried out to identify suitable technologies"
+      - "SDK development"
+
+  - company: "Peazie Social Media"
+    position: "PHP Developer"
+    website: "https://peazie.com/"
+    startDate: "2012-06-01"
+    endDate: "2015-06-01"
+    summary: >
+     Peazie is a platform which can be used to create Social Media Campaigns that delivers on business objectives; database growth, customer 
+     acquisition, and sales. Peazie 2.0 platform transforms the smallest marketing team into the most empowered digital 
+     resource. Peazie’s all-in one platform saves marketing teams & agencies up to 78% of their campaign investments including 
+     development, design, production, insights and analytics. I joined the Peazie at its early stage which gave me an opportunity to work on most of the sections in the platform
+    highlights:
+      - "Implementation of Admin area funtionalities: Client management, campaigns management"
+      - "Restful API implementation"
+      - "Built offline services which use to generate reports."
+      - "Built a reporting section: which gives proper insights about the campaign performance, inbound traffic details, outbound traffic details , unique entry details , location details , browser and operating system details" 
+      - "Bug fixes on campaign builder."
+
+      
+
+volunteer:
+  - organization: "AI Cubed Academy"
+    position: "Teaching Assistant"
+    website: "http://www.ai3.academy"
+    startDate: "2019-08-01"
+    endDate: "2019-10-01"
+    summary: "AI Cubed helps children to explore, discover and prepare for the age of Artificial Intelligence"
+    highlights:
+      - "Helping kids to learn Robotic Programming"
+education:
+  - institution: "Sri Lanka Institute of Information Technology"
+    area: "Information Technology"
+    studyType: "Bachelor"
+    startDate: "2004-01-01"
+    endDate: "2008-12-31"
+    gpa: "3.6"
+
+skills:
+  - name: "Web Development"
+    level: "Master"
+    keywords:
+      - "ReactJs"
+      - "NodeJs"
+      - "PHP"
+      - "Ruby On Rails"
+      - "HTML5"
+      - "CSS3"
+      - "Javascript"
+  - name: "Databases"
+    level: "2/3"
+    keywords:
+      - "Mysql"
+      - "MongoDb"
+      - "Postgres"
+  - name: "Queue"
+    level: "3/3"
+    keywords:
+      - "RabbitMq"
+      - "Kafka"
+  - name: "Testing"
+    level: "2/3"
+    keywords:
+      - "PHPUnit"
+      - "Jest"
+      - "Cucumber"
+  - name: "PHP Frameworks"
+    level: "Master"
+    keywords:
+      - "Symfony 3"
+      - "Laravel"
+      - "CakePHP"
+      - "Zend"
+      - "Kohana"
+
+interests:
+  - name: "Swimming & Batminton"
+    keywords:
+      - ""
+      - ""
+

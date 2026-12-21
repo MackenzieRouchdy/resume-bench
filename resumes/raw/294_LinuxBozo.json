@@ -1,0 +1,262 @@
+{
+  "meta": {
+    "theme": "kendall"
+  },
+  "basics": {
+    "$schema": "https://raw.githubusercontent.com/jsonresume/resume-schema/v1.0.0/schema.json",
+    "label": "Engineering Leadership",
+    "name": "M. Adam Kendall",
+    "email": "[email redacted]",
+    "image": "https://avatars2.githubusercontent.com/u/723420?v=2&s=460",
+    "summary": "Engineering leader with 25+ years of experience solving complex technical challenges, largely in regulated industries. I build effective engineering teams by focusing on clear communication, measurable outcomes, and genuine mentorship. My approach combines practical technology choices with careful attention to costs - including extensive hands-on contributions to open-source projects over two decades. I believe in creating transparent work environments where teams understand both the technical and business context of their work.",
+    "profiles": [
+      {
+        "network": "github",
+        "username": "linuxbozo",
+        "url": "https://github.com/linuxbozo"
+      }
+    ]
+  },
+  "work": [
+    {
+      "name": "Truss",
+      "location": "San Francisco, CA (Remote)",
+      "position": "Technical Manager",
+      "url": "https://truss.works",
+      "startDate": "2023-01-09",
+      "summary": "Manager and lead strategist overseeing multiple government delivery teams, driving security compliance and engineering excellence across $10M+ worth of federal projects.",
+      "highlights": [
+        "Managed a cross-disciplinary team compromised of product, engineering, and research professionals, improving team collaboration and individual skill development",
+        "Turned around underperforming SEC project team by implementing transparent communication protocols, rebuilding client trust, and consistently meeting critical security and feature delivery milestones",
+        "Managed complex DoD insider threat system (SITH) security compliance, successfully obtaining IL5 environment ATO and coordinating external security bug bounty research",
+        "Authored thought leadership articles on engineering career development, driving organizational knowledge sharing"
+      ]
+    },
+    {
+      "name": "Puppet",
+      "location": "Portland, OR (Remote)",
+      "position": "Senior Manager of Engineering",
+      "url": "https://puppet.com",
+      "startDate": "2021-11-08",
+      "endDate": "2022-12-16",
+      "summary": "Directed multiple engineering teams within the Developer Services division, responsible for enterprise-wide SaaS infrastructure and CI/CD services supporting 1000+ developers, managing critical platform reliability and security.",
+      "highlights": [
+        "Provided strategic career mentorship to 12 engineers across skill levels, creating a robust talent development pipeline with consistent performance improvements",
+        "Spearheaded data center elimination initiative, migrating workloads to cloud infrastructure and generating approximately $250,000 in annual cost savings",
+        "Established platform services team from the ground up, defining product roadmap and implementing developer training on high-availability application best practices",
+        "Optimized CI/CD services team performance, achieving 10% reduction in release scheduling through targeted backlog prioritization"
+      ]
+    },
+    {
+      "name": "Truss",
+      "location": "San Francisco, CA (Remote)",
+      "position": "Managing Consulting Engineer",
+      "url": "https://truss.works",
+      "startDate": "2020-12-14",
+      "endDate": "2021-10-29",
+      "summary": "Led federal and commercial cloud transformation initiatives, directing engineering teams in modernizing legacy systems while maintaining strict security and compliance requirements.",
+      "highlights": [
+        "Managed specialized engineering team delivering comprehensive security scanning and build automation solutions for CMS CHIP and Medicaid Services",
+        "Developed and implemented strategic DevOps approach for CMS Medicaid and CHIP Business Information Systems (MACBIS), standardizing application team methodologies",
+        "Initiated DevOps community of practice, facilitating cross-team knowledge exchange that resulted in reduced tool proliferation and collaborative AWS cost optimization"
+      ]
+    },
+    {
+      "name": "Simple Finance",
+      "location": "Portland, OR (Remote)",
+      "position": "Staff Infrastructure Engineer",
+      "url": "https://simple.com",
+      "startDate": "2018-10-29",
+      "endDate": "2020-12-11",
+      "summary": "Headed platform engineering for a digital bank, leading infrastructure and security teams in maintaining PCI-DSS compliance while scaling financial services to 250,000+ customers.",
+      "highlights": [
+        "Architected migration strategy from custom AWS EC2 infrastructure to serverless Platform-as-a-Service, significantly enhancing operational resilience",
+        "Led platform services team of infrastructure and security engineers, driving technological innovation and team performance",
+        "Designed opinionated self-service infrastructure components to streamline resource provisioning across engineering teams",
+        "Strategically replaced legacy bespoke services with well-supported third-party solutions, improving system reliability",
+        "Enhanced core service monitoring through proactive alerting and forecasting mechanisms",
+        "Developed comprehensive contingency and disaster recovery procedures",
+        "Actively participated in critical on-call rotations to ensure immediate infrastructure service maintenance"
+      ]
+    },
+    {
+      "name": "18F/General Services Administration",
+      "location": "Washington, DC (Remote)",
+      "position": "DevOps Lead/Senior Platform Engineer",
+      "url": "https://18f.gsa.gov",
+      "startDate": "2015-11-16",
+      "endDate": "2018-10-19",
+      "summary": "Led DevOps transformation across federal engineering teams while architecting cloud.gov, GSA's first FedRAMP-authorized platform-as-a-service that revolutionized government cloud adoption.",
+      "highlights": [
+        "Established bi-weekly engineering 'office hours' to provide peer feedback and continuous improvement in DevOps strategies",
+        "Created professional DevOps development community of practice, elevating organizational technical expertise",
+        "Implemented organizational approach to prevent sensitive data exposure in public source code repositories",
+        "Designed and executed full automation pipeline for cloud.gov platform, incorporating infrastructure as code and continuous delivery methodologies",
+        "Maintained FedRAMP JAB provisional Authorization to Operate (ATO) through detailed compliance documentation",
+        "Provided comprehensive pre and post-sales engineering consulting for cloud.gov platform transition"
+      ]
+    },
+    {
+      "name": "Development Infostructure",
+      "location": "Arlington, VA (Remote)",
+      "position": "Principal Software Architect",
+      "url": "http://www.devis.com",
+      "startDate": "2010-09-20",
+      "endDate": "2015-11-06",
+      "summary": "Reporting to the VP of Engineering, shaped technical direction and security strategy for federal software delivery, leading agile teams in modernizing government applications while mentoring next-generation tech leaders."
+    },
+    {
+      "name": "Development Infostructure",
+      "location": "Arlington, VA (Remote)",
+      "position": "Software Engineer",
+      "url": "http://www.devis.com",
+      "startDate": "2001-06-26",
+      "endDate": "2010-09-20",
+      "summary": "Engineered mission-critical federal applications using evolving web technologies, transitioning legacy systems to modern architectures while maintaining 99.9% uptime."
+    },
+    {
+      "name": "Development Infostructure",
+      "location": "Arlington, VA (Remote)",
+      "position": "Network Operations Manager",
+      "url": "http://www.devis.com",
+      "startDate": "2000-11-10",
+      "endDate": "2001-06-26",
+      "summary": "Orchestrated 24/7 data center operations and mentored engineering talent while optimizing infrastructure costs across multiple federal contracts."
+    },
+    {
+      "name": "Development Infostructure",
+      "location": "Arlington, VA (Remote)",
+      "position": "Network and Security Engineer",
+      "url": "http://www.devis.com",
+      "startDate": "1999-10-25",
+      "endDate": "2000-11-10",
+      "summary": "Secured and maintained critical government web infrastructure, ensuring continuous operations across multiple federal agencies."
+    },
+    {
+      "name": "Norfolk Southern Railroad",
+      "location": "Roanoke, VA",
+      "position": "Senior Developer",
+      "url": "http://www.nscorp.com",
+      "startDate": "1998-07-06",
+      "endDate": "1999-10-22",
+      "summary": "Drove security and systems modernization for Fortune 500 railroad's technology infrastructure, bridging legacy and modern platforms."
+    },
+    {
+      "name": "Advance Auto Parts",
+      "location": "Roanoke, VA",
+      "position": "LAN Analyst",
+      "url": "http://corp.advanceautoparts.com",
+      "startDate": "1996-10-06",
+      "endDate": "1998-06-26",
+      "summary": "Pioneered company's first Internet and email presence, architecting secure infrastructure from ground up while expanding internal systems to support 2000+ retail locations."
+    },
+    {
+      "name": "Bank One Financial Card Services",
+      "location": "Columbus, OH",
+      "position": "System and Network Administrator",
+      "startDate": "1995-08-08",
+      "endDate": "1996-09-22",
+      "summary": "Managed mission-critical check processing infrastructure processing millions in daily transactions, ensuring 24/7 reliability of specialized banking systems, consisting of UNIX and optical scanning and automated silo storage hardware."
+    }
+  ],
+  "education": [
+    {
+      "institution": "American InterContinental University",
+      "startDate": "2002-04-28",
+      "endDate": "2004-06-04",
+      "area": "Major: Visual Communication, Digital Design",
+      "studyType": "Bachelor of Fine Arts, Magna Cum Laude",
+      "courses": []
+    }
+  ],
+  "publications": [
+    {
+      "name": "Python and Zope in the EZRO CMS",
+      "publisher": "python.org",
+      "releaseDate": "2004-06-02",
+      "url": "http://legacy.python.org/about/success/ezro/"
+    }
+  ],
+  "skills": [
+    {
+      "name": "Soft skills",
+      "keywords": [
+        "Leadership and team mentorship",
+        "Career development",
+        "Communication and collaboration in cross-functional teams",
+        "Strategic planning and execution"
+      ]
+    },
+    {
+      "name": "Agile Project Management",
+      "keywords": [
+        "Scrum",
+        "Kanban",
+        "Jira"
+      ]
+    },
+    {
+      "name": "Programming Languages",
+      "keywords": [
+        "shell",
+        "Groovy",
+        "Golang",
+        "JavaScript",
+        "Python",
+        "PHP"
+      ]
+    },
+    {
+      "name": "Backends",
+      "keywords": [
+        "Flask",
+        "nodejs",
+        "Wordpress"
+      ]
+    },
+    {
+      "name": "Operating Systems",
+      "keywords": [
+        "Mac OSX",
+        "Linux",
+        "Unix",
+        "BSD"
+      ]
+    },
+    {
+      "name": "Cloud",
+      "keywords": [
+        "AWS",
+        "GCP"
+      ]
+    },
+    {
+      "name": "Infrastructure",
+      "keywords": [          
+        "Docker",
+        "Kubernetes",
+        "terraform",
+        "Ansible",
+        "CloudFoundry"
+      ]
+    }
+  ],
+  "interests": [
+    {
+      "name": "Hardware",
+      "keywords": [
+        "3D printing",
+        "Arduino",
+        "RaspberryPi"
+      ]
+    },
+    {
+      "name": "Hobbies",
+      "keywords": [
+        "Quadcopters",
+        "Homebrewing",
+        "BBQ"
+      ]
+    }
+  ]
+}

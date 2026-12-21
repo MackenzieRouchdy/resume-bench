@@ -1,0 +1,159 @@
+{
+  "basics": {
+    "name": "Satria Bagus Wicaksono",
+    "email": "[email redacted]",
+    "phone": "",
+    "website": "https://satriabw.dev",
+    "summary": "Software Engineer | Applied Deep Learning | Research",
+    "location": {
+      "address": "",
+      "postalCode": "",
+      "city": "Hasselt",
+      "countryCode": "BE",
+      "region": ""
+    },
+    "profiles": [
+      {
+        "network": "Google Scholar",
+        "username": "",
+        "url": "https://scholar.google.com/citations?user=k3686FsAAAAJ&hl=en"
+      },
+      {
+        "network": "GitHub",
+        "username": "satriabw",
+        "url": "https://github.com/satriabw"
+      },
+      {
+        "network": "LinkedIn",
+        "username": "satriabw",
+        "url": "https://www.linkedin.com/in/satriabw/"
+      }
+    ]
+  },
+  "work": [
+    {
+      "company": "IMOB, Hasselt University",
+      "position": "Research Software Engineer",
+      "website": "https://www.uhasselt.be/imob",
+      "startDate": "2025-01",
+      "endDate": "",
+      "summary": "Building AI systems for traffic safety under the VITRONIC Research Chair.",
+      "highlights": [
+        "Developed real-time traffic violation detection pipeline running at 44 FPS on edge hardware",
+        "Implemented monocular camera calibration achieving ~20 cm spatial accuracy",
+        "Building multimodal deep learning system combining trajectory and video features for violation classification",
+        "Developing agentic AI workflows for human-in-the-loop violation review"
+      ]
+    },
+    {
+      "company": "OY! Indonesia",
+      "position": "Software Engineer",
+      "website": "https://oyindonesia.com",
+      "startDate": "2020-06",
+      "endDate": "2022-07",
+      "summary": "Maintained and developed B2B payment and disbursement systems.",
+      "highlights": [
+        "Built integration between ministry of home affairs payroll system and 26 regional development banks",
+        "Designed hold disbursement feature processing ~30k transactions per month with near-zero downtime",
+        "Led a team of three to develop open banking API for bank account statement retrieval"
+      ]
+    },
+    {
+      "company": "STOQO",
+      "position": "Software Engineer",
+      "website": "",
+      "startDate": "2019-01",
+      "endDate": "2020-04",
+      "summary": "Built warehouse management and inventory systems.",
+      "highlights": [
+        "Designed and implemented order forecasting system, saving ~10% of manual inventory planning time",
+        "Built inventory return system reducing human error in tracking by 50%"
+      ]
+    },
+    {
+      "company": "Tokopedia",
+      "position": "Software Engineer",
+      "website": "https://tokopedia.com",
+      "startDate": "2018-06",
+      "endDate": "2018-08",
+      "summary": "Maintained and improved payment infrastructure.",
+      "highlights": [
+        "Reduced downtime on virtual account payment system by implementing a gateway relay",
+        "Improved security by implementing OTP authentication on credit card payments"
+      ]
+    }
+  ],
+  "education": [
+    {
+      "institution": "Università degli Studi di Padova",
+      "area": "Master of Data Science",
+      "studyType": "",
+      "startDate": "",
+      "endDate": "2023",
+      "gpa": null,
+      "courses": []
+    },
+    {
+      "institution": "Universitat Politècnica de Catalunya / Université libre de Bruxelles",
+      "area": "M.S. in Big Data Management and Analytics",
+      "studyType": "",
+      "startDate": "",
+      "endDate": "2022",
+      "gpa": null,
+      "courses": []
+    },
+    {
+      "institution": "University of Indonesia",
+      "area": "B.S. in Computer Science",
+      "studyType": "",
+      "startDate": "",
+      "endDate": "2015",
+      "gpa": null,
+      "courses": []
+    }
+  ],
+  "skills": [
+    { "name": "ML Engineering", "keywords": ["PyTorch", "VideoMAE", "MLflow", "DVC", "ONNX"] },
+    { "name": "Computer Vision", "keywords": ["RT-DETR", "ByteTrack", "Camera Calibration", "BEV Analytics", "OpenCV"] },
+    { "name": "Data Engineering", "keywords": ["DuckDB", "Parquet", "Python", "PostgreSQL"] },
+    { "name": "Infrastructure", "keywords": ["GCP", "Docker", "Linux", "VSCode Remote-SSH"] },
+    { "name": "Software Engineering", "keywords": ["Python", "Golang", "Rust", "Django", "FastAPI"] }
+  ],
+  "languages": [
+    { "language": "Indonesian", "fluency": "Native" },
+    { "language": "English", "fluency": "C2 Proficient" }
+  ],
+  "publications": [
+    {
+      "name": "A Real-Time Pipeline for Traffic Violation Detection and Analysis Using Monocular Video",
+      "publisher": "IEEE Intelligent Vehicles Symposium (IV) 2026",
+      "releaseDate": "2026",
+      "website": "https://github.com/satriabw/traffic-analysis",
+      "summary": "End-to-end real-time traffic violation detection framework operating in world coordinates via monocular camera calibration, achieving 44 FPS and ~20 cm spatial accuracy."
+    },
+    {
+      "name": "A Survey on Traffic Violations Prediction with Deep Learning",
+      "publisher": "Transportation Research Procedia, vol. 91 (TRANSCODE 2025)",
+      "releaseDate": "2025",
+      "website": "https://doi.org/10.1016/j.trpro.2025.10.029",
+      "summary": "Systematic survey of deep learning methods for traffic violation prediction, identifying key trends and open challenges."
+    },
+    {
+      "name": "Parking Availability Prediction using Deep Learning approaches: TCN and TimesNet",
+      "publisher": "Book Chapter (RAISE Project, EU Grant No. 101058479)",
+      "releaseDate": "2025",
+      "website": "https://doi.org/21.T15999/raise/96",
+      "summary": "Comparative study of TCN and TimesNet for parking occupancy prediction across 16 parking spaces in Spain."
+    }
+  ],
+  "presentations": [
+    {
+      "name": "A Survey on Traffic Violations Prediction with Deep Learning",
+      "event": "TRANSCODE 2025",
+      "date": "2025",
+      "location": "",
+      "description": ""
+    }
+  ],
+  "portfolio": []
+}

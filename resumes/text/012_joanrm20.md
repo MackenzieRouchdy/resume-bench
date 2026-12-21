@@ -1,0 +1,93 @@
+# Jose Ramirez Mora
+
+**Staff Software Engineer**
+
+<https://joanrm20.me> | Amsterdam, NL
+
+- **LinkedIn**: [joanrm20](https://www.linkedin.com/in/joanrm20)
+- **Github**: [joanrm20](https://github.com/joanrm20)
+- **X**: [joanrm20](https://x.com/Joanrm20)
+
+## Experience
+
+### Staff Frontend Engineer — Personio (2025-10-01 – Present)
+
+- Removed a recurring source of architectural drift in my domain by moving its data access onto the company GraphQL layer, retiring 20+ legacy REST endpoints across 5+ entities without pausing feature delivery.
+- Gave 4+ product domains one shared way to integrate company-wide group management by defining and owning its frontend integration model.
+- Led the components my domain provides on top of the design system, giving teams a consistent UX and stable, battle-tested access to our data.
+- Cut p75 LCP by 21% on high-traffic surfaces, measured in real-user monitoring, by removing unused JavaScript and redrawing bundle boundaries.
+
+### Lead Frontend Engineer — Personio (2023-11-01 – 2025-10-01)
+
+- Unblocked feature development for 5+ frontend applications by leading their migration off a legacy monolith, where changes had become slow, risky and in some cases impractical.
+- Delivered the company-wide UI rebrand for my domain with full parity at launch, coordinating 12+ stakeholders and running a parallel-UI release.
+- Let multiple product teams ship location-based features without each integrating third-party services, by designing shared geolocation and mapping infrastructure.
+- Established a recurring frontend architecture forum that teams use to align on shared decisions.
+
+### Staff Frontend Engineer — DAZN (2022-04-01 – 2023-10-31)
+
+- Gave multiple teams consistent validation and version control for content models by designing and building governance tooling for the headless CMS.
+- Decoupled landing-page layout from frontend release cycles by leading the move to Server-Driven UI on Next.js.
+- Improved brand consistency and accessibility and reduced UI build time across 3+ frontend teams by driving design-system adoption through guidance and code review.
+- Made CI feedback more reliable for a large monorepo, and cut manual publishing errors and version drift by standardizing automated release workflows for cross-team libraries.
+
+### Senior Frontend Engineer — DAZN (2021-05-01 – 2022-03-01)
+
+- Established the atomic component patterns adopted across DAZN's web applications by leading core design-system components and design tokens, including token naming standards.
+- Gave product surfaces one consistent way to format dates, times and currencies by building shared internationalization utilities.
+- Presented architecture proposals to the frontend guild and technical council.
+
+### Frontend Tech Lead — Travix (2019-06-01 – 2021-04-01)
+
+- Reduced duplicated implementation across 4+ product teams by aligning their frontend architecture and consolidating common patterns into shared libraries.
+- Technically led a product team through development cycles and mentored engineers inside and outside the company.
+- Performance guild member, contributing to the organisation's frontend strategy.
+
+### Senior Frontend Engineer — Travix (2019-03-01 – 2019-06-01)
+
+- Designed the Node.js backend-for-frontend service that became the platform-wide standard.
+- Aligned logging standards company-wide by creating the shared server- and client-side logging library.
+
+### Frontend Engineer — Travix (2018-03-01 – 2019-03-01)
+
+- Set up frontend observability metrics and maintained the observability services written in Go, while working in the product team for cross-sell products.
+
+### Full Stack Team Lead — First Factory (2013-06-01 – 2018-12-01)
+
+- Led development teams for NYC clients, owning web-application architecture decisions across projects; mentored engineers across teams.
+- Built 0-to-1 prototypes for mobile and web products, taking several into React, Angular and Node.js production applications.
+- Contributed to practice-management software for healthcare providers (Angular, C#).
+
+### Software Engineer — GBSYS and 3WV (2010 – 2013)
+
+- ASP.NET web applications and C# desktop software.
+
+## Education
+
+- **Universidad Fidelitas** — Bachelor Computer Science (2008-04-01 – 2011-04-01)
+
+## Skills
+
+- **Frontend**: TypeScript, React, Next.js, React Native, Design systems, Storybook, Testing (Jest), Web performance (RUM, bundling)
+- **Platform and tooling**: Micro-frontends, Monorepo CI (GitHub Actions), Release automation, Observability
+- **Backend and data**: Node.js, GraphQL, REST
+- **Familiar**: AWS, Docker, Terraform, Python
+
+## Projects
+
+### [Storybook Paddings Addon](https://github.com/rbardini/storybook-addon-paddings)
+
+An addon to preview components with different surrounding white space.
+
+## Awards
+
+- Travix Talent Trail Winner 2019 — 2019-10-01 — Travix
+
+## Languages
+
+- English — Full professional proficiency
+- Spanish — Native speaker
+
+## Interests
+
+- User experience

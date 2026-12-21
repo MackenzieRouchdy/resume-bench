@@ -1,0 +1,156 @@
+---
+
+basics:
+    name: "Joshua Harlow"
+    label: "Senior Staff Software Engineer"
+    email: "[email redacted]"
+    phone: "[redacted]"
+    summary: |
+      Highly talented engineer with many years of experience in distributed
+      systems, web systems, cloud platforms, opensource sofware and even some
+      artifical intelligence mixed in (a master of some). I am always looking
+      to learn and apply new technologies, new patterns and build systems
+      and tooling (especially at scale). I enjoy helping others (junior
+      and senior) become all that they can be and am happy (and willing
+      and able) to lead others as needed. Overall I am looking for cloud
+      and distributed systems experience at scale (possibly even some
+      artifical intelligence applications thrown in for good
+      measure) and enjoy working with smart and talented other engineers
+      and even some management as needed ;)
+    location:
+      address: "[redacted]"
+      postalCode: "[redacted]"
+      city: "Campbell"
+      countryCode: "US"
+      region: "California"
+    profiles:
+      - network: "LinkedIn"
+        username: "jshharlow"
+        url: "https://www.linkedin.com/in/jshharlow/"
+      - network: "Facebook"
+        username: "jshharlow"
+        url: "https://www.facebook.com/jshharlow"
+      - network: "Twitter"
+        username: "jshharlow"
+        url: "https://twitter.com/jshharlow"
+
+awards: []
+
+education:
+  # NOTE: Keeping this ordered oldest -> newest
+  - institution: "S.U.N.Y. Cobleskill"
+    area: "Computer Science"
+    studyType: "Associates (Transferred to Clarkson University)"
+    gpa: "3.94/4.0"
+    startDate: "2000-08-31"
+    endDate: "2002-12-31"
+    courses: []
+  - institution: "Clarkson University"
+    area: "Computer Science (Minor in Mathematics)"
+    studyType: "Bachelor"
+    gpa: "3.5/4.0"
+    startDate: "2003-01-01"
+    endDate: "2005-05-31"
+    courses: []
+    notes: "Graduated with Honors."
+  - institution: "Rochester Institute of Technology"
+    area: "Computer Science (Specialization in AI)"
+    studyType: "Masters"
+    gpa: "3.8/4.0"
+    startDate: "2005-09-01"
+    endDate: "2007-05-31"
+    courses: []
+    thesis: Mutually Adaptive Distributed Heterogeneous
+            Agents for Data Classification.
+    thesis_url: "http://scholarworks.rit.edu/theses/7888/"
+
+interests: []
+
+languages:
+   - language: English
+     fluency: Fluent
+   # This seems odd to put computer languages in here, but whatever they
+   # are languages, haha
+   - language: Python
+     fluency: Fluent
+   - language: Java
+     fluency: Fluent (but rusty)
+   - language: C/C++
+     fluency: Fluent (but rusty)
+   - language: C#
+     fluency: Fluent (but very rusty)
+   - language: Ruby
+     fluency: Intermediate (but very rusty)
+
+projects: []
+publications: []
+references: []
+skills: []
+volunteer: []
+
+work:
+  # NOTE: Keeping this ordered oldest -> newest
+  - company: "S.U.N.Y. Research Foundation"
+    location: "Cobleskill, NY"
+    position: "Tutor"
+    startDate: "2001-01-01"
+    endDate: "2002-05-01"
+    summary: |
+      Tutored students in classes such as computer networking, computer
+      programming, mathematics, database design, web
+      design, psychology, and sociology.
+  - company: "IBM"
+    location: "Poughkeepsie, NY"
+    position: "Intern"
+    website: "http://www.ibm.com/"
+    startDate: "2005-05-01"
+    endDate: "2005-09-14"
+    summary: |
+      TODO...
+    highlights:
+      - Independently developed a Python GUI tool for automated
+        z/OS websphere remote testing.
+      - Exposure to Python, wxPython, Jython, z/OS, remote
+        scripting, test-driven development.
+  - company: "Intel"
+    location: "Folsom, CA"
+    position: "Intern"
+    website: "http://www.intel.com/"
+    startDate: "2006-06-01"
+    endDate: "2006-09-14"
+    summary: |
+      TODO...
+    highlights:
+      - Solely designed and developed a mixed language Ruby, C# tool and
+        framework designed to analyze internal graphics instruction
+        files created by the silicon validation team.
+      - Exposure to Ruby, plug-in based development, Ruby
+        and C# interoperation.
+  - company: "Yahoo!"
+    location: "Sunnyvale, CA"
+    position: "Senior Staff Software Engineer"
+    prior_positions:
+      - "Junior Software Engineer"
+      - "Senior Software Engineer"
+      - "Staff Software Engineer"
+    website: "http://www.yahoo.com/"
+    startDate: "2007-08-27"
+    endDate: "2016-03-14"
+    summary: |
+      TODO...
+    highlights: []
+  - company: "GoDaddy"
+    location: "Sunnyvale, CA"
+    position: "Senior Staff Software Engineer"
+    website: "http://www.godaddy.com/"
+    startDate: "2016-04-01"
+    summary: |
+      TODO...
+    highlights: []
+
+meta:
+    # TODO: we might need to modify this locally since changes into this schema
+    # take forever and it has a somewhat not-perfect format (especially for
+    # myself).
+    canonical: "https://raw.githubusercontent.com/jsonresume/resume-schema/v1.0.0/schema.json"
+    version: "v1.0.0"

@@ -1,0 +1,405 @@
+{
+  "basics": {
+    "name": "Daniel Anchondo",
+    "label": "Software Engineer · AI-Native Developer & Tech Lead",
+    "image": "/me.webp",
+    "email": "[email redacted]",
+    "phone": "[redacted]",
+    "url": "https://daniel-anchondo.com",
+    "summary": "Software Engineer with 5+ years building high-performance products with React, Next.js, TypeScript, and Python. AI-native developer: I build custom MCP servers, Skills, and agentic workflows (Claude Code, Cursor) and ship LLM features to production. As a Tech Lead, I've driven AI adoption to accelerate delivery without sacrificing quality.",
+    "location": {
+      "postalCode": "[redacted]",
+      "city": "Coahuila",
+      "countryCode": "MX",
+      "region": "México"
+    },
+    "profiles": [
+      {
+        "network": "LinkedIn",
+        "username": "daniel-anchondo",
+        "url": "https://linkedin.com/in/daniel-anchondo"
+      },
+      {
+        "network": "GitHub",
+        "username": "DanielAF07",
+        "url": "https://github.com/DanielAF07"
+      }
+    ]
+  },
+  "work": [
+    {
+      "name": "Gluo/Orium",
+      "position": "Full-Stack Developer",
+      "url": "https://orium.com/",
+      "startDate": "2025-01-20",
+      "endDate": null,
+      "summary": "Building the main site and promotional pages for a client with NextJS, TailwindCSS, and Contentful as a CMS. I drive AI-augmented development across the team — building custom MCP servers and Skills with Claude Code and Cursor to standardize and accelerate our workflow while keeping quality high.",
+      "highlights": [
+        "Built custom MCP servers and Skills to standardize AI-augmented workflows across the team.",
+        "Accelerated delivery by introducing agentic coding practices (Claude Code, Cursor) without sacrificing quality.",
+        "Built reusable, content-driven components integrated with Contentful CMS."
+      ]
+    },
+    {
+      "name": "We Book You",
+      "position": "Tech Lead / Front-End Developer",
+      "url": "https://www.webookyou.com/",
+      "startDate": "2023-11-02",
+      "endDate": "2024-08-02",
+      "summary": "Led a team of 4-6 developers to build and deploy a main MVP and a white-label solution, leveraging React, NextJS, Python, and FastAPI. Managed full-stack development and deployment using AWS and Vercel, optimizing performance and scalability.",
+      "highlights": [
+        "Reduced client onboarding time by 20% through white-label solution.",
+        "Optimized front-end performance, reducing load times by 15%."
+      ]
+    },
+    {
+      "name": "Trescento",
+      "position": "Co-Founder / Full-stack Developer",
+      "url": "https://www.trescento.com/",
+      "startDate": "2022-11-02",
+      "endDate": "2023-11-02",
+      "summary": "Co-founded and led the technical integration between various products, transitioning from a monolithic architecture to a modern, flexible solution. Drove adoption of best practices, enhancing product delivery speed and user satisfaction.",
+      "highlights": [
+        "Successfully migrated to a microservices architecture.",
+        "Implemented a performance-oriented culture, improving team efficiency by 25%."
+      ]
+    },
+    {
+      "name": "Cura Deuda",
+      "position": "Front-End Developer → Tech Lead",
+      "url": "https://www.curadeuda.com",
+      "startDate": "2021-04-15",
+      "endDate": "2022-11-05",
+      "summary": "Joined as a Front-End Developer and was promoted to Technical Lead within the first year. Started by delivering key integrations (Credit Bureau, payment gateways, KYC) with React and JavaScript, then went on to lead a cross-functional team overseeing Front-End and Back-End development and optimizing performance across the stack.",
+      "highlights": [
+        "Promoted to Tech Lead within the first year, leading a cross-functional team.",
+        "Delivered third-party integrations (Credit Bureau, payment gateways, KYC), improving customer onboarding by 40%.",
+        "Led key features that increased user engagement by 30% and reduced server costs by 15%.",
+        "Streamlined Front-End/Back-End integration, reducing bug occurrences by 20%."
+      ]
+    }
+  ],
+  "education": [
+    {
+      "institution": "Universidad Tecnológica del Norte de Coahuila",
+      "url": "https://www.utnc.edu.mx/",
+      "area": "Mechatronics Engineer",
+      "studyType": "Bachelor",
+      "startDate": "2017-08-02",
+      "endDate": "2021-04-02",
+      "score": "4.0",
+      "courses": [
+        "DB1101 - Basic SQL"
+      ]
+    }
+  ],
+  "certificates": [
+    {
+      "name": "English C1 Level",
+      "date": "March 2021",
+      "issuer": "EF SET",
+      "url": "https://cert.efset.org/YFfqni"
+    }
+  ],
+  "skills": [
+    {
+      "name": "Claude Code",
+      "level": "Advanced",
+      "keywords": [
+        "AI",
+        "Agentic Coding",
+        "Skills",
+        "Hooks"
+      ]
+    },
+    {
+      "name": "Cursor",
+      "level": "Advanced",
+      "keywords": [
+        "AI",
+        "AI-Native IDE",
+        "Agentic Coding"
+      ]
+    },
+    {
+      "name": "MCP",
+      "level": "Advanced",
+      "keywords": [
+        "AI",
+        "Model Context Protocol",
+        "LLM Tooling",
+        "Integrations"
+      ]
+    },
+    {
+      "name": "LLM Integration",
+      "level": "Advanced",
+      "keywords": [
+        "AI",
+        "OpenAI",
+        "Anthropic",
+        "Production"
+      ]
+    },
+    {
+      "name": "Prompt Engineering",
+      "level": "Advanced",
+      "keywords": [
+        "AI",
+        "Agentic Workflows",
+        "Automation"
+      ]
+    },
+    {
+      "name": "HTML",
+      "level": "Expert",
+      "keywords": [
+        "Web Development",
+        "Frontend"
+      ]
+    },
+    {
+      "name": "CSS",
+      "level": "Expert",
+      "keywords": [
+        "Web Development",
+        "Frontend",
+        "Responsive Design"
+      ]
+    },
+    {
+      "name": "JavaScript",
+      "level": "Expert",
+      "keywords": [
+        "Web Development",
+        "Frontend",
+        "Backend",
+        "Fullstack"
+      ]
+    },
+    {
+      "name": "TypeScript",
+      "level": "Advanced",
+      "keywords": [
+        "Web Development",
+        "Frontend",
+        "Backend",
+        "JavaScript Superset"
+      ]
+    },
+    {
+      "name": "React",
+      "level": "Advanced",
+      "keywords": [
+        "Web Development",
+        "Frontend",
+        "JavaScript Library",
+        "UI"
+      ]
+    },
+    {
+      "name": "Next.js",
+      "level": "Advanced",
+      "keywords": [
+        "Web Development",
+        "Frontend",
+        "React Framework",
+        "SSR",
+        "Static Generation"
+      ]
+    },
+    {
+      "name": "Tailwind CSS",
+      "level": "Advanced",
+      "keywords": [
+        "Web Development",
+        "Frontend",
+        "CSS Framework",
+        "Responsive Design"
+      ]
+    },
+    {
+      "name": "Python",
+      "level": "Advanced",
+      "keywords": [
+        "Backend",
+        "Web Development"
+      ]
+    },
+    {
+      "name": "Flask",
+      "level": "Advanced",
+      "keywords": [
+        "Backend",
+        "Web Development"
+      ]
+    },
+    {
+      "name": "Django",
+      "level": "Advanced",
+      "keywords": [
+        "Backend",
+        "Web Development"
+      ]
+    },
+    {
+      "name": "FastAPI",
+      "level": "Advanced",
+      "keywords": [
+        "Backend",
+        "Web Development"
+      ]
+    },
+    {
+      "name": "NodeJS",
+      "level": "Advanced",
+      "keywords": [
+        "Backend",
+        "JavaScript",
+        "Server"
+      ]
+    },
+    {
+      "name": "MySQL",
+      "level": "Advanced",
+      "keywords": [
+        "Database",
+        "SQL",
+        "Data Storage",
+        "Backend"
+      ]
+    },
+    {
+      "name": "Git",
+      "level": "Advanced",
+      "keywords": [
+        "Version Control",
+        "Collaboration",
+        "Source Code"
+      ]
+    },
+    {
+      "name": "GitHub",
+      "level": "Advanced",
+      "keywords": [
+        "Version Control",
+        "Collaboration",
+        "Source Code",
+        "Git"
+      ]
+    },
+    {
+      "name": "React Native",
+      "level": "Advanced",
+      "keywords": [
+        "Mobile Development",
+        "UI",
+        "JavaScript Library"
+      ]
+    },
+    {
+      "name": "Astro",
+      "level": "Advanced",
+      "keywords": [
+        "Web Development",
+        "Frontend",
+        "JavaScript Library",
+        "UI"
+      ]
+    },
+    {
+      "name": "AWS",
+      "level": "Advanced",
+      "keywords": [
+        "Cloud Services",
+        "Deployment",
+        "Infrastructure"
+      ]
+    },
+    {
+      "name": "Github Actions",
+      "level": "Advanced",
+      "keywords": [
+        "Cloud Services",
+        "Deployment",
+        "Infrastructure"
+      ]
+    }
+  ],
+  "languages": [
+    {
+      "language": "Spanish",
+      "fluency": "Native speaker"
+    },
+    {
+      "language": "English",
+      "fluency": "Advanced"
+    }
+  ],
+  "projects": [
+    {
+      "name": "GH Solar MX",
+      "isActive": true,
+      "description": "Website and interactive web app for solar panel installation quotations.",
+      "highlights": [
+        "Implemented Appwrite as backend for data storage and authentication.",
+        "Configured automated email notifications for quote submissions and customer inquiries."
+      ],
+      "url": "https://www.ghsolar.com.mx/",
+      "github": ""
+    },
+    {
+      "name": "Gateway Fellowship Español",
+      "isActive": true,
+      "description": "Editorial website for a Hispanic church in San Antonio, TX.",
+      "highlights": [
+        "Built with Next.js 16, React 19, and Tailwind CSS 4.",
+        "Designed a custom \"Modern Sanctuary\" design system with editorial typography.",
+        "Integrated YouTube API for seamless sermon streaming."
+      ],
+      "url": "https://migateway.tv/",
+      "github": ""
+    },
+    {
+      "name": "Adelanta Por Ziff",
+      "isActive": true,
+      "description": "Landing page for a fintech providing financial services in the leasing sector in Mexico.",
+      "highlights": [
+        "Built using Vue, Nuxt 3 for modern web application architecture.",
+        "Tailored solutions to meet specific client requirements."
+      ],
+      "url": "https://lumosweb.vercel.app/"
+    },
+    {
+      "name": "Product Makers",
+      "isActive": true,
+      "description": "Landing page for a consulting company.",
+      "highlights": [
+        "Utilized React and NextJS to create a fast, SEO-optimized site.",
+        "Delivered a custom-built solution for the client's consulting needs."
+      ],
+      "url": "https://mvp-od.vercel.app/"
+    },
+    {
+      "name": "Figma Clone",
+      "isActive": true,
+      "description": "Fully functional clone of Figma built with React and TailwindCSS.",
+      "highlights": [
+        "Replicated key UI/UX features of Figma.",
+        "Showcased expertise in complex front-end development."
+      ],
+      "url": "https://figma-clone-rho.vercel.app/",
+      "github": "https://github.com/danielaf07/figma-clone"
+    },
+    {
+      "name": "Silva Master Cleaning",
+      "isActive": true,
+      "description": "Landing page for a cleaning company.",
+      "highlights": [
+        "Built with Astro and i18n support for multilingual users.",
+        "Custom-developed solution for client's business needs."
+      ],
+      "url": "https://racoon-smc.vercel.app/"
+    }
+  ]
+}

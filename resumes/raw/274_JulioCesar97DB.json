@@ -1,0 +1,655 @@
+{
+  "basics": {
+    "name": "Julio César Díaz",
+    "headline": "**Software engineer** specializing in **frontend**",
+    "label": "Software Engineer, Frontend",
+    "tagline": "I build web apps with **React** and **Next.js** that load fast and stay easy to change as the product grows. Right now that's a business-listings platform at ConsumrBuzz.",
+    "seo": {
+      "title": "Julio César Díaz | Software Engineer, Frontend",
+      "description": "Julio César Díaz is a software engineer in West Palm Beach, Florida, specializing in frontend: production web apps with React, Next.js, and TypeScript."
+    },
+    "image": "/og.png",
+    "email": "[email redacted]",
+    "phone": "[redacted]",
+    "url": "https://www.juliocesardb.com",
+    "summary": "I'm a software engineer specializing in frontend, with six years of building web apps in React, Next.js, and TypeScript. I usually start from an empty repo and stay through launch: authentication, role-based dashboards, internationalization, and load times. When a feature needs it, I work on the FastAPI, Node, and Postgres side too.",
+    "resumeSummary": "Software engineer specializing in frontend, with six years of building web apps in React, Next.js, and TypeScript. Usually starts from an empty repo and stays through launch, and works on the FastAPI, Node, and Postgres side when a feature needs it. Bilingual in English and Spanish.",
+    "aboutParagraphs": [
+      "I studied Software Engineering at UCLV in Santa Clara, Cuba, and wrote my first production code there, building internal tools for ETECSA, the national telecom. Since then I've worked from Alicante, Spain, and now West Palm Beach, Florida. Most of that work has been taking a product from an empty repo to something people use every day.",
+      "Most of my time goes into the frontend: React, Next.js, and TypeScript, structured so a team can keep extending it. I also work on the other side of the API, with FastAPI and Node services, Postgres with row-level security on Supabase, and Docker deploys on Railway and AWS.",
+      "Day to day I build with AI in the loop. Claude Code is my main tool, extended with MCP servers, custom skills, and plugins. I read every change before it ships, and I check load times, keyboard access, and the empty and error states."
+    ],
+    "location": {
+      "address": "",
+      "postalCode": "[redacted]",
+      "city": "West Palm Beach",
+      "countryCode": "US",
+      "region": "Florida"
+    },
+    "workAuthorization": "Authorized to work in the US",
+    "profiles": [
+      {
+        "network": "LinkedIn",
+        "username": "juliocesardb",
+        "url": "https://www.linkedin.com/in/juliocesardb/"
+      },
+      {
+        "network": "X",
+        "username": "juliocesardb_",
+        "url": "https://x.com/juliocesardb_"
+      },
+      {
+        "network": "GitHub",
+        "username": "JulioCesar97DB",
+        "url": "https://github.com/JulioCesar97DB"
+      },
+      {
+        "network": "Instagram",
+        "username": "juliocesardb97",
+        "url": "https://www.instagram.com/juliocesardb97/"
+      }
+    ],
+    "resume": "/resume.pdf",
+    "toolkit": [
+      {
+        "group": "AI tooling",
+        "items": [
+          "Claude Code",
+          "Claude",
+          "MCP servers",
+          "Skills & plugins"
+        ]
+      },
+      {
+        "group": "Frontend",
+        "items": [
+          "React",
+          "Next.js",
+          "Astro",
+          "TypeScript",
+          "JavaScript",
+          "Tailwind CSS",
+          "shadcn/ui",
+          "HTML & CSS",
+          "TanStack Query",
+          "React Hook Form",
+          "Zod",
+          "next-intl",
+          "Zustand",
+          "Redux"
+        ]
+      },
+      {
+        "group": "Mobile",
+        "items": [
+          "React Native",
+          "Expo"
+        ]
+      },
+      {
+        "group": "Backend",
+        "items": [
+          "Python",
+          "FastAPI",
+          "Node.js",
+          "Express.js",
+          "Django",
+          "PostgreSQL",
+          "Supabase",
+          "MongoDB",
+          "GraphQL"
+        ]
+      },
+      {
+        "group": "Integrations",
+        "items": [
+          "Stripe",
+          "Azure AD",
+          "Twilio",
+          "OpenAI"
+        ]
+      },
+      {
+        "group": "Infrastructure",
+        "items": [
+          "Docker",
+          "Railway",
+          "GCP",
+          "AWS",
+          "Azure",
+          "CI/CD",
+          "Git & GitHub"
+        ]
+      },
+      {
+        "group": "Testing",
+        "items": [
+          "Jest",
+          "React Testing Library"
+        ]
+      }
+    ],
+    "coreSkills": [
+      {
+        "name": "React"
+      },
+      {
+        "name": "Next.js"
+      },
+      {
+        "name": "Astro"
+      },
+      {
+        "name": "TypeScript"
+      },
+      {
+        "name": "React Native",
+        "match": [
+          "Expo"
+        ]
+      },
+      {
+        "name": "FastAPI"
+      },
+      {
+        "name": "PostgreSQL",
+        "match": [
+          "Supabase"
+        ]
+      },
+      {
+        "name": "Claude Code"
+      }
+    ]
+  },
+  "work": [
+    {
+      "name": "ConsumrBuzz",
+      "position": "Software Developer",
+      "location_type": "Hybrid",
+      "location": "Lake Worth Beach, Florida",
+      "url": "https://consumrbuzz.com/",
+      "startDate": "2025-10-07",
+      "endDate": null,
+      "summary": "Business intelligence dashboard for managing business listings, with automated publisher scanning and analytics reporting. Leading the frontend and contributing to the backend.",
+      "highlights": [
+        "Designed a layered data flow (TanStack Query → Server Actions → data-access layer → FastAPI) that keeps Kinde Auth tokens on the server",
+        "Built role-based access for 8 roles across the Admin, Agency, and SMB dashboards",
+        "Added English, Spanish, and French with next-intl",
+        "Built FastAPI REST APIs for listings, analytics, and authentication, integrated the Google Business Profile API, and deployed the services in Docker on Railway"
+      ],
+      "achievements": [
+        "Took the platform from concept to production",
+        "Set up the layered data flow that every feature follows",
+        "Built a dashboard shell with navigation that changes per role",
+        "Worked across the Next.js frontend, the FastAPI backend, and the Railway deployment"
+      ],
+      "skills": [
+        "Next.js",
+        "React",
+        "Astro",
+        "TypeScript",
+        "FastAPI",
+        "Python",
+        "Railway",
+        "Tailwind CSS",
+        "shadcn/ui",
+        "Kinde Auth",
+        "next-intl",
+        "TanStack Query",
+        "React Hook Form",
+        "Zod",
+        "Docker",
+        "Google Business Profile API"
+      ],
+      "metric": "Lead frontend engineer on a platform that manages 240,000+ business listings across 5,800+ locations",
+      "resumeLead": "Led the frontend from the first commit to production with Next.js 15, React 19, and TypeScript, on a platform that manages 240,000+ business listings across 5,800+ locations"
+    },
+    {
+      "name": "Second Window",
+      "position": "Frontend Developer",
+      "location_type": "Remote",
+      "location": "Alicante, Spain",
+      "url": "https://secondwindow.es",
+      "startDate": "2024-10-25",
+      "endDate": "2025-10-03",
+      "summary": "Frontend work for an AI education service (Turing Dream) and a multi-cloud architecture designer.",
+      "highlights": [
+        "Built a drag-and-drop multi-cloud architecture designer (React, XYFlow) that deployed to AWS, Azure, or GCP through Terraform, with live cost estimates; it never reached production",
+        "In the designer, each cloud resource was its own node type with its own configuration, nested several levels deep",
+        "Integrated Azure AD SSO and Stripe subscription billing with webhook handling"
+      ],
+      "achievements": [
+        "Built a visual cloud architecture designer that deployed through Terraform (not released)",
+        "Built the live multi-cloud cost estimates for the designer"
+      ],
+      "skills": [
+        "React",
+        "TypeScript",
+        "Tailwind CSS",
+        "Zustand",
+        "XYFlow",
+        "Azure AD",
+        "Stripe API",
+        "Jest"
+      ],
+      "resumeHighlights": [
+        0,
+        2
+      ],
+      "metric": "Led the frontend of two production React apps for an AI education service",
+      "resumeLead": "Led the frontend of two production React apps for an AI education service, a public platform and an admin panel, from concept to launch"
+    },
+    {
+      "name": "Freelance",
+      "position": "Web Developer",
+      "location_type": "Remote",
+      "location": "Alicante, Spain",
+      "url": "",
+      "startDate": "2024-03-01",
+      "endDate": "2024-10-20",
+      "summary": "Built the frontend of a sports betting platform with a team, from the first build to launch.",
+      "highlights": [
+        "Built a React SPA with live odds updates across multiple sports",
+        "Set up an AWS Amplify CI/CD pipeline with a preview environment for each branch",
+        "Wrote tests with Jest and React Testing Library and kept Lighthouse performance scores at 90+"
+      ],
+      "achievements": [
+        "Launched the platform within 6 months",
+        "Brought LCP under 2s with 90+ Lighthouse performance scores"
+      ],
+      "skills": [
+        "React",
+        "TypeScript",
+        "Tailwind CSS",
+        "AWS Amplify",
+        "Jest"
+      ],
+      "metric": "Launched in 6 months with 95% test coverage and sub-2s LCP"
+    },
+    {
+      "name": "Legacy BHC",
+      "position": "Web Developer & IT Specialist",
+      "location_type": "On-site",
+      "location": "West Palm Beach, Florida",
+      "url": "https://legacybhc.com",
+      "startDate": "2023-01-15",
+      "endDate": "2024-03-04",
+      "summary": "Built internal tools for a behavioral healthcare company and administered its IT systems.",
+      "highlights": [
+        "Built certification tracking, vacation scheduling, and onboarding modules with Next.js and MongoDB",
+        "Built responsive React components from Figma designs",
+        "Managed AWS deployments and maintained Windows Server and Active Directory"
+      ],
+      "achievements": [
+        "Built an HR platform used by 200+ employees across multiple facilities"
+      ],
+      "skills": [
+        "Next.js",
+        "TypeScript",
+        "Tailwind CSS",
+        "MongoDB",
+        "AWS",
+        "Jest",
+        "Figma"
+      ],
+      "metric": "Replaced spreadsheet-based HR processes for 200+ employees with a Next.js app"
+    },
+    {
+      "name": "ETECSA",
+      "position": "Web Developer & IT Specialist",
+      "location_type": "On-site",
+      "location": "Santa Clara, Cuba",
+      "url": "https://www.etecsa.cu/",
+      "startDate": "2019-09-02",
+      "endDate": "2021-12-12",
+      "summary": "Built internal web applications for Cuba's national telecommunications company.",
+      "highlights": [
+        "Built a phone line transfer management system that replaced a manual workflow",
+        "Built an employee feedback and evaluation platform with a React frontend and a Django REST API",
+        "Connected the frontend apps to existing internal systems and legacy databases"
+      ],
+      "achievements": [
+        "Built a telecommunications management platform used by 10,000+ people a day across regional offices"
+      ],
+      "skills": [
+        "React",
+        "JavaScript",
+        "Tailwind CSS",
+        "Django",
+        "MongoDB",
+        "Jest",
+        "Git"
+      ],
+      "metric": "Used by 10,000+ people a day across regional offices",
+      "resumeLead": "Built a telecommunications management platform used by 10,000+ people a day across regional offices"
+    }
+  ],
+  "education": [
+    {
+      "institution": "Universidad Central Marta Abreu de Las Villas (UCLV)",
+      "url": "https://www.uclv.edu.cu/",
+      "area": "Software Engineering",
+      "studyType": "Bachelor",
+      "startDate": "2016-09-03",
+      "endDate": "2021-12-12"
+    }
+  ],
+  "languages": [
+    {
+      "language": "English",
+      "fluency": "Highly Proficient"
+    },
+    {
+      "language": "Spanish",
+      "fluency": "Native Speaker"
+    }
+  ],
+  "references": [],
+  "projects": [
+    {
+      "name": "ConsumrBuzz SaaS - Business Intelligence Dashboard",
+      "image": "/projects/consumrbuzz.webp",
+      "isActive": true,
+      "description": "SaaS platform for managing business listings, with automated publisher scanning, analytics, and role-based dashboards for each tenant. The backend is FastAPI, deployed on Railway.",
+      "highlights": [
+        "Led the frontend from the first commit with Next.js 15, React 19, TypeScript, and Tailwind v4",
+        "Layered data flow: TanStack Query → Server Actions → data-access layer → FastAPI, with auth tokens kept on the server",
+        "Role-based dashboards for 8 user roles across Admin, Agency, and SMB tenants",
+        "English, Spanish, and French with next-intl, and automated publisher scanning",
+        "FastAPI REST APIs in Docker on Railway, and a Google Business Profile API integration for listing sync"
+      ],
+      "url": "",
+      "year": "2025",
+      "madeAt": "ConsumrBuzz",
+      "keywords": [
+        "Next.js",
+        "React",
+        "TypeScript",
+        "FastAPI",
+        "Python",
+        "Docker",
+        "Railway",
+        "Google Business Profile",
+        "TanStack Query"
+      ],
+      "tier": "lead",
+      "title": "ConsumrBuzz",
+      "kind": "Business intelligence SaaS",
+      "role": "Lead frontend engineer, backend contributor",
+      "facts": [
+        "240,000+ business listings managed across 5,800+ locations",
+        "Role-based dashboards for 8 roles across Admin, Agency, and SMB tenants",
+        "English, Spanish, and French with next-intl",
+        "FastAPI services in Docker, deployed on Railway"
+      ],
+      "imageAlt": "ConsumrBuzz sign-in screen beside the product's marketing page with platform, uptime, and ranking stats",
+      "architecture": {
+        "layers": [
+          "Client Components",
+          "TanStack Query hooks",
+          "Server Actions",
+          "Data access layer",
+          "FastAPI on Railway"
+        ],
+        "note": "Auth tokens are handled on the server and never reach the client."
+      }
+    },
+    {
+      "name": "BookEasely",
+      "image": "/projects/bookeasely.webp",
+      "isActive": true,
+      "description": "Cross-platform appointment-booking SaaS for small and medium businesses. Clients discover businesses, browse services, pick a worker, and book online, while owners manage their profile, services, staff, and schedule from both web and mobile.",
+      "highlights": [
+        "A Next.js 16 / React 19 web app and an Expo SDK 54 / React Native mobile app sharing one Supabase backend",
+        "Phone OTP sign-in via Twilio plus Google OAuth, with role-based access for clients, business owners, and workers",
+        "Real-time availability and booking on Supabase (Postgres, RLS, Realtime), with a Postgres exclusion constraint that prevents double booking",
+        "SMS reminders and push notifications through Twilio and Expo Push, sent by scheduled Edge Functions"
+      ],
+      "url": "",
+      "github": "",
+      "year": "2025",
+      "madeAt": "Personal",
+      "keywords": [
+        "Next.js",
+        "React",
+        "TypeScript",
+        "Expo",
+        "React Native",
+        "Supabase",
+        "Twilio",
+        "Tailwind CSS",
+        "shadcn/ui"
+      ],
+      "tier": "feature",
+      "title": "BookEasely",
+      "kind": "Appointment booking for web and mobile",
+      "role": "Personal product, in development",
+      "status": "In development",
+      "facts": [
+        "Next.js web app and Expo mobile app on one Supabase backend",
+        "Real-time availability and booking engine with Postgres RLS"
+      ],
+      "imageAlt": "BookEasely landing page with the headline “Your business, open around the clock” beside a card of today’s open booking slots",
+      "architecture": {
+        "layers": [
+          "Booking flow",
+          "Server Actions",
+          "Zod validation and rate limit",
+          "Postgres with row-level security",
+          "Edge Functions for SMS and push"
+        ],
+        "note": "A Postgres exclusion constraint keeps a worker from being double-booked, whatever the client sends."
+      },
+      "resumeHighlights": [
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "name": "ReviewBoost",
+      "image": "/projects/reviewboost.webp",
+      "isActive": true,
+      "description": "Review-management platform for local businesses — collect more Google reviews through QR codes and trackable request links, reply with AI-assisted responses, and monitor reputation from a single dashboard across web and mobile.",
+      "highlights": [
+        "A Next.js 16 web app and an Expo React Native mobile app on a shared Supabase backend with a 12-table schema under row-level security",
+        "Google Business Profile OAuth to sync reviews and post replies to Google",
+        "Trackable review-request links and QR codes that open the business's Google review page",
+        "AI-suggested replies (OpenAI) and a pg_cron job that syncs reviews every 30 minutes"
+      ],
+      "url": "",
+      "github": "",
+      "year": "2025",
+      "madeAt": "Personal",
+      "keywords": [
+        "Next.js",
+        "React",
+        "TypeScript",
+        "Expo",
+        "React Native",
+        "Supabase",
+        "Google Business Profile API",
+        "OpenAI",
+        "Tailwind CSS",
+        "shadcn/ui"
+      ],
+      "tier": "feature",
+      "title": "ReviewBoost",
+      "kind": "Review management for local businesses",
+      "role": "Personal product, in development",
+      "status": "In development",
+      "facts": [
+        "Google Business Profile OAuth to sync reviews and post replies",
+        "AI-assisted replies and a pg_cron sync every 30 minutes"
+      ],
+      "imageAlt": "ReviewBoost landing page with the headline “Turn happy customers into 5-star reviews” over a timeline of an SMS review request, the link being opened and a new 5-star Google review",
+      "architecture": {
+        "layers": [
+          "Client Components",
+          "TanStack Query hooks",
+          "Service layer",
+          "Route handlers",
+          "Supabase, Google, and OpenAI"
+        ],
+        "note": "Reads go to Postgres under row-level security. Google and OpenAI calls only happen in route handlers."
+      },
+      "resumeHighlights": [
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "name": "Turing Dream",
+      "image": "/projects/turingdream.webp",
+      "isActive": true,
+      "description": "AI education service built as two production web apps, a public platform and an internal admin panel, with multi-role access and subscription billing.",
+      "highlights": [
+        "Built two production React apps, a public platform and an admin panel, for an AI education service",
+        "Implemented multi-role sign-in with Azure AD and Stripe subscription billing linked to accounts and users",
+        "Led the UI development, API integration, and frontend architecture"
+      ],
+      "url": "",
+      "github": "",
+      "year": "2025",
+      "madeAt": "Second Window",
+      "keywords": [
+        "React",
+        "TypeScript",
+        "Tailwind CSS",
+        "shadcn/ui",
+        "Zustand",
+        "React Router",
+        "Azure AD",
+        "Stripe",
+        "React Testing Library"
+      ],
+      "tier": "feature",
+      "title": "Turing Dream",
+      "kind": "AI education platform and admin panel",
+      "role": "Frontend lead at Second Window",
+      "facts": [
+        "Two production React apps with multi-role Azure AD auth",
+        "Stripe subscription billing linked to accounts and users"
+      ],
+      "imageAlt": "Turing Dream landing page with the “Pioneering AI Innovation” wordmark",
+      "architecture": {
+        "layers": [
+          "Azure AD sign-in",
+          "Role-guarded routes",
+          "Zustand stores",
+          "REST API",
+          "Stripe webhooks"
+        ],
+        "note": "The role that comes back from Azure AD decides which routes and actions a user gets."
+      }
+    },
+    {
+      "name": "Professional Portfolio",
+      "isActive": true,
+      "description": "Personal portfolio and resume site.",
+      "highlights": [
+        "Built with Astro as a static site, with a 100 Lighthouse performance score",
+        "Light and dark themes that follow the system and can be pinned from the top bar",
+        "Responsive layout, and a resume page that prints to the downloadable PDF"
+      ],
+      "url": "https://www.juliocesardb.com",
+      "github": "https://github.com/JulioCesar97DB/JulioCesarDB-portfolio",
+      "year": "2024",
+      "madeAt": "Personal",
+      "keywords": [
+        "Astro",
+        "TypeScript",
+        "Tailwind CSS"
+      ],
+      "tier": "more",
+      "title": "This site"
+    },
+    {
+      "name": "Cloud Infrastructure Designer",
+      "isActive": true,
+      "description": "Visual tool for drawing cloud architectures across AWS, Azure, and GCP, estimating their costs, and deploying them through Terraform. Built at Second Window; it never reached production.",
+      "highlights": [
+        "Drag-and-drop canvas built with React and XYFlow",
+        "Live cost estimates across AWS, Azure, and GCP",
+        "Azure AD SSO and Stripe subscription billing",
+        "Zustand state for nested multi-resource architecture graphs"
+      ],
+      "url": "",
+      "year": "2025",
+      "madeAt": "Second Window",
+      "keywords": [
+        "React",
+        "TypeScript",
+        "XYFlow",
+        "Zustand",
+        "Azure AD",
+        "Stripe API"
+      ],
+      "tier": "more"
+    },
+    {
+      "name": "BetHomeWeb",
+      "isActive": true,
+      "description": "Sports betting platform with real-time odds and live match tracking. Built the frontend with a team and set up its AWS Amplify deployment.",
+      "highlights": [
+        "React SPA with live odds updates and multi-sport category support",
+        "Automated AWS Amplify CI/CD pipeline",
+        "95% test coverage with Jest and React Testing Library",
+        "90+ Lighthouse performance score with sub-2s load times"
+      ],
+      "url": "",
+      "year": "2024",
+      "madeAt": "Freelance",
+      "keywords": [
+        "React",
+        "TypeScript",
+        "Tailwind CSS",
+        "AWS Amplify",
+        "Jest"
+      ],
+      "tier": "more"
+    },
+    {
+      "name": "Employee Management Suite",
+      "isActive": false,
+      "description": "Internal HR platform for certification tracking, vacation scheduling, and employee onboarding across multiple healthcare facilities.",
+      "highlights": [
+        "Next.js application with a MongoDB backend, used by 200+ employees",
+        "Replaced spreadsheet-based certification tracking and vacation scheduling",
+        "Built from Figma designs, with role-based access control"
+      ],
+      "url": "",
+      "year": "2023",
+      "madeAt": "Legacy BHC",
+      "keywords": [
+        "Next.js",
+        "TypeScript",
+        "MongoDB",
+        "Tailwind CSS"
+      ],
+      "tier": "more"
+    },
+    {
+      "name": "Telecommunications Management System",
+      "isActive": false,
+      "description": "Internal platform for managing phone line transfers and employee evaluations for Cuba's national telecom provider.",
+      "highlights": [
+        "React frontend on a Django REST API backend",
+        "Used by 10,000+ people a day across regional telecommunications offices",
+        "Replaced a manual phone line transfer workflow"
+      ],
+      "url": "",
+      "year": "2020",
+      "madeAt": "ETECSA",
+      "keywords": [
+        "React",
+        "JavaScript",
+        "Django",
+        "MongoDB"
+      ],
+      "tier": "more"
+    }
+  ]
+}

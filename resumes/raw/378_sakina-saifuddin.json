@@ -1,0 +1,374 @@
+{
+  "basics": {
+    "name": "Sakina Saifuddin",
+    "label": "Data Science And AI Graduate Student @ University of Houston",
+    "image": "",
+    "email": "[email redacted]",
+    "phone": "[redacted]",
+    "url": "https://sakina-saifuddin.github.io",
+    "summary": "A Data Science graduate exploring how machine learning and data analysis can support reliable decision-making in real-world systems, with current research interests in healthcare-focused analytics and model evaluation. My work draws on experience across analytics, software engineering, and applied research to build and evaluate data-driven models with practical impact.",
+    "location": {
+      "address": "[redacted]",
+      "postalCode": "[redacted]",
+      "city": "Houston",
+      "countryCode": "US",
+      "region": "Texas"
+    },
+    "profiles": [
+      {
+        "network": "Website",
+        "username": "sakina-saifuddin.github.io",
+        "url": "https://sakina-saifuddin.github.io"
+      }
+    ]
+  },
+  "work": [
+    {
+      "name": "Department of Mathematics, University of Houston",
+      "location": "Houston, TX, USA",
+      "position": "Graduate Research Assistant (NSM)",
+      "url": "https://www.uh.edu/nsm/math/",
+      "startDate": "2026-02-07",
+      "summary": "Working under Prof. Demetrio Labate on identifying neuronal soma location and morphology from fluorescence microscopy images.",
+      "highlights": ["Building image-processing and analysis workflows using ImageJ/Fiji to study and measure neuronal structures across 1,000+ images.", "Assisting with data preparation, feature extraction, and result validation to support healthcare-focused machine learning research."]
+    },
+    {
+      "name": "A.D. Bruce Religion Center, University of Houston",
+      "position": "Marketing Assistant",
+      "location": "Houston, TX, USA",
+      "url": "https://www.instagram.com/adbrcuh/?hl=en",
+      "startDate": "2025-08-28",
+      "summary": "Digital content analyst at the A.D. Bruce Religion Center, leveraging data-driven insights to optimize social media strategy.",
+      "highlights": [
+        "Marketing 3+ weekly programs (Free Wednesday Lunches, Good Morning Mondays, LEGO stress events) to increase student turnout.",
+        "Creating and scheduling 10–15 social posts/week to promote events and boost engagement.",
+        "Planning content strategy that improved average event reach by 25–30%.",
+        "Hosting and managing 5+ on-campus activations/month to promote wellness and stress-relief initiatives."
+      ]
+    },
+     {
+      "name": "BluTech Consulting",
+      "position": "Business Intelligence Consultant",
+      "location": "Karachi, Pakistan",
+      "url": "https://blutechconsulting.com/",
+      "startDate": "2025-04-02",
+      "endDate": "2025-08-14",
+      "summary": "Worked as a Consultant for UBL to help them streamline reporting processes, enhance decision-making, and drive strategic initiatives through effective data visualization and analysis.",
+      "highlights": [
+        "Built 10+ interactive dashboards using Power BI and Tableau for United Bank Limited (Pakistan’s #1 bank) to support data-driven decision-making.",
+        "Wrote SQL, Teradata SQL, and HiveQL queries to extract, clean, and transform datasets with 500K+ records.",
+        "Identified performance trends and operational bottlenecks, reducing reporting turnaround time by 25%.",
+        "Translated technical data into clear, actionable insights for non-technical stakeholders."
+      ]
+    },
+      {
+      "name": "SoftSyncDev",
+      "position": "Software Engineer (MERN Stack)",
+      "location": "Karachi, Pakistan",
+      "url": "https://softsyncdev.com/",
+      "startDate": "2023-10-15",
+      "endDate": "2025-03-30",
+      "summary": "Progressed from intern to full-time engineer, developing and deploying 5+ full-stack applications using MongoDB, Express, React, and Node.js.",
+      "highlights": [
+        "Designed and implemented RESTful APIs and structured databases to support scalable data workflows.",
+        "Optimized backend services, improving data retrieval and application performance by 40%.",
+        "Structured and designed databases for management systems, applying SQL skills acquired during university coursework.",
+        "Integrated secure payment systems (Stripe, PayPal) across 3+ client projects, ensuring reliable transaction handling and data integrity."
+      ]
+    },
+     {
+      "name": "Iqra University",
+      "position": "Undergraduate Teaching Assistant",
+      "location": "Karachi, Pakistan",
+      "url": "https://iqra.edu.pk/",
+      "startDate": "2023-10-15",
+      "endDate": "2025-03-30",
+      "summary": "Instructional support for multiple CS courses.",
+      "highlights": [
+        "Supported courses in Databases, Programming, and Statistics for 100+ undergraduate students.",
+        "Led tutorial sessions on SQL, C#, and basic statistical concepts, helping students strengthen problem-solving skills.",
+        "Reviewed assignments and exams and provided feedback that helped improve overall student performance by about 15%."
+      ]
+    },
+    {
+      "name": "The Walnut Agency",
+      "position": "Performance Analyst",
+      "location": "Karachi, Pakistan",
+      "url": "https://www.instagram.com/the_walnut_agency/?hl=en",
+      "startDate": "2022-08-15",
+      "endDate": "2025-08-14",
+      "summary": "Managed social media and community engagement for diverse clients",
+      "highlights": [
+        "Managed digital performance for 50+ clients, analyzing engagement metrics to drive 60%+ organic growth.",
+        "Tracked KPIs, identified content trends, and optimized campaigns, increasing conversions by 25%+.",
+        "Produced monthly data-backed performance reports to guide client strategy and decision-making.",
+        "Collaborated cross-functionally to align creative output with measurable performance goals."
+      ]
+    },
+    {
+      "name": "App Masters",
+      "position": "Growth Analyst",
+      "location": "Danville, VA, USA",
+      "url": "https://appmasters.com/",
+      "startDate": "2023-02-17",
+      "endDate": "2025-05-17",
+      "summary": "Created data-driven content calendars and short-form video content focused on ASO and ASA strategies.",
+      "highlights": ["Analyzed content performance metrics to refine messaging, improving engagement rates by 20%+."]
+    }
+  ],
+   "education": [
+    {
+      "institution": "University of Houston, Houston, USA",
+      "location": "Houston, TX, USA",
+      "url": "https://researchcomputing.egr.uh.edu/academic-programs/master-science-engineering-data-science",
+      "area": "Engineering in Data Science and AI",
+      "studyType": "M.S.",
+      "startDate": "2025-08-28"
+    },
+    {
+      "institution": "Iqra University, Karachi, Pakistan",
+      "location": "Karachi, Pakistan",
+      "url": "https://iqra.edu.pk/",
+      "area": "Computer Science",
+      "studyType": "B.S.",
+      "startDate": "2022-02-02",
+      "endDate": "2025-01-30"
+    }
+  ],
+  "volunteer": [
+    {
+      "organization": "Iqra University, Karachi, Pakistan",
+      "location": "Karachi, Pakistan",
+      "position": "Waste Wise Dialouge 1.0",
+      "url": "https://drive.google.com/drive/folders/1CpbBXsTWoNUO7XPCNHjHlJRJKBpbPdvp?usp=drive_link",
+      "startDate": "2023-10-01",
+      "endDate": "2024-01-01",
+      "summary": "Worked on a sustainability initiative focused on waste management and environmental awareness, combining on-ground engagement with impact analysis.",
+      "highlights": [
+      "Collected, categorized, and analyzed waste data, contributing to the responsible management of 158 kg of dry waste and an estimated 460.9 kg CO₂-equivalent reduction.",
+      "Supported a 5-week sustainability awareness campaign using engagement insights.",
+      "Hosted a panel discussion with students, faculty, and industry professionals on environmental sustainability."
+      ]
+    }
+  ],
+  "awards": [
+    {
+      "title": "Dean's List Scholarship",
+      "date": "2025-08-28",
+      "awarder": "University of Houston, Houston, USA",
+      "url": "https://researchcomputing.egr.uh.edu/academic-programs/master-science-engineering-data-science",
+      "summary": "Currently pursuing graduate studies and awarded a $1,000 scholarship for the first year in recognition of academic achievement."
+    },
+    {
+      "title": "High Distinction Scholarship Award",
+      "date": "2022-08-01",
+      "awarder": "Iqra University",
+      "url": "https://drive.google.com/file/d/1Bg5JSiIlM_XZ0k7Z13DV5772xQRVfyQl/view?usp=drive_link",
+      "summary": "Awarded the highest distinction scholarship throughout my bachelor's program (except the first semester) for maintaining a 3.7+ GPA while taking 15+ credit hours each semester."
+    },
+    {
+      "title": "Iutechies'22",
+      "date": "2022-09-01",
+      "awarder": "Iqra University",
+      "url": "https://drive.google.com/file/d/1OaYADRj57gcfNuUHEqbzCT79Me7roeFm/view?usp=drive_link",
+      "summary": "Participated in the iutechies'22 event organized by Iqra University and won the Speed Programming competition, where teams of Computer Science students tackled coding questions quickly and efficiently within a specific timeframe. "
+    }
+  ],
+  "certificates": [
+    {
+      "name": "Completion Certificate of Python for Everybody Specialization",
+      "date": "2021-06-02",
+      "issuer": "University of Michigan"
+    },
+    {
+      "name": "Certificate of Appreciation",
+      "date": "2022-12-25",
+      "issuer": "The Walnut Agency",
+      "url": "https://drive.google.com/file/d/1V8bs3qiTdQ6joW001RkKZdSuI0pdVyeB/view?usp=drive_link"
+    },
+    {
+      "name": "Certificate of Appreciation",
+      "date": "2024-09-14",
+      "issuer": "SoftSyncDev",
+      "url": "https://drive.google.com/file/d/1ayqeacrAQeOTm4jml2dL61dTlEVO56wj/view?usp=drive_link"
+    },
+    {
+      "name": "Highest Distinction Award",
+      "date": "2022-08-01",
+      "issuer": "Iqra University",
+      "url": "https://drive.google.com/file/d/1Bg5JSiIlM_XZ0k7Z13DV5772xQRVfyQl/view?usp=drive_link"
+    },
+    {
+      "name": "Dean's List Scholarship",
+      "date": "2025-08-28",
+      "issuer": "University of Houston",
+      "url": "https://www.uh.edu/"
+    }
+  ],
+ 
+  "skills": [
+    {
+      "name": "Programming",
+      "level": "Master",
+      "keywords": [
+        "JavaScript",
+        "Typescript",
+        "C#",
+        "Java",
+        "Python",
+        "HTML/CSS"
+      ]
+    },
+    {
+      "name": "Tools & Frameworks",
+      "level": "Master",
+      "keywords": [
+        "Node.js",
+        "React.js",
+        "Next.js",
+        "Nest.js",
+        "React Native",
+        ".NET",
+        "JavaFX",
+        "Material UI",
+        "Bootstrap",
+        "Firebase",
+        "API Integration",
+        "AWS S3 Bucket"
+      ]
+    },
+     {
+      "name": "Tools & Frameworks",
+      "level": "Master",
+      "keywords": [
+        "SQL",
+        "TeradataSQL",
+        "HiveQL",
+        "MongoDB",
+        "phpMyAdmin",
+        "Power BI",
+        "SSRS",
+        "Tableau",
+        "OAS Reporting",
+        "Reels editing",
+        "API Integration",
+        "Social media management"
+      ]
+    }
+  ],
+  "languages": [
+    {
+      "language": "English",
+      "icon": ""
+    },
+    {
+      "language": "Urdu",
+      "icon": ""
+    },
+    {
+      "language": "Gujrati",
+      "icon": ""
+    }
+  ],
+  "interests": [
+    {
+      "name": "Machine Learning and Data Analytics",
+      "keywords": [
+        "Applied Data Science",
+        "Machine Learning for Healthcare Applications",
+        "Medical Imaging & Signal Data Analysis",
+        "Data Analytics & Business Intelligence",
+        "SQL-Based Data Analysis and Visualization",
+        "Model Evaluation, Validation, and Interpretability",
+        "MERN Stack Development (MongoDB, Express, React, Node.js)"
+      ]
+    }
+  ],
+  "projects": [
+    {
+      "name": "HMS - Harmful Brain Activity Classification",
+      "summary": "EEG signal classification project using a public Kaggle dataset to study harmful brain activity patterns.",
+      "highlights": [
+        "CNN and EfficientNetB2 model development for seizure detection",
+        "Evaluation of model performance using Kullback–Leibler divergence"
+      ],
+      "startDate": "2024-08-01",
+      "endDate": "2025-01-01",
+      "url": "https://github.com/sakina-saifuddin/Data-Science-Projects/tree/main/Harmful%20Brain%20Activity%20Classification"
+    },
+    {
+      "name": "Titanic Survival Prediction Using Naïve Bayes",
+      "summary": "Passenger survival prediction using demographic and travel features.",
+      "highlights": [
+        "Naïve Bayes classification for probability-based outcome estimation."
+      ],
+      "startDate": "2025-12-02",
+      "endDate": "2025-12-15",
+      "url": "https://github.com/sakina-saifuddin/Data-Science-Projects/tree/main/Titanic%20Survival%20Prediction%20using%20Naive%20Bayes"
+    },
+    {
+      "name": "Analyzing Global University Rankings (2020–2025)",
+      "summary": "CWUR ranking data collection and analysis (2020–2025)",
+      "highlights": [
+        "Comparison of university and country performance over time.",
+        "Analysis of key ranking factors"
+      ],
+      "startDate": "2025-12-02",
+      "endDate": "2025-12-15",
+      "url": "https://youtu.be/XImy-Cd7E9c"
+    },
+    {
+      "name": " Analyzing of High Grossing Movies",
+      "summary": "Analysis of highest-grossing movies using box office revenue, studio, rank, and release year.",
+      "highlights": [
+        "Data cleaning and feature preparation for regression-based modeling",
+        "Ranking analysis to study revenue patterns and studio performance",
+        "Evaluation of trends across studios, years, and high-performing films."
+      ],
+      "startDate": "2025-09-14",
+      "endDate": "2025-09-14",
+      "url": "https://github.com/sakina-saifuddin/Data-Science-Projects/tree/main/Analysis%20of%20High-Grossing%20Movies"
+    },
+    {
+      "name": " Analyzing of House Prices in Australia (2016)",
+      "summary": "Analysis of Melbourne housing sales data (2016) using property, location, and sale-related features",
+      "highlights": [
+        "House price prediction using Melbourne housing data (2016)",
+        "Regression analysis to study factors affecting property values"
+      ],
+      "startDate": "2025-10-04",
+      "endDate": "2025-10-04",
+      "url": "https://github.com/sakina-saifuddin/Data-Science-Projects/tree/main/Analysis%20of%20House%20Prices%20in%20Australia%20(2016)"
+    },
+    {
+      "name": " Busy Bodies – Fitness Mobile Application",
+      "summary": "Developed a full-stack fitness mobile application using React Native (TypeScript) with a Node.js backend and AWS S3 for dynamic video uploads.",
+      "highlights": [
+        "Built a cross-platform mobile app using React Native and TypeScript for iOS devices",
+        "Developed backend APIs using Node.js to handle user workflows and workout data",
+        "Integrated AWS S3 to support secure video uploads and on-demand workout video streaming",
+        "Implemented end-to-end communication between frontend and backend using RESTful APIs",
+        "Designed features for creating and managing custom workout routines",
+        "Worked end-to-end across frontend, backend, and cloud storage integration"
+      ],
+      "startDate": "2025-02-01",
+      "endDate": "2025-05-15",
+      "url": "https://youtu.be/YAShaqJhUos"
+    },
+    {
+      "name": "Event Discovery & Ticketing Web Application ",
+      "summary": "ADeveloped a full-stack event discovery and ticketing platform using Next.js and TypeScript",
+      "highlights": [
+        "Built an admin dashboard to add, update, and remove events dynamically",
+        "Implemented backend services using Node.js, handling APIs for both admin and user workflows",
+        "Designed and managed the database using phpMyAdmin (MySQL)",
+        "Integrated frontend and backend through RESTful APIs for real-time data updates",
+        "Worked on both frontend and backend development end-to-end",
+        "Project was not fully deployed due to internal company decisions"
+      ],
+      "startDate": "2024-01-04",
+      "endDate": "2024-05-24",
+      "url": "https://www.eventplugg.com/"
+   }
+  ]
+}

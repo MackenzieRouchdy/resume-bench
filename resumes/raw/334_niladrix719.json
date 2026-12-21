@@ -1,0 +1,401 @@
+{
+  "basics": {
+    "name": "Niladri Adhikary",
+    "label": "Software Developer",
+    "image": "/me_avatar.jpeg",
+    "email": "[email redacted]",
+    "phone": "[redacted]",
+    "url": "https://johndoe.dev",
+    "summary": "Software Developer with a passion for building different softwares. Currently seeking opportunities to further develop my skills in a professional setting.",
+    "theme": "default",
+    "location": {
+      "address": "",
+      "postalCode": "[redacted]",
+      "city": "Kolkata",
+      "countryCode": "IN",
+      "region": "India"
+    },
+    "profiles": [
+      {
+        "network": "LinkedIn",
+        "username": "niladri-adhikary",
+        "url": "https://www.linkedin.com/in/niladri-adhikary-932872221/"
+      },
+      {
+        "network": "X",
+        "username": "niladrix719",
+        "url": "https://x.com/niladrix719"
+      },
+      {
+        "network": "GitHub",
+        "username": "niladrix719",
+        "url": "https://github.com/niladrix719"
+      }
+    ]
+  },
+  "work": [
+    {
+      "name": "CircuitVerse",
+      "position": "Google Summer Of Code Mentee",
+      "location_type": "remote",
+      "location": "Bangalore, India",
+      "url": "https://circuitverse.org",
+      "startDate": "2024-05-01",
+      "endDate": "2024-08-01",
+      "summary": "Developed and enhanced Circuitverse, a digital logic simulator, by improving accessibility, usability, and reliability through offline support, mobile optimization, and comprehensive testing.",
+      "responsibilities": [
+        "Developed a desktop application for Circuitverse, enabling offline usage for users without a constant internet connection.",
+        "Designed and implemented a modern mobile view for the web simulator to enhance usability on mobile devices.",
+        "Created unit, end-to-end (E2E), and integration test cases for the Circuitverse simulator to improve testing coverage and reliability."
+      ],
+      "achievements": [
+        "Improved Circuitverse's accessibility, usability, and reliability by enabling offline support, optimizing the web simulator for mobile devices, and increasing test coverage by 50%."
+      ],
+      "skills": [
+        "VueJS",
+        "TypeScript",
+        "Pinia",
+        "Vitest",
+        "Tauri"
+      ]
+    },
+    {
+      "name": "IntrepidAI",
+      "position": "Software Engineer Intern",
+      "location_type": "remote",
+      "location": "Brussels, Belgium",
+      "url": "https://intrepid.ai",
+      "startDate": "2024-02-01",
+      "endDate": "2024-05-01",
+      "summary": "Worked as a Software Engineer Intern at IntrepidAI, contributing to the enhancement of the node-based graph system by improving comment management, navigation, and node interaction features.",
+      "responsibilities": [
+        "Migrated the legacy React-Flow node comment system to a new navigation-based system using Elkjs, enhancing efficiency and user experience.",
+        "Developed a Python node that integrates an IDE for creating inputs and outputs dynamically using Python code.",
+        "Implemented graph categories and custom nodes with a drag-and-drop interface for better organization and usability."
+      ],
+      "achievements": [
+        "Improved comment management efficiency by 40% and reduced user navigation time by 25% through the new navigation-based comment system."
+      ],
+      "skills": [
+        "React",
+        "TypeScript",
+        "React-Flow",
+        "Elkjs"
+      ]
+    },
+    {
+      "name": "Fipezo",
+      "position": "Software Developer Intern",
+      "location_type": "on-site",
+      "location": "Salt Lake City, Kolkata",
+      "url": "https://fipezo.com",
+      "startDate": "2023-04-01",
+      "endDate": "2023-07-01",
+      "summary": "Optimized web performance and user engagement by implementing server-side rendering (SSR) and developing algorithmic solutions to enhance profile visibility.",
+      "highlights": [
+        "Completed several client projects successfully"
+      ],
+      "responsibilities": [
+        "Enhanced SEO and performance by implementing server-side rendering (SSR), leading to significant organic traffic growth.",
+        "Developed algorithmic solutions to prioritize profiles with exceptional reviews and an expanded client base, increasing user engagement."
+      ],
+      "achievements": [
+        "Boosted organic traffic and user engagement through SSR optimization and intelligent profile prioritization.."
+      ],
+      "skills": [
+        "Next.js",
+        "Node.js",
+        "Express.js",
+        "MongoDB",
+        "S3 Bucket",
+        "NginX",
+        "Tailwind CSS"
+      ]
+    }
+  ],
+  "volunteer": [
+    {
+      "organization": "Local Coding Club",
+      "position": "Volunteer",
+      "url": "https://codingclub.com/",
+      "startDate": "2021-01-01",
+      "endDate": "2022-01-01",
+      "summary": "Helped organize coding workshops and mentored new members.",
+      "highlights": [
+        "Awarded 'Volunteer of the Month'"
+      ]
+    }
+  ],
+  "education": [
+    {
+      "institution": "UEM Kolkata",
+      "url": "https://uem.edu.in/uem-kolkata",
+      "area": "Computer Science",
+      "studyType": "Bachelor",
+      "startDate": "2021-06-01",
+      "endDate": "2025-07-01",
+      "score": "8.1",
+      "courses": [
+        "",
+        ""
+      ]
+    }
+  ],
+  "certificates": [
+    {
+      "name": "Synchronicity S1 Hackathon Overall Winners",
+      "date": "2024-02-24",
+      "issuer": "Jadavpur University",
+      "url": "https://certopus.com/c/ef66ca664d604e39a9a591b6ca8310ea"
+    }
+  ],
+  "skills": [
+    {
+      "name": "WebRTC",
+      "level": "Intermediate",
+      "keywords": [
+        "Real-Time Communication",
+        "Web Development",
+        "Peer-to-Peer"
+      ]
+    },
+    {
+      "name": "Express.js",
+      "level": "Intermediate",
+      "keywords": [
+        "Web Development",
+        "Backend",
+        "Node.js",
+        "API"
+      ]
+    },
+    {
+      "name": "SQL Server",
+      "level": "Intermediate",
+      "keywords": [
+        "Databases",
+        "SQL",
+        "Data Storage",
+        "Backend"
+      ]
+    },
+    {
+      "name": "Pinia",
+      "level": "Intermediate",
+      "keywords": [
+        "State Management",
+        "Vue.js",
+        "Frontend"
+      ]
+    },
+    {
+      "name": "Vitest",
+      "level": "Intermediate",
+      "keywords": [
+        "Testing",
+        "JavaScript",
+        "Frontend",
+        "Backend"
+      ]
+    },
+    {
+      "name": "Tauri",
+      "level": "Intermediate",
+      "keywords": [
+        "Desktop Applications",
+        "Web Development",
+        "Rust"
+      ]
+    },
+    {
+      "name": "Rails",
+      "level": "Intermediate",
+      "keywords": [
+        "Web Development",
+        "Backend",
+        "Ruby",
+        "API"
+      ]
+    },
+    {
+      "name": "Gin",
+      "level": "Intermediate",
+      "keywords": [
+        "Web Development",
+        "Backend",
+        "Go",
+        "API"
+      ]
+    },
+    {
+      "name": "Docker",
+      "level": "Intermediate",
+      "keywords": [
+        "Containerization",
+        "DevOps",
+        "Deployment"
+      ]
+    },
+    {
+      "name": "Linux",
+      "level": "Intermediate",
+      "keywords": [
+        "Operating System",
+        "DevOps",
+        "Server Management"
+      ]
+    },
+    {
+      "name": "Next.js",
+      "level": "Intermediate",
+      "keywords": [
+        "Web Development",
+        "Frontend",
+        "React Framework",
+        "SSR",
+        "Static Generation"
+      ]
+    },
+    {
+      "name": "React",
+      "level": "Intermediate",
+      "keywords": [
+        "Web Development",
+        "Frontend",
+        "JavaScript Library",
+        "UI"
+      ]
+    },
+    {
+      "name": "Vue.js",
+      "level": "Intermediate",
+      "keywords": [
+        "Web Development",
+        "Frontend",
+        "JavaScript Framework",
+        "UI"
+      ]
+    },
+    {
+      "name": "Node.js",
+      "level": "Intermediate",
+      "keywords": [
+        "Web Development",
+        "Backend",
+        "JavaScript",
+        "Server"
+      ]
+    },
+    {
+      "name": "Tailwind CSS",
+      "level": "Intermediate",
+      "keywords": [
+        "Web Development",
+        "Frontend",
+        "CSS Framework",
+        "Responsive Design"
+      ]
+    },
+    {
+      "name": "GreenSock",
+      "level": "Intermediate",
+      "keywords": [
+        "Animation",
+        "Web Development",
+        "Frontend",
+        "JavaScript"
+      ]
+    },
+    {
+      "name": "TypeScript",
+      "level": "Intermediate",
+      "keywords": [
+        "Web Development",
+        "Frontend",
+        "Backend",
+        "JavaScript Superset"
+      ]
+    },
+    {
+      "name": "Nginx",
+      "level": "Intermediate",
+      "keywords": [
+        "Web Server",
+        "Reverse Proxy",
+        "DevOps",
+        "Load Balancing"
+      ]
+    },
+    {
+      "name": "MongoDB",
+      "level": "Intermediate",
+      "keywords": [
+        "Databases",
+        "NoSQL",
+        "Data Storage",
+        "Backend"
+      ]
+    },
+    {
+      "name": "Rust",
+      "level": "Intermediate",
+      "keywords": [
+        "Programming Language",
+        "Systems Programming",
+        "Web Development",
+        "Backend"
+      ]
+    }
+  ],
+  "languages": [
+    {
+      "language": "English",
+      "fluency": "Native speaker"
+    },
+    {
+      "language": "Spanish",
+      "fluency": "Intermediate"
+    }
+  ],
+  "interests": [
+    {
+      "name": "Technology",
+      "keywords": [
+        "AI",
+        "Blockchain"
+      ]
+    }
+  ],
+  "references": [
+    {
+      "name": "Jane Smith",
+      "reference": "Reference…"
+    }
+  ],
+  "projects": [
+    {
+      "name": "Prathamik",
+      "isActive": true,
+      "description": "Inclusive and Accessible video/audio Calling Platform.",
+      "highlights": [
+        "Built with React, Node.js, and WebRTC",
+        "Real-time video and audio calling",
+        "Accessibility features for visually impaired users"
+      ],
+      "url": "https://prathamik.vercel.app",
+      "github": "https://github.com/BitBustersx719/Prathamik"
+    },
+    {
+      "name": "BucketX",
+      "isActive": false,
+      "description": "Self Hosted Cloud Storage System.",
+      "highlights": [
+        "Built with Golang",
+        "Object metadata storage using AOF",
+        "Dduplication, Format Conversion, Compression on the fly"
+      ],
+      "url": "",
+      "github": "https://github.com/Initify/bucketX"
+    }
+  ]
+}

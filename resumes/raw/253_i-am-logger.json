@@ -1,0 +1,290 @@
+{
+  "$schema": "https://raw.githubusercontent.com/jsonresume/resume-schema/v1.0.0/schema.json",
+  "basics": {
+    "name": "Ido Samuelson",
+    "label": "Engineering Executive & Software Architect · Agentic-AI Engineering · Rust / Nix",
+    "image": "https://gravatar.com/userimage/69310917/d2ecd272a3be58d58eed9212bbe44f40.jpeg?size=256",
+    "email": "[email redacted]",
+    "phone": "[redacted]",
+    "summary": "Seasoned Software Engineering Executive and architect with 20+ years across eCommerce, fintech, and defense, proven in scaling and leading engineering teams. VP of Engineering at Jet (first employee, $3.3B Walmart acquisition), Technology Director at EPAM (Directed a team of 100+ engineers), and Principal Cloud Architect driving cloud strategy. Now building Rust and Nix systems with agentic-AI workflows. Passionate about advanced technologies, mentoring teams, and strategic solutions.",
+    "location": {
+      "countryCode": "US",
+      "address": "[redacted]",
+      "city": "Denver"
+    },
+    "profiles": [
+      { "network": "GitHub", "username": "i-am-logger", "url": "https://github.com/i-am-logger" }
+    ]
+  },
+  "work": [
+    {
+      "name": "Ukon",
+      "position": "Senior Software Engineer | Cyber Insurance",
+      "startDate": "2024-12",
+      "endDate": "2025-08",
+      "summary": "Mentored junior engineers. Leveraged agentic AI to build Rust-based product features , immutable cloud infrastructure, CI/CD using Pulumi and TypeScript for safe multi-environment deployments.",
+      "highlights": [
+        "Agentic AI | Rust | Nix | Google Cloud | Pulumi"
+      ],
+      "url": "https://ukon.com"
+    },
+    {
+      "name": "Sky360",
+      "position": "Head Software Engineering | Management Team | Volunteer | Open Source",
+      "startDate": "2022-05",
+      "endDate": "2024-05",
+      "summary": "Led open source engineering team of over 20 contributers building an open-source, multi-sensor robotic system to observe and track UAPs. Responsible for overall software architecture.",
+      "highlights": [
+        "Agentic AI | rust | C++ | Python | nixOS | ros2 | openMCT",
+        "software architecture",
+        "world-wide community with over 2500 members"
+      ],
+      "url": "https://sky360.org"
+    },
+    {
+      "name": "Aptiv PLC ($APTV)",
+      "position": "Principal Cloud Architect | Executive | Automotive",
+      "startDate": "2022-03",
+      "endDate": "2023-03",
+      "summary": "Spearheaded strategic cloud architecture and drove innovation initiatives as technical executive, focusing on 5-10 year future projections for compute, real-time cloud (sub-ms latency), network (including 6G and satellites), storage, and AI technologies.",
+      "url": "https://aptiv.com",
+      "highlights": [
+        "cloud architecture",
+        "Azure | AWS | GCP | On-Premise"
+      ]
+    },
+    {
+      "name": "EPAM Systems ($EPAM)",
+      "position": "Director Technology Solutions | Consulting Firm",
+      "startDate": "2020-02",
+      "endDate": "2022-02",
+      "summary": "Directed a team of 100+ engineers, driving technology strategy, innovation, and modernization for Walmart's SRE and Health & Wellness (Clinics and Pharmacies). Provided SRE leadership that delivered over $40M in operational cost savings within 3 months. Key responsibilities included architecture design, coaching, and mentoring.",
+      "highlights": [
+        "software architecture",
+        "Azure | On-Premise",
+        "Java | Kotlin | Go | F# | NodeJS"
+      ],
+      "url": "https://epam.com"
+    },
+    {
+      "name": "The Reserve Trust Company",
+      "position": "Head Of Engineering | FinTech",
+      "startDate": "2019-08",
+      "endDate": "2020-03-31",
+      "summary": "Led the technology strategy for a Trust Financial Institution, overseeing all engineering and IT efforts. Provided executive leadership, driving the development and implementation of regulatory technology solutions. Ensured robust IT security and managed both AWS and on-premise environments. Key responsibilities included strategic hiring and guiding the company through its startup phase.",
+      "highlights": [
+        "AWS | On-Premise",
+        "Go, Rust, NodeJS",
+        "IT security"
+      ]
+    },
+    {
+      "name": "Self Employed",
+      "position": "Advisor / Consultant | Coaching | Startup Consulting",
+      "startDate": "2017-03-01",
+      "endDate": "2019-07-31",
+      "summary": "Consulting to companies needing strategy, technology, architecture and growth guidance",
+      "highlights": []
+    },
+    {
+      "name": "Jet.com",
+      "position": "VP Engineering | Architect/Programmer | First Employee | eCommerce",
+      "startDate": "2013-08-01",
+      "endDate": "2016-09-30",
+      "summary": "Core Architecture Team; Initiated many early projects; Worked on Hiring OKR; Lead Internal Tooling and Productivy Team. Led to production: Jet Insider Game; eCommerce Crawler v1; microservices Dev/CI/CD platform (v1 and v2); cloud multi-region replication and geo redundancy",
+      "highlights": [
+        "cloud architecture",
+        "Azure",
+        "F# | .NET | NodeJS",
+        "Jet.com sold to walmart for $3.3B"
+      ],
+      "url": "https://www.linkedin.com/company/jet-com/"
+    },
+    {
+      "name": "icix",
+      "position": "Principal Software Engineer | Lead | Architect/Programmer | Supply Chain",
+      "startDate": "2012-12-31",
+      "endDate": "2013-12-31",
+      "summary": "",
+      "highlights": [],
+      "url": "https://www.icix.com"
+    },
+    {
+      "name": "Hi5",
+      "position": "Princiapl Software Engineer | Lead | Gaming Social Network",
+      "startDate": "2011-12",
+      "endDate": "2012-12",
+      "summary": "",
+      "highlights": [],
+      "url": "https://www.linkedin.com/company/hi5/"
+    },
+    {
+      "name": "BDB Payroll Service",
+      "position": "Principal Software Engineer | Architect/Programmer | Payroll/HR",
+      "startDate": "2010-12",
+      "endDate": "2011-12",
+      "highlights": [],
+      "summary": "",
+      "url": "https://www.linkedin.com/company/viventium/"
+    },
+    {
+      "name": "4D Security Solutions, Inc.",
+      "position": "Chief Software Architect | Lead | Architect/Programmer | Defense",
+      "startDate": "2007-12",
+      "endDate": "2009-12",
+      "highlights": [],
+      "summary": ""
+    },
+    {
+      "name": "mPrest",
+      "position": "Project Manager | Manager/Lead | Architect/Programmer | Defense",
+      "startDate": "2006-12",
+      "endDate": "2007-12",
+      "highlights": [],
+      "summary": "",
+      "url": "https://www.mprest.com"
+    },
+    {
+      "name": "Israeli Air Force",
+      "position": "Sergeant — Light Helicopter Technician",
+      "startDate": "1994-01",
+      "endDate": "1997-01",
+      "summary": "",
+      "highlights": []
+    }
+  ],
+  "volunteer": [
+    {
+      "organization": "School of AI",
+      "position": "AI: Dean - Denver",
+      "startDate": "2018-12",
+      "endDate": "2019-12",
+      "highlights": []
+    },
+    {
+      "organization": "Sky360 non profit",
+      "position": "Head Software Engineering | Open Source",
+      "startDate": "2022-05",
+      "endDate": "2024-05",
+      "highlights": []
+    },
+    {
+      "organization": "NixOS",
+      "position": "Contributor | Open Source",
+      "startDate": "2023-01",
+      "highlights": [],
+      "url": "https://nixos.org/"
+    },
+    {
+      "organization": "NixPkgs",
+      "position": "Contributor | Open Source",
+      "startDate": "2023-01",
+      "highlights": [],
+      "url": "https://github.com/NixOS/nixpkgs"
+    }
+  ],
+  "education": [
+    {
+      "institution": "Champlain College",
+      "area": "Business/Computers",
+      "studyType": "B.Sc.",
+      "startDate": "1998-12",
+      "endDate": "2001-12",
+      "score": "Magna cum laude",
+      "courses": []
+    }
+  ],
+  "awards": [],
+  "certificates": [
+    {
+      "name": "Amateur Radio Operator",
+      "issuer": "Federal Communications Commission",
+      "date": "2022-12-01"
+    }
+  ],
+  "publications": [],
+  "skills": [
+    { "name": "Engineering Leadership" },
+    { "name": "System Thinking, Design & Architecture" },
+    { "name": "Agentic-AI Engineering" },
+    { "name": "Cloud & On-Premise" },
+    { "name": "CI/CD & Release Engineering" },
+    { "name": "Rust" },
+    { "name": "Nix / NixOS" }
+  ],
+  "languages": [
+    {
+      "fluency": "Native Speaker",
+      "language": "English"
+    },
+    {
+      "fluency": "Native Speaker",
+      "language": "Hebrew"
+    }
+  ],
+  "interests": [],
+  "references": [],
+  "projects": [
+    {
+      "name": "pr4xis",
+      "description": "Axiomatic intelligence. Doing the right thing, provably.",
+      "languages": ["Rust"],
+      "stars": 12,
+      "loc": "~295K LOC",
+      "tests": "7,600+ tests",
+      "url": "https://github.com/i-am-logger/pr4xis",
+      "demo": "https://pr4xis.dev"
+    },
+    {
+      "name": "vogix",
+      "description": "A NixOS UX subsystem for unified desktop appearance and behavior.",
+      "languages": ["Rust", "Nix"],
+      "stars": 50,
+      "loc": "~15.5K LOC",
+      "tests": "320+ tests",
+      "url": "https://github.com/i-am-logger/vogix"
+    },
+    {
+      "name": "nix-license",
+      "description": "Define your usage. Ensure license compliance on every build.",
+      "languages": ["Nix"],
+      "stars": 1,
+      "loc": "~4.7K LOC",
+      "tests": "200K+ checks",
+      "url": "https://github.com/i-am-logger/nix-license",
+      "demo": "https://nix-license.dev"
+    },
+    {
+      "name": "mynixos",
+      "description": "A NixOS-based distribution. Defaults that work, mkDefault so you always win.",
+      "languages": ["Nix"],
+      "stars": 3,
+      "loc": "~16K LOC",
+      "tests": "430+ options",
+      "url": "https://github.com/i-am-logger/mynixos"
+    },
+    {
+      "name": "claude-code-proxy",
+      "description": "OpenAI-compatible API proxy for Claude Code CLI.",
+      "languages": ["Rust"],
+      "stars": 7,
+      "loc": "~1.3K LOC",
+      "tests": "54 tests",
+      "url": "https://github.com/i-am-logger/claude-code-proxy"
+    },
+    {
+      "name": "resume",
+      "description": "This résumé.",
+      "languages": ["Nix"],
+      "stars": 2,
+      "loc": "~690 LOC",
+      "url": "https://github.com/i-am-logger/resume",
+      "demo": "https://i-am-logger.github.io/resume/"
+    }
+  ],
+  "meta": {
+    "theme": "papirus",
+    "version": "v1.0.0",
+    "canonical": "https://github.com/jsonresume/resume-schema/blob/v1.0.0/schema.json"
+  }
+}

@@ -1,0 +1,184 @@
+# yaml-language-server: $schema=https://raw.githubusercontent.com/rendercv/rendercv/refs/tags/v2.7/schema.json
+cv:
+  name: JY Liu
+  headline: Solutions Architect | Technical Lead | Senior Full-Stack Engineer
+  location: Kuala Lumpur, Malaysia
+  email: [email redacted]
+  phone: "[redacted]"
+  website: https://ljieyao.com/
+  social_networks:
+    - network: LinkedIn
+      username: ljieyao
+    - network: GitHub
+      username: ljieyao
+  sections:
+    summary:
+      - bullet: Solutions Architect and Technical Lead with 12+ years designing and delivering enterprise, fintech, SaaS, and integration-heavy platforms across Asia and the US.
+      - bullet: Combines hands-on full-stack engineering with architecture ownership across cloud infrastructure, APIs, distributed systems, payments, and DevOps — in regulated, mission-critical environments.
+      - bullet: Recent focus on AI-enabled product engineering and agentic development workflows, complemented by an MBA in Business Analytics at the University of Malaya.
+    experience:
+      - company: Vailley AI Solution Pte. Ltd.
+        position: Senior Web Developer (Technical Lead, Consulting)
+        start_date: 2025-06
+        end_date: present
+        location: Remote (Singapore)
+        highlights:
+          - Led solution architecture and technical delivery across VFS Global's visa and consular platforms — translating business and security requirements into cloud-native application, integration, and data architectures while coordinating frontend, backend, and platform delivery and remaining hands-on across the stack.
+          - Delivered high-security Consular Dashboard with granular RBAC and ABAC access controls, an ADR portal with structured document submission, ETL-backed operational visibility, a digital corporate visa platform for high-volume agent workflows, and SAP Concur to OneVasco integration — supporting multi-country diplomatic operations for VFS Global.
+      - company: Shift Markets
+        position: Senior Software Engineer (Consulting)
+        start_date: 2023-01
+        end_date: present
+        location: Remote (NY, US)
+        highlights:
+          - Lead engineer for CXM Direct (worldwide multi-asset trading platform) and CRM initiatives, owning backend delivery with ThinkPHP and frontend execution in TypeScript.
+          - Engineered a Unified Payment Gateway integrating 12 PSPs across 12+ regions and 17+ currencies, supporting 235,000+ registered users across CXMD (Singapore) and CXMT (Tokyo) trading platforms — PSP adapter abstraction, webhook signature verification, per-provider settlement handling, and deposit and withdrawal flows.
+      - company: InnoLab Global
+        position: Senior Information Technology Consultant
+        start_date: 2018-09
+        end_date: present
+        location: Remote (KL, Malaysia)
+        highlights:
+          - Architected and led delivery for AvaEra's compensation platform — modernized into a pnpm + Turborepo monorepo (Next.js, Prisma, PostgreSQL) with a 15-service reward engine for sponsor, team, pool, profit-share, and merchant payouts.
+          - Built and shipped HappyAI for Gembira Bina Sdn Bhd, an AI-powered tender document extraction and validation platform — Next.js + FastAPI with Groq LLM primary / Ollama fallback, confidence-badged review UI, and deterministic batch ingest pipeline.
+          - Shipped the Forest City Super App on a Turborepo + Next.js + Prisma + PostgreSQL + Auth.js stack covering community, events, payments, partner portal, and admin console for residents and partners — leading architecture and mentoring.
+          - Founded J&L Nexus Ventures PLT (jlv.group), a founder-led ventures and solutions company, and shipped its corporate website as a fully static Next.js export on Cloudflare Pages with a Worker-backed contact form.
+      - company: MaiDaLv
+        position: Senior Full Stack Developer
+        start_date: 2025-02
+        end_date: 2025-05
+        location: Remote (GZ, China)
+        highlights:
+          - Delivered Spring Boot, UniApp, Vue.js, and Python-based product workflows covering subscription management, WeChat payment integration, and IP-risk scanning.
+      - company: InternetBrands
+        position: Senior Web Engineer
+        start_date: 2023-04
+        end_date: 2024-09
+        location: Remote (CA, US)
+        highlights:
+          - Maintained and improved the Dentrix Hub Forms (Online Form for Dentrix & HOP) Laravel backend — patient form management platform for dental practices, focused on reliability, performance, and scale.
+          - Introduced PHP linting and unit testing standards, growing test coverage from 0% to 90% across the codebase.
+          - Managed Kubernetes deployment with Helm and Rancher for the backend.
+      - company: Buddy Holdings Pte Ltd
+        position: Senior Information Technology Consultant
+        start_date: 2016-09
+        end_date: 2024-01
+        location: Remote (Singapore)
+        highlights:
+          - Architected and led delivery of the Buddy System Asia MLM platform serving 2,000+ active members across Singapore, Malaysia, China, and Indonesia — Angular + Laravel + MySQL + Kafka covering hierarchy management, point calculations, point redemption, inventory tracking, and family tree updates at scale.
+          - Built agent-facing UI for real-time tracking of progress, points, and family trees across the multi-country user base.
+      - company: Cake Experiential Communications Asia
+        position: Solutions Architect
+        start_date: 2021-04
+        end_date: 2023-05
+        location: Remote (KL, Malaysia)
+        highlights:
+          - Led end-to-end architecture and delivery for Vue.js and Laravel platforms used in regional enterprise and campaign engagements.
+          - Introduced engineering standards — TDD, API governance, and backend scaling practices — for client-critical systems.
+      - company: Glints
+        position: Web Software Engineer
+        start_date: 2022-01
+        end_date: 2022-12
+        location: Remote (Singapore)
+        highlights:
+          - Built full-stack recruiter tooling for Superpowered using Next.js and Koa.js, with emphasis on workflow efficiency and usable internal product design.
+          - Strengthened dashboard responsiveness and release quality through improved testing and deployment automation.
+      - company: The Consociation LLP
+        position: Information Technology Consultant
+        start_date: 2016-09
+        end_date: 2020-04
+        location: Remote (Singapore)
+        highlights:
+          - Led full-stack delivery for products including iHeartCity and Swiiipe using Angular, NestJS, GraphQL, and Firebase with AWS-based DevOps automation.
+      - company: Supahands
+        position: Full Stack Developer
+        start_date: 2018-02
+        end_date: 2018-06
+        location: Remote (KL, Malaysia)
+        highlights:
+          - Built full-stack features for Supahands' distributed-team platform supporting crowdsourced microtask workflows.
+    earlier_experience:
+      - bullet: Nexstream Sdn Bhd (Hybrid App Developer, 2014–2015, KL) · Netccentric Pte Ltd (Software Developer, 2015, Singapore) · Fuji Xerox Pte Ltd (Embedded Software Engineer, 2016, Singapore)
+    education:
+      - institution: University of Malaya
+        area: Business Analytics
+        degree: Master of Business Administration
+        start_date: 2023-10
+        end_date: 2026-10
+        location: Kuala Lumpur, Malaysia
+      - institution: University of Malaya
+        area: Mobile Cloud Computing
+        degree: Master of Computer Science
+        start_date: 2011-01
+        end_date: 2013-01
+        location: Kuala Lumpur, Malaysia
+      - institution: Universiti Sains Malaysia
+        area: Software Engineering
+        degree: Bachelor of Computer Science
+        start_date: 2008-01
+        end_date: 2011-01
+        location: Malaysia
+    skills:
+      - label: Backend & Data
+        details: TypeScript, Node.js, PHP, Python, Java, NestJS, Laravel, ThinkPHP, Spring Boot, REST APIs, GraphQL, microservices, PostgreSQL, MySQL, Redis, Kafka, serverless, ETL
+      - label: Payments & Integration
+        details: payment gateways, PSP integration, webhook verification, multi-currency settlement, reward and commission engines, RBAC/ABAC
+      - label: Cloud & DevOps
+        details: solution architecture, AWS, GCP, Firebase, Docker, Kubernetes, Helm, CI/CD
+      - label: AI Engineering
+        details: LLM orchestration, RAG pipelines, structured extraction, prompt engineering, Groq, Ollama, OpenAI APIs
+      - label: Frontend
+        details: React, Next.js, Vue.js, Angular, Flutter, Ionic
+    languages:
+      - label: English, Malay, Cantonese
+        details: Professional
+      - label: Mandarin
+        details: Native
+design:
+  theme: classic
+  page:
+    size: a4
+    top_margin: 0.6in
+    bottom_margin: 0.6in
+    left_margin: 0.65in
+    right_margin: 0.65in
+  typography:
+    alignment: left
+    line_spacing: 0.65em
+    font_size:
+      body: 9pt
+      name: 24pt
+      headline: 10pt
+      connections: 9pt
+      section_titles: 1.2em
+  header:
+    alignment: center
+  section_titles:
+    type: with_partial_line
+  entries:
+    date_and_location_width: 4.6cm
+    degree_width: 5cm
+  templates:
+    top_note: ""
+    time_span: ""
+locale:
+  language: english
+  last_updated: Last updated in
+  month: month
+  months: months
+  year: year
+  years: years
+  present: Present
+  month_abbreviations:
+    - Jan
+    - Feb
+    - Mar
+    - Apr
+    - May
+    - Jun
+    - Jul
+    - Aug
+    - Sept
+    - Oct
+    - Nov
+    - Dec

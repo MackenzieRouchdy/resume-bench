@@ -1,0 +1,172 @@
+\documentclass[a4paper,10pt]{article}
+
+\usepackage{parskip} % For spacing between paragraphs
+\usepackage{fontspec} % For custom fonts
+\usepackage{xcolor} % For colored text
+\usepackage{tabularx} % Enhanced tabular environment
+\usepackage{enumitem} % For customized lists
+\usepackage{titlesec} % For customizing section titles
+\usepackage{hyperref} % For clickable links
+\usepackage{fontawesome5} % For social icons
+\usepackage[normalem]{ulem} % For underlining
+\usepackage{setspace} % For setting line spacing
+% Page margins and layout
+\usepackage[scale=0.9, top=.26in, bottom=.1in]{geometry}
+% Custom colors
+\definecolor{myblue}{HTML}{1C033C}
+\definecolor{mydarkblue}{HTML}{371e77}
+\definecolor{mylightpurple}{HTML}{4B28A4}
+% Configure hyperref to remove link borders
+\hypersetup{
+    colorlinks=true,      % Enable colored links
+    linkcolor=mydarkblue,       % Color for internal links
+    citecolor=mydarkblue,       % Color for citations
+    filecolor=mydarkblue,       % Color for file links
+    urlcolor=mydarkblue,        % Color for URLs
+    pdfborder={0 0 0},    % Remove border around links
+    pdftitle={Deekshith Bommarthi - Resume},
+    pdfauthor={Deekshith Bommarthi},
+}
+% Set line spacing
+\setstretch{1.0}
+\setlength{\parskip}{1pt} % Tighten inter-paragraph spacing
+\setmainfont{Times New Roman} % Replace with your desired font
+
+% Custom section formatting (defined once)
+\titleformat{\section}{\large\scshape\color{myblue}\centering}{}{0em}{}[\titlerule]
+\titlespacing{\section}{0pt}{5pt}{2pt}
+
+% Header with name + social links
+\newcommand{\sectionheader}[2]{%
+    \begin{center}
+        \textcolor{myblue}{\Huge #1} \\[6pt]
+        \textcolor{mydarkblue}{\raisebox{-0.05\height}{\faGithub} \href{#2}{deekshith0509}} $|$
+        \textcolor{mydarkblue}{\raisebox{-0.05\height}{\faLinkedin} \href{https://www.linkedin.com/in/deekshith-bommarthi}{deekshith-bommarthi}}
+    \end{center}
+}
+
+% Experience entry: {role}{date}{org/unit}{location}{bullets}
+\newcommand{\experienceentry}[5]{%
+    \noindent{\color{myblue}\textbf{#1}} \hfill {\color{mydarkblue}\textbf{#2}} \\[1pt]
+    {\color{mydarkblue}\textit{#3}} \hfill {\color{mylightpurple}\textit{#4}}
+    \begin{itemize}[left=0pt, label=--, nosep, itemsep=1pt, topsep=2pt]
+        #5
+    \end{itemize}
+    \vspace{1pt}
+}
+
+% Project entry: {name}{name-url}{link-url}{description}{tech}
+\newcommand{\projectentry}[5]{%
+    \vspace{2pt}
+    \noindent{\color{myblue}\textbf{\href{#2}{#1}}}~{\color{mydarkblue}\href{#3}{\faLink}}\hfill{\small\textbf{\color{mylightpurple}#5}}\\[1pt]
+    \noindent #4\par
+    \vspace{0pt}
+}
+
+% Begin document
+\begin{document}
+
+% Title and contact information
+\sectionheader{\href{https://deekshith0509.github.io/Portfolio.html}{\textcolor{black}{Deekshith Bommarthi}}}{https://github.com/deekshith0509/}
+\vspace{2pt}
+\begin{center}
+    \textcolor{mydarkblue}{\raisebox{-0.05\height}{\faEnvelope} \href{mailto:[email redacted]}{[email redacted]}} $|$
+    \textcolor{mydarkblue}{\raisebox{-0.05\height}{\faMobile} [phone redacted]} $|$
+    \textcolor{mydarkblue}{\raisebox{-0.05\height}{\faGlobe} \href{https://deekshith0509.github.io/Portfolio.html}{Portfolio}}
+\end{center}
+
+\vspace{2pt}
+{\color{myblue} Software Engineer at Infosys (SAP BTP unit) specializing in GenAI-driven SAP application development and autonomous AI agents; experienced across full-stack web, native Android, and system automation.}
+
+\section{Experience}
+
+\experienceentry
+    {Software Engineer (Digital Specialist Engineer)}
+    {Jan 2026 -- Present}
+    {Infosys Ltd. -- SAP NTS BTP Unit, Pocharam DC}
+    {Hyderabad, India}
+    {
+        \item Built GenAI pipelines that autonomously generate engineering artifacts -- Functional Specs, Technical Specs, and Unit Test cases -- from business requirements, reducing manual authoring effort.
+        \item Delivered end-to-end SAP BTP applications spanning UI, backend data models, and integration layers; engineered LLM prompts driving the accuracy and quality of generated documentation and code.
+        \item Designed an autonomous \textbf{agentic AI system for invoice reversal} that recursively orchestrates tools and OData endpoints to resolve dependencies until each invoice is successfully reversed.
+        \item Drove feature R\&D, taking new capabilities from proof-of-concept to production implementation.
+    }
+
+\experienceentry
+    {Software Engineering Trainee}
+    {Jul 2025 -- Dec 2025}
+    {Infosys Ltd. -- MERN Full-Stack (Mysuru) \& SAP BTP Enablement (Chennai)}
+    {India}
+    {
+        \item Completed structured enablement in MERN full-stack development and the SAP BTP stack (CAP, UI5/Fiori, OData, XSUAA), building hands-on projects prior to project allocation.
+    }
+
+\section{Technical Skills}
+\begin{tabularx}{\linewidth}{@{} l X @{}}
+    \textbf{Programming Languages:} & Python, JavaScript, TypeScript, Kotlin, SQL, Bash. \\
+    \vspace{1.5pt}
+    \textbf{SAP BTP \& GenAI:} & SAP CAP (Node.js), UI5/Fiori, OData, XSUAA, SAP AI Core, Integration Suite; LLM Prompt Engineering, RAG, Agentic \& Autonomous AI Agents. \\
+    \vspace{1.5pt}
+    \textbf{Frameworks \& Libraries:} & Django, React, Node.js, Jetpack Compose, Android NDK/JNI, Docker, Git, GitHub Actions (CI/CD), Asyncio, Buildozer. \\
+    \vspace{1.5pt}
+    \textbf{Databases:} & SAP HANA, MongoDB, SQL, SQLite. \\
+    \vspace{1.5pt}
+    \textbf{Core Competencies:} & Data Structures \& Algorithms, Full-Stack Development, Native Android Development, System Automation, Microservices. \\
+    \vspace{1.5pt}
+    \textbf{Soft Skills:} & Problem-Solving, Communication, Adaptability, Collaboration, Time Management. \\
+\end{tabularx}
+
+\section{\href{https://github.com/deekshith0509?tab=repositories}{Projects}}
+
+\projectentry
+    {FrameFlow Player -- Advanced Android Video Player}
+    {https://github.com/deekshith0509}
+    {https://github.com/deekshith0509}
+    {Native Android video player integrating \texttt{libmpv} with VapourSynth/svpflow for real-time frame interpolation (SVP-class smoothing). Bridged C/C++ media libraries to Kotlin via JNI/NDK (OpenGL ES rendering) with a Jetpack Compose (Material You) gesture UI and an adaptive quality ladder.}{Kotlin, Jetpack Compose, C/C++ (JNI/NDK), libmpv, VapourSynth, Python.}
+
+\projectentry
+    {Shizuku Toolbox -- Privileged Android System Toolbox}
+    {https://github.com/deekshith0509}
+    {https://github.com/deekshith0509}
+    {No-root system utility leveraging the Shizuku (ADB-level) API for privileged Android operations -- bloatware removal, runtime permission and AppOps management, timed permission grants, a secure-settings editor, and a screen color-filter overlay service.}{Kotlin, Jetpack Compose, Shizuku API, Android AIDL/IPC.}
+
+\projectentry
+    {TvToolsPro -- Open-Source Android TV Control Suite}
+    {https://github.com/deekshith0509}
+    {https://github.com/deekshith0509}
+    {Open-source Android TV management suite with a client--server architecture and REST API for remote device control; reverse-engineered an existing closed-source tool to design a feature-complete, unrestricted open alternative.}{Kotlin, Jetpack Compose, REST API, ADB, Ktor.}
+
+\projectentry
+    {MetroNavigator Web Application}
+    {https://github.com/deekshith0509/MetroNavigator-WebApp}
+    {https://github.com/deekshith0509/MetroNavigator-WebApp}
+    {Django metro route optimizer (Dijkstra over a NetworkX graph) that cut journey-planning time by 70\% in simulated tests, with Docker containerization reducing deployment setup time by 85\%.}{Python, Django, Docker, NetworkX, Dijkstra's Algorithm, JavaScript.}
+
+\section{Education}
+\begin{tabularx}{\linewidth}{@{} l r @{}}
+    \color{myblue} \textbf{Gokaraju Rangaraju Institute of Engineering and Technology, Hyderabad} & \color{mydarkblue} October 2021 -- June 2025 \\[1pt]
+    \color{mydarkblue} B.Tech -- Computer Science and Engineering & \color{mylightpurple} \textit{CGPA: 8.19/10} \\
+\end{tabularx}
+
+\section{Coding Profiles}
+\begin{flushleft}
+\begin{tabular}{l l}
+    \textbf{Leetcode} \hspace{17pt}\href{https://leetcode.com/u/user5777yx/}{\texttt{:user5777yx (Rating: 1805, 400+ problems)}} & \textbf{Hackerrank} \href{https://www.hackerrank.com/profile/21241A05Z4}{\texttt{:21241A05Z4 (6 Star Rating)}}\vspace{2.5pt} \\
+    \textbf{Interviewbit} \href{https://www.interviewbit.com/profile/deekshith-b\_240}{\texttt{:deekshith-b\_240 (Score: 24897+)}} & \textbf{Codechef} \hspace{14pt}\href{https://www.codechef.com/users/deekshith2124}{\texttt{:deekshith2124 (Rating: 1565)}}
+\end{tabular}
+\end{flushleft}
+
+\section{\href{https://certificates7878.glitch.me/}{Certifications}}
+\textrm{
+\hspace{0pt}MERN Full Stack (Infosys) | SAP BTP AI and Automation (Infosys) | DevOps CI/CD (Infosys) | CyberSecurity (Coursera) | \\[2pt]
+SQL Advanced (HackerRank) | Data Analytics with Python (NPTEL) | Android Developer Internship (AICTE) | NDG Linux Essentials (Cisco).
+}
+
+\section{Achievements and Activities}
+\begin{itemize}[nosep, itemsep=1pt]
+    \item Built and maintain \textbf{30+ open-source projects} (\textbf{600+ GitHub contributions}) across full-stack, Android, and automation.
+    \item Ranked in the \textbf{top 10\% on LeetCode} with \textbf{400+ solved problems}, demonstrating strong algorithmic skills.
+    \item Optimized \textbf{Buildozer/Gradle pipelines} to resolve 200+ Android build issues; built a GitHub Actions system-diagnostics tool.
+\end{itemize}
+
+\end{document}

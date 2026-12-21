@@ -1,0 +1,184 @@
+{
+  "basics": {
+    "name": "Hermanis Ozols",
+    "label": "Designer & Full stack developer",
+    "picture": "../src/images/avatar.jpg",
+    "email": "[email redacted]",
+    "website": "../",
+    "summary": "",
+    "profiles": [
+      {
+        "network": "Twitter",
+        "username": "hermanisozols",
+        "url": "https://twitter.com/hermanisozols"
+      },
+      {
+        "network": "GitHub",
+        "username": "hozols",
+        "url": "https://github.com/hozols"
+      }
+    ],
+    "location": {
+      "city": "Enschede",
+      "countryCode": "NL"
+    }
+  },
+  "work": [
+    {
+      "company": "Sapiens",
+      "position": "Java Software Developer",
+      "website": "https://www.sapiens.com",
+      "startDate": "2021-10-01",
+      "endDate": "2022-02-01",
+      "summary": "Contract work developing backend services for a UK bank and insurance client. Worked with Java, Spring, Junit, Amazon Web Services."
+    },    
+    {
+      "company": "TietoEVRY",
+      "position": "Software Developer",
+      "website": "https://www.tietoevry.com",
+      "startDate": "2019-09-01",
+      "endDate": "2020-10-01",
+      "summary": "Working with payment services, written in C++, testing in Python. Developing ATM monitoring software in React.js with Java Spring backend."
+    },    
+    {
+      "company": "TietoEVRY",
+      "position": "Software Developer internship",
+      "website": "https://www.tietoevry.com",
+      "startDate": "2019-07-01",
+      "endDate": "2019-09-01",
+      "summary": "Developed a React.js app to generate costum card input pages for e-commerce merchants."
+    },
+    {
+      "company": "Delft Driverless / Formula student Delft",
+      "position": "Engineer",
+      "website": "https://www.fsteamdelft.nl",
+      "startDate": "2019-02-01",
+      "endDate": "2019-09-01",
+      "summary": "Worked in computer vision team, developing, testing and benchmarking lidar sensor pipeline. Assistive work during races."
+    }
+  ],
+  "education": [
+    {
+      "institution": "University of Twente",
+      "area": "International Business Administration",
+      "studyType": "Bachelors",
+      "startDate": "2020-09-01",
+      "endDate": "2023-01-01"
+    },
+    {
+      "institution": "Self-taught",
+      "area": "UI Design & Web Development",
+      "studyType": "Autodidactic",
+      "startDate": "2019",
+      "endDate": "2021"
+    },
+    {
+      "institution": "Delft university of technology",
+      "area": "Computer Science and Enginering",
+      "studyType": "Bachelors",
+      "startDate": "2018",
+      "endDate": "2020-01-01"
+    }
+  ],
+  "awards": [
+    {
+      "title": "Google Ads Search Certification",
+      "date": "2022-02-22",
+      "summary": "Certification for completing exam about different google search ad tyoes.",
+      "awarder": "Google"
+    },
+    {
+      "title": "Docker for begginers",
+      "date": "2020-06-01",
+      "awarder": "KodeKloud"
+    },
+    {
+      "title": "The Fundamentals of Digital Marketing",
+      "date": "2019-06-01",
+      "awarder": "Google"
+    },
+    {
+      "title": "IELTS Academic C1",
+      "date": "2018-02-01",
+      "awarder": "IELTS"
+    }
+  ],
+  "skills": [
+    {
+      "name": "Design",
+      "level": "Master",
+      "keywords": [
+        "Product Design",
+        "Service Design",
+        "Interface Design",
+        "User Experience Design",
+        "Communication Design",
+        "Interaction Design",
+        "Information Architecture",
+        "Icon Design",
+        "Web Design",
+        "Typography",
+        "Design management"
+      ]
+    },
+    {
+      "name": "Web Development",
+      "level": "Master",
+      "keywords": [
+        "HTML",
+        "CSS",
+        "Javascript",
+        "Node.js",
+        "npm ecosystem",
+        "SASS/SCSS",
+        "Less",
+        "Stylus",
+        "Gulp",
+        "Gatsby",
+        "React",
+        "Styled Components",
+        "JAMstack"
+      ]
+    },
+    {
+      "name": "General Software Development",
+      "level": "Master",
+      "keywords": [
+        "Git",
+        "GitHub",
+        "Bash",
+        "UNIX",
+        "Agile: Kanban & Scrum",
+        "Prototyping",
+        "Incremental"
+      ]
+    },
+    {
+      "name": "DevOps",
+      "level": "Intermediate",
+      "keywords": ["AWS", "Now", "Serverless", "Cloudflare", "NGINX", "Apache"]
+    }
+  ],
+  "languages": [
+    {
+      "language": "English",
+      "fluency": "Advanced speaker"
+    },
+    {
+      "language": "German",
+      "fluency": "Beginer speaker"
+    },
+    {
+      "language": "Russian",
+      "fluency": "Intermediate speaker"
+    },
+    {
+      "language": "Latvian",
+      "fluency": "Native speaker"
+    }
+  ],
+  "meta": {
+    "canonical": "https://matthiaskretschmann.com/resume",
+    "lastModified": ""
+  }
+}

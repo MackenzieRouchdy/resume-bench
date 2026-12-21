@@ -1,0 +1,73 @@
+# yaml-language-server: $schema=https://raw.githubusercontent.com/rendercv/rendercv/refs/tags/v2.4/schema.json
+
+cv:
+  name: Mudit Somani
+  headline: Software Engineer
+  location: "Bangalore, IN"
+  website: https://thecomputerm.dev
+  social_networks:
+    - network: GitHub
+      username: thecomputerm
+    - network: LinkedIn
+      username: mudit-somani2004
+  sections:
+    education:
+      - institution: "Birla Institute of Technology and Science, Pilani"
+        degree: Bachelor (Hons.)
+        area: Computer Science
+        start_date: 2022-10-01
+        end_date: 2026-05-01
+        highlights:
+          - "CGPA: 8.26/10.0"
+    experience:
+      - company: Cockroach Labs
+        position: Member of Technical Staff
+        location: "Bangalore, IN"
+        start_date: 2026-07
+        end_date: present
+        highlights:
+          - Designed Kubernetes infrastructure for durable AI agents, with isolated sandboxes and sessions persisted to GCS.
+          - Maintain CockroachDB's official MCP server, shipping CIMD authorization and stateless protocol updates.
+      - company: Cockroach Labs
+        position: Software Engineer Intern
+        location: "Bangalore, IN"
+        start_date: 2026-01
+        end_date: 2026-07
+        highlights:
+          - Engineered an AI-powered diagnostics platform ingesting hundreds of GB of cluster debug data per day, with agentic root-cause analysis workflows and an interactive copilot for support engineers.
+          - Integrated a DuckDB-backed SQL interface, pprof viewer, and ephemeral Docker-based shell into the copilot.
+      - company: Cockroach Labs
+        position: Software Engineer Intern
+        location: "Bangalore, IN"
+        start_date: 2025-05
+        end_date: 2025-07
+        highlights:
+          - Owned an OpenTelemetry-compatible log sink for CockroachDB (Go) from design to merge, adding Protocol Buffers serialization (20% less egress) and on-the-fly log redaction (50% lower throughput).
+      - company: Google Summer of Code @ Dart
+        position: GSoC Contributor
+        location: Remote
+        start_date: 2024-05
+        end_date: 2024-09
+        highlights:
+          - Cross-compiled LLVM to WebAssembly to run libclang in the browser, and built FFIgenPad (SolidJS) to generate Dart FFI bindings from C headers with no server; featured in the Dart blog's GSoC 2024 results.
+    projects:
+      - name: "[Lex](https://github.com/crux-bphc/lex)"
+        start_date: 2023-06
+        end_date: 2025-07
+        highlights:
+          - Led a Go and Flutter lecture streaming platform used by 3,000+ students with OIDC auth and AES-128 encrypted HLS; reverse-engineered the university LMS into 20+ API endpoints, cutting load by 70%.
+      - name: "[localbox](https://github.com/thecomputerm/localbox)"
+        start_date: 2025-09
+        end_date: present
+        highlights:
+          - Built a Go code execution engine (Linux namespaces, cgroups v2, Nix) with a concurrent sandbox pool enforcing CPU, memory, process, and network limits, exposed via a REST API with OpenAPI schemas.
+    open_source_and_leadership:
+      - bullet: "**GSoC Mentor, Dart (2025):** Guided an international student building a terminal UI framework; reviewed 35+ pull requests for architecture, security, and best practices."
+      - bullet: "**President, CRUX coding club (2024-25):** Led 3+ open-source projects used by 2000+ students; moved onboarding from once a semester to every 2 months."
+    skills:
+      - label: Languages
+        details: Go, TypeScript, JavaScript, Dart, SQL, C/C++
+      - label: Tools
+        details: Kubernetes, Docker, Linux, CockroachDB, OpenTelemetry, React, Next.js, Flutter
+design:
+  theme: engineeringresumes

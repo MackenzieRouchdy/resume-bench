@@ -1,0 +1,593 @@
+{
+  "analyticsCode": "",
+  "basics": {
+    "name": "Narain Karthik",
+    "fullName": "Narain Karthik",
+    "alternateName": [
+      "Narainkarthik Vellingiri",
+      "Narain Karthik Vellingiri",
+      "Narainkarthik",
+      "Wisdom Fox"
+    ],
+    "label": "AI-Augmented Software Engineer",
+    "animated_main_label": "developer",
+    "animated_secondary_initial_label": "software",
+    "animated_secondary_final_label": "full-stack",
+    "image": "/pfp.webp",
+    "email": "[email redacted]",
+    "url": "https://narainkarthikv.com/",
+    "summary": "I’m an AI-augmented software engineer with 2 years of experience building full-stack web applications. I enjoy solving practical problems and turning ideas into reliable products, using Claude and MCP to improve how I design, build, and ship software.",
+    "theme": "blue",
+    "location": {
+      "city": "Coimbatore",
+      "countryCode": "IN",
+      "region": "India"
+    },
+    "profiles": [
+      {
+        "network": "LinkedIn",
+        "icon": "ri:linkedin-fill",
+        "color": "#0066C2",
+        "username": "Narainkarthik Vellingiri",
+        "url": "https://www.linkedin.com/in/narainkarthik-vellingiri/"
+      },
+      {
+        "network": "GitHub",
+        "icon": "mdi:github",
+        "color": "#929AAB",
+        "username": "narainkarthikv",
+        "url": "https://github.com/narainkarthikv"
+      },
+      {
+        "network": "Medium",
+        "icon": "simple-icons:medium",
+        "color": "#12100E",
+        "username": "narainkarthikv",
+        "url": "https://narainkarthikv.medium.com/"
+      },
+      {
+        "network": "Email",
+        "icon": "ri:mail-fill",
+        "color": "#D44638",
+        "username": "[email redacted]",
+        "url": "mailto:[email redacted]"
+      }
+    ],
+    "keyboardProfiles": [
+      {
+        "network": "X / Twitter",
+        "icon": "ri:twitter-fill",
+        "color": "#1DA1F2",
+        "username": "narainkarthik31",
+        "url": "https://x.com/narainkarthikv"
+      }
+    ]
+  },
+  "education": [
+    {
+      "institution": "Bannari Amman Institute of Technology",
+      "url": "https://www.bitsathy.ac.in/",
+      "area": "Bachelor's - Electronics and Communication Engineering",
+      "studyType": "Bachelor's",
+      "startDate": "2020-09-01",
+      "endDate": "2024-05-01"
+    }
+  ],
+  "certificates": [
+    {
+      "name": "JLPT N5",
+      "date": "2023-12-01",
+      "issuer": "JLPT",
+      "url": null
+    },
+    {
+      "name": "Microsoft Certified: Azure Fundamentals (AZ-900)",
+      "date": "2026-01-10",
+      "issuer": "Microsoft",
+      "url": "https://learn.microsoft.com/en-us/users/narainkarthikv/credentials/540978823a46967f?ref=https%3A%2F%2Fwww.linkedin.com%2F"
+    },
+    {
+      "name": "Building with the Claude API",
+      "date": "2026-05-16",
+      "issuer": "Anthropic",
+      "url": "https://verify.skilljar.com/c/jt3ss2eqg9g5"
+    }
+  ],
+  "work": [
+    {
+      "name": "ConnIT Labs",
+      "position": "AI-Augmented Software Engineer",
+      "location_type": "Remote",
+      "location": "IN",
+      "url": "https://www.linkedin.com/company/connit-labs/",
+      "startDate": "2025-10-01",
+      "endDate": null,
+      "summary": "Shipped full-stack application features with TypeScript, React, and PostgreSQL, accelerating delivery through Claude MCP workflows, GitHub Actions CI/CD pipelines on GCP, and CRM automation.",
+      "responsibilities": [
+        "Integrated Claude with Jira and Claude Design via MCP to sync specs to code, cutting handoff time by 20%.",
+        "Built reliable GitHub Actions pipelines on GCP, cutting release time and build failures by 30%.",
+        "Shipped app features using TypeScript, React, and PostgreSQL with AI workflows, improving delivery by 25%.",
+        "Automated Bigin CRM email-to-enquiry parsing, converting customer leads and cutting manual work by 80%.",
+        "Partnered with product and engineering teams to ship bi-weekly production releases on schedule."
+      ],
+      "achievements": [],
+      "skills": {
+        "Claude": "simple-icons:claude",
+        "Docker": "mdi:docker",
+        "Express": "simple-icons:express",
+        "GCP": "simple-icons:googlecloud",
+        "Git": "mdi:git",
+        "GitHub": "mdi:github",
+        "GitHub Actions": "simple-icons:githubactions",
+        "Jira": "simple-icons:jira",
+        "PostgreSQL": "simple-icons:postgresql",
+        "Postman": "simple-icons:postman",
+        "React": "simple-icons:react",
+        "Tailwind": "mdi:tailwind",
+        "TypeScript": "simple-icons:typescript",
+        "WordPress": "simple-icons:wordpress"
+      }
+    },
+    {
+      "name": "Vegas Consulting",
+      "position": "Associate Software Developer",
+      "location_type": "Remote",
+      "location": "AE",
+      "url": "https://www.linkedin.com/company/vegas-consulting/",
+      "startDate": "2024-09-02",
+      "endDate": "2025-09-30",
+      "summary": "Built reusable React interfaces and REST APIs, and improved delivery reliability through CI/CD automation and repository governance.",
+      "responsibilities": [
+        "Built reusable React UI components and REST APIs, cutting duplicate codebase logic by 25%.",
+        "Automated builds and deployments with GitHub Actions, cutting release effort by 15% and rollbacks by 10%.",
+        "Enforced branch protections and rulesets, reducing production issues from improper merges by 20%.",
+        "Optimized bundle size, accessibility, and SEO, boosting Lighthouse performance scores by 25%."
+      ],
+      "achievements": [],
+      "skills": {
+        "Azure": "simple-icons:microsoftazure",
+        "Bootstrap": "simple-icons:bootstrap",
+        "Confluence": "simple-icons:confluence",
+        "Docker": "mdi:docker",
+        "Express": "simple-icons:express",
+        "Git": "mdi:git",
+        "GitHub": "mdi:github",
+        "GitHub Actions": "simple-icons:githubactions",
+        "HTML5": "simple-icons:html5",
+        "Jira": "simple-icons:jira",
+        "JavaScript": "simple-icons:javascript",
+        "MUI": "simple-icons:mui",
+        "PostgreSQL": "simple-icons:postgresql",
+        "Postman": "simple-icons:postman",
+        "React": "simple-icons:react",
+        "Tailwind": "mdi:tailwind",
+        "TypeScript": "simple-icons:typescript",
+        "WordPress": "simple-icons:wordpress"
+      }
+    }
+  ],
+  "skills": [
+    {
+      "name": "Azure",
+      "icon": "simple-icons:microsoftazure",
+      "level": "Beginner",
+      "keywords": ["Cloud Computing", "Backend", "Infrastructure"]
+    },
+    {
+      "name": "Bootstrap",
+      "icon": "simple-icons:bootstrap",
+      "level": "Beginner",
+      "keywords": [
+        "Web Development",
+        "Frontend",
+        "CSS Framework",
+        "Responsive Design"
+      ]
+    },
+    {
+      "name": "Claude",
+      "icon": "simple-icons:claude",
+      "level": "Intermediate",
+      "keywords": [
+        "AI assistant development",
+        "Developer tooling",
+        "Prompt Engineering",
+        "LLMs"
+      ]
+    },
+    {
+      "name": "Confluence",
+      "icon": "simple-icons:confluence",
+      "level": "Beginner",
+      "keywords": ["Documentation", "Collaboration", "Knowledge Management"]
+    },
+    {
+      "name": "GitHub Copilot",
+      "icon": "simple-icons:githubcopilot",
+      "level": "Beginner",
+      "keywords": [
+        "AI assistant development",
+        "Developer tooling",
+        "Code completion"
+      ]
+    },
+    {
+      "name": "CSS3",
+      "icon": "ri:css3-fill",
+      "level": "Intermediate",
+      "keywords": ["Web Development", "Frontend", "Responsive Design"]
+    },
+    {
+      "name": "Docker",
+      "icon": "mdi:docker",
+      "level": "Intermediate",
+      "keywords": ["Virtual Environments", "Containerization", "Backend"]
+    },
+    {
+      "name": "Express",
+      "icon": "simple-icons:express",
+      "level": "Intermediate",
+      "keywords": ["Web Development", "Backend", "JavaScript", "Server"]
+    },
+    {
+      "name": "GCP",
+      "icon": "simple-icons:googlecloud",
+      "level": "Beginner",
+      "keywords": ["Cloud Computing", "Backend", "Infrastructure"]
+    },
+    {
+      "name": "Git",
+      "icon": "mdi:git",
+      "level": "Intermediate",
+      "keywords": ["Version Control", "Collaboration", "Source Code"]
+    },
+    {
+      "name": "GitHub",
+      "icon": "mdi:github",
+      "level": "Intermediate",
+      "keywords": ["Version Control", "Collaboration", "Source Code", "Git"]
+    },
+    {
+      "name": "GitHub Actions",
+      "icon": "simple-icons:githubactions",
+      "level": "Intermediate",
+      "keywords": ["CI/CD", "Automation", "DevOps"]
+    },
+    {
+      "name": "HTML5",
+      "icon": "simple-icons:html5",
+      "level": "Intermediate",
+      "keywords": ["Web Development", "Frontend"]
+    },
+    {
+      "name": "JavaScript",
+      "icon": "simple-icons:javascript",
+      "level": "Intermediate",
+      "keywords": ["Web Development", "Frontend", "Backend", "Fullstack"]
+    },
+    {
+      "name": "Jira",
+      "icon": "simple-icons:jira",
+      "level": "Intermediate",
+      "keywords": ["Project Management", "Issue Tracking", "Agile"]
+    },
+    {
+      "name": "Kubernetes",
+      "icon": "mdi:kubernetes",
+      "level": "Beginner",
+      "keywords": ["Virtual Environments", "Backend", "Container Orchestration"]
+    },
+    {
+      "name": "Linux",
+      "icon": "simple-icons:linux",
+      "level": "Intermediate",
+      "keywords": ["OS", "Scripting", "Automation"]
+    },
+    {
+      "name": "MongoDB",
+      "icon": "simple-icons:mongodb",
+      "level": "Beginner",
+      "keywords": ["Databases", "Data Storage", "Backend"]
+    },
+    {
+      "name": "MUI",
+      "icon": "simple-icons:mui",
+      "level": "Intermediate",
+      "keywords": ["Web Development", "Frontend", "React", "UI Library"]
+    },
+    {
+      "name": "PostgreSQL",
+      "icon": "simple-icons:postgresql",
+      "level": "Intermediate",
+      "keywords": ["Backend", "Databases", "SQL", "Relational Database"]
+    },
+    {
+      "name": "Postman",
+      "icon": "simple-icons:postman",
+      "level": "Intermediate",
+      "keywords": ["API", "Testing", "Web Development", "Backend"]
+    },
+    {
+      "name": "React",
+      "icon": "simple-icons:react",
+      "level": "Intermediate",
+      "keywords": ["Web Development", "Frontend", "JavaScript", "Library"]
+    },
+    {
+      "name": "Tailwind",
+      "icon": "mdi:tailwind",
+      "level": "Intermediate",
+      "keywords": [
+        "Web Development",
+        "Frontend",
+        "CSS Framework",
+        "Responsive Design"
+      ]
+    },
+    {
+      "name": "TypeScript",
+      "icon": "simple-icons:typescript",
+      "level": "Intermediate",
+      "keywords": ["Web Development", "Frontend", "Backend"]
+    },
+    {
+      "name": "WordPress",
+      "icon": "simple-icons:wordpress",
+      "level": "Intermediate",
+      "keywords": ["CMS", "Web Development", "Content Management"]
+    }
+  ],
+  "languages": [
+    {
+      "language": "Tamil",
+      "fluency": "Native speaker"
+    },
+    {
+      "language": "English",
+      "fluency": "Bilingual proficiency"
+    },
+    {
+      "language": "Japanese",
+      "fluency": "Elementary proficiency"
+    },
+    {
+      "language": "Kannada",
+      "fluency": "Elementary proficiency"
+    }
+  ],
+  "projects": [
+  {
+    "name": "FitProgressr",
+    "isActive": true,
+    "description": "A MERN fitness tracker for logging workouts, setting weekly goals, tracking streaks, and earning experience points and achievement badges.",
+    "caseStudy": {
+      "usage": "🎯 Log workouts, set weekly day or minute goals, and earn XP and unlock achievement badges as you reach milestones.",
+      "tradeoffs": [
+        "🌐 Account-backed storage enables cross-device history, with added authentication and setup work.",
+        "📊 Streak and goal calculations add query work in exchange for current progress insights."
+      ],
+      "technicalNeeds": [
+        "🗄️ Indexed MongoDB collections support fast workout history and date-range queries.",
+        "🔌 Express REST endpoints handle secure sessions, goals, and XP progression."
+      ],
+      "DX": [
+        "🐳 Docker Compose makes the frontend, API, and database reproducible locally.",
+        "🔐 JWT-protected REST routes and documented environment setup keep account data flows clear."
+      ],
+      "UX": [
+        "📅 Weekly rhythm and 8-week calendars make training consistency easy to scan.",
+        "🏆 Flexible session notes and goals make it clear how to earn XP and unlock achievement badges."
+      ],
+      "overview": [
+        "📝 Log sessions by date and update workout details as plans change.",
+        "📆 Track weekly rhythm, an 8-week streak calendar, and custom day or minute goals.",
+        "🏆 Earn XP and unlock achievement badges as you reach workout milestones."
+      ]
+    },
+    "highlights": [
+      "📅 Weekly streaks and 8-week calendar",
+      "🎯 Custom goals, XP, and unlockable achievements",
+      "📊 At-a-glance training dashboard"
+    ],
+    "stack": {
+      "Docker": "mdi:docker",
+      "Express": "simple-icons:express",
+      "Git": "mdi:git",
+      "GitHub Actions": "simple-icons:githubactions",
+      "MongoDB": "simple-icons:mongodb",
+      "MUI": "simple-icons:mui",
+      "React": "simple-icons:react",
+      "TypeScript": "simple-icons:typescript"
+    },
+    "github": "https://github.com/narainkarthikv/fitprogressr",
+    "url": "https://fitprogressr.netlify.app/"
+  },
+  {
+    "name": "Ownlyst",
+    "isActive": true,
+    "description": "A private notes workspace that runs in your browser, with Grid, Kanban, Table, and Roadmap views plus easy JSON or CSV backups.",
+    "caseStudy": {
+      "usage": "📝 Write in a private browser vault, choose a workspace view, personalize it, and export a backup whenever needed.",
+      "tradeoffs": [
+        "🛡️ A browser-only vault protects privacy, while cross-device moves rely on manual backups.",
+        "⚡ No accounts or cloud sync keeps the app immediate and offline-ready, without collaboration features."
+      ],
+      "technicalNeeds": [
+        "💾 IndexedDB and localStorage provide browser-side persistence.",
+        "🧲 Drag-and-drop and layout state support multiple workspace views.",
+        "📤 Client-side JSON and CSV import/export include profile preferences."
+      ],
+      "DX": [
+        "🧱 Typed models separate views, controllers, storage, and backup schemas.",
+        "🧪 Lint, test, and build scripts support a quick local feedback loop.",
+        "🐳 Docker and no backend services keep setup self-contained."
+      ],
+      "UX": [
+        "🔒 No accounts or server uploads; notes stay available offline in the browser.",
+        "🎨 Themes, avatars, and Grid, Kanban, Table, Calendar or Roadmap views adapt the workspace.",
+        "📦 JSON and CSV backups support portable ownership and restore."
+      ],
+      "overview": [
+        "🔒 Write in a browser-local vault with no accounts or tracking.",
+        "🗂️ Switch between Grid, Kanban, Table, and Roadmap views; personalize themes and avatars.",
+        "📦 Export or restore full JSON and CSV backups at any time."
+      ]
+    },
+    "highlights": [
+      "🔒 Browser-local and zero tracking",
+      "🎨 Custom themes, views, and avatars",
+      "📦 One-click JSON/CSV backups"
+    ],
+    "stack": {
+      "Docker": "mdi:docker",
+      "Git": "mdi:git",
+      "GitHub Actions": "simple-icons:githubactions",
+      "React": "simple-icons:react",
+      "TypeScript": "simple-icons:typescript",
+      "Tailwind": "mdi:tailwind"
+    },
+    "github": "https://github.com/narainkarthikv/ownlyst",
+    "url": "https://ownlyst.netlify.app/"
+  },
+  {
+    "name": "Nmoji",
+    "isActive": true,
+    "description": "A fast emoji search and picker that runs locally, suggests related emojis, scrolls smoothly through large collections, and copies selections with one click.",
+    "caseStudy": {
+      "usage": "⌨️ Search emoji by name, category, or tags; explore related picks and copy in one click.",
+      "tradeoffs": [
+        "📦 Shipping the emoji dataset adds client assets, while enabling offline, zero-network search.",
+        "🧮 Client-side suggestions avoid profiling, with less behavioral personalization."
+      ],
+      "technicalNeeds": [
+        "📚 A static, indexed emoji dataset supports local fuzzy search.",
+        "⚡ Virtualized rendering keeps thousands of results responsive.",
+        "📋 Clipboard API and persisted theme state support core interactions."
+      ],
+      "DX": [
+        "🧩 Astro shells and React islands isolate interactive search and details.",
+        "🧪 A separate extension workspace keeps browser integration alongside the web app.",
+        "📦 No external APIs or database make development and testing self-contained."
+      ],
+      "UX": [
+        "🔎 Search and contextual suggestions make emoji discovery quick.",
+        "⚡ Virtual scrolling keeps large emoji collections smooth on desktop and mobile.",
+        "📋 One-click copy, local-first behavior, and theme support fit everyday writing."
+      ],
+      "overview": [
+        "🔎 Search emoji by name, category, or tags.",
+        "✨ Explore related and popular suggestions while viewing emoji details.",
+        "📋 Copy in one click with no tracking or remote lookups."
+      ]
+    },
+    "highlights": [
+      "🔎 Smart search and related picks",
+      "⚡ Smooth virtual scrolling",
+      "🌙 Theme-ready and local-first"
+    ],
+    "stack": {
+      "Astro": "simple-icons:astro",
+      "Git": "mdi:git",
+      "GitHub Actions": "simple-icons:githubactions",
+      "React": "simple-icons:react",
+      "TypeScript": "simple-icons:typescript",
+      "Tailwind": "mdi:tailwind"
+    },
+    "github": "https://github.com/narainkarthikv/nmoji",
+    "url": "https://nmoji.netlify.app/"
+  },
+  {
+    "name": "Contribution Cards",
+    "isActive": true,
+    "description": "A showcase for open source contributors with live community metrics, impact rankings, cached GitHub data, and profile cards people can share.",
+    "caseStudy": {
+      "usage": "👥 Browse builders across repositories, check community metrics, filter and rank contributors, then share a curated card.",
+      "tradeoffs": [
+        "🧠 Client-side caching limits rate usage, with added revalidation state to manage.",
+        "⚡ Aggregating repositories enables instant filtering, while coordinating initial fetches."
+      ],
+      "technicalNeeds": [
+        "🐙 GitHub Contributors API integration uses caching and retry handling.",
+        "📈 Client-side aggregation powers cross-repository community metrics.",
+        "🌐 Accessible navigation supports English and Spanish."
+      ],
+      "DX": [
+        "🪝 Modular hooks separate API fetching, cache, aggregation, and sorting.",
+        "☁️ A serverless, database-free design avoids backend operations.",
+        "📚 Repository guidance helps contributors adopt and extend the showcase."
+      ],
+      "UX": [
+        "📊 Community Pulse summarizes builders, contributions, and active repositories.",
+        "🔎 Repo filters and impact ranking make contributor discovery quick.",
+        "♿ Keyboard support and English/Spanish localization broaden access."
+      ],
+      "overview": [
+        "👥 Discover active builders across repositories.",
+        "📊 Monitor Community Pulse, filter by repo, and rank contributors by impact.",
+        "🔗 Share curated contributor cards without a backend database."
+      ]
+    },
+    "highlights": [
+      "📊 Live Community Pulse stats",
+      "🔗 Share-ready cards and impact rank",
+      "🧠 Smart GitHub API caching"
+    ],
+    "stack": {
+      "Docker": "mdi:docker",
+      "Git": "mdi:git",
+      "GitHub Actions": "simple-icons:githubactions",
+      "React": "simple-icons:react",
+      "TypeScript": "simple-icons:typescript",
+      "Tailwind": "mdi:tailwind"
+    },
+    "github": "https://github.com/narainkarthikv/contribution-cards",
+    "url": "https://contribution-cards.netlify.app/"
+  },
+  {
+    "name": "Markdown Shop",
+    "isActive": true,
+    "description": "A toolkit for GitHub READMEs with live editing, practical templates, profile visuals, badges, and guided writing prompts.",
+    "caseStudy": {
+      "usage": "📝 Start from a README template, profile component, or writing prompt; edit with live preview and copy the Markdown.",
+      "tradeoffs": [
+        "🔄 Combining modular inserts with freeform text requires careful editor-state synchronization.",
+        "⚡ Live parsing adds per-keystroke work to keep previews current and safe."
+      ],
+      "technicalNeeds": [
+        "🛡️ Marked and DOMPurify render and sanitize Markdown previews.",
+        "🧠 Zustand coordinates editor, templates, profile components, and prompts."
+      ],
+      "DX": [
+        "🧱 Composable editor, templates, generators, and prompt libraries simplify additions.",
+        "🧼 Isolated Markdown parsing and sanitization separate input from preview.",
+        "🚀 CLI scripts, CI, and semantic releases support repeatable delivery."
+      ],
+      "UX": [
+        "👀 Side-by-side editing and preview keep rendered output in view.",
+        "🧩 Templates, profile visuals, and writing prompts reduce blank-page effort.",
+        "📋 A simple choose, edit, and copy flow needs no account or setup."
+      ],
+      "overview": [
+        "🧩 Start with a project or profile template, GitHub visual, or writing prompt.",
+        "✍️ Shape README content in a workspace with side-by-side live preview.",
+        "📋 Copy clean Markdown directly to GitHub."
+      ]
+    },
+    "highlights": [
+      "👀 Live README workspace and preview",
+      "🧩 Templates, badges, and profile stats",
+      "✍️ Guided documentation prompts"
+    ],
+    "stack": {
+      "Docker": "mdi:docker",
+      "Git": "mdi:git",
+      "GitHub Actions": "simple-icons:githubactions",
+      "React": "simple-icons:react",
+      "JavaScript": "simple-icons:javascript",
+      "MUI": "simple-icons:mui"
+    },
+    "github": "https://github.com/narainkarthikv/markdown-shop",
+    "url": "https://markdownshop.netlify.app/"
+  }
+]
+}

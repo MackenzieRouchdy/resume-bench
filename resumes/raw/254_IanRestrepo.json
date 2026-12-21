@@ -1,0 +1,363 @@
+{
+  "basics": {
+    "name": "Ian Restrepo",
+    "label": "Mid-Senior Front-End Developer",
+    "image": "https://avatars.githubusercontent.com/u/91353384?v=4",
+    "email": "[email redacted]",
+    "phone": "[redacted]",
+    "url": "https://IanRestrepo.com",
+    "summary": "Mid-Senior Front-End Developer with a passion for building web applications. Currently seeking opportunities to further develop my skills in a professional setting. ( +9 Years of Experience )",
+    "theme": "green",
+    "location": {
+      "address": "",
+      "postalCode": "[redacted]",
+      "city": "Pereira",
+      "countryCode": "CO",
+      "region": "Risaralda"
+    },
+    "profiles": [
+      {
+        "network": "LinkedIn",
+        "username": "Ian Restrepo",
+        "url": "https://www.linkedin.com/in/ianrestrepo/"
+      },
+      {
+        "network": "X",
+        "username": "ianrpoecom",
+        "url": "https://x.com/ianrpoecom"
+      },
+      {
+        "network": "GitHub",
+        "username": "Ian Restrepo",
+        "url": "https://github.com/IanRestrepo"
+      }
+    ]
+  },
+  "work": [
+    {
+      "isOnInterview":  false,
+      "name": "Growth",
+      "position": "Senior Software Engineer",
+      "location_type": "Hybrid",
+      "location": "Pereira, Colombia",
+      "url": "https://www.growthsoft.co",
+      "startDate": "2024-12-05",
+      "endDate": null,
+      "summary": "Developing and maintaining web applications using JavaScript, Astro, TailwindCSS. Collaborating with the team to implement new features and fix bugs.",
+      "highlights": [
+        "Improved website performance by optimizing code"
+      ],
+      "responsibilities": [
+        "Developed and maintained the main software ( POS ) using JavaScript, Astro, TailwindCSS.",
+        "Assisted in debugging and optimizing front-end code to ensure smooth user experiences.",
+        "Participated in code reviews and contributed to improving coding standards within the team."
+      ],
+      "achievements": [
+        "Delivered high-quality graphic content & web development under tight deadlines, exceeding client expectations and earning repeat contracts, with exceptional SEO."
+      ],
+      "skills": [
+        "Astro",
+        "Git",
+        "GitHub",
+        "Tailwind",
+        "HTML",
+        "CSS",
+        "Shadcn/UI",
+        "SEOTool",
+        "Magic UI"
+      ]
+    },
+    {
+      "name": "M&C Games Studio",
+      "position": "Head Senior Software Engineer",
+      "location_type": "Remote",
+      "location": "Medellin, Colombia",
+      "url": "https://mcgroup.dev/",
+      "startDate": "2022-06-01",
+      "endDate": "2024-06-01",
+      "summary": "Heading in the development and maintenance of software applications and in-game systems using Luau, Roact, MVC, BridgNet. Collaborating with cross-functional teams to ensure quality and timely delivery of updates for +30M Monthly users.",
+      "highlights": [
+        "Contributed to a major project that streamlined internal workflows, improving efficiency & Optimization by 60%"
+      ],
+      "responsibilities": [
+        "Developed and maintained in-game services using Luau & BridgNet.",
+        "Worked closely with developers to integrate user-facing elements with server-side logic.",
+        "Participated in daily stand-ups and bi-weekly sprint planning meetings to ensure alignment with project goals."
+      ],
+      "achievements": [
+        "Successfully implemented a new in-game Plates system that increased user engagement by 40%."
+      ],
+      "skills": [
+        "Lua",
+        "Roact",
+        "BridgNet",
+        "Discord",
+        "GitHub",
+        "Git"
+      ]
+    },
+    {
+      "name": "Roblox DevRel",
+      "position": "Community Ambassor",
+      "location_type": "Remote",
+      "location": "Medellin, Colombia",
+      "url": "https://devforum.roblox.com/",
+      "startDate": "2018-06-01",
+      "endDate": "2023-12-01",
+      "summary": "Ambassador for the Roblox Developer Community. Contributed to the creation of various official Roblox projects and events, fostering collaboration and innovation within the platform.",
+      "highlights": [
+        "Completed several client projects successfully"
+      ],
+      "skills": [
+        "HTML",
+        "CSS",
+        "JavaScript",
+        "Lua",
+        "Luau",
+        "Roblox Studio",
+        "Discord"
+      ]
+    }
+  ],
+  "volunteer": [
+    {
+      "organization": "Roblox Developer Forum & Freelancer",
+      "position": "Community Ambassor",
+      "url": "https://devforum.roblox.com/",
+      "startDate": "2018-01-01",
+      "endDate": "2023-12-31",
+      "summary": "Helped organize coding workshops and mentored new members.",
+      "highlights": [
+        "Awarded 'Volunteer of the Month'"
+      ]
+    }
+  ],
+  "education": [
+    {
+      "institution": "Tiffin University",
+      "url": "https://tiffin.edu",
+      "area": "Computer Science",
+      "studyType": "Degree",
+      "startDate": "2024-09-01",
+      "endDate": "2026-05-01",
+      "score": "5.0",
+      "courses": [
+        "CS101 - Introduction to Computer Science",
+        "CS102 - Data Structures"
+      ]
+    },
+    {
+      "institution": "Corporación Instituto de Administración y Finanzas",
+      "url": "https://ciaf.edu.co",
+      "area": "Software Engineering",
+      "studyType": "Associate Degree",
+      "startDate": "2022-01-01",
+      "endDate": "2024-12-01",
+      "score": "3.7",
+      "courses": [
+        "IT101 - Networking Fundamentals",
+        "IT102 - Database Management Systems"
+      ]
+    }
+  ],
+  "certificates": [
+    {
+      "name": "JavaScript Master Certification",
+      "date": "2023-05-01",
+      "issuer": "CoderHouse",
+      "url": "https://coderhouse.com"
+    },
+    {
+      "name": "Front-End Development Certification",
+      "date": "2022-05-01",
+      "issuer": "Platzi",
+      "url": "https://platzi.com"
+    }
+  ],
+  "skills": [
+    {
+      "name": "Figma",
+      "level": "Expert",
+      "keywords": [
+        "Design",
+        "UI",
+        "Graphic Design"
+      ]
+    },
+    {
+      "name": "HTML",
+      "level": "Intermediate",
+      "keywords": [
+        "Web Development",
+        "Frontend"
+      ]
+    },
+    {
+      "name": "CSS",
+      "level": "Intermediate",
+      "keywords": [
+        "Web Development",
+        "Frontend",
+        "Responsive Design"
+      ]
+    },
+    {
+      "name": "JavaScript",
+      "level": "Intermediate",
+      "keywords": [
+        "Web Development",
+        "Frontend",
+        "Backend",
+        "Fullstack"
+      ]
+    },
+    {
+      "name": "Tailwind",
+      "level": "Intermediate",
+      "keywords": [
+        "Web Development",
+        "Frontend",
+        "CSS Framework",
+        "Responsive Design"
+      ]
+    },
+    {
+      "name": "TypeScript",
+      "level": "Intermediate",
+      "keywords": [
+        "Web Development",
+        "Frontend",
+        "Backend",
+        "JavaScript Superset"
+      ]
+    },
+    {
+      "name": "Git",
+      "level": "Intermediate",
+      "keywords": [
+        "Version Control",
+        "Collaboration",
+        "Source Code"
+      ]
+    },
+    {
+      "name": "GitHub",
+      "level": "Intermediate",
+      "keywords": [
+        "Version Control",
+        "Collaboration",
+        "Source Code",
+        "Git"
+      ]
+    },
+    {
+      "name": "React",
+      "level": "Intermediate",
+      "keywords": [
+        "Web Development",
+        "Frontend",
+        "JavaScript Library",
+        "UI"
+      ]
+    },
+    {
+      "name": "Turso",
+      "level": "Learning",
+      "keywords": [
+        "Databases",
+        "SQL",
+        "Data Storage",
+        "Backend"
+      ]
+    },
+    {
+      "name": "Astro",
+      "level": "Advanced",
+      "keywords": [
+        "Web Development",
+        "FullStack",
+        "JavaScript",
+        "Server"
+      ]
+    },
+    {
+      "name": "AstroDB",
+      "level": "Intermediate",
+      "keywords": [
+        "Web Development",
+        "FullStack",
+        "JavaScript",
+        "Server"
+      ]
+    }
+  ],
+  "languages": [
+    {
+      "language": "English",
+      "fluency": "Native speaker"
+    },
+    {
+      "language": "Spanish",
+      "fluency": "Intermediate"
+    }
+  ],
+  "interests": [
+    {
+      "name": "Technology",
+      "keywords": [
+        "AI",
+        "Blockchain"
+      ]
+    }
+  ],
+  "references": [
+    {
+      "name": "Manuel Cortés",
+      "reference": "CEO At M&C Games Studio",
+      "contact": "[phone redacted]"
+    }
+  ],
+  "projects": [
+    {
+      "name": "Personal Portfolio",
+      "isActive": true,
+      "description": "A personal portfolio website to showcase my projects and skills.",
+      "highlights": [
+        "Built with Astro and TailwindCSS",
+        "Includes a Print CV feature"
+      ],
+      "url": "https://ianrpo.dev",
+       "github": "https://github.com/IanRestrepo/portfolio"
+    },
+    {
+      "name": "MYC Group",
+      "isActive": true,
+      "description": "Every web and software Development and security process.",
+      "highlights": [
+        "Built Astro, TailwindCSS, Turso, Figma, Shadcn, MagicUI",
+        "Responsive design"
+      ],
+      "url": "https://www.mcgroup.dev/"
+    },
+    {
+      "name": "University OOP",
+      "isActive": true,
+      "description": "A WebApp with Auth System that allows students to learn Object-Oriented Programming.",
+      "highlights": [
+        "Built with HTML, CSS, JavaScript and TailwindCSS Only",
+        "User authentication and CRUD operations"
+      ],
+      "url": "https://university-oop.vercel.app/"
+    },
+    {
+      "name": "ASTRO SEO | Util Kit",
+      "isActive": true,
+      "description": "An astro-seo project contribution kit, best SEO Tracker and graph",
+      "highlights": [
+        "Built with Astro, Turso, SQLite, JavaScript, FlowChart",
+        "SEOTools - SEO For Dummies"
+      ],
+      "url": "https://github.com/IanRestrepo/astro-seo"
+    }
+  ]
+}

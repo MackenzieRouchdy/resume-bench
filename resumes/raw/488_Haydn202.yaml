@@ -1,0 +1,152 @@
+cv:
+  name: Haydn Thomson
+  email: [email redacted]
+  phone: "[redacted]"
+  website: https://rubberduckdiaries.net/
+  social_networks: []
+  custom_connections:
+    - placeholder: LinkedIn
+      url: https://linkedin.com/in/haydn-thomson-b7b967109
+      fontawesome_icon: linkedin
+    - placeholder: GitHub
+      url: https://github.com/haydn202
+      fontawesome_icon: github
+
+  sections:
+    profile:
+      - Senior Software Engineer with 5+ years of experience designing and building scalable backend systems, APIs, and event-driven microservices using C#/.NET and Azure. Experienced across the full software development lifecycle, from architecture and implementation through testing and deployment. Passionate about building reliable, maintainable software and mentoring engineers.
+
+    # skills:
+    #   - |
+    #     **Languages:** C#, .NET, TypeScript, SQL, Python, Bash, PowerShell
+
+    #     **Backend:** ASP.NET Core, Entity Framework, REST APIs, Microservices, Event-Driven Architecture, Distributed Systems
+
+    #     **Frontend:** Angular, TypeScript
+
+    #     **Cloud & Tools:** Azure, Docker, Kubernetes, Terraform, Pulumi, Azure DevOps, Git, CI/CD
+
+    #     **Testing:** Integration Testing, End-to-End Testing
+
+    #     **Certifications:** Azure Fundamentals ([AZ-900](https://learn.microsoft.com/en-us/users/haydnthomson-6904/transcript/v0n2hmx59395k1d)) • Kubernetes and Cloud Native Associate ([KCNA](https://www.credly.com/badges/932c300a-ba48-41fd-8bd4-32938e1d4f5b/linked_in_profile))
+
+    experience:
+
+      - company: ComplyWith
+        position: Senior Backend Engineer
+        start_date: 2025-01
+        end_date: 2026-06
+        highlights:
+          - Designed and implemented backend features for a SaaS compliance platform using C#/.NET.
+          - Refactored legacy components to improve maintainability while delivering new functionality.
+          - Built automated integration and end-to-end tests to improve software quality and release confidence.
+          - Worked closely with the team to establish engineering practices during product in-housing.
+          - Improved deployment workflows by implementing CI/CD pipelines, reducing deployment time from hours to under five minutes.
+          - Introduced AI-assisted development workflows that improved engineering productivity.
+
+      - company: OSPRI
+        position: Senior Software Developer
+        start_date: 2023
+        end_date: 2025
+        highlights:
+          - Designed and developed event-driven microservices in C#/.NET supporting large-scale production systems.
+          - Built and maintained Angular applications alongside backend services.
+          - Designed and implemented REST APIs integrating multiple backend systems.
+          - Contributed to architecture decisions for scalable distributed systems running in Azure.
+          - Mentored engineers through code reviews and technical design discussions.
+          - Led cloud optimization initiatives that reduced infrastructure costs by over $100K per month.
+
+      - company: OSPRI
+        position: Cloud Infrastructure / DevOps Engineer
+        start_date: 2021
+        end_date: 2023
+        highlights:
+          - Developed infrastructure automation using Terraform and Pulumi.
+          - Built Azure DevOps CI/CD pipelines supporting .NET applications.
+          - Managed containerized applications using Kubernetes, Docker, and Helm.
+          - Developed automation tooling using Python, Bash, and PowerShell.
+          - Continued contributing to backend development using C#/.NET and Angular.
+
+      - company: OSPRI
+        position: Software Developer
+        date: 2021
+        highlights:
+          - Developed event-driven backend services using C#/.NET.
+          - Built Angular user interface components for internal applications.
+          - Collaborated with senior engineers on application design and implementation.
+
+    education:
+      - "**Master of Software Development** — Victoria University *(Distinction)*"
+      - "**Master of Molecular Microbiology** — Victoria University *(First Class Honours)*"
+      - "**Bachelor of Biomedical Science** — Victoria University *(Dean's List)*"
+
+    # mentoring:
+    #   - Mentor, Victoria University — Mentored software development students in software engineering, cloud technologies, and modern development practices.
+
+design:
+  theme: engineeringresumes
+
+  page:
+    size: us-letter
+    top_margin: 1.65cm
+    bottom_margin: 1.65cm
+    left_margin: 1.7cm
+    right_margin: 1.7cm
+    show_footer: false
+    show_top_note: false
+
+  colors:
+    name: rgb(0, 79, 144)       # #004f90
+    headline: rgb(0, 79, 144)
+    connections: rgb(0, 79, 144)
+    section_titles: rgb(0, 79, 144)
+    links: rgb(0, 79, 144)
+
+  typography:
+    alignment: justified
+    line_spacing: 0.62em
+    font_family: Source Sans 3
+    font_size:
+      body: 10pt
+      name: 28pt
+      headline: 10pt
+      connections: 10pt
+      section_titles: 1.32em
+
+  links:
+    show_external_link_icon: true
+
+  header:
+    space_below_name: 0.3cm
+    space_below_headline: 0.3cm
+    space_below_connections: 0.32cm
+    connections:
+      show_icons: true
+      separator: ''
+      space_between_connections: 0.56cm
+
+  section_titles:
+    type: with_full_line
+    space_above: 0.38cm
+    space_below: 0.2cm
+
+  sections:
+    space_between_regular_entries: 0.36cm
+    # Slightly tighter gaps between profile / skills / mentoring text blocks
+    space_between_text_based_entries: 0.14cm
+    show_time_spans_in: []
+
+  entries:
+    # Wider main column (1fr) so long job titles / bullets wrap less — date col still fits "Jan 2025 – present" etc.
+    date_and_location_width: 3.5cm
+    space_between_columns: 0.07cm
+    side_space: 0.18cm
+    short_second_row: true
+    summary:
+      space_above: 0.1cm
+    highlights:
+      space_left: 0.36cm
+      space_above: 0.09cm
+      space_between_items: 0.1cm
+      space_between_bullet_and_text: 0.36em
+

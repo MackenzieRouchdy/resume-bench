@@ -1,0 +1,674 @@
+{
+  "basics": {
+    "name": "Abdelrahman Abdallah",
+    "label": "Ph.D. in Computer Science · Machine Learning & NLP",
+    "image": "",
+    "email": "[email redacted]",
+    "phone": "[redacted]",
+    "url": "https://abdoelsayed2016.github.io/",
+    "summary": "Machine learning and NLP researcher with a Ph.D. in Computer Science from the University of Innsbruck. Graduated with honors, receiving Sehr gut (1), the highest grade in the Austrian grading system. Experienced in natural language processing, information retrieval, computer vision, and building LLM-based systems.",
+    "location": {
+      "address": "[redacted]",
+      "postalCode": "[redacted]",
+      "city": "Innsbruck",
+      "countryCode": "AT",
+      "region": "Tyrol"
+    },
+    "profiles": [
+      {
+        "network": "Personal Website",
+        "username": "abdoelsayed2016.github.io",
+        "url": "https://abdoelsayed2016.github.io/"
+      },
+      {
+        "network": "GitHub",
+        "username": "abdoelsayed2016",
+        "url": "https://github.com/abdoelsayed2016"
+      },
+      {
+        "network": "Assiut University",
+        "username": "Assiut University",
+        "url": "https://www.aun.edu.eg/"
+      },
+      {
+        "network": "University of Innsbruck",
+        "username": "University of Innsbruck",
+        "url": "https://www.uibk.ac.at/"
+      },
+      {
+        "network": "LinkedIn",
+        "username": "Abdelrahman Abdallah",
+        "url": "https://www.linkedin.com/in/abdrahman-abdallah-b61030122/"
+      },
+      {
+        "network": "Email",
+        "username": "[email redacted]",
+        "url": "mailto:[email redacted]"
+      }
+    ]
+  },
+
+  "work": [
+    {
+      "name": "Digital Science Center (DiSC), University of Innsbruck",
+      "position": "Research Assistant",
+      "url": "https://www.uibk.ac.at/disc/",
+      "startDate": "2022-10-01",
+      "endDate": "",
+      "summary": "Research assistant working on NLP and information retrieval within the Digital Science Center.",
+      "highlights": [
+        "Knowledge extraction and information retrieval from unstructured text documents.",
+        "Methods for natural language processing and information retrieval.",
+        "Application of text mining methods to the field of digital history."
+      ]
+    },
+    {
+      "name": "DISCO App",
+      "position": "Machine Learning Engineer (part-time)",
+      "url": "https://discoapp.ai/",
+      "startDate": "2021-08-01",
+      "endDate": "2025-05-01",
+      "summary": "Machine learning engineer working on OCR and NLP for digital receipts.",
+      "highlights": [
+        "Worked on receipt extraction, OCR systems, and NLP components.",
+        "Built and improved OCR accuracy for receipts and downstream information extraction and classification.",
+        "Contributed to an application deployed on the Google Play Store."
+      ]
+    },
+    {
+      "name": "Università Ca' Foscari",
+      "position": "Machine Learning Researcher",
+      "url": "https://www.unive.it/",
+      "startDate": "2022-01-01",
+      "endDate": "2022-10-01",
+      "summary": "Researcher working on ML models for climate change and risk assessment.",
+      "highlights": [
+        "Comparative analysis of graph neural networks and random forests for climate-related tasks.",
+        "Contributed to a review paper on ML/AI models for risk assessments.",
+        "Surveyed graph neural networks for spatio-temporal data."
+      ]
+    },
+    {
+      "name": "KMG Engineering",
+      "position": "Machine Learning Engineer",
+      "url": "",
+      "startDate": "2021-08-01",
+      "endDate": "2022-06-01",
+      "summary": "Machine learning engineer focusing on vision and NLP applications.",
+      "highlights": [
+        "Developed GAN-based models for image inpainting.",
+        "Built English grammar correction models using deep learning.",
+        "Worked on curve detection and tracking tasks."
+      ]
+    },
+    {
+      "name": "National Open Research Laboratory for Information and Space Technologies, Satbayev University",
+      "position": "Machine Learning Researcher",
+      "url": "https://satbayev.university/",
+      "startDate": "2019-11-01",
+      "endDate": "2021-06-01",
+      "summary": "Researcher focusing on handwriting recognition, table detection, and document analysis.",
+      "highlights": [
+        "Built handwritten Kazakh and Russian databases for handwriting recognition research.",
+        "Reviewed recent approaches to handwritten recognition for Cyrillic characters.",
+        "Created a table detection dataset and developed models for table detection and classification."
+      ]
+    },
+    {
+      "name": "Assiut University, Faculty of Computers and Information",
+      "position": "Research and Teaching Assistant",
+      "url": "https://www.aun.edu.eg/",
+      "startDate": "2016-07-01",
+      "endDate": "2019-06-01",
+      "summary": "Research and teaching assistant in Computer Science.",
+      "highlights": [
+        "Taught classes, supervised laboratory sessions, and graded assignments and projects.",
+        "Represented teams in meetings with executives to discuss project goals and milestones.",
+        "Kept up with emerging technologies and applied them to teaching and research projects."
+      ]
+    },
+    {
+      "name": "CCC at Limkokwing University",
+      "position": "Software Developer",
+      "url": "https://www.limkokwing.net/",
+      "startDate": "2019-06-01",
+      "endDate": "2019-11-01",
+      "summary": "Software developer working on web applications with database backends.",
+      "highlights": [
+        "Developed and implemented a scanning component using PHP and MySQL.",
+        "Designed databases and table structures using n-tier architecture for web applications.",
+        "Built web applications using the ExpressionEngine PHP framework."
+      ]
+    },
+    {
+      "name": "FastKood Company",
+      "position": "Web Developer",
+      "url": "",
+      "startDate": "2016-01-01",
+      "endDate": "2017-08-01",
+      "summary": "Web developer building data-driven websites and internal tools.",
+      "highlights": [
+        "Converted UI mockups into HTML, JavaScript, AJAX, and JSON.",
+        "Worked with UNIX and Apache servers.",
+        "Developed data architecture designs for targeted customer analysis.",
+        "Created workflow charts and diagrams to support production teams and meet client deadlines."
+      ]
+    },
+    {
+      "name": "Overcoffeesolutions",
+      "position": "Software Developer",
+      "url": "",
+      "startDate": "2015-06-01",
+      "endDate": "2016-01-01",
+      "summary": "Software developer focusing on object-oriented applications.",
+      "highlights": [
+        "Developed object-oriented software and intuitive graphical user interfaces.",
+        "Implemented scanning components using MySQL and solid database design.",
+        "Built multiple web applications following n-tier architecture."
+      ]
+    }
+  ],
+
+  "volunteer": [
+    {
+      "organization": "Conference and Journal Reviewer",
+      "location": "Remote",
+      "position": "Reviewer",
+      "url": "",
+      "startDate": "2023-01-01",
+      "endDate": "",
+      "summary": "Reviewer for major conferences and journals in NLP, IR, and computer vision.",
+      "highlights": [
+        "Conference reviewer: ACL, SIGIR, COLING, EMNLP, LREC-COLING, WACV.",
+        "Journal reviewer: Pattern Recognition Letters, IET NBT, Heliyon, IET Signal Processing."
+      ]
+    }
+  ],
+
+  "education": [
+    {
+      "institution": "University of Innsbruck",
+      "location": "Innsbruck, Austria",
+      "url": "https://www.uibk.ac.at/",
+      "area": "Computer Science",
+      "studyType": "PhD",
+      "startDate": "2022-10-01",
+      "endDate": "2026-09-28",
+      "score": "Sehr gut (1) — highest grade in the Austrian grading system; graduated with honors",
+      "courses": []
+    },
+    {
+      "institution": "Satbayev University, Faculty of Information and Telecommunication Technologies",
+      "location": "Almaty, Kazakhstan",
+      "url": "https://satbayev.university/",
+      "area": "Data Science and Machine Learning",
+      "studyType": "MSc",
+      "startDate": "2019-09-01",
+      "endDate": "2021-06-01",
+      "score": "",
+      "courses": []
+    },
+    {
+      "institution": "Assiut University, Faculty of Computer and Information",
+      "location": "Assiut, Egypt",
+      "url": "https://www.aun.edu.eg/",
+      "area": "Computer Science",
+      "studyType": "Pre-Master",
+      "startDate": "2016-09-01",
+      "endDate": "2017-06-01",
+      "score": "",
+      "courses": []
+    },
+    {
+      "institution": "Assiut University, Faculty of Computer and Information",
+      "location": "Assiut, Egypt",
+      "url": "https://www.aun.edu.eg/",
+      "area": "Computer Science",
+      "studyType": "BSc",
+      "startDate": "2011-09-01",
+      "endDate": "2015-06-01",
+      "score": "",
+      "courses": []
+    }
+  ],
+
+  "awards": [
+    {
+      "title": "Ph.D. Graduation with Honors",
+      "date": "2026-09-28",
+      "awarder": "University of Innsbruck",
+      "url": "https://www.uibk.ac.at/",
+      "summary": "Graduated with a Ph.D. in Computer Science with Sehr gut (1), the highest grade in the Austrian grading system."
+    },
+    {
+      "title": "Scholarship for Master's Studies",
+      "date": "2019-09-01",
+      "awarder": "Satbayev University",
+      "url": "",
+      "summary": "Scholarship to study for a Master's degree in Data Science and Machine Learning at Satbayev University."
+    }
+  ],
+
+  "certificates": [
+    {
+      "name": "NAACL 2025 Certificate",
+      "date": "2025-01-01",
+      "issuer": "NAACL",
+      "url": "/assets/pdf/NAACLCertificate.pdf",
+      "icon": "fa-solid fa-certificate"
+    }
+  ],
+
+  "publications": [
+    {
+      "order": 35,
+      "name": "[C35] EXCISE: Query-Side Exclusion for Late-Interaction Retrieval",
+      "publisher": "EACL 2027 Main Conference",
+      "releaseDate": "2027",
+      "url": "https://arxiv.org/abs/2608.05497",
+      "summary": "Mohammed Ali, Abdelrahman Abdallah, Adam Jatowt."
+    },
+    {
+      "order": 34,
+      "name": "[C34] HintEval: An Open-Source Python Toolkit for Hint Generation and Hint Evaluation",
+      "publisher": "EMNLP 2026 Demo",
+      "releaseDate": "2026",
+      "url": "https://arxiv.org/abs/2502.00857",
+      "code": "https://github.com/DataScienceUIBK/HintEval",
+      "summary": "Jamshid Mozafari, Bhawna Piryani, Abdelrahman Abdallah, Adam Jatowt."
+    },
+    {
+      "order": 33,
+      "name": "[C33] OBLIQ-IR: Training a Dense Retriever for Oblique Queries",
+      "publisher": "EMNLP 2026",
+      "releaseDate": "2026",
+      "url": "https://arxiv.org/abs/2609.29649",
+      "code": "https://github.com/DataScienceUIBK/obliq-ir",
+      "summary": "Mahmoud Abdalla, Abdelrahman Abdallah, Shaimaa Sedek, Adam Jatowt."
+    },
+    {
+      "order": 32,
+      "name": "[C32] MEMORA: A Memory-Enhanced Multimodal Committee Reranking Agent for Reasoning-Intensive Retrieval",
+      "publisher": "EMNLP 2026",
+      "releaseDate": "2026",
+      "url": "",
+      "code": "https://github.com/HarnessLab/MEMORA",
+      "summary": "Mohamed Mahmoud, Mostafa Farouk Senussi, Mahmoud Abdalla, Mahmoud SalahEldin Kasem, Abdelrahman Abdallah, Hyun Soo Kang."
+    },
+    {
+      "order": 31,
+      "name": "[C31] SustainableQA: A Comprehensive Question Answering Dataset for Corporate Sustainability and EU Taxonomy Reporting",
+      "publisher": "EMNLP 2026",
+      "releaseDate": "2026",
+      "url": "https://arxiv.org/abs/2508.03000",
+      "summary": "Mohammed Ali, Abdelrahman Abdallah, Adam Jatowt."
+    },
+    {
+      "order": 30,
+      "name": "[C30] TEMPO: Realistic Multi-Domain Benchmark for Temporal Reasoning-Intensive Retrieval",
+      "publisher": "EMNLP 2026",
+      "releaseDate": "2026",
+      "url": "https://arxiv.org/abs/2601.09523",
+      "summary": "Abdelrahman Abdallah, Mohammed Ali, Muhammad Abdul-Mageed, Adam Jatowt."
+    },
+    {
+      "order": 29,
+      "name": "[C29] Argus-Retriever: Vision-LLM Late-Interaction Retrieval with Region-Aware Query-Conditioned MoE for Visual Document Retrieval",
+      "publisher": "EMNLP 2026",
+      "releaseDate": "2026",
+      "url": "https://arxiv.org/abs/2606.04300",
+      "code": "https://github.com/DataScienceUIBK/Argus-Retriever",
+      "summary": "Abdelrahman Abdallah, Mahmoud Abdalla, Mohammed Ali, Adam Jatowt."
+    },
+    {
+      "order": 28,
+      "name": "[C28] Large Language Models Systematically Favor Popular Options: Evidence and Mitigation Across MCQs",
+      "publisher": "EMNLP 2026",
+      "releaseDate": "2026",
+      "url": "https://arxiv.org/abs/2608.29257",
+      "code": "https://github.com/DataScienceUIBK/PopMCQ",
+      "summary": "Abdelrahman Abdallah, Mohammed Ali, Bhawna Piryani, Mahmoud Abdalla, Adam Jatowt."
+    },
+    {
+      "order": 27,
+      "name": "[C27] SmallReason-ColBERT: An Ultra-Small Late-Interaction Retriever for Reasoning-Intensive Retrieval",
+      "publisher": "EMNLP 2026",
+      "releaseDate": "2026",
+      "url": "https://arxiv.org/abs/2609.29652",
+      "code": "https://github.com/DataScienceUIBK/SmallReason-ColBERT",
+      "summary": "Abdelrahman Abdallah, Mohammed Ali, Adam Jatowt."
+    },
+    {
+      "order": 26,
+      "name": "[C26] MoCA-Agent: A Market-of-Claims Code Agent for Financial and Numerical Reasoning",
+      "publisher": "EMNLP 2026",
+      "releaseDate": "2026",
+      "url": "https://arxiv.org/abs/2606.11537",
+      "summary": "Abdelrahman Abdallah, AbdelRahim A. Elmadany, Sameh Al Natour, Hasan Cavusoglu, Adam Jatowt, Muhammad Abdul-Mageed."
+    },
+    {
+      "order": 25,
+      "name": "[C25] The Magnitude Mirage: Rethinking Confidence for Reasoning-Intensive Retrieval",
+      "publisher": "EMNLP 2026",
+      "releaseDate": "2026",
+      "url": "https://arxiv.org/abs/2609.15578",
+      "code": "https://github.com/JamieHoldcroft/the-magnitude-mirage",
+      "summary": "Jamie Holdcroft, Abdelrahman Abdallah, Adam Jatowt."
+    },
+    {
+      "order": 24,
+      "name": "[C24] REGREACT: Self-Correcting Multi-Agent Pipelines for Structured Regulatory Information Extraction",
+      "publisher": "Findings of EMNLP 2026",
+      "releaseDate": "2026",
+      "url": "https://arxiv.org/abs/2604.12054",
+      "summary": "Mohammed Ali, Abdelrahman Abdallah, Adam Jatowt."
+    },
+    {
+      "order": 23,
+      "name": "[C23] Difficulty-Gated Fusion of Reasoning Views for Temporal Retrieval",
+      "publisher": "CIKM 2026 Short Paper",
+      "releaseDate": "2026",
+      "url": "https://arxiv.org/abs/2608.08940",
+      "code": "https://github.com/DataScienceUIBK/difficulty-gated-reasoning-view-fusion",
+      "summary": "Jamie Holdcroft, Abdelrahman Abdallah, Adam Jatowt."
+    },
+    {
+      "order": 22,
+      "name": "[C22] MM-BRIGHT: A Multi-Task Multimodal Benchmark for Reasoning-Intensive Retrieval",
+      "publisher": "KDD 2026",
+      "releaseDate": "2026",
+      "url": "https://arxiv.org/abs/2601.09562",
+      "code": "https://github.com/mm-bright/MM-BRIGHT",
+      "summary": "Abdelrahman Abdallah, Mohamed Darwish Mounis, Mahmoud Abdalla, Mahmoud SalahEldin Kasem, Mostafa Farouk Senussi, Mohamed Mahmoud, Mohammed Ali, Adam Jatowt, Hyun-Soo Kang."
+    },
+    {
+      "order": 21,
+      "name": "[C21] Rankify: A Comprehensive Python Toolkit for Retrieval, Re-Ranking, and Retrieval-Augmented Generation",
+      "publisher": "ACL Demo 2026",
+      "releaseDate": "2026",
+      "url": "https://arxiv.org/abs/2502.02464",
+      "summary": "Abdelrahman Abdallah, Bhawna Piryani, Jamshid Mozafari, Andreas Herzinger, Jamie Holdcroft, Adam Jatowt."
+    },
+    {
+      "order": 20,
+      "name": "[C20] BracketRank: Large Language Model Document Ranking via Reasoning-based Competitive Elimination",
+      "publisher": "ACL 2026",
+      "releaseDate": "2026",
+      "url": "https://arxiv.org/abs/2604.08834",
+      "summary": "Abdelrahman Abdallah, Mohammed Ali, Bhawna Piryani, Adam Jatowt."
+    },
+    {
+      "order": 19,
+      "name": "[C19] Negative Sampling Techniques in Dense Retrieval: A Survey",
+      "publisher": "Findings of EACL 2026",
+      "releaseDate": "2026",
+      "url": "https://aclanthology.org/2026.findings-eacl.157/",
+      "summary": "Laurin Wischounig*, Abdelrahman Abdallah*, Adam Jatowt. *Equal contribution."
+    },
+    {
+      "order": 18,
+      "name": "[C18] It's High Time: A Survey of Temporal Information Retrieval and Question Answering",
+      "publisher": "ACL 2026",
+      "releaseDate": "2026",
+      "url": "https://arxiv.org/abs/2505.20243",
+      "summary": "Bhawna Piryani, Abdelrahman Abdallah, Jamshid Mozafari, Avishek Anand, Adam Jatowt."
+    },
+    {
+      "order": 17,
+      "name": "[C17] RECOR: Reasoning-focused Multi-turn Conversational Retrieval Benchmark",
+      "publisher": "Findings of ACL 2026",
+      "releaseDate": "2026",
+      "url": "https://arxiv.org/abs/2601.05461",
+      "summary": "Mohammed Ali, Abdelrahman Abdallah, Amit Agarwal, Hitesh Laxmichand Patel, Adam Jatowt."
+    },
+    {
+      "order": 16,
+      "name": "[C16] Are LLM-Based Retrievers Worth Their Cost? An Empirical Study of Efficiency, Robustness, and Reasoning Overhead",
+      "publisher": "SIGIR 2026",
+      "releaseDate": "2026",
+      "url": "https://arxiv.org/abs/2604.03676",
+      "summary": "Abdelrahman Abdallah, Jamie Holdcroft, Mohammed Ali, Adam Jatowt."
+    },
+    {
+      "order": 15,
+      "name": "[C15] TempRetriever: Fusion-based Temporal Dense Passage Retrieval for Time-Sensitive Questions",
+      "publisher": "WSDM 2026",
+      "releaseDate": "2026",
+      "url": "https://arxiv.org/abs/2502.21024",
+      "summary": "Abdelrahman Abdallah, Bhawna Piryani, Jonas Wallat, Avishek Anand, Adam Jatowt."
+    },
+    {
+      "order": 14,
+      "name": "[C14] Evaluating Robustness of LLMs in Question Answering on Multilingual Noisy OCR Data",
+      "publisher": "CIKM 2025",
+      "releaseDate": "2025",
+      "url": "https://arxiv.org/abs/2502.16781",
+      "summary": "Bhawna Piryani, Jamshid Mozafari, Abdelrahman Abdallah, Antoine Doucet, Adam Jatowt."
+    },
+    {
+      "order": 13,
+      "name": "[C13] RerankArena: A Unified Platform for Evaluating Retrieval, Reranking and RAG with Human and LLM Feedback",
+      "publisher": "CIKM 2025",
+      "releaseDate": "2025",
+      "url": "https://arxiv.org/abs/2508.05512",
+      "summary": "Abdelrahman Abdallah, Mahmoud Abdalla, Bhawna Piryani, Jamshid Mozafari, Mohammed Ali, Adam Jatowt."
+    },
+    {
+      "order": 12,
+      "name": "[C12] ComplexTempQA: A 100m Dataset for Complex Temporal Question Answering",
+      "publisher": "EMNLP 2025",
+      "releaseDate": "2025",
+      "url": "https://arxiv.org/abs/2406.04866",
+      "summary": "Raphael Gruber, Abdelrahman Abdallah, Michael Färber, Adam Jatowt."
+    },
+    {
+      "order": 11,
+      "name": "[C11] How Good are LLM-based Rerankers? An Empirical Analysis of State-of-the-Art Reranking Models",
+      "publisher": "Findings of EMNLP 2025",
+      "releaseDate": "2025",
+      "url": "https://arxiv.org/abs/2508.16757",
+      "summary": "Abdelrahman Abdallah, Bhawna Piryani, Jamshid Mozafari, Mohammed Ali, Adam Jatowt."
+    },
+    {
+      "order": 10,
+      "name": "[C10] DeAR: Dual-Stage Document Reranking with Reasoning Agents via LLM Distillation",
+      "publisher": "Findings of EMNLP 2025",
+      "releaseDate": "2025",
+      "url": "https://arxiv.org/abs/2508.16998",
+      "summary": "Abdelrahman Abdallah, Jamshid Mozafari, Bhawna Piryani, Adam Jatowt."
+    },
+    {
+      "order": 9,
+      "name": "[C9] Wrong Answers Can Also Be Useful: PlausibleQA - A Large-Scale QA Dataset with Answer Plausibility Scores",
+      "publisher": "SIGIR 2025",
+      "releaseDate": "2025",
+      "url": "https://arxiv.org/abs/2502.16358",
+      "summary": "Jamshid Mozafari, Abdelrahman Abdallah, Bhawna Piryani, Adam Jatowt."
+    },
+    {
+      "order": 8,
+      "name": "[C8] A Study into Investigating Temporal Robustness of LLMs",
+      "publisher": "Findings of ACL 2025",
+      "releaseDate": "2025",
+      "url": "https://arxiv.org/abs/2503.17073",
+      "summary": "Jonas Wallat, Abdelrahman Abdallah, Adam Jatowt, Avishek Anand."
+    },
+    {
+      "order": 7,
+      "name": "[C7] ASRank: Zero-Shot Re-Ranking with Answer Scent for Document Retrieval",
+      "publisher": "Findings of NAACL 2025",
+      "releaseDate": "2025",
+      "url": "https://arxiv.org/abs/2501.15245",
+      "summary": "Abdelrahman Abdallah, Jamshid Mozafari, Bhawna Piryani, Adam Jatowt."
+    },
+    {
+      "order": 6,
+      "name": "[C6] DynRank: Improve Passage Retrieval with Dynamic Zero-Shot Prompting Based on Question Classification",
+      "publisher": "COLING 2025",
+      "releaseDate": "2025",
+      "url": "https://arxiv.org/abs/2412.00600",
+      "summary": "Abdelrahman Abdallah, Jamshid Mozafari, Bhawna Piryani, Mohammed M. Abdelgwad, Adam Jatowt."
+    },
+    {
+      "order": 5,
+      "name": "[C5] CascadePLS-ViT: Cascade with Patch-Level Self-Supervised Vision Transformers for Breast Cancer Classification in Mammography",
+      "publisher": "ISBI 2025",
+      "releaseDate": "2025",
+      "url": "https://ieeexplore.ieee.org/abstract/document/10980753/",
+      "summary": "Abdelrahman Abdallah, Mahmoud SalahEldin Kasem, Ibrahim Abdelhalim, Norah Saleh Alghamdi, Sohail Contractor, Ayman El-Baz."
+    },
+    {
+      "order": 4,
+      "name": "[C4] ArabicaQA: A Comprehensive Dataset for Arabic Question Answering",
+      "publisher": "SIGIR 2024",
+      "releaseDate": "2024",
+      "url": "https://arxiv.org/abs/2403.17848",
+      "summary": "Abdelrahman Abdallah, Mahmoud Kasem, Mahmoud Abdalla, Mohamed Mahmoud, Mohamed Elkasaby, Yasser Elbendary, Adam Jatowt."
+    },
+    {
+      "order": 3,
+      "name": "[C3] IHRRB-DINO: Identifying High-Risk Regions of Breast Masses in Mammogram Images Using Data-Driven Instance Noise",
+      "publisher": "MICCAI 2024",
+      "releaseDate": "2024",
+      "url": "https://link.springer.com/chapter/10.1007/978-3-031-72378-0_11",
+      "summary": "Mahmoud SalahEldin Kasem*, Abdelrahman Abdallah*, Ibrahim Abdelhalim*, Norah Saleh Alghamdi, Sohail Contractor, Ayman El-Baz. *Equal contribution."
+    },
+    {
+      "order": 2,
+      "name": "[C2] Detecting Temporal Ambiguity in Questions",
+      "publisher": "Findings of EMNLP 2024",
+      "releaseDate": "2024",
+      "url": "https://arxiv.org/abs/2409.17046",
+      "summary": "Bhawna Piryani, Abdelrahman Abdallah, Jamshid Mozafari, Adam Jatowt."
+    },
+    {
+      "order": 1,
+      "name": "[C1] Exploring Hint Generation Approaches for Open-Domain Question Answering",
+      "publisher": "Findings of EMNLP 2024",
+      "releaseDate": "2024",
+      "url": "https://arxiv.org/abs/2409.16096",
+      "summary": "Jamshid Mozafari, Abdelrahman Abdallah, Bhawna Piryani, Adam Jatowt."
+    }
+  ],
+
+  "skills": [
+    {
+      "name": "Machine Learning & Data Science",
+      "level": "",
+      "icon": "fa-solid fa-brain",
+      "keywords": [
+        "Machine Learning",
+        "Deep Learning",
+        "Natural Language Processing",
+        "Information Retrieval",
+        "Open-Domain Question Answering",
+        "Large Language Models"
+      ]
+    },
+    {
+      "name": "Computer Vision",
+      "level": "",
+      "icon": "fa-solid fa-image",
+      "keywords": [
+        "Handwritten Text Recognition",
+        "OCR",
+        "Object Detection",
+        "Generative Adversarial Networks",
+        "Image Retrieval",
+        "Image Processing",
+        "Image Segmentation"
+      ]
+    },
+    {
+      "name": "Programming Languages",
+      "level": "",
+      "icon": "fa-solid fa-code",
+      "keywords": ["Python", "PHP", "Java"]
+    },
+    {
+      "name": "ML & DL Frameworks",
+      "level": "",
+      "icon": "fa-solid fa-microchip",
+      "keywords": ["PyTorch", "TensorFlow", "Keras", "scikit-learn"]
+    },
+    {
+      "name": "Web Development",
+      "level": "",
+      "icon": "fa-solid fa-globe",
+      "keywords": ["Laravel", "HTML", "CSS", "JavaScript", "jQuery"]
+    },
+    {
+      "name": "Tools",
+      "level": "",
+      "icon": "fa-solid fa-wrench",
+      "keywords": ["PyCharm", "Anaconda", "Jupyter Notebook", "Git", "Linux"]
+    }
+  ],
+
+  "languages": [
+    {
+      "language": "Arabic",
+      "fluency": "Native",
+      "icon": ""
+    },
+    {
+      "language": "English",
+      "fluency": "Fluent (Duolingo: 140)",
+      "icon": ""
+    }
+  ],
+
+  "interests": [
+    {
+      "name": "Natural Language Processing",
+      "icon": "fa-solid fa-book-open",
+      "keywords": [
+        "Large Language Models",
+        "Information Retrieval",
+        "Open-Domain Question Answering",
+        "Keyword Information Extraction",
+        "Text Generation"
+      ]
+    },
+    {
+      "name": "Computer Vision",
+      "icon": "fa-solid fa-camera",
+      "keywords": ["Handwriting Recognition", "OCR", "Medical Imaging", "Image Retrieval", "Segmentation"]
+    }
+  ],
+
+  "references": [
+    {
+      "name": "References available upon request",
+      "icon": "fa-solid fa-user",
+      "reference": "Academic and professional references can be provided upon request."
+    }
+  ],
+
+  "projects": [
+    {
+      "name": "Rankify",
+      "summary": "Creator and maintainer of Rankify, a Python toolkit for retrieval, reranking, and RAG evaluation.",
+      "highlights": [
+        "Comprehensive Python package for information retrieval and reranking evaluation.",
+        "Supports evaluation of retrieval, reranking, and RAG systems with automated metrics and human feedback.",
+        "Integrated with the RankArena platform and has 500+ GitHub stars."
+      ],
+      "startDate": "2024-01-01",
+      "endDate": "",
+      "url": "https://github.com/DataScienceUIBK/Rankify"
+    },
+    {
+      "name": "RankArena",
+      "summary": "Lead developer of RankArena, a unified web platform for evaluating retrieval, reranking, and RAG systems.",
+      "highlights": [
+        "Provides standardized protocols for benchmarking IR models against strong baselines.",
+        "Supports both human and LLM-based feedback for evaluation.",
+        "Accepted at CIKM 2025."
+      ],
+      "startDate": "2024-01-01",
+      "endDate": "",
+      "url": "https://rankarena.ngrok.io/"
+    }
+  ]
+}

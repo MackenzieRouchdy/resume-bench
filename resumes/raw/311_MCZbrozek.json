@@ -1,0 +1,206 @@
+{
+  "$schema": "https://raw.githubusercontent.com/jsonresume/resume-schema/v1.0.0/schema.json",
+  "basics": {
+  "name": "Michael C. Zbrozek",
+    "label": "Front-End Developer",
+    "image": "https://lh3.googleusercontent.com/a/ALm5wu0EUBYWV7-ILTDGkjAZEw0MwGxCCk-DI4bs6DozpfQ=s288-p-rw-no",
+    "email": "[email redacted]",
+    "phone": "[redacted]",
+    "url": "",
+    "summary": "",
+    "location": {
+      "address": "",
+      "postalCode": "",
+      "city": "Albuquerque",
+      "countryCode": "New Mexico, US",
+      "region": ""
+    },
+    "profiles": [
+      {
+        "network": "LinkedIn",
+        "username": "Michael Zbrozek",
+        "url": "https://www.linkedin.com/in/michaelzbrozek"
+      },
+      {
+        "network": "Github",
+        "username": "Michael Zbrozek",
+        "url": "https://github.com/MCZbrozek"
+      },
+      {
+        "network": "Globe",
+        "username": "MikeZbrozek.com",
+        "url": "https://www.MikeZbrozek.com"
+      }
+    ]
+  },
+  "work": [
+    {
+      "name": "Central New Mexico Community College (CNM) Ingenuity",
+      "location": "Hybrid - Albuquerque, NM",
+      "description": "",
+      "position": "Programmer Analyst",
+      "url": "",
+      "startDate": "2023-02",
+      "endDate": "2023-07",
+      "summary": "Supporting software and automation for CNM non-degree programs",
+      "highlights": ["Created forms and automated the processing of student data with PowerAutomate.", "Integrated vendor API's with WordPress pages to enhance user experience.", "Elevated CNM Ingenuity branding through use of bespoke HTML components."
+      ]
+    },
+    {
+      "name": "Strava",
+      "location": "Remote",
+      "description": "The social app for athletes",
+      "position": "Engineering Intern - Full Stack",
+      "url": "http://www.strava.com",
+      "startDate": "2022-06",
+      "endDate": "2022-09",
+      "summary": "Summer internship focused on page migration to Contentful CMS.",
+      "highlights": [
+        "Removed ~7,000 lines of legacy code by migrating web pages to a micro-frontend architecture.",
+        "Contributed flexible page components with built with React to enhance CMS content (example - Strava.com/careers).",
+        "Created API endpoints for video uploads, enabling advertising partner engagement."
+
+      ]
+    },
+    {
+      "name": "Deep Dive Coding, CNM Ingenuity",
+      "location": "Remote",
+      "description": "Full Stack JavaScript / React / Node Bootcamp",
+      "position": "Bootcamp Mentor / Tutor",
+      "url": "",
+      "startDate": "2022-04",
+      "endDate": "",
+      "summary": "",
+      "highlights": ["Assist students to build and design web applications with React, Express, and PostgreSQL.", "Contribute technical presentations and provide mock interview support to prepare bootcamp students for careers."
+      ]
+    },
+    {
+      "name": "Daniel B. Stephens & Assoc.",
+      "location": "Albuquerque, NM",
+      "description": "Microsoft Excel / Microsoft Access / SQL / ArcMap GIS / Technical Writing / Data Analysis",
+      "position": "Staff Geologist",
+      "url": "",
+      "startDate": "2015-06",
+      "endDate": "2021-12",
+      "summary": "Environmental compliance and ground water monitoring support",
+      "highlights": ["Managed groundwater chemistry databases, using Microsoft Access & Excel.", "Prioritized tasks and organized operations for field teams, managed changes in project scope and developed contingency plans.", "Planned and taught curriculum for New Mexico water system operator certification."
+      ]
+    }
+  ],
+  "volunteer": [
+    {
+      "organization": "Google Developers Group, Albuquerque",
+      "position": "Co-Organizer",
+      "url": "https://gdg.community.dev/gdg-albuquerque/",
+      "startDate": "2022-09",
+      "endDate": "",
+      "summary": "Focused on building partnerships with local businesses, planning technical presentations organizing social gatherings for developers in Albuquerque.",
+      "highlights": [
+      ]
+    }
+  ],
+  "education": [
+    {
+      "institution": "Deep Dive Coding - CNM Ingenuity",
+      "url": "https://deepdivecoding.com/fullstack-web-development/",
+      "area": "JavaScript / React / Node / MySQL",
+      "studyType": "400-hour, project focused, web development boot camp simulating the Software Development Life Cycle", 
+      "startDate": "2022-01",
+      "endDate": "2022-03",
+      "score": "",
+      "courses": [
+      ]
+    },
+    {
+      "institution": "Fort Lewis College",
+      "url": "",
+      "area": "Geology",
+      "studyType": "Bachelor of Science",
+      "startDate": "2008-06",
+      "endDate": "2011-12",
+      "score": "",
+      "courses": [
+      ]
+    }
+  ],
+  
+  "skills": [
+    {
+      "name": "Tech",
+      "level": "",
+      "keywords": [
+         "React",
+         "JavaScript",
+         "HTML/CSS/Sass",
+         "Bootstrap/Tailwind",
+         "Databases - MySQL, PostgreSQL",
+         "NPM",
+         "Content Management Systems - WordPress, Contentful, Sanity.IO",
+         "GitHub, version control and actions",
+         "Linux",
+         "Docker"
+      ]
+    },
+    {
+      "name": "Key Skills",
+      "level": "",
+      "keywords": [
+        "Accessability focused",
+        "Technical support and trouble shooting",
+        "Technical documentation",
+        "Communication"
+      ]
+    }
+  ],
+  "languages": [
+    {
+      "language": "English",
+      "fluency": "Native speaker"
+    },
+    {
+      "language": "Spanish",
+      "fluency": "Intermediate"
+    }
+  ],
+  "interests": [
+    {
+      "name": "Ultra Distance Running",
+      "keywords": [
+      ]
+    },
+    {
+      "name": "Cycling",
+      "keywords": [
+      ]
+    },
+    {
+      "name": "Community Development",
+      "keywords": [
+      ]
+    }
+  ],
+  "projects": [
+    {
+      "name": "Abq Tool Shed",
+      "description": "Peer to peer tool lending",
+      "highlights": [
+        "Bootcamp capstone project",
+        "Back end - TypeScript / Node / MySQL / Express / Docker",
+        "Front end - JavaScript / React / Redux / Axios"
+      ],
+      "keywords": [
+      ],
+      "startDate": "",
+      "endDate": "",
+      "url": "https://bit.ly/ABQToolshed",
+      "roles": [ ],
+      "entity": "",
+      "type": " web application"
+    }
+  ],
+  "meta": {
+    "canonical": "",
+    "version": "",
+    "lastModified": ""
+  }
+}

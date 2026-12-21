@@ -1,0 +1,162 @@
+{
+  "$schema": "https://raw.githubusercontent.com/jsonresume/resume-schema/v1.0.0/schema.json",
+  "basics": {
+    "name": "Navinn Ravindaran",
+    "label": "",
+    "email": "[email redacted]",
+    "url": "https://navn.me",
+    "location": {
+      "city": "New York",
+      "region": "New York",
+      "countryCode": "US"
+    },
+    "profiles": [
+      {
+        "network": "github-alt",
+        "username": "navn-r",
+        "url": "https://github.com/navn-r"
+      },
+      {
+        "network": "linkedin",
+        "username": "navn-r",
+        "url": "https://www.linkedin.com/in/navn-r"
+      }
+    ]
+  },
+  "work": [
+    {
+      "name": "Meta",
+      "location": "New York, NY",
+      "position": "Software Engineer",
+      "url": "https://about.meta.com/",
+      "startDate": "2024-08-05",
+      "endDate": "2030-01-01",
+      "highlights": [
+        "Owned Instagram's AI Restyle backend serving <strong>712K</strong> daily creators; designed a prompt ranking system that lifted broadcast shares <strong>+45.5%</strong> WoW during holiday campaigns",
+        "Migrated Instagram Reels comment-theme matching to DRAMA-1B embeddings, cutting inference calls <strong>50%</strong> while improving accuracy <strong>+5.6pp</strong>; built auto-triggering notification achieving <strong>10.8%</strong> CTR vs <strong>2-3%</strong> baseline",
+        "Rebuilt Restyle's internal preset prompt platform, unifying photo, video, and text modalities with automated evals and translation; built an LLM pipeline that cut preset launch time from <strong>1 week</strong> to <strong>1 day</strong>"
+      ]
+    },
+    {
+      "name": "American Express",
+      "location": "Toronto, ON",
+      "position": "Full-Stack Software Engineer Intern",
+      "url": "https://www.americanexpress.com/en-ca/",
+      "startDate": "2023-09-05",
+      "endDate": "2023-12-22",
+      "highlights": [
+        "Refined card member connections by <strong>50%</strong> at Pearson International Airport through building an Apple Wallet priority pass",
+        "Spearheaded an automated dependency management system with Node.js, TypeScript, GraphQL and GitHub Actions, reducing technical debt by <strong>27%</strong> through eliminating manual vulnerability patching"
+      ]
+    },
+    {
+      "name": "HubSpot",
+      "location": "Toronto, ON",
+      "position": "Software Engineer Intern",
+      "url": "https://www.hubspot.com/",
+      "startDate": "2022-08-29",
+      "endDate": "2022-12-16",
+      "highlights": [
+        "Developed a VSCode extension leveraging TypeScript's internal type checker to provide full type introspection for symbols, eliminating the need to traverse multiple locations for nested type definitions",
+        "Implemented the ability to re-run migrations across <strong>1000+</strong> front-end repositories using React and Redux, streamlining core infrastructure workflows by removing redundant duplication of settings",
+        "Extended a project generator CLI to support automated code refactoring scripts using Node and TypeScript, enabling all HubSpot front-end developers to build code mods using the TypeScript abstract syntax tree"
+      ]
+    },
+    {
+      "name": "Royal Bank of Canada",
+      "location": "Toronto, ON",
+      "position": "Full-Stack Software Developer Intern",
+      "url": "https://www.rbc.com/",
+      "startDate": "2022-01-10",
+      "endDate": "2022-04-22",
+      "highlights": [
+        "Optimised <strong>35+</strong> crucial user interactions by leveraging Google Analytics to streamline the mortgage application process",
+        "Expanded access to new French and Bilingual mortgage clients by implementing automated language preference with app-wide translations using Angular and Spring boot"
+      ]
+    }
+  ],
+  "education": [
+    {
+      "institution": "University of Toronto",
+      "location": "Toronto, ON",
+      "url": "https://www.utoronto.ca/",
+      "area": "Computer Science Co-op",
+      "studyType": "HBSc",
+      "startDate": "2019-09-08",
+      "endDate": "2024-06-15",
+      "score": "3.28",
+      "courses": [
+        "Software Design",
+        "Introduction to Databases and Web Applications",
+        "Intro to Software Engineering",
+        "Programming on the Web",
+        "Engineering Large Software Systems"
+      ],
+      "awards": ["Dean's List", "UofT Scholar"]
+    }
+  ],
+  "skills": [
+    {
+      "name": "Languages",
+      "keywords": [
+        "TypeScript",
+        "JavaScript",
+        "Python",
+        "PHP",
+        "Java",
+        "SQL",
+        "HTML",
+        "CSS"
+      ]
+    },
+    {
+      "name": "Frameworks & Infrastructure",
+      "keywords": [
+        "React",
+        "Node.js",
+        "GraphQL",
+        "PostgreSQL",
+        "Redis",
+        "MongoDB",
+        "Docker",
+        "Kubernetes",
+        "AWS",
+        "CI/CD"
+      ]
+    },
+    {
+      "name": "Domains",
+      "keywords": [
+        "LLM Integration & Pipelines",
+        "Embedding Models (Retrieval, Similarity)",
+        "A/B Testing & Experimentation",
+        "Event-driven Systems",
+        "i18n / Localization",
+        "Internal Developer Tooling"
+      ]
+    }
+  ],
+  "projects": [
+    {
+      "name": "DrawHub",
+      "description": "A realtime collaborative whiteboard platform featuring custom visibility, email notifications, and exportable canvasses",
+      "highlights": [],
+      "startDate": "2022-07",
+      "endDate": "2022-08",
+      "repo": "https://github.com/navn-r/drawhub",
+      "type": "Website",
+      "technology": [
+        "React",
+        "NestJS",
+        "WebSockets",
+        "GraphQL",
+        "MongoDB",
+        "Redis",
+        "Auth0",
+        "AWS S3",
+        "Kubernetes",
+        "DigitalOcean"
+      ]
+    }
+  ]
+}

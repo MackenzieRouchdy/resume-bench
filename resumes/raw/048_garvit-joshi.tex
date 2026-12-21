@@ -1,0 +1,165 @@
+\documentclass[a4paper]{article}
+    \usepackage{fullpage}
+    \usepackage{amsmath}
+    \usepackage{amssymb}
+    \usepackage{hyperref}
+    \usepackage{textcomp}
+    \usepackage[utf8]{inputenc}
+    \usepackage[T1]{fontenc}
+    \usepackage{fontawesome}
+    \textheight=10in
+    \pagestyle{empty}
+    \raggedright
+    \usepackage[left=0.7in,right=0.7in,bottom=0.7in,top=0.7in]{geometry}
+
+    %\renewcommand{\encodingdefault}{cg}
+%\renewcommand{\rmdefault}{lgrcmr}
+
+\def\bull{\vrule height 0.8ex width .7ex depth -.1ex }
+
+% DEFINITIONS FOR RESUME %%%%%%%%%%%%%%%%%%%%%%%
+
+\newcommand{\area} [2] {
+    \vspace*{-9pt}
+    \begin{verse}
+        \textbf{#1}   #2
+    \end{verse}
+}
+
+\newcommand{\lineunder} {
+    \vspace*{-8pt} \\
+    \hspace*{-18pt} \hrulefill \\
+}
+
+\newcommand{\header} [1] {
+    {\hspace*{-18pt}\vspace*{6pt} \textsc{#1}}
+    \vspace*{-6pt} \lineunder
+}
+
+\newcommand{\employer} [3] {
+    { \textbf{#1} (#2)\\ \underline{\textbf{\emph{#3}}}\\  }
+}
+
+\newcommand{\contact} [3] {
+    \vspace*{-10pt}
+    \begin{center}
+        {\Huge \scshape {#1}}\\
+        #2 \\ #3
+    \end{center}
+    \vspace*{-8pt}
+}
+
+\newenvironment{achievements}{
+    \begin{list}
+        {$\bullet$}{\topsep 0pt \itemsep -2pt}}{\vspace*{4pt}
+    \end{list}
+}
+
+\newcommand{\schoolwithcourses} [4] {
+    \textbf{#1} #2 $\bullet$ #3\\
+    #4 \\
+    \vspace*{5pt}
+}
+
+\newcommand{\school} [4] {
+    \textbf{#1} #2 $\bullet$ #3\\
+    #4 \\
+}
+% END RESUME DEFINITIONS %%%%%%%%%%%%%%%%%%%%%%%
+
+    \begin{document}
+\vspace*{-30pt}
+
+    
+
+%==== Profile ====%
+\vspace*{-10pt}
+\begin{center}
+	{\Huge \scshape {Garvit Joshi}}\\
+	Bengaluru, Karnataka, India $\cdot$ \href{mailto:[email redacted]}{[email redacted]} $\cdot$ \href{tel:[phone redacted]}{[phone redacted]}\\
+	\href{https://garvit-joshi.github.io}{Portfolio} $\cdot$ \href{https://www.linkedin.com/in/garvitjoshi9/}{LinkedIn} $\cdot$ \href{https://github.com/garvit-joshi/}{GitHub}\\
+\end{center}
+
+\header{Technical Skills}
+\begin{tabular}{ l l }
+	Languages: & Java (8--21), SQL, Python, JavaScript \\
+	Frameworks: & Spring Boot, Spring Security, Spring Data JPA, Spring WebFlux, jOOQ, JDBC, AspectJ \\
+	Databases: & PostgreSQL, MySQL, Redis, Redisson, Neo4j, Amazon Redshift, DynamoDB \\
+	Infrastructure: & AWS (S3, EC2, Route 53, SES), Docker, Kubernetes, Apache Kafka, RabbitMQ \\
+	Concepts: & Virtual Threads, Reactive Programming, Distributed Systems, Keycloak, CI/CD, Git \\
+\end{tabular}
+\vspace{0mm}
+
+%==== Experience ====%
+\header{Professional Experience}
+\vspace{0mm}
+
+\textbf{MoveInSync} \hfill Bengaluru, Karnataka\\
+\textit{Software Engineer 2} \hfill April 2024 -- Present\\
+\vspace{-1mm}
+\begin{itemize} \itemsep -2pt
+    \item Own routing and trip optimization services that allocate vehicles for employee transportation across multiple clients
+    \item Introduced Neo4j for geocode storage, replacing relational lookups for geospatial route data
+    \item Built automated error detection pipelines that surface issues before they become support tickets
+    \item Profile and optimize routing algorithms; identified and fixed bottlenecks in the trip assignment path
+\end{itemize}
+
+\textit{Software Engineer} \hfill May 2022 -- March 2024\\
+\vspace{-1mm}
+\begin{itemize} \itemsep -2pt
+    \item Built vehicle optimization algorithms that pack employees into trips based on routes, capacity, and time windows
+    \item Designed employee scheduling system using genetic algorithms to minimize transportation cost
+    \item Streamlined POI (point of interest) setup for client onboarding, replacing a multi-day manual process
+    \item Created a Configuration Service allowing clients to customize routing parameters without code changes
+    \item Added Redis caching layer to reduce database load on frequently queried route and schedule data
+\end{itemize}
+
+\textit{Software Engineer Intern} \hfill October 2021 -- April 2022\\
+\vspace{-1mm}
+\begin{itemize} \itemsep -2pt
+    \item Expanded UI test automation coverage and reduced manual regression testing effort
+    \item Migrated data access layer to Spring Data JPA and introduced query-level caching
+    \item Wrote deployment automation scripts to replace a manual multi-step deployment process
+\end{itemize}
+
+%==== Open Source ====%
+\header{Open Source Contributions}
+\vspace{1mm}
+\textbf{Spring Security} \hfill \href{https://github.com/spring-projects/spring-security/pull/18235}{PR \#18235 -- Merged}\\
+Fixed thread-safety bug in Compromised Password Checker by creating a new SHA-1 MessageDigest per request instead of reusing a shared instance\\
+\vspace{1mm}
+\textbf{Spring Boot} \hfill \href{https://github.com/spring-projects/spring-boot/pull/48967}{PR \#48967 -- Merged}\\
+Added truststore certificate exposure in the SSL info actuator endpoint; handled both PrivateKeyEntry and TrustedCertificateEntry types\\
+\vspace{1mm}
+\textbf{Spring Cloud Gateway} \hfill \href{https://github.com/spring-cloud/spring-cloud-gateway/pull/4089}{PR \#4089 -- Merged}\\
+Added StripContextPath filter to fix incorrect path manipulation when servlet context-path is configured in WebMVC filters\\
+\vspace{1mm}
+
+%==== Projects ====%
+\header{Projects}
+{\textbf{Locksmith}} {\sl Java 17+, Spring Boot, Redis, Redisson, AspectJ} \hfill \href{https://github.com/riido-git/locksmith}{GitHub} $\cdot$ \href{https://central.sonatype.com/artifact/in.riido/locksmith-spring-boot-starter}{Maven Central}\\
+Spring Boot starter for Redis-based distributed coordination, published on Maven Central
+\begin{itemize} \itemsep -2pt
+    \item Provides \texttt{@DistributedLock}, \texttt{@DistributedSemaphore}, and \texttt{@RateLimit} annotations
+    \item Uses AspectJ for annotation-driven locking with configurable timeouts and key expressions via SpEL
+\end{itemize}
+\vspace*{1mm}
+
+{\textbf{Vault}} {\sl Java 21, Spring Boot, jOOQ, PostgreSQL, Kafka} \hfill \href{https://github.com/student-flow/vault}{GitHub}\\
+Multi-tenant configuration management service with typed properties and audit history
+\begin{itemize} \itemsep -2pt
+    \item Stores and serves typed configurations (string, int, boolean, list) per service and tenant
+    \item Publishes configuration change events to Kafka for downstream audit and replay
+\end{itemize}
+\vspace*{1mm}
+
+%==== Education ====%
+\header{Education}
+\vspace{1mm}
+
+\textbf{Lovely Professional University} \hfill Jalandhar, Punjab\\
+Bachelor of Technology in Computer Science \hfill August 2018 -- July 2022\\
+GPA: 7.77/10.0\\
+
+\
+\end{document}

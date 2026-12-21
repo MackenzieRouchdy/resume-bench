@@ -1,0 +1,194 @@
+{
+  "meta": { "theme": "./theme" },
+  "basics": {
+    "name": "Kaung Htet Naing",
+    "label": "Frontend Developer",
+    "email": "[email redacted]",
+    "phone": "[redacted]",
+    "summary": "Frontend Developer with 5 years of experience building and maintaining production web applications in React, Next.js, and TypeScript. At Codigo, I work as a Frontend Developer on client and internal products—merchant portals, public websites, and enterprise CMS applications—implementing responsive, reusable UI, integrating REST APIs, and maintaining existing codebases. I collaborate with backend developers, designers, and product stakeholders to ship new features, improve existing interfaces, and debug production frontend issues.",
+    "location": {
+      "postalCode": "[redacted]",
+      "city": "Chiang Mai",
+      "countryCode": "TH",
+      "region": "Thailand"
+    },
+    "profiles": [
+      {
+        "url": "https://github.com/Kaung-Htet-Naing",
+        "username": "Kaung-Htet-Naing",
+        "network": "GitHub"
+      },
+      {
+        "url": "https://www.linkedin.com/in/kaung-htet-naing-7b252",
+        "username": "kaung-htet-naing-7b252",
+        "network": "LinkedIn"
+      }
+    ]
+  },
+  "work": [
+    {
+      "name": "Codigo",
+      "company": "Codigo",
+      "position": "Frontend Developer",
+      "startDate": "2023-08-01",
+      "url": "https://www.codigo.co",
+      "location": "Singapore (Remote)",
+      "summary": "Frontend Developer on Codigo client and internal production web applications, using React, Next.js, and TypeScript.",
+      "highlights": [
+        "Worked as a Frontend Developer on production client and internal web applications: implementing UI from design, integrating REST APIs, maintaining reusable components, and resolving production issues in existing codebases.",
+        "Renonation Merchant Portal (client project): Developed frontend features for merchant profiles, projects, products, leads, reviews, deals, and paid advertising, including Stripe checkout, form validation, state management, and REST API integration.",
+        "Renonation Web Frontend (client project): Contributed frontend updates and fixes for public listing, professional detail, legal, and navigation flows in a responsive Next.js UI.",
+        "SATS Portal (client project): Developed frontend features for agent and admin berth booking, including authentication, vessel listing, availability-based booking, bulk booking, and operational settings.",
+        "KMS CMS (client project): Developed and maintained frontend modules for membership, donations, education, volunteering, and facility booking, including reusable forms, data tables, bilingual English/Chinese content, and REST API integration.",
+        "Pineapple System (internal platform): Contributed frontend work on Codigo's internal CMS platform, including reusable UI components, shared forms, design tokens, and Storybook documentation later reused on client CMS products.",
+        "SBL CMS (client project): Developed frontend features for volunteering operations (events, orientations, roles, shifts, and QR check-in), membership, donations, and admin access screens.",
+        "Collaborated with backend developers, designers, and other engineers using Git to deliver features and debug production frontend issues."
+      ]
+    },
+    {
+      "name": "Digit House Co., Ltd.",
+      "company": "Digit House Co., Ltd.",
+      "position": "Frontend Developer",
+      "startDate": "2022-01-01",
+      "endDate": "2023-07-01",
+      "url": "",
+      "highlights": [
+        "Built MM Fonts Hub with Next.js, including font browsing, preview, and download flows in a responsive UI.",
+        "Developed e-commerce dashboard views for analytics, sales reporting, inventory, and product listing with filtering, sorting, and charts.",
+        "Integrated dashboard screens with backend REST APIs and collaborated with backend developers on frontend data flow.",
+        "Worked with designers to implement user-friendly layouts and improve existing interfaces for usability."
+      ]
+    },
+    {
+      "name": "Company",
+      "company": "Company",
+      "position": "React Native Developer",
+      "startDate": "2021-01-06",
+      "endDate": "2021-10-06",
+      "url": "",
+      "highlights": [
+        "Developed iOS and Android features for a Japanese coffee shop application using React Native.",
+        "Integrated Google Maps for store discovery, plus user authentication, menu display, ordering, and push notifications.",
+        "Collaborated with backend developers on API integration from requirements through production release.",
+        "Refactored existing modules to current React Native patterns to improve maintainability."
+      ]
+    }
+  ],
+  "education": [
+    {
+      "institution": "Technological University Mandalay",
+      "url": "https://tum-mandalay.edu.mm",
+      "area": "Information Technology (incomplete)",
+      "studyType": "Bachelor",
+      "startDate": "2016-07-01",
+      "endDate": "2020-03-23"
+    }
+  ],
+  "skills": [
+    {
+      "name": "Frontend Development",
+      "keywords": [
+        "HTML5",
+        "CSS3",
+        "JavaScript",
+        "TypeScript",
+        "React",
+        "Next.js",
+        "React Native",
+        "Tailwind CSS",
+        "Ant Design",
+        "Radix UI",
+        "shadcn/ui",
+        "Responsive UI",
+        "Reusable Components",
+        "UI/UX"
+      ]
+    },
+    {
+      "name": "State Management and Forms",
+      "keywords": [
+        "Recoil",
+        "TanStack Query",
+        "React Hook Form",
+        "Yup",
+        "Form Validation",
+        "State Management"
+      ]
+    },
+    {
+      "name": "API Integration",
+      "keywords": ["REST API", "API Integration", "Axios"]
+    },
+    {
+      "name": "Tools",
+      "keywords": ["Git", "GitHub", "Storybook", "Figma"]
+    }
+  ],
+  "languages": [
+    {
+      "language": "English",
+      "fluency": "Intermediate"
+    },
+    {
+      "language": "Myanmar",
+      "fluency": "Native"
+    }
+  ],
+  "projects": [
+    {
+      "name": "Renonation Merchant Portal",
+      "entity": "Codigo",
+      "role": "Frontend Developer, Codigo (client project)",
+      "url": "",
+      "keywords": ["Next.js", "React", "TypeScript", "Ant Design", "Stripe", "REST API"],
+      "summary": "Production merchant portal for renovation firms on Renonation. As a Frontend Developer at Codigo, developed features for company profiles, projects, products, leads, reviews, deals, and paid advertising. Implemented Stripe checkout for credit packs and ad-spot booking, along with forms, tables, maps, and REST API integration in a Next.js and TypeScript codebase."
+    },
+    {
+      "name": "Renonation Web Frontend",
+      "entity": "Codigo",
+      "role": "Frontend Developer, Codigo (client project)",
+      "url": "https://www.renonation.sg/",
+      "keywords": ["Next.js", "React", "TypeScript", "Tailwind CSS", "REST API"],
+      "summary": "Public Renonation website where homeowners discover interior designers, contractors, and home brands. As a Frontend Developer at Codigo, contributed frontend work on listing, professional detail, legal, and navigation flows. Worked in a Next.js and TypeScript application with Recoil state management, REST API integration, and responsive UI."
+    },
+    {
+      "name": "SATS Portal",
+      "entity": "Codigo",
+      "role": "Frontend Developer, Codigo (client project)",
+      "url": "",
+      "keywords": ["Next.js", "React", "TypeScript", "TanStack Query", "REST API"],
+      "summary": "Role-based operations portal for cruise berth booking used by agents and administrators. As a Frontend Developer at Codigo, developed frontend features for authentication, company onboarding, vessel listing, availability-based booking, bulk booking, and admin settings. Built forms, data tables, and API-driven booking flows in Next.js and TypeScript, including virtualized lists for dense vessel and booking data."
+    },
+    {
+      "name": "KMS CMS",
+      "entity": "Codigo",
+      "role": "Frontend Developer, Codigo (client project)",
+      "url": "",
+      "keywords": ["Next.js", "React", "TypeScript", "Radix UI", "REST API"],
+      "summary": "Enterprise CMS for a large Singapore monastery. As a Frontend Developer at Codigo, developed and maintained frontend modules for membership, donations, dharma school, volunteering, facility booking, and role-based admin screens. Implemented reusable forms, data tables, REST API integration, and bilingual English/Chinese content in Next.js and TypeScript."
+    },
+    {
+      "name": "Pineapple System",
+      "entity": "Codigo",
+      "role": "Frontend Developer, Codigo (internal platform)",
+      "url": "",
+      "keywords": ["Next.js", "React", "TypeScript", "Storybook", "Radix UI"],
+      "summary": "Internal CMS platform and UI foundation used across Codigo client systems. As a Frontend Developer at Codigo, contributed reusable components, a shared form system, design tokens, and Storybook documentation. These frontend patterns were later reused on KMS CMS and SBL CMS."
+    },
+    {
+      "name": "SBL CMS",
+      "entity": "Codigo",
+      "role": "Frontend Developer, Codigo (client project)",
+      "url": "",
+      "keywords": ["Next.js", "React", "TypeScript", "REST API", "Form Validation"],
+      "summary": "Enterprise CMS for Singapore Buddhist Lodge, built on the Pineapple CMS foundation. As a Frontend Developer at Codigo, developed frontend features for volunteering (events, orientations, roles, shifts, and QR check-in), plus membership, donations, and admin access screens. Implemented reusable forms, validation, REST API integration, and responsive UI in Next.js and TypeScript."
+    },
+    {
+      "name": "MM Fonts Hub",
+      "role": "Personal project",
+      "url": "https://mmfontshub.app/",
+      "keywords": ["Next.js", "React", "TypeScript"],
+      "summary": "Personal Next.js platform for browsing, previewing, and downloading Myanmar fonts. Built a responsive UI with search and download flows for designers and the Myanmar community."
+    }
+  ]
+}

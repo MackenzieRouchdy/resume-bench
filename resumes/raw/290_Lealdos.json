@@ -1,0 +1,295 @@
+{
+    "basics": {
+        "name": "Jose Leonardo Delgado Avila",
+        "label": "A Venezuelan bilingual developer based in the U.S, dedicated to delivering high-quality software solutions.",
+        "image": "/me.webp",
+        "email": "[email redacted]",
+        "phone": "[redacted]",
+        "url": "",
+        "summary": "As a Full Stack Software Developer, I'm team player and enthusiastic to contribute to creating efficient software solutions.I have a robust skill set encompassing JavaScript, Typescript, Python, Node.js, SQL, Git, CSS, HTML, Express, NestJS, React, Astro, Next.js, Docker and Linux, I'm well-prepared to embrace fresh challenges while continuing my journey of learning and development as a developer.",
+        "location": {
+            "address": "",
+            "postalCode": "[redacted]",
+            "city": "Columbus",
+            "countryCode": "USA",
+            "region": "Ohio"
+        },
+        "profiles": [
+            {
+                "network": "LinkedIn",
+                "username": "jleonardod",
+                "url": "https://linkedin.com/in/jleonardod"
+            },
+
+            {
+                "network": "GitHub",
+                "username": "Lealdos",
+                "url": "https://github.com/lealdos"
+            }
+        ]
+    },
+    "work": [
+        {
+            "name": "Surge Staffing",
+            "position": "Onsite supervisor",
+            "url": "https://surgestaffing.com/",
+            "startDate": "05-05-2023",
+            "endDate": null,
+            "summary": "overseeing and managing on-site operations, ensuring compliance with safety regulations, supervising staff, and addressing any issues that may arise during the course of work.",
+            "highlights": [""]
+        },
+        {
+            "name": "FreeLancer",
+            "position": "Software engineer",
+            "url": "https://twitch.tv/midudev",
+            "startDate": "2020-06-01",
+            "endDate": "2023-05-01",
+            "summary": "crafting custom code, building websites or applications tailored to client needs, troubleshooting technical issues, and effectively communicating to understand and meet project requirements.",
+            "highlights": ["Started the company"]
+        }
+    ],
+    "volunteer": [
+        {
+            "organization": "Organization",
+            "position": "Volunteer",
+            "url": "https://organization.com/",
+            "startDate": "2012-01-01",
+            "endDate": "2013-01-01",
+            "summary": "Description…",
+            "highlights": ["Awarded 'Volunteer of the Month'"]
+        }
+    ],
+    "education": [
+        {
+            "institution": "Universidad Católica Andres Bello, Guayana",
+            "url": "https://www.ucab.edu.ve/guayana/",
+            "area": "Software engineer",
+            "studyType": "Bachelor",
+            "startDate": "01-01-2013",
+            "endDate": "2017-01-01",
+            "score": "4.0",
+            "courses": null
+        },
+        {
+            "institution": "FreeCodeCamp",
+            "url": "https://www.ucab.edu.ve/guayana/",
+            "area": "Software engineer",
+            "studyType": "Bachelor",
+            "startDate": "01-01-2020",
+            "endDate": null,
+            "score": "4.0",
+            "courses": ["React", "JavaScript", "Responsive"]
+        }
+    ],
+    "awards": [
+        {
+            "title": "Award",
+            "date": "2014-11-01",
+            "awarder": "Company",
+            "summary": "There is no spoon."
+        }
+    ],
+    "certificates": [
+        {
+            "name": "Certificate",
+            "date": "2021-11-07",
+            "issuer": "Company",
+            "url": "https://certificate.com"
+        }
+    ],
+    "publications": [
+        {
+            "name": "Publication",
+            "publisher": "Company",
+            "releaseDate": "2014-10-01",
+            "url": "https://publication.com",
+            "summary": "Description…"
+        }
+    ],
+    "skills": [
+        {
+            "name": "Python"
+        },
+        {
+            "name": "NextJS"
+        },
+        {
+            "name": "React",
+            "level": "Avanzado",
+            "keywords": [
+                "Desarrollo Web",
+                "Frontend",
+                "JavaScript Library",
+                "UI"
+            ]
+        },
+        {
+            "name": "HTML",
+            "level": "Master",
+            "keywords": ["Desarrollo Web", "Frontend"]
+        },
+        {
+            "name": "CSS",
+            "level": "Master",
+            "keywords": ["Desarrollo Web", "Frontend", "Diseño Responsive"]
+        },
+        {
+            "name": "JavaScript",
+            "level": "Master",
+            "keywords": ["Desarrollo Web", "Frontend", "Backend", "Fullstack"]
+        },
+        {
+            "name": "Tailwind",
+            "level": "Avanzado",
+            "keywords": [
+                "Desarrollo Web",
+                "Frontend",
+                "CSS Framework",
+                "Diseño Responsive"
+            ]
+        },
+        {
+            "name": "TypeScript",
+            "level": "Avanzado",
+            "keywords": [
+                "Desarrollo Web",
+                "Frontend",
+                "Backend",
+                "JavaScript Superset"
+            ]
+        },
+        {
+            "name": "Node",
+            "level": "Avanzado",
+            "keywords": ["Desarrollo Web", "Backend", "JavaScript", "Servidor"]
+        },
+        {
+            "name": "MySQL",
+            "level": "Avanzado",
+            "keywords": [
+                "Bases de Datos",
+                "SQL",
+                "Almacenamiento de Datos",
+                "Backend"
+            ]
+        },
+        {
+            "name": "Git",
+            "level": "Avanzado",
+            "keywords": [
+                "Control de Versiones",
+                "Colaboración",
+                "Código Fuente"
+            ]
+        },
+        {
+            "name": "GitHub",
+            "level": "Avanzado",
+            "keywords": [
+                "Control de Versiones",
+                "Colaboración",
+                "Código Fuente",
+                "Git"
+            ]
+        },
+        {
+            "name": "PostgreSQL",
+            "level": "Avanzado",
+            "keywords": ["Desarrollo Web", "Backend", "JavaScript", "Servidor"]
+        },
+        {
+            "name": "ORM",
+            "level": "Avanzado",
+            "keywords": ["Desarrollo Web", "Backend", "JavaScript", "Servidor"]
+        }
+    ],
+    "languages": [
+        {
+            "language": "English",
+            "fluency": "Advanced/Professional"
+        },
+        {
+            "language": "Spanish",
+            "fluency": "Native speaker"
+        }
+    ],
+    "interests": [
+        {
+            "name": "Wildlife",
+            "keywords": ["Ferrets", "Unicorns"]
+        }
+    ],
+    "references": [
+        {
+            "name": "Jane Doe",
+            "reference": "Reference…"
+        }
+    ],
+    "projects": [
+        {
+            "name": "Poem Generator",
+            "isActive": true,
+            "description": "A web application through which, with the assistance of an AI, you can upload any image. You will be able to visualize it, and after a short time, you will receive a poem that uses the previously uploaded image as inspiration.",
+            "highlights": ["React", "TypeScript", "Tailwind", "Gemini AI"],
+            "url": "https://regalo-ana.vercel.app/",
+            "github": "https://github.com/Lealdos/regalo-ana"
+        },
+        {
+            "name": "Future Store",
+            "isActive": true,
+            "description": "Creation of an E-commerce platform with functionalities including authentication, shopping cart, AI-powered virtual assistant, integration with the Shopify API, and more. It is built primarily using Next.js 14, TypeScript, Tailwind, and Zustand.",
+            "highlights": [
+                "NextJS 14",
+                "OpenAI API",
+                "TypeScript",
+                "Vercel Deploy",
+                "ShopifyAPI",
+                "Tailwind",
+                "Zustand",
+                "SDK"
+            ],
+            "url": "https://shopify-ecommerce-three.vercel.app/",
+            "github": "https://github.com/Lealdos/Shopify-ecommerce"
+        },
+
+        {
+            "name": "Resdy",
+            "isActive": false,
+            "description": "A powerful RESTfull API built with Prisma ORM, Node.js, TSOA, and TypeScript. This API serves as a robust backend for our application, providing seamless data management and powerful endpoint interactions. With TypeScript's typing and TSOA's automatic routing, this project ensures a scalable and maintainable codebase.",
+            "highlights": [
+                "ORM",
+                "Prisma",
+                "Express",
+                "Docker",
+                "TypeScript",
+                "Tsoa",
+                "API REST"
+            ],
+            "url": "https://github.com/Lealdos/restify-v2-backend",
+            "github": "https://github.com/Lealdos/restify-v2-backend"
+        },
+        {
+            "name": "ToDo App With login",
+            "isActive": true,
+            "description": "This is a Todo List application built using React. It allows users to manage their tasks efficiently by adding, editing, and deleting items from their to-do list. Also the users can check their tasks list from any divice when they login using the auth feature and connect to the backed. ",
+            "highlights": [
+                "Login system",
+                "React",
+                "PostgreSQL",
+                "Modals",
+                "LocalStorages",
+                "Data Fetching"
+            ],
+            "url": "https://lealdos.github.io/TodoAppJS/",
+            "github": "https://github.com/Lealdos/TodoAppJS"
+        },
+        {
+            "name": "Diario el Tepuy",
+            "isActive": true,
+            "description": "A WordPress-based sports news page is a website designed to deliver updates and information on various sports. It utilizes WordPress as a content management system, enabling easy creation and organization of articles, news, and multimedia content. ",
+            "highlights": ["Wordpress", "Hosting", "Deploy", "CEO"],
+            "url": "https://diariotepuy.com/",
+            "github": null
+        }
+    ]
+}

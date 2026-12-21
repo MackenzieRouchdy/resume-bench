@@ -1,0 +1,304 @@
+cv:
+  name: Alif Ashrafee
+  location:
+  email: [email redacted]
+  phone:
+  website: https://alifashrafee.github.io
+
+  social_networks:
+    - network: LinkedIn
+      username: alif-ashrafee
+    - network: GitHub
+      username: AlifAshrafee
+    - network: Google Scholar
+      username: VaQNUIsAAAAJ&hl=en
+
+  sections:
+    education:
+      - institution: Rochester Institute of Technology
+        area: "Imaging Science"
+        degree: PhD
+        date:
+        start_date: 2023-08
+        end_date: present
+        location: Rochester, NY, USA
+        summary:
+        highlights:
+          - "CGPA: 3.95/4.00"
+          - "Research Focus: Computer Vision, Continual Learning and Adaptation, Concept Drift"
+      - institution: Islamic University of Technology
+        area: Computer Science
+        degree: BSc
+        date:
+        start_date: 2018-01
+        end_date: 2022-05
+        location: Dhaka, Bangladesh
+        summary:
+        highlights:
+          - "CGPA: 3.85/4.0"
+          - "ML Instructor and Executive Secretary for university Computer Society"
+
+    selected publications:
+      - title: "Beyond Single-Domain Image Restoration: Continual Learning for Optical Deblurring"
+        authors:
+          - "***Alif Ashrafee***"
+          - Akib M. Khan
+          - Tobey Palmer
+          - Grover Swartzlander
+          - Bartosz Krawczyk
+        doi:
+        journal: Under Review at ECCV 2026
+        date:
+        highlights:
+          - "Proposed ConDA, a parameter-efficient continual domain-adaptive framework (\\~3% params/domain) with prototype-based domain routing (97.3%), achieving +5.98 dB PSNR over sequentially fine-tuned baselines on an optically simulated multi-domain deblurring benchmark"
+
+      - title: "Holistic Continual Learning under Concept Drift with Adaptive Memory Realignment"
+        authors:
+          - "***Alif Ashrafee***"
+          - Jedrzej Kozal
+          - Bartosz Krawczyk
+        doi: 10.48550/arXiv.2507.02310
+        journal: TMLR 2026
+        date: # 2026-02
+        highlights:
+          - "Introduced AMR, a drift-aware buffer update mechanism for rehearsal-based continual learners that selectively realigns replay memory under concept drift, matching full relearning performance with orders of magnitude less labeled data and computation"
+
+      - title: "AttResDU-Net: Medical Image Segmentation Using Attention-based Residual DU-Net"
+        authors:
+          - "***Alif Ashrafee***"
+          - Akib M. Khan
+          - Fahim S. Khan
+          - Md. Bakhtiar Hasan
+          - Md. Hasanul Kabir
+        doi: 10.1109/IJCNN54540.2023.10191528
+        journal: IJCNN 2023
+        date: # 2023-06
+        highlights:
+          - "Proposed attention-gated residual Double U-Net for medical image segmentation, achieving 94.35% Dice on CVC-ClinicDB, 91.68% on ISIC 2018, and 92.45% on 2018 Data Science Bowl"
+
+      - title: "Real-time Bangla License Plate Recognition for Low Resource Video Applications"
+        authors:
+          - "***Alif Ashrafee***"
+          - Akib M. Khan
+          - Mohammad Sabik Irbaz
+        doi: 10.1109/WACVW54805.2022.00054
+        journal: WACV Workshops 2022
+        date: # 2022-01
+        highlights:
+          - "Developed a two-stage detection pipeline with haar-cascade filtering and temporal frame separation, achieving real-time inference (27.2 FPS) on a newly collected Bangla license plate dataset"
+
+    work experience:
+      - company: "Machine Learning and Computer Vision Lab"
+        position: Graduate Research Assistant
+        date:
+        start_date: 2024-05
+        end_date: present
+        location: Rochester, NY, USA
+        summary:
+        highlights:
+          - Developing physics-informed continual learning framework for correcting shift-variant lens aberrations in real optical systems, in collaboration with Naval Research Laboratory (sponsored by the Office of Naval Research)
+          - Implementing physics-based DL pipeline for satellite material characterization from unresolved hyperspectral signatures, combining simulated and telescope data with physical constraint-based spectral unmixing
+          - Designing meta-learned parameter-efficient fine-tuning framework for addressing class imbalance in continual learning using adapters on pre-trained large vision models
+
+      - company: Rochester Institute of Technology
+        position: Graduate Teaching Assistant
+        date:
+        start_date: 2023-08
+        end_date: 2024-05
+        location: Rochester, NY, USA
+        summary:
+        highlights:
+          - "Courses: Machine Learning for Image Analysis, Imaging Science Fundamentals"
+
+      - company: RedDot Digital, Axiata Ltd.
+        position: Software Engineer
+        date:
+        start_date: 2022-06
+        end_date: 2023-07
+        location: Dhaka, Bangladesh
+        summary:
+        highlights:
+          - Developed full-stack ERP platform with React, Next.js, and Redux with role-based access control
+          - Integrated RESTful APIs with dynamic data consumption, authentication and authorization workflows
+          - Built a real-time facial-recognition-based employee attendance system using deep face embeddings
+
+      - company: bKash Ltd.
+        position: Cloud Engineering Consultant
+        date:
+        start_date: 2021-10
+        end_date: 2022-03
+        location: Dhaka, Bangladesh
+        summary:
+        highlights:
+          - Developed scalable microservices on AWS and Dockerized deployments using Terraform and Kubernetes
+
+    # selected projects:
+    #   - name: End-to-End License Plate Recognition Web Application
+    #     highlights:
+    #       - Real-time Flask application with 2-stage detection pipeline for processing video streams, Google Vision API for OCR, and MySQL for storage
+    #   - name: Skin Lesion Segmentation using Conditional GANs
+    #     highlights:
+    #       - Conditional GAN with Double U-Net generator and PatchGAN discriminator, achieving 89.7% Dice coefficient on ISIC2018 dataset
+    #   - name: Q-Learning Game Agent
+    #     highlights:
+    #       - Trained RL agent for 2D platformer using experience replay and reward-based policy optimization
+
+    technical skills:
+      - label: Programming Languages
+        details: C, C++, Python, Java, JavaScript
+      - label: Machine Learning Frameworks
+        details: PyTorch, TensorFlow, Keras, OpenCV, Numpy, Pandas, Scikit-learn, Google Earth Engine
+      - label: Web & Deployment
+        details: React, Nextjs, Flask, Django, PostgreSQL, MySQL, AWS (EC2, S3, VPC, ECR), Docker, Terraform, Ansible, Git
+
+    # Achievements and Certifications:
+    #   - bullet: "Dhaka Ai Traffic Detection Challenge: Top 10 out of 100+ teams"
+    #   - bullet: "Climate Startup Launchpad: National round 2nd runner up out of 100+ teams"
+    #   - bullet: "Certifications: Stanford Machine Learning (Coursera), Fundamentals of Deep Learning (Nvidia), Deep Learning Specialization (Coursera), TensorFlow Specialization (Coursera), GANs Specialization (Coursera)"
+
+design:
+  theme: classic
+  page:
+    size: us-letter
+    top_margin: 1cm
+    bottom_margin: 1cm
+    left_margin: 1cm
+    right_margin: 1cm
+    show_page_numbering: false
+    show_last_updated_date: false
+  colors:
+    text: rgb(0, 0, 0)
+    name: 468F92 # 359EBF
+    connections: 468F92 # 359EBF
+    section_titles: 468F92 # 359EBF
+    links: 468F92 # 359EBF
+    last_updated_date_and_page_numbering: rgb(128, 128, 128)
+  text:
+    font_family: Source Sans 3
+    font_size: 9pt
+    leading: 0.6em
+    alignment: justified
+    date_and_location_column_alignment: right
+  links:
+    underline: false
+    use_external_link_icon: true
+  header:
+    name_font_family: Source Sans 3
+    name_font_size: 30pt
+    name_bold: true
+    photo_width: 3.5cm
+    vertical_space_between_name_and_connections: 0.7cm
+    vertical_space_between_connections_and_first_section: 0.7cm
+    horizontal_space_between_connections: 0.5cm
+    connections_font_family: Source Sans 3
+    separator_between_connections: ""
+    use_icons_for_connections: true
+    alignment: center
+  section_titles:
+    type: with-partial-line
+    font_family: Source Sans 3
+    font_size: 1.4em
+    bold: true
+    small_caps: false
+    line_thickness: 0.5pt
+    vertical_space_above: 0.5cm
+    vertical_space_below: 0.3cm
+  entries:
+    date_and_location_width: 4cm
+    left_and_right_margin: 0.2cm
+    horizontal_space_between_columns: 0.1cm
+    vertical_space_between_entries: 1.2em
+    allow_page_break_in_sections: true
+    allow_page_break_in_entries: true
+    short_second_row: false
+    show_time_spans_in: []
+  highlights:
+    bullet: •
+    top_margin: 0.25cm
+    left_margin: 0.4cm
+    vertical_space_between_highlights: 0.25cm
+    horizontal_space_between_bullet_and_highlight: 0.5em
+    summary_left_margin: 0cm
+  entry_types:
+    one_line_entry:
+      template: "**LABEL:** DETAILS"
+    education_entry:
+      main_column_first_row_template: "**INSTITUTION**, AREA"
+      degree_column_template: "**DEGREE**"
+      degree_column_width: 1cm
+      main_column_second_row_template: |-
+        SUMMARY
+        HIGHLIGHTS
+      date_and_location_column_template: |-
+        LOCATION
+        DATE
+    normal_entry:
+      main_column_first_row_template: "**NAME**"
+      main_column_second_row_template: |-
+        SUMMARY
+        HIGHLIGHTS
+      date_and_location_column_template: |-
+        LOCATION
+        DATE
+    experience_entry:
+      main_column_first_row_template: "**COMPANY**, POSITION"
+      main_column_second_row_template: |-
+        SUMMARY
+        HIGHLIGHTS
+      date_and_location_column_template: |-
+        LOCATION
+        DATE
+    publication_entry:
+      main_column_first_row_template: "**TITLE**"
+      main_column_second_row_template: |-
+        AUTHORS | URL (JOURNAL)
+        HIGHLIGHTS
+      main_column_second_row_without_journal_template: |-
+        AUTHORS | URL
+        HIGHLIGHTS
+      main_column_second_row_without_url_template: |-
+        AUTHORS | JOURNAL
+        HIGHLIGHTS
+      date_and_location_column_template: DATE
+locale:
+  language: en
+  phone_number_format: national
+  page_numbering_template: Page PAGE_NUMBER of TOTAL_PAGES
+  last_updated_date_template: Last updated in TODAY
+  date_template: MONTH_ABBREVIATION YEAR
+  month: month
+  months: months
+  year: year
+  years: years
+  present: present
+  to: –
+  abbreviations_for_months:
+    - Jan
+    - Feb
+    - Mar
+    - Apr
+    - May
+    - June
+    - July
+    - Aug
+    - Sept
+    - Oct
+    - Nov
+    - Dec
+  full_names_of_months:
+    - January
+    - February
+    - March
+    - April
+    - May
+    - June
+    - July
+    - August
+    - September
+    - October
+    - November
+    - December
+rendercv_settings:
+  date: "2025-03-23"
+  render_command:
+  bold_keywords: []

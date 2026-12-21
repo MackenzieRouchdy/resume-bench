@@ -1,0 +1,199 @@
+{
+  "basics": {
+    "name": "Feiran (Philip) Huang",
+    "email": "[email redacted]"
+  },
+  "work": [
+    {
+      "name": "University of Toronto",
+      "position": "Teaching Assistant",
+      "url": "https://www.utoronto.ca/",
+      "startDate": "2024-01",
+      "endDate": "2024-04",
+      "summary": "Teaching assistant for the course CSC343 - Introduction to Databases at the University of Toronto.",
+      "highlights": [
+        "Planned and conducted weekly laboratory.",
+        "Graded assignments and exams.",
+        "Develop laboratory materials.",
+        "Manage discussion board to address students' questions"
+      ]
+    }
+  ],
+  "education": [
+    {
+      "institution": "University of Toronto",
+      "location": "Toronto, Canada",
+      "url": "https://www.utoronto.ca/",
+      "area": "Computer Science",
+      "studyType": "Honors Bachelor of Science",
+      "startDate": "2020-09",
+      "endDate": "2024-06",
+      "courses": [
+        "Algorithm Design",
+        "Data Structures",
+        "Scalable Computing",
+        "Software Engineering",
+        "Databases",
+        "Web Programming",
+        "Operating Systems",
+        "Systems Programming",
+        "Computer Security",
+        "Artificial Intelligence",
+        "Machine Learning",
+        "Deep Learning",
+        "Neural Network",
+        "Machine Vision",
+        "Advanced LLM and Distributed Systems for Personalized AI",
+        "Comparative and Empirical Analysis of LLMs versus SLMs",
+        "Robotics"
+      ]
+    }
+  ],
+  "skills": [
+    {
+      "name": "Programming Languages",
+      "level": "Master",
+      "icon": "fa-solid fa-code",
+      "keywords": ["C", "C++", "Python", "Java", "PHP", "SQL", "HTML", "CSS", "JavaSript", "TypeSript", "R", "Assembly", "RISC-V"]
+    },
+    {
+      "name": "Frameworks",
+      "level": "Master",
+      "icon": "fa-solid fa-cubes",
+      "keywords": ["React", "Next.js", "Node.js", "JQuery", "Bootstrap", "Tailwind CSS", "Flask", "Django", "requests", "Numpy", "Pandas", "PyTorch"]
+    },
+    {
+      "name": "Tools & Services",
+      "level": "Master",
+      "icon": "fa-solid fa-tools",
+      "keywords": ["AWS", "Git", "Docker", "Nginx", "Node.js", "Redis", "Cassandra", "Shell", "Gazebo", "Bootstrap", "Figma"]
+    }
+  ],
+  "research": [
+    {
+      "name": "Advanced LLM and Distributed Systems (University of Toronto)",
+      "startDate": "2023-09",
+      "endDate": "2024-01",
+      "summary": "Develop and utilize small language models in conjunction with Retrieve and Generate (RAG) architecture to construct personalized AI systems."
+    },
+    {
+      "name": "Comparative and Empirical Analysis of LLMs versus SLMs (University of Toronto)",
+      "startDate": "2024-01",
+      "endDate": "2024-04",
+      "summary": "Conduct comparative and empirical analysis of large language models (LLMs) and small language models (SLMs) to evaluate their performance and efficiency."
+    }
+  ],
+  "publications": [
+    {
+      "name": "Can Small Language Models With Retrieval-Augmented Generation Replace Large Language Models When Learning Computer Science?",
+      "publisher": "ACM",
+      "releaseDate": "2024-07-08",
+      "url": "https://doi.org/10.1145/3649217.3653554",
+      "summary": "The paper explores the efficacy of locally-stored Small Language Models (SLMs) with Retrieval-Augmented Generation (RAG) methods compared to cloud-based Large Language Models (LLMs) like gpt-3.5-turbo and gpt-4-32k, demonstrating that SLMs with RAG can offer comparable or superior performance in aiding computing students' learning, thereby enabling educators to maintain control over data security and privacy in educational settings."
+    }
+  ],
+  "projects": [
+    {
+      "name": "AI - Assistant",
+      "summary": "An AI Chatbot utilizing the Retrieval-Augmented Generation (RAG) method, designed to function as a virtual assistant. It is tailored to address users' individual needs and queries. Specifically implemented within 300-level and 400-level Computer Science courses at the University of Toronto, it serves as an adjunct teaching assistant, providing support and guidance to students.",
+      "url": "https://ai-assistant.utm.utoronto.ca/",
+      "startDate": "2023-09"
+    },
+    {
+      "name": "PlayPal",
+      "summary": "A web application which facilitates individuals finding people to play sports together, simplify the process of finding sports partners and organizing sports activities and fostering a community of sports enthusiasts.",
+      "url": "https://github.com/philipfhuang/PlayPal-Frontend",
+      "highlights": ["Full Stack", "Django REST framework, Next.js, JWT, CI/CD, PayPal API"],
+      "startDate": "2024-01",
+      "endDate": "2024-04"
+    },
+    {
+      "name": "Easy Chef",
+      "summary": "A social media platform designed for users to share and discover recipes.",
+      "url": "https://github.com/philipfhuang/EasyChef",
+      "highlights": ["Full Stack", "Django REST framework, React.js, JWT"],
+      "startDate": "2023-01",
+      "endDate": "2023-04"
+    },
+    {
+      "name": "ThreeMusketeers",
+      "summary": "Implemented a Java-based version of the classic board game ThreeMusketeers, incorporating modern design principles and advanced features to enhance gameplay experience. Collaborated with a team of developers to design, develop, and deploy the project.",
+      "url": "https://github.com/philipfhuang/ThreeMusketeers",
+      "highlights": ["Java", "MVC", "Git"],
+      "startDate": "2021-09",
+      "endDate": "2021-12"
+    },
+    {
+      "name": "r/place",
+      "summary": "A replica of Reddit's \"r/place\" using resources provided by Amazon Web Services (AWS).",
+      "url": "https://github.com/philipfhuang/rplace-AWS",
+      "highlights": "AWS",
+      "startDate": "2023-11",
+      "endDate": "2023-12"
+    },
+    {
+      "name": "URL Shortener",
+      "summary": "A distributed URL shortener system inspired by bit.ly.",
+      "url": "https://github.com/philipfhuang/Distributed-URL-Shortener-System",
+      "highlights": ["Distributed Systems", "Scalable Computing", "Docker", "Nginx", "Redis", "Cassandra"],
+      "startDate": "2023-10",
+      "endDate": "2023-11"
+    },
+    {
+      "name": "Neural Style Transfer",
+      "summary": "A neural style transfer system that applies the style of one image to the content of another image.",
+      "url": "https://github.com/philipfhuang/Neural-Style-Transfer",
+      "highlights": ["Deep Learning", "Machine Vison", "PyTorch"],
+      "startDate": "2023-09",
+      "endDate": "2023-12"
+    },
+    {
+      "name": "mysh",
+      "summary": "A robust Unix shell program that supports basic shell commands and piping.",
+      "url": "https://github.com/philipfhuang/mysh",
+      "highlights": ["Systems Programming", "C"],
+      "startDate": "2022-01",
+      "endDate": "2022-04"
+    },
+    {
+      "name": "Simon - RISC-V",
+      "summary": "A Simon game implemented on the RISC-V architecture.",
+      "url": "https://github.com/philipfhuang/Simon-RISC-V",
+      "highlights": ["Assembly", "RISC-V"],
+      "startDate": "2022-03",
+      "endDate": "2022-04"
+    }
+  ],
+  "interests": [
+    {
+      "name": "Software Engineering",
+      "icon": "fa-solid fa-code",
+      "keywords": [
+        "Algorithm Design",
+        "Data Structures",
+        "Scalable Computing",
+        "Software Engineering",
+        "Databases",
+        "Web Programming",
+        "Operating Systems",
+        "Systems Programming",
+        "Computer Security"
+      ]
+    },
+    {
+      "name": "Artificial Intelligence",
+      "icon": "fa-solid fa-robot",
+      "keywords": ["Machine Learning", "Deep Learning", "Neural Network", "Machine Vision"]
+    },
+    {
+      "name": "Distributed Systems",
+      "icon": "fa-solid fa-network-wired",
+      "keywords": ["Scalable Computing", "Distributed Systems"]
+    },
+    {
+      "name": "Robotics",
+      "icon": "fa-solid fa-robot",
+      "keywords": ["Robotics"]
+    }
+  ]
+}

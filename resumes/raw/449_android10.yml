@@ -1,0 +1,233 @@
+basics:
+  name: "Fernando Cejas"
+  label: "IT Professional"
+  picture: "/assets/img/android10/fernando_profile_240x240.png"
+  website: "https://fernandocejas.com"
+  summary: >
+    **Fernando Cejas** is an IT professional focused on **Scalability, Mobile platforms, Frontend and Leadership.**<br><br>
+
+    He has worked for several companies in a wide variety of projects in **Kotlin**, **Java**, **Scala**, **Rust**, **Ruby**, **C-Sharp**, **PHP** 
+    and  in different contexts: **social networks**, **messaging and music platforms**, **NFC/RFID hardware solutions** and **E-commerce**.<br><br> 
+    
+    Active in **open source** and **software development communities** for more than **15 years**, as a part of his present, **he grows, leads and 
+    helps teams to be more productive and effective**. He also advocates software engineers by **exploring new technologies**, **speaking at 
+    conferences** and **sharing knowledge**.
+  location:
+    city: "Berlin"
+    countryCode: "DE"
+  profiles:
+    - network: "Twitter"
+      username: "@fernando_cejas"
+      url: "https://twitter.com/fernando_cejas"
+    - network: "LinkedIn"
+      username: "Fernando Cejas"
+      url: "https://www.linkedin.com/in/fernandocejas/"
+
+work:
+  - company: "Tignum"
+    position: "Head of Engineering"
+    website: "https://tignum.com/"
+    startDate: "2021-02-01"
+    endDate: ""
+    summary: >
+      **Tignum** teaches and coaches tangible solutions to enhance the personal readiness of leaders and their teams. From... exhausted to energized, 
+      overwhelmed to in control, fragile to resilient, frozen to adaptable, fixed mindset to mentally agile, being busy to creating value ...so that 
+      they can make a massive, positive impact in their world.
+    highlights:
+      - "Lead the Engineering Unit in terms of growth, strategical planning and success."
+      - "Manage engineering projects end-to-end, existing and new ones."
+      - "Oversee front-end and back-end development teams and their projects."
+      - "Define product and technical strategies for the short/mid/long term."
+      - "Implement innovative technologies."
+      - "Responsible for cross-team collaboration and mentoring by making use of bullet proof processes and engineering good practices."
+      - "Work with Product for risk management, feature prioritization, road-mapping and resource management."
+      - "Coordinate with external stakeholders for new integrations and tools"
+
+
+  - company: "Wire"
+    position: "Director of Mobile"
+    website: "https://wire.com/"
+    startDate: "2019-07-01"
+    endDate: "2021-01-31"
+    summary: >
+      **Wire** offers one of the most comprehensive collaboration suite featuring messenger, voice, video, conference calls, file-sharing, and 
+      external collaboration – all protected by the most secure end-to-end-encryption.
+    highlights:
+      - "Led and grew both iOS and Android Teams in terms of success and career development."
+      - "Defined product and technical tactics and strategies for the short/mid/long term."
+      - "Responsible for cross-team collaboration and mentoring by making use of software engineering good practices and patterns."
+      - "Worked with Product for risk management, feature prioritization, road-mapping and resource management."
+      - "Took an important role in creating developer relationships and fomenting knowledge sharing and open source contributions."
+
+  - company: "IBM"
+    position: "Lead Developer Advocate"
+    website: "https://ibm.com/"
+    startDate: "2017-12-01"
+    endDate: "2019-06-30"
+    summary: >
+      **International Business Machines (IBM)**, is a global technology company that provides hardware, software, cloud-based services and 
+      cognitive computing.
+    highlights:
+      - "Led and grew a team 6 of developer advocates ensuring it success and goals."
+      - "Mentoring, hiring and career development by conducting 1:1 meetings and follow ups."
+      - "Participated in several conferences advocating and giving inspiration, educational and entertaining speeches about AI, Mobile Development and Software Engineering in general."
+      - "Contributed to open source communities by writing code examples and participating in open source projects."
+      - "Wrote blog posts, tutorials and content about Artificial Intelligent, Open Source and Engineering."
+      - "Created and gave workshops in technology events mainly across Europe."
+
+  - company: "SoundCloud"
+    position: "Tech Lead Core Engineering"
+    website: "https://soundcloud.com/"
+    startDate: "2014-10-01"
+    endDate: "2017-11-30"
+    summary: >
+      **SoundCloud** is the world’s largest open audio platform, powered by a connected community of creators, listeners and curators on the pulse of 
+      what's new, now and next in culture. It has over 190 million tracks from 20 million creators heard in 190 countries.
+    highlights:
+      - "Main Roles: Tech Lead and Engineering Management."
+      - "Lead team success and goals. Took an important role on the hiring process and team organization."
+      - "Wrote frameworks and libraries which acted as a base for other developers in order to build up user facing features."
+      - "Maintained cross-cutting concerns within mobile clients."
+      - "Participated in architectural aspects and modularization of mobile clients: Android and iOS."
+      - "Took and important part on the Continuous Integration and Delivery Pipeline."
+
+  - company: "Tuenti - Telefónica"
+    position: "Mobile Software Engineer - Tech Lead"
+    website: "https://tuenti.com/"
+    startDate: "2012-11-01"
+    endDate: "2014-09-30"
+    summary: >
+      **Tuenti** is a mobile virtual network operator (MVNO), owned by Telefónica. It is a Spain-based tech company, that focuses on providing a cloud 
+      experience through its own application and its website to their customers.
+      Originally, Tuenti was created in 2006 as a social networking (referred as the "Spanish Facebook") with over 15 million registered users.
+    highlights:
+      - "Actively involved in Android development of the social network mobile client."
+      - "Collaborated with the mobile QA and testing strategy, company wise."
+      - "Managed a team of 5 developers."
+
+  - company: "Flomio"
+    position: "Mobile Software Engineer"
+    website: "https://flomio.com/"
+    startDate: "2012-03-01"
+    endDate: "2013-02-28"
+    highlights:
+      - "Led and developed a project based on NFC called 'NFC Actions' which was a free android application that would let users program their NFC Tags to perform certain actions when reading them through an Android NFC Enabled device."
+
+  - company: "Niula Digital"
+    position: "Chief Technology Officer - CTO"
+    startDate: "2012-01-01"
+    endDate: "2012-10-30"
+    highlights:
+      - "Responsible for establishing the company’s technical vision and leading all aspects of the company’s technology development."
+      - "Actively involved in Android and Backend development of a restaurant platform for making reservations."
+
+  - company: "Fastdove"
+    position: "Chief Technology Officer - CTO"
+    startDate: "2011-01-01"
+    endDate: "2012-01-30"
+    highlights:
+      - "Responsible for establishing the company’s technical vision and leading all aspects of the company’s technology development."
+
+  - company: "Aifos Solutions"
+    position: "Software Architect"
+    startDate: "2009-02-01"
+    endDate: "2010-11-30"
+    highlights:
+      - "Contributed to the architecture and design of systems based on RFID technology, specially on the health area."
+
+  - company: "Tiger Customized Systems"
+    position: "Software Consultant"
+    startDate: "2007-01-01"
+    endDate: "2008-11-30"
+    highlights:
+      - "Conducted, managed and developed  several projects in different areas: financial, health and insurance."
+
+  - company: "Juleriaque"
+    position: "DBA - Developer"
+    startDate: "2005-09-01"
+    endDate: "2008-04-30"
+    highlights:
+      - "Managed and developed the storage/db infrastructure based on Data Replication using Microsoft technologies."
+      - "Developed the current administration system and migrated old system to new technologies."
+
+  - company: "Perez Solares Medical Center"
+    position: "Technical Support"
+    startDate: "1996-11-01"
+    endDate: "1999-05-30"
+    highlights:
+      - "Maintained the network infrastructure."
+      - "Conducted installation and maintenance of the system used in the medical center."
+
+education:
+  - institution: "Pontifical Catholic University of Argentina"
+    area: "Computer Systems"
+    studyType: "Degree"
+    startDate: "2004-02-01"
+    endDate: "2007-12-30"
+    gpa: "9.0"
+
+  - institution: "Pontifical Catholic University of Argentina"
+    area: "System Analysis"
+    studyType: "Degree"
+    startDate: "2001-02-01"
+    endDate: "2004-12-30"
+    gpa: "8.5"
+
+  - institution: "Pontifical Catholic University of Argentina"
+    area: "Technical Development"
+    studyType: "Bachelor"
+    startDate: "1999-02-01"
+    endDate: "2001-12-30"
+    gpa: "9.0"
+
+skills:
+  - name: "Engineering Leadership"
+    level: "Master"
+    keywords:
+      - "Strategy"
+      - "Planning"
+      - "Organization"
+      - "Risk Management"
+      - "Growth"
+      - "Productivity"
+      - "Effectivenes"
+  - name: "Software Engineering"
+    level: "Master"
+    keywords:
+      - "Mobile"
+      - "Frontend"
+      - "Backend"
+  - name: "Programming Languages"
+    level: "Master"
+    keywords:
+      - "Kotlin"
+      - "Java"
+      - "Rust"
+      - "Scala"
+      - "Ruby"
+    
+languages:
+  - language: "English"
+    fluency: "Native speaker"
+  - language: "Spanish"
+    fluency: "Native speaker"
+  - language: "German"
+    fluency: "Professional working proficiency"    
+
+interests:
+  - name: "Sports"
+    keywords:
+      - "Cycling"
+      - "Hiking"
+      - "Climbing"
+  - name: "Science"
+    keywords:
+      - "Quantum Physics"
+      - "Math"
+      - "Technology"
+      - "Psychology"
+  - name: "Reading"
+    keywords:
+      - "Science Fiction"
+      - "Technical Material"
+      - "Human Behavior"

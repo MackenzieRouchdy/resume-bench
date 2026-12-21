@@ -1,0 +1,276 @@
+{
+  "$schema": "https://raw.githubusercontent.com/jsonresume/resume-schema/v1.0.0/schema.json",
+  "basics": {
+    "name": "Sohail Gidwani",
+    "label": "AI/ML Engineer & Full-Stack Developer",
+    "image": "https://sohailgidwani.app/api/og",
+    "email": "[email redacted]",
+    "url": "https://sohailgidwani.app",
+    "summary": "AI/ML engineer and full-stack developer graduating with an M.S. in Computer Science from USC in May 2027. Builds production AI systems (RAG pipelines, multi-modal deep learning, LLM-powered applications) and pairs them with clean, user-facing frontends.",
+    "location": {
+      "city": "Los Angeles",
+      "region": "CA",
+      "countryCode": "US"
+    },
+    "profiles": [
+      {
+        "network": "GitHub",
+        "username": "SohailGidwani",
+        "url": "https://github.com/SohailGidwani"
+      },
+      {
+        "network": "LinkedIn",
+        "username": "sohail-gidwani",
+        "url": "https://linkedin.com/in/sohail-gidwani/"
+      },
+      {
+        "network": "ORCID",
+        "username": "0009-0009-3348-3911",
+        "url": "https://orcid.org/0009-0009-3348-3911"
+      },
+      {
+        "network": "Google Scholar",
+        "username": "bb3RfPcAAAAJ",
+        "url": "https://scholar.google.com/citations?user=bb3RfPcAAAAJ"
+      }
+    ]
+  },
+  "work": [
+    {
+      "name": "Keck School of Medicine of USC",
+      "position": "Student Worker - Research Assistant",
+      "url": "https://keck.usc.edu",
+      "startDate": "2025-10-01",
+      "summary": "Multimodal deep learning for Alzheimer's disease classification and question answering using T1 MRI, DTI imaging, and clinical data; MEMOIR-VLM published in Frontiers in Computational Neuroscience.",
+      "highlights": [
+        "Architected multimodal pipeline (MEMOIR-VLM) across 2,363 ADNI subjects; 68.2% balanced accuracy on 3-class diagnosis, 91.3% on binary (CN vs Dementia), 78.7% zero-shot on external OASIS-3",
+        "Designed missing-modality fusion via cross-attention with stochastic modality dropout; robust inference with any subset of T1, DTI, and clinical inputs (39.4% DTI coverage)",
+        "Built end-to-end experimentation infrastructure: two-stage training (CLIP contrastive pre-training → multi-task fine-tuning), modality ablation across 7 combinations, paired-bootstrap significance testing",
+        "Built a self-supervised 3D Vision Transformer (JEPA) pipeline over 16,024 T1 brain MRI scans from four cohorts; with 25% of the pre-training data the variational objective was generally stronger than a matched deterministic baseline, which led at full data. Second author, submitted to IEEE ISBI 2027",
+        "Measured how classifier accuracy varies with training-set size: the uncertainty band was 7.1 to 14.4 times wider when the encoder was retrained from scratch than when it was frozen, and pretrained initialization avoided most of it. Second author, submitted to Frontiers in Applied Mathematics and Statistics"
+      ]
+    },
+    {
+      "name": "Insaito, Inc.",
+      "position": "Senior Software Engineer - I",
+      "startDate": "2025-05-01",
+      "endDate": "2025-07-31",
+      "summary": "Built core infrastructure and product surfaces for an AI agent builder spanning open-source models, OAuth, MCP tools, backend services, and frontend workflows.",
+      "highlights": [
+        "Built backend and frontend workflows for configuring agents, connecting tools, and running Qwen 3 and Mistral Small 24B",
+        "Implemented reusable OAuth and MCP foundations designed to support a catalog of 100+ third-party applications; 100+ describes platform capacity, not completed integrations"
+      ]
+    },
+    {
+      "name": "IIFL Finance Ltd.",
+      "position": "Full Stack Software Developer",
+      "url": "https://iifl.com",
+      "startDate": "2023-06-01",
+      "endDate": "2025-05-31",
+      "summary": "Built AI-powered internal tools and financial applications for a leading NBFC.",
+      "highlights": [
+        "Built internal RAG chatbot using Python, Flask, Qdrant, and Azure OpenAI; integrated with Zoho ticketing to automate employee support",
+        "Engineered a Gold Loan Image Audit system using GroundingDINO and Swin Transformer; an internal post-launch study measured a 15% reduction in potential loan-fraud cases versus the prior review workflow",
+        "Designed CapitalGenie with GPT-4o and internal APIs; an internal post-launch study measured 70% faster issue resolution than the previous support workflow"
+      ]
+    }
+  ],
+  "education": [
+    {
+      "institution": "University of Southern California",
+      "url": "https://www.usc.edu",
+      "area": "Computer Science",
+      "studyType": "Master of Science",
+      "startDate": "2025-08-01",
+      "endDate": "2027-05-31",
+      "score": "3.83/4.0",
+      "courses": [
+        "Analysis of Algorithms",
+        "Information Retrieval & Web Search Engines",
+        "Natural Language Processing",
+        "Machine Learning for Data Science"
+      ]
+    },
+    {
+      "institution": "Thadomal Shahani Engineering College, University of Mumbai",
+      "url": "https://tsec.edu",
+      "area": "Computer Engineering",
+      "studyType": "Bachelor of Engineering",
+      "startDate": "2019-08-01",
+      "endDate": "2023-05-31",
+      "score": "9.05/10",
+      "courses": [
+        "Artificial Intelligence",
+        "Machine Learning",
+        "Advanced DBMS",
+        "Data Structures & Algorithms",
+        "Big Data Analytics",
+        "Cloud Computing"
+      ]
+    }
+  ],
+  "skills": [
+    {
+      "name": "AI / Machine Learning",
+      "keywords": ["PyTorch", "TensorFlow", "Keras", "Scikit-learn", "HuggingFace", "LangChain", "RAG Systems", "LLMOps", "MCP", "OpenCV", "NLTK", "spaCy", "Vector Databases"]
+    },
+    {
+      "name": "Programming Languages",
+      "keywords": ["Python", "TypeScript", "JavaScript", "Java", "C++", "SQL"]
+    },
+    {
+      "name": "Web Development",
+      "keywords": ["React", "Next.js", "Node.js", "Flask", "FastAPI", "Hono", "Express", "Tailwind CSS"]
+    },
+    {
+      "name": "Databases",
+      "keywords": ["PostgreSQL", "MongoDB", "Qdrant", "Redis", "pgvector", "MySQL", "Elasticsearch"]
+    },
+    {
+      "name": "Cloud & DevOps",
+      "keywords": ["AWS", "Azure", "Google Cloud", "Cloudflare", "Docker", "Kubernetes", "CI/CD"]
+    }
+  ],
+  "projects": [
+    {
+      "name": "Portage",
+      "description": "Autonomous code-migration agent (Flask → FastAPI): plans the target architecture (creating new modules, not just rewriting files), verifies in a network-off Docker sandbox, recovers under bounded budgets, and reports honestly. CLI + MCP interfaces over one engine.",
+      "highlights": [
+        "10/10 green on the Flaskr + Watchlist K=5 reliability gates and 6/7 on a fresh full-corpus sweep; a frozen held-out set of three then-unseen repositories scored 0/9, published beside the development gates rather than behind them; all three later reached one strict autonomous development K1 green as development inputs, which is not held-out evidence; active development closed in October 2026",
+        "Artifact-producing plans: a bounded architect call proposes new target-architecture modules, a deterministic contract compiler completes them, and frozen contracts bind every retry and resume",
+        "LangGraph agent checkpointed to Postgres after every node; kill the worker mid-run and it resumes; job queue via FOR UPDATE SKIP LOCKED with heartbeat lease",
+        "MCP tools (verify_patch_in_sandbox, repo_graph, blast_radius) for co-pilot agents like Claude Code and Cursor"
+      ],
+      "keywords": ["Python", "FastAPI", "LangGraph", "Postgres", "Docker", "LiteLLM", "MCP", "Agents"],
+      "url": "https://sohailgidwani.app/projects/portage",
+      "roles": ["Creator"],
+      "type": "application"
+    },
+    {
+      "name": "Footnote",
+      "description": "Even Realities G2 smart-glasses app, co-built with Kartik Pradip Shelar at LA Hacks 2026, that explains company jargon during meetings: what a word means and who to ask, one press to save a question, and follow-up emails sent only after the user approves them.",
+      "highlights": [
+        "Built the TypeScript glasses and phone app on the Even Hub SDK: gestures, chunked microphone audio, the phone screens and draft review",
+        "Built the React digest page and fixed speech matching so spoken forms like \"run book\" and \"HAL nine\" match the glossary",
+        "Extended the Fetch.ai agent in ASI:One with personalized meeting prep and a per-draft approval step, so no follow-up email goes out without the user's yes",
+        "Deployed the backend, agent and digest to Railway and tested the whole flow on real G2 glasses"
+      ],
+      "keywords": ["TypeScript", "Even Hub SDK", "React", "FastAPI", "SQLite", "ElevenLabs", "StepFun", "Fetch.ai"],
+      "url": "https://sohailgidwani.app/projects/footnote",
+      "roles": ["Co-creator"],
+      "type": "application"
+    },
+    {
+      "name": "Looped Transformer Study",
+      "description": "USC CSCI 566 group project asking whether a looped Transformer learns to spend more loops on puzzles whose steps cannot be regrouped. The model memorized its training puzzles instead, so 13 controlled experiments located where it broke; the stopping question stays open.",
+      "highlights": [
+        "Led a team of four; designed the looped Transformer and ran every training and evaluation job on an M4 Pro",
+        "Final model fit 99.0% / 97.8% of training puzzles (S3 / Latin) but 21.0% / 18.3% of new ones, against 17.3% / 17.0% for always answering the most common class",
+        "Designed the diagnostic experiments: the query was ignored (391/400 answers unchanged), supplied node matching fixed one-edge lookup (800/800), and ordered labels were partly learnable for S3 only",
+        "Approved each experiment's pass/fail criteria before it ran, and assembled a final report in which every number is generated from logged run files"
+      ],
+      "keywords": ["PyTorch", "Transformers", "scikit-learn", "NetworkX", "Matplotlib", "GitHub Actions"],
+      "startDate": "2026-10-20",
+      "endDate": "2026-12-07",
+      "url": "https://sohailgidwani.app/projects/looped-transformer",
+      "roles": ["Project lead"],
+      "type": "research"
+    },
+    {
+      "name": "Knowledge Hub",
+      "description": "Document management with OCR, semantic search (pgvector), and RAG Q&A via local LLM (Ollama). Built for personal USC coursework management.",
+      "highlights": [
+        "OCR pipeline for handwritten notes and PDFs using Tesseract",
+        "pgvector semantic search alongside full-text search",
+        "RAG Q&A with Ollama (gemma3:1b) citing source passages",
+        "Containerized with Docker; setup is docker-compose up"
+      ],
+      "keywords": ["Flask", "PostgreSQL", "pgvector", "RAG", "OCR", "Ollama", "Python"],
+      "url": "https://sohailgidwani.app/projects/knowledge-hub",
+      "roles": ["Creator"],
+      "type": "application"
+    },
+    {
+      "name": "CoT Faithfulness Analysis",
+      "description": "NLP research project probing whether chain-of-thought reasoning in LLMs causally drives answers or is post-hoc rationalization.",
+      "highlights": [
+        "4 experiments: SCR (step truncation), CFR (corruption), SBH (biased hints)",
+        "Models: Llama 3.2 3B and Qwen 2.5 7B via Ollama",
+        "Benchmarks: GSM8K (math) and ARC-Challenge (science)",
+        "~15K queries total; finds CoT is partially causal, partially decorative"
+      ],
+      "keywords": ["Python", "LLM", "Ollama", "NLP", "Research", "Llama", "Qwen"],
+      "url": "https://sohailgidwani.app/projects/cot-faithfulness",
+      "roles": ["Researcher"],
+      "type": "research"
+    },
+    {
+      "name": "Image Captioning",
+      "description": "CNN feature extraction with LSTM and Transformer decoders for automatic image caption generation.",
+      "highlights": [
+        "VGG-16 feature extraction + LSTM and Transformer caption generators",
+        "Compared recurrent and attention-based decoder architectures in the same end-to-end pipeline",
+        "Deployed as Streamlit web app for live demo"
+      ],
+      "keywords": ["TensorFlow", "CNN", "Transformer", "VGG-16", "Streamlit", "Python"],
+      "url": "https://sohailgidwani.app/projects/image-captioning",
+      "roles": ["Creator"],
+      "type": "application"
+    },
+    {
+      "name": "ScribeGlobe",
+      "description": "Medium-style blogging platform built on Cloudflare Workers edge infrastructure.",
+      "highlights": [
+        "React + Vite frontend with full auth flow",
+        "Hono API running on Cloudflare Workers (edge)",
+        "PostgreSQL (Neon) for persistent storage"
+      ],
+      "keywords": ["React", "TypeScript", "Cloudflare Workers", "Hono", "PostgreSQL", "Neon"],
+      "url": "https://sohailgidwani.app/projects/scribeglobe",
+      "roles": ["Creator"],
+      "type": "application"
+    },
+    {
+      "name": "Tech Updates",
+      "description": "AI-powered news aggregator with semantic deduplication using Azure OpenAI and Qdrant.",
+      "highlights": [
+        "Automated news ingestion pipeline from multiple RSS feeds",
+        "Qdrant vector DB for semantic duplicate detection",
+        "Azure OpenAI for article summarization and tagging"
+      ],
+      "keywords": ["Python", "Flask", "Azure OpenAI", "Qdrant", "SentenceTransformers", "React"],
+      "url": "https://sohailgidwani.app/projects/tech-updates",
+      "roles": ["Creator"],
+      "type": "application"
+    }
+  ],
+  "publications": [
+    {
+      "name": "MEMOIR-VLM: A Multimodal Vision-Language Model for Alzheimer's Disease Classification and Question Answering",
+      "publisher": "Frontiers in Computational Neuroscience",
+      "url": "https://www.frontiersin.org/journals/computational-neuroscience/articles/10.3389/fncom.2026.1902258/full",
+      "releaseDate": "2026-10-01",
+      "summary": "Front. Comput. Neurosci. 20:1902258. With T. Chattopadhyay, S. I. Thomopoulos, P. M. Thompson, and the Alzheimer's Disease Neuroimaging Initiative. DOI 10.3389/fncom.2026.1902258."
+    },
+    {
+      "name": "Variational JEPA for Dementia Staging From Brain MRI: A Low-Data Advantage",
+      "publisher": "IEEE International Symposium on Biomedical Imaging (ISBI 2027), submitted, under review",
+      "summary": "Second author, with T. Chattopadhyay, S. I. Thomopoulos, H. Joshi, G. Venkatasubramanian, J. P. John and P. M. Thompson. 4-page paper, under review."
+    },
+    {
+      "name": "How Much Does AI Model Performance Vary with Training Sample Size? A Study of Diagnostic Classifiers, Data Scaling Laws, and Confidence Cones",
+      "publisher": "Frontiers in Applied Mathematics and Statistics, submitted, under review",
+      "summary": "Second author, with T. Chattopadhyay, K. Shelar, S. I. Thomopoulos and P. M. Thompson. Original Research, manuscript 2054250."
+    }
+  ],
+  "languages": [
+    { "language": "English", "fluency": "Fluent" },
+    { "language": "Hindi", "fluency": "Native speaker" },
+    { "language": "Sindhi", "fluency": "Native speaker" }
+  ],
+  "meta": {
+    "canonical": "https://sohailgidwani.app/resume.json",
+    "version": "v1.0.0",
+    "lastModified": "2026-10-19"
+  }
+}

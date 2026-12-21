@@ -1,0 +1,428 @@
+{
+  "basics": {
+    "name": "Raphael Bobillot",
+    "label": "Senior Software Engineer",
+    "image": "/portfolio/rbobillot.jpeg",
+    "email": "[email redacted]",
+    "phone": null,
+    "url": "https://fansbinder.com",
+    "summary": "I started programming in 2013, mainly in C and Bash. I fell in love with functional programming, particularly Scala (with ZIO2), and enjoy exploring new technologies and languages (these days, I love Gleam).",
+    "theme": "purple",
+    "location": {
+      "address": "[redacted]",
+      "postalCode": "[redacted]",
+      "city": "Paris",
+      "countryCode": "FR",
+      "region": "Ile-de-France"
+    },
+    "profiles": [
+      {
+        "network": "LinkedIn",
+        "username": "raphaelbobillot",
+        "url": "https://linkedin.com/in/raphaelbobillot"
+      },
+      {
+        "network": "GitHub",
+        "username": "rbobillot",
+        "url": "https://github.com/rbobillot"
+      }
+    ]
+  },
+  "work": [
+    {
+      "name": "Fans Binder",
+      "position": "CTO",
+      "location_type": "Remote",
+      "location": "Paris, Ile-de-France, France",
+      "url": "https://fansbinder.com",
+      "startDate": "2024-01-01",
+      "endDate": null,
+      "summary": "Create a web ext, allowing content creators to automate interactions with their followers",
+      "highlights": [],
+      "responsibilities": [
+        "CTO",
+        "Full Stack Software Engineer",
+        "Scrum Master",
+        "Agile Coach"
+      ],
+      "achievements": [
+        "Reverse Engineering target content creation platform APIs",
+        "Creating a Chrome Extension, interacting with target APIs",
+        "Set up an Agile environment",
+        "Set up CI and CD, using 'Github Actions' for the Website and the Extension"
+      ],
+      "skills": [
+        "JavaScript",
+        "TypeScript",
+        "Gleam",
+        "Wisp",
+        "Vue",
+        "Bun",
+        "Flutter",
+        "Firebase",
+        "Stripe",
+        "Docker",
+        "Manifest V3"
+      ]
+    },
+    {
+      "name": "mediarithmics",
+      "position": "Senior Scala Software Engineer",
+      "location_type": "Hybrid",
+      "location": "Paris, Ile-de-France, France",
+      "url": "https://www.mediarithmics.io/",
+      "startDate": "2021-03-01",
+      "endDate": "2023-03-01",
+      "summary": "Create/maintain web services and internal tools",
+      "highlights": [],
+      "responsibilities": [
+        "Handling cloud hosted VMs, with a homemade Garbage Collector",
+        "Ensure idiomatic Scala (and FP principles compliance) in our services",
+        "Update our services and tools with Scala 3"
+      ],
+      "skills": [
+        "Scala",
+        "Cats",
+        "Akka",
+        "RabbitMQ",
+        "Kafka",
+        "Slick",
+        "Cassandra",
+        "PostgreSQL",
+        "Bazel",
+        "Chef",
+        "KVM",
+        "Qemu"
+      ]
+    },
+    {
+      "name": "CARBON IT",
+      "position": "Consultant, Senior Scala Developer",
+      "location_type": "On site",
+      "location": "Neuilly-sur-Seine, Ile-de-France, France",
+      "url": "https://carbon-it.fr/",
+      "startDate": "2016-02-01",
+      "endDate": "2021-03-01",
+      "summary": "Lead developer roles for projects with Scala and various tech stacks.",
+      "highlights": [],
+      "responsibilities": [
+        "Canal+: Lead Scala Dev, creating a VoD platform (video, audio, subtitles, quality checks...)",
+        "Coliposte: Lead Scala Dev, in the Core Team, making a framework allowing feature teams to work easily with Spark+Avro",
+        "PMU: Senior Software Engineer, creating services for our customers (authentication, winnings payouts, fraud detection...)",
+        "Carrefour: Senior Data Engineer, optimize goods stocks, analyze transactions to detect possible frauds",
+        "SACEM: Junior Data Engineer, create KPIs for our subscribers (musicians, humorists...)",
+        "MFG Labs: Junior Software/Data Engineer, schedule/optimize sea/rail fret"
+      ],
+      "skills": [
+        "Scala",
+        "Java",
+        "Cats",
+        "ZIO",
+        "Typelevel",
+        "Lightbend",
+        "RabbitMQ",
+        "Kafka",
+        "Cassandra",
+        "PostgreSQL",
+        "Slick",
+        "Spark",
+        "AVRO",
+        "Schema Registry",
+        "Play framework",
+        "HTTP4S",
+        "Guava",
+        "Spring",
+        "SpringBoot",
+        "Flink",
+        "Kafka Streams",
+        "Docker",
+        "LXC",
+        "SMACK Stack",
+        "TICK Stack",
+        "ELK",
+        "Go",
+        "Elixir",
+        "TypeScript",
+        "React",
+        "Angular"
+      ]
+    },
+    {
+      "name": "Freelance Photographer",
+      "position": "Photographer",
+      "location_type": "Remote",
+      "location": "Paris, France",
+      "url": "https://www.flickr.com/photos/batmanta",
+      "startDate": "2012-01-01",
+      "endDate": null,
+      "summary": "Photographer handling occasional requests from individuals: concerts, promotional shoots, and weddings.",
+      "skills": ["Photography"]
+    }
+  ],
+  "education": [
+    {
+      "institution": "42",
+      "url": "https://42.fr/en/homepage/",
+      "area": "Paris",
+      "studyType": null,
+      "startDate": "2013-01-01",
+      "endDate": "2015-01-01",
+      "score": null,
+      "courses": ["https://companies.intra.42.fr/users/10153/resumes/104"]
+    },
+    {
+      "institution": "Universite Paris Descartes",
+      "url": null,
+      "area": "Droit constitutionnel, civil",
+      "studyType": "Licence",
+      "startDate": "2011-01-01",
+      "endDate": "2012-01-01",
+      "score": null,
+      "courses": []
+    }
+  ],
+  "skills": [
+    {
+      "name": "Scala",
+      "level": "Senior",
+      "keywords": []
+    },
+    {
+      "name": "Gleam",
+      "level": "Intermediate",
+      "keywords": []
+    },
+    {
+      "name": "Elixir",
+      "level": "Intermediate",
+      "keywords": []
+    },
+    {
+      "name": "Go",
+      "level": "Intermediate",
+      "keywords": []
+    },
+    {
+      "name": "Python",
+      "level": "Intermediate",
+      "keywords": []
+    },
+    {
+      "name": "Java",
+      "level": "Intermediate",
+      "keywords": []
+    },
+    {
+      "name": "JavaScript",
+      "level": "Senior",
+      "keywords": []
+    },
+    {
+      "name": "TypeScript",
+      "level": "Senior",
+      "keywords": []
+    },
+    {
+      "name": "Zig",
+      "level": "Junior",
+      "keywords": []
+    },
+    {
+      "name": "Rust",
+      "level": "Junior",
+      "keywords": []
+    },
+    {
+      "name": "Julia",
+      "level": "Junior",
+      "keywords": []
+    },
+    {
+      "name": "Haskell",
+      "level": "Junior",
+      "keywords": []
+    },
+    {
+      "name": "D",
+      "level": "Junior",
+      "keywords": []
+    },
+    {
+      "name": "Spark",
+      "level": "Intermediate",
+      "keywords": []
+    },
+    {
+      "name": "Cats",
+      "level": "Senior",
+      "keywords": []
+    },
+    {
+      "name": "Typelevel",
+      "level": "Intermediate",
+      "keywords": []
+    },
+    {
+      "name": "Lightbend",
+      "level": "Intermediate",
+      "keywords": []
+    },
+    {
+      "name": "Kafka",
+      "level": "Intermediate",
+      "keywords": []
+    },
+    {
+      "name": "RabbitMQ",
+      "level": "Intermediate",
+      "keywords": []
+    },
+    {
+      "name": "PubSub",
+      "level": "Junior",
+      "keywords": []
+    },
+    {
+      "name": "ELK",
+      "level": "Intermediate",
+      "keywords": []
+    },
+    {
+      "name": "InfluxDB",
+      "level": "Intermediate",
+      "keywords": []
+    },
+    {
+      "name": "Vue",
+      "level": "Intermediate",
+      "keywords": []
+    },
+    {
+      "name": "React",
+      "level": "Intermediate",
+      "keywords": []
+    },
+    {
+      "name": "Bun",
+      "level": "Intermediate",
+      "keywords": []
+    },
+
+    {
+      "name": "Prometheus",
+      "level": "Junior",
+      "keywords": []
+    },
+    {
+      "name": "Grafana",
+      "level": "Intermediate",
+      "keywords": []
+    },
+    {
+      "name": "Cassandra",
+      "level": "Intermediate",
+      "keywords": []
+    },
+    {
+      "name": "PostgreSQL",
+      "level": "Intermediate",
+      "keywords": []
+    },
+    {
+      "name": "Firebase",
+      "level": "Intermediate",
+      "keywords": []
+    },
+    {
+      "name": "MongoDB",
+      "level": "Intermediate",
+      "keywords": []
+    },
+    {
+      "name": "Docker",
+      "level": "Intermediate",
+      "keywords": []
+    },
+    {
+      "name": "Ansible",
+      "level": "Intermediate",
+      "keywords": []
+    },
+    {
+      "name": "Kubernetes",
+      "level": "Junior",
+      "keywords": []
+    },
+    {
+      "name": "Jira",
+      "level": "Intermediate",
+      "keywords": []
+    },
+    {
+      "name": "Github",
+      "level": "Intermediate",
+      "keywords": []
+    },
+    {
+      "name": "Git",
+      "level": "Intermediate",
+      "keywords": []
+    }
+  ],
+  "languages": [
+    {
+      "language": "Francais",
+      "fluency": "Native or Bilingual"
+    },
+    {
+      "language": "English",
+      "fluency": "Full Professional"
+    },
+    {
+      "language": "Deutsch",
+      "fluency": "Limited Working"
+    }
+  ],
+  "certificates": [
+    {
+      "name": "Functional Programming Principles in Scala",
+      "date": "2016",
+      "issuer": null,
+      "url": "https://www.coursera.org/account/accomplishments/verify/AWZ2HY3X2RNR"
+    }
+  ],
+  "projects": [
+    {
+      "name": "GTS Cloning Machine",
+      "isActive": false,
+      "description": "A Pokemon cloning machine, using the GTS (Global Trade System)",
+      "highlights": ["Vue + TypeScript", "Python + FastAPI"],
+      "url": null,
+      "github": "https://github.com/rbobillot/gts-cloning-machine"
+    },
+    {
+      "name": "Pure 2048",
+      "isActive": false,
+      "description": "A 2048 Game, made in Scala with Cats",
+      "highlights": ["Scala", "Cats", "Swing / AWT"],
+      "url": null,
+      "github": "https://github.com/rbobillot/Pure2048"
+    },
+    {
+      "name": "Pure Game Of Life",
+      "isActive": false,
+      "description": "Game Of Life TUI/GUI, done using Cats (having fun with the IO Monad)",
+      "highlights": ["Scala", "Cats", "Swing / AWT"],
+      "url": null,
+      "github": "https://github.com/rbobillot/PureGameOfLife"
+    },
+    {
+      "name": "Polimatch",
+      "isActive": true,
+      "description": "A Tinder-like webapp, allowing citizens to match political programs",
+      "highlights": ["TypeScript", "Vue 3", "Web Scraping"],
+      "url": "https://rbobillot.github.io/polimatch/",
+      "github": "https://github.com/rbobillot/polimatch"
+    }
+  ]
+}

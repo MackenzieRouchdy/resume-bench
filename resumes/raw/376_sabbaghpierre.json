@@ -1,0 +1,167 @@
+{
+  "selectedTemplate": 2,
+  "headings": {
+    "work": "Experience",
+    "skills": "Skills",
+    "education": "Education"
+  },
+  "basics": {
+    "name": "Pierre Sabbagh",
+    "email": "[email redacted]",
+    "website": "sabbaghpierre.github.io",
+    "location": {
+      "address": "[redacted]"
+    },
+    "phone": "[redacted]"
+  },
+  "education": [
+    {
+      "institution": "Arab Open University",
+      "location": "Antelias, LB",
+      "area": "Computer Science",
+      "studyType": "BS",
+      "endDate": "2020",
+      "startDate": "2017"
+    }
+  ],
+  "work": [
+    {
+      "highlights": [
+        "Lead front-end development, maintaining and enhancing features of domainagents.com and various sub-projects.",
+        "Engineered a custom Dynamic Landing Page Builder from scratch, increasing internal marketing agility.",
+        "Full Stack contribution on the Backend/DevOps side."
+      ],
+      "company": "DomainAgents",
+      "position": "Web Developer",
+      "location": "Remote",
+      "startDate": "Nov 2024",
+      "endDate": "Apr 2026"
+    },
+    {
+      "highlights": [
+        "Lead mobile development of the Adrea app, a comprehensive equestrian facility management platform that enables complete oversight of horse health, medical records, and daily operations, where I engineered all of the features, from live video feed, push notifications, horse medical files management to data analytics driven by AI oversight."
+      ],
+      "company": "Adrea",
+      "position": "Mobile Developer",
+      "location": "Remote (Contract)",
+      "startDate": "Jan 2025",
+      "endDate": "Present"
+    },
+    {
+      "location": "Jdeideh",
+      "position": "Mobile Developer",
+      "website": "",
+      "endDate": "Nov 2024",
+      "highlights": [
+        "Led the complete migration and modernization of several apps to Flutter, including top news apps such as Al Jadeed and Lebanon 24, maintaining 24/7 uptime for millions of users during periods of national instability. Additional apps such as Fujairah TV, Aliman TV, and Ekher el Akhbar were also developed, integrating advanced features such as news updates, live streaming, episodes video playback, Google Cast & Apple AirPlay support, Picture-in-Picture, Banner/IMA Ads, Push Notifications, QR Code login, Caching, Quick Actions,Weather Section, Episode Reminders and performance optimizations.",
+        "Led the development of Al Jadeed for tvOS using React Native and contributed to its implementation on the Tizen platform using web technologies.",
+        "Developed Ian Assist for Mideast Assistance, featuring support tickets, live chat, claim submissions, and document uploads.",
+        "Rebuilt the Ticketing Box Office app from scratch with event browsing, direct booking, ticket scanning, and integrated charts."
+      ],
+      "company": "Softimpact",
+      "startDate": "Jan 2023"
+    },
+    {
+      "highlights": [
+        "Contibuted to the development of a new internal web platform for employee management using ReactJS and NodeJS."
+      ],
+      "company": "Groupe Vital",
+      "position": "Web Developer",
+      "location": "Remote (Contract)",
+      "startDate": "Mar 2023",
+      "endDate": "Jun 2023"
+    },
+    {
+      "highlights": [
+        "Architected and developed a unified cinema booking ecosystem (POS Desktop, Kiosk, Mobile) for Iraqi Cinema.",
+        "Engineered and launched Target Food, a comprehensive e-commerce grocery app, using Flutter for a seamless shopping experience.",
+        "Created Artist and More, a ticket scanner app for event admissions, using Flutter",
+        "Developed USA Cab Ads, an app for monitoring and analyzing NYC cab advertisements, with GPS tracking and advanced analytics."
+      ],
+      "company": "TheWebAddicts",
+      "position": "Mobile Developer",
+      "location": "Mirna Chalouhi",
+      "startDate": "Jan 2022",
+      "endDate": "Jan 2023"
+    },
+    {
+      "highlights": [
+        "Engineered Urban Beirut and Beirutic, user-centric e-commerce apps for purchasing customizable furniture & tech products, focusing on user-friendly design and seamless shopping experiences.",
+        "Later project update (2026): added Wisp, an AI assistant for Urban Beirut with live product search."
+      ],
+      "company": "Fodigi",
+      "position": "Mobile Developer",
+      "location": "Dekwaneh",
+      "startDate": "Jan 2021",
+      "endDate": "Dec 2021"
+    },
+    {
+      "highlights": [
+        "Contributed to a delivery based app with Google Maps tracking."
+      ],
+      "company": "Behind Pixel",
+      "position": "Junior Mobile Developer",
+      "location": "Hazmieh",
+      "startDate": "Jan 2021",
+      "endDate": "Aug 2021"
+    }
+  ],
+  "skills": [
+    {
+      "level": "",
+      "keywords": [
+        "Flutter",
+        "Angular",
+        "React Native",
+        "tvOS & Tizen",
+        "go",
+        "MySQL",
+        ""
+      ],
+      "name": "Stack"
+    },
+    {
+      "keywords": [
+        "Claude Code",
+        "LLM Integration",
+        "MCP",
+        "Firebase",
+        "CI/CD",
+        "Docker",
+        "K8s",
+        "Cloudflare",
+        "App/Play Store Deployments"
+      ],
+      "name": "AI & DevOps"
+    },
+    {
+      "keywords": [
+        "Arabic (Native)",
+        "English (Professional)",
+        "French (Professional)"
+      ],
+      "name": "Languages"
+    }
+  ],
+  "projects": [
+    {
+      "keywords": [
+        null
+      ]
+    }
+  ],
+  "awards": [
+    {
+      "awarder": ""
+    }
+  ],
+  "sections": [
+    "templates",
+    "profile",
+    "work",
+    "skills",
+    "education",
+    "projects",
+    "awards"
+  ]
+}
