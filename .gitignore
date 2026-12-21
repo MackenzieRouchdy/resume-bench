@@ -1,3 +1,5 @@
 node_modules/
 .DS_Store
 .hallmark/
+__pycache__/
+*.pyc
