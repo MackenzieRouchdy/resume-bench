@@ -1,0 +1,249 @@
+{
+  "$schema": "https://raw.githubusercontent.com/jsonresume/resume-schema/v1.0.0/schema.json",
+  "basics": {
+    "name": "Jose Ramirez Mora",
+    "label": "Staff Software Engineer",
+    "image": "https://avatars.githubusercontent.com/u/4033088?v=4",
+    "email": "jo.chicho@gmail.com",
+    "url": "https://joanrm20.me",
+    "summary": "",
+    "tagline": "Staff Software Engineer working on large web products shared by many teams.",
+    "location": {
+      "city": "Amsterdam",
+      "countryCode": "NL"
+    },
+    "profiles": [
+      {
+        "network": "LinkedIn",
+        "username": "joanrm20",
+        "url": "https://www.linkedin.com/in/joanrm20"
+      },
+      {
+        "network": "Github",
+        "username": "joanrm20",
+        "url": "https://github.com/joanrm20"
+      },
+      {
+        "network": "X",
+        "username": "joanrm20",
+        "url": "https://x.com/Joanrm20"
+      }
+    ]
+  },
+  "work": [
+    {
+      "name": "Personio",
+      "location": "Amsterdam, NL",
+      "description": "HR platform for SMEs.",
+      "position": "Staff Frontend Engineer",
+      "url": "https://www.personio.com/",
+      "startDate": "2025-10-01",
+      "highlights": [
+        "Removed a recurring source of architectural drift in my domain by moving its data access onto the company GraphQL layer, retiring 20+ legacy REST endpoints across 5+ entities without pausing feature delivery.",
+        "Gave 4+ product domains one shared way to integrate company-wide group management by defining and owning its frontend integration model.",
+        "Led the components my domain provides on top of the design system, giving teams a consistent UX and stable, battle-tested access to our data.",
+        "Cut p75 LCP by 21% on high-traffic surfaces, measured in real-user monitoring, by removing unused JavaScript and redrawing bundle boundaries."
+      ]
+    },
+    {
+      "name": "Personio",
+      "location": "Amsterdam, NL",
+      "description": "HR platform for SMEs.",
+      "position": "Lead Frontend Engineer",
+      "url": "https://www.personio.com/",
+      "startDate": "2023-11-01",
+      "endDate": "2025-10-01",
+      "highlights": [
+        "Unblocked feature development for 5+ frontend applications by leading their migration off a legacy monolith, where changes had become slow, risky and in some cases impractical.",
+        "Delivered the company-wide UI rebrand for my domain with full parity at launch, coordinating 12+ stakeholders and running a parallel-UI release.",
+        "Let multiple product teams ship location-based features without each integrating third-party services, by designing shared geolocation and mapping infrastructure.",
+        "Established a recurring frontend architecture forum that teams use to align on shared decisions."
+      ]
+    },
+    {
+      "name": "DAZN",
+      "location": "Amsterdam, NL",
+      "description": "Global sports streaming.",
+      "position": "Staff Frontend Engineer",
+      "url": "https://dazn.com",
+      "startDate": "2022-04-01",
+      "endDate": "2023-10-31",
+      "highlights": [
+        "Gave multiple teams consistent validation and version control for content models by designing and building governance tooling for the headless CMS.",
+        "Decoupled landing-page layout from frontend release cycles by leading the move to Server-Driven UI on Next.js.",
+        "Improved brand consistency and accessibility and reduced UI build time across 3+ frontend teams by driving design-system adoption through guidance and code review.",
+        "Made CI feedback more reliable for a large monorepo, and cut manual publishing errors and version drift by standardizing automated release workflows for cross-team libraries."
+      ]
+    },
+    {
+      "name": "DAZN",
+      "location": "Amsterdam, NL",
+      "description": "Global sports streaming.",
+      "position": "Senior Frontend Engineer",
+      "url": "https://dazn.com",
+      "startDate": "2021-05-01",
+      "endDate": "2022-03-01",
+      "highlights": [
+        "Established the atomic component patterns adopted across DAZN's web applications by leading core design-system components and design tokens, including token naming standards.",
+        "Gave product surfaces one consistent way to format dates, times and currencies by building shared internationalization utilities.",
+        "Presented architecture proposals to the frontend guild and technical council."
+      ]
+    },
+    {
+      "name": "Travix",
+      "location": "Amsterdam, NL",
+      "description": "Online travel agency.",
+      "position": "Frontend Tech Lead",
+      "url": "https://www.travix.com/",
+      "startDate": "2019-06-01",
+      "endDate": "2021-04-01",
+      "summary": "",
+      "highlights": [
+        "Reduced duplicated implementation across 4+ product teams by aligning their frontend architecture and consolidating common patterns into shared libraries.",
+        "Technically led a product team through development cycles and mentored engineers inside and outside the company.",
+        "Performance guild member, contributing to the organisation's frontend strategy."
+      ]
+    },
+    {
+      "name": "Travix",
+      "location": "Amsterdam, NL",
+      "description": "Online travel agency.",
+      "position": "Senior Frontend Engineer",
+      "url": "https://www.travix.com/",
+      "startDate": "2019-03-01",
+      "endDate": "2019-06-01",
+      "summary": "",
+      "highlights": [
+        "Designed the Node.js backend-for-frontend service that became the platform-wide standard.",
+        "Aligned logging standards company-wide by creating the shared server- and client-side logging library."
+      ]
+    },
+    {
+      "name": "Travix",
+      "location": "Amsterdam, NL",
+      "description": "Online travel agency.",
+      "position": "Frontend Engineer",
+      "url": "https://www.travix.com/",
+      "startDate": "2018-03-01",
+      "endDate": "2019-03-01",
+      "summary": "",
+      "highlights": [
+        "Set up frontend observability metrics and maintained the observability services written in Go, while working in the product team for cross-sell products."
+      ]
+    },
+    {
+      "name": "First Factory",
+      "location": "Heredia, CR",
+      "description": "Nearshore software development.",
+      "position": "Full Stack Team Lead",
+      "url": "https://firstfactory.com/",
+      "startDate": "2013-06-01",
+      "endDate": "2018-12-01",
+      "highlights": [
+        "Led development teams for NYC clients, owning web-application architecture decisions across projects; mentored engineers across teams.",
+        "Built 0-to-1 prototypes for mobile and web products, taking several into React, Angular and Node.js production applications.",
+        "Contributed to practice-management software for healthcare providers (Angular, C#)."
+      ]
+    },
+    {
+      "name": "GBSYS and 3WV",
+      "location": "Costa Rica",
+      "position": "Software Engineer",
+      "startDate": "2010",
+      "endDate": "2013",
+      "highlights": [
+        "ASP.NET web applications and C# desktop software."
+      ]
+    }
+  ],
+  "education": [
+    {
+      "institution": "Universidad Fidelitas",
+      "url": "https://ufidelitas.ac.cr/",
+      "area": "Computer Science",
+      "studyType": "Bachelor",
+      "startDate": "2008-04-01",
+      "endDate": "2011-04-01"
+    }
+  ],
+  "awards": [
+    {
+      "title": "Travix Talent Trail Winner 2019",
+      "date": "2019-10-01",
+      "awarder": "Travix"
+    }
+  ],
+  "skills": [
+    {
+      "name": "Frontend",
+      "keywords": [
+        "TypeScript",
+        "React",
+        "Next.js",
+        "React Native",
+        "Design systems",
+        "Storybook",
+        "Testing (Jest)",
+        "Web performance (RUM, bundling)"
+      ]
+    },
+    {
+      "name": "Platform and tooling",
+      "keywords": [
+        "Micro-frontends",
+        "Monorepo CI (GitHub Actions)",
+        "Release automation",
+        "Observability"
+      ]
+    },
+    {
+      "name": "Backend and data",
+      "keywords": [
+        "Node.js",
+        "GraphQL",
+        "REST"
+      ]
+    },
+    {
+      "name": "Familiar",
+      "keywords": [
+        "AWS",
+        "Docker",
+        "Terraform",
+        "Python"
+      ]
+    }
+  ],
+  "languages": [
+    {
+      "language": "English",
+      "fluency": "Full professional proficiency"
+    },
+    {
+      "language": "Spanish",
+      "fluency": "Native speaker"
+    }
+  ],
+  "interests": [
+    {
+      "name": "User experience",
+      "keywords": ["Usability", "Accessibility", "Performance"]
+    }
+  ],
+  "projects": [
+    {
+      "name": "Storybook Paddings Addon",
+      "description": "An addon to preview components with different surrounding white space.",
+      "keywords": ["Storybook", "Addon", "React", "Design", "JSX"],
+      "startDate": "2020-06-10",
+      "url": "https://github.com/rbardini/storybook-addon-paddings",
+      "roles": ["Contributor"],
+      "type": "addon"
+    }
+  ],
+  "meta": {
+    "canonical": "https://raw.githubusercontent.com/jsonresume/resume-schema/master/resume.json",
+    "version": "v1.0.0",
+    "lastModified": "2026-11-04T00:00:00"
+  }
+}

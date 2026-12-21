@@ -1,0 +1,301 @@
+{
+  "basics": {
+    "name": "William Rodríguez Cruz",
+    "label": "Java Backend Developer | Spring Boot | SCRUM PSFC",
+    "image": "/profile-cv.webp",
+    "email": "williamalcruz77@gmail.com",
+    "phone": "+57 3506340804",
+    "url": "https://midu.dev",
+    "about": [
+      {
+        "summary": "Desarrollador Backend de Java orientado a resultados con más de 2 años de experiencia construyendo aplicaciones backend seguras y escalables. Aprovechando una sólida base en Programación Orientada a Objetos con Java, Spring Boot y bases de datos relacionales. Actualmente expandiendo y profundizando en microservicios (Spring Cloud) y tecnologías en la nube (AWS/Azure). Poseo un sólido entendimiento del ciclo de vida de desarrollo de software (SDLC) y metodologías ágiles (Scrum/PSFC) para una entrega eficiente de proyectos."
+      },
+      {
+        "title": "Habilidades Técnicas",
+        "skills": ["•Java (2+ yr)", " •Spring Boot (1+ yr)", " •Spring Security (básico)", " •Microservices (en formación)", " •Cloud Technologies (básico)"]
+      },
+      {
+        "title": "Manejo de Datos",
+        "skills": ["•Java Persistence API (JPA)", " •MySQL - POSTGRESQL (2 yr)", " •No SQL Databases (MongoDB, Firestore)"]
+      },
+      {
+        "title": "Lenguajes de Programación",
+        "skills": ["•Java (2+ yr)", "•PhP (1 yr)", " •Javascript (1 yr)"]
+      },
+      {
+        "title": "Testing",
+        "skills": ["•Mockito", " •JUnit"]
+      },
+      {
+        "title": "Marco Ágil",
+        "skills": ["•SCRUM (SPFC Certified)"]
+      },
+      {
+        "title": "Otras Herramientas",
+        "skills": ["•Postman", " •Jira", " •Git", " •GitHub", " •Docker", " •Swagger", " •MySQL Workbench", " •IntelliJ", " •NeoVim", " •Visual Studio Code"]
+      }
+    ],
+    "location": {
+      "address": "",
+      "postalCode": "",
+      "city": "Bogotá",
+      "countryCode": "ES",
+      "region": "Colombia"
+    },
+    "profiles": [
+      {
+        "network": "LinkedIn",
+        "username": "williamcruzwc",
+        "url": "https://www.linkedin.com/in/williamcruzwc/"
+      },
+      {
+      "network": "X",
+      "username": "willycruzdo",
+      "url": "https://x.com/willycruzdo"
+    },
+    {
+      "network": "GitHub",
+      "username": "freedomCruz",
+      "url": "https://github.com/freedomCruz"
+    }
+  ]
+  },
+  "work": [{
+    "name": "Bugitech S.A.S",
+    "position": "Java Software Engineer",
+    "url": "",
+    "startDate": "2022-12-01",
+    "endDate": null,
+    "summary": "Realicé la implementación de registro de usuario y verificación de cuenta, creación y gestión de perfiles de usuario. Inicio de sesión seguro con autenticación basada en JWT y tokens de actualización. Medidas de seguridad de la cuenta, como límites de intentos de inicio de sesión y autenticación de dos factores. Seguimiento de la actividad del usuario para monitorear e informar actividades sospechosas. Desarrollé control de acceso basado en roles (RBAC) para restringir el acceso a los recursos de la aplicación según los roles y permisos del usuario",
+    "highlights": [
+      "Started the company"
+    ]
+  },
+  {
+    "name": "Inkubamos S.A.S",
+    "position": "Back End Developer",
+    "url": "",
+    "startDate": "2021-04-01",
+    "endDate": "2022-10-01",
+    "summary": "Diseñé e implementé un sistema de autenticación segura utilizando JSON Web Tokens (JWT) y Spring Security para una aplicación de misión crítica en Inkubamos SAS. Esto garantizó un control de acceso seguro y un enfoque de autenticación sin estado. Lideré el diseño y desarrollo de un modelo de datos escalable usando JPA e Hibernate para una base de datos MySQL, optimizando el almacenamiento y recuperación de datos.",
+    "highlights": [
+      "Started the company"
+    ]
+  }
+  ],
+  "volunteer": [{
+    "organization": "Organization",
+    "position": "Volunteer",
+    "url": "https://organization.com/",
+    "startDate": "2012-01-01",
+    "endDate": "2013-01-01",
+    "summary": "Description…",
+    "highlights": [
+      "Awarded 'Volunteer of the Month'"
+    ]
+  }],
+  "education": [{
+    "institution": "Universidad Cooperativa de Colombia",
+    "url": "https://www.uoc.edu/portal/es/index.html",
+    "area": "Ingeniero de Sistemas",
+    "studyType": "Bachelor",
+    "startDate": "2010-01-01",
+    "endDate": "2015-01-01",
+    "score": "4.0",
+    "courses": [
+      "DB1101 - Basic SQL"
+    ]
+  },
+  {
+    "institution": "Universidad EAN",
+    "url": "https://www.uoc.edu/portal/es/index.html",
+    "area": "Gerencia de Proyectos - PMI",
+    "studyType": "Postgraduate",
+    "startDate": "2023-06-01",
+    "endDate": null,
+    "score": "4.0",
+    "courses": [
+      "PMI"
+    ]
+  }],
+  "awards": [{
+    "title": "Award",
+    "date": "2014-11-01",
+    "awarder": "Company",
+    "summary": "There is no spoon."
+  }],
+  "certificates": [{
+    "name": "SCRUM - SFPC™",
+    "date": "2024-01-07",
+    "issuer": "CertiProf",
+    "highlights": [
+      "Scrum Events",
+      "Scrum Artifacts",
+      "Lean"
+    ],
+    "url": "https://www.credly.com/badges/28e3679a-eb82-476c-9859-37b64cd763a2/linked_in_profile"
+  },
+  {
+    "name": "ISTQB® Training Foundation Level [CTFL 4.0]",
+    "date": "2021-11-07",
+    "issuer": "Udemy",
+    "highlights": [
+      "Agile Testing",
+      "Quality Assurance",
+      ""
+    ],
+    "url": "https://www.udemy.com/certificate/UC-99407d10-e0ab-404d-b9d9-febddeb2f78a/"
+  },
+  {
+    "name": "Software Testing desde cero : MasterClass",
+    "date": "2021-11-07",
+    "issuer": "Udemy",
+    "highlights": [
+      "Automation Testing",
+      "En desarrollo"
+    ],
+    "url": "https://www.udemy.com/certificate/UC-10a64123-3f70-4941-96e7-33c5b6f85ec8/"
+  }],
+  "publications": [{
+    "name": "Publication",
+    "publisher": "Company",
+    "releaseDate": "2014-10-01",
+    "url": "https://publication.com",
+    "summary": "Description…"
+  }],
+  "skills": [
+    {
+      "name": "Java",
+      "level": "Master",
+      "keywords": [
+        "Desarrollo Web", "Frontend"
+      ]
+    },
+    {
+      "name": "SpringBoot",
+      "level": "Master",
+      "keywords": [
+        "Desarrollo Web", "Frontend"
+      ]
+    },
+    {
+      "name": "MySQL",
+      "level": "Avanzado",
+      "keywords": [
+        "Bases de Datos", "SQL", "Almacenamiento de Datos", "Backend"
+      ]
+    },
+    {
+      "name": "Docker",
+      "level": "Avanzado",
+      "keywords": [
+        "Bases de Datos", "SQL", "Almacenamiento de Datos", "Backend"
+      ]
+    },
+    {
+      "name": "Aws",
+      "level": "Master",
+      "keywords": [
+        "Desarrollo Web", "Frontend", "Diseño Responsive"
+      ]
+    },
+    {
+      "name": "Postman",
+      "level": "Master",
+      "keywords": [
+        "Desarrollo Web", "Frontend", "Backend", "Fullstack"
+      ]
+    },
+    {
+      "name": "Angular",
+      "level": "Avanzado",
+      "keywords": [
+        "Desarrollo Web", "Frontend", "Backend", "JavaScript Superset"
+      ]
+    },
+    {
+      "name": "Jenkins",
+      "level": "Avanzado",
+      "keywords": [
+        "Desarrollo Web", "Frontend", "Backend", "JavaScript Superset"
+      ]
+    },
+    {
+      "name": "Junit",
+      "level": "Avanzado",
+      "keywords": [
+        "Desarrollo Web", "Frontend", "Backend", "JavaScript Superset"
+      ]
+    },
+    {
+      "name": "JavaScript",
+      "level": "Avanzado",
+      "keywords": [
+        "Desarrollo Web", "Frontend", "Backend", "JavaScript Superset"
+      ]
+    },
+    {
+      "name": "Node",
+      "level": "Avanzado",
+      "keywords": [
+        "Desarrollo Web", "Backend", "JavaScript", "Servidor"
+      ]
+    },
+   
+    {
+      "name": "Git",
+      "level": "Avanzado",
+      "keywords": [
+        "Control de Versiones", "Colaboración", "Código Fuente"
+      ]
+    },
+    {
+      "name": "GitHub",
+      "level": "Avanzado",
+      "keywords": [
+        "Control de Versiones", "Colaboración", "Código Fuente", "Git"
+      ]
+    }
+    ],
+  "languages": [{
+    "language": "Spanish",
+    "fluency": "Native speaker"
+  }, {
+    "language": "English",
+    "fluency": "Intermediate"
+  }],
+  "interests": [{
+    "name": "Wildlife",
+    "keywords": [
+      "Ferrets",
+      "Unicorns"
+    ]
+  }],
+  "references": [{
+    "name": "Jane Doe",
+    "reference": "Reference…"
+  }],
+  "projects": [
+    {
+    "name": "invoice.app",
+    "isActive": true,
+    "description": "Gestión de facturación. Implementación de control de acceso basado en roles (RBAC) y seguridad con JWT usando Java y Spring Boot.",
+    "highlights": [
+      "Java & Spring Security",
+      "Two-Factor Authentication (2FA)",
+      "Frontend - Angular"
+    ],
+    "url": "",
+    "github": ""
+  }, {
+    "name": "RestAPI",
+    "isActive": true,
+    "description": "RestAPI utilizando Java Persistnece API e Hibernate, se implementa DTO Pattern y testing con Mockito.",
+    "highlights": [
+      "Spring JPA",
+      "Spring Data Validation",
+      "PostgreSQL - Java - Mockito"
+    ],
+    "url": ""
+  } ]
+}

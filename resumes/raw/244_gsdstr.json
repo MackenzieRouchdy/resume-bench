@@ -1,0 +1,544 @@
+{
+  "$schema": "https://unpkg.com/@jsonresume/schema@1.3.0/schema.json",
+  "meta": {
+    "version": "v1.3.0"
+  },
+  "basics": {
+    "name": "Stepan Grigorovich",
+    "label": "Full-stack Software Engineer & Founding Engineer | 10+ Years Web & Mobile Mastery (JavaScript, Python, Java, Kotlin, Swift) | MVP Specialist | Startup Architect | Math & CS Master's",
+    "image": "/1694009132523.jpeg",
+    "email": "gsdstr@gmail.com",
+    "phone": "+90 535 679 07 60",
+    "url": "https://www.joul.in",
+    "summary": "I'm Stepan, a Full-stack Software Engineer with over a decade of experience in web and mobile development. My journey in the tech world has been diverse, ranging from crafting MVPs for startups to leading remote teams in EdTech, Marketing & Advertising, Automated Transportation Systems (ATS), and Business Automation.\n\nMy development philosophy centers around innovation and quick adaptation to emerging technologies. Over the years, I've effectively tackled abstract challenges, enhancing products and contributing to company growth. My professional journey also encompasses experience in Desktop (C++, Qt) and Embedded Development.",
+    "location": {
+      "city": "Mersin",
+      "region": "Turkey",
+      "postalCode": "33210",
+      "countryCode": "TR"
+    },
+    "profiles": [
+      {
+        "network": "LinkedIn",
+        "username": "stepan-grigorovich",
+        "url": "https://www.linkedin.com/in/stepan-grigorovich/"
+      },
+      {
+        "network": "GitHub",
+        "username": "gsdstr",
+        "url": "https://github.com/gsdstr"
+      }
+    ]
+  },
+  "work": [
+    {
+      "name": "ButtonAI",
+      "position": "Software Engineer",
+      "startDate": "2025-03-01",
+      "description": "ButtonAI built a single AI marketing product for entrepreneurs and agencies: generation of advertising campaigns, landing pages, design variants, and ad variations. The public product site described campaign and landing-page generation in about five minutes.",
+      "summary": [
+        "Worked remotely in a core team of three: CEO and two lead engineers.",
+        "Coordinated delivery with five external specialists in advertising, search-query optimization, and related marketing disciplines.",
+        "Owned backend improvements and contributed to cross-platform product UI; collaborated with ML/AI workstreams and external marketing expertise."
+      ],
+      "highlights": [
+        "Reduced CI/CD build time by ~40% by migrating dependency management from Poetry to uv.",
+        "Moved long-running marketing-data and AI-agent workflows to Dramatiq workers, returning immediate accepted responses instead of blocking requests.",
+        "Refactored backend business logic into modular functions and tasks, improving testability and safer iteration on background workflows.",
+        "Configured FastMCP integration for AI-agent communication and supported reliable module integration with ML/AI workstreams.",
+        "Contributed to the React/React Native product UI with Tamagui, Zustand, TailwindCSS, Solito, and Storybook."
+      ],
+      "url": "https://thebutton.ai/",
+      "endDate": "2025-12-30",
+      "location": "Remote",
+      "skills": [
+        "Python",
+        "JavaScript",
+        "Tamagui",
+        "Vercel",
+        "FastAPI",
+        "GCP"
+      ]
+    },
+    {
+      "name": "Gehtsoft USA LLC",
+      "position": "Software Engineer",
+      "startDate": "2024-04-12",
+      "description": "Worked on a cross-platform library connecting broker-terminal applications with trading APIs, including FXCM/Tradu environments.",
+      "summary": [
+        "Developed and maintained JavaScript and Java components in a cross-platform codebase.",
+        "Investigated performance and memory issues in shared library code.",
+        "Improved testing and delivery standards for the team."
+      ],
+      "highlights": [
+        "Built a client to simulate user behavior and exercise backend load scenarios.",
+        "Isolated and fixed memory leaks in shared library code.",
+        "Introduced ESLint and Prettier to standardize delivered code."
+      ],
+      "url": "https://www.linkedin.com/company/gehtsoft/",
+      "endDate": "2024-08-28",
+      "location": "United States",
+      "skills": [
+        "JavaScript",
+        "Java"
+      ]
+    },
+    {
+      "name": "Startup in advertising",
+      "position": "Founding Software Engineer",
+      "startDate": "2018-03-01",
+      "description": "The company operates in advertising. Company managers utilize the product as a tool for managing the promotion of applications on the Play Store/App Store. The product was developed from scratch.",
+      "summary": [
+        "Co-founded and led the engineering of a custom ad-management platform from scratch.",
+        "Designed and delivered the core MVP using Meteor.js and Vue.js.",
+        "Managed and coordinated a remote team of four layout, design, and QA engineers."
+      ],
+      "highlights": [
+        "Designed and created MVP using Meteor.JS and Vue.JS",
+        "Managed a remote team of 4 individuals (layout, design, testing)",
+        "Developed mobile applications from scratch using Java, Kotlin, and Swift"
+      ],
+      "endDate": "2023-12-31",
+      "location": "Mersin, Turkey",
+      "skills": [
+        "JavaScript",
+        "MongoDB",
+        "Java",
+        "Swift"
+      ]
+    },
+    {
+      "name": "Dealer-FX",
+      "position": "Software Engineer",
+      "startDate": "2013-11-30",
+      "description": "Dealer-FX is a pioneering product company that revolutionizes automotive service operations through advanced data integrations and mobile technology, elevating dealership efficiency and brand loyalty. As the preferred service technology provider for major OEMs, its impactful presence spans the US, Canada, and Puerto Rico.",
+      "summary": [
+        "Developed new features and enhanced existing functionality for a specialized dealership automation system.",
+        "Ensured intuitive appointment scheduling and automated maintenance reminders to streamline service operations.",
+        "Designed and integrated a manager chat room and the DFX Lines module to automate task distribution among dealership employees."
+      ],
+      "highlights": [
+        "Contributed to web product using React, AngularJS, and Angular 2",
+        "Refined backend using C#",
+        "Developed chat room for managers and DFX Lines task distribution module",
+        "Optimized memory usage and loading times via Chrome DevTools"
+      ],
+      "url": "https://www.linkedin.com/company/dealer-fx/",
+      "endDate": "2018-02-28",
+      "location": "Yekaterinburg, Sverdlovsk, Russia",
+      "skills": [
+        "JavaScript",
+        "Angular",
+        "C#",
+        "React.js",
+        "Scrum",
+        "Git"
+      ]
+    },
+    {
+      "name": "Fanwave LTD",
+      "position": "Lead Software Engineer | Founding Engineer",
+      "startDate": "2012-04-03",
+      "description": "Fanwave was an early-stage startup company. The first engineer hired, working on two core projects: GetApps (an application catalog aggregator) and SocialWiFi (a customer loyalty platform built on Wi-Fi router integration).",
+      "summary": [
+        "Joined as the first engineer, architecting and building early-stage products from the ground up.",
+        "Built the 'GetApps' aggregator system from scratch in six months utilizing Java, Android, and Objective-C.",
+        "Led the design and integration of the 'SocialWiFi' loyalty system, covering router firmware (Python, Bash) and custom servers (Flask, CouchDB)."
+      ],
+      "highlights": [
+        "Led development of a comprehensive social Wi-Fi ROI solution",
+        "Developed GetApps aggregator system from scratch using Java, Objective-C",
+        "Developed admin console using Play Framework (Scala)",
+        "Established custom server using Flask + CouchDB for social media APIs"
+      ],
+      "endDate": "2013-06-03",
+      "location": "Yekaterinburg, Sverdlovsk, Russia",
+      "skills": [
+        "Java",
+        "Python",
+        "PHP",
+        "Scala"
+      ]
+    },
+    {
+      "name": "Promelektronika",
+      "position": "Lead Software Engineer in R&D Department",
+      "startDate": "2008-05-19",
+      "description": "Promelektronika is a major supplier of railway automation, telemechanics, and safety systems in Russia.",
+      "summary": [
+        "Held a key role in the R&D department developing automatic locomotive signaling via radio channel for high-speed trains.",
+        "Led development of a dispatch automation solution to optimize train operations, safety, and minimize downtime.",
+        "Designed a streamlined software architecture including a Qt/C++ locomotive status display and a Spring/Java/PostgreSQL backend."
+      ],
+      "highlights": [
+        "Led development of dispatch automation solution optimizing train operations",
+        "Designed architecture including Qt/C++ UI, Spring/Java backend, and SVG/AJAX workstation",
+        "Enhanced Automatic locomotive signaling using radio channel for high-speed safety"
+      ],
+      "url": "https://www.linkedin.com/company/promelektronika/",
+      "endDate": "2012-04-02",
+      "location": "Yekaterinburg, Sverdlovsk, Russia",
+      "skills": [
+        "Qt",
+        "C++",
+        "Spring",
+        "Java",
+        "PostgreSQL",
+        "Modbus",
+        "TCP",
+        "UDP",
+        "jQuery",
+        "JavaScript",
+        "SVG",
+        "AJAX"
+      ]
+    }
+  ],
+  "volunteer": [],
+  "education": [
+    {
+      "institution": "Ural State Technical University",
+      "area": "Mathematics and Computer Science",
+      "studyType": "Master's degree",
+      "startDate": "2002-08-01",
+      "endDate": "2007-06-15"
+    }
+  ],
+  "awards": [],
+  "certificates": [
+    {
+      "name": "Y Combinator Startup School",
+      "issuer": "Y Combinator",
+      "date": "2019-12-31",
+      "url": "https://www.startupschool.org/"
+    },
+    {
+      "name": "EF SET English Certificate 74/100 (C2 Proficient)",
+      "issuer": "EF Standard English Test (EF SET)",
+      "date": "2024-01-31",
+      "url": "https://www.efset.org/cert/1J7qBa"
+    },
+    {
+      "name": "Develop an ASP.NET Core web app that consumes an API",
+      "issuer": "Microsoft",
+      "date": "2023-12-31",
+      "url": "https://learn.microsoft.com/en-us/users/stepangrigorovich/transcript/73k6eu8394x6lpw"
+    },
+    {
+      "name": "Front End Development Libraries",
+      "issuer": "freeCodeCamp",
+      "date": "2024-02-28",
+      "url": "https://freecodecamp.org/certification/fccefe22eae-69c7-4db5-b80b-362af5d678a7/front-end-development-libraries"
+    },
+    {
+      "name": "Learndroid online courses for Android developers",
+      "issuer": "e-legion",
+      "date": "2015-06-30",
+      "url": "https://www.e-legion.com/education/"
+    }
+  ],
+  "publications": [],
+  "skills": [
+    {
+      "name": "AI",
+      "keywords": []
+    },
+    {
+      "name": "AJAX",
+      "keywords": []
+    },
+    {
+      "name": "Android",
+      "keywords": []
+    },
+    {
+      "name": "Angular",
+      "keywords": []
+    },
+    {
+      "name": "Astro",
+      "keywords": []
+    },
+    {
+      "name": "Automation",
+      "keywords": []
+    },
+    {
+      "name": "C#",
+      "keywords": []
+    },
+    {
+      "name": "C++",
+      "keywords": []
+    },
+    {
+      "name": "Dart",
+      "keywords": []
+    },
+    {
+      "name": "FastAPI",
+      "keywords": []
+    },
+    {
+      "name": "Flutter",
+      "keywords": []
+    },
+    {
+      "name": "GCP",
+      "keywords": []
+    },
+    {
+      "name": "Git",
+      "keywords": []
+    },
+    {
+      "name": "Java",
+      "keywords": []
+    },
+    {
+      "name": "JavaScript",
+      "keywords": []
+    },
+    {
+      "name": "Kotlin",
+      "keywords": []
+    },
+    {
+      "name": "Meteor.js",
+      "keywords": []
+    },
+    {
+      "name": "Modbus",
+      "keywords": []
+    },
+    {
+      "name": "MongoDB",
+      "keywords": []
+    },
+    {
+      "name": "Node.js",
+      "keywords": []
+    },
+    {
+      "name": "PHP",
+      "keywords": []
+    },
+    {
+      "name": "PostgreSQL",
+      "keywords": []
+    },
+    {
+      "name": "Python",
+      "keywords": []
+    },
+    {
+      "name": "Qt",
+      "keywords": []
+    },
+    {
+      "name": "React.js",
+      "keywords": []
+    },
+    {
+      "name": "SVG",
+      "keywords": []
+    },
+    {
+      "name": "Scala",
+      "keywords": []
+    },
+    {
+      "name": "Scrum",
+      "keywords": []
+    },
+    {
+      "name": "Spring",
+      "keywords": []
+    },
+    {
+      "name": "Swift",
+      "keywords": []
+    },
+    {
+      "name": "TCP",
+      "keywords": []
+    },
+    {
+      "name": "Tamagui",
+      "keywords": []
+    },
+    {
+      "name": "TypeScript",
+      "keywords": []
+    },
+    {
+      "name": "UDP",
+      "keywords": []
+    },
+    {
+      "name": "Vercel",
+      "keywords": []
+    },
+    {
+      "name": "iOS",
+      "keywords": []
+    },
+    {
+      "name": "jQuery",
+      "keywords": []
+    },
+    {
+      "name": "n8n",
+      "keywords": []
+    }
+  ],
+  "languages": [
+    {
+      "language": "English",
+      "fluency": "Professional Working (B2)"
+    },
+    {
+      "language": "Russian",
+      "fluency": "Native Speaker"
+    }
+  ],
+  "interests": [],
+  "references": [
+    {
+      "name": "Andrew Kalashnikov",
+      "reference": "I had the opportunity to work with Stepan on the avtobus1 project, where he demonstrated exceptional skills in full-stack development and mobile application design. His technical proficiency, attention to detail, and dedication to delivering high quality software made a significant impact on the success of the project.\n\nI would highly recommend Stepan for any full stack or mobile development position. He is an outstanding engineer who can both lead projects and work effectively with teams to bring complex ideas to life."
+    },
+    {
+      "name": "Anton Cheshkov",
+      "reference": "I had the pleasure of working with Stepan in Dealer-FX company and on other projects before. He has a strong software engineering skills, with deep expertise in web and mobile development. He likes challenging tasks and to find optimal solutions that satisfies a product owner and engineering team.\n\nI confidently recommend him as an excellent professional and team player."
+    },
+    {
+      "name": "Alexander Kalitenya",
+      "reference": "I had the pleasure of working with Stepan for two years, during which time he consistently demonstrated exceptional skills and a profound understanding of various programming languages. As a Full-stack Software Engineer, Stepan's expertise in JavaScript, C#, Kotlin, Swift, and other technologies was invaluable in our diverse project endeavors.\n\nStepan's self-sufficiency and dedication to continuous learning have been a tremendous asset to our team. He is an outstanding software engineer with a unique blend of technical skills, adaptability, and a keen understanding of the latest industry trends. Any organization looking for a talented and dedicated professional in the field of software development would greatly benefit from having Stepan on their team."
+    }
+  ],
+  "projects": [
+    {
+      "name": "Marketplace Operations Automation",
+      "startDate": "2026-04-01",
+      "description": "Client work unifying marketplace operations: analytics, product marking, and promotional catalogues.",
+      "highlights": [],
+      "keywords": [
+        "Node.js",
+        "TypeScript",
+        "PostgreSQL",
+        "Astro",
+        "Vercel",
+        "Automation"
+      ],
+      "roles": [
+        "Software Engineer"
+      ],
+      "skills": [
+        "Node.js",
+        "TypeScript",
+        "PostgreSQL",
+        "Astro",
+        "Vercel",
+        "Automation"
+      ]
+    },
+    {
+      "name": "Proletek",
+      "startDate": "2025-01-31",
+      "description": "AI automation agency focused on business-process automation.",
+      "highlights": [],
+      "keywords": [
+        "n8n",
+        "Python",
+        "AI",
+        "Automation",
+        "Astro"
+      ],
+      "roles": [
+        "AI Automation Agency"
+      ],
+      "url": "https://proletek.ru/",
+      "skills": [
+        "n8n",
+        "Python",
+        "AI",
+        "Automation",
+        "Astro"
+      ]
+    },
+    {
+      "name": "Speakloop",
+      "startDate": "2019-07-17",
+      "description": "Mobile language-learning application with speech recognition; participant in Y Combinator Startup School 2019.",
+      "highlights": [],
+      "keywords": [
+        "Flutter",
+        "Dart",
+        "Kotlin",
+        "Swift",
+        "Android",
+        "iOS"
+      ],
+      "roles": [
+        "Software Engineer"
+      ],
+      "endDate": "2020-08-31",
+      "url": "https://appadvice.com/app/speakloop/1486717647",
+      "skills": [
+        "Flutter",
+        "Dart",
+        "Kotlin",
+        "Swift",
+        "Android",
+        "iOS"
+      ]
+    },
+    {
+      "name": "Bus 1 Mobile App",
+      "startDate": "2017-11-30",
+      "description": "Mobile product for Biznespartners / avtobus1, which organizes logistics and transport ordering.",
+      "highlights": [
+        "Delivered the MVP in two months.",
+        "Improved logistics information and product UI."
+      ],
+      "keywords": [
+        "Kotlin",
+        "Swift"
+      ],
+      "roles": [
+        "Software Engineer"
+      ],
+      "endDate": "2018-09-30",
+      "skills": [
+        "Kotlin",
+        "Swift"
+      ]
+    },
+    {
+      "name": "Carousel",
+      "startDate": "2015-10-31",
+      "description": "Custom software and hardware system for OOO 5 Star, an amusement-ride operator in Russia.",
+      "highlights": [
+        "Delivered a bespoke software/hardware revenue-management solution.",
+        "Combined device-side and web application work into one operational system."
+      ],
+      "keywords": [
+        "Meteor.js",
+        "MongoDB",
+        "Angular",
+        "Python"
+      ],
+      "roles": [
+        "Software Engineer"
+      ],
+      "endDate": "2016-01-31",
+      "skills": [
+        "Meteor.js",
+        "MongoDB",
+        "Angular",
+        "Python"
+      ]
+    }
+  ]
+}

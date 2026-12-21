@@ -1,0 +1,132 @@
+cv:
+  name: Khadim Fall
+  location: Munich, Germany
+  email: info@khadimfall.com
+  phone: "+49 151 57307440"
+  website: https://khad.im
+  social_networks:
+    - network: LinkedIn
+      username: khad-im
+    - network: GitHub
+      username: mono424
+  sections:
+    education:
+      - institution: Center for Digital Technology and Management (CDTM)
+        area: Technology Management
+        degree: Hons
+        start_date: 2024-09
+        end_date: present
+        location: Munich, Germany
+        highlights:
+          - "Member of the elite interdisciplinary program (<5% acceptance rate) combining entrepreneurship and technology."
+          - "Part of 'Center Life' task force leading the development of the new internal campus management tool."
+          - "Trend Seminar: Conducted research on 'The Future of Software Engineering & IT Operations'."
+      - institution: Technical University of Munich (TUM)
+        area: Computer Science
+        degree: "M.Sc."
+        start_date: 2020-10
+        end_date: 2028-09
+        location: Munich, Germany
+        highlights:
+          - "M.Sc. Admission secured (starts 2026-04). Top 5% in Algorithms & Data Structures."
+          - "B.Sc. Thesis (Grade: 1.0): 'Interactive 3D Space Rendering with Live Sensor Streams', supervised by Prof. Nassir Navab. Two prototypes deployed at TUM NarvisLab."
+    experience:
+      - company: Peaklight Inc.
+        position: Founding Engineer (5% Equity)
+        start_date: 2023-10
+        end_date: present
+        location: Munich, Germany
+        highlights:
+          - "Tech Employee #1. Built core infrastructure from scratch: Hetzner baremetal servers, K3s (Kubernetes), Terraform, Traefik, and Cloudflare."
+          - "Architected backend pipelines to ingest, contextualize, and search news data—processing 30K+ context items and 500+ articles at launch."
+          - "Established CI/CD workflows using GitHub Actions and Container Registry, defining the developer environment for future hires."
+      - company: Productlane
+        position: Fullstack Engineer (Working Student)
+        start_date: 2025-04
+        end_date: present
+        location: Munich, Germany
+        highlights:
+          - "Implemented the 'Docs' feature: enabling customers to host product documentation publicly with embeddable widget."
+          - "Engineered an AI chatbot using Vercel AI SDK, and Meilisearch to perform RAG on roadmaps, changelogs, and documentation."
+          - "Stack: Next.js, Prisma, Replicache, Node.js."
+      - company: Technical University of Munich
+        position: Software Developer (Working Student)
+        start_date: 2021-12
+        end_date: 2023-08
+        location: Munich, Germany
+        highlights:
+          - "Developed and maintained the TUM-Livestream platform used by the entire School of CIT student body."
+          - "Maintained high-concurrency video streaming features using Go, Alpine.js, and Tailwind CSS."
+      - company: SAP Canada
+        position: Product Engineer Intern
+        start_date: 2022-08
+        end_date: 2022-10
+        location: Montreal, Canada
+        highlights:
+          - "Reduced Spartacus Storefront installation script runtimes by 3x (30min→10min) by refactoring Bash installation scripts for parallel execution."
+      - company: Early Career
+        position: Developer & Consultant (CHECK24, EY, Alyne)
+        start_date: 2017-04
+        end_date: 2021-10
+        location: Munich, Germany
+        highlights:
+          - "CHECK24: Developed at the 'Contract Center' using React and Express. Initiated lightning talks on XSS prevention."
+          - "EY: Provided IT consulting, including 'Best-Practice' IT usage strategy and GDPR-compliant database deletion concepts."
+          - "Alyne & SAE: Web development (First Class Honours). Winner of SAE Alumni Awards 2017 & 2020."
+    projects:
+      - name: DBSP Sync Engine (Spooky)
+        start_date: 2024-10
+        end_date: present
+        location: Munich, Germany
+        highlights:
+          - "Building a sync engine using DBSP (Database Stream Processing) for incremental view maintenance."
+          - "Rust/WASM core with TypeScript bindings for real-time data synchronization in SurrealDB."
+      - name: PawnTown & WhitePawn
+        start_date: 2021-03
+        end_date: present
+        location: Munich, Germany
+        highlights:
+          - "Built live over-the-board chess broadcasting platform with custom linear graph algorithm to predict and reconstruct missing game moves."
+          - "WhitePawn: Cross-platform app connecting physical chessboards to engines. Winner: SAE Alumni Award for Best Tech Production 2021."
+      - name: Maltego Graph Engine (Team Lead)
+        start_date: 2023-10
+        end_date: 2024-02
+        location: Munich, Germany
+        highlights:
+          - "Led a team of 3 to build a Strategy Builder UI that compiles visual flows into optimized Cypher queries for Neo4j/Memgraph."
+          - "Presented final prototype to Maltego stakeholders; outcome of TUM JavaScript Praktikum."
+    hackathons:
+      - name: TUM.ai Makeathon (1st Place)
+        location: Munich, Germany
+        date: 2024-04
+        highlights:
+          - "Tackled CHECK24 challenge: Built a reverse bidding mechanism prototype. Won €2,000 prize."
+      - name: IdeaHack! at WHU (1st Place)
+        location: Munich, Germany
+        date: 2023-10
+        highlights:
+          - "Won Project AMIGO Challenge (Dr. von Hauner Children's Hospital). Deployed privacy-preserving AI on secure hospital infrastructure to diagnose rare pediatric diseases."
+    volunteering:
+      - company: START Munich
+        position: Community Member
+        start_date: 2023-11
+        end_date: present
+        location: Munich, Germany
+        highlights:
+          - "Developing START GPT, a chatbot based on GPT-4 for START members with knowledge of START Notion data."
+          - "Implemented advanced Notion export using Neo4j for fast delta checking and partial updates."
+      - company: ReDI School of Digital Integration
+        position: Teacher
+        start_date: 2022-08
+        end_date: 2023-08
+        location: Munich, Germany
+        highlights:
+          - "Taught 'Python for Beginners' to kids from families with migratory backgrounds."
+          - "Taught 'Introduction to Computer Science' to refugees, migrants, and Germans without access to digital education."
+    skills:
+      - label: Stack
+        details: "Go, TS, Rust, Java, C, Dart | K8s, Terraform, Docker, GCP | React, Next.js, Neo4j, SurrealDB, LangChain"
+      - label: Languages
+        details: "German (Native), English (C1), French (A1) | Interests: Boxing, Chess, Photography"
+locale:
+  language: english

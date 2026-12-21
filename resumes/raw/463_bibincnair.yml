@@ -1,0 +1,127 @@
+basics:
+  name: "Bibin Chandrashekaran Nair"
+  label: "Senior Robotics and Embedded AI Engineer"
+  summary: >
+    Robotics and embedded AI engineer with more than 15 years of software
+    experience, including seven years building autonomous systems. Focused on
+    sensor fusion, edge inference, and real-time software.
+  profiles:
+    - network: "LinkedIn"
+      label: "linkedin.com/in/bibincnair"
+      url: "https://www.linkedin.com/in/bibincnair/"
+    - network: "GitHub"
+      label: "github.com/bibincnair"
+      url: "https://github.com/bibincnair"
+
+work:
+  - company: "ARX Robotics, Munich"
+    position: "Senior Engineer - Autonomy and AI"
+    startDate: "January 2026"
+    endDate: ""
+    highlights:
+      - "Design and develop visual-inertial odometry and sensor-fusion pipelines for UGVs operating in GPS-denied environments on NVIDIA Jetson AGX Orin."
+      - "Implement and evaluate classical and learned feature descriptors and matchers for the VIO frontend."
+
+  - company: "Dyson, Singapore"
+    position: "Lead Robotics Software Engineer"
+    startDate: "June 2021"
+    endDate: "April 2024"
+    highlights:
+      - "Designed and developed a multithreaded real-time robotics control platform for a legged platform, achieving a 1 kHz hybrid classical and reinforcement-learning control loop."
+      - "Developed and optimized edge inference pipelines for perception models on ARM64 platforms using TensorRT and ONNX Runtime."
+
+  - company: "Energy Research Institute @ NTU Singapore / Gothenburg"
+    position: "Research Engineer – Volvo Autonomous Bus Project"
+    startDate: "February 2018"
+    endDate: "May 2021"
+    highlights:
+      - "Led perception and software-stack integration for a 12 m autonomous bus and served as the primary technical liaison with Volvo engineering teams."
+      - "Engineered a multi-LiDAR SLAM system with under 20 cm localization accuracy in GPS-denied urban environments."
+
+  - company: "Energy Research Institute @ NTU Singapore"
+    position: "Research Engineer – Future Mobility"
+    startDate: "June 2017"
+    endDate: "February 2018"
+    highlights:
+      - "Designed, developed, and validated autonomous-driving software for an electric golf cart and road sweeper."
+
+  - company: "Nanyang Technological University, Singapore"
+    position: "Research Associate"
+    startDate: "November 2015"
+    endDate: "June 2017"
+    highlights:
+      - "Developed a real-time Linux platform and user-space validation tools for benchmarking mixed-criticality schedulers."
+      - "Engineered and validated mixed-criticality scheduling algorithms on ERIKA Enterprise RTOS using a production automotive workload."
+
+  - company: "Harman International, India"
+    position: "Software Engineer"
+    startDate: "March 2013"
+    endDate: "June 2014"
+    highlights:
+      - "Prototyped next-generation in-vehicle infotainment systems on ARM Cortex-A15 using Xen and OKL4 hypervisors with Linux and Android guests."
+      - "Co-developed a hypervisor-based IVI platform showcased at CES 2014."
+
+  - company: "Tata Consultancy Services, India"
+    position: "Senior Software Engineer"
+    startDate: "August 2008"
+    endDate: "February 2013"
+    highlights:
+      - "Developed in-vehicle infotainment for Johnson Controls on i.MX 6 with Linux, C++, and Qt 4."
+      - "Developed a QNX-based locomotive control module for Electro-Motive Diesel using C++."
+
+education:
+  - institution: "Georgia Institute of Technology"
+    area: "Computer Science (Artificial Intelligence)"
+    studyType: "MSc."
+    startDate: "August 2023"
+    endDate: "July 2026"
+    gpa: "3.9/4.0"
+    courses:
+      - "Artificial Intelligence"
+      - "AI for Robotics"
+      - "Deep Learning"
+      - "Machine Learning"
+      - "Reinforcement Learning"
+      - "GPU Hardware and Software"
+
+  - institution: "Nanyang Technological University, Singapore"
+    area: "Embedded Systems"
+    studyType: "MSc."
+    startDate: "August 2014"
+    endDate: "October 2015"
+
+  - institution: "University of Kerala, India"
+    area: "Mechanical (Automobile) Engineering"
+    studyType: "BTech."
+    startDate: "August 2004"
+    endDate: "May 2008"
+
+skills:
+  - name: "Programming Languages"
+    keywords: ["C", "C++17/20", "Python", "Go", "JavaScript"]
+  - name: "Operating Systems"
+    keywords: ["Real-time Linux (PREEMPT_RT)", "QNX", "FreeRTOS", "Xen Hypervisor"]
+  - name: "Robotics and Perception"
+    keywords: ["ROS 2", "DDS", "PCL", "OpenCV", "Isaac ROS", "Isaac Sim", "SLAM", "Sensor Fusion"]
+  - name: "Machine Learning"
+    keywords: ["PyTorch", "scikit-learn", "TensorRT", "ONNX Runtime", "MLflow", "Weights & Biases"]
+  - name: "DevOps and Cloud"
+    keywords: ["Docker", "Yocto", "Jenkins", "GitHub Actions", "Google Cloud", "Prometheus"]
+  - name: "Build and Tooling"
+    keywords: ["CMake", "Bazel", "GDB", "QEMU", "GCC", "NVIDIA Nsight Systems"]
+
+languages:
+  - language: "English"
+    fluency: "Native"
+  - language: "German"
+    fluency: "Intensive coursework at A2/B1"
+
+awards:
+  - title: "Nanyang Award for Innovation & Entrepreneurship"
+    date: "2020"
+    awarder: "Nanyang Technological University"
+
+publications:
+  - name: "Driving Timing Convergence of FPGA Designs through Machine Learning and Cloud Computing"
+    publisher: "FCCM"
+    releaseDate: "2015"

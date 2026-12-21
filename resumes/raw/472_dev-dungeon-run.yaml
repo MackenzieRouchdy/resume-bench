@@ -1,0 +1,125 @@
+cv:
+  name: Saray Alexandra Martinez
+  email: sarayalexandra.martinez@gmail.com
+  phone: "+52 443-213-5785"
+  photo: ./qr/qr.jpeg
+
+  social_networks:
+    - network: GitHub
+      username: Saristeidyn
+    - network: LinkedIn
+      username: saray-martinez-sam
+
+  sections:
+
+    education:
+      - institution: La Salle Bajío
+        area: Bachelor of Science in Software Engineering and Computer Science
+        start_date: 2022-02
+        end_date: 2026-12
+        location: León, Guanajuato
+
+      - institution: Collins Hill High School
+        area: High School Diploma
+        location: Lawrenceville, GA
+
+    experience:
+      - company: DeepArmy
+        position: Part-Time Software Developer
+        start_date: 2026-07
+        end_date: present
+        highlights:
+          - Develop and maintain applications, troubleshooting issues and implementing reliable feature improvements
+          - Create and design application features, interfaces, and user experiences
+
+      - company: Soulft
+        position: Software Developer (Remote)
+        start_date: 2026-06
+        end_date: 2026-11
+        highlights:
+          - Supported the company’s web applications by troubleshooting and resolving bugs
+          - Implemented feature enhancements to improve application functionality
+
+      - company: Once Upon a Child
+        position: Sales Associate
+        location: Lawrenceville, GA
+        start_date: 2020-12
+        end_date: 2021-02
+        highlights:
+          - Managed cash register operations and handled daily transactions accurately
+          - Developed strong communication and problem-solving skills in a fast-paced retail environment
+          - Collaborated with team members to meet monthly sales goals
+          - Assisted customers in product selection, improving satisfaction and sales performance
+
+      - company: McDonald's
+        position: Crew Member / Server
+        location: Lawrenceville, GA
+        start_date: 2019-11
+        end_date: 2020-08
+        highlights:
+          - Worked efficiently in high-pressure environments while maintaining accuracy
+          - Handled customer orders, payments, and service issues professionally
+          - Coordinated with kitchen staff to ensure timely order delivery
+          - Trained new employees in customer service and operational procedures
+
+    projects:
+      - name: Personal Resume Website
+        url: https://dev-dungeon-run.github.io/saray-resume-website/
+        highlights:
+          - Developed a personal portfolio website using React
+          - Created a dedicated resume page showcasing education, skills, and experience
+          - Built a projects page to highlight software development work
+          - Designed responsive layouts and interactive UI components
+          - Focused on clean design and user-friendly navigation
+
+      - name: Flappy Bird Clone
+        highlights:
+          - Developed a Flappy Bird-inspired game using Unity
+          - Implemented player movement mechanics and collision detection
+          - Created obstacle spawning systems and score tracking features
+          - Designed gameplay logic for restart conditions and game flow
+
+    skills:
+      - label: Programming Languages
+        details: Python, Java, JavaScript, TypeScript, HTML, CSS
+
+      - label: API Development
+        details: REST APIs
+
+      - label: Game Development
+        details: Unity
+
+      - label: Testing
+        details: Cypress, Jest, Playwright
+
+      - label: Tools
+        details: Git, GitHub, Postman, MySQL, VS Code
+
+      - label: Databases
+        details: MariaDB/MySQL, SQL Server, MongoDB Atlas, Azure DB
+
+      - label: Frameworks & Software
+        details: Linux, Android Studio, MAUI, Swift, Angular, React
+
+      - label: Design Tools
+        details: Adobe Photoshop, Adobe Animate, Adobe Illustrator, Autodesk Maya
+
+    languages:
+      - label: English
+        details: Native/Bilingual
+
+      - label: Spanish
+        details: Fluent/Advanced
+
+      - label: French
+        details: Beginner
+
+    additional_information:
+      - label: Interests
+        details: Learning languages (French), art, horror films & psychological thrillers
+
+      - label: Strengths
+        details: Adaptable, fast learner, thrives in bilingual environments
+
+
+        #python -m rendercv render cv.yaml

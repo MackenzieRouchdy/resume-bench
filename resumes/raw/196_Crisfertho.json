@@ -1,0 +1,479 @@
+{
+    "basics": {
+      "name": "Cristhofer Rivera Gómez",
+      "label": "Web Developer, Full Stack, Networking.",
+      "image": "/meyo.webp",
+      "email": "cristhofer.rg06@gmail.com",
+      "phone": "(506) 6086-5218",
+      "url": "",
+      "summary": "I am a proactive person focused on improving every day. My academic approach has allowed me to acquire skills and knowledge in areas such as software development, systems analysis, IT consulting, computer security and project management. Through my education, I have gained an understanding of how technology can improve efficiency, innovation and decision making in organizations.",
+      "location": {
+        "address": "",
+        "postalCode": "",
+        "city": "Guanacaste",
+        "countryCode": "CR",
+        "region": "Costa Rica"
+      },
+      "profiles": [{
+        "network": "GitHub",
+        "username": "Crisfertho",
+        "url": "https://github.com/Crisfertho"
+      },
+      {
+        "network": "LinkedIn",
+        "username": "Cristhofer Rivera Gómez",
+        "url": "https://www.linkedin.com/in/cristhoferrg92/"
+      },
+      {
+        "network": "Instagram",
+        "username": "cristhoferrg06",
+        "url": "https://www.instagram.com/cristhoferrg06/"
+      }
+      ]
+    },
+    "work": [  {
+        "name": "Web & Software Developer",
+      "position": "Freelance",
+      "url": "",
+      "startDate": "2024-01-24",
+      "endDate": "2025-10-13",
+      "summary": ["Created an online store for hair care products using Laravel, VUE, Tailwind CSS, Livewire, and MySQL.",
+                  "Created a personal project about one of the 5 blue zones in the world, Nicoya in Guanacaste, Costa Rica, with React, Tailwind CSS and JS.",
+                  "Created a personal portfolio project with Astro, Tailwind CSS and JavaScript."
+                ],
+      "highlights": [
+        ""
+      ]
+      }, {
+      "name": "Fullstack Web Developer",
+      "position": "Internship as Frontend Developer at Listica ",
+      "url": "https://listica.com/",
+      "startDate": "2022-09-06",
+      "endDate": "2022-12-08",
+      "summary": "Frontend developer using tools such as Bootstrap, CSS, HTML, React Redux and Git. Application of Clean Code and Scrum methodology.",
+      "highlights": [
+        "Started the company"
+      ]
+      },
+      
+      {
+        "name": "Network and telecommunications technician",
+        "position": "Internship as Telecomunications Technician at San Pablo de Heredia Municipality ",
+        "url": "",
+        "startDate": "2013-09-01",
+        "endDate": "2013-11-09",
+        "summary": ["Provided technical support for telecommunications hardware and software issues.",
+                    "Maintained and updated telecommunications systems and networks.",
+                    "Assisted in troubleshooting and resolving telecommunications problems."
+                  ],
+        "highlights": [
+          ""
+        ]
+      }
+    ],
+    "volunteer": [{
+      "organization": "Organization",
+      "position": "Volunteer",
+      "url": "https://organization.com/",
+      "startDate": "2012-01-01",
+      "endDate": "2013-01-01",
+      "summary": "Description…",
+      "highlights": [
+        "Awarded 'Volunteer of the Month'"
+      ]
+    }],
+    "education": [
+      {
+      "institution": "University of Costa Rica",
+      "url": "https://www.ucr.ac.cr/",
+      "area": "Business Informatics Degree",
+      "studyType": "Bachelor of ",
+      "startDate": "2016-03-08",
+      "endDate": "2023-07-22",
+      "score": "7.50",
+      "courses": [
+        "Programming, Statistics for Computer Scientists, OS, Introduction Information Systems, ",
+        "Computer Architecture, Algorithms and Data Structures, Database Management, Networks and data Communications, ",
+        "Computer Economics, Software Engineering, IT Audit, Project Management, ",
+        "Logic for computer scientists, Discrete Mathematical Structures, Differential and Integral Calculus, Linear Algebra, Numerical Methods"
+      ]
+    }],
+    "complementary": [{
+      "institution": "INA",
+      "url": "https://www.ina.ac.cr/SitePages/Inicio.aspx",
+      "area": "Basic English Course",
+      "studyType": "",
+      "startDate": "2011",
+      "endDate": "",
+      "score": "",
+      "courses": [
+        ""
+      ]
+    },
+    {
+      "institution": "International Politechnic University",
+      "url": "https://www.upi.ac.cr/",
+      "area": "Specialist in Telecommunications and Intermediate English",
+      "studyType": "Technical",
+      "startDate": "2014",
+      "endDate": "2015",
+      "score": "",
+      "courses": [
+        ""
+      ]
+    },
+    {
+      "institution": "INA",
+      "url": "https://www.ina.ac.cr/SitePages/Inicio.aspx",
+      "area": "Human Relations and Conflict Management Course",
+      "studyType": "",
+      "startDate": "2015",
+      "endDate": "",
+      "score": "",
+      "courses": [
+        ""
+      ]
+    },
+    {
+      "institution": "Udemy",
+      "url": "https://www.udemy.com/course/hacking-etico-con-kali-linux/",
+      "area": "Ethical Hacking with Kali Linux",
+      "studyType": "Course",
+      "startDate": "2024",
+      "endDate": "",
+      "score": "",
+      "courses": [
+        ""
+      ]
+    },
+    {
+      "institution": "Udemy",
+      "url": "https://www.udemy.com/course/hacking-etico-con-kali-linux/",
+      "area": "Web Development with HTML5, CSS3, JS, AJAX, PHP and MySQL",
+      "studyType": "Course",
+      "startDate": "2024",
+      "endDate": "2026",
+      "score": "",
+      "courses": [
+        ""
+      ]
+    }],
+    "awards": [{
+      "title": "Award",
+      "date": "2014-11-01",
+      "awarder": "Company",
+      "summary": "There is no spoon."
+    }],
+    "certificates": [
+      {
+        "name": "Python Essentials 1",
+        "date": "2023-07-30",
+        "issuer": "CISCO Networking Academy",
+        "img": "/python1.webp",
+        "url": "https://www.credly.com/badges/4b5e6cc0-8157-48e2-98b2-ab27ce3db1b2"
+      },
+      {
+        "name": "Introduction to Cybersecurity",
+        "date": "2023-08-04",
+        "issuer": "CISCO Networking Academy",
+        "img": "/introduction-cybersecurity.webp",
+        "url": "https://www.credly.com/badges/d2ae8046-843b-43e4-b7cb-828c768c8e48"
+      },
+      {
+        "name": "Introduction to Data Science",
+        "date": "2023-08-23",
+        "issuer": "CISCO Networking Academy",
+        "img": "/introduction-datascience.webp",
+        "url": "https://www.credly.com/badges/1c2c705d-d11e-4a7c-937a-9b9950536aba"
+      },
+      {
+      "name": "Networking Basics",
+      "date": "2023-11-08",
+      "issuer": "CISCO Networking Academy",
+      "img": "/networking-basics.webp",
+      "url": "https://www.credly.com/badges/2db0cfa0-2479-416c-b973-b9f393186ae4"
+    },
+    {
+    "name": "Scrum Foundation Professional Certification - SFPC™",
+    "date": "2024-10-28",
+    "issuer": "Certiprof",
+    "img": "/scrum-foundation-professional.webp",
+    "url": "https://www.credly.com/badges/fa9a66a3-fc8f-41d0-9b5c-8d5bb284e9a9/public_url"
+  }],
+    "publications": [{
+      "name": "Publication",
+      "publisher": "Company",
+      "releaseDate": "2014-10-01",
+      "url": "https://publication.com",
+      "summary": "Description…"
+    }],
+    "skills": [{
+      "name": "HTML",
+      "level": "Junior",
+      "keywords": [
+        "HTML"
+      ]
+    },
+    {
+      "name": "CSS",
+      "level": "Junior",
+      "keywords": [
+        "CSS"
+      ]
+    },
+    {
+      "name": "JavaScript",
+      "level": "Junior",
+      "keywords": [
+        "JavaScript"
+      ]
+    },
+    {
+      "name": "Java",
+      "level": "Junior",
+      "keywords": [
+        "Desarrollo Web"
+      ]
+    },
+    {
+      "name": "PHP",
+      "level": "Junior",
+      "keywords": [
+        "PHP"
+      ]
+    },
+    {
+      "name": "Laravel",
+      "level": "Junior",
+      "keywords": [
+        "Laravel"
+      ]
+    },
+    {
+      "name": "MySQL",
+      "level": "Junior",
+      "keywords": [
+        "MySQL"
+      ]
+    },
+    {
+      "name": "React",
+      "level": "Junior",
+      "keywords": [
+        "React"
+      ]
+    },
+    {
+      "name": "Astro",
+      "level": "Junior",
+      "keywords": [
+        "Astro"
+      ]
+    },
+    {
+      "name": "Vue",
+      "level": "Entry-Level",
+      "keywords": [
+        "Desarrollo Web"
+      ]
+    },
+    {
+      "name": "Node",
+      "level": "Junior",
+      "keywords": [
+        "Node"
+      ]
+    },
+    {      "name": "Python",
+      "level": "Entry-Level",
+      "keywords": [
+        "Livewire"
+      ]
+
+    },
+    {
+      "name": "Git",
+      "level": "Junior",
+      "keywords": [
+        "Git"
+      ]
+    },
+    {
+      "name": "GitHub",
+      "level": "Junior",
+      "keywords": [
+        "GitHub"
+      ]
+    },
+    {
+      "name": "Tailwind",
+      "level": "Junior",
+      "keywords": [
+        "Tailwind"
+      ]
+    },
+    {      "name": "Bootstrap",
+      "level": "Junior",
+      "keywords": [
+        "Bootstrap"
+      ]
+    },
+    {
+      "name": "Sass",
+      "level": "Junior",
+      "keywords": [
+        "CSS"
+      ] 
+    }
+  ],
+    "languages": [{
+      "language": "Spanish",
+      "fluency": "Native Speaker"
+    },
+    {
+      "language": "English",
+      "fluency": "B1+"
+    }],
+    "interests": [{
+      "name": "Wildlife",
+      "keywords": [
+        "Ferrets",
+        "Unicorns"
+      ]
+    }],
+    "references": [{
+      "name": "Máximo Aráuz Vigil",
+      "reference": "Reference…"
+    }],
+    "projects": [{
+      "name": "CRGBlog",
+      "isActive": false,
+      "startDate": "2023-02-03",
+      "endDate": "2023-02-29",
+      "description": "First Project of the Web Development course with HTML5, CSS3, JS, AJAX, PHP and MySQL.",
+      "highlights": [
+        "HTML","CSS"
+      ],
+      "url": "https://crgbasicblog.netlify.app/"
+    },
+    {
+      "name": "Sudoku Game",
+      "isActive": true,
+      "startDate": "2024-03-12",
+      "endDate": "2024-07-19",
+      "description": "Sudoku game based on Abhishweta Gupta's code (GitHub). Custom modifications by me make it more interactive and modern.",
+      "highlights": [
+        "HTML, CSS, JavaScript, Dark Mode Toggle Button by a design from CodingTorque.com"
+      ],
+      "url": "https://crg-sudoku-game.vercel.app/"
+    },
+    {
+      "name": "Bienes Raices MVC",
+      "isActive": false,
+      "startDate": "2023-10-28",
+      "endDate": "",
+      "description": "Property sales project from the Web Development course with HTML5, CSS3, JS, AJAX, PHP and MySQL.",
+      "highlights": [
+        "HTML","SCSS","JavaScript","PHP"
+      ],
+      "url": "https://wephupa.nyc.dom.my.id/"
+    },
+    {
+      "name": "Minimalist Portfolio",
+      "isActive": true,
+      "startDate": "2024-02-23",
+      "endDate": "",
+      "description": "Portfolio via JSON, an idea from Bartosz Jarocki and modified by the developer Midudev. (Project to learn Astro with changes).",
+      "highlights": [
+        "JavaScript","Astro"
+      ],
+      "url": "https://crg-minimalist-portfolio.netlify.app/"
+    },
+    {
+      "name": "Guanagram",
+      "isActive": false,
+      "startDate": "2024-08-16",
+      "endDate": "2024-08-25",
+      "description": "Basic Instagram clone with Laravel 11",
+      "highlights": [
+        "PHP","Laravel"
+      ],
+      "url": "https://gostuce.nyc.dom.my.id/login"
+    },
+    {
+      "name": "FindJobs",
+      "isActive": false,
+      "startDate": "2024-08-30",
+      "endDate": "2024-09-19",
+      "description": "Web to search and find Devs jobs with Laravel 11",
+      "highlights": [
+        "PHP","Laravel","Blade","Axios"
+      ],
+      "url": "https://crg-findjobs.mnz.dom.my.id/"
+    },
+    {
+      "name": "TakeCareApp",
+      "isActive": false,
+      "startDate": "2024-10-03",
+      "endDate": "2024-10-22",
+      "description": "Personal care app for women and men (beauty Salon) with Laravel 11",
+      "highlights": [
+        "PHP","Laravel","JS","SCSS"
+      ],
+      "url": "https://bufmusa.mnz.dom.my.id/"
+    },
+    {
+      "name": "Fast Food Kiosk",
+      "isActive": false,
+      "startDate": "2024-09-20",
+      "endDate": "2024-10-24",
+      "description": "Fast Food Kiosk made with Laravel and React",
+      "highlights": [
+        "React","PHP","Laravel","JS"
+      ]
+    },
+    {
+      "name": "Personal Portfolio",
+      "isActive": true,
+      "startDate": "2024-10-25",
+      "endDate": "2025-01-10",
+      "description": "Personal portfolio project with Astro, Tailwind CSS and JavaScript.",
+      "highlights": [
+        "Astro","Tailwind","JS"
+      ],
+      "url": "https://cristhoferrg92.netlify.app/"
+    },
+    {
+      "name": "Nicoya Blue Zone",
+      "isActive": true,
+      "startDate": "2024-11-06",
+      "endDate": "2025-01-10",
+      "description": "Personal project about one of the 5 blue zones in the world, Nicoya, Costa Rica.",
+      "highlights": [
+        "React","HTML","Tailwind","JS"
+      ],
+      "url": "https://nicoya-blue-zone.vercel.app/"
+    },
+    {
+      "name": "HomeWorks",
+      "isActive": false,
+      "startDate": "2024-10-28",
+      "endDate": "2025-04-03",
+      "description": "Project and task management tool, with completion date and status modification, built with PHP and MySQL.",
+      "highlights": [
+        "PHP","HTML","CSS", "MySql"
+      ],
+      "url": "https://home-works-crg.mnz.dom.my.id/"
+    },
+    {
+      "name": "Online Store",
+      "isActive": true,
+      "startDate": "2024-11-15",
+      "endDate": "2025-10-30",
+      "description": "Online store project with Laravel and Vue , Tailwind CSS, Livewire and MySQL.",
+      "highlights": [
+        "Laravel","HTML","CSS","JS","PHP", "MySQL", "Tailwind","Vue" 
+      ]
+      
+    }]
+  }

@@ -1,0 +1,263 @@
+{
+    "basics": {
+        "name": "Ankur Saxena",
+        "label": "Software Engineer",
+        "picture": "",
+        "email": "saxenaankur001@gmail.com",
+        "phone": "(267) 324-8432",
+        "website": "https://saxenaankur.com",
+        "summary": "Diverse range of experience in software design and engineering, front end development, server administration, and consulting in a startup environment",
+        "location": {
+            "address": "",
+            "postalCode": "",
+            "city": "Philadelphia",
+            "countryCode": "",
+            "region": "PA"
+        },
+        "profiles": [
+            {
+                "network": "github",
+                "username": "AS3445",
+                "url": "https://github.com/as3445"
+            },
+            {
+                "network": "linkedin",
+                "username": "ASTP001",
+                "url": "https://www.linkedin.com/in/atsp001"
+            },
+            {
+                "network": "twitter",
+                "username": "@ASTP001",
+                "url": "https://twitter.com/ASTP001"
+            }
+        ]
+    },
+    "work": [
+        {
+            "company": "Invitae",
+            "position": "Senior Bioinformatics Software Engineer",
+            "website": "https://invitae.com",
+            "startDate": "2022-03-14",
+            "summary": "Genetic Testing",
+            "highlights": [
+                "Make recommendations on software engineering best practices, such as development workflow, using service layers, and using data schemas",
+                "Collaborate independently with bioinformaticians, data scientists, and other software teams to improve dashboard data visibility and performance",
+                "On-call production support for critical issues that ranged from internal team software bugs to systemic infrastructure issues to lab equipment failures"
+            ]
+        },
+        {
+            "company": "Joor",
+            "position": "Senior Software Engineer",
+            "website": "https://joor.com",
+            "startDate": "2019-10-14",
+            "endDate": "2022-03-14",
+            "summary": "Wholesale Fashion Tech",
+            "highlights": [
+                "Overhaul and centralize legacy authentication systems using Keycloak",
+                "Improve system visibility and performance using tools such as Datadog and ELK",
+                "Establish load testing patterns and introduced standardized execution",
+                "Tech: Kubernetes, polyglot services, AWS, primarily Python backends and React frontends"
+            ]
+        },
+        {
+            "company": "University of Pennsylvania: The Wharton School of Business",
+            "position": "Senior Application Developer",
+            "website": "https://bcfg.wharton.upenn.edu",
+            "startDate": "2017-01-03",
+            "endDate": "2019-10-11",
+            "summary": "Unites experts in the social sciences, medicine, computer science, and neuroscience to solve the problem of enduring behavior change",
+            "highlights": [
+                "Architect and develop tools and infrastructure for executing a pipeline for multiple concurrent research studies",
+                "Organize and visualize research data as well as operational data",
+                "Coordinate with researchers to gather requirements, plan, design, and implement their vision",
+                "Support individual researchers by developing and/or modifying their research tools",
+                "Organize and implement organization-wide security protocol",
+                "Develop an ETL pipeline to process millions of datapoints daily"
+            ]
+        },
+        {
+            "company": "Lacoda",
+            "position": "Software Engineer",
+            "website": "http://lacoda.com",
+            "startDate": "2015-07-01",
+            "endDate": "2016-07-01",
+            "summary": "Flexible web-based tool for loan management",
+            "highlights": [
+                "Extended on double-entry bookkeeping engine",
+                "Implemented business logic for online financial transactions",
+                "Designed and devloped matchmaking service for borrowers and lenders named Deal City",
+                "Lacoda Stack: Flask, Postgres, Backbone",
+                "Deal City Stack: Pyramid, Postgres, Angular",
+                "Third Party Integrations: Pactsafe, Dwolla, Google Analytics, Mandrill"
+            ]
+        },
+        {
+            "company": "American Certified",
+            "position": "Lead Software Engineer",
+            "website": "https://americancertified.com",
+            "startDate": "2013-09-01",
+            "endDate": "2015-07-01",
+            "summary": "E-Commerce website that catalogs American manufactured products and promotes conscious consumerism",
+            "highlights": [
+                "Developed from ground up an E-commerce website using various frameworks from its inception in 2013 to 2015",
+                "Database Architecture: Designed MySQL schema to support over three million products, with real time natural languages search capabilities using sphinx",
+                "Developed data Collection pipeline to automatically collect data from amazon.com to obtain products from 30,000 category nodes using 5 search terms in one week totaling millions of data points",
+                "Advised CEO in making business and technology decisions",
+                "Mentored and trained new employees and interns",
+                "Technology Stack: Linux, PHP, MySQL, Node.js, Tor, Sphinx, CodeIgniter"
+            ]
+        },
+        {
+            "company": "Drexel University",
+            "position": "Research Assistant",
+            "website": "http://openhtml.org/",
+            "startDate": "2012-09-01",
+            "endDate": "2013-09-01",
+            "summary": "Collaborative research project aimed at designing better tools and practices for learning web development",
+            "highlights": [
+                "Extended an open source project to develop experimental web editor for novice programmers for research",
+                "Implemented data collection infrastructure and “real time data replay” feature to facilitate analysis of user activity",
+                "Conducted literature reviews, user observations, data analysis, and  written research papers and posters"
+            ]
+        }
+    ],
+    "volunteer": [],
+    "education": [],
+    "awards": [
+        {
+            "title": "Mail Coach",
+            "date": "2015-05-06",
+            "awarder": "Tech Crunch",
+            "summary": "Intelligent feedback on emails using AI and personality analysis: https://techcrunch.com/video/mail-coach/"
+        },
+        {
+            "title": "Let's Go!",
+            "date": "2015-04-25",
+            "awarder": "WTH@Kayak",
+            "summary": "Travel dating app that connects spontaneous adventurers"
+        },
+        {
+            "title": "Ether Health",
+            "date": "2015-04-17",
+            "awarder": "Startup Weekend",
+            "summary": "Informal consulting similar to Stack Overflow for doctors"
+        }
+    ],
+    "publications": [
+        {
+            "name": "Towards a taxonomy of errors in HTML and CSS",
+            "publisher": "ICER '13 Proceedings of the ninth annual international ACM conference on International computing education research",
+            "releaseDate": "2013-08-01",
+            "website": "https://www.researchgate.net/publication/262236925_Towards_a_taxonomy_of_errors_in_HTML_and_CSS",
+            "summary": "As part of a larger research agenda to explore web development as a context for learning computational literacy skills, we investigate errors people make while writing code in HTML and CSS. We report on a lab-based study in which 20 participants were video recorded as they completed coding tasks. We have applied the skills-rules-knowledge framework to segment this data by the cognitive causes of errors they made, and present a taxonomy of these errors. Our findings demonstrate how the skills-rules-framework can be used to analyze coding errors, provide insight about the origins of these errors, and suggest ways that the design of web development tools can be improved to support learning and practice with HTML and CSS."
+        },
+        {
+            "name": "openHTML: Designing a transitional web editor for novices",
+            "publisher": "CHI '13 Extended Abstracts on Human Factors in Computing Systems",
+            "releaseDate": "2013-04-01",
+            "website": "https://www.researchgate.net/publication/262361810_openHTML_Designing_a_transitional_web_editor_for_novices",
+            "summary": "We describe the initial design rationale and early findings from studies of a web editor for beginners called openHTML. We explain our strategy of transitional design that views web editors as a part of a complex socio-technical system that spans multiple tools, practices, and actors. Our goal is to create a toolkit that can engage beginners in meaningful activities now and prepare them for more sophisticated activities in the future."
+        }
+    ],
+    "skills": [
+        {
+            "name": "Client Side",
+            "level": "",
+            "keywords": [
+                "Angular",
+                "React",
+                "Backbone",
+                "Javascript",
+                "JQuery",
+                "HTML",
+                "CSS",
+                "Bootstrap",
+                "Foundation"
+            ]
+        },
+        {
+            "name": "Server Side",
+            "level": "",
+            "keywords": [
+                "Python",
+                "Flask",
+                "Django",
+                "gRPC",
+                "SQLAlchemy",
+                "PHP",
+                "CodeIgniter",
+                "Magento",
+                "Node.js",
+                "Express",
+                "MySQL",
+                "PostgreSQL",
+                "Redis",
+                "Java"
+            ]
+        },
+        {
+            "name": "Extras",
+            "level": "",
+            "keywords": [
+                "AWS",
+                "Heroku",
+                "Docker",
+                "Kubernetes",
+                "GitLab CI/CD",
+                "Travis-CI",
+                "Keycloak",
+                "OIDC",
+                "SAML",
+                "Git",
+                "Bash",
+                "Jira",
+                "Agile"
+            ]
+        }
+    ],
+    "languages": [
+        {
+            "language": "English",
+            "fluency": "Native Speaker"
+        },
+        {
+            "language": "Hindi",
+            "fluency": "Native Speaker"
+        },
+        {
+            "language": "Japanese",
+            "fluency": "intermediate"
+        }
+    ],
+    "interests": [
+        {
+            "name": "Programming",
+            "keywords": [
+                "Machine Learning",
+                "AI",
+                "Web Technologies"
+            ]
+        },
+        {
+            "name": "Being Active",
+            "keywords": [
+                "Martial Arts",
+                "Parkour",
+                "Rock Climbing",
+                "Bicycling"
+            ]
+        },
+        {
+            "name": "Video Games",
+            "keywords": [
+                "Indie Games",
+                "Rocket League",
+                "Legend of Zelda",
+                "Hollow Knight",
+                "The Witcher 3"
+            ]
+        }
+    ],
+    "references": [],
+    "googleAnalytics": "UA-59800508-2"
+}

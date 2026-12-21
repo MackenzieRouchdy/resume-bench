@@ -1,0 +1,175 @@
+{
+  "basics": {
+    "name": "Jung Kim (James)",
+    "label": "Software Engineer",
+    "email": "jamwjam@gmail.com",
+    "website": "https://jamwjam.github.io",
+    "summary": "Software Enginner with a demonstrated history of working in the internet industry. My specialties include, but are not limited to: full-stack development, global ecommerce, localization and client-developer training/support.",
+    "location": {
+      "city": "Dulles Tech Corridor",
+      "countryCode": "US",
+      "region": "Virginia"
+    },
+    "profiles": [
+      {
+        "network": "Linkedin",
+        "username": "linkedin.com/in/jamwjam",
+        "url": "https://www.linkedin.com/in/jamwjam"
+      },
+      {
+        "network": "Github",
+        "username": "github.com/jamwjam",
+        "url": "https://github.com/jamwjam"
+      },
+      {
+        "network": "Gitlab",
+        "username": "gitlab.com/jamwjam",
+        "url": "https://gitlab.com/jamwjam"
+      },
+      {
+        "network": "Codepen",
+        "username": "codepen.io/jamwjam",
+        "url": "https://codepen.io/jamwjam/"
+      }
+    ]
+  },
+  "works": [
+    {
+      "company": "GoTo (formally LogMeIn)",
+      "position": "Staff Software Engineer",
+      "website": "https://goto.com",
+      "startDate": "Apr 2022",
+      "endDate": "",
+      "summary": "Deliver enterprise-grade web experiences with speed-to-market in mind.",
+      "highlights": [
+        {
+          "header": "IT Solutions Group Growth Team",
+          "link": "https://goto.com/it-management"
+        },
+        "Lead the development and execution of A/B tests across multiple GoTo product lines.",
+        "Lead development of https://get.gotomypc.com",
+        "Lead development of https://logmeinrescue.com",
+        "Support legacy products https://gotomeeting.com and https://logmein.com"
+      ] 
+    },
+    {
+      "company": "GoTo (formally LogMeIn)",
+      "position": "Senior UI Engineer",
+      "website": "https://goto.com",
+      "startDate": "Nov 2020",
+      "endDate": "Mar 2022 ",
+      "highlights": [
+        {
+          "header": "Web Application Team",
+          "link": "https://buy.goto.com/resolve/customize"
+        },
+        "Delivered trial widget microservices for GoToResolve https://www.goto.com/resolve/free",
+        "Delivered purchase ecommerce experience for the GoToResolve product line.",
+        {
+          "header": "GoToAssist Marketing Team",
+          "link": "https://get.gotoassist.com"
+        },
+        "Delivered complete UI overhaul of GoToAssist Marketing pages.",
+        "Integrated global ecommerce trial/purchase funtionality for GoToAssist product line."
+      ]
+    },
+    {
+      "company": "Brightspot",
+      "position": "Senior Software Engineer",
+      "website": "https://brightspot.com",
+      "startDate": "July 2015",
+      "endDate": "Oct 2020",
+      "summary": "Provide clients with technical support, training and consultation. Provide full-stack development expertise to deliver enterprise-grade web experience.",
+      "highlights": [
+        {
+          "header": "Care Support Platform Team",
+          "link": "https://support.logmeininc.com"
+        },
+        "Developed RESTful API suite for facilitating document-to-site publishing workflow.",
+        {
+          "header": "GetGo Marketing Team",
+          "link": "https://www.gotomeeting.com"
+        },
+        "Platform migration of GoTo product websites from Adobe AEM to Brightspot CMS.",
+        {
+          "header": "Univision Noticias",
+          "link": "https://www.univision.com/noticias"
+        },
+        "Delivered Custom Live Blogging plugin utilized in Brightspot CMS.",
+        {
+          "header": "Playbill",
+          "link": "https://www.playbill.com"
+        },
+        "Delivered in platform migration of the website from GeoCities to Brightspot CMS."
+      ]
+    },
+    {
+      "company": "L-3 National Security Solutions (Acquired by CACI)",
+      "position": "Solutions Architect (Intern)",
+      "website": "https://caci.com",
+      "startDate": "June 2014",
+      "endDate": "Jan 2015",
+      "summary": "",
+      "highlights": [
+        "Drafted enterprise architecture policies and procedures.",
+        "Captured and delivered analysis and whitepapers.",
+        "Engaged with government stakeholders. Provide status updates and retrospectives."
+      ]
+    },
+    {
+      "company": "Superlative Technologies dba. SuprTEK",
+      "position": "R&D Engineer (Intern)",
+      "website": "https://www.suprtek.com/",
+      "startDate": "May 2013",
+      "endDate": "Jan 2014",
+      "summary": "",
+      "highlights": [
+        "Drafted proposal for DARPA Cyber Grand Challenge / Autonomous Network Defense.",
+        "Designed, developed and maintained continuous monitoring remediation dashboards.",
+        "Created / optimized stored procedures through SQL Server Management Studio."
+      ]
+    }
+  ],
+  "education": [
+    {
+      "institution": "University of Maryland",
+      "area": "Computer Science",
+      "studyType": "Bachelor of Science",
+      "startDate": "2011",
+      "endDate": "2015"
+    }
+  ],
+  "skills": [
+    {
+      "name": "Frontend",
+      "keywords": [
+        "JavaScript",
+        "TypeScript",
+        "React / Redux",
+        "CSS Preprocessors (SASS, LESS)",
+        "Templating (Handlebars, Razor)"
+      ]
+    },
+    {
+      "name": "Backend",
+      "keywords": [
+        "C# / .NET",
+        "Java"
+      ]
+    },
+    {
+      "name": "Tools",
+      "keywords": [
+        "SiteCore",
+        "AB Tasty",
+        "Optimizely",
+        "BrowserStack",
+        "Brightspot CMS",
+        "Graylog",
+        "Storybook",
+        "Webpack",
+        "Vite"
+      ]
+    }
+  ]
+}

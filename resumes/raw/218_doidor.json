@@ -1,0 +1,243 @@
+{
+  "selectedTemplate": 6,
+  "headings": {
+    "work": "Work Experience",
+    "skills": "Skills",
+    "projects": "Side Projects",
+    "awards": "",
+    "education": "Education"
+  },
+  "basics": {
+    "name": "Tudor Popa",
+    "summary": "Hands-on engineering leader with two decades of experience combining software architecture, people management, and platform delivery. Principal Software Engineering Manager at Microsoft, leading Fluent UI React v9 and AI-powered developer tooling. Focused on making AI useful and dependable for developers through retrieval-augmented assistants, MCP tooling, autonomous coding-agent orchestration, and rigorous evaluation, backed by experience in frontend platforms, distributed systems, and cloud infrastructure.",
+    "email": "tdr.popa@gmail.com",
+    "phone": "+40744582116",
+    "website": "tudorpopa.com",
+    "location": {
+      "address": "Prague, Czechia"
+    }
+  },
+  "education": [
+    {
+      "location": "Cluj-Napoca, Cluj, Romania",
+      "area": "Computer Science, Mathematics",
+      "studyType": "BS",
+      "startDate": "Oct 2006",
+      "endDate": "May 2009",
+      "institution": "Babeș-Bolyai University"
+    },
+    {
+      "institution": "Horea, Cloșca și Crișan High School",
+      "location": "Alba-Iulia, Alba, Romania",
+      "area": "Informatics, Mathematics",
+      "startDate": "Sep 2002",
+      "endDate": "Jun 2006"
+    }
+  ],
+  "work": [
+    {
+      "highlights": [
+        "Promoted from L65 to L66 in December 2023 for driving Fluent UI React v9 adoption and launching the Fluent 2 website; now lead a team of 7 engineers in the Office Product Group owning Fluent UI React v9 and AI-powered developer tooling, including technical strategy, delivery, hiring, and engineer development.",
+        "Lead Fluent Agent RAG platform over curated Fluent UI knowledge bases: scraping docs, Storybook, repos, and llms.txt into FAISS indexes served via OpenAI-compatible chat API and MCP server; deterministic MCP tools validate components, icons, tokens, and props to ground coding agents.",
+        "Authored reusable coding-agent instructions and skills for Fluent UI development and review; added human-in-the-loop issue triage and ownership-aware reviewer assignment.",
+        "Established CI-backed evaluations with Promptfoo, relevance assertions, and LLM-as-judge scoring, plus GenUI benchmarks for API correctness, accessibility, browser behavior, and design-system compliance; used findings to shape headless design-system strategy separating accessible behavior from styling."
+      ],
+      "company": "Microsoft",
+      "position": "Principal Software Engineering Manager (L66)",
+      "location": "Prague, Czechia",
+      "startDate": "December 2023",
+      "endDate": "Present"
+    },
+    {
+      "highlights": [
+        "Led Fluent UI React v9 platform modernization and adoption, including React 18/19 support, server rendering, migration guidance, documentation, and recurring engineering office hours.",
+        "Led adoption of Astro for the Fluent 2 website; the team delivered 200+ pages in 10 months and halved new-page development time (https://astro.build/case-studies/microsoft/)."
+      ],
+      "company": "Microsoft",
+      "position": "Principal Software Engineering Manager (L65)",
+      "location": "Prague, Czechia",
+      "startDate": "January 2022",
+      "endDate": "December 2023"
+    },
+    {
+      "highlights": [
+        "Defined strategic roadmap for a team of 12 engineers, leading cross-functional collaboration and mentoring junior engineers.",
+        "Managed and grew squads in the Algorithms Tribe, Infrastructure Alliance.",
+        "Led infrastructure algorithms squads, delivering major initiatives to make real-time data feel real-time.",
+        "Empowered and unblocked squads to deliver impact by establishing efficient execution and operational processes.",
+        "Participated in and led software architecture decisions.",
+        "Collaborated with other squads and tribes on cross-functional feature delivery.",
+        "Planned and implemented monitoring systems to prevent service degradations and maintain high throughput.",
+        "Guided team members in career growth, from onboarding to promotions, fostering long-term development.",
+        "Led teams responsible for core business features, including order assignment and courier management."
+      ],
+      "company": "Getir",
+      "position": "Engineering Manager",
+      "location": "Cluj-Napoca, Romania",
+      "startDate": "April 2021",
+      "endDate": "December 2021"
+    },
+    {
+      "company": "Black Tree Software",
+      "position": "Chief Technology Officer & Co-Owner",
+      "website": "https://blacktree.software/",
+      "highlights": [
+        "Defined strategic roadmap for a team of 15 engineers, led cross-functional collaboration, and provided mentorship to junior engineers.",
+        "Managed and led multiple engineering teams on various outsourcing projects.",
+        "Drove the development of a sports betting and online gambling white-label PaaS with operations in three African countries (Ghana, Uganda, and Kenya).",
+        "Designed and implemented the software architecture of the whole platform, creating a decoupled, highly scalable, micro-services based system.",
+        "Worked alongside a DevOps team on designing and implementing a complete continuous integration / continuous delivery solution using the AWS cloud.",
+        "Implemented machine learning data models for predicting and categorizing user activities / behaviors.",
+        "Developed a lottery extraction tool which allowed the client to set a custom RTP (return to player) percentage using genetic algorithms.",
+        "Worked with technologies ranging from low level code designed for currency detectors (ccTalk protocol) to full stack solutions (NodeJS, Python and React)."
+      ],
+      "location": "Cluj-Napoca, Cluj, Romania",
+      "startDate": "Sep 2012",
+      "endDate": "April 2021"
+    },
+    {
+      "highlights": [
+        "Managed a team of 6 developers on various outsourcing projects.",
+        "Collaborated with Swedish company Penvision, developing a SaaS platform for online storage and processing of handwritten documents using proprietary handwriting recognition.",
+        "Re-architected Rahmqvist's CRM tool for the Swedish market.",
+        "Developed and published the Rahmqvist PIMNotes app for both Android and iOS"
+      ],
+      "company": "HiPPONET",
+      "position": "Chief Technology Officer",
+      "location": "Cluj-Napoca, Cluj, Romania",
+      "startDate": "Sep 2012",
+      "endDate": "Sep 2016"
+    },
+    {
+      "highlights": [
+        "Managed the Cluj-Napoca office operations.",
+        "Managed a team of 5 engineers building a file hosting service competing directly with Dropbox.",
+        "Architected and implemented a full UI library with comparable window manager-like features in vanilla JS"
+      ],
+      "company": "Wixi.com",
+      "position": "Lead Engineer / Local Manager",
+      "location": "Cluj-Napoca, Cluj, Romania",
+      "startDate": "Sep 2008",
+      "endDate": "Sep 2012"
+    },
+    {
+      "highlights": [
+        "Designed and implemented a CRM tool for Cluj's largest real estate agency."
+      ],
+      "company": "OpenData",
+      "position": "Software Engineer",
+      "location": "Cluj-Napoca, Cluj, Romania",
+      "startDate": "Mar 2008",
+      "endDate": "Jul 2008"
+    },
+    {
+      "highlights": [
+        "Worked on the Audi France website, developing components for both the client-facing site and back-office."
+      ],
+      "company": "WebHorizon",
+      "position": "Junior Software Engineer",
+      "location": "Cluj-Napoca, Cluj, Romania",
+      "startDate": "Apr 2006",
+      "endDate": "Jul 2006"
+    }
+  ],
+  "skills": [
+    {
+      "name": "Applied AI & Agents",
+      "keywords": [
+        "LLM applications",
+        "Agentic orchestration",
+        "Coding agents and skills",
+        "Multi-agent workflows",
+        "Prompt and context engineering",
+        "Model Context Protocol (MCP)"
+      ]
+    },
+    {
+      "name": "Retrieval & Knowledge Systems",
+      "keywords": [
+        "Retrieval-augmented generation (RAG)",
+        "GraphRAG",
+        "Knowledge graphs",
+        "Knowledge-base ingestion and indexing"
+      ]
+    },
+    {
+      "name": "LLM & Agent Evaluation",
+      "keywords": [
+        "Promptfoo",
+        "LLM-as-judge",
+        "Retrieval relevance",
+        "Model comparison",
+        "Agent benchmarking",
+        "CI-backed evaluations"
+      ]
+    },
+    {
+      "name": "Generative UI",
+      "keywords": [
+        "GenUI",
+        "Model-first design systems",
+        "Headless components",
+        "Accessibility",
+        "Design-system compliance"
+      ]
+    },
+    {
+      "name": "Programming Languages",
+      "keywords": ["TypeScript", "Python", "JavaScript", "Rust", "Go"]
+    },
+    {
+      "keywords": [
+        "Experienced with all major cloud providers and database solutions"
+      ]
+    }
+  ],
+  "projects": [
+    {
+      "name": "Teg (internal)",
+      "keywords": ["Rust", "Agentic orchestration", "Agent Client Protocol", "LLM-as-judge"],
+      "description": "Built an internal, autonomous issue-to-PR orchestration engine in Rust: scoped GitHub issues and Azure DevOps work items become coding-agent jobs in isolated worktrees, followed through CI, reviews, conflicts, and guarded merge. Reliable by construction: a pure typed lifecycle state machine, idempotent forge-as-source-of-truth effects, and bounded retries that always end in explicit human-attention states. Already running 24/7 across several internal repositories, including scheduled unattended code audits where only verified findings become PRs."
+    },
+    {
+      "name": "AgentRig",
+      "url": "https://github.com/doidor/agentrig",
+      "keywords": ["TypeScript", "MCP", "LLM evaluation"],
+      "description": "Built a CLI for sharing agent instructions and MCP configurations across coding tools, with fixture-based behavioral evaluations, separate producer/judge conversations, and baseline comparisons."
+    },
+    {
+      "name": "Markbook",
+      "url": "https://github.com/doidor/markbook",
+      "keywords": ["TypeScript", "React", "Vite", "Agent skills"],
+      "description": "Built a Markdown-first documentation and React component showcase tool with Vite, reusable coding-agent skills, and synchronized HTML and llms.txt outputs from a single source."
+    },
+    {
+      "url": "https://github.com/doidor",
+      "keywords": ["Javascript", "Python", "Bash"],
+      "name": "Github profile",
+      "description": "Various open source projects that I personally use."
+    },
+    {
+      "keywords": ["Javascript"],
+      "name": "Random maze generator",
+      "description": "A personal project that's designed to feed a multiplayer, mobile game with random generated maps, using a genetic algorithm and ranked by an A-star algorithm score in conjunction with a complexity index."
+    }
+  ],
+  "awards": [
+    {
+      "title": "",
+      "date": "",
+      "awarder": "",
+      "summary": ""
+    }
+  ],
+  "sections": [
+    "templates",
+    "profile",
+    "skills",
+    "work",
+    "education",
+    "projects",
+    "awards"
+  ]
+}

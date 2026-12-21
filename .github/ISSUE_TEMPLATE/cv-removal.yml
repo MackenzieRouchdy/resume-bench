@@ -1,0 +1,35 @@
+name: Request CV Removal
+description: Request immediate removal of your CV/resume from this repository.
+title: "[Removal Request] "
+labels: ["removal-request"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        If your CV/resume is included in this repository and you would like it removed, please fill out the details below. Requests are processed promptly and your files will be removed from the repository and git history.
+
+  - type: input
+    id: identifier
+    attributes:
+      label: CV ID or GitHub Username
+      description: Provide your GitHub username, the CV ID from manifest.json (e.g., `042`), or the filename.
+      placeholder: "e.g., octocat or 042"
+    validations:
+      required: true
+
+  - type: textarea
+    id: notes
+    attributes:
+      label: Additional Details (Optional)
+      description: Any additional context or links to the specific files you want removed.
+      placeholder: "Optional"
+    validations:
+      required: false
+
+  - type: checkboxes
+    id: confirmation
+    attributes:
+      label: Confirmation
+      options:
+        - label: I am the owner of this CV (or authorized to request its removal).
+          required: true

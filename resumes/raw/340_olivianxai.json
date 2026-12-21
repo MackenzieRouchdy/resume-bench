@@ -1,0 +1,123 @@
+{
+  "basics": {
+    "name": "Olivia Wang",
+    "email": "pwang95@ucsc.edu",
+    "phone": "",
+    "website": "https://olivianxai.github.io",
+    "summary": "Currently a PhD student at UC Santa Cruz, researching Human-centered Explainable AI, Neuro-symbolic AI, and the interdisciplinary study of law and AI. Previously a Software Engineer at VMware.",
+    "location": {
+      "address": "",
+      "postalCode": "",
+      "city": "Santa Cruz, CA",
+      "countryCode": "US",
+      "region": ""
+    },
+    "profiles": [
+      {
+        "network": "Google Scholar",
+        "username": "",
+        "url": ""
+      },
+      {
+        "network": "ORCID",
+        "username": "",
+        "url": "http://orcid.org/0000-0003-4024-9153"
+      },
+      {
+        "network": "GitHub",
+        "username": "olivianxai",
+        "url": "https://github.com/olivianxai"
+      },
+      {
+        "network": "LinkedIn",
+        "username": "olivia-peiyu-wang",
+        "url": "https://www.linkedin.com/in/olivia-peiyu-wang/"
+      }
+    ]
+  },
+  "work": [],
+  "education": [
+    {
+      "institution": "University of California, Santa Cruz",
+      "area": "Ph.D in Computer Science and Engineering",
+      "studyType": "",
+      "startDate": "2023",
+      "endDate": "2028",
+      "gpa": 4.0,
+      "courses": []
+    },
+    {
+      "institution": "The George Washington University",
+      "area": "M.S. in Data Analytics",
+      "studyType": "",
+      "startDate": "2018",
+      "endDate": "2020",
+      "gpa": 3.90,
+      "courses": []
+    },
+    {
+      "institution": "University of Delaware",
+      "area": "B.S. in Management Information Systems, Minor in Computer Science",
+      "studyType": "",
+      "startDate": "2016",
+      "endDate": "2018",
+      "gpa": 3.95,
+      "courses": []
+    }
+  ],
+  "skills": [],
+  "languages": [
+    {
+      "language": "English",
+      "fluency": "Full Professional Proficiency"
+    },
+    {
+      "language": "Mandarin Chinese",
+      "fluency": "Native"
+    },
+    {
+      "language": "Java",
+      "fluency": "Professional Working Proficiency"
+    },
+    {
+      "language": "Python",
+      "fluency": "Professional Working Proficiency"
+    }
+  ],
+  "interests": [],
+  "references": [],
+  "publications": [
+    {
+      "title": "Follow My Lead: Logical Fallacy Classification with Knowledge-Augmented LLMs",
+      "authors": "Wang, O. P., Bansal, T., Bai, R., Chui, E. M., & Gilpin, L. H.",
+      "venue": "The Twelfth Annual Conference on Advances in Cognitive Systems",
+      "year": 2025,
+      "url": "https://olivianxai.github.io/files/follow_my_lead.pdf",
+      "slidesurl": "https://olivianxai.github.io/files/slides1.pdf",
+      "bibtexurl": "https://olivianxai.github.io/files/bibtex1.bib",
+      "citation": "Wang, O. P., Bansal, T., Bai, R., Chui, E. M., & Gilpin, L. H. (2025). Follow My Lead: Logical Fallacy Classification with Knowledge-Augmented LLMs. arXiv preprint arXiv:2510.09970.",
+      "excerpt": "This paper applied the ideologies from decision procedure by breaking down the complex logical fallacy description into atomic questions that can be answered with \"yes\" or \"no\". This paper intends to explore whether we could enforce LLMs to perform system 2 thinking in this way. This paper was accepted by The Twelfth Annual Conference on Advances in Cognitive Systems, and Bay Area Machine Learning Symposium for poster presentation"
+    }
+  ],
+  "presentations": [
+
+  ],
+  "teaching": [
+    {
+      "course": "Intro Data Structures and Algorithms",
+      "institution": "University of California, Santa Cruz",
+      "date": "2025-09-24",
+      "role": "Undergraduate course",
+      "description": ""
+    }
+  ],
+  "portfolio": [
+    {
+      "name": "Portfolio item number 1",
+      "category": "portfolio",
+      "date": "",
+      "url": "",
+      "description": "Short description of portfolio item number 1<br/><img src='/images/500x300.png'>"
+    }
+  ]
+}

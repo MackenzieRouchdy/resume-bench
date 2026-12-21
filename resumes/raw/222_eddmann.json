@@ -1,0 +1,295 @@
+{
+  "meta": {
+    "language": "en-GB"
+  },
+  "basics": {
+    "name": "Edd Mann",
+    "label": "Lead Software Engineer",
+    "image": "https://eddmann.com/assets/avatar.jpg",
+    "email": "the@eddmann.com",
+    "url": "https://eddmann.com",
+    "summary": "Lead Software Engineer with 15+ years' experience building reliable, evolvable systems using DDD, event sourcing, AWS Serverless, and event-driven architectures. Outside of client work, I build practical AI-assisted developer tools, including coding-agent harnesses, MCP servers, and tools for local development workflows. I also host Compiled Conversations, interviewing practitioners in software architecture, databases, AI tooling, and engineering practice.",
+    "location": {
+      "city": "London",
+      "region": "England",
+      "countryCode": "GB"
+    },
+    "profiles": [
+      {
+        "network": "GitHub",
+        "username": "eddmann",
+        "url": "https://github.com/eddmann"
+      },
+      {
+        "network": "LinkedIn",
+        "username": "eddmann",
+        "url": "https://www.linkedin.com/in/eddmann/"
+      },
+      {
+        "network": "X",
+        "username": "edd_mann",
+        "url": "https://x.com/edd_mann"
+      },
+      {
+        "network": "Podcast",
+        "username": "Compiled Conversations",
+        "url": "https://compiledconversations.com"
+      }
+    ]
+  },
+  "work": [
+    {
+      "name": "Independent",
+      "position": "Lead Software Engineer",
+      "startDate": "2025-04",
+      "summary": "Building end-to-end systems across embedded firmware, cellular telemetry, and cloud-native SaaS, with current engagements in the UK railway signalling sector.",
+      "highlights": [
+        "Built a multi-tenant SaaS for parsing and reporting level-crossing signalling logs across multiple register formats. Delivered using Laravel, AWS Lambda, CDK, Twilio, and web-push.",
+        "Built ESP32 telemetry firmware with cellular GPRS, publishing radar-speed and barrier-strike events over MQTT to a Terraform-managed AWS ingest pipeline.",
+        "Owned delivery for operator clients, from domain modelling of crossing event semantics through trackside hardware to cloud-side reporting and alerting."
+      ]
+    },
+    {
+      "name": "Instapro",
+      "position": "Lead Software Engineer",
+      "url": "https://careers.instapro.group/",
+      "startDate": "2022-07",
+      "endDate": "2025-02",
+      "summary": "Promoted to Lead Software Engineer after the MyBuilder and Instapro merger, shaping technical direction and leading key greenfield projects in a larger organisation.",
+      "highlights": [
+        "Led a major retailer integration service, running event storming sessions and collaborating with stakeholders from design to rollout. Delivered using React, TypeScript, PHP, and AWS Serverless.",
+        "Built a chat platform as a micro-frontend vertical-slice service, enabling rapid delivery and experimentation with custom markup and Slack-like features.",
+        "Drove architectural decisions and guided teams in breaking up the monolith, adopting vertical-slice service ownership, and designing around subdomains and bounded contexts."
+      ]
+    },
+    {
+      "name": "MyBuilder",
+      "position": "Site Reliability Engineer",
+      "url": "https://www.mybuilder.com/",
+      "startDate": "2019-04",
+      "endDate": "2022-07",
+      "summary": "Transitioned to a Site Reliability Engineer role to focus on cloud-native infrastructure and platform enablement, supporting development teams and contributing to architectural decisions.",
+      "highlights": [
+        "Led the development of a greenfield insurance application and underwriting system (MyBuilder Plus), delivered in under six months using DDD, Event Sourcing, CQRS, Hexagonal Architecture, Terraform, and Serverless technologies.",
+        "Migrated all services to Serverless (AWS Lambda), reducing operational overhead, empowering teams to focus on business value, and accelerating delivery.",
+        "Created internal developer tooling, including a CLI to streamline service discovery and local development, significantly improving developer productivity."
+      ]
+    },
+    {
+      "name": "MyBuilder",
+      "position": "Senior Software Engineer",
+      "url": "https://www.mybuilder.com/",
+      "startDate": "2016-02",
+      "endDate": "2019-04",
+      "summary": "Promoted to Senior Software Engineer, leading major product features, mentoring junior engineers, and shaping infrastructure strategy.",
+      "highlights": [
+        "Led migration from on-premises to AWS using Terraform and many AWS services.",
+        "Built an event-sourced Tradespeople shortlist billing bounded context within the modular monolith."
+      ]
+    },
+    {
+      "name": "MyBuilder",
+      "position": "Software Engineer",
+      "url": "https://www.mybuilder.com/",
+      "startDate": "2014-07",
+      "endDate": "2016-02",
+      "summary": "Worked in a small, agile team applying modern engineering practices across the stack. Delivered both greenfield and brownfield projects, deepening my technical and business domain expertise.",
+      "highlights": [
+        "Drove key product features that contributed to MyBuilder's acquisition by IAC in 2017.",
+        "Supported the migration to a modular monolith architecture, helping discover subdomains and architect bounded contexts.",
+        "Built a greenfield RESTful microservice for Tradespeople trade assessments, ensuring qualification standards on the platform."
+      ]
+    },
+    {
+      "name": "Freelance",
+      "position": "Web Developer",
+      "startDate": "2013-09",
+      "endDate": "2014-07",
+      "summary": "Took time out to travel internationally, with selected freelance web development engagements alongside."
+    },
+    {
+      "name": "360 Software Solutions",
+      "position": "Web Developer",
+      "url": "https://www.360ss.com/",
+      "startDate": "2011-09",
+      "endDate": "2013-09",
+      "summary": "Delivered tailored web solutions for diverse clients, balancing new and legacy projects while honing communication and problem-solving skills.",
+      "highlights": [
+        "Designed and implemented a modular MVC PHP content management platform, enabling rapid and efficient client website development.",
+        "Led the end-to-end development of a large-scale, web-based mobile search engine start-up, overseeing architecture and delivery.",
+        "Developed and launched a cross-platform mobile application for iOS and Android using Titanium, expanding client reach."
+      ]
+    }
+  ],
+  "education": [
+    {
+      "institution": "University of Greenwich",
+      "url": "https://www.gre.ac.uk/",
+      "area": "Internet Computing",
+      "studyType": "Bachelor of Science",
+      "startDate": "2008-09",
+      "endDate": "2011-07",
+      "score": "First Class Honours"
+    }
+  ],
+  "skills": [
+    {
+      "name": "Leadership & Delivery",
+      "keywords": [
+        "Product thinking",
+        "Stakeholder management",
+        "Roadmapping and prioritisation",
+        "Direction and architectural guardrails",
+        "Hiring, onboarding, and mentoring",
+        "Incident leadership"
+      ]
+    },
+    {
+      "name": "AI Tooling",
+      "keywords": ["MCP servers", "Agent harnesses", "LLM integration"]
+    },
+    {
+      "name": "Languages",
+      "keywords": [
+        "Python",
+        "TypeScript",
+        "JavaScript",
+        "Rust",
+        "PHP",
+        "Swift",
+        "SQL"
+      ]
+    },
+    {
+      "name": "Frontend",
+      "keywords": [
+        "React",
+        "Next.js",
+        "Redux Toolkit",
+        "Vite",
+        "BEM",
+        "Tailwind CSS",
+        "Styled Components",
+        "PWA (Service Workers, Workbox)",
+        "WebAssembly"
+      ]
+    },
+    {
+      "name": "Backend",
+      "keywords": ["Symfony", "Laravel"]
+    },
+    {
+      "name": "Cloud & Infrastructure",
+      "keywords": [
+        "AWS",
+        "Terraform",
+        "Serverless Framework",
+        "CDK",
+        "AWS Lambda",
+        "S3",
+        "EventBridge",
+        "SQS",
+        "SNS",
+        "RDS",
+        "ECS Fargate"
+      ]
+    },
+    {
+      "name": "Databases",
+      "keywords": ["PostgreSQL", "MySQL", "Redis", "DynamoDB"]
+    },
+    {
+      "name": "Architecture & Practices",
+      "keywords": [
+        "Domain-Driven Design",
+        "Event Sourcing",
+        "CQRS",
+        "Hexagonal Architecture",
+        "Event-driven Architecture",
+        "Micro-frontends",
+        "Microservices"
+      ]
+    },
+    {
+      "name": "Tooling & DevOps",
+      "keywords": ["Git", "Unix", "Docker", "GitHub Actions"]
+    },
+    {
+      "name": "Testing & Monitoring",
+      "keywords": [
+        "Automated testing",
+        "Continuous integration",
+        "Continuous delivery",
+        "AWS CloudWatch",
+        "Datadog",
+        "Grafana",
+        "Sentry"
+      ]
+    }
+  ],
+  "projects": [
+    {
+      "name": "My Own Coding Agent",
+      "url": "https://github.com/eddmann/my-own-coding-agent",
+      "description": "An educational Python coding agent built from primitives - extension-based architecture, multi-surface delivery (TUI, CLI, and FastAPI + WebSockets web shell), and provider-agnostic LLM support."
+    },
+    {
+      "name": "Forge",
+      "url": "https://github.com/eddmann/Forge",
+      "description": "A native macOS terminal harness for local coding-agent workflows, running parallel agent panes with integrated tooling around the agent loop."
+    },
+    {
+      "name": "Jeeves",
+      "url": "https://github.com/eddmann/jeeves",
+      "description": "A personal AI assistant on a Raspberry Pi, accessible via Telegram. Self-extends through code-first skills with persistent memory, used daily for household tracking, reminders, and ad-hoc tooling."
+    },
+    {
+      "name": "MCP Integrations",
+      "url": "https://github.com/eddmann?tab=repositories&q=mcp&type=source",
+      "description": "Six MCP servers bridging LLMs to personal services - WhatsApp, Strava, Garmin Connect, Plex, Intervals.icu, and Obsidian - with paired CLI tools for the most-used integrations."
+    },
+    {
+      "name": "MyPodcast",
+      "url": "https://mypodcast.cloud/",
+      "description": "A SaaS that turns saved articles into narrated podcast episodes using LLMs for summarisation and text-to-speech, delivered directly to your podcast app."
+    },
+    {
+      "name": "santa-lang",
+      "url": "https://eddmann.com/santa-lang/",
+      "description": "A functional, C-like programming language designed for Advent of Code puzzles, with five independent implementations spanning tree-walking interpreters, a bytecode VM, and an LLVM compiler across Rust, Kotlin, and TypeScript."
+    },
+    {
+      "name": "Our Wedding Website",
+      "url": "https://github.com/eddmann/our-wedding-website",
+      "description": "RSVP web-application built using DDD, CQRS, Hexagonal Architecture, Event Sourcing, and deployed on AWS Lambda - a public reference for the architectural practices used in client work."
+    },
+    {
+      "name": "Serverless Fargate",
+      "url": "https://www.npmjs.com/package/serverless-fargate",
+      "description": "A Serverless Framework plugin for managing long-running Fargate ECS tasks, averaging over 18,000 weekly downloads on NPM."
+    }
+  ],
+  "interests": [
+    {
+      "name": "Podcasting",
+      "keywords": [
+        "Host of Compiled Conversations, interviewing leading practitioners in software and architecture - guests have included Scott Wlaschin (Domain Modeling Made Functional), Bruce Momjian (PostgreSQL core team), Chris Brousseau (LLMs in Production), and Vlad Khononov (Learning Domain-Driven Design).",
+        "Co-hosted Three Devs and a Maybe (2013-2019) with guests including Dan Abramov, Taylor Otwell, and Adam Wathan."
+      ]
+    },
+    {
+      "name": "Chess",
+      "keywords": [
+        "Designing a PCB-based electronic chessboard with local and remote play, exploring electronics and embedded systems.",
+        "Building chess-GPT variants to explore tokenisation, transformers, and LLM internals hands-on."
+      ]
+    },
+    {
+      "name": "Running",
+      "keywords": [
+        "Long-distance runner with 20+ marathons and an ultra completed."
+      ]
+    }
+  ],
+  "languages": [{ "language": "English", "fluency": "Native" }]
+}

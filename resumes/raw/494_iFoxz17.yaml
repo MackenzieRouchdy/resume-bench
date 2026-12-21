@@ -1,0 +1,468 @@
+# yaml-language-server: $schema=https://raw.githubusercontent.com/rendercv/rendercv/refs/tags/v2.8/schema.json
+
+cv:
+  name: Mattia Volpato
+
+  headline: Data Engineer | Software Engineer • Algorithms & Data Structures • Distributed Systems 
+
+  location: Monza, Italy
+
+  email: volpato.mattia.2001@gmail.com
+
+  photo:
+
+  phone: +39 342 695 4305
+
+  website:
+
+  social_networks:
+    - network: LinkedIn
+      username: mattia-volpato
+
+    - network: GitHub
+      username: iFoxz17
+
+  custom_connections:
+
+  sections:
+
+    summary:
+      - >
+        Data Engineer with a strong software engineering focus, 
+        working on distributed systems and data-intensive applications. 
+        Experience developing scalable data platforms and distributed processing workloads 
+        using Python, PySpark, Databricks and cloud technologies, 
+        alongside software engineering experience in Java, AWS and microservices. 
+        Strong computer science background in algorithms, data structures and graph theory.
+        Open to relocation across Europe.
+        
+    education:
+
+    - institution: University of Milano Bicocca
+      area: Computer Science
+      degree: Master of Science
+      start_date: 2023-10
+      end_date: 2025-09
+      location: Milan, Italy
+      summary: 110/110 cum laude
+      highlights:
+        - >
+          Thesis: [Delay Prediction in Supply Chains — A Hybrid Graph-Based and
+          Machine Learning Approach](https://github.com/iFoxz17/sc-delay-prediction).
+          Developed at Cefriel as part of the [M4ESTRO Horizon Europe project](https://www.m4estro-project.eu/).
+
+    - institution: University of Milano Bicocca
+      area: Computer Science
+      degree: Bachelor of Science
+      start_date: 2020-09
+      end_date: 2023-07
+      location: Milan, Italy
+      summary: 110/110 cum laude
+      highlights:
+        - >
+          Thesis: [Wavefront Algorithm for Recombination Detection](https://github.com/iFoxz17/WF_Recgraph).
+          Implemented a Rust prototype for graph-based sequence alignment.
+          
+    experience:
+
+      - company: Quantyca | Data at Core
+        position: Data Engineer
+        start_date: 2025-10
+        end_date: present
+        location: Monza, Italy
+        summary: >
+          Data Engineer working on scalable data-intensive systems and enterprise
+          data platforms for clients including [Prelios](https://prelios.com/it) and
+          [TeamSystem](https://www.teamsystem.com/), with a focus on distributed
+          processing, software development and maintainable data solutions.
+        
+        highlights:
+          - >
+            For Prelios, developed a configuration-driven alerting system on Databricks,
+            supporting 32 configurable alert logics and 54 deployed alerts. Developed
+            reusable Python libraries for Jinja-based templating and Azure Service Bus
+            integration, and a distributed PySpark pipeline to render, execute and persist
+            alert results, with typical execution times of 10–20s per alert and publishing 1K-10K messages
+            through Azure Service Bus.
+          - >
+            For TeamSystem, developed and maintained 9 enterprise data products within a 
+            Data Mesh, processing gigabytes-to-terabytes of data from sources including Jira, 
+            GitHub, Claude and security platforms. Used Databricks, PySpark, SQL and Terraform 
+            to build and improve data pipelines, datasets, metrics and dashboards, with a focus 
+            on performance, resilience and data quality. Designed and implemented data quality 
+            checks using Great Expectations.
+
+      - company: Cefriel
+        position: Software Engineer Intern
+        start_date: 2025-02
+        end_date: 2025-09
+        location: Milan, Italy
+        summary: >
+          Software engineering internship within M4ESTRO, a Horizon Europe research
+          project focused on resilient manufacturing ecosystems and intelligent
+          supply chains.
+        highlights:
+          - >
+            Designed and evaluated a graph-based model for shipment delivery-time prediction
+            in a single-manufacturer supply chain network, combining graph theory, Markov chains
+            and machine learning.
+          - >
+            Implemented and deployed the model as an working prototype within the M4ESTRO
+            platform using Python, AWS Lambda and AWS CDK, contributing across the software lifecycle from requirements
+            analysis through deployment, using real industrial data.
+                
+      - company: Andreoli Nastri S.n.c.
+        position: Freelance Software Engineer Consultant
+        start_date: 2024-07
+        end_date: 2026-06
+        location: Cologno Monzese, Italy
+        summary: >
+          Developed a complete desktop business application for a small manufacturing SME,
+          working directly with the customer from requirements analysis through architecture,
+          implementation and deployment.
+        highlights:
+          - >
+            Designed and developed the application using Java, Spring Boot and Swing,
+            integrating the user interface, business logic and persistence layers, with
+            CI/CD workflows for automated testing and deployment.
+          - >
+            Designed and implemented the relational data layer using Spring Data JPA,
+            Hibernate and PostgreSQL, with Neon Serverless PostgreSQL and Flyway for
+            database deployment and migrations.
+
+#    - company: GreenChemicals S.r.l.
+#      position: IT Consultant
+#      start_date: 2024-02
+#      end_date: 2024-04
+#      location: Desio, Italy
+#      summary: >
+#        Developed internal automation tools for business workflows.
+#
+#      highlights:
+#        - Requirements analysis.
+#        - Python automation.
+#        - Excel integration.
+
+    certifications:
+    
+      - name: '[Databricks Certified Data Engineer Associate](https://credentials.databricks.com/3901345e-eeb0-43ab-8587-ce946010a4e3#acc.cKrhBwLi)'
+        date: 2025-12
+      
+    projects:
+    - name: "[AeroFlux](https://github.com/alegil0206/AeroFlux)"
+      start_date: 2024-11
+      end_date: 2025-05
+
+      summary: >
+        Cloud-native distributed platform for the safe integration of drones
+        into European airspace, developed as a Master's software engineering
+        project with a focus on distributed systems and safety-critical software.
+
+      highlights:
+        - >
+          Designed and implemented the flight-plan computation module using graph traversal
+          algorithms for real-time, safety-critical route planning.
+        - >
+          Contributed to microservices for flight authorization, geo-awareness
+          and UAV simulation, applying hexagonal architecture to decouple
+          business logic from external integrations.
+        - >
+          Set up CI/CD pipelines to automatically build and deploy services to
+          a Kubernetes cluster, later consolidating to Docker-only
+          when the underlying VM infrastructure was decommissioned.
+
+    - name: "[Delay Prediction in Supply Chains — A Hybrid Graph-Based and Machine Learning Approach](https://github.com/iFoxz17/sc-delay-prediction)"
+      start_date: 2025-02
+      end_date: 2025-09
+
+      summary: >
+        Master's thesis developed at Cefriel within the [Horizon Europe M4ESTRO
+        project](https://www.m4estro-project.eu/), combining graph-based modelling and machine learning for
+        shipment delay prediction using industrial supply chain data.
+
+      highlights:
+        - >
+          Modelled supply chain networks as graphs and developed a hybrid
+          prediction approach combining graph-based methods, Markov chains
+          and machine learning.
+        - >
+          Evaluated the approach against statistical and graph-based methods
+          using industrial data from a manufacturing supply chain.
+
+    - name: "[Templisafe](https://github.com/iFoxz17/templisafe)"
+      start_date: 2026-03
+      end_date: present
+
+      summary: >
+        Open-source Python library for safe, validated and configurable templating
+        workflows, inspired by Infrastructure-as-Code principles.
+
+      highlights:
+        - >
+          Designed an extensible software architecture with a minimal public API,
+          schema validation, configurable data sources and pluggable template
+          engines.
+        - >
+          Applied modern Python engineering practices, including Pydantic, type
+          checking, automated testing, code quality checks, CI/CD pipelines and
+          package publishing workflows.
+
+    - name: "[Wavefront Algorithm for Recombination Detection](https://github.com/iFoxz17/WF_Recgraph)"
+      start_date: 2023-02
+      end_date: 2023-07
+
+      summary: >
+        Bachelor's thesis implementing a Rust prototype of the Wavefront
+        algorithm for sequence alignment over graph-based genome representations.
+
+      highlights:
+        - >
+          Implemented the Wavefront sequence alignment algorithm in Rust
+          for graph-based genome representations.
+        - >
+          Explored algorithmic optimizations with a focus on computational
+          efficiency and memory usage.
+          
+#      - name: "[AlgoVault](https://github.com/iFoxz17/algovault)"
+#        start_date: 2025-11
+#        end_date: present
+#
+#        summary: >
+#          Personal C++ library implementing advanced data structures and
+#          algorithms inspired by competitive programming and systems software.
+#
+#        highlights:
+#          - Balanced trees.
+#          - Graph algorithms.
+#          - Segment trees.
+#          - Fenwick trees.
+#          - Heaps.
+#          - Advanced STL-like containers.
+#
+#          Technologies & Tools & Tools: C++20.
+
+#      - name: PascalVOC2012 Image Recognition
+#
+#        summary: >
+#          Deep Learning project exploring supervised and self-supervised
+#          learning techniques for multi-label image classification.
+#
+#        highlights:
+#          - Built CNN architectures from scratch.
+#          - Applied transfer learning.
+#          - Investigated self-supervised learning.
+#          - Technologies & Tools: TensorFlow, Keras.
+    
+#    publications:
+#      - title: Hybrid Graph-Based Machine Learning Framework for Predicting Delays in Supply Chain Logistics
+#        authors:
+#          - Mattia Volpato
+#        summary:
+#        doi: 10.5281/zenodo.18613308
+#        url: https://doi.org/10.5281/zenodo.18613308
+#        journal: Open Research Europe
+#        date:
+
+#      - title: Next Level Unlocked: (Almost) Ready for Adaptive Urban Air Mobility
+#        authors:
+#          - Claudia Raibulet
+#          - Alessandro Gilardi
+#          - Ilias Gerostathopoulos
+#          - Mattia Volpato
+#        summary:
+#        doi: 
+#        url:
+#        journal: IEEE Software
+#        date:
+
+
+#    selected_honors:
+#      - bullet: ...
+
+    skills:
+
+      - label: Programming
+        details: >
+          Python, Java, C++, Rust, SQL
+
+      - label: Distributed Systems & Data Processing
+        details: >
+          Apache Spark, Databricks, Azure Service Bus, ActiveMQ
+
+      - label: Software Engineering
+        details: >
+          Spring Boot, Hibernate, FastAPI, SQLAlchemy, REST APIs, Microservices
+
+      - label: Cloud & Infrastructure
+        details: >
+          AWS, Azure, Docker, Kubernetes, Terraform, Linux
+
+      - label: Databases
+        details: >
+          PostgreSQL, MongoDB, BigQuery
+
+    languages:
+
+      - label: Italian
+        details: Native
+
+      - label: English
+        details: Professional working proficiency (B2)
+
+
+#    patents:
+#      - number: ...
+
+
+#    invited_talks:
+#      - reversed_number: ...
+
+
+
+design:
+  theme: engineeringresumes
+
+  page:
+    size: a4
+    top_margin: 0.55in
+    bottom_margin: 0.55in
+    left_margin: 0.65in
+    right_margin: 0.65in
+    show_footer: true
+    show_top_note: false
+
+  colors:
+    body: rgb(30,30,30)
+    name: rgb(0,72,128)
+    headline: rgb(0,72,128)
+    connections: rgb(0,72,128)
+    section_titles: rgb(0,72,128)
+    links: rgb(0,72,128)
+    footer: rgb(120,120,120)
+
+  typography:
+    line_spacing: 0.58em
+    alignment: justified
+    date_and_location_column_alignment: right
+
+    font_family:
+      body: Source Sans 3
+      name: Source Sans 3
+      headline: Source Sans 3
+      connections: Source Sans 3
+      section_titles: Source Sans 3
+
+    font_size:
+      body: 10pt
+      name: 30pt
+      headline: 11pt
+      connections: 10pt
+      section_titles: 1.3em
+
+    bold:
+      name: true
+      headline: false
+      connections: false
+      section_titles: true
+
+    small_caps:
+      name: false
+      headline: false
+      connections: false
+      section_titles: false
+
+  links:
+    underline: false
+    show_external_link_icon: false
+
+  header:
+    alignment: left
+    space_below_name: 0.25cm
+    space_below_headline: 0.15cm
+    space_below_connections: 0.25cm
+
+    connections:
+      phone_number_format: international
+      hyperlink: true
+      show_icons: true
+      display_urls_instead_of_usernames: false
+      separator: " | "
+      space_between_connections: 0.2cm
+
+  section_titles:
+    type: with_partial_line
+    line_thickness: 0.6pt
+    space_above: 0.35cm
+    space_below: 0.18cm
+
+  sections:
+    allow_page_break: true
+    space_between_regular_entries: 0.8em
+    space_between_text_based_entries: 0.2em
+
+    show_time_spans_in:
+      - experience
+      - projects
+
+  entries:
+    date_and_location_width: 3.6cm
+    side_space: 0.15cm
+    space_between_columns: 0.12cm
+
+    allow_page_break: false
+    short_second_row: true
+
+    summary:
+      space_above: 0cm
+      space_left: 0cm
+
+    highlights:
+      bullet: •
+      nested_bullet: "-"
+      space_left: 0.15cm
+      space_above: 0cm
+      space_between_items: 0cm
+      space_between_bullet_and_text: 0.45em
+
+  templates:
+    footer: "*Mattia Volpato — PAGE_NUMBER/TOTAL_PAGES*"
+
+    single_date: MONTH_ABBREVIATION YEAR
+    date_range: START_DATE – END_DATE
+    time_span: HOW_MANY_YEARS YEARS HOW_MANY_MONTHS MONTHS
+
+
+locale:
+  language: english
+
+
+settings:
+  current_date: today
+
+  render_command:
+    output_folder: rendercv_output
+
+    design:
+    locale:
+
+    typst_path: OUTPUT_FOLDER/mattia_volpato_cv.typ
+    pdf_path: OUTPUT_FOLDER/mattia_volpato_cv.pdf
+    markdown_path: OUTPUT_FOLDER/mattia_volpato_cv.md
+    html_path: OUTPUT_FOLDER/mattia_volpato_cv.html
+    png_path: OUTPUT_FOLDER/mattia_volpato_cv.png
+
+    dont_generate_markdown: false
+    dont_generate_html: false
+    dont_generate_typst: false
+    dont_generate_pdf: false
+    dont_generate_png: false
+
+  bold_keywords:
+    - Python
+    - Java
+    - Spring Boot
+    - SQL
+    - PySpark
+    - Databricks
+
+  pdf_title: Mattia Volpato - Curriculum Vitae

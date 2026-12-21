@@ -1,0 +1,343 @@
+{
+  "basics": {
+    "name": "Kelly Nelson",
+    "label": "Software Engineer",
+    "picture": "img/2018ProfPic2.jpg",
+    "email": "nelson20@gmail.com",
+    "phone": "509-727-3168",
+    "website": "http://resume.pnwnelson.com",
+    "summary": "I’m a Front-end tech lead with 8+ years of experience in modern web solutions, driving technical strategy, and leading cross-functional teams in agile environments. I bring a strong planning and design mindset — translating business goals into actionable technical roadmaps and aligning teams around scalable, well-structured front-end architecture. I’m adept at stakeholder collaboration, sprint planning, and elevating team performance through mentorship and hands-on technical guidance — with a growing focus on integrating AI-powered tooling to accelerate delivery and improve decision-making.",
+    "location": {
+      "city": "Tri-Cities",
+      "countryCode": "US",
+      "region": "Washington"
+    },
+    "profiles": [
+      {
+        "network": "Twitter",
+        "username": "pnwnelson",
+        "url": "http://twitter.com/pnwnelson"
+      },
+      {
+        "network": "GitHub",
+        "username": "pnwnelson",
+        "url": "http://github.com/pnwnelson"
+      },
+      {
+        "network": "Instagram",
+        "username": "pnwnelson",
+        "url": "http://www.instagram.com/pnwnelson/"
+      }
+    ]
+  },
+  "work": [
+    {
+      "id": 0,
+      "company": "O'Reilly Auto Parts",
+      "url": "https://www.oreillyauto.com/",
+      "position": "Senior Software Engineer (Tech Lead)",
+      "location": "Remote",
+      "startDate": "2023-01-03",
+      "endDate": "",
+      "summary": "Helped maintain a legacy VueJS and Thymeleaf front end code base while mentoring junior devs in a scrum methodology. Evangelized for and helped lead the front end design of a modernized architecture, tech stack and design system for oreillyauto.com. Simultaneously led our SEO team in improving our Core Web Vitals and bettering our SERP by 50%. Collaboration tools included JIRA, Mattermost, Bitbucket, Zoom and Confluence. Tools utilized were DynaTrace, Akamai, WebPageTest, Figma. Integrated multi-agent Copilot into the work flow using the Claude Sonnet 4.6 and GPT-5.4 models.",
+      "tools": [
+        "Vue 2/3",
+        "Nuxt",
+        "Vuex",
+        "Pinia",
+        "Thymeleaf",
+        "Broadleaf",
+        "HTML/CSS",
+        "GTM",
+        "API",
+        "DynaTrace",
+        "Akamai",
+        "WebPageTest",
+        "Figma",
+        "AI",
+        "Copilot"
+      ]
+    },
+    {
+      "id": 1,
+      "company": "E-By Design",
+      "url": "https://e-bydesign.ca",
+      "position": "Full Stack Engineer",
+      "location": "Remote",
+      "startDate": "2020-10-01",
+      "endDate": "2022-12-31",
+      "summary": "Part of a team building a SaaS platform for managing VIP accounts. Leveraging VueJS (Nuxt 3), GraphQL, Neo4J/Cypher queries but also building in Azure function servers and Azure Event Hubs. Third party tools included Okta/Auth0 for the authentication, Twilio Client for in-app phone and SMS communications and Apollo for the GraphQL client/server.",
+      "tools": [
+        "Vue 3",
+        "Nuxt",
+        "Vuex",
+        "Pinia",
+        "GraphQL",
+        "Neo4J",
+        "Azure Function Server",
+        "Azure DevOps",
+        "HTML/CSS",
+        "API"
+      ]
+    },
+    {
+      "id": 2,
+      "company": "REI",
+      "url": "https://rei.com",
+      "position": "Front End Engineer",
+      "location": "Kent, Washington",
+      "startDate": "2019-09-26",
+      "endDate": "2020-05-01",
+      "summary": "Onsite contractor at REI headquarters. Part of the platform front end team that was tasked with improving Java based global templating using Thymeleaf for the micro front-end architecture to enable code reuse across multiple applications. Primary projects included maintaining Spring MVC libraries used by other REI engineers to convert the existing monolith to new microsites as well as having a focus on web performance improvements with the product pages.",
+      "tools": [
+        "Java",
+        "Spring MVC",
+        "Maven",
+        "Thymeleaf",
+        "HTML/CSS",
+        "Jenkins",
+        "API",
+        "IntelliJ",
+        "WebPageTest"
+      ]
+    },
+    {
+      "id": 3,
+      "company": "Honor Tag",
+      "url": "https://www.honor-tag.com",
+      "position": "Full Stack Web Developer",
+      "location": "Remote",
+      "startDate": "2019-08-04",
+      "endDate": "2020-03-01",
+      "summary": "Was part of a small startup team that built the MVP of a webapp that provided a way for veterans to share their military experiences. My role leveraged VueJS, VueX and Tachyons CSS along with consuming the Firebase SDK using Firestore as the backend for database, authentication and serverless functions using ExpressJS. Participated in UI/UX design reviews and sprint reviews. Managed sprint tasks and goals in Trello. The build/deploy pipeline used Github (Github Flow) and Netlify.",
+      "tools": [
+        "VueJS",
+        "VueX",
+        "Tachyons CSS",
+        "HTML",
+        "CSS",
+        "Firebase",
+        "Firestore",
+        "Github",
+        "Netlify"
+      ]
+    },
+    {
+      "id": 4,
+      "company": "Halo Platform",
+      "position": "Front End Web Developer",
+      "location": "Remote",
+      "startDate": "2018-08-04",
+      "endDate": "2019-02-28",
+      "summary": "Co-designed and developed the front end of a player's hub web app, as well as a cryptocurrency wallet system, for a blockchain based gaming ecosystem. I leveraged frameworks such as VueJS, VueX and Tachyons CSS along with consuming the Gamesparks SDK and various API's for player auth, game data and account administration. Participated in UI design reviews, sprint reviews, and retrospectives. Managed sprint tasks and goals in Waffle and Github. Maintained existing corporate websites, using HTML/Bootstrap/JS with the Jekyll development framework.",
+      "tools": [
+        "VueJS",
+        "VueX",
+        "Tachyons CSS",
+        "HTML",
+        "CSS",
+        "Bootstrap",
+        "Jekyll",
+        "API",
+        "Netlify"
+      ],
+      "workExamples": [
+        {
+          "video": "https://www.youtube.com/embed/2roY5rkfg0M",
+          "alt": "Player Central and Crypto Cage",
+          "url": "https://playercentral.games"
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "company": "Fluke Corporation",
+      "url": "https://www.fluke.com/",
+      "position": "Front End Web Developer",
+      "location": "Everett, Washington",
+      "startDate": "2017-11-01",
+      "endDate": "2018-05-01",
+      "summary": "Dedicated front end web developer on contract (Modis) for the Thermal Imaging marketing group, building HTML/CSS/JS landing pages and emails for product launches, including maintaining 60+ global product websites in 30+ languages through various content management systems in a fast paced environment with tight deadlines. Working in systems such as JIRA, Eloqua, MS CMS, Clickability, Drupal and CRM.",
+      "workExamples": [
+        {
+          "img": "/img/fluke/RoverLaunch.png",
+          "alt": "New product landing page"
+        },
+        {
+          "img": "/img/fluke/TempCentric.png",
+          "alt": "Business unit landing page"
+        },
+        {
+          "img": "/img/fluke/RoverBuzz.JPG",
+          "alt": "New product buzz landing page"
+        },
+        {
+          "img": "/img/fluke/ToolsNotToys.png",
+          "alt": "Existing product awareness landing page"
+        },
+        {
+          "img": "/img/fluke/IRWindows.png",
+          "alt": "Existing product awareness landing page"
+        },
+        {
+          "img": "/img/fluke/Centric.jpg",
+          "alt": "Existing product awareness landing page"
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "company": "Ström Coffee",
+      "position": "Owner/Operator",
+      "location": "Richland, Washington",
+      "startDate": "2013-10-01",
+      "endDate": "2015-11-01",
+      "summary": "Acquire, design and build out a 1964 Airstream into a mobile walk-in coffee shop, manage the business operations of a retail coffee shop including purchasing, accounting, inventory planning, cash handling, enthusiastic hospitality, customer education and marketing."
+    },
+    {
+      "id": 7,
+      "company": "Umatilla Electric",
+      "url": "https://www.umatillaelectric.com/",
+      "position": "IT Analyst II",
+      "location": "Hermiston, Oregon",
+      "startDate": "2005-02-01",
+      "endDate": "2013-08-01",
+      "summary": "Administration/support of various systems including Windows based desktops, servers (including virtual), Active Directory, iOS/Android devices, VOIP system (Avaya), Building Security systems (Kantech), Asset Inventory system (Footprints), LAN hardware (Juniper), Video Surveillance (Milestone/IQInvision), various industry related applications (Clevest, TWACS, Itron), server room redesign including redundant power distribution, rack space design, cable/patch panel management and environmental monitoring."
+    }
+  ],
+  "volunteer": [
+    {
+      "organization": "United Church of God",
+      "position": "Co-Counselor, Activity Staff, Photographer",
+      "website": "http://uyc.ucg.org/",
+      "startDate": "2016 - Present",
+      "summary": "Help guide 7-18 year olds through a week of camp activities while teaching biblical concepts in ways they can understand and utilize after leaving camp."
+    },
+    {
+      "organization": "Global Church of God",
+      "position": "Co-Counselor",
+      "startDate": "Summer 1998",
+      "summary": "Help guide older teenagers through a week of camp activities while teaching biblical concepts that will help them navigate the responsibilities that come with the transition to adulthood."
+    }
+  ],
+  "education": [
+    {
+      "institution": "Udacity",
+      "area": "Front End Development",
+      "studyType": "Online",
+      "startDate": "2015-08-01",
+      "endDate": "2017-11-01",
+      "courses": [
+        "ReactJS Nanodegree",
+        "Intro to HTML and CSS",
+        "Intro to Computer Science",
+        "How to Use Git and Github"
+      ]
+    },
+    {
+      "institution": "Human Javascript",
+      "area": "React",
+      "studyType": "Online",
+      "startDate": "2017-02-01",
+      "endDate": "2017-02-01",
+      "courses": ["Henrik Joreteg Video Series"]
+    },
+    {
+      "institution": "Coursera",
+      "area": "Full Stack Frameworks",
+      "studyType": "Online",
+      "startDate": "2016-05-01",
+      "endDate": "2016-11-01",
+      "courses": [
+        "HTML/CSS/JS",
+        "Front-End Web-UI Frameworks",
+        "Front-End Javascript Frameworks",
+        "Server-Side Development with Node"
+      ]
+    }
+  ],
+  "portfolio": [
+    {
+      "name": "Barrel Rate",
+      "website": "https://barrel-rate.com",
+      "icon": "img/barrel-rate.png",
+      "summary": "A vibe-coded (to experience Copilot and Claude Sonnet 4.6) responsive web app that tracks batting cage sessions with barrel rate analytics. Built for baseball players and coaches.",
+      "tools": [
+        "NuxtJS",
+        "Pinia",
+        "Tailwind CSS",
+        "HTML/CSS",
+        "Firebase",
+        "Firestore",
+        "Stripe API",
+        "Github",
+        "Netlify"
+      ]
+    },
+    {
+      "name": "Yolk Folks",
+      "website": "https://www.yolkfolks.com",
+      "icon": "img/icons-512.png",
+      "summary": "A responsive web app that provides a marketplace to buy and sell eggs from backyard chickens.",
+      "tools": [
+        "VueJS",
+        "VueX",
+        "Tachyons CSS",
+        "HTML",
+        "CSS",
+        "Firebase",
+        "Firestore",
+        "Stripe API",
+        "Github",
+        "Netlify"
+      ]
+    },
+    {
+      "name": "Monopoly Calculator",
+      "website": "http://monopoly-calc.com",
+      "icon": "img/monopoly-icon.png",
+      "summary": "Web app for Monopoly to calculate the total net worth of a Monopoly game winner.",
+      "tools": ["ReactJS", "Tachyons CSS", "HTML/CSS", "Netlify"]
+    }
+  ],
+  "skills": [
+    {
+      "name": "Front End Development",
+      "level": "Master",
+      "keywords": [
+        "NuxtJS",
+        "VueJS",
+        "Pinia",
+        "VueX",
+        "AI/Copilot",
+        "GraphQL",
+        "Neo4J",
+        "Firebase",
+        "Firestore",
+        "DynaTrace",
+        "Akamai",
+        "WebPageTest",
+        "Azure DevOps",
+        "HTML/CSS",
+        "Tachyons CSS",
+        "Bootstrap",
+        "Vuetify",
+        "ExpressJS",
+        "Javascript",
+        "ES6",
+        "Google Analytics",
+        "GTM",
+        "MongoDB",
+        "SASS",
+        "NodeJS",
+        "NPM",
+        "Git",
+        "Github",
+        "Bitbucket",
+        "Netlify",
+        "Conflence",
+        "Jira"
+      ]
+    }
+  ]
+}

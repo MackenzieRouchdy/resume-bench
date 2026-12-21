@@ -1,0 +1,193 @@
+{
+  "basics": {
+    "name": "Achim Christ",
+    "label": "Master Certified Technical Specialist",
+    "picture": "profile.jpg",
+    "email": "info@achim-christ.de",
+    "phone": "+49-174-588-9624",
+    "website": "https://www.achim-christ.de",
+    "summary": "I am a Master Certified Technical Specialist at IBM. In this role I lead complex infrastructure modernization projects for the most innovative companies around the globe, to help them get the most out of their IBM solutions.__break__I use my deep technical knowledge for enabling customers, business partners, and fellow IBM architects to build hybrid cloud infrastructure for high-performance big data and machine learning use cases. I successfully led international teams, helped launch new technologies, and expanded into new market segments. Furthermore, I am training instructor, conference speaker, open source maintainer, and author of numerous books, papers and articles.__break__I love to dig into customer problems and solve them with cutting-edge technology. This calls to all my passions; it incorporates curiosity, creativity, and problem solving. My specialties include quickly learning new skills, staying on top of industry trends, translating customer requirements into technical specifications, and applying DevOps principles to foster continuous improvement.__break__I am a graduate of RheinMain University of Applied Sciences, where I majored in Computer Science. I currently live in Mainz, Germany, with my wife and my son. When I'm not exploring new technology, you can find me listening to podcasts, taking pictures, cycling, or running.",
+    "profiles": [
+      {
+        "network": "LinkedIn",
+        "url": "https://www.linkedin.com/in/achim-christ"
+      },
+      {
+        "network": "Xing",
+        "url": "https://www.xing.com/profile/Achim_Christ2"
+      },
+      {
+        "network": "GitHub",
+        "username": "acch",
+        "url": "https://github.com/acch"
+      },
+      {
+        "network": "Twitter",
+        "username": "ChristAchim",
+        "url": "https://twitter.com/ChristAchim"
+      },
+      {
+        "network": "Credly",
+        "url": "https://www.credly.com/users/achim-christ"
+      }
+    ]
+  },
+  "work": [
+    {
+      "company": "IBM, Technology Expert Labs, Infrastructure",
+      "position": "Solution Architect",
+      "website": "https://www.ibm.com/products/expertlabs",
+      "startDate": "2023-01-01",
+      "endDate": "2023-12-31",
+      "summary": "As solution architect for IBM Expert Labs I defined and implemented cutting-edge infrastructure solutions in alignment with business requirements. I collaborated with customers and sales teams to understand client needs, lead technical decisions, and build solution proposals incorporating IBM servers, storage, and software. I scoped and oversaw activities, roles, and timelines for professional services provided to clients spanning various industries."
+    },
+    {
+      "company": "IBM, EMEA Storage Competence Center",
+      "position": "IT Consultant",
+      "website": "https://www.ibm.com/support/pages/ibm-escc",
+      "startDate": "2005-09-01",
+      "endDate": "2022-12-31",
+      "summary": "As senior technical specialist for IBM Systems I helped clients deploy, modernize, and efficiently manage software-defined infrastructure solutions. I headed pre-sales and service development, delivery, and training for various strategic IBM Storage products across EMEA. I became leading technical expert on distributed file systems and object storage technology, specialized in automation and cloud orchestration. Furthermore, I acted as technical lead for a group of 8 senior specialists.",
+      "highlights": [
+        "2021: Lab Services Award",
+        "2019: Lab Services Award for demonstrating the practice: Put the client first",
+        "2017: Lab Services Award for demonstrating the practice: Share expertise",
+        "2016: Lab Services Award for demonstrating the practice: Listen for need, envision the future",
+        "2015: Outstanding Technical Achievement Award for: Creating significant assets for IBM Spectrum Scale / ESS storage",
+        "2012: Lab Service Award for: Delivery excellence in the execution of IBM Storwize V7000 Unified service development & training",
+        "2011: Lab Service Award for: Delivery excellence in the development & execution of IBM Information Archive services with superior customer satisfaction feedback"
+      ]
+    },
+    {
+      "company": "IBM, Systems Lab Services, Storage",
+      "position": "Chief Technology Officer",
+      "website": "https://www.ibm.com/it-infrastructure/services/lab-services",
+      "startDate": "2020-02-01",
+      "endDate": "2022-06-30",
+      "summary": "As Lab Services CTO for IBM Storage I developed and established the strategic technical direction for the EMEA team. I assessed industry trends and emerging technologies to ensure that the skills of 80+ consultants remained current in order to best support customers in a rapidly evolving market. I liaised with senior leadership to replicate best practices among 9 geographies in Europe, Middle East, and Africa."
+    },
+    {
+      "company": "Freelance",
+      "position": "Open Source Maintainer",
+      "website": "https://github.com/acch",
+      "startDate": "2015-03-15",
+      "highlights": [
+        "28 public GitHub repositories, 320+ stars, 180+ forks",
+        "26 GitHub Enterprise (inner source) repositories",
+        "One project later adapted across IBM Storage product portfolio"
+      ]
+    },
+    {
+      "company": "IBM, Linux Integration Center",
+      "position": "Degree Candidate",
+      "website": "https://developer.ibm.com/technologies/linux",
+      "startDate": "2005-03-01",
+      "endDate": "2005-08-31",
+      "summary": "Thesis title: \"Development of a Portal-based Business Application in Combination with an Eclipse Rich Client\""
+    }
+  ],
+  "education": [
+    {
+      "institution": "RheinMain University of Applied Sciences",
+      "area": "Computer Science",
+      "studyType": "Diploma",
+      "startDate": "2001-09-01",
+      "endDate": "2005-08-31"
+    }
+  ],
+  "awards": [
+    {
+      "title": "The Open Group Master Certified Technical Specialist",
+      "date": "2016-11-25",
+      "summary": "IBM Level 2 Technical Specialist Profession Certification — Expert Level"
+    },
+    {
+      "title": "The Open Group Certified Technical Specialist",
+      "date": "2014-04-07",
+      "summary": "IBM Level 1 Technical Specialist Profession Certification — Experienced Level"
+    }
+  ],
+  "publications": [
+    {
+      "name": "Speichernetze — Storage Networks Explained",
+      "website": "https://dpunkt.de/produkt/speichernetze",
+      "summary": "Co-author of the 3rd edition of the publication: ISBN 978-3-86490-503-2 (dpunkt.verlag)"
+    },
+    {
+      "name": "Managing data storage in a set of storage systems using usage counters ",
+      "website": "https://patents.google.com/patent/US9830101B2",
+      "summary": "Co-inventor of United States Patent No. US 9-830-101 B2"
+    },
+    {
+      "name": "IBM IT Infrastructure Blog",
+      "website": "https://www.ibm.com/blogs/systems/author/achimchrist",
+      "summary": "Work-related blog to which I sporadically contribute to."
+    }
+  ],
+  "skills": [
+    {
+      "name": "Primary",
+      "level": "Things I do every day",
+      "keywords": [
+        "Technical Leadership",
+        "Solution Architecture · Systems Design · Systems Engineering",
+        "Software Defined Storage · Clustered File Systems · Distributed Computing",
+        "DevOps & Cloud Orchestration · Infrastructure as Code · Ansible · Terraform · Packer",
+        "Linux · BSD · Unix Administration, Automation & Virtualization",
+        "Cloud Computing · Public Cloud · AWS · IBM Cloud"
+      ]
+    },
+    {
+      "name": "Secondary",
+      "level": "Things I do regularly",
+      "keywords": [
+        "Agile Methodologies",
+        "Structured & Organized",
+        "Continuous Integration & Continuous Delivery (CI/CD) · Jenkins · Travis CI · GitHub Actions",
+        "Docker · Kubernetes · Red Hat OpenShift",
+        "Kerberos · Microsoft Active Directory",
+        "Hadoop · Cloudera Data Platform",
+        "Monitoring · Nagios · Icinga · Prometheus · Grafana",
+        "Web Technologies"
+      ]
+    },
+    {
+      "name": "Programming",
+      "keywords": [
+        "Version Control · Git",
+        "Bash · KornShell",
+        "C/C++",
+        "Go · Golang",
+        "Java · Java EE",
+        "JavaScript · Node.js"
+      ]
+    }
+  ],
+  "languages": [
+    {
+      "language": "German",
+      "fluency": "Native"
+    },
+    {
+      "language": "English",
+      "fluency": "Fluent"
+    },
+    {
+      "language": "French",
+      "fluency": "Basic"
+    },
+    {
+      "language": "Dutch",
+      "fluency": "Basic"
+    }
+  ],
+  "interests": [
+    { "name": "Storage" },
+    { "name": "Security" },
+    { "name": "Virtualization" },
+    { "name": "Automation" },
+    { "name": "Monitoring" },
+    { "name": "Digital rights and digital culture" },
+    { "name": "Linux and open source software" }
+  ]
+}

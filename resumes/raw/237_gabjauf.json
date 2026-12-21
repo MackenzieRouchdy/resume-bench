@@ -1,0 +1,441 @@
+{
+  "basics": {
+    "name": "Gabriel Jauffret",
+    "label": "Full-stack developer",
+    "picture": "",
+    "email": "",
+    "website": "",
+    "summary": "Full-stack developer with over 7 years of experience building scalable web applications and leading innovative projects. I’ve held roles as CTO and co-founder, guiding startups from MVP development to market launch. My expertise spans full-stack development, AI-driven solutions, and cloud platforms, with a strong focus on delivering user-centric products. I’ve led the migration of platforms, developed SaaS tools for managing innovation, and built AI-powered engines for complex data comparison. Passionate about solving real-world problems through technology and driving impactful digital transformation.",
+    "location": {
+      "address": "",
+      "postalCode": "H1A 0A1",
+      "city": "",
+      "countryCode": "",
+      "region": ""
+    },
+    "profiles": []
+  },
+  "work": [
+    {
+      "company": "Tracklab",
+      "position": "Freelance Full-stack developer",
+      "location": "Paris, France",
+      "website": "",
+      "startDate": "2024-01-01",
+      "summary": "Tracklab is the SaaS platform that reunite documents, quality constraints and suppliers.\nMy mission was the migration from bubble platform to a full-stack platform in NodeJS with scalability in mind. This mission included:\n - Development of features, including the design of architecture, that are iso-functional with previous platform. Features included search views with cross-table filters and sorting, summary views, CRUD operations, CRONs operations and asynchronous data synchronization.\n - Connection to external APIs for data enrichment\n - Setup of test harness on the backend (end-to-end and unit tests)\n - Process improvement in order to provide more visibility and clarity to tasks",
+      "highlights": [],
+      "endDate": "2024-05-01"
+    },
+    {
+      "company": "Sillant",
+      "position": "Co-founder & Chief Technology Officer",
+      "location": "Paris, France",
+      "website": "",
+      "startDate": "2023-05-01",
+      "summary": "Sillant is the new AI-powered SaaS platform that helps construction engineers reduce costs and errors when designing buildings.\nEntering as the CTO of an early stage startup, my objective was to reach the MVP as fast as possible. We underwent a lot of back and forth on the product with our prospects, and after first confirmations of interest, we settled on a verification and comparison engine for tender bids. This engine would ensure:\n - All bids respond to the construction work specification fully. Missing items are identified\n - Prices can be compared between identical items.\n\nA few of the challenges I had to overcome:\n - Table parsing from excel / pdf, including columns identification\n - Matching between identical items between tender bids to enable comparison\n - AI model deployments that would help in the matching (OCR, custom AI)\n - Reliable prompts (especially making them reliable and maintain them when OpenAI updated its models)",
+      "highlights": [],
+      "endDate": "2023-10-01"
+    },
+    {
+      "company": "Toha Live",
+      "position": "Co-founder & Chief Technology Officer",
+      "location": "Paris, France",
+      "website": "",
+      "startDate": "2021-11-01",
+      "summary": "Toha is the new mobile and web app for second-hand fashion.\nShare your style and sell it through feed videos.\nGo live and meet your followers, give them some perks and engage them with auctions on your best pieces.\n\nAs CTO and co-founder, I was responsible for product strategy and development. Some of the biggest challenges I faced:\n- Creating conference-like live architecture based on webRTC\n- Crafting a minimalistic and intuitive UI that enables the user the buy products while still being able to watch the live video on mobile devices\n- Implementation of PostHog and Sentry to enable fast and accurate iterations on the product\n- Implementation of Stripe integration for payments\n- AWS based infrastructure with automated deployments",
+      "highlights": [],
+      "endDate": "2023-02-01"
+    },
+    {
+      "company": "Bloomflow",
+      "position": "Full-Stack Developer",
+      "location": "Paris, France",
+      "website": "",
+      "startDate": "2017-11-01",
+      "summary": "Bloomflow is the open-innovation platform that enables organizations to innovate efficiently with their partners on common projects.\n\nAs a full-stack developer, I was responsible for designing and implementing key features, always prioritizing the end-user experience. I developed a versatile skill set through my involvement in mentoring new team members, improving platform security, and enforcing coding best practices. Beside my main role as a developer, I played a key role in:\n- Process improvements that accelerated product delivery and increased reliability (through unit and e2e testing, automated CI, faster docker image build)\n- Reviewing designs and features with the product team, offering technical guidance on product decisions\n- Defining tools like product analytics, and specifying design systems to ensure cohesive and efficient development.\n- Bringing to the tech team some awareness about code quality, security and optimization best practices\n- Team members recruitment (first call, technical assessment, team fit)",
+      "highlights": [],
+      "endDate": "2021-11-01"
+    }
+  ],
+  "education": [
+    {
+      "institution": "EPITA",
+      "area": "",
+      "studyType": "Engineer’s Degree in Computer Science",
+      "startDate": "2015-01-01",
+      "gpa": "",
+      "courses": [],
+      "endDate": "2017-01-01"
+    },
+    {
+      "institution": "ENSMM",
+      "area": "",
+      "studyType": "Engineer's Degree in Mechanical Engineering",
+      "startDate": "2010-01-01",
+      "gpa": "",
+      "courses": [],
+      "endDate": "2014-01-01"
+    }
+  ],
+  "skills": [
+    {
+      "name": "AngularJS",
+      "level": 2,
+      "keywords": [
+        "Framework",
+        "Frontend",
+        "Mojjo"
+      ]
+    },
+    {
+      "name": "React.js",
+      "level": 2,
+      "keywords": [
+        "Framework",
+        "Frontend",
+        "Sillant",
+        "Tracklab"
+      ]
+    },
+    {
+      "name": "NestJS",
+      "level": 2,
+      "keywords": [
+        "Framework",
+        "Backend",
+        "Tracklab"
+      ]
+    },
+    {
+      "name": "PostgreSQL",
+      "level": 2,
+      "keywords": [
+        "Database",
+        "Sillant",
+        "Tracklab"
+      ]
+    },
+    {
+      "name": "TypeORM",
+      "level": 2,
+      "keywords": [
+        "ORM",
+        "Tracklab"
+      ]
+    },
+    {
+      "name": "PyTorch",
+      "level": 1,
+      "keywords": [
+        "AI",
+        "Sillant"
+      ]
+    },
+    {
+      "name": "Huggingface",
+      "level": 1,
+      "keywords": [
+        "AI",
+        "Sillant"
+      ]
+    },
+    {
+      "name": "Next.js",
+      "level": 2,
+      "keywords": [
+        "Framework",
+        "Frontend",
+        "Sillant",
+        "Tracklab"
+      ]
+    },
+    {
+      "name": "API OpenAI",
+      "level": 1,
+      "keywords": [
+        "AI",
+        "Sillant"
+      ]
+    },
+    {
+      "name": "OCR",
+      "level": 1,
+      "keywords": [
+        "AI",
+        "Sillant"
+      ]
+    },
+    {
+      "name": "FastAPI",
+      "level": 1,
+      "keywords": [
+        "Framework",
+        "Backend",
+        "Sillant"
+      ]
+    },
+    {
+      "name": "Fastify",
+      "level": 3,
+      "keywords": [
+        "Framework",
+        "Backend",
+        "Sillant",
+        "Toha Live"
+      ]
+    },
+    {
+      "name": "WebRTC",
+      "level": 2,
+      "keywords": [
+        "Toha Live"
+      ]
+    },
+    {
+      "name": "Stripe (Software)",
+      "level": 2,
+      "keywords": [
+        "Other",
+        "Toha Live"
+      ]
+    },
+    {
+      "name": "Vue.js",
+      "level": 2,
+      "keywords": [
+        "Framework",
+        "Frontend",
+        "Toha Live"
+      ]
+    },
+    {
+      "name": "Kubernetes",
+      "level": 2,
+      "keywords": [
+        "Infra",
+        "Toha Live",
+        "Sillant"
+      ]
+    },
+    {
+      "name": "Terraform",
+      "level": 1,
+      "keywords": [
+        "Infra",
+        "Toha Live",
+        "Sillant"
+      ]
+    },
+    {
+      "name": "Search Engine Optimization (SEO)",
+      "level": 2,
+      "keywords": [
+        "Other",
+        "Toha Live"
+      ]
+    },
+    {
+      "name": "Agile Methodologies",
+      "level": 3,
+      "keywords": [
+        "Other",
+        "Bloomflow",
+        "Toha Live",
+        "Sillant",
+        "Tracklab"
+      ]
+    },
+    {
+      "name": "Google Analytics",
+      "level": 2,
+      "keywords": [
+        "Other",
+        "Toha Live"
+      ]
+    },
+    {
+      "name": "Mobile Applications",
+      "level": 1,
+      "keywords": [
+        "Toha Live"
+      ]
+    },
+    {
+      "name": "Angular",
+      "level": 3,
+      "keywords": [
+        "Framework",
+        "Frontend",
+        "Bloomflow"
+      ]
+    },
+    {
+      "name": "C",
+      "level": 2,
+      "keywords": [
+        "Language"
+      ]
+    },
+    {
+      "name": "C++",
+      "level": 1,
+      "keywords": [
+        "Language"
+      ]
+    },
+    {
+      "name": "JavaScript",
+      "level": 3,
+      "keywords": [
+        "Language"
+      ]
+    },
+    {
+      "name": "Node.js",
+      "level": 3,
+      "keywords": [
+        "Language",
+        "Bloomflow",
+        "Toha Live",
+        "Sillant",
+        "Tracklab"
+      ]
+    },
+    {
+      "name": "TypeScript",
+      "level": 3,
+      "keywords": [
+        "Language",
+        "Bloomflow",
+        "Toha Live",
+        "Sillant",
+        "Tracklab"
+      ]
+    },
+    {
+      "name": "ElasticSearch",
+      "level": 3,
+      "keywords": [
+        "Database",
+        "Bloomflow"
+      ]
+    },
+    {
+      "name": "Amazon Web Services (AWS)",
+      "level": 2,
+      "keywords": [
+        "Infra",
+        "Toha Live",
+        "Sillant"
+      ]
+    },
+    {
+      "name": "Google Cloud Platform (GCP)",
+      "level": 2,
+      "keywords": [
+        "Infra",
+        "Tracklab"
+      ]
+    },
+    {
+      "name": "MongoDB",
+      "level": 3,
+      "keywords": [
+        "Database",
+        "Bloomflow",
+        "Toha Live"
+      ]
+    },
+    {
+      "name": "Angular Material",
+      "level": 3,
+      "keywords": [
+        "Frontend",
+        "Bloomflow"
+      ]
+    },
+    {
+      "name": "LoopBack.io",
+      "level": 3,
+      "keywords": [
+        "Backend",
+        "Bloomflow"
+      ]
+    },
+    {
+      "name": "CSS",
+      "level": 3,
+      "keywords": [
+        "Language"
+      ]
+    },
+    {
+      "name": "Git",
+      "level": 3,
+      "keywords": [
+        "Other"
+      ]
+    },
+    {
+      "name": "Docker Products",
+      "level": 3,
+      "keywords": [
+        "Infra"
+      ]
+    },
+    {
+      "name": "HTML",
+      "level": 3,
+      "keywords": [
+        "Language"
+      ]
+    },
+    {
+      "name": "Python",
+      "level": 2,
+      "keywords": [
+        "Language"
+      ]
+    },
+    {
+      "name": "Github Actions",
+      "level": 3,
+      "keywords": [
+        "Infra",
+        "Sillant",
+        "Tracklab",
+        "Toha Live"
+      ]
+    },
+    {
+      "name": "CircleCI",
+      "level": 3,
+      "keywords": [
+        "Infra",
+        "Bloomflow"
+      ]
+    }
+  ],
+  "languages": [
+    {
+      "language": "French",
+      "fluency": "Native"
+    },
+    {
+      "language": "English",
+      "fluency": "Bilingual"
+    },
+    {
+      "language": "Spanish",
+      "fluency": "Limited working proficiency"
+    }
+  ],
+  "projects": [
+    {
+      "name": "Near duplicate content detector",
+      "startDate": "2016-09-01",
+      "summary": "A tool that takes in entry multiple urls which detects the near-duplicate content between them and returns a matrix of the duplicated content",
+      "url": "https://github.com/gabjauf/DuplicateContentMap"
+    }
+  ]
+}

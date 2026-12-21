@@ -1,0 +1,182 @@
+{
+  "basics": {
+    "name": "Josh Kasuboski",
+    "label": "",
+    "picture": "",
+    "email": "josh.kasuboski@gmail.com",
+    "phone": "",
+    "website": "https://www.joshkasuboski.com",
+    "summary": "",
+    "location": {
+      "postalCode": "78702",
+      "city": "Austin",
+      "countryCode": "US",
+      "region": "Texas"
+    },
+    "profiles": [
+      {
+        "network": "https://www.joshkasuboski.com",
+        "url": "https://www.joshkasuboski.com"
+      },
+      {
+        "network": "https://github.com/kasuboski",
+        "url": "https://github.com/kasuboski"
+      },
+      {
+        "network": "https://www.linkedin.com/in/joshkasuboski/",
+        "url": "https://www.linkedin.com/in/joshkasuboski/"
+      }
+    ]
+  },
+  "work": [
+    {
+      "company": "Wallaroo AI",
+      "position": "Senior DevOps Engineer",
+      "website": "https://wallaroo.ai/",
+      "startDate": "December 2021",
+      "endDate": "current",
+      "summary": "",
+      "highlights": [
+        "Created a self-service portal to run sales demos",
+        "Automated E2E tests running in AWS, Azure, and Google",
+        "Contributed product features in Rust and Python",
+        "Managed GitHub Actions CI workflows and releases"
+      ]
+    },
+    {
+      "company": "Chase",
+      "position": "Software Engineer",
+      "website": "",
+      "startDate": "April 2021",
+      "endDate": "December 2021",
+      "summary": "",
+      "highlights": [
+        "Modernizing core deposits particularly to run multi-region in AWS EKS",
+        "Provisioned infrastructure using Terraform"
+      ]
+    },
+    {
+      "company": "PNC",
+      "position": "Senior Technology Engineer",
+      "website": "",
+      "startDate": "March 2019",
+      "endDate": "April 2021",
+      "summary": "",
+      "highlights": [
+        "Enabled declarative deployments for VMs and Containers",
+        "Developed Kubernetes GitOps strategy to enable safe and secure deploys for developers",
+        "Simplified app pipeline setup down to adding a webhook to democratize continuous integration and delivery"
+      ]
+    },
+    {
+      "company": "PNC",
+      "position": "Technology Engineer",
+      "website": "",
+      "startDate": "October 2017",
+      "endDate": "March 2019",
+      "summary": "",
+      "highlights": [
+        "Architected and built new backend with Go microservices connected with gRPC and protocol buffers",
+        "Redesigned IaaS platform to simplify concepts and APIs",
+        "Led ReactJS site development to expose IaaS offering"
+      ]
+    },
+    {
+      "company": "Visa Inc.",
+      "position": "Software Engineer",
+      "website": "",
+      "startDate": "June 2016",
+      "endDate": "October 2017",
+      "summary": "",
+      "highlights": [
+        "Led Android team for white label highly configurable mobile banking app",
+        "Explored POC integrating React Native into existing app",
+        "Integrated Javascript Engine into app to share code across iOS, Android, and web",
+        "Implemented network stack exposed to Javascript code in Android and iOS",
+        "Manage 100s of features for different banks"
+      ]
+    },
+    {
+      "company": "Maverick Software Consulting",
+      "position": "Software Engineer Intern",
+      "website": "",
+      "startDate": "October 2014 ",
+      "endDate": " May 2016",
+      "summary": "",
+      "highlights": [
+        "Worked with a remote team at Thomson Reuters to automate process of converting PDF court documents to XML using Java and the Spring framework",
+        "Reduced conversion time from days to minutes",
+        "Implemented client interface in HTML, Javascript and JSP"
+      ]
+    },
+    {
+      "company": "Visa Inc.",
+      "position": "Software Engineer Intern",
+      "website": "",
+      "startDate": "May 2015 ",
+      "endDate": " August 2015",
+      "summary": "",
+      "highlights": [
+        "Implemented fingerprint authentication for Android Visa Checkout SDK using Samsung Pass SDK",
+        "Researched the FIDO UAF Protocol and implemented a RESTful FIDO Server using the Spring Framework"
+      ]
+    }
+  ],
+  "volunteer": [],
+  "education": [
+    {
+      "institution": "University of Wisconsin - Madison",
+      "area": "Computer Engineering and Computer Sciences",
+      "studyType": "B.S.",
+      "startDate": "2012 ",
+      "endDate": " 2016",
+      "gpa": "3.63",
+      "courses": []
+    }
+  ],
+  "awards": [],
+  "publications": [],
+  "skills": [
+    {
+      "name": "Web Development",
+      "level": "",
+      "keywords": [
+        "ReactJS",
+        "HTML",
+        "CSS",
+        "Javascript"
+      ]
+    },
+    {
+      "name": "Mobile Apps",
+      "level": "",
+      "keywords": [
+        "Android",
+        "iOS"
+      ]
+    },
+    {
+      "name": "Other Languages",
+      "level": "",
+      "keywords": [
+        "Golang",
+        "Java",
+        "Python",
+        "C",
+        "C++"
+      ]
+    }
+  ],
+  "languages": [
+    {
+      "language": "English",
+      "fluency": "Native speaker"
+    },
+    {
+      "language": "German",
+      "fluency": "Intermediate"
+    }
+  ],
+  "interests": [],
+  "references": []
+}

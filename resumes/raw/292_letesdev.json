@@ -1,0 +1,400 @@
+{
+  "basics": {
+    "name": "LetesDev",
+    "label": "Ingeniero de Telecomunicaciones y Robótica, turned Developer 🚀",
+    "meta": "Ingeniero de Telecomunicaciones y Robótica, turned Developer 🚀",
+    "image": "/portfolio/me.webp",
+    "email": "carlosantos2807@gmail.com",
+    "phone": "+34 676040034",
+    "cv": "/portfolio/CV_EN-Carlos_Santos_Seisdedos-2609.pdf",
+    "url": "https://letesdev.github.io/portfolio",
+    "summary": "Aburrido de Excels y PowerPoints, es en este pequeño espacio dónde descargo mi curiosidad por la programación 😋",
+    "location": {
+      "address": "",
+      "postalCode": "47001",
+      "city": "Valladolid",
+      "countryCode": "ES",
+      "region": "España"
+    },
+    "profiles": [
+      {
+        "network": "LinkedIn",
+        "username": "Carlos Santos",
+        "url": "https://linkedin.com/in/carlossantosseisdedos"
+      },
+      {
+        "network": "GitHub",
+        "username": "letesdev",
+        "url": "https://github.com/letesdev"
+      }
+    ]
+  },
+  "work": [
+    {
+      "name": "Renault",
+      "position": "Cloud Software Engineer",
+      "startDate": "2024-11-30",
+      "endDate": null,
+      "summary": "I realized I love to ship products, so I've requested a shift to the Cloud team and: now, we're bulding 😎"
+    },
+    {
+      "name": "Renault",
+      "position": "AD Technical Project Manager",
+      "startDate": "2024-11-30",
+      "endDate": "2024-12-31",
+      "summary": "Confidential"
+    },
+    {
+      "name": "Renault",
+      "position": "R&AE ADAS Technical Project Manager",
+      "startDate": "2023-11-10",
+      "endDate": "2024-11-30",
+      "summary": "Piloto de Innovación ADAS en el departamento de R&AE para la definición y el diseño del próximo sistema frenado automático de emergencia (Automatic Emergency Braking, AEB), anticipándome a los ensayos de la Euro NCAP 2026. Responsable de la coordinación de los recursos y las actividades que comprenden desde las necesidades cliente hasta la validación final (equivalentes a ASPICE): especificaciones sistema, software, safety, de ciberseguridad y electrónicas."
+    },
+    {
+      "name": "Renault",
+      "position": "ADAS System and Validation Engineer",
+      "url": "https://twitch.tv/midudev",
+      "startDate": "2022-06-01",
+      "endDate": "2023-11-01",
+      "summary": "Piloto del desarrollo, la integración y la validación del sistema ADAS Control de Crucero Adaptativo Contextual (CACC) para 5 proyectos en fase desarrollo (Captur 2024, Austral 2024, Espace 2024 y Rafale, entre otros) y 3 proyectos en vida serie (Megane E-Tech, Austral 2022 y Espace 2023) de acuerdo con los métodos de ingeniería de Renault. "
+    },
+    {
+      "name": "Renault",
+      "position": "Autonomous Driving Trainee",
+      "url": "https://twitch.tv/midudev",
+      "startDate": "2021-03-01",
+      "endDate": "2021-09-01",
+      "tasks": [
+        "Desarrollo de mapas de alta definición (High Definition Map) para un proyecto de conducción autónoma de nivel 4 (SAE).",
+        "Reestructuración de su arquitectura (red móvil, sistemas de posicionamiento GNSS, etc) para incluir un calculador 5G y desarrollar conexiones V2x.",
+        "Estudio de la seguridad funcional en el proyecto, implementando la norma ISO 26262 y SOTIF: análisis de riesgos y definición de requisitos de seguridad."
+      ]
+    }
+  ],
+  "volunteer": [
+    {
+      "organization": "Organization",
+      "position": "Volunteer",
+      "url": "https://organization.com/",
+      "startDate": "2012-01-01",
+      "endDate": "2013-01-01",
+      "summary": "Description…",
+      "highlights": [
+        "Awarded 'Volunteer of the Month'"
+      ]
+    }
+  ],
+  "education": [
+    {
+      "institution": "IMT Atlantique",
+      "url": "https://www.imt-atlantique.fr/en/study/engineering",
+      "area": "Engineering, Major in Robotics ",
+      "studyType": "Master of Science",
+      "startDate": "2019-09-01",
+      "endDate": "2022-09-01",
+      "score": "",
+      "courses": []
+    },
+    {
+      "institution": "Universidad de Valladolid",
+      "url": "https://www.tel.uva.es/en/studies/degrees/masterit.htm",
+      "area": "Telecommunications Engineering",
+      "studyType": "Bachelor's Degree & Master of Science",
+      "startDate": "2016-09-01",
+      "endDate": "2022-09-01",
+      "score": "",
+      "courses": []
+    }
+  ],
+  "awards": [
+    {
+      "title": "Award",
+      "date": "2014-11-01",
+      "awarder": "Company",
+      "summary": "There is no spoon."
+    }
+  ],
+  "certificates": [
+    {
+      "name": "Certificate",
+      "date": "2021-11-07",
+      "issuer": "Company",
+      "url": "https://certificate.com"
+    }
+  ],
+  "publications": [
+    {
+      "name": "Publication",
+      "publisher": "Company",
+      "releaseDate": "2014-10-01",
+      "url": "https://publication.com",
+      "summary": "Description…"
+    }
+  ],
+  "skills": [
+    {
+      "name": "Typescript",
+      "level": "Master",
+      "keywords": [
+        "Desarrollo Web",
+        "Frontend",
+        "Backend",
+        "Fullstack"
+      ]
+    },
+    {
+      "name": "React",
+      "level": "Avanzado",
+      "keywords": [
+        "Frontend"
+      ]
+    },
+    {
+      "name": "Tailwind",
+      "level": "Avanzado",
+      "keywords": [
+        "Frontend"
+      ]
+    },
+    {
+      "name": "NodeJS",
+      "level": "Avanzado",
+      "keywords": [
+        "Backend"
+      ]
+    },
+    {
+      "name": "Python",
+      "level": "Avanzado",
+      "keywords": [
+        "Data Structures and Algorithms",
+        "Data Science",
+        "Machine Learning",
+        "Backend",
+        "Fullstack"
+      ]
+    },
+    {
+      "name": "MongoDB",
+      "level": "Avanzado",
+      "keywords": [
+        "Bases de Datos",
+        "SQL",
+        "Almacenamiento de Datos",
+        "Backend"
+      ]
+    },
+    {
+      "name": "PostgreSQL",
+      "level": "Avanzado",
+      "keywords": [
+        "Bases de Datos",
+        "SQL",
+        "Almacenamiento de Datos",
+        "Backend"
+      ]
+    },
+    {
+      "name": "Firebase",
+      "level": "Avanzado",
+      "keywords": [
+        "Bases de Datos",
+        "SQL",
+        "Almacenamiento de Datos",
+        "Backend"
+      ]
+    },
+    {
+      "name": "Next.js",
+      "level": "Avanzado",
+      "keywords": [
+        "Desarrollo Web",
+        "Frontend",
+        "Backend",
+        "Fullstack"
+      ]
+    },
+    {
+      "name": "Astro",
+      "level": "Avanzado",
+      "keywords": [
+        "Frontend"
+      ]
+    },
+    {
+      "name": "Docker",
+      "level": "Avanzado",
+      "keywords": [
+        "DevOps"
+      ]
+    },
+    {
+      "name": "Kubernetes",
+      "level": "Avanzado",
+      "keywords": [
+        "DevOps"
+      ]
+    },
+    {
+      "name": "Git",
+      "level": "Avanzado",
+      "keywords": [
+        "Control de Versiones",
+        "Colaboración",
+        "Código Fuente"
+      ]
+    },
+    {
+      "name": "C/C++",
+      "level": "Avanzado",
+      "keywords": [
+        "Desarrollo Web",
+        "Frontend"
+      ]
+    },
+    {
+      "name": "ROS",
+      "level": "Avanzado",
+      "keywords": [
+        "Robotics"
+      ]
+    },
+    {
+      "name": "Matlab",
+      "level": "Avanzado",
+      "keywords": [
+        "Leyes de Control",
+        "Simulaciones"
+      ]
+    }
+  ],
+  "languages": [
+    {
+      "language": "Spanish",
+      "fluency": "Native speaker"
+    },
+    {
+      "language": "English",
+      "fluency": "Advanced"
+    }
+  ],
+  "interests": [
+    {
+      "name": "Wildlife",
+      "keywords": [
+        "Ferrets",
+        "Unicorns"
+      ]
+    }
+  ],
+  "references": [
+    {
+      "name": "Jane Doe",
+      "reference": "Reference…"
+    }
+  ],
+  "projects": [
+    {
+      "name": "silvia-valin.es",
+      "isActive": true,
+      "description": "Portfolio de Silvia Valin, una enfermera muy simpática que se merece un portfolio precioso.",
+      "highlights": [
+        "Web",
+        "Astro",
+        "Tailwind CSS",
+        "Vercel"
+      ],
+      "url": "https://silvia-valin.es"
+    },
+    {
+      "name": "barrec",
+      "isActive": true,
+      "description": "Un espacio para profesionales de barre. Crea clases, sin perder la  musicalidad y enseña sin perder el flujo.",
+      "highlights": [
+        "App",
+        "Node.js",
+        "Next.js",
+        "PostgreSQL"
+      ],
+      "url": "https://barrec.vercel.app"
+    },
+    {
+      "name": "Cancellati",
+      "isActive": false,
+      "description": "Cancellati es el mejor aliado para gerentes de hotel. Predicción de cancelaciones, reserva por reserva, para que tú decidas y actúes.",
+      "highlights": [
+        "App",
+        "Machine Learning",
+        "Node.js",
+        "Firebase"
+      ],
+      "url": "https://cancellati-landing.vercel.app/"
+    },
+    {
+      "name": "BingoLetes",
+      "isActive": true,
+      "description": "Imprime unos cartones y juega al bingo en familia desde casa. Deja que las voces de los personajes te alegren el día 😂",
+      "highlights": [
+        "Game",
+        "Static Web",
+        "Firebase",
+        "Astro",
+        "Javascript"
+      ],
+      "url": "https://bingoletes.web.app/",
+      "github": "https://github.com/letesdev/bingoletes"
+    },
+    {
+      "name": "Gobblets Gobblers",
+      "isActive": true,
+      "description": "Implementación del famoso juego Gobblets Gobblers, una variante del Tres en Raya. Demuestra lo que vales frente a un bot! 🕹",
+      "highlights": [
+        "Game",
+        "CLI",
+        "C/C++",
+        "Bot"
+      ],
+      "url": "https://github.com/letesdev/IMTA-PRASE-GobbletGobblers",
+      "github": "https://github.com/letesdev/IMTA-PRASE-GobbletGobblers"
+    },
+    {
+      "name": "papresa",
+      "isActive": true,
+      "description": "Aplicación completa para iOS y Android, que al final acabó siendo una página web 😋",
+      "highlights": [
+        "App",
+        "GitHub Pages",
+        "iOS",
+        "Android",
+        "Framework7"
+      ],
+      "url": "https://letesdev.github.io/papresa/",
+      "github": "https://github.com/letesdev/papresa"
+    },
+    {
+      "name": "maritIMTguard",
+      "isActive": false,
+      "description": "Software de Vigilancia Marítima para identificación de transbordos ilegales de pesca 🎣",
+      "highlights": [
+        "Python",
+        "CLI",
+        "AIS data"
+      ],
+      "url": "https://github.com/letesdev/maritIMTguard",
+      "github": "https://github.com/letesdev/maritIMTguard"
+    },
+    {
+      "name": "Simulador de Sentido Eléctrico",
+      "isActive": false,
+      "description": "Simulador para la navegación 2D de un pez en un acuario, utilizando el sentido eléctrico ⚡ que poseen algunos peces como los mormidos 🐟",
+      "highlights": [
+        "Matlab",
+        "Control",
+        "Bio-inspiración"
+      ],
+      "url": "https://github.com/letesdev/IMTA-ROBIO",
+      "github": "https://github.com/letesdev/IMTA-ROBIO"
+    }
+  ]
+}

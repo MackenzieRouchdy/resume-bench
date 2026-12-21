@@ -1,0 +1,264 @@
+%-------------------------
+% Resume in Latex
+% Author : Jake Gutierrez
+% Based off of: https://github.com/sb2nov/resume
+% License : MIT
+%------------------------
+
+\documentclass[letterpaper,11pt]{article}
+
+\usepackage{latexsym}
+\usepackage[empty]{fullpage}
+\usepackage{titlesec}
+\usepackage[usenames,dvipsnames]{color}
+\usepackage{enumitem}
+\usepackage[hidelinks, hyperfootnotes=false, pdfpagemode=UseNone]{hyperref}
+\usepackage{fancyhdr}
+\usepackage[english]{babel}
+\usepackage{fontawesome5}
+\usepackage{ragged2e}
+\usepackage[none]{hyphenat}
+\usepackage[sfdefault]{FiraSans}
+% \setlength{\multicolsep}{-3.0pt}
+\hypersetup{hidelinks}
+\setlength{\columnsep}{-1pt}
+\input{glyphtounicode}
+
+\usepackage{xcolor}
+\hypersetup{colorlinks,urlcolor=blue}
+
+%----------FONT OPTIONS----------
+% sans-serif
+% \usepackage[sfdefault]{FiraSans}
+% \usepackage[sfdefault]{roboto}
+% \usepackage[sfdefault]{noto-sans}
+% \usepackage[default]{sourcesanspro}
+
+% serif
+% \usepackage{CormorantGaramond}
+
+
+\pagestyle{fancy}
+\fancyhf{} % clear all header and footer fields
+\fancyfoot{}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+
+% Adjust margins
+\addtolength{\oddsidemargin}{-0.4in}
+\addtolength{\evensidemargin}{-0.4in}
+\addtolength{\textwidth}{1.0in}
+\addtolength{\topmargin}{-.7in}
+\addtolength{\textheight}{1.4in}
+
+\urlstyle{same}
+
+\raggedbottom
+\raggedright
+\setlength{\tabcolsep}{0in}
+
+% Sections formatting
+\titleformat{\section}{
+  \vspace{-4pt}\scshape\raggedright\large\bfseries
+}{}{0em}{}[\color{black}\titlerule \vspace{-5pt}]
+
+% Ensure that generate pdf is machine readable/ATS parsable
+\pdfgentounicode=1
+
+%-------------------------
+% Custom commands
+\newcommand{\resumeItem}[1]{
+  \item\small \raggedright{
+    {#1 \vspace{-2pt}}
+  }
+}
+
+\newcommand{\achievementItem}[1]{
+  \item\small{
+    {#1 \vspace{-6pt}}
+  }
+}
+
+\newcommand{\classesList}[4]{
+    \item\small{
+        {#1 #2 #3 #4 \vspace{-2pt}}
+  }
+}
+
+\newcommand{\resumeSubheading}[4]{
+  \vspace{-0pt}\item
+    \begin{tabular*}{1.0\textwidth}[t]{l@{\extracolsep{\fill}}r}
+      \textbf{#1} & \textbf{\small #2} \\
+      \textit{\small#3} & \textit{\small #4} \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\newResumeSubheading}[2]{
+\vspace{-2pt}\item
+    \begin{tabular*}{1.0\textwidth}[t]{l@{\extracolsep{\fill}}r}
+      \textbf{#1} & {\small #2}
+      % \textit{\small#3} & \textit{\small #4} \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeSubSubheading}[2]{
+    \item
+    \begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
+      \textit{\small\textbf{#1}} & \textit{\small#2} \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeProjectHeading}[2]{
+    \item
+    \begin{tabular*}{1.001\textwidth}{l@{\extracolsep{\fill}}r}
+      \small#1 & \textbf{\small #2} \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeSubItem}[1]{\resumeItem{#1}\vspace{-4pt}}
+
+\renewcommand\labelitemi{$\vcenter{\hbox{\tiny$\bullet$}}$}
+\renewcommand\labelitemii{$\vcenter{\hbox{\tiny$\bullet$}}$}
+
+\newcommand{\resumeSubHeadingListStart}{\begin{itemize}[leftmargin=0.0in, label={}]}
+\newcommand{\resumeSubHeadingListEnd}{\end{itemize}}
+\newcommand{\resumeItemListStart}{\justify \begin{itemize} \vspace{-1pt}}
+\newcommand{\resumeItemListEnd}{\end{itemize}\vspace{-5pt}}
+
+%-------------------------------------------
+%%%%%%  RESUME STARTS HERE  %%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+\hypersetup{pdfcreator={}, pdftoolbar=false, pdfmenubar=false}
+\begin{document}
+
+%----------HEADING----------
+% \begin{tabular*}{\textwidth}{l@{\extracolsep{\fill}}r}
+%   \textbf{\href{http://sourabhbajaj.com/}{\Large Sourabh Bajaj}} & Email : \href{mailto:sourabh@sourabhbajaj.com}{sourabh@sourabhbajaj.com}\\
+%   \href{http://sourabhbajaj.com/}{http://www.sourabhbajaj.com} & Mobile : +1-123-456-7890 \\
+% \end{tabular*}
+
+\begin{center}
+    {\Huge \scshape Jai Kumar Dewani} \\ \vspace{1pt}
+    % 123 Street Name, Town, State 12345 \\ 
+\small 9340422023 \quad \textbullet \quad
+\href{mailto:jai.dewani.99@gmail.com}{jai.dewani.99@gmail.com} \quad \textbullet \quad
+\href{https://www.linkedin.com/in/jai-dewani/}{linkedin.com/in/jai-dewani} \quad \textbullet \quad
+\href{https://github.com/jai-dewani}{github.com/jai-dewani}
+        
+    % \small \raisebox{-0.1\height}\faPhone\ 9340422023 ~ 
+    % \raisebox{-0.2\height}\faEnvelope\ \href{mailto:jai.dewani.99@gmail.com}{ jai.dewani.99@gmail.com} ~ 
+    % \raisebox{-0.2\height}\faLinkedin\ \href{https://www.linkedin.com/in/jai-dewani/}{ linkedin.com/in/jai-dewani}  ~
+    % \raisebox{-0.2\height}\faGithub\ \href{https://github.com/jai-dewani}{ github.com/jai-dewani}
+    % \vspace{-8pt}
+\end{center}
+
+
+\section{Summary}
+Senior .NET engineer with 5 years in high-reliability, safety-critical software at Carl Zeiss. Strong foundations in systems design, concurrent programming, and CI/CD. Bringing the rigour of medical-device development to product engineering teams.
+
+
+ \vspace{-6pt}
+
+%-----------EXPERIENCE-----------
+\section{Experience}
+\resumeSubHeadingListStart
+
+\newResumeSubheading
+    {Carl Zeiss - Vision Care R\&D and Technologies}{Bengaluru, Karnataka, India}
+    % {Senior Software Design Engineer \quad | \quad Software Design Engineer \quad | \quad Software Engineer}{June 2021 -- Present}
+    \vspace{-14pt}
+    % Senior Software Design Engineer
+    \resumeSubSubheading{Senior Software Design Engineer}{Jan 2026 -- Present}
+    \resumeItemListStart
+        \resumeItem{Leading Refraction Platform architecture and feature roadmap, ensuring extensible and scalable long-term platform design.}
+        % \resumeItem{Driving product–engineering alignment to deliver next-generation optometry solutions.}
+        \resumeItem{Built an async event-queue command-coalescing system to merge high-frequency user interactions, cutting hardware execution time by \textbf{90\%} and improving UX.}
+        \resumeItem{On-boarded developers to the Refraction Platform codebase, designing ramp-up guides and pairing sessions that reduced time-to-first commit from 6 weeks to 2.}
+        % \resumeItem{Authored medical-system integration documentation to streamline release processes and reduce cross-team ambiguity.}
+    \resumeItemListEnd
+
+    % Software Design Engineer
+    \resumeSubSubheading{Software Design Engineer}{July 2022 -- Dec 2025}
+    \resumeItemListStart
+        \resumeItem{Owned VISUCORE R1.1 delivery end-to-end, coordinating across \textbf{4 cross-functional teams} (software, testing, product, hardware).}
+        \resumeItem{Implemented hybrid encryption for token exchange with the Password Manager, enabling secure credential handling across Zeiss Vision devices in a \textbf{zero-trust environment}.}
+        \resumeItem{Designed versioned ASP.NET Core REST APIs with JWT authentication, backed by EF Core and MySQL, serving the Angular frontend for Password Manager System.}
+        % \resumeItem{Built a C++ interop wrapper that stabilized hardware communication and reduced integration effort by 35\%.}
+        \resumeItem{Introduced Redis-based caching and query optimizations, improving response times by 22\%.}
+        \resumeItem{Implemented API Gateway patterns for routing, authentication, and throttling.}
+        \resumeItem{Designed the asynchronous Refraction module with mutual-exclusion and atomic command guarantees, improving workflow performance by \textbf{28\%} and reducing concurrency-related bugs.}
+        \resumeItem{Modernized and maintained core components of medical software platforms while migrating from .NET Framework to .NET 8, decoupling \textbf{30+ modules} and improving startup time by \textbf{22\%} through lazy dependency resolution.}
+        \resumeItem{Built reusable Angular component library with RxJS-driven data streams and observable-based state management for real-time hardware measurement display.}
+        % \resumeItem{Owned migration of 30+ legacy .NET Framework 4.8 modules to .NET 8, reducing startup time by 22\% and improving security posture.}
+        % \resumeItem{Engineered a robust system restart notification, improving UX system observability and reliability.}
+        % \resumeItem{Designed and built reusable Angular component library using RxJS Observables for the VISUCORE refraction workflow UI, enforcing unidirectional data flow and reducing duplication across 8+ feature modules.}
+        % \resumeItem{Orchestrated the design of an asynchronous Refraction module, improving workflow performance by 28\%.}
+        % \resumeItem{Introduced lock-and-release mutual-exclusion atomic command execution guarantees, simplifying concurrent workflows and reducing developer cognitive load.}
+    \resumeItemListEnd
+
+    % Software Engineer
+    \resumeSubSubheading{Software Engineer}{June 2021 -- June 2022}
+    \resumeItemListStart
+        \resumeItem{Refactored legacy hardware command layer using the Command and Chain-of-Responsibility patterns, introducing atomic execution guarantees and eliminating race conditions across concurrent workflows.}
+        \resumeItem{Improved engineering velocity by upgrading mocking infrastructure, cutting test runtime by 80\% and reducing reliance on 3rd-party services.}
+        \resumeItem{Integrated gRPC for IPC between services, reducing coupling and enabling parallel development across modules.}
+        \resumeItem{Maintained and extended Azure DevOps CI/CD pipelines with MSBuild, SonarQube static analysis, and Blackduck dependency scanning gates, enforcing quality standards on every merge.}
+        % \resumeItem{Drove alignment across software, hardware, and product teams to establish clean, extensible API contracts}
+        
+    \resumeItemListEnd
+
+\resumeSubHeadingListEnd
+
+%-----------EDUCATION-----------
+\section{Education}
+  \resumeSubHeadingListStart
+    \resumeSubheading
+      {International Institute of Information Technology, Naya Raipur}{August 2017 -- June 2021}
+      {Bachelor of Technology in Computer Science}{Naya Raipur, Chhattisgarh India}
+  \resumeSubHeadingListEnd
+
+
+%-----------PROJECTS-----------
+% \section{Projects}
+%     \resumeSubHeadingListStart
+%         \newResumeSubheading
+%             {\textbf{Password Manager System} $|$ \emph{C\#}}{Mar 2025 - Sep 2025}
+%             \resumeItemListStart
+
+%             \resumeItemListEnd
+%         \resumeProjectHeading
+%             {\textbf{Subjective Refraction Platform} $|$ \emph{C\#, Angular}  $|$ \href{https://www.zeiss.com/vision-care/int/eye-care-professionals/equipment/refraction/combined-refraction-unit.html}{VISUCORE Product Page}}{Jan 2021 - Current}
+%             \resumeItemListStart
+
+%             \resumeItemListEnd
+%     \resumeSubHeadingListEnd
+
+%
+%-----------PROGRAMMING SKILLS-----------
+\section{Technical Skills}
+ \begin{itemize}[leftmargin=0.15in, label={}]
+    {\item{
+     \textbf{Languages}{: C\#, Python, JavaScript, TypeScript } \\
+     \vspace{1pt}
+     \textbf{Frameworks}{: .NET 8, .NET Framework, ASP.NET, WPF, NUnit, gRPC, Angular} \\
+     \vspace{1pt}
+     \textbf{Developer Tools}{: Azure, MSBuild, MySQL, SonarQube, Blackduck, IRIUS Risk, Docker, GitHub Actions, CI/CD} \\
+    }}
+ \end{itemize}
+ \vspace{-16pt}
+
+
+
+%-----------INVOLVEMENT---------------
+\section{Achievements}
+\begin{itemize}[leftmargin=0.2in]
+  \achievementItem{Recognized with \textbf{Ownership Spirit} award 2025 for leading resolution of high-impact customer blocking issues.}
+  \achievementItem{Speaker at FOSS Conference on Zeiss's open-source strategy; presented gRPC adoption patterns to Zeiss-wide developer audience via internal Community of Practice.}
+  \achievementItem{Contributed to open-source projects including \textit{Excalidraw} and \textit{Microsoft PowerToys}.}
+  % \achievementItem{Mentored and judged 100+ teams at national hackathons including HackCBS, HackOn, and DotSlash.}
+  \achievementItem{Qualified \textbf{ACM ICPC Regionals} (Top 100 Nationwide across 2019–2020).}
+\end{itemize}
+
+
+\end{document}
+\phantom{}

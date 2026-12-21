@@ -1,0 +1,250 @@
+{
+  "$schema": "https://raw.githubusercontent.com/jsonresume/resume-schema/v1.0.0/schema.json",
+  "basics": {
+    "name": "Edson Samuel Jr.",
+    "label": "A Software Developer",
+    "image": "",
+    "email": "samuedson@gmail.com",
+    "phone": "+5581986434064",
+    "url": "https://mstred.net",
+    "summary": "",
+    "location": {
+      "countryCode": "BR",
+      "address": "Brazil"
+    },
+    "profiles": [
+      {
+        "network": "LinkedIn",
+        "username": "edson-samuel-jr-47b51b14",
+        "url": "https://www.linkedin.com/in/edson-samuel-jr-47b51b14/"
+      },
+      {
+        "network": "Twitter",
+        "username": "mstred",
+        "url": "https://twitter.com/mstred"
+      }
+    ]
+  },
+  "work": [
+    {
+      "name": "Tribunal Regional Federal da 5ª Região - TRF5",
+      "position": "Information Systems Development Technician",
+      "startDate": "2026-08-20",
+      "highlights": [],
+      "summary": "",
+      "url": "https://www.linkedin.com/company/tribunal-regional-federal-da-5%C2%AA-regi%C3%A3o/",
+      "location": "Recife, Pernambuco, Brazil"
+    },
+    {
+      "name": "Serpro",
+      "position": "Technology Analyst",
+      "startDate": "2024-06-12",
+      "endDate": "2026-08-19",
+      "highlights": [],
+      "summary": "Work on software development tasks for the eSocial web system through the use of .NET Framework 4.8 and .NET 8 platform technologies with SQL Server databases for backend modules, while using React library for frontend modules.\n\nContribution through refactoring tasks, setting up a CI/CD template for reuse among the project repositories in the GitLab CI platform and occasional use of PowerShell scripts for task automation.\n\nUse of Infrastructure as Code technique to provision internal resources through OpenTofu/Terraform modules.\n\nSupport in building a Keycloak‑based authentication and authorization platform, featuring an administrative portal crafted with Angular and the Federal Government design system (govbr-ds) for the frontend and supported by Spring Boot on the backend.",
+      "url": "https://www.linkedin.com/company/serpro/",
+      "location": "Recife, Pernambuco, Brazil"
+    },
+    {
+      "name": "Fade-UFPE",
+      "position": "DevOps Engineer",
+      "startDate": "2024-02-28",
+      "endDate": "2024-06-04",
+      "highlights": [],
+      "summary": "Use of Bitbucket Pipelines to provide continuous delivery for a Laravel/PHP software, deploying it with containers running on Akamai/Linode-based VM instances. Configuration of a scheduled backup routine for a MongoDB database, along with a restore procedure.\n\nInfrastructure management on a project using Vue/JavaScript (frontend) and Django/Python (backend), applying OpenTofu/Terraform-based resources to provision cloud-native environments on AWS. The service architecture includes EKS clusters, S3 buckets, as well as ElastiCache and RDS databases.",
+      "url": "https://www.linkedin.com/company/fade-ufpe/",
+      "location": "Recife, Pernambuco, Brazil"
+    },
+    {
+      "name": "CESAR",
+      "position": "Software Engineer",
+      "startDate": "2014-01-31",
+      "endDate": "2023-12-31",
+      "highlights": [],
+      "summary": "2018-2023\n\nCollaboration on defining a platform foundation for infrastructure tooling using Ansible playbooks and roles to manage hundreds of Linux virtual machines running on an OpenStack private cloud. Support for teams developing applications using PHP/Symfony-based web apps running with MySQL and PostgreSQL databases. Administration of a Jenkins instance used by 10 to 20 project teams, offering support on Jenkinsfile scripts for their project jobs.\n\nDevelopment of software solutions using Groovy/Grails stack, along with platform automation using tools such as Ansible for environment provisioning and Jenkins for Continuous Integration builds.\n\n2015-2018\n\nContribution to the development of a web app using PHP/httpd as a server-side platform, Composer-based dependency management and Backbone/Marionette as the front-end framework. Project developed using Continuous Integration tools such as TeamCity CI for automated builds, along with Docker and Docker Compose in order to deploy the whole stack.\n\n2014-2015\n\nParticipation in a game dev project for Smart TVs with the use of technologies like Phaser.js and Unity SDK.\n\nWeb app development using Java Platform, Spring Framework and PostgreSQL for the back-end stack, and as for the front-end side, adoption of popular web libraries such as Handlebars.js and Bootstrap.",
+      "url": "https://www.linkedin.com/company/cesar/",
+      "location": "Recife, Pernambuco, Brazil"
+    },
+    {
+      "name": "Accenture",
+      "position": "Programmer",
+      "startDate": "2013-05-31",
+      "endDate": "2014-01-31",
+      "highlights": [],
+      "summary": "Data Integration and Compensation Management based on Informatica PowerCenter suite for ETL processing and Callidus Software TrueComp Manager tools. Contribution on expansion and moving from project's early consulting services to the HPD (High Performance. Delivered) software house process.",
+      "url": "https://www.linkedin.com/company/accenture/",
+      "location": "Recife, Pernambuco, Brazil"
+    },
+    {
+      "name": "Tribunal de Justiça de Pernambuco",
+      "position": "Software Architecture - Intern",
+      "startDate": "2012-03-31",
+      "endDate": "2012-12-31",
+      "highlights": [],
+      "summary": "Implementation of enterprise-grade software solutions using Java EE platform and Oracle Fusion Middleware. Research and development focused on prospecting new technologies to improve the actual systems architecture.",
+      "url": "https://www.linkedin.com/company/tribunal-de-justi-a-de-pernambuco/",
+      "location": "Recife, Pernambuco, Brazil"
+    },
+    {
+      "name": "Capital Login / Kurier",
+      "position": "Software Development - Intern",
+      "startDate": "2010-11-30",
+      "endDate": "2011-04-30",
+      "highlights": [],
+      "summary": "Development of IT solutions based on .NET Framework applications, implemented in Visual Basic .NET language and using tools for manipulating databases in SQL Server.",
+      "url": "https://www.linkedin.com/company/capital-login/",
+      "location": "Recife, Pernambuco, Brazil"
+    }
+  ],
+  "volunteer": [],
+  "education": [
+    {
+      "institution": "Faculdades Integradas Barros Melo - AESO",
+      "area": "Information Systems",
+      "studyType": "BSc",
+      "startDate": "2009-12-31",
+      "endDate": "2012-12-31",
+      "score": "",
+      "courses": []
+    }
+  ],
+  "awards": [],
+  "certificates": [
+    {
+      "name": "Web Development Fundamentals - Microsoft Technology Associate",
+      "issuer": "Microsoft",
+      "endDate": "2015-07-31",
+      "startDate": "2011-06-30"
+    },
+    {
+      "name": "Foundational C# with Microsoft",
+      "issuer": "freeCodeCamp",
+      "startDate": "2025-05-01",
+      "url": "https://freecodecamp.org/certification/mstred/foundational-c-sharp-with-microsoft"
+    }
+  ],
+  "publications": [],
+  "skills": [
+    {
+      "name": ".NET",
+      "level": "",
+      "keywords": []
+    },
+    {
+      "name": "Ansible",
+      "level": "",
+      "keywords": []
+    },
+    {
+      "name": "Docker",
+      "level": "",
+      "keywords": []
+    },
+    {
+      "name": "Jenkins",
+      "level": "",
+      "keywords": []
+    },
+    {
+      "name": "CSS",
+      "level": "",
+      "keywords": []
+    },
+    {
+      "name": "Git",
+      "level": "",
+      "keywords": []
+    },
+    {
+      "name": "GitLab CI",
+      "level": "",
+      "keywords": []
+    },
+    {
+      "name": "Groovy",
+      "level": "",
+      "keywords": []
+    },
+    {
+      "name": "HTML",
+      "level": "",
+      "keywords": []
+    },
+    {
+      "name": "Java",
+      "level": "",
+      "keywords": []
+    },
+    {
+      "name": "JavaScript",
+      "level": "",
+      "keywords": []
+    },
+    {
+      "name": "Kubernetes",
+      "level": "",
+      "keywords": []
+    },
+    {
+      "name": "Linux",
+      "level": "",
+      "keywords": []
+    },
+    {
+      "name": "macOS",
+      "level": "",
+      "keywords": []
+    },
+    {
+      "name": "PHP",
+      "level": "",
+      "keywords": []
+    },
+    {
+      "name": "PostgreSQL",
+      "level": "",
+      "keywords": []
+    },
+    {
+      "name": "React",
+      "level": "",
+      "keywords": []
+    },
+    {
+      "name": "SQL Server",
+      "level": "",
+      "keywords": []
+    },
+    {
+      "name": "Terraform",
+      "level": "",
+      "keywords": []
+    }
+  ],
+  "languages": [
+    {
+      "fluency": "Full Professional",
+      "language": "English"
+    },
+    {
+      "fluency": "Native Speaker",
+      "language": "Portuguese"
+    }
+  ],
+  "interests": [],
+  "references": [
+    {
+      "name": "João Paulo Miranda",
+      "reference": "I worked with Edson for many years and I had the opportunity to learn a lot with him, besides he has a huge technical knowledge and applies the best practices in his delivers, he helps the whole team to achieve the goals.\nI strongly recommend Edson as DevOps/Software Engineer, in both roles he will do an amazing work."
+    },
+    {
+      "name": "Erick Simões",
+      "reference": "Edson é o mais completo e competente profissional da área de T.I. que já conheci. Além de dominar as mais diversas tecnologias está sempre disposto a ensinar. Seu caráter impecável faz dele um exemplo a ser seguido."
+    }
+  ],
+  "projects": [],
+  "meta": {
+    "version": "v1.0.0",
+    "canonical": "https://github.com/jsonresume/resume-schema/blob/v1.0.0/schema.json"
+  }
+}

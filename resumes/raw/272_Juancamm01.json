@@ -1,0 +1,243 @@
+{
+  "basics": {
+    "name": "Juan Carlos Medina Meneses",
+    "label": "Frontend Developer",
+    "image": "https://ii.ct-stc.com/4/logos/candidates/2023/04/28/080824thumbnail.jpeg",
+    "email": "Juancmm88@gmail.com",
+    "phone": "+56 9 45766111",
+    "url": "juancamm01.netlify.app",
+    "summary": "Desarrollador Web con alta motivación y compromiso, resido en Santiago de Chile. Mi pasión por la tecnología me impulsa al aprendizaje constante y la mejora continua. He desarrollado sólidas habilidades en frontend y backend a través de proyectos personales y colaborativos, donde he demostrado mi capacidad técnica y de resolución de problemas. Busco una oportunidad para seguir creciendo profesionalmente y aportar valor real al equipo. Estoy preparado para enfrentar nuevos desafíos y contribuir desde el primer día con mi dedicación, conocimientos técnicos y ganas de hacer la diferencia.",
+    "location": {
+      "address": "San Eugenio 509",
+      "postalCode": "7750000",
+      "city": "Santiago",
+      "countryCode": "CL",
+      "region": "Region Metropolitana"
+    },
+    "profiles": [
+      {
+        "network": "LinkedIn",
+        "username": "Juancmm01",
+        "url": "https://www.linkedin.com/in/juancmm01/"
+      },
+      {
+        "network": "X",
+        "username": "Juancmm01",
+        "url": "https://x.com/Juancmm01"
+      },
+      {
+        "network": "GitHub",
+        "username": "Juancamm01",
+        "url": "https://github.com/Juancamm01"
+      }
+    ]
+  },
+  "work": [
+    {
+      "name": "Restaurantes: Brunapoli, El Madrileño, Prima Bar, El Autor",
+      "position": "Cargo: Jefe De Barra, Bartender",
+      "url": null,
+      "startDate": "2018-09-04",
+      "endDate": "2025-06-10",
+      "summary": "Encargado de la atención al cliente en barra, preparación de insumos y bebidas para la venta al público. Responsable de la gestión de inventario y control de pedidos y suministros del área. Coordinación de horarios y supervisión del personal de barra, asegurando un servicio eficiente y de calidad.",
+      "highlights": [
+        ""
+      ]
+    },
+    {
+      "name": "Claro Telecomunicaciones",
+      "position": "Agente Telefónico Call Center",
+      "url": null,
+      "startDate": "2018-02-01", 
+      "endDate": "2018-04-30",
+      "summary": "Encargado de la atención al cliente, venta de planes de telefonía móvil y cumplimiento de metas comerciales. Responsable del seguimiento postventa, retroalimentación sobre el estado de los servicios contratados y gestión oportuna de solicitudes para garantizar la satisfacción del cliente.",
+      "highlights": [
+        ""
+      ]
+    },
+    {
+      "name": "Tribunal Supremo De Justicia (TSJ)",
+      "position": "Soporte Técnico Informatico",
+      "url": null,
+      "startDate": "2015-09-01",
+      "endDate": "2017-11-30",
+      "summary": "Encargado de la reparación y mantenimiento de hardware y software, incluyendo la actualización de sistemas operativos y configuración de redes. Elaboración de reportes técnicos y seguimiento detallado de cada equipo intervenido para asegurar un funcionamiento óptimo y trazabilidad del servicio.",
+      "highlights": [
+        ""
+      ]
+    }
+  ],
+  "education": [
+    {
+    "institution": "FreeCodeCamp",
+    "url": "https://www.freecodecamp.org/",
+    "area": "Full Stack Developer",
+    "studyType": "Porgramacion",
+    "startDate": "2025-04-01",
+    "endDate": null,
+    "score": "24hrs",
+    "courses": [
+      ""
+    ]
+  },
+  {
+    "institution": "Udemy",
+    "url": "https://www.Udemy.com",
+    "area": "JavaScript",
+    "studyType": "Porgramacion",
+    "startDate": "2025-01-24",
+    "endDate": "2025-04-30",
+    "score": "24hrs",
+    "courses": [
+      ""
+    ]
+  },
+  {
+    "institution": "Platzi",
+    "url": "https://platzi.com/",
+    "area": "Git y Github",
+    "studyType": "Porgramacion",
+    "startDate": "2023-04-07",
+    "endDate": "2023-06-07",
+    "score": "24hrs",
+    "courses": [
+      ""
+    ]
+  },
+  {
+    "institution": "Udemy",
+    "url": "https://www.Udemy.com",
+    "area": "Python",
+    "studyType": "Porgramacion",
+    "startDate": "2022-04-07",
+    "endDate": "2022-06-07",
+    "score": "24hrs",
+    "courses": [
+      ""
+    ]
+  },
+  {
+    "institution": "Universidad de Tecnología Antonio José de Sucre",
+    "url": "http://www.uts.edu.ve/",
+    "area": "Tectico Superior en Informática",
+    "studyType": "tecnico",
+    "startDate": "2008-04-07",
+    "endDate": "2012-06-07",
+    "score": "24hrs",
+    "courses": [
+      ""
+    ]
+  }
+],
+  "certificates": [
+    {
+    "name": "Curso Profesional De Git y Github",
+    "date": "2023-04-10",
+    "issuer": "Platzi",
+    "url": "https://platzi.com/p/juancmm88/curso/1557-course/diploma/detalle/"
+  },
+    {
+    "name": "Programacion En Python3",
+    "date": "2022-11-07",
+    "issuer": "Udemy",
+    "url": "https://udemy-certificate.s3.amazonaws.com/image/UC-1b122919-e57a-49d2-9c21-01652fbad7d2.jpg"
+  }
+  
+],
+
+
+  "skills": [
+    {
+      "name": "HTML",
+      "level": "Master",
+      "keywords": [
+        "Desarrollo Web", "Frontend"
+      ]
+    },
+    {
+      "name": "CSS",
+      "level": "Master",
+      "keywords": [
+        "Desarrollo Web", "Frontend", "Diseño Responsive"
+      ]
+    },
+    {
+      "name": "JavaScript",
+      "level": "Master",
+      "keywords": [
+        "Desarrollo Web", "Frontend", "Backend", "Fullstack"
+      ]
+    },
+    {
+      "name": "Git",
+      "level": "Avanzado",
+      "keywords": [
+        "Control de Versiones", "Colaboración", "Código Fuente"
+      ]
+    },
+    {
+      "name": "GitHub",
+      "level": "Avanzado",
+      "keywords": [
+        "Control de Versiones", "Colaboración", "Código Fuente", "Git"
+      ]
+    },
+    {
+      "name": "Next.js",
+      "level": "Avanzado",
+      "keywords": [
+        "Desarrollo Web", "Frontend", "React Framework", "SSR", "Static Generation"
+      ]
+    },
+    {
+      "name": "React",
+      "level": "Avanzado",
+      "keywords": [
+        "Desarrollo Web", "Frontend", "JavaScript Library", "UI"
+      ]
+    },
+    {
+      "name": "Astro",
+      "level": "Avanzado",
+      "keywords": [
+        "Desarrollo Web", "Frontend", "Astro Framework", "Static Generation"
+      ]
+    }
+  ],
+
+
+  "projects": [
+    {
+      "name": "Invexis App",
+      "isActive": true,
+      "description": "va hacer una aplicacion web para hacer inventarios de productos de un restaurante o bar",
+      "highlights": [
+        "En desarrollo"
+      ],
+      "url":"https://bright-cheesecake-9c3654.netlify.app/",
+      "github": "https://github.com/Juancamm01/Invexis-app"
+    },
+    {
+      "name": "Calculadora",
+      "isActive": true,
+      "description": "Calculadora web simple para realizar operaciones matemáticas básicas",
+      "highlights": [
+        "finalizado",
+        "JavaScript"
+      ],
+      "url": "https://tangerine-nougat-f6671f.netlify.app/",
+      "github": "https://github.com/Juancamm01/Calculadora"
+    },
+    {
+      "name": "Catalogo de peliculas",
+      "isActive": true,
+      "description": "Aplicacion para buscar peliculas acorde a tu edad",
+      "highlights": [
+        "finalizado",
+        "JavaScript"
+      ],
+      "url": "https://wonderful-crepe-20ecac.netlify.app/",
+      "github": "https://github.com/Juancamm01/Catalogo-Peliculas"
+    }
+  ]
+}

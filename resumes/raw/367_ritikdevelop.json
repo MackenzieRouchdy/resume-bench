@@ -1,0 +1,469 @@
+{
+  "analyticsCode": "",
+  "basics": {
+    "name": "Ritik Rana",
+    "label": "Software Developer",
+    "animated_main_label": "Developer",
+    "animated_secondary_initial_label": "Software",
+    "animated_secondary_final_label": "fullstack",
+    "image": "./avatar.png",
+    "email": "hrithikrana216@gmail.com",
+    "url": "https://ritikrana.com",
+    "summary": "Accomplished technology professional with a solid track record of leadership and expertise in DHTML, CSS, and JavaScript, seeking a Software Engineer role at Vriksh Consultancy in Delhi.",
+    "theme": "platinum",
+    "location": {
+      "address": "New Delhi",
+      "city": "Delhi",
+      "countryCode": "IN",
+      "region": "India"
+    },
+    "profiles": [
+      {
+        "network": "GitHub",
+        "icon": "mdi:github",
+        "color": "#929AAB",
+        "username": "@ritik_Rana",
+        "url": "https://github.com/ritikdevelop"
+      },
+      {
+        "network": "Email",
+        "icon": "ri:mail-fill",
+        "color": "#D44638",
+        "username": "@ritik_Rana",
+        "url": "mailto:hrithikrana216@gmail.com"
+      },
+       {
+        "network": "LinkedIn",
+        "icon": "ri:linkedin-box-fill",
+        "color": "#0A66C2",
+        "username": "Ritik Rana",
+        "url": "https://www.linkedin.com/in/ritik-rana-37aa0b232/"
+      }
+    ]
+  },
+  "work": [
+    {
+      "name": "Vriksh Consulting Pvt. Ltd.",
+      "position": "Software Developer",
+      "location_type": "Onsite",
+      "location": "IN",
+      "url": "https://vrikshconsulting.com/",
+      "startDate": "2025-01-02",
+      "endDate": null,
+      "summary": "Develop End-to-End Web Applications: Designed and implemented full-stack web solutions, ensuring seamless integration between front-end and back-end components.",
+      "responsibilities": [
+        "Develop End-to-End Web Applications: Designed and implemented full-stack web solutions, ensuring seamless integration between front-end and back-end components.",
+        "API Development and Integration: Created RESTful APIs and integrated third-party services to enable seamless data communication between systems.",
+        "Testing and Debugging: Wrote unit, integration, and end-to-end tests to ensure application functionality and performance, identifying and fixing issues promptly.",
+        "Database Management: Designed and maintained relational and non-relational databases, such as MySQL, PostgreSQL, or MongoDB, to ensure efficient data storage and retrieval."
+      ],
+      "skills": {
+        "React": "simple-icons:react",
+        "MUI": "simple-icons:mui",
+        "React Hook Form": "simple-icons:reacthookform",
+        "React Query": "simple-icons:reactquery",
+        "JavaScript ": "simple-icons:javascript",
+        "React Native": "simple-icons:react",
+        "TypeScript": "simple-icons:typescript",
+        "CSS3": "ri:css3-fill",
+        "Git": "mdi:git",
+        "GitHub": "mdi:github"
+      }
+    },
+    {
+      "name": "Vani Kabir Multiverse",
+      "position": "Full-Stack Developer",
+      "location_type": "Onsite",
+      "location": "IN",
+      "url": "https://www.vanikabirmultiverse.com/",
+      "startDate": "2024-08-03",
+      "endDate": "2025-01-01",
+      "summary": "Led front-end development for a full-stack eCommerce platform built for a  Healing & Energy brand. Implemented core features like order management, secure payment integration, and responsive UI for seamless user experience.",
+
+      "responsibilities": [
+        "Built and maintained both front-end and back-end components of a production-ready eCommerce web app using modern web technologies.",
+        "Focused on building scalable, responsive, and maintainable front-end features, ensuring high performance and usability.",
+        "Integrated payment gateways and developed order management features to support real-time order processing.",
+        "Collaborated with clients and team members to align technical solutions with business needs.",
+        "Ensured clean, modular code and implemented best practices for performance optimization and maintainability.",
+        "Developed and connected RESTful APIs to handle key business logic and data flow between client and server."
+      ],
+
+      "skills": {
+        "Shopify": "simple-icons:shopify",
+        "HTML5": "simple-icons:html5",
+        "CSS3": "ri:css3-fill",
+        "Tailwind": "mdi:tailwind",
+        "Bootstrap": "simple-icons:bootstrap",
+        "JavaScript ": "simple-icons:javascript",
+        "TypeScript": "simple-icons:typescript",
+        "Next-Js": "simple-icons:nextdotjs",
+        "React": "simple-icons:react",
+        "NodeJS": "ri:nodejs-line",
+        "Redux": "simple-icons:redux",
+        "Git": "mdi:git",
+        "GitHub": "mdi:github"
+      }
+    },
+    {
+      "name": "Hope EK ASHA",
+      "position": "Full-Stack Developer",
+      "location_type": "Onsite",
+      "location": "IN",
+      "url": "https://www.hopeekasha.org/",
+      "startDate": "2023-05-01",
+      "endDate": "2024-08-31",
+      "summary": "Develop End-to-End Web Applications: Designed and implemented full-stack web solutions, ensuring seamless integration between front-end and back-end components.",
+
+      "responsibilities": [
+        "Developing an innovative algorithm that improved data processing speeds by 25%. ",
+        "Focused on building scalable, responsive, and maintainable front-end features, ensuring high performance and usability.",
+        "Integrated payment gateways and developed order management features to support real-time order processing.",
+        "Collaborated with clients and team members to align technical solutions with business needs.",
+        "Ensured clean, modular code and implemented best practices for performance optimization and maintainability.",
+        "Technology trends: Stay on top of technology trends and developments. "
+      ],
+
+      "skills": {
+        "HTML5": "simple-icons:html5",
+        "CSS3": "ri:css3-fill",
+        "Tailwind": "mdi:tailwind",
+        "Bootstrap": "simple-icons:bootstrap",
+        "JavaScript ": "simple-icons:javascript",
+        "TypeScript": "simple-icons:typescript",
+        "Next-Js": "simple-icons:nextdotjs",
+        "React": "simple-icons:react",
+        "NodeJS": "ri:nodejs-line",
+        "Redux": "simple-icons:redux",
+        "Git": "mdi:git",
+        "GitHub": "mdi:github"
+      }
+    }
+  ],
+  "education": [
+    {
+      "institution": "Indira Gandhi National Open University, Delhi",
+      "area": "Bachelor of Computer Application",
+      "studyType": "Bachelor of Technology",
+      "startDate": "2023-08-01",
+      "endDate": "2026-06-30",
+      "gpa": "8.1",
+      "courses": [
+        "Data Structures and Algorithms",
+        "Database Management Systems",
+        "Operating Systems",
+        "Computer Networks",
+        "Web Development",
+        "Software Engineering"
+      ]
+    },
+    {
+      "institution": "Ram Lakhan Singh Yadav College",
+      "area": "Science",
+      "studyType": "High School",
+      "startDate": "2021-06-01",
+      "endDate": "2023-05-31",
+      "gpa": "65%",
+      "courses": []
+    }
+  ],
+  "certificates": [
+    {
+      "name": "React JS",
+      "issuer": "HackerRank",
+      "issueDate": "2026-01-01",
+      "url": "https://www.hackerrank.com/certificates/iframe/1bafc2bf8b5f"
+    },
+    {
+      "name": "Docker",
+      "issuer": "HackerRana",
+      "issueDate": "2024-05-01",
+      "url": "https://www.simplilearn.com/skillup-certificate-landing?token=eyJjb3Vyc2VfaWQiOiIxNzQxIiwiY2VydGlmaWNhdGVfdXJsIjoiaHR0cHM6XC9cL2NlcnRpZmljYXRlcy5zaW1wbGljZG4ubmV0XC9zaGFyZVwvdGh1bWJfNTkzNjEyOF8xNzE2NjEyMjYwLnBuZyIsInVzZXJuYW1lIjoiUml0aWsgUmFuYSJ9&utm_source=shared-certificate&utm_medium=lms&utm_campaign=shared-certificate-promotion&referrer=https%3A%2F%2Flms.simplilearn.com%2Fcourses%2F4231%2FGetting-Started-with-Docker%2Fcertificate%2Fdownload-skillup&%24web_only=true&_branch_match_id=1459160840955426919&_branch_referrer=H4sIAAAAAAAAA8soKSkottLXL87MLcjJ1EssKNDLyczL1k%2FVNzU0dg%2ByMCsJ9kqyrytKTUstKsrMS49PKsovL04tsvUBqkpN8cwDAProWxZBAAAA"
+    },
+    {
+      "name": "Software Engineer",
+      "issuer": "HackerRank",
+      "issueDate": "2024-01-01",
+      "url": "https://www.hackerrank.com/certificates/5e4e258fbd90"
+    },
+    {
+      "name": "Data Structures and Algorithms",
+      "issuer": "Internship Studio",
+      "issueDate": "2024-01-01",
+      "url": "https://www.linkedin.com/in/ritik-rana-37aa0b232/overlay/Certifications/1637947874/treasury/?profileId=ACoAADorpE4BZis3c_3uEIRymvYfmXpUzHuV1hQ"
+    },
+    {
+      "name": "JavaScript",
+      "issuer": "Geekster",
+      "issueDate": "2024-01-01",
+      "url": "https://www.linkedin.com/in/ritik-rana-37aa0b232/overlay/Certifications/538223224/treasury/?profileId=ACoAADorpE4BZis3c_3uEIRymvYfmXpUzHuV1hQ"
+    }
+  ],
+  "skills": [
+    {
+      "name": "HTML",
+      "icon": "simple-icons:html5",
+      "level": "Advanced",
+      "keywords": ["Web Development", "Frontend"]
+    },
+    {
+      "name": "CSS",
+      "icon": "ri:css3-fill",
+      "level": "Advanced",
+      "keywords": ["Web Development", "Frontend", "Responsive Design"]
+    },
+    {
+      "name": "Tailwind",
+      "icon": "mdi:tailwind",
+      "level": "Advanced",
+      "keywords": [
+        "Web Development",
+        "Frontend",
+        "CSS Framework",
+        "Responsive Design"
+      ]
+    },
+    {
+      "name": "Bootstrap",
+      "icon": "simple-icons:bootstrap",
+      "level": "Intermediate",
+      "keywords": [
+        "Web Development",
+        "Frontend",
+        "CSS Framework",
+        "Responsive Design"
+      ]
+    },
+    {
+      "name": "JavaScript",
+      "icon": "simple-icons:javascript",
+      "level": "Advanced",
+      "keywords": ["Web Development", "Frontend", "Backend", "Fullstack"]
+    },
+    {
+      "name": "TypeScript",
+      "icon": "simple-icons:typescript",
+      "level": "Advanced",
+      "keywords": [
+        "Web Development",
+        "Frontend",
+        "Backend",
+        "JavaScript Superset"
+      ]
+    },
+    {
+      "name": "Next-Js",
+      "icon": "simple-icons:nextdotjs",
+      "level": "Advanced",
+      "keywords": ["Web Development", "Frontend", "SSR", "Static Generation"]
+    },
+    {
+      "name": "React",
+      "icon": "simple-icons:react",
+      "level": "Advanced",
+      "keywords": ["Web Development", "Frontend", "Static Generation"]
+    },
+    {
+      "name": "React-Native",
+      "icon": "simple-icons:react",
+      "level": "Advanced",
+      "keywords": ["App Development", "Frontend", "Mobile Apps"]
+    },
+    {
+      "name": "Node",
+      "icon": "ri:nodejs-line",
+      "level": "Intermediate",
+      "keywords": ["Web Development", "Backend", "JavaScript", "Server"]
+    },
+    {
+      "name": "PNPM",
+      "icon": "simple-icons:pnpm",
+      "level": "Beginner",
+      "keywords": ["Package Manager", "Web Development", "Frontend", "Backend"]
+    },
+    {
+      "name": "Java",
+      "icon": "ri:java-line",
+      "level": "Intermediate",
+      "keywords": ["Web Development", "Backend"]
+    },
+    {
+      "name": "C++",
+      "level": "Intermediate",
+      "keywords": ["Web Development", "Backend"]
+    },
+    {
+      "name": "MongoDB",
+      "icon": "simple-icons:mongodb",
+      "level": "Beginner",
+      "keywords": ["Databases", "File", "Data Storage", "Backend"]
+    },
+    {
+      "name": "PostgreSQL",
+      "icon": "simple-icons:postgresql",
+      "level": "Intermediate",
+      "keywords": ["Backend", "Databases", "SQL", "Relational Database"]
+    },
+    {
+      "name": "Git",
+      "icon": "mdi:git",
+      "level": "Advanced",
+      "keywords": ["Version Control", "Collaboration", "Source Code"]
+    },
+    {
+      "name": "GitHub",
+      "icon": "mdi:github",
+      "level": "Advanced",
+      "keywords": ["Version Control", "Collaboration", "Source Code", "Git"]
+    },
+    {
+      "name": "AWS",
+      "icon": "simple-icons:amazonaws",
+      "level": "Beginner",
+      "keywords": ["Cloud Computing", "Backend", "Infrastructure"]
+    },
+    {
+      "name": "Docker",
+      "icon": "mdi:docker",
+      "level": "Intermediate",
+      "keywords": ["Virtual Environments", "Backend"]
+    },
+    {
+      "name": "Shell",
+      "icon": "simple-icons:shell",
+      "level": "Beginner",
+      "keywords": ["Scripting", "Automation"]
+    },
+    {
+      "name": "Linux",
+      "icon": "simple-icons:linux",
+      "level": "Intermediate",
+      "keywords": ["OS", "Scripting", "Automation"]
+    },
+    {
+      "name": "Postman",
+      "icon": "simple-icons:postman",
+      "level": "Intermediate",
+      "keywords": ["API", "Testing", "Web Development", "Backend"]
+    }
+  ],
+  "languages": [
+    {
+      "language": "Hindi",
+      "fluency": "Native speaker"
+    },
+    {
+      "language": "English",
+      "fluency": "Intermediate"
+    }
+  ],
+  "projects": [
+    {
+      "name": "Sensai",
+      "isActive": true,
+      "description": "An intelligent career development platform, designed to help you advance your professional journey.",
+      "highlights": [
+        "User-friendly interface",
+        "Beautiful design",
+        "Smooth animations"
+      ],
+      "stack": {
+        "React": "simple-icons:react",
+        "JavaScript": "simple-icons:javascript",
+        "Tailwind": "mdi:tailwind",
+        "Prisma": "simple-icons:prisma",
+        "NodeJS": "ri:nodejs-line"
+      },
+      "url": "https://sensai-ten.vercel.app/"
+    },
+    {
+      "name": "Food Delivery WebApp",
+      "isActive": true,
+      "description": "Food Delivery App is a platform that connects users with local restaurants. Users can browse through a variety of cuisines, place orders, and have their food delivered to their doorstep. The app is designed to provide a seamless and efficient food ordering experience.",
+      "highlights": [
+        "🖼️ Beautiful Design",
+        "📱 Responsive Design"
+      ],
+      "stack": {
+        "JavaScript": "simple-icons:javascript",
+        "React": "simple-icons:react",
+        "Tailwind": "mdi:tailwind",
+        "NodeJS": "ri:nodejs-line",
+        "Mongodb": "simple-icons:mongodb",
+        "ExpressJS": "simple-icons:express",
+        "HTML5": "simple-icons:html5"
+      },
+      "url": "https://food-delivery-app-puce-iota.vercel.app/"
+    },
+    {
+      "name": "Waste-Management-App",
+      "isActive": true,
+      "description": "Waste Management Join our community in making waste management more efficient and rewarding!",
+      "highlights": [
+        "📝 CRUD  (Create, Read, Update, Delete)"
+      ],
+
+      "stack": {
+        "Next-Js": "simple-icons:nextdotjs",
+        "React": "simple-icons:react",
+        "Redux": "simple-icons:redux",
+        "Tailwind": "mdi:tailwind",
+        "NodeJS": "ri:nodejs-line"
+      },
+      "url": "https://waste-management-app-one.vercel.app//"
+    },
+    {
+      "name": "Flappy Bird Game",
+      "isActive": false,
+      "description": "A simple and addictive Flappy Bird game built with React. Navigate the bird through obstacles and aim for the highest score!",
+      "highlights": [
+        "🐦 Simple Controls",
+        "🏆 High Score Tracking",
+        "🎨 Colorful Graphics"
+      ],
+      "stack": {
+        "Java": "ri:java-line"
+      },
+      "github": "https://github.com/ritikdevelop/FlappyBird"
+    },
+    {
+      "name": "Real-Estate App",
+      "isActive": false,
+      "description": "A Real Estate web application that allows users to browse, search, and filter properties for sale or rent. Users can view property details, images, and contact information for realtors.",
+      "highlights": [
+        "🏠 Property Listings",
+        "🔍 Search & Filter",
+        "📸 Image Gallery",
+        "📞 Contact Realtors"
+      ],
+
+      "stack": {
+        "React-Native": "simple-icons:react",
+        "tailwind": "mdi:tailwind",
+        "Rest-Api": "mdi:api",
+        "NodeJS": "ri:nodejs-line"
+      },
+      "github": "https://github.com/ritikdevelop/Real-Estate"
+    },
+    {
+      "name": "Storeit-Storage Management",
+      "isActive": true,
+      "description": "A storage management and file-sharing platform that lets users effortlessly upload, organize, and share files. Built with the latest Next.js 15 and the Appwrite Node SDK, utilizing advanced features for seamless file management.",
+      "highlights": [
+        "📁 File Upload & Organization",
+        "🔒 Secure Sharing",
+        "⚡ Fast & Reliable"
+      ],
+      "stack": {
+        "React": "simple-icons:react",
+        "TypeScript": "simple-icons:typescript",
+        "tailwind": "mdi:tailwind",
+        "JavaScript": "simple-icons:javascript",
+        "NodeJS": "ri:nodejs-line",
+        "Appwrite": "simple-icons:appwrite",
+        "Vercel": "simple-icons:vercel"
+      },
+      "url": "https://google-drive-lyart.vercel.app/sign-in"
+    }
+  ]
+}

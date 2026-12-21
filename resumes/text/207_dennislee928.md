@@ -1,0 +1,100 @@
+# Pei-Chen Lee
+
+**Cybersecurity Engineer & DevOps Specialist**
+
+[pcleegood@gmail.com](mailto:pcleegood@gmail.com) | 0909258032 | <https://next-js-portfolio-pi-ten.vercel.app/> | Taipei, Asia, TW
+
+- **GitHub**: [dennislee928](https://github.com/dennislee928)
+- **LinkedIn**: [pei-chen-lee](https://www.linkedin.com/in/pei-chen-lee-4a3a352a2/)
+- **DockerHub**: [dennislee928](https://hub.docker.com/u/dennislee928)
+
+## Summary
+
+Cybersecurity and DevOps engineer with expertise in cloud-based security, automation, and infrastructure as code (IaC). Experienced in investigating security incidents, automating deployments, and securing cloud platforms such as GCP, AWS, OCI, and Cloudflare. Adept at leveraging Terraform, GitHub Actions, and Cloudflare Zero Trust to optimize security operations.
+
+## Experience
+
+### Cyber Security Consultant @Twister5.com.tw — Twister5 (2024-09-01 – 2024-12-31)
+
+Providing customized cybersecurity solutions for Cloudflare clients, including SaaS security and cloud infrastructure defense.
+
+- Problem-Solving / Incident Response / Terraform Security: Automated Terraform scripting for DNS Records, WAF, bot protection, and rate-limiting rules for apex domains(saving about 10 hours in total.)
+- Cloudflare Zero Trust Transition: Implemented Cloudflare Zero Trust transition, replacing local iRules with Cloudflare Warp API expressions
+- IAM Security: AWS IAM role for Cloudflare CASB verification/Azure AD for cloudflare warp integration for nissan.
+- GitHub Action workflows: Developed GitHub Action workflows for deploying Golang-based health checks and emergency F5 switching mechanisms
+- Conducted DDoS attack investigations, credential leak analysis, and API monitoring for clients such as TWSE, MOC, and Cathay Life
+- Created BDE templates using Axiom for college references, ensuring efficient log analysis
+- API Discoveries:Found undocumented Cloudflare API capabilities (setting Browser Isolation actions & modifying user seat names)/Set up Cloudflare API Shield using jwt with my own golang base backend application, with schema to manage endpoint abused using.
+- CASB & DLP Setup:Configured CASB integrations (AWS, Jira)/Defined DLP datasets & security posture checks (iOS/macOS minimum requirments).
+- 🎥 Deployed 8000+ DNS records and WAF rules for 7-11 domains - youtu.be/wvRk-PmkIco
+- 🎥 Implemented load balancing and backup solutions for TWSE - youtu.be/IcQTeZNtCSw
+- 🎥 Automated monthly POC reports for moc.gov.tw - youtu.be/dU0vd7mBPYU
+- Conducted comprehensive security investigations and produced analysis reports for clients including TWSE, MOC, MND, RTI, EMEGA, and CoolWallet
+
+### Technical Personnel of Medical Information Management @Taiwan ICDF — Taiwan ICDF (Somaliland) (2024-07-01 – 2024-09-01)
+
+Led the strategic planning of Somaliland's HIS (Healthcare Information System) development and provided technical training.
+
+- Educated hospital engineers on Docker, GitHub Dependabot, and secrets management.
+- Optimized PostgreSQL database performance and security.
+- Introduced n8n for automation workflows to streamline hospital operations.
+- Authored security reports and strategic plans for future HIS system expansion.
+
+### Hybrid Web Developer @Bityacht.io — Bityacht.io (2023-10-01 – 2024-05-31)
+
+Developed and maintained a cryptocurrency trading platform with web and mobile interfaces.
+
+- IAM Security : Migrated web app infrastructure to Google Cloud and set up emailjs, Cloudflare pages+zerotrust, and GitHub CI/CD pipelines.
+- Cloudflare Zero Trust VPN: Implemented testing environments using Cloudflare Zero Trust VPN.
+- Vue 3-based transaction pages: Developed Vue 3-based transaction pages, blacklisted client management, and i18n support fixes.
+- iOS Compliance Fixes & App Store Approval: Fixed i18n rendering issue(2 hours)/Implemented in-app Account Deletion to meet Apple’s compliance(16 hours),while App Store Review Process: About dditional 6-hour delay per commit.
+- GCP IAM Role Management (Bityacht.io):Configured IAM roles for CFO, CEO, and engineers to control access to:Container Registry, Google Cloud Storage (GCS), Billing resources
+
+## Education
+
+- **National Chengchi University** — Master's degree Digital Content and Technology (2021-09-01 – 2024-01-01)
+- **National Chengchi University** — Bachelor's degree Management Information Systems (2016-09-01 – 2020-06-01)
+
+## Skills
+
+- **Programming Languages**: JavaScript, TypeScript, Go, Python, HCL (Terraform), YAML (GitHub Actions), OpenQASM
+- **Cloud Platforms**: GCP, AWS, OCI, Azure, Cloudflare, Fly.io, Heroku, Vercel, Netlify
+- **DevOps & Security Tools**: Docker, Terraform, Pulumi, GitHub Actions, GitLab, n8n, Axiom, Grafana, Prometheus, Loki, Wireshark, VSphere, Static Analysis: used GitHub CodeQL, Snyk for my own side projects, Dynamic Analysis: burpsuite for bityacht.io and www.bityacht.io
+- **Databases & Storage**: Cloudflare R2, AWS S3, PostgreSQL, MySQL, Supabase
+- **Languages**: English - C1, Mandarin - Native, Spanish - Beginner
+- **Incident Response case**: 1.Investigated DDoS attack (requests from Myanmar) logs from Cloudflare WAF event logs for a gamming company., 2.Found that 95% of attack traffic was blocked by Cloudflare managed rules.(both account level and zone level.), 3.Found zone level custom-waf was not triggered., 4.Suspecting the 5 % volume attacks were DNS amplification attack attempts using Cloudflare DNS resolver., 5.Ask for their local event logs contains cf tag(like CF-Ray IDs) or not., 6.Answer: some of them are, some of them are not., 7.Conclusion: Ips are possibly exposed, so attackers can use cloudflare free account to amp attack, or directly http flood to their web server., 8.Suggestion: set connection between cloudflare and original servers from full to strict mode.
+- **Soft Skills**: Security Documentation (Mermaid MD, data flow & architecture visualization, video-based documentation), Cross-Team Collaboration (Worked with legal compliance for blacklist submissions, UI interns for Figma design, and multiple departments in ICDF hospital projects), Security Training & Consultation (Introduced Redis & frontend framework concepts to BDE devs, supported cybersecurity operations for TWSE, Taifex, gambling companies, MND, Emega, CoolBits, and Sun-Tech)
+
+## Projects
+
+### Carbon Trade-Tracking Platform
+
+- Developed API security using Cloudflare API Shield.
+- Built backend services in Golang and integrated with Heroku.
+- Project suspended due to Heroku cost constraints.
+
+### TWSE-CD Instant WAF Rule Deployment
+
+- Implemented real-time rule deployment triggered by security alerts.
+- Added multi-signature authentication for approval workflows.
+- Integrated monitoring and notification alerts.
+
+### [Quantum Circuit Design](https://github.com/dennislee928/QASM)
+
+- Built Quantum Decentralized Key-Sending (QDKS) algorithm.
+- Utilized Classiq Composer for circuit optimization.
+- Explored post-quantum cryptographic security models.
+
+### [ETH Gateway Demo](https://eth-gateway-demo.vercel.app/)
+
+- Integrated wallet connection and exchange calculator.
+- Built a basic blockchain explorer.
+- API integration pending due to missing test tokens.
+
+## Certificates
+
+- Cloudflare MSP Specialization — 2024-09-01 — Cloudflare — https://www.linkedin.com/in/pei-chen-lee-4a3a352a2/details/certifications/1727275013850/
+- AWS Security Fundamentals — 2024-10-01 — Amazon Web Services — https://www.linkedin.com/in/pei-chen-lee-4a3a352a2/details/certifications/1730001581893/
+- Quantum Safe Cryptography — 2024-06-01 — IBM — https://www.linkedin.com/in/pei-chen-lee-4a3a352a2/details/certifications/177538411/
+- Oracle Cloud Infrastructure 2024 Certified Foundations Associate — 2024-10-01 — Oracle — https://catalog-education.oracle.com/ords/certview/sharebadge?id=AD6937F350DCF9579A6D78F0047EFEAFBE1DAD6DF36DB1CD4C9FA5CF16F767E
+- Security Service Edge (SSE) with Concerto — 2024-09-01 — Versa Network — https://www.linkedin.com/in/pei-chen-lee-4a3a352a2/details/certifications/17324850859918/

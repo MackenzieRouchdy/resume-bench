@@ -1,0 +1,342 @@
+{
+  "basics": {
+    "name": "Andri Óskarsson",
+    "label": "Computer Engineer - Software & Infrastructure",
+    "picture": "static/andri2.jpg",
+    "email": "hello@andri.dk",
+    "website": "https://andri.dk",
+    "summary": "28 years of building software and the infrastructure it runs on. From managing 50 servers and Cisco networks to shipping React apps and Go services.",
+    "location": {
+      "city": "Aalborg",
+      "countryCode": "DK",
+      "region": "Nordjylland"
+    },
+    "profiles": [
+      {
+        "network": "GitHub",
+        "username": "andrioid",
+        "url": "https://github.com/andrioid"
+      },
+      {
+        "network": "Mastodon",
+        "username": "@hachyderm.io/andrioid",
+        "url": "https://hachyderm.io/@andrioid"
+      },
+      {
+        "network": "Bluesky",
+        "username": "andri.dk",
+        "url": "https://bsky.app/profile/andri.dk"
+      },
+      {
+        "network": "LinkedIn",
+        "username": "andriosk",
+        "url": "https://linkedin.com/in/andriosk"
+      }
+    ]
+  },
+  "work": [
+    {
+      "company": "Apacta A/S",
+      "position": "Lead Developer",
+      "url": "https://apacta.dk",
+      "startDate": "2022-06-01",
+      "summary": "Responsible for infrastructure, developer experience and leading the frontend architecture for a SaaS for Danish craftsmen.\nConsolidated our control-panel from two solutions into a singular React/TypeScript application enabling new feature development while maintaining existing functionality.\nSet up Gitops (trunk-based deployment), improved developer tooling and VPN. Migrated our hosting from AWS to a bare-metal Kubernetes (k3s) cluster on Hetzner with significant cost-savings and better performance.\nMost recently supercharged our review and issue triaging with help of agentic coding.",
+      "keywords": [
+        "React",
+        "TypeScript",
+        "AWS",
+        "Kubernetes",
+        "GraphQL",
+        "Hetzner",
+        "Linux",
+        "Gitops",
+        "DevOps",
+        "k3s"
+      ]
+    },
+
+    {
+      "company": "Trifork A/S",
+      "position": "Software Pilot",
+      "url": "https://trifork.dk",
+      "startDate": "2021-11-01",
+      "endDate": "2022-05-31",
+      "summary": "Helped a customer in-house for 7 months with improving their frontend code and toolchain. Consulted and helped plan customer-projects.",
+      "keywords": ["React", "TypeScript", "GraphQL"]
+    },
+    {
+      "company": "Venue POS A/S",
+      "position": "Lead Software Developer",
+      "url": "https://www.venuepos.net",
+      "startDate": "2020-01-01",
+      "endDate": "2021-10-31",
+      "summary": "Assembled a small team and delivered a resilient, offline capable point-of-sale application in React Native using event-sourcing and SQLite. Built our backend in TypeScript/Node and GraphQL. Set up a managed Kubernetes cluster and Postgres database at GCP. Automated Gitops pipelines from commit to production.",
+      "keywords": [
+        "React",
+        "React Native",
+        "Docker",
+        "Postgres",
+        "TypeScript",
+        "Event Sourcing",
+        "Kubernetes",
+        "GraphQL",
+        "GCP"
+      ]
+    },
+    {
+      "company": "Redia A/S",
+      "position": "Senior Software Developer",
+      "url": "https://www.redia.dk",
+      "startDate": "2019-05-01",
+      "endDate": "2019-12-31",
+      "summary": "Helped to develop a teaching platform for Danish education publisher in React/TypeScript. Developed a mobile app to help librarians work more effectively in React Native. Pitched and developed an image (and video) scaling micro service in Go.",
+      "keywords": [
+        "React",
+        "TypeScript",
+        "Docker",
+        "Firebase",
+        "Go",
+        "React Native",
+        "Postgres"
+      ]
+    },
+    {
+      "company": "PARKPARK A/S",
+      "position": "Tech Lead",
+      "url": "https://parkpark.dk",
+      "startDate": "2017-01-01",
+      "endDate": "2019-05-01",
+      "summary": "Pitched, developed and delivered a new user-focused app in React Native, bumping it from 2 stars to 4 on app-stores. Migrated our LAMP stack from a single server to managed Kubernetes on GCP. Ran in-house development, trained new employees, managed our infrastructure, coordinated with freelancers and did full-stack software development.",
+      "keywords": [
+        "React",
+        "React Native",
+        "PHP",
+        "Go",
+        "JavaScript",
+        "MySQL",
+        "Kubernetes",
+        "Docker",
+        "Linux",
+        "GraphQL",
+        "GCP"
+      ]
+    },
+    {
+      "company": "UVData A/S (now KMD)",
+      "position": "Senior Developer",
+      "startDate": "2015-11-01",
+      "endDate": "2017-01-01",
+      "summary": "I managed releases, did frontend development and was a Scrum-Master on \"Min Uddannelse\", a large learning platform. I helped introduce React to the organisation, did internal training and helped with recruiting.",
+      "keywords": ["React", "DevOps", "JavaScript", "HTML/CSS", "jQuery"],
+      "url": "https://www.uvdata.dk"
+    },
+    {
+      "company": "M1 A/S (now TDC)",
+      "position": "System Developer",
+      "startDate": "2012-03-01",
+      "endDate": "2015-11-01",
+      "summary": "Worked on an internal billing and CRM system as a part of the backend team. I pitched and delivered an automatic plan-upgrade system for usage-warnings that was generating revenue.",
+      "keywords": [
+        "PHP",
+        "MySQL",
+        "Linux",
+        "jQuery",
+        "Docker",
+        "JavaScript",
+        "HTML/CSS"
+      ]
+    },
+    {
+      "company": "Lyngsø Systems A/S",
+      "position": "Software Developer",
+      "startDate": "2013-03-01",
+      "endDate": "2013-06-01",
+      "summary": "Worked on automatic sorting machines for a large, American clothing store.",
+      "keywords": ["Java", "Linux", "Windows"]
+    },
+    {
+      "company": "Sprettur ehf",
+      "position": "Software Developer / Intern",
+      "startDate": "2011-03-01",
+      "endDate": "2011-07-01",
+      "summary": "Worked closely with one of our customers on creating a shipping calculator for their website, and a reverse-engineered thermal printer solution.",
+      "keywords": ["C#", "ASP.NET", "Windows", "JavaScript", "HTML/CSS"]
+    },
+    {
+      "company": "Aalborg University",
+      "url": "https://aau.dk",
+      "position": "Student Developer",
+      "startDate": "2009-06-01",
+      "endDate": "2009-08-01",
+      "summary": "Developed an Android app and a backend that used geolocation to provide the users with location-aware ads.",
+      "keywords": ["Java", "Python", "Django", "XML", "Android", "HTML/CSS"]
+    },
+    {
+      "company": "Calidris ehf",
+      "position": "Systems Administrator",
+      "startDate": "2004-01-01",
+      "endDate": "2006-07-01",
+      "summary": "Built and managed our local server-room of 50 physical Linux servers on-premises. Set up our network along with VLANs and fiber-optic Internet connection using Cisco and Linux. Researched and deployed a fully functional VoIP telephone system using Asterisk with physical and software clients. Supported the development team with testing environments, source-control and workstations.",
+      "keywords": [
+        "Linux",
+        "Asterisk",
+        "Cisco",
+        "Windows Server",
+        "Networking",
+        "DNS",
+        "VoIP"
+      ]
+    },
+    {
+      "company": "Hringiðan ehf",
+      "url": "https://www.vortex.is",
+      "position": "Systems Administrator",
+      "startDate": "2002-01-01",
+      "endDate": "2004-01-01",
+      "summary": "Managed servers, routers and switches. Customer support.",
+      "keywords": ["Linux", "Windows Server", "Active Directory"]
+    },
+    {
+      "company": "Þrívíddarmiðlun ehf",
+      "position": "Web Developer",
+      "startDate": "2001-11-01",
+      "endDate": "2002-01-01",
+      "summary": "Created custom CMS systems for cinemas and real-estate brokers.",
+      "keywords": ["PHP", "MySQL", "HTML/CSS"]
+    },
+    {
+      "company": "Titan Telecom hf",
+      "position": "Network Technician",
+      "startDate": "2000-01-01",
+      "endDate": "2001-01-01",
+      "summary": "Installed and supported our B2B customers with DSL and fiber connections. Did some minor system administration as well.",
+      "keywords": ["Cisco", "DSL", "Telco", "AIX"]
+    },
+    {
+      "company": "Firmanet ehf",
+      "position": "Web Developer",
+      "startDate": "1999-01-01",
+      "endDate": "2000-01-01",
+      "summary": "Custom PHP solutions for our customers.",
+      "keywords": ["PHP", "MySQL", "HTML/CSS"]
+    },
+    {
+      "company": "Frisk Software ehf",
+      "position": "Software Tester",
+      "startDate": "1998-01-01",
+      "endDate": "1999-01-01",
+      "summary": "Tested releases, collected binaries on the Internet for a false-positive database. Did some minor web development.",
+      "keywords": ["PHP", "MySQL", "Testing", "HTML/CSS"]
+    }
+  ],
+  "education": [
+    {
+      "institution": "Microsoft",
+      "area": "Azure Fundamentals",
+      "studyType": "Certification",
+      "startDate": "2022-05-16",
+      "endDate": "2022-05-16"
+    },
+
+    {
+      "institution": "Aalborg University",
+      "area": "Computer Engineering",
+      "studyType": "BSc",
+      "startDate": "2007-08-01",
+      "endDate": "2012-03-01"
+    },
+    {
+      "institution": "J.B. Rainsberger / Sprettur ehf",
+      "area": "Test Driven Development",
+      "studyType": "Course",
+      "startDate": "2012-05-01",
+      "endDate": "2012-05-01"
+    },
+    {
+      "institution": "Aalborg University",
+      "area": "Engineering Entrance",
+      "studyType": "Course",
+      "startDate": "2006-08-01",
+      "endDate": "2007-08-01"
+    }
+  ],
+  "skills": [
+    {
+      "id": "programming",
+      "name": "Software Development",
+      "level": "Senior",
+      "keywords": [
+        "Go",
+        "PHP",
+        "HTML/CSS",
+        "JavaScript",
+        "React",
+        "React Native",
+        "TypeScript"
+      ],
+      "preferred": ["Go", "TypeScript", "React Native"]
+    },
+    {
+      "id": "operations",
+      "name": "Infrastructure & Cloud",
+      "level": "Senior",
+      "keywords": [
+        "Linux",
+        "AWS",
+        "GCP",
+        "Hetzner",
+        "Terraform",
+        "Kubernetes",
+        "k3s",
+        "Docker",
+        "DNS",
+        "Networking",
+        "Cisco"
+      ],
+      "preferred": ["Linux", "Kubernetes"]
+    },
+    {
+      "id": "data",
+      "name": "Data Management",
+      "level": "Senior",
+      "keywords": [
+        "MySQL",
+        "Postgres",
+        "Firestore",
+        "Redis",
+        "SQLite",
+        "Event Sourcing",
+        "GraphQL",
+        "OpenAPI"
+      ],
+      "preferred": ["Postgres"]
+    }
+  ],
+  "languages": [
+    {
+      "language": "Icelandic",
+      "fluency": "Native speaker"
+    },
+    {
+      "language": "Danish",
+      "fluency": "Fluent"
+    },
+    {
+      "language": "English",
+      "fluency": "Fluent"
+    }
+  ],
+  "interests": [
+    {
+      "name": "Technical",
+      "keywords": ["Programming", "Linux", "Gaming"]
+    },
+    {
+      "name": "Personal",
+      "keywords": ["Basketball", "Weight lifting", "Hiking", "Photography"]
+    }
+  ],
+  "meta": {
+    "theme": "elegant"
+  }
+}

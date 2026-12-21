@@ -1,0 +1,215 @@
+{
+  "basics": {
+    "name": "Maaz Abdullah",
+    "label": "Member of Technical Staff 2",
+    "x_headline": "Senior Member of Technical Staff @ Nielsen",
+    "picture": "images/me.png",
+    "x_title": "Hey there — glad you're here",
+    "summary": "An Engineer with 7+ years of experience who loves coding, problem solving, Mathematics, Travelling and Photography.",
+    "x_about": "Software engineer with 7+ years of experience across identity, media, ed-tech, human capital management, and CRM. Currently MTS-2 at Nielsen, designing and shipping production systems. Passionate about building reliable software, solving hard problems, and continuously learning. Outside of work: mathematics, travelling, and photography.",
+    "pinnedRepos": [
+      "nightswatch",
+      "url-shortner",
+      "cricket-game",
+      "New-Resume",
+      "maaz1996"
+    ],
+    "location": {
+      "country": "India",
+      "countryCode": "IND",
+      "region": "Bangalore"
+    },
+    "profiles": [
+      {
+        "network": "HackerRank",
+        "username": "maaz",
+        "url": "https://www.hackerrank.com/maaz_abdullah111",
+        "x_icon": "fab fa-2x fa-hackerrank"
+      },
+      {
+        "network": "LinkedIn",
+        "username": "maaz-abdullah",
+        "url": "https://www.linkedin.com/in/maaz-abdullah/",
+        "x_icon": "fab fa-2x fa-linkedin"
+      },
+      {
+        "network": "GitHub",
+        "username": "maaz1996",
+        "url": "https://github.com/maaz1996",
+        "x_icon": "fab fa-2x fa-github"
+      }
+    ]
+  },
+  "work": [
+    {
+      "company": "Nielsen",
+      "position": "Member of Technical Staff 2",
+      "website": "https://www.nielsen.com",
+      "startDate": "2024-08-22",
+      "endDate": "",
+      "summary": "Engineering identity and access systems — building reliable services, moderating code quality, and shipping features at scale.",
+      "highlights": []
+    },
+    {
+      "company": "Techmojo",
+      "position": "Member of Technical Staff 1",
+      "website": "https://www.techmojo.com",
+      "startDate": "2024-01-22",
+      "endDate": "2024-07-31",
+      "summary": "Joined as MTS-1 focused on learning, delivery, and growing ownership across the stack.",
+      "highlights": []
+    },
+    {
+      "company": "Sunstone",
+      "position": "Software Engineer",
+      "website": "https://sunstone.in",
+      "startDate": "2022-03-14",
+      "endDate": "2023-12-20",
+      "summary": "Built product features for the ed-tech platform — APIs, services, and student-facing experiences.",
+      "highlights": []
+    },
+    {
+      "company": "Stepping Cloud",
+      "position": "SAP Integration and Innovation Consultant",
+      "website": "https://www.steppingcloud.com",
+      "startDate": "2019-07-22",
+      "endDate": "2022-03-01",
+      "summary": "Backend development on Alumni Portal; SAP SuccessFactors, REST APIs, integrations, and Workforce Analytics.",
+      "highlights": []
+    },
+    {
+      "company": "Zakir Hussain College of Engg & Technology, AMU",
+      "position": "Computer Engineering (2015–2019)",
+      "website": "https://www.amu.ac.in",
+      "startDate": "2015-08-01",
+      "endDate": "2019-06-22",
+      "summary": "Object Oriented Programming, Database Management Systems, Algorithms & Data Structures, Computer Networks.",
+      "highlights": []
+    }
+  ],
+  "education": [
+    {
+      "institution": "Zakir Hussain College of Engg & Technology, AMU",
+      "area": "Computer Engineering",
+      "studyType": "Bachelor",
+      "startDate": "2015-08-01",
+      "endDate": "2019-06-22",
+      "courses": [
+        "Object Oriented Programming",
+        "Database Management Systems",
+        "Algorithms & Data Structures",
+        "Computer Networks"
+      ]
+    }
+  ],
+  "skills": [
+    {
+      "name": "Node.js",
+      "level": "Intermediate",
+      "keywords": ["Programming Languages"]
+    },
+    {
+      "name": "MySQL",
+      "level": "Intermediate",
+      "keywords": ["Programming Languages"]
+    },
+    {
+      "name": "JavaScript",
+      "level": "Intermediate",
+      "keywords": ["Programming Languages"]
+    },
+    {
+      "name": "MongoDB",
+      "level": "Intermediate",
+      "keywords": ["Programming Languages"]
+    },
+    {
+      "name": "C++",
+      "level": "Advanced",
+      "keywords": ["Programming Languages"]
+    },
+    {
+      "name": "Java",
+      "level": "Intermediate",
+      "keywords": ["Programming Languages"]
+    },
+    {
+      "name": "Spring Boot",
+      "level": "Intermediate",
+      "keywords": ["Programming Languages"]
+    },
+    {
+      "name": "React",
+      "level": "Intermediate",
+      "keywords": ["Programming Languages"]
+    },
+    {
+      "name": "Algorithms & Data Structures",
+      "level": "Advanced",
+      "keywords": ["Frameworks/Problem Solving"]
+    },
+    {
+      "name": "GitHub",
+      "level": "Intermediate",
+      "keywords": ["Frameworks/Problem Solving"]
+    },
+    {
+      "name": "AWS",
+      "level": "Intermediate",
+      "keywords": ["Frameworks/Problem Solving"]
+    },
+    {
+      "name": "REST API",
+      "level": "Advanced",
+      "keywords": ["Frameworks/Problem Solving"]
+    },
+    {
+      "name": "Git",
+      "level": "Intermediate",
+      "keywords": ["Frameworks/Problem Solving"]
+    },
+    {
+      "name": "OS: Windows, Linux",
+      "level": "Advanced",
+      "keywords": ["Frameworks/Problem Solving"]
+    },
+    {
+      "name": "Object Oriented Programming",
+      "level": "Intermediate",
+      "keywords": ["Frameworks/Problem Solving"]
+    },
+    {
+      "name": "SAP SuccessFactors",
+      "level": "Intermediate",
+      "keywords": ["Frameworks/Problem Solving"]
+    }
+  ],
+  "languages": [
+    {
+      "language": "English",
+      "fluency": "Fluent speaker"
+    },
+    {
+      "language": "Hindi",
+      "fluency": "Native speaker"
+    }
+  ],
+  "interests": [
+    {
+      "name": "Travel Enthusiast",
+      "x_icon": "fa-globe-africa"
+    },
+    {
+      "name": "Developer",
+      "x_icon": "fa-laptop-code"
+    },
+    {
+      "name": "Problem Solver",
+      "x_icon": "fa-brain"
+    },
+    {
+      "name": "Photographer",
+      "x_icon": "fa-camera"
+    }
+  ]
+}

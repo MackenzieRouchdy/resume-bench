@@ -1,0 +1,242 @@
+{
+	"basics": {
+		"name": "Dmitry Ivanov",
+		"label": "Senior Frontend Engineer",
+		"email": "df.creative@gmail.com",
+		"phone": "+1 514 775-5376",
+		"url": "https://dy.github.io",
+		"summary": "Frontend engineer focused on interactive graphics and high-performance web applications. Built scientific visualization at Plotly, fintech products at Mobeewave, Apple, and Brainfinance, and voice interfaces at ElevenLabs. Current open-source work covers interactive tools, WebGL, color, and audio. Trained in control systems and signal processing.",
+		"location": {
+			"city": "Montréal",
+			"region": "Québec",
+			"countryCode": "CA"
+		},
+		"profiles": [
+			{
+				"network": "GitHub",
+				"username": "dy",
+				"url": "https://github.com/dy"
+			},
+			{
+				"network": "X",
+				"username": "made_by_dy",
+				"url": "https://x.com/made_by_dy"
+			}
+		]
+	},
+	"work": [
+		{
+			"name": "Independent",
+			"position": "Software Engineer",
+			"url": "https://dy.github.io",
+			"startDate": "2025-10-22",
+			"summary": "Open-source graphics, audio, and WebAssembly; selected projects total 3,000+ GitHub stars.",
+			"highlights": [
+				"[color-space.io](https://color-space.io): interactive atlas of 205 color spaces, each tested against a cited reference",
+				"[settings-panel](https://dy.github.io/settings-panel/): UI controls inferred from plain values",
+				"[gl-waveform](https://dy.github.io/gl-waveform/): WebGL2 waveform renderer; 60 fps pan and zoom over 172.8M samples",
+				"[audio](https://audio.js.org): audio editing in JavaScript; 300+ GitHub stars",
+				"[JZ](https://github.com/dy/jz) / [watr](https://github.com/dy/watr): JavaScript-to-WebAssembly compiler",
+				"Claude Code daily; agent changes verified by differential tests against reference implementations"
+			]
+		},
+		{
+			"name": "Brainfinance",
+			"position": "Senior Frontend Engineer",
+			"url": "https://brainfinance.com",
+			"startDate": "2022-11-01",
+			"endDate": "2025-10-21",
+			"summary": "Consumer fintech serving 100,000+ users in Canada: icash.ca loans and earna.zone savings.",
+			"highlights": [
+				"Built the earna.zone design system and frontend on Next.js (shadcn, Tailwind, Storybook): landing, dashboard, application flows",
+				"Rebuilt icash.ca loan application and contract signing; fixed validation errors that blocked form submission",
+				"Raised key flows above 95 in PageSpeed; fixed WCAG AA accessibility issues"
+			]
+		},
+		{
+			"name": "ElevenLabs",
+			"position": "Frontend Engineer",
+			"url": "https://elevenlabs.io",
+			"startDate": "2022-10-01",
+			"endDate": "2022-11-22",
+			"summary": "Pre-seed voice AI startup.",
+			"highlights": [
+				"Launched elevenlabs.io: 11ty, Firebase auth, Stripe payments, voice API access",
+				"Built the browser player for generated speech"
+			]
+		},
+		{
+			"name": "[Mobeewave](https://www.linkedin.com/company/mobeewave/about/) / [Apple](https://www.apple.com)",
+			"position": "Software Engineer",
+			"startDate": "2019-01-15",
+			"endDate": "2022-10-01",
+			"summary": "Joined Mobeewave in 2019 and continued at Apple after the 2020 acquisition.",
+			"highlights": [
+				"Mobeewave: Samsung POS tap-to-pay frontend (PCI DSS), shipped in Samsung Wallet; acquirer portal used by 50+ financial institutions",
+				"Apple: Wallet web push provisioning, Apple Business Registry portal, Pay Later checkout widget",
+				"Reference [polyfill](https://github.com/dy/template-parts) for the W3C Template Instantiation proposal"
+			]
+		},
+		{
+			"name": "Plotly",
+			"position": "WebGL Engineer",
+			"url": "https://plotly.com",
+			"startDate": "2016-09-01",
+			"endDate": "2018-09-01",
+			"summary": "Built and maintained the WebGL stack for plotly.js, an open-source scientific charting library.",
+			"highlights": [
+				"WebGL [scatter](https://github.com/gl-vis/regl-scatter2d), line, scatterplot-matrix, and waveform renderers",
+				"[Point clustering](https://github.com/dy/point-cluster) for real-time exploration of up to 1 billion points",
+				"Visual-regression testing across 2,000+ chart configurations",
+				"Maintained [regl](https://github.com/regl-project/regl) (5,500+ GitHub stars) and 24 [gl-vis](https://github.com/gl-vis) repositories"
+			]
+		},
+		{
+			"name": "TTBA Group",
+			"position": "Web Developer",
+			"url": "https://ttbagroup.com/",
+			"startDate": "2015-01-01",
+			"endDate": "2016-08-13",
+			"summary": "10+ sites at 100/100 PageSpeed; Wishbox.gift on Preact."
+		},
+		{
+			"name": "KudaGo",
+			"position": "Frontend Developer",
+			"url": "https://kudago.com",
+			"startDate": "2012-03-01",
+			"endDate": "2015-01-12",
+			"summary": "City guide for 15+ cities; mobile site under 20 KB of JavaScript, 100/100 PageSpeed at launch."
+		}
+	],
+	"education": [
+		{
+			"institution": "Baltic State Technical University \"Voenmeh\"",
+			"area": "BSc: Information & Computer Science; MSc: Computer Graphics & Intelligent Systems",
+			"studyType": "BSc + MSc",
+			"startDate": "2006-09-01",
+			"endDate": "2012-06-14"
+		},
+		{
+			"institution": "Saint Petersburg College of Marine Instrumentation",
+			"area": "Automatic Control Systems",
+			"studyType": "Technician diploma",
+			"startDate": "2002-09-01",
+			"endDate": "2006-06-01",
+			"courses": [
+				"Signal Processing",
+				"Control Theory",
+				"Electronics",
+				"Instrumentation"
+			]
+		}
+	],
+	"projects": [
+		{
+			"name": "[Wavefont](https://dy.github.io/wavefont/) / [Linefont](https://dy.github.io/linefont/)",
+			"description": "Variable fonts that draw waveforms and line charts as text; on Google Fonts; 900+ GitHub stars combined."
+		},
+		{
+			"name": "AudioJS",
+			"description": "70+ audio and DSP repositories for browsers and Node.",
+			"url": "https://github.com/audiojs",
+			"highlights": [
+				"[web-audio-api](https://github.com/audiojs/web-audio-api): Web Audio API for Node; 950+ GitHub stars",
+				"[digital-filter](https://github.com/audiojs/digital-filter): IIR, FIR, adaptive, and multirate filters"
+			]
+		},
+		{
+			"name": "[sprae](https://github.com/dy/sprae) / [Spect](https://github.com/dy/spect)",
+			"description": "sprae: reactive HTML attributes; made earna.zone server components interactive without client components. Spect: state and component framework."
+		}
+	],
+	"skills": [
+		{
+			"name": "Interactive graphics",
+			"keywords": [
+				"Canvas",
+				"SVG",
+				"WebGL",
+				"regl",
+				"GLSL",
+				"variable fonts",
+				"pointer & touch input",
+				"requestAnimationFrame"
+			]
+		},
+		{
+			"name": "Frontend",
+			"keywords": [
+				"TypeScript",
+				"JavaScript",
+				"React",
+				"Next.js",
+				"Preact",
+				"signals",
+				"web components",
+				"SSR"
+			]
+		},
+		{
+			"name": "Performance",
+			"keywords": [
+				"profiling",
+				"Web Workers",
+				"OffscreenCanvas",
+				"WebAssembly",
+				"Core Web Vitals",
+				"Lighthouse"
+			]
+		},
+		{
+			"name": "Testing",
+			"keywords": [
+				"differential tests",
+				"visual regression",
+				"Playwright",
+				"Puppeteer",
+				"Jest"
+			]
+		},
+		{
+			"name": "Audio & DSP",
+			"keywords": [
+				"Web Audio API",
+				"FFT",
+				"IIR/FIR filters",
+				"codecs",
+				"streaming"
+			]
+		},
+		{
+			"name": "Tools & platform",
+			"keywords": [
+				"Claude Code",
+				"MCP",
+				"Figma plugins",
+				"Node.js",
+				"Go",
+				"Python",
+				"GitHub Actions",
+				"esbuild / Rollup"
+			]
+		}
+	],
+	"languages": [
+		{
+			"language": "English",
+			"fluency": "fluent"
+		},
+		{
+			"language": "Russian",
+			"fluency": "native"
+		},
+		{
+			"language": "French",
+			"fluency": "conversational"
+		},
+		{
+			"language": "Spanish",
+			"fluency": "basic"
+		}
+	]
+}

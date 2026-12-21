@@ -1,0 +1,220 @@
+{
+    "$schema": "https://raw.githubusercontent.com/jsonresume/resume-schema/v1.0.0/schema.json",
+    "basics": {
+      "name": "Subhas Sing",
+      "label": "Fullstack Sr. Software Engineer",
+      "image": "",
+      "email": "subhas.sing@gmail.com",
+      "phone": "+1-480-319-5677",
+      "url": "https://subhas.dev",
+      "summary": "Over 15 years of IT experience in Analysis, Design, Development, and Testing with various technologies in web-based applications.\n Expertise in migrating large monolithic applications to event-driven microservice-based architecture using React, Spring Boot, Kafka, JMS, Avro Schema, and OAuth.\n Proficient in front-end UI technologies such as React, NodeJS, jQuery, and Webpack.\n Skilled in designing and developing multi-tier web applications using ReactJS, Spring Boot, Spring MVC, Spring JDBC, MongoDB, Hibernate, Java, JSP, Java Servlet, jQuery, REST Services, CSS, and SQL.\n Experienced in optimizing J2EE application servers and applications for memory and performance.\n Familiar with scripting languages for automation such as PowerShell, Python, and Bash.\n Knowledgeable in unit testing frameworks like JUnit, Selenium, and Playwright for automated functional testing.\n Extensive experience with build tools such as Maven, Gradle, Ant, Jenkins, GitHub, SVN, IntelliJ, and Eclipse.\n Experienced in building applications with Kubernetes and Docker, and deploying them in Kubernetes clusters.\n Configured and maintained Jenkins and AWS CI/CD pipelines for application deployment.\n",
+      "location": {        
+        "postalCode": "85249",
+        "city": "Chandler",
+        "countryCode": "US",
+        "region": "Arizona"
+      },
+      "profiles": [
+        {
+          "network": "LinkedIn",
+          "username": "subhasaz",
+          "url": "https://www.linkedin.com/in/"
+        },
+        {
+            "network": "github",
+            "username": "nemo97",
+            "url": "https://github.com/nemo97"
+          }
+      ]
+    },
+    "work": [
+        {
+            "summary": "Worked on major backend components for Auto Loan applications for Wells Fargo. This includes building new microservices, enhancing existing ones, and integrating with various internal systems utilizing Kafka, MongoDB, SpringBoot, OAuth, OpenShift, PCF.",
+            "website": "https://www.wellsfargo.com/auto-loans/",
+            "name": "WellsFargo",
+            "location": "Phoenix",
+            "position": "Senior Software Engineer(Contract)",
+            "startDate": "2025-06-01",
+            "highlights": [
+              "Designed and developed scalable microservices for auto loan processing using Spring Boot and Kafka.",
+              "Enhanced and optimized existing backend services for improved performance and reliability.",
+              "Integrated with internal systems and third-party APIs to streamline loan application workflows.",
+              "Implemented secure authentication and authorization using OAuth.",
+              "Deployed and managed services on OpenShift and PCF cloud platforms."
+            ]
+        },
+        {
+            "summary": "Matson Ohana Platform - Ohana platform is a web-based platform where users request quote, booking, shipping and track their containers for Maston Navigation. I, with a very small team, worked on every aspect of application development and delivered way early!",
+            "website": "https://matson.com/",
+            "name": "Matson Navigation",
+            "location": "Phoenix",
+            "position": "Senior Software Engineer(Contract)",
+            "startDate": "2022-02-01",
+            "endDate": "2025-05-30",
+            "highlights": [  
+                "Served as Senior Fullstack Developer in a team of five, working directly with the client.",
+                "Utilized the Serverless Framework for AWS Lambda functions developed in Node.js and Java.",
+                "Developed backend microservice APIs using Lambda with TypeScript, Spring Boot, MongoDB, Kafka, Redis, and MySQL.",
+                "Leveraged Kafka for integration with internal systems and application log shipping.",
+                "Employed MongoDB for storing auditing details, security incidents, and message archiving.",
+                "Developed major reusable React v14 components used throughout the application.",
+                "Designed and standardized React v19 development practices for page development using React and Redux.",
+                "Tested and resolved defects under stringent timelines."
+            ]
+        },
+        {
+            "summary": "Led and architected the migration of enterprise applications to Kubernetes environments, overseeing the design, planning, and execution of cloud-native solutions. Collaborated with cross-functional teams to modernize legacy systems, implement containerization strategies, and optimize deployment pipelines for scalability, reliability, and cost efficiency. Provided technical leadership and mentorship to ensure best practices in DevOps, CI/CD, and cloud infrastructure management.",
+            "website": "https://celtic.bz/",
+            "name": "Celtic Systems",
+            "location": "Phoenix",
+            "position": "Enterprise Architect/Team Lead",
+            "startDate": "2019-07-01",
+            "endDate": "2022-01-31",
+            "highlights": [                
+                "SpringBoot",
+                "MySQL",
+                "MsSQL",                
+                "Azure",
+                "Helm",
+                "Kubernaties",
+                "Docker",
+                "Jenkins",
+                "Graphana",
+                "Prometheus",
+                "Elastic Search",
+                "Kibana"
+            ]
+        },
+        {
+            "summary": "Started very early stage of this project migrating mainframe to Java/J2EE base application. Worked with functional team to understand requiremnt, develop & test functionality and release.",
+            "website": "https://matson.com/",
+            "name": "Matson Navigation",
+            "location": "Phoenix",
+            "position": "Senior Software Engineer(Contract)",
+            "startDate": "2011-02-01",
+            "endDate": "2019-06-30",
+            "highlights": [
+                "Worked extensively on debugging and optimizing multithreaded applications for enhanced performance",
+                "Spring Framework",
+                "MySQL",
+                "JBOSS/Tomcat",
+                "JSP",
+                "Struts",
+                "JMS / ActiveMQ / IBM MQ",
+                "Implemented fixes in Hibernate code to resolve multithreading issues",
+                "Led the initiative to make the application stateless using Redis",
+                "Migrated numerous nightly batch jobs utilizing Spring Batch and Quartz"
+            ]
+        }
+        
+
+    ],
+    "volunteer": [],
+    "education": [
+        {
+            "endDate": "2003-12-12",
+            "startDate": "1999-01-01",
+            "area": "Computer Science and Engineering",
+            "studyType": "Bachelors",
+            "institution": "Jadavpur University,Kolkata,West Bengal,India"
+        }
+    ],
+    "awards": [],
+    "certificates": [],
+    "publications": [],
+    "skills": [
+        {
+            "keywords": [
+                "HTML / JSX",
+                "SCSS / CSS / Styled Components",
+                "Javascript / Typescript",
+                "React",
+                "i18n",
+                "Redux"
+            ],
+            "level": "Senior",
+            "name": "Frontend"
+        },
+        {
+            "keywords": [
+                "Node / Express",
+                "Java",                
+                "SpringBoot",                
+                "SpringFramework",                
+                "JMS / Kafka",
+                "Postgres",
+                "MongoDB",
+                "MySQL",
+                "Redis",
+                "AWS Lambda",
+                "AWS DynamoDB",
+                "AWS S3",
+                "AWS API Gateway",
+                "AWS SNS",
+                "AWS SQS",
+                "AWS EventBridge",    
+                "Serverless Framework"
+            ],
+            "level": "Senior",
+            "name": "Backend"
+        },
+        {
+            "keywords": [
+                "AWS CloudFormation",                
+                "AWS CDK",
+                "AWS Pipeline",
+                "Jenkin CI/CD",
+                "GitHub / GutHub Action",
+                "Docker"
+            ],
+            "level": "Senior",
+            "name": "Devops"
+        },
+        {
+            "keywords": [
+                "Linux / Ubuntu / RedHat",                
+                "Tomcat / JBOSS / WebSphere",
+                "Python",
+                "Kubernaties"                
+            ],
+            "level": "Mid",
+            "name": "Infra"
+        }
+    ],
+    "languages": [
+        {
+            "language": "English",
+            "fluency": "fluent"
+        },
+        {
+            "language": "Bengali",
+            "fluency": "fluent"
+        },
+        {
+            "language": "Hindi",
+            "fluency": "fluent"
+        }
+    ],
+    "interests": [
+        {
+            "name": "Hiking / Running "            
+        },
+        {
+            "name": "Participated and successfully completed the Basic Mountaineering Course organized by Indian Mountaineering Institute, Darjeeling."            
+        },
+        {
+            "name": "Ex-Secretary, Jadavpur University Mountaineering Hiking Club (JUMHC)."            
+        },
+        {
+            "name": "Participated in various mountaineering Expedition, Trekking & Rock-climbing team ventures.."            
+        },
+        {
+            "name": "Open Source"
+        }
+    ],
+    "references": [],
+    "meta": {
+      "version": "v1.0.0",
+      "canonical": "https://github.com/jsonresume/resume-schema/blob/v1.0.0/schema.json"
+    }
+  }

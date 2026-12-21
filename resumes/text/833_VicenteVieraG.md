@@ -1,0 +1,47 @@
+# About Me
+Highly motivated Software Engineer with a strong foundation computer science. Passionate about developing
+innovative solutions and continuously improving my skills. Experienced in working on complex projects and
+committed to delivering high-quality results; excelling in dynamic, collaborative environments.
+
+# Experience
+## __Scalaty - Frontend Developer__ | *Astro, TypeScript, Tailwind, DaisyUI*
+> Sept 2025 – Feb 2026
+
+### Web landing page developer and designer.
+- Implemented custom __components library__.
+- Developed focused in SEO, responsiveness and accessibility.
+- Designed UI/UX for ease of reading.
+#### Created an optimized landing page efficiency-focused and implemented an easy customization system.
+
+## __IBM PowerDash__ | *Nextjs, TypeScript, tRCP, Prisma, Tailwindcss, PowerShell*
+> Feb 2023 – Oct 2023
+
+### Web dashboard application development.
+- Designed and implemented reusable core UI component library using __React__ and __Tailwindcss__.
+- Used __tRPC__ to handle backend routes to fetch real-time data into UI components.
+- Implemented a __SCRUM__ methodology in the project development cycle.
+#### Optimized team's certifications tracking and team creation.
+
+# Education
+## __Instituto Tecnológico de Estudios Superiores de Monterrey__
+> Aug 2020 – Jun 2024
+
+### Bachelor of Science in Computer Science and Technology
+- __GPA__: 92.83
+- __Relevant Coursework__: Algorithms and data structures, Computer graphics, Linear algebra.
+
+# Certifications
+- [Foundations of Coding Full-Stack](https://www.coursera.org/account/accomplishments/records/YRBFYOF8ZKB8) | *Microsoft*
+- [Introduction to Programming With C#](https://www.coursera.org/account/accomplishments/verify/5C92VGE4SWFO) | *Microsoft*
+- [Software Systems Developer](https://api.badgr.io/public/assertions/MtqvVdKQSdmx8HospWE1aw) | *Tecnológico de Monterrey*
+- [Computational Infrastructure Implementation](https://api.badgr.io/public/assertions/EA0qVm6cRBykjIyOLQse7g) | *Tecnológico de Monterrey*
+- [Research Internship](https://api.badgr.io/public/assertions/bE7-YqTpQM-ZdBLmjIq07Q) | *Tecnológico de Monterrey*
+
+# Technologies
+- __Languages__: C, C++, C#, JavaScript, TypeScript, HTML, CSS, PowerShell.
+- __Frameworks__: Astro, Next.js, React, React Native, Svelte, Tailwind, SDL2, GLFW, OpenGL, .NET.
+- __Libraries__: Boost, ImGUI, glbinding.
+- __Developer Tools__: CMake, Make, minGW/MSVC/Clang LLVM, gdb, VCPKG, Git, GitHub, Markdown, Docker, Visual Studio, Visual Studio Code, Figma.
+
+# Languages
+Spanish(Native) | English(C1/TOEFL ITP) | French(Basic)

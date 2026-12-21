@@ -1,0 +1,274 @@
+{
+  "analyticsCode": "",
+  "pageLayout": "two-column",
+  "basics": {
+    "name": "Yaseer Ahamed Afri",
+    "label": "Associate Software Engineer",
+    "image": "/profilepic.jpg",
+    "email": "ahamedafricontact@gmail.com",
+    "url": "",
+    "summary": "Results-driven full-stack developer with proven expertise in building scalable web applications using Laravel, React, and AWS cloud infrastructure. Demonstrated success in optimizing user workflows and implementing efficient digital solutions, with a focus on delivering high-quality code and exceptional user experiences.",
+    "theme": "red",
+    "location": {
+      "address": "Colombo",
+      "city": "Western Province",
+      "countryCode": "LK",
+      "region": "Sri Lanka"
+    },
+    "profiles": [
+      {
+        "network": "GitHub",
+        "icon": "mdi:github",
+        "username": "Yaseer Ahamed Afri",
+        "url": "https://github.com/ahamedafri"
+      },
+      {
+        "network": "LinkedIn",
+        "icon": "mdi:linkedin",
+        "username": "Yaseer Ahamed Afri",
+        "url": "https://www.linkedin.com/in/ahamedafri/"
+      }
+    ]
+  },
+  "education": [
+    {
+      "institution": "NSBM Green University",
+      "url": "https://www.nsbm.ac.lk/course/bachelor-of-science-honours-in-computer-science-bsc-honours-in-computer-science-ugc/",
+      "area": "BSc (Hons) Computer Science",
+      "studyType": "Full-time student",
+      "startDate": "2021-05-01",
+      "endDate": "2025"
+    }
+  ],
+  "certificates": [
+    {
+      "name": "Full Stack Web Development Cohort",
+      "date": "2023",
+      "url": "https://app.100xdevs.com/certificate/verify/EL6QNHVJ",
+      "issuer": "100xDevs"
+    }
+  ],
+  "work": [
+    {
+      "name": "LEVEL WEB LIMITED",
+      "position": "Associate Software Engineer",
+      "location_type": "On-site",
+      "location": "LK",
+      "url": "https://levelweb.co.uk/",
+      "startDate": "2024-11-01",
+      "endDate": null,
+      "summary": "Building scalable web applications and implementing efficient digital solutions.",
+      "highlights": [
+        "Architected and implemented a comprehensive user management system"
+      ],
+      "responsibilities": [
+        "Developed reusable React components and responsive UI designs",
+        "Engineered efficient backend APIs and middleware solutions",
+        "Led documentation initiatives and collaborated with cross-functional teams"
+      ],
+      "achievements": [
+        "Enhanced system security and user authentication workflows",
+        "Improved user engagement through streamlined onboarding processes"
+      ],
+      "skills": {
+        "React": "mdi:react",
+        "Laravel": "simple-icons:laravel",
+        "Node": "ri:nodejs-line",
+        "SQL": "simple-icons:mysql",
+        "Git": "mdi:git",
+        "GitHub": "mdi:github",
+        "AWS": "simple-icons:amazonaws"
+      }
+    },
+    {
+      "name": "LEVEL WEB LIMITED",
+      "position": "Intern Software Engineer",
+      "location_type": "On-site",
+      "location": "LK",
+      "url": "https://levelweb.co.uk/",
+      "startDate": "2024-05-01",
+      "endDate": "2024-10-31",
+      "summary": "Internship focused on full-stack development and web applications.",
+      "highlights": [
+        "Contributed to user management system development"
+      ],
+      "responsibilities": [
+        "Assisted in developing React components",
+        "Contributed to backend API development",
+        "Participated in documentation efforts"
+      ],
+      "achievements": [
+        "Successfully transitioned to Associate Software Engineer role"
+      ],
+      "skills": {
+        "React": "mdi:react",
+        "Laravel": "simple-icons:laravel",
+        "Node": "ri:nodejs-line",
+        "SQL": "simple-icons:mysql",
+        "Git": "mdi:git",
+        "GitHub": "mdi:github"
+      }
+    }
+  ],
+  "skills": [
+    {
+      "name": "React.js",
+      "icon": "mdi:react",
+      "level": "Expert",
+      "keywords": [
+        "Web Development",
+        "Frontend"
+      ]
+    },
+    {
+      "name": "JavaScript",
+      "icon": "simple-icons:javascript",
+      "level": "Expert",
+      "keywords": [
+        "ES6+",
+        "Frontend",
+        "Web Development"
+      ]
+    },
+    {
+      "name": "Laravel",
+      "icon": "simple-icons:laravel",
+      "level": "Expert",
+      "keywords": [
+        "PHP",
+        "Backend",
+        "Web Development"
+      ]
+    },
+    {
+      "name": "Node.js",
+      "icon": "ri:nodejs-line",
+      "level": "Intermediate",
+      "keywords": [
+        "Backend",
+        "JavaScript",
+        "Server"
+      ]
+    },
+    {
+      "name": "Express.js",
+      "icon": "simple-icons:express",
+      "level": "Intermediate",
+      "keywords": [
+        "Backend",
+        "Node.js",
+        "Web Framework"
+      ]
+    },
+    {
+      "name": "AWS",
+      "icon": "simple-icons:amazonaws",
+      "level": "Intermediate",
+      "keywords": [
+        "EC2",
+        "S3",
+        "Cloud Infrastructure"
+      ]
+    },
+    {
+      "name": "Docker",
+      "icon": "mdi:docker",
+      "level": "Intermediate",
+      "keywords": [
+        "Containerization",
+        "DevOps"
+      ]
+    },
+    {
+      "name": "MySQL",
+      "icon": "simple-icons:mysql",
+      "level": "Expert",
+      "keywords": [
+        "Database",
+        "Backend"
+      ]
+    },
+    {
+      "name": "MongoDB",
+      "icon": "simple-icons:mongodb",
+      "level": "Intermediate",
+      "keywords": [
+        "Database",
+        "NoSQL"
+      ]
+    },
+    {
+      "name": "Tailwind CSS",
+      "icon": "mdi:tailwind",
+      "level": "Expert",
+      "keywords": [
+        "Frontend",
+        "CSS Framework",
+        "Responsive Design"
+      ]
+    },
+    {
+      "name": "WordPress",
+      "icon": "ri:wordpress-fill",
+      "level": "Intermediate",
+      "keywords": [
+        "CMS",
+        "Web Development"
+      ]
+    }
+  ],
+  "languages": [
+    {
+      "language": "English",
+      "fluency": "Professional"
+    }
+  ],
+  "interests": [
+    {
+      "name": "Web Development",
+      "keywords": [
+        "Full Stack",
+        "Cloud Infrastructure",
+        "UI/UX Design"
+      ]
+    }
+  ],
+  "references": [
+    {
+      "name": "Available upon request",
+      "reference": ""
+    }
+  ],
+  "projects": [
+    {
+      "name": "React Admin Dashboard",
+      "image": {
+        "url": "/dashboard.png",
+        "position": "container",
+        "dark": "/dashboard.png"
+      },
+      "isActive": true,
+      "description": "Responsive React Admin Panel UI Design",
+      "highlights": [
+        "Web App"
+      ],
+      "url": "",
+      "github": ""
+    },
+    {
+      "name": "NLIB Library Assistant",
+      "image": {
+        "url": "/nlib.jpg",
+        "position": "container",
+        "dark": "/nlib.jpg"
+      },
+      "isActive": true,
+      "description": "Flutter project.",
+      "highlights": [
+        "Mobile App"
+      ],
+      "url": "https://github.com/ahamedafri/NLIB_NSBM_Library_Assistant",
+      "github": "https://github.com/ahamedafri/NLIB_NSBM_Library_Assistant"
+    }
+  ]
+}

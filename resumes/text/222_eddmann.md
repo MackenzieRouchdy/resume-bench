@@ -1,0 +1,128 @@
+# Edd Mann
+
+**Lead Software Engineer**
+
+[the@eddmann.com](mailto:the@eddmann.com) | <https://eddmann.com> | London, England, GB
+
+- **GitHub**: [eddmann](https://github.com/eddmann)
+- **LinkedIn**: [eddmann](https://www.linkedin.com/in/eddmann/)
+- **X**: [edd_mann](https://x.com/edd_mann)
+- **Podcast**: [Compiled Conversations](https://compiledconversations.com)
+
+## Summary
+
+Lead Software Engineer with 15+ years' experience building reliable, evolvable systems using DDD, event sourcing, AWS Serverless, and event-driven architectures. Outside of client work, I build practical AI-assisted developer tools, including coding-agent harnesses, MCP servers, and tools for local development workflows. I also host Compiled Conversations, interviewing practitioners in software architecture, databases, AI tooling, and engineering practice.
+
+## Experience
+
+### Lead Software Engineer — Independent (2025-04 – Present)
+
+Building end-to-end systems across embedded firmware, cellular telemetry, and cloud-native SaaS, with current engagements in the UK railway signalling sector.
+
+- Built a multi-tenant SaaS for parsing and reporting level-crossing signalling logs across multiple register formats. Delivered using Laravel, AWS Lambda, CDK, Twilio, and web-push.
+- Built ESP32 telemetry firmware with cellular GPRS, publishing radar-speed and barrier-strike events over MQTT to a Terraform-managed AWS ingest pipeline.
+- Owned delivery for operator clients, from domain modelling of crossing event semantics through trackside hardware to cloud-side reporting and alerting.
+
+### Lead Software Engineer — Instapro (2022-07 – 2025-02)
+
+Promoted to Lead Software Engineer after the MyBuilder and Instapro merger, shaping technical direction and leading key greenfield projects in a larger organisation.
+
+- Led a major retailer integration service, running event storming sessions and collaborating with stakeholders from design to rollout. Delivered using React, TypeScript, PHP, and AWS Serverless.
+- Built a chat platform as a micro-frontend vertical-slice service, enabling rapid delivery and experimentation with custom markup and Slack-like features.
+- Drove architectural decisions and guided teams in breaking up the monolith, adopting vertical-slice service ownership, and designing around subdomains and bounded contexts.
+
+### Site Reliability Engineer — MyBuilder (2019-04 – 2022-07)
+
+Transitioned to a Site Reliability Engineer role to focus on cloud-native infrastructure and platform enablement, supporting development teams and contributing to architectural decisions.
+
+- Led the development of a greenfield insurance application and underwriting system (MyBuilder Plus), delivered in under six months using DDD, Event Sourcing, CQRS, Hexagonal Architecture, Terraform, and Serverless technologies.
+- Migrated all services to Serverless (AWS Lambda), reducing operational overhead, empowering teams to focus on business value, and accelerating delivery.
+- Created internal developer tooling, including a CLI to streamline service discovery and local development, significantly improving developer productivity.
+
+### Senior Software Engineer — MyBuilder (2016-02 – 2019-04)
+
+Promoted to Senior Software Engineer, leading major product features, mentoring junior engineers, and shaping infrastructure strategy.
+
+- Led migration from on-premises to AWS using Terraform and many AWS services.
+- Built an event-sourced Tradespeople shortlist billing bounded context within the modular monolith.
+
+### Software Engineer — MyBuilder (2014-07 – 2016-02)
+
+Worked in a small, agile team applying modern engineering practices across the stack. Delivered both greenfield and brownfield projects, deepening my technical and business domain expertise.
+
+- Drove key product features that contributed to MyBuilder's acquisition by IAC in 2017.
+- Supported the migration to a modular monolith architecture, helping discover subdomains and architect bounded contexts.
+- Built a greenfield RESTful microservice for Tradespeople trade assessments, ensuring qualification standards on the platform.
+
+### Web Developer — Freelance (2013-09 – 2014-07)
+
+Took time out to travel internationally, with selected freelance web development engagements alongside.
+
+### Web Developer — 360 Software Solutions (2011-09 – 2013-09)
+
+Delivered tailored web solutions for diverse clients, balancing new and legacy projects while honing communication and problem-solving skills.
+
+- Designed and implemented a modular MVC PHP content management platform, enabling rapid and efficient client website development.
+- Led the end-to-end development of a large-scale, web-based mobile search engine start-up, overseeing architecture and delivery.
+- Developed and launched a cross-platform mobile application for iOS and Android using Titanium, expanding client reach.
+
+## Education
+
+- **University of Greenwich** — Bachelor of Science Internet Computing (2008-09 – 2011-07)
+
+## Skills
+
+- **Leadership & Delivery**: Product thinking, Stakeholder management, Roadmapping and prioritisation, Direction and architectural guardrails, Hiring, onboarding, and mentoring, Incident leadership
+- **AI Tooling**: MCP servers, Agent harnesses, LLM integration
+- **Languages**: Python, TypeScript, JavaScript, Rust, PHP, Swift, SQL
+- **Frontend**: React, Next.js, Redux Toolkit, Vite, BEM, Tailwind CSS, Styled Components, PWA (Service Workers, Workbox), WebAssembly
+- **Backend**: Symfony, Laravel
+- **Cloud & Infrastructure**: AWS, Terraform, Serverless Framework, CDK, AWS Lambda, S3, EventBridge, SQS, SNS, RDS, ECS Fargate
+- **Databases**: PostgreSQL, MySQL, Redis, DynamoDB
+- **Architecture & Practices**: Domain-Driven Design, Event Sourcing, CQRS, Hexagonal Architecture, Event-driven Architecture, Micro-frontends, Microservices
+- **Tooling & DevOps**: Git, Unix, Docker, GitHub Actions
+- **Testing & Monitoring**: Automated testing, Continuous integration, Continuous delivery, AWS CloudWatch, Datadog, Grafana, Sentry
+
+## Projects
+
+### [My Own Coding Agent](https://github.com/eddmann/my-own-coding-agent)
+
+An educational Python coding agent built from primitives - extension-based architecture, multi-surface delivery (TUI, CLI, and FastAPI + WebSockets web shell), and provider-agnostic LLM support.
+
+### [Forge](https://github.com/eddmann/Forge)
+
+A native macOS terminal harness for local coding-agent workflows, running parallel agent panes with integrated tooling around the agent loop.
+
+### [Jeeves](https://github.com/eddmann/jeeves)
+
+A personal AI assistant on a Raspberry Pi, accessible via Telegram. Self-extends through code-first skills with persistent memory, used daily for household tracking, reminders, and ad-hoc tooling.
+
+### [MCP Integrations](https://github.com/eddmann?tab=repositories&q=mcp&type=source)
+
+Six MCP servers bridging LLMs to personal services - WhatsApp, Strava, Garmin Connect, Plex, Intervals.icu, and Obsidian - with paired CLI tools for the most-used integrations.
+
+### [MyPodcast](https://mypodcast.cloud/)
+
+A SaaS that turns saved articles into narrated podcast episodes using LLMs for summarisation and text-to-speech, delivered directly to your podcast app.
+
+### [santa-lang](https://eddmann.com/santa-lang/)
+
+A functional, C-like programming language designed for Advent of Code puzzles, with five independent implementations spanning tree-walking interpreters, a bytecode VM, and an LLVM compiler across Rust, Kotlin, and TypeScript.
+
+### [Our Wedding Website](https://github.com/eddmann/our-wedding-website)
+
+RSVP web-application built using DDD, CQRS, Hexagonal Architecture, Event Sourcing, and deployed on AWS Lambda - a public reference for the architectural practices used in client work.
+
+### [Serverless Fargate](https://www.npmjs.com/package/serverless-fargate)
+
+A Serverless Framework plugin for managing long-running Fargate ECS tasks, averaging over 18,000 weekly downloads on NPM.
+
+## Languages
+
+- English — Native
+
+## Interests
+
+- Podcasting
+- Chess
+- Running

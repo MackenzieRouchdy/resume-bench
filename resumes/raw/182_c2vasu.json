@@ -1,0 +1,375 @@
+{
+    "basics": {
+        "name": "Srinivasa Rao Sodavaram",
+        "label": "Digital Innovation Evangelist",
+        "picture": "",
+        "email": "rao.srinivasa.s@gmail.com",
+        "phone": "+1.647.716.3221",
+        "website": "https://c2vasu.github.io",
+      "summary": "<ul><li>Effective leader with 11 years of rapid advancement in digital innovation, cloud computing, DevOps, artificial intelligence, machine learning and product development leadership. Known for harnessing digital product, process and project in support of business strategy and for delivering cross-functional, rapid prototyping capability to push and test new value propositions in the market fast.</li><li>Experience in defining technical architectures for enterprise, products, services and technology that follow industry standard best practices, TOGAF methodologies, utilization of business process management, Certified ScrumMaster®, AWS Certified Solution Architect</li><li>Played various roles as Innovation Architect, Digital Architect, Solution Architect, Technical Manager, Scrum Master, Agile Coach, Technical lead, Application designer, Web developer, programmer and Business analyst. Managed and closed turnkey projects delivering different solutions in Artificial Intelligence, Machine Learning, MEAN, ELK, ECM, WEM, WCM, Spring and J2EE.</li><li>Specialized in Artificial Intelligence (AI), Machine Learning, Cyber Security and Risk Management, Business and IT Alignment with Enterprise Architecture, Innovation, Transformative IT and Modernization Technologies including Cloud Computing, Product development, Continuous Integration (CI) & Continuous Delivery (CD), Web Services, Web 2.0, Agile Coach and Social Media, Project/Program Management and Mentoring.</li><li>Certified TOGAF® 9 Enterprise Architect, Certified ScrumMaster®, AWS Certified Solutions Architect, Certified Architect in Analytic, Adobe Certified Expert.</li></ul>",
+        "location": {
+            "address": "",
+            "postalCode": "L1J 7R7",
+            "city": "Oshawa",
+            "countryCode": "CA",
+            "region": "ON"
+        },
+        "profiles": [
+          {
+            "network": "linkedin",
+            "url": "https://www.linkedin.com/in/sodavaram"
+        },
+          {
+            "network": "twitter",
+            "url": "https://twitter.com/c2vasu"
+          }
+        ]
+    },
+    "work": [{
+            "company": "Tata Consultancy Services",
+            "position": "Software Architect - Aviva Agency Services Inc.",
+            "website": "https://www.amazon.ca/b?ie=UTF8&node=16587190011",
+            "startDate": "July 2017",
+            "summary": "To develop a new digital product to harness a voice user interface (VUI) for personal line auto insurance. To design and develop a brand new voice user interface using Artificial Intelligence & Machine Learning using world’s best intelligent personal assistant Amazon Alexa Platform, accessible via natural voice commands on Amazon Echo device.  “Alexa, ask Aviva for an Auto Quote”. Using cloud-based voice service that interacts Aviva with on premise restful API to generate an Auto Quote and question and answering system.",
+            "highlights": [
+                "Artificial Intelligence – A question and answering system using machine learning, voice-first experiences with toolkit, voice enabled device, voice user interface (VUI) design pattern, text-to-speech (TTS), interaction model, webhook, chat bots, using Solr, MEAN stack, python, AI.api, Raspberry Pi, hosted on AWS Lambda, Self-hosted web service, Amazon Alexa.",
+                "Machine Learning – Amazon automatic speech recognition (ASR) and natural language understanding (NLU), natural language processing (NLP), Amazon Alexa platform.",
+                "Product Development – Lead creation of culture and solutions that deliver business value and strategic benefit with the help of agile, lean, and DevOps. New product development (NDP) through idea, research, develop, testing, analysis and introduction leads to quick to market. Harnessing the power of continues integration (CI), continuous delivery (CD) and continuous improvement (Agile) during the process of new product development.",
+                "API Development – To create a new API for personal line Auto insurance restful API’s using microservice architecture and to leverage and to integrate existing Guidewire policy center for quote creation.",
+                "Information Security and Risk Management – To ensure incompliance with information security, risk management, penetration testing and vulnerability testing, mitigation and remediation plan.",
+                "Continuous Integration (CI) & Continuous deployment (CD) – To integrate code into a shared repository several times building pipeline and to push code updates through a series of testing and then automatically releases.",
+                "Cloud Computing & Environment Management – AWS Certified Solutions Architect using well-architected framework, in terms of security, reliability, performance, cost optimization. Creating repeatable test environment using Ansible, Amazon Web Service (AWS)."
+            ],
+            "location": {
+                "address": "Aviva Canada Digital Garage, 100 King St W",
+                "postalCode": "M5X 1E3",
+                "city": "Toronto",
+                "countryCode": "CA",
+                "region": "ON"
+            },
+            "endDate": "January 2018",
+            "mainSkills": ["Alexa Developer", "Software Architect", "DevOps", "Agile Coach"],
+            "softSkills": ["Problem Solving", "Fast Learning"],
+            "techSkills": ["Amazon Alexa", "TypeScript 2.4", "AngularJs 2.0", "NodeJs 6.0", "MongoDB", "Solr 6.5", "Groovy", "Swagger", "Jenkins 2.0", "Ansible", "JIRA", "GIT", "Vagrant"],
+            "projects": [{
+                    "name": "Network Solutions Terminal Software Product Development and Support",
+                    "startDate": "Jun 2016-13",
+                    "languages": ["C++", "Javascript", "HTML", "CSS", "JSON", "ISO-8583"],
+                    "tools": ["Visual Studio", "WebStorm", "PTC", "Eclipse", "Virtual Box"],
+                    "capacities": ["Developer"]
+                },
+                {
+                    "name": "ATM Log parsing, analysis, and visualization",
+                    "startDate": "Mar 2017-13",
+                    "languages": ["Python", "Javascript", "NoSQL", "JSON", "ISO-8583"],
+                    "tools": ["ELK Stack", "D3"],
+                    "capacities": ["Architect", "Developer", "Analyst"]
+                }
+            ]
+        },
+        {
+            "company": "Tata Consultancy Services",
+            "position": "Solution Architect",
+            "website": "https://www.tcs.com",
+            "startDate": "01 Sep 2013",
+            "summary": "",
+            "highlights": [
+                "End to End Architecture for a net new digital Direct Insurance Portal leveraging wide spectrum of modern technologies, integrating with Guidewire Modern Insurance Suite were the core technology pillars for the target architecture.",
+                "Consultancy services for a leading Insurance carrier to evaluate and score minimum of 3 digital platforms against defined priorities and deliver extensive evaluation report with recommendations and roadmap.",
+                "Website platform transition to Oracle WebCenter deployment, migrating from old WCM to WebCenter Content, building the Portal framework, and deploying WebCenter suite across 5 environments 2 of which follows Oracle Enterprise Deployment Guidelines. Configured WebCenter content types & profiles, element & region definitions, and workflow. Implementing Information Architecture in terms of folder structure, metadata model, navigation, contribution model...etc. Implemented responsive page and display templates, and navigation based on HTML5 and CSS3 using Portal framework and content services.",
+                "Delivered high quality documentation that have been taken as benchmark for other projects."
+            ],
+            "location": {
+                "address": "",
+                "postalCode": "@43.6534709,-79.390407",
+                "city": "Toronto",
+                "countryCode": "CA",
+                "region": ""
+            },
+            "endDate": "Jun 2016-10",
+            "mainSkills": ["Enterprise Architecture", "Cloud Architecture", "Software Development", "Continuous Integration", "Content Management", "Enterprise Portals"],
+            "softSkills": ["Presentation", "Communication", "Problem Solving", "Fast Learning"],
+            "techSkills": ["TOGAF", "ITIL", "WebCenter Suite", "Oracle DB", "JDeveloper", "Eclipse", "HTML5", "Javascrip", "CSS", "Angular", "VMWare", "Oracle Linux", "Ubuntu", "Spring framework", "Maven", "Jenkins", "Dockers", "CloudStack", "AWS", "Virtual Box", "Elasticsearch", "Rally", "JIRA", "GIT"],
+            "projects": [{
+                    "name": "WSIB Web Renewal",
+                    "startDate": "01 Sep 2013",
+                    "languages": ["Java", "Javascript", "HTML", "JSF", "JSON", "SQL"],
+                    "tools": ["Oracle WebCenter", "JDeveloper", "ADF", "Oracle Linux", "Weblogic", "Virtual Box", "Excel", "Visio"],
+                    "capacities": ["Architect", "Developer"]
+                },
+                {
+                    "name": "Canada Life Content Management Selection",
+                    "startDate": "01 May 2014",
+                    "languages": ["UML"],
+                    "tools": ["IBM Content", "Google Analytics", "Wordpress", "Drupal", "Excel", "Visio"],
+                    "capacities": ["Analyst"]
+                },
+                {
+                    "name": "AVIVA Online Quote",
+                    "startDate": "01 Oct 2014",
+                    "languages": ["Java", "Javascript", "JSON", "HTML"],
+                    "tools": ["Eclipse", "Spring Framework", "Maven", "Jenkins", "GIT", "Virtual Box", "Excel", "Visio"],
+                    "capacities": ["Analyst"]
+                },
+                {
+                    "name": "Sunlife Batch Migration",
+                    "startDate": "01 Apr 2015",
+                    "languages": ["Javascript", "Python", "JSON", "HTML", "NoSQL"],
+                    "tools": ["ELK Stack", "Excel", "D3", "Excel", "Visio"],
+                    "capacities": ["Architect", "Analyst"]
+                },
+                {
+                    "name": "Sunlife Annuity Renewal",
+                    "startDate": "01 Nov 2015",
+                    "languages": ["Java", "Javascript", "HTML", "CSS", "JSON", "SQL"],
+                    "tools": ["Eclipse", "Weblogic", "Excel", "Visio"],
+                    "capacities": ["Architect", "Analyst"]
+                }
+            ]
+        }
+    ],
+    "education": [{
+            "institution": "National Institute of Science and Technology",
+            "area": "Information Technology",
+            "studyType": "Bachelor of Engineer (B.E.)",
+            "startDate": "Sept 2000",
+            "gpa": "",
+            "courses": ["Data StrucΩ", "Computer Science", "Object Oriented", "Statistics", "Java", "Communication", "Programming"],
+            "endDate": "Sept 2004"
+        },
+        {
+            "institution": "Chatrapur Goverment Scince College",
+            "area": "Secondary Eduction",
+            "studyType": "College",
+            "startDate": "Sept 1998",
+            "gpa": "",
+            "courses": ["Maths", "Physic", "Chemistry", "Biology"],
+            "endDate": "Sept 2000"
+        }
+    ],
+    "skills": [
+        {
+            "name": "FrontEnd Development",
+            "level": "Master",
+            "keywords": [
+                "Angular 2",
+                "HTML 2",
+                "CSS 3", 
+                "Javascript",
+                "TypeScript 1.4",
+                "Slightly",
+                "JSP"
+            ]
+        },
+        {
+            "name": "Backend Development",
+            "level": "Master",
+            "keywords": [
+                "Java 6, 7",
+                "Node.js 6",
+                "Express.js 4",
+                "KeyStone.js 3",
+                "Sling",
+                "Require.js 2.3",
+                "Solr 6.5",
+                "Go",
+                "Python",
+                "TypeScript 1.4",
+                "C",
+                "MongoDB 2.4"
+            ]
+        },
+        {
+            "name": "Software Engineering",
+            "level": "Master",
+            "keywords": [
+                "DevOps",
+                "Continuous Integration",
+                "Continuous Deployment",
+                "Linux (Ubuntu, RedHat, Debian)", 
+                "Kubernetes 1.4",
+                "Docker",
+                "Jenkins 2",
+                "Groovy",
+                "Ansible",
+                "Bash",
+                "Maven",
+                "Grunt",
+                "Gulp",
+                "Vagrant",
+                "AWS",
+                "Terraform",
+                "AWS CLI",
+                "Rancher"
+            ]
+        },
+        {
+            "name": "Digital",
+            "level": "Master",
+            "keywords": [
+                "WEM",
+                "CMS",
+                "WCM", 
+                "ECM",
+                "AEM",
+                "DTM",
+                "Web Analytics",
+                "Tag Manager",
+                "SEO",
+                "Web Master",
+                "JCR",
+                "WebCenter",
+                "Vignette",
+                "OpenText",
+                "Wordpress",
+                "KeyStone",
+                "Headless CMS",
+                "CaaS",
+                "Target",
+                "Campaign management",
+                "microsites",
+                "websites",
+                "portals"
+            ]
+        },
+        {
+            "name": "Agile Software Practices",
+            "level": "Master",
+            "keywords": [
+                "Certified ScrumMaster®",
+                "Scrum",
+                "Kanban",
+                "User Story Mapping",
+                "Joint Application Design (JAD)",
+                "Test Driven Development (TDD)",
+                "Continuous Integration/Delivery",
+                "Automated Unit & Acceptance Testing"
+            ]
+        },
+        {
+            "name": "Enterprise Architecture",
+            "level": "Advanced",
+            "keywords": [
+                "TOGAF 9",
+                "AWS Certified Solution Architect",
+                "Adobe Certified Analytics Architect",
+                "Solution Architect",
+                "Software Architect",
+                "Enterprise Content Management Architect",
+                "Digital Architect",
+                "Architecture Patterns",
+                "Microservice"
+            ]
+        },
+        {
+            "name": "Innovation",
+            "level": "Intermediate",
+            "keywords": [
+                "Chatbot",
+                "Amazon Alexa",
+                "Manchin Learning",
+                "Artificial Intelligence",
+                "IoT",
+                "NLP",
+                "VUI",
+                "TTS",
+                "Voice-enaled device",
+                "Raspberry Pi",
+                "Voice-first experiences",
+                "Automating",
+                "Hackathon"
+            ]
+        }
+    ],
+    "certifications": [
+        {
+            "title": "AWS Certified Solution Architect",
+            "certification_body": "Amazon Web Services - Global",
+            "type": "Specialist",
+            "from": "December-2017",
+            "to": "December-2019",
+            "logo": "./img/AWS_Certified_Logo_SAA_588x300_Color.png"
+        },
+        {
+            "title": "Certified ScrumMaster®",
+            "certification_body": "Scrumalliance - Global",
+            "type": "Expert",
+            "from": "January-2017",
+            "to": "January-2019",
+            "logo": "./img/CSM.png"
+        },
+        {
+            "title": "Analytics Architect",
+            "certification_body": "Adobe Systems - USA",
+            "type": "Expert",
+            "from": "December-2016",
+            "to": "now",
+            "logo": "./img/Certified_Expert_Adobe_Analytics_Architect_badge.png"
+        },
+        {
+            "title": "AEM 6 Developer",
+            "certification_body": "Adobe Systems - USA",
+            "type": "Professional",
+            "from": "December-2015",
+            "to": "now",
+            "logo": "./img/Certified_Expert_Adobe_Experience_Manager_Developer_badge.png"
+        },
+        {
+            "title": "TOGAF",
+            "certification_body": "The Open Group - Global",
+            "type": "Professional",
+            "from": "September-2015",
+            "to": "now",
+            "logo": "./img/togaf9.png"
+        },
+        {
+            "title": "Oracle WebCenter Content 11g Certified Implementation Specialist",
+            "certification_body": "Oracle Corporation - Global",
+            "type": "Specialist",
+            "from": "November-2014",
+            "to": "now",
+            "logo": "./img/O_Certified Specialist_clr.gif"
+        },
+        {
+            "title": "Oracle WebCenter Portal 11g Certified Implementation Specialist",
+            "certification_body": "Oracle Corporation - Global",
+            "type": "Specialist",
+            "from": "Auguest-2013",
+            "to": "now",
+            "logo": "./img/O_Certified Specialist_clr.gif"
+        },
+        {
+            "title": "Sun Certified Business Component Developer",
+            "certification_body": "Sun Microsystems - Global",
+            "type": "Professional",
+            "from": "March-2007",
+            "to": "now",
+            "logo": "./img/java_cert_bus_comp_dev.gif"
+        },
+        {
+            "title": "Sun Certified Web Component Developer",
+            "certification_body": "Sun Microsystems - Global",
+            "type": "Professional",
+            "from": "November-2004",
+            "to": "now",
+            "logo": "./img/java_cert_web_comp_dev.gif"
+        },
+        {
+            "title": "Sun Certified Programmer for the Java",
+            "certification_body": "Sun Microsystems - Global",
+            "type": "Professional",
+            "from": "June-2004",
+            "to": "now",
+            "logo": "./img/java_cert_prog.gif"
+        }
+    ],
+    "languages": [{
+            "language": "English",
+            "fluency": "Native or bilingual proficiency"
+        },
+        {
+            "language": "Hindi",
+            "fluency": "Native or bilingual proficiency"
+        }
+    ]
+}

@@ -1,0 +1,157 @@
+{
+  "basics": {
+    "name": "Kevin Kelly",
+    "title": "Engineering Manager",
+    "picture": "",
+    "email": "kevin@kevinjkelly.net",
+    "phone": "",
+    "website": "kevinjkelly.net",
+    "summary": "Kevin is an experienced software engineer currently solving problems in podcast distribution and monetization. He is focused on growth, both of the individual and the business.",
+    "location": {
+      "address": "",
+      "postalCode": "",
+      "city": "",
+      "countryCode": "",
+      "region": ""
+    },
+    "profiles": [
+      {
+        "network": "github",
+        "url": "github.com/kevin-k"
+      }
+    ]
+  },
+  "work": [
+    {
+      "name": "Spotify",
+      "position": "Engineering Manager",
+      "startDate": "2020-12-01",
+      "highlights": [
+        "Manage a remote-oriented team of fullstack engineers focused publishing and monetizing podcasts globally.",
+        "Provide system design, planning, and coordination for key cross-organization initiatives.",
+        "Migrated providers for database responsible for nearly a billion monthly podcast listens with zero downtime.",
+        "Implemented CI/CD pipeline to replicate an existing Platform as a Service deployment strategy into a Kubernetes based strategy.",
+        "Active technical contributor in Ruby on Rails, React, and Kubernetes."
+      ]
+    },
+    {
+      "name": "Megaphone",
+      "position": "Lead Engineer",
+      "startDate": "2019-08-01",
+      "endDate": "2020-12-01",
+      "highlights": [
+        "Lead developer for a customer facing content management system built with ReactJS, Ruby on Rails, and PostgreSQL.",
+        "Continuous interfacing with product management, customer experience, and user experience regarding development efforts.",
+        "Mentor for JavaScript efforts including UI development and cloud functionality."
+      ]
+    },
+    {
+      "name": "StealthPath, Inc.",
+      "position": "Senior Software Engineer",
+      "startDate": "2017-07-01",
+      "endDate": "2019-08-01",
+      "highlights": [
+        "Team lead and lead front-end developer for a cyber-security provisioning application built with ReactJS, GraphQL, NodeJS, and PostgreSQL.",
+        "Supervised and mentored web application development efforts for a team of 5 application developers.",
+        "Designed and built OSI Layer 2/3/4 filtration functionality in C/C++ to provide network security in both operating system kernel and user space."
+      ]
+    },
+    {
+      "name": "Axios, Inc.",
+      "position": "Software Engineer",
+      "startDate": "2014-01-01",
+      "endDate": "2017-07-01",
+      "highlights": [
+        "Lead web developer for a signal processing effort. Developed and maintained the real-time web application for process configuration and analytics.",
+        "Lead developer of Ozone IWC, providing web application communication without server middleware."
+      ]
+    },
+    {
+      "name": "Thales Defense and Security, Inc.",
+      "position": "Software Engineer",
+      "startDate": "2013-07-01",
+      "endDate": "2013-12-15",
+      "highlights": [
+        "Developed a networked android application for data logging and debugging interfaced devices.",
+        "Developed commercial android applications for various device sizes in an agile-based effort."
+      ]
+    }
+  ],
+  "volunteer": [
+    {
+      "organization": "Potomac Falls High School Math Honors Society",
+      "position": "Developer",
+      "startDate": "2015-09-01",
+      "endDate": "2015-10-01",
+      "highlights": [
+        "Developed a web application that utilizes QR-scanning for attendance taking.",
+        "Built using AngularJS, NodeJS, Express.js, MongoDB (MEAN)."
+      ]
+    }
+  ],
+  "education": [
+    {
+      "institution": "Virginia Tech",
+      "area": "Computer Engineering",
+      "studyType": "Bachelor of Science",
+      "startDate": "2009-08-01",
+      "endDate": "2013-05-01",
+      "gpa": "3.49",
+      "courses": []
+    }
+  ],
+  "awards": [],
+  "publications": [],
+  "skills": [
+    {
+      "name": "Web Frameworks",
+      "level": "",
+      "keywords": [
+        "React",
+        "Ruby on Rails",
+        "Angular"
+      ]
+    },
+    {
+      "name": "Software Languages",
+      "level": "",
+      "keywords": [
+        "JavaScript",
+        "TypeScript",
+        "Ruby",
+        "Golang",
+        "Python",
+        "Java",
+        "C/C++",
+        "PostgreSQL",
+        "Druid",
+        "MongoDB"
+      ]
+    },
+    {
+      "name": "Integration & Deployment",
+      "level": "",
+      "keywords": [
+        "Docker",
+        "Kubernetes",
+        "Terraform",
+        "Google Cloud Platform",
+        "Amazon Web Services",
+        "Heroku",
+        "CircleCI",
+        "Jenkins"
+      ]
+    },
+    {
+      "name": "Tooling",
+      "level": "",
+      "keywords": [
+        "Git",
+        "Linux",
+        "NPM",
+        "Webpack",
+        "GDB"
+      ]
+    }
+  ]
+}

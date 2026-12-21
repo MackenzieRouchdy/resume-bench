@@ -1,0 +1,153 @@
+{
+  "basics": {
+    "name": "Hassan Chowdhry",
+    "email": "hassan.chowdhry@dal.ca",
+    "phone": "(902) 448-7101",
+    "website": "https://hassanchowdhry.com",
+    "summary": "4th-year CS student, Head TA & Researcher at Dalhousie University. Currently interning at Activision in Vancouver.",
+    "location": {
+      "city": "Vancouver",
+      "countryCode": "CA",
+      "region": "NS / BC"
+    },
+    "profiles": [
+      {
+        "network": "Google Scholar",
+        "username": "Hassan Chowdhry",
+        "url": "https://scholar.google.com/citations?user=rW6MVrYAAAAJ&hl=en"
+      },
+      {
+        "network": "ORCID",
+        "username": "Hassan Chowdhry",
+        "url": "https://orcid.org/0009-0005-8454-4500"
+      },
+      {
+        "network": "GitHub",
+        "username": "hassanchowdhry",
+        "url": "https://github.com/hassanchowdhry"
+      },
+      {
+        "network": "LinkedIn",
+        "username": "hassanchowdhry",
+        "url": "https://linkedin.com/in/hassanchowdhry"
+      }
+    ]
+  },
+  "education": [
+    {
+      "institution": "Dalhousie University",
+      "area": "Bachelor of Computer Science (BCS)",
+      "studyType": "",
+      "startDate": "2022-09",
+      "endDate": "2027-05",
+      "gpa": "4.24/4.3",
+      "courses": [
+        "Machine Learning",
+        "Operating Systems",
+        "Software Engineering",
+        "Data Structures & Algorithms",
+        "Cybersecurity",
+        "Advanced Networks",
+        "Databases"
+      ]
+    }
+  ],
+  "work": [
+    {
+      "company": "Activision",
+      "position": "Software Engineer Intern",
+      "startDate": "2026-01",
+      "endDate": "",
+      "summary": "Backend microservices in Golang/Python for Call of Duty infrastructure supporting 100M+ MAPs."
+    },
+    {
+      "company": "HyperMatrix Lab",
+      "position": "AI Researcher",
+      "startDate": "2026-01",
+      "endDate": "",
+      "summary": "Generative AI safety research; Multi-Agent RAG Systems; LLM fine-tuning and alignment."
+    },
+    {
+      "company": "Shiftkey Labs",
+      "position": "Instructor",
+      "startDate": "2025-10",
+      "endDate": "2025-12",
+      "summary": "Taught Full Stack Development workshops."
+    },
+    {
+      "company": "Dalhousie University",
+      "position": "Undergraduate Researcher",
+      "startDate": "2025-05",
+      "endDate": "2025-12",
+      "summary": "Agentic AI for Autonomous Cyber Defence using DRL and LLMs."
+    },
+    {
+      "company": "Synopsys",
+      "position": "Software Engineer Intern",
+      "startDate": "2025-01",
+      "endDate": "2025-05",
+      "summary": "Cypress E2E testing for Ansys Fluids; React/FastAPI enterprise simulation workflows."
+    },
+    {
+      "company": "BOTR Solutions",
+      "position": "Software Engineer Intern",
+      "startDate": "2024-05",
+      "endDate": "2024-08",
+      "summary": "CI/CD automation with AWS; Python ETL pipeline for patient-data migration."
+    },
+    {
+      "company": "Dalhousie University",
+      "position": "Head Teaching Assistant",
+      "startDate": "2025-01",
+      "endDate": "2025-12",
+      "summary": "Server-Side Scripting (CSCI 2170). Led 10 TAs, delivered labs for 150+ students."
+    },
+    {
+      "company": "Dalhousie University",
+      "position": "Undergraduate Teaching Assistant",
+      "startDate": "2023-09",
+      "endDate": "2025-12",
+      "summary": "Data Structures & Algorithms, Server-Side Scripting, Web Development, Experimental Robotics."
+    }
+  ],
+  "publications": [
+    {
+      "name": "Evaluating AI Agents for Cyber Defense: A Comparison of Deep Reinforcement Learning and LLM Approaches",
+      "publisher": "IDEAL 2025 — International Conference on Intelligent Data Engineering and Automated Learning",
+      "releaseDate": "2025",
+      "summary": "H. Chowdhry, J. Manero, and S. Sampalli"
+    }
+  ],
+  "presentations": [],
+  "teaching": [
+    {
+      "course": "Server-Side Scripting (CSCI 2170)",
+      "institution": "Dalhousie University",
+      "date": "2025-01",
+      "role": "Head Teaching Assistant",
+      "description": "Led 10 TAs, delivered lab sessions for 150+ students."
+    },
+    {
+      "course": "Data Structures & Algorithms (CSCI 2110)",
+      "institution": "Dalhousie University",
+      "date": "2024-09",
+      "role": "Undergraduate Teaching Assistant",
+      "description": "Labs for 150+ students covering DS&A with Java."
+    },
+    {
+      "course": "Experimental Robotics (CSCI 1108)",
+      "institution": "Dalhousie University",
+      "date": "2024-09",
+      "role": "Undergraduate Teaching Assistant",
+      "description": ""
+    },
+    {
+      "course": "Web Development (CSCI 1170)",
+      "institution": "Dalhousie University",
+      "date": "2023-09",
+      "role": "Undergraduate Teaching Assistant",
+      "description": ""
+    }
+  ],
+  "portfolio": []
+}

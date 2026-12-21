@@ -1,0 +1,393 @@
+{
+  "$schema": "https://raw.githubusercontent.com/jsonresume/resume-schema/v1.0.0/schema.json",
+  "basics": {
+    "name": "Marc Demierre",
+    "label": "Software Engineer",
+    "picture": "https://s.gravatar.com/avatar/f490db9ae337d9a53632c2325046b618?s=500",
+    "email": "marc.demierre@gmail.com",
+    "website": "https://www.marcdemierre.me",
+    "summary": "Passionate about Data Engineering, DevOps practices and cloud-native development. Building things end-to-end (including operations) using Open Source technologies.",
+    "location": {
+      "postalCode": "1752",
+      "city": "Villars-sur-Glâne",
+      "countryCode": "CH",
+      "region": "Fribourg"
+    },
+    "profiles": [
+      {
+        "network": "LinkedIn",
+        "username": "marcdemierre",
+        "url": "https://www.linkedin.com/in/marcdemierre/"
+      },
+      {
+        "network": "GitHub",
+        "username": "mdemierre",
+        "url": "https://github.com/mdemierre"
+      }
+    ]
+  },
+  "work": [
+    {
+      "company": "Computer science and communication systems faculty, HEIA-FR",
+      "website": "https://www.heia-fr.ch/en/education/bachelor/computer-science-and-communication-systems/",
+      "position": "Assistant Lecturer UAS (Contractor)",
+      "startDate": "2022-08-01",
+      "summary": "Teaching the undergraduate 3rd year course \"Advanced Data Management - Distributed Data Processing\" for the Data Engineering specialization.",
+      "highlights": [
+        "Designing and building the new course",
+        "Teaching (3 periods / week)"
+      ]
+    },
+    {
+      "company": "Marc Demierre Software Engineering",
+      "position": "Freelance Software Engineer (~20%)",
+      "startDate": "2021-06-01",
+      "summary": "Specialties: Full-stack web development & data projects",
+      "highlights": [
+        "Simon&Josef - Full stack web development of an IT solution for hoteliers. (Tech: Django / PostgreSQL / Heroku)"
+      ]
+    },
+    {
+      "company": "Swisscom SA",
+      "position": "Software Engineer, Billing Analytics (80%)",
+      "website": "https://www.swisscom.ch",
+      "startDate": "2020-06-01",
+      "summary": "Full-stack web + data engineering. Building and operating the new generation of Billing Analytics application for B2B customers.",
+      "description": "The application consists of data pipelines ingesting and transforming data from billing systems, and of a modern Single Page Application where customers can access their bills and interactive analytics on their costs and communication data.",
+      "highlights": [
+        "Building and operating data pipelines to ingest and transform data from different internal systems into a unified customer view (Tech: Java 11 / Flink / Kafka / Kubernetes)",
+        "Maintaining a query layer for interactive data analysis (Tech: PostgreSQL)",
+        "Developing and operating a GraphQL + REST API and React UI for the customer-facing application (Tech: Java 11 / Spring Boot / GraphQL / ReactJS / Cloud Foundry)",
+        "Assisting other teams in providing their data in a standardized way on the company's Big Data Platform"
+      ]
+    },
+    {
+      "company": "Swisscom SA",
+      "position": "Software Engineer, Big Data Platform",
+      "website": "https://www.swisscom.ch",
+      "startDate": "2018-01-15",
+      "endDate": "2020-06-01",
+      "summary": "Building and supporting Swisscom's internal self-service Big Data Platform, based on Open Source technologies. The platform is used by 10s of teams to ingest, transform, store, share, discover and query massive amount of data easily.",
+      "highlights": [
+        "Building and maintaining the Hadoop-ecosystem services of the platform (HDFS, YARN, Hive, Spark, ...) holding multi-petabyte data and running 24/7 production data pipelines (Tech: HDFS, YARN, Hive, Spark, Linux, Ansible, Python, Bash)",
+        "Making the the platform fully self-service by developing a REST API and event-driven microservices orchestrating the platform services in a unified manner, so that teams can use the platform without the platform team being a bottleneck. (Tech: Java 11, SparkJava, Go, Maven, Docker, Jenkins, Kubernetes)",
+        "Maintaining, monitoring and performing on-call duties for more than 100 servers of the platform thanks to Infrastructure-as-Code (IaC), and centralized monitoring and logging (Tech: Prometheus, Splunk, Grafana)",
+        "As security champion, promoting security best practices in my team and the company and making sure our projects take security and compliance into account from the start"
+      ]
+    },
+    {
+      "company": "Fondation de Fribourg pour la Jeunesse (FFJ)",
+      "position": "IT and administrative aide (Civilian service)",
+      "website": "https://ffj.ch",
+      "startDate": "2017-06-01",
+      "endDate": "2018-01-01",
+      "summary": "Foundation offering foster homes and pre-apprenticeships for the youth. IT support and administration + various administrative tasks.",
+      "highlights": [
+        "Migration of the accounting and management software of the whole institution",
+        "Windows System administration",
+        "IT Support (levels 1 and 2)",
+        "Support to the board for IT and telecommunication related decision making"
+      ]
+    },
+    {
+      "company": "iCoSyS Institute, HEIA-FR",
+      "position": "R&D Software Engineer",
+      "website": "https://icosys.ch",
+      "startDate": "2017-03-01",
+      "endDate": "2017-06-05",
+      "summary": "Work on various mandates for the iCoSys institute + assistant for the \"Mobile applications: Android\" course",
+      "highlights": [
+        "Port of a mobile « Computer Vision » application from Android to iOS (Tech: iOS / Swift / Objective-C / C++ / OpenCV)",
+        "Integration of a thermal video camera for traffic monitoring with two IoT platforms (Tech: C / WebSockets / NodeJS / TypeScript)",
+        "Teacher Assistant for the « Mobile Applications: Android » undergrad course (labs design and supervision, marking, assistance to students)"
+      ]
+    },
+    {
+      "company": "HumanTech Institute, HEIA-FR",
+      "position": "Student-Assistant (part time)",
+      "website": "https://humantech.heia-fr.ch",
+      "startDate": "2014-09-01",
+      "endDate": "2015-10-01",
+      "summary": "Development of a tablet application for a research project where relatives of people with Alzheimer had to fill forms regularly. This was done for a study by researchers from another university, allowing them to collect complex daily data without forcing users to fill complex paper forms with lots of conditions.",
+      "highlights": [
+        "Designed an algorithm for complex dynamic questionnaires (changing according to the day of the month, previous answers, user preferences, ...)",
+        "Designed and implemented the database for questionnaires, use data and answers (MySQL)",
+        "Fixed and improved the tablet application, with offline mode and data synchronization (Java / Android)",
+        "Ported existing backend code to a web service (PHP / Laravel)",
+        "Built an Excel export GUI according to researchers' needs (Javascript / AngularJS)",
+        "Conducted UX testing of the application with end-users",
+        "Handled app and data model updates and migrations"
+      ]
+    },
+    {
+      "company": "Renault Innovation Silicon Valley",
+      "position": "R&D Intern",
+      "website": "https://www.linkedin.com/company/renault-innovation-silicon",
+      "startDate": "2015-06-01",
+      "endDate": "2015-08-30",
+      "summary": "Bachelor Thesis: Always-on multi-platform companion system for the driver, analyzing data from the driver, his car and the environnement to provide complete feedback about the current driving conditions. Details subject to NDA."
+    },
+    {
+      "company": "Fondation de Fribourg pour la Jeunesse (FFJ)",
+      "position": "IT Consultant (part time)",
+      "website": "https://ffj.ch/",
+      "startDate": "2012-09-01",
+      "endDate": "2014-11-01",
+      "summary": "The FFJ is a group of several institutions accompanying Fribourg's children, youth and families in difficult social situations. I worked part-time on IT support and projects for the whole foundation, at the time where the institutions started their merging process.",
+      "highlights": [
+        "Helped social workers in accomplishing their IT-related work faster and more easily",
+        "Provided remote and on-site IT support for all sites",
+        "Maintained the shared IT services and communicated with the IT infrastructure company",
+        "Managed the IT implications of the merger of the different institutions"
+      ]
+    },
+    {
+      "company": "Fondation de Fribourg pour la Jeunesse (FFJ)",
+      "position": "Administrative Aide (Civilian service)",
+      "website": "https://ffj.ch/",
+      "startDate": "2012-01-01",
+      "endDate": "2012-07-01",
+      "summary": "The FFJ is a group of several institutions accompanying Fribourg's children, youth and families in difficult social situations. I served there for my civilian service in replacement for the military service. At the time, the institutions had not yet merged, but the merger was being prepared.",
+      "highlights": [
+        "Designed, planned and implemented a new structure for shared folders and resources in preparation for a merger",
+        "Provided remote and on-site IT support for all sites",
+        "Completed various administrative and organizational tasks"
+      ]
+    },
+    {
+      "company": "NTT Cyber Solutions Laboratories, Japan",
+      "position": "R&D Intern",
+      "website": "https://www.rd.ntt/e/",
+      "startDate": "2010-08-01",
+      "endDate": "2010-12-20",
+      "summary": "NTT Cyber Solutions Laboratories is a large R&D facility which is part of NTT, the largest telecommunication provider in Japan. I worked there as an intern for my last VET year at the EMF. My project was a distributed video analysis server.",
+      "highlights": [
+        "Distributed heavy video analysis between several parallel processes",
+        "Implemented a distributed server prototype (Python)",
+        "Developed a web interface to submit videos and monitor analysis progress (Python/Django)",
+        "Made analysis results available to a Flash client application through a web service (HTTP/JSON)"
+      ]
+    }
+  ],
+  "education": [
+    {
+      "institution": "EPFL (through Coursera.org)",
+      "area": "Functional Programming in Scala - Courses 1 & 2",
+      "studyType": "Certified online courses",
+      "startDate": "2016-11-01",
+      "endDate": "2016-12-06",
+      "gpa": "100%",
+      "courses": [
+        "Functional Programming Principles in Scala",
+        "Functional Program Design in Scala"
+      ]
+    },
+    {
+      "institution": "HES-SO // Master",
+      "area": "Software Engineering",
+      "studyType": "Master of Science in Engineering (MSE)",
+      "startDate": "2015-09-15",
+      "endDate": "2017-03-08",
+      "gpa": "5.74 / 6.0",
+      "courses": []
+    },
+    {
+      "institution": "CISCO Networking Academy",
+      "area": "CCNA Routing and Switching",
+      "studyType": "Certified courses",
+      "startDate": "2014-08-24",
+      "endDate": "2014-09-08",
+      "courses": [
+        "Introduction to Networks",
+        "Routing and Switching Essentials"
+      ]
+    },
+    {
+      "institution": "School of Engineering and Architecture Fribourg",
+      "area": "Computer Science",
+      "studyType": "Bachelor of Science",
+      "startDate": "2012-09-15",
+      "endDate": "2015-09-01",
+      "gpa": "5.6 / 6.0",
+      "courses": []
+    },
+    {
+      "institution": "EF Oxford",
+      "area": "English Language",
+      "studyType": "Full-time English course + Cambridge CAE",
+      "startDate": "2011-12-08",
+      "endDate": "2011-10-17",
+      "gpa": "C2 (EFCLT), C2/87% (CAE)",
+      "courses": [
+        "General english",
+        "Vocabulary",
+        "Grammar",
+        "CAE Preparation",
+        "English and the IT industry",
+        "English in the Sciences"
+      ]
+    },
+    {
+      "institution": "École des Métiers de Fribourg (EMF)",
+      "area": "Information Technology",
+      "studyType": "Federal Diploma of Vocational Education and Training",
+      "startDate": "2007-08-20",
+      "endDate": "2011-07-31",
+      "gpa": "5.9 / 6.0",
+      "courses": []
+    },
+    {
+      "institution": "École des Métiers de Fribourg (EMF)",
+      "area": "Engineering, Architecture and Life Sciences",
+      "studyType": "Federal Vocational Baccalaureate (bilingual FR/DE)",
+      "startDate": "2007-08-20",
+      "endDate": "2011-07-31",
+      "gpa": "5.7 / 6.0",
+      "courses": []
+    }
+  ],
+  "awards": [
+    {
+      "title": "HES-SO Master Award 2017",
+      "date": "2017-05-05",
+      "awarder": "HES-SO // Master",
+      "summary": "Best GPA for the HES-SO Master of Engineering 2017 promotion"
+    },
+    {
+      "title": "SISR Award 2015",
+      "date": "2015-10-01",
+      "awarder": "Section Romande de l'association Suisse d'Informatique (SISR)",
+      "summary": "Best GPA for the HEIA-FR Bachelor studies in Computer Science, 2015 promotion"
+    },
+    {
+      "title": "Best IT apprentice of the canton of Fribourg",
+      "date": "2011-07-01",
+      "awarder": "State Council of Fribourg",
+      "summary": "Best GPA of FR state for the VET in Information Technology, 2011 promotion"
+    },
+    {
+      "title": "Special EMF award of the FR State council",
+      "date": "2011-07-01",
+      "awarder": "State Council of Fribourg",
+      "summary": "Best GPA for the VET at the EMF, all sections, 2011 promotion"
+    },
+    {
+      "title": "Award of Mathematics, CO Sarine-Ouest",
+      "date": "2007-07-15",
+      "awarder": "CO Sarine-Ouest",
+      "summary": "Yearly prize awarded by the Mathematics teachers for remarkable results"
+    }
+  ],
+  "skills": [
+    {
+      "name": "Software Engineering",
+      "level": "Advanced",
+      "keywords": [
+        "Java",
+        "Python",
+        "JavaScript",
+        "Git",
+        "Docker",
+        "Maven"
+      ]
+    },
+    {
+      "name": "Data Engineering",
+      "level": "Advanced",
+      "keywords": [
+        "Kafka",
+        "Flink",
+        "Kafka Streams",
+        "Spark",
+        "Hadoop",
+        "SQL",
+        "PostgreSQL",
+        "jOOQ"
+      ]
+    },
+    {
+      "name": "DevOps",
+      "level": "Advanced",
+      "keywords": [
+        "Jenkins",
+        "Prometheus",
+        "Grafana",
+        "Splunk",
+        "Kubernetes",
+        "CloudFoundry",
+        "Ansible",
+        "Linux"
+      ]
+    },
+    {
+      "name": "Web Development",
+      "level": "Advanced",
+      "keywords": [
+        "REST",
+        "GraphQL",
+        "Spring Boot",
+        "SparkJava",
+        "HTML",
+        "CSS",
+        "ReactJS"
+      ]
+    },
+    {
+      "name": "Mobile Development",
+      "level": "Intermediate",
+      "keywords": [
+        "Android",
+        "iOS"
+      ]
+    },
+    {
+      "name": "Machine Learning",
+      "level": "Intermediate",
+      "keywords": [
+        "Classical ML models",
+        "Cross-validation",
+        "Jupyter",
+        "Scikit-learn",
+        "Keras",
+        "Spark MLlib"
+      ]
+    },
+    {
+      "name": "System Development",
+      "level": "Beginner",
+      "keywords": [
+        "C",
+        "ARM assembly",
+        "Linux"
+      ]
+    }
+  ],
+  "languages": [
+    {
+      "language": "French",
+      "fluency": "Native speaker"
+    },
+    {
+      "language": "English",
+      "fluency": "Fluent (C2, Cambridge CAE Certificate)"
+    },
+    {
+      "language": "German",
+      "fluency": "Intermediate (B2, Bilingual Vocational Baccalaureate)"
+    },
+    {
+      "language": "Japanese",
+      "fluency": "Basic (A2, JLPT 4 certificate)"
+    }
+  ],
+  "references": [
+    {
+      "name": "Philippe Baeriswyl, Teacher, EMF (on LinkedIn)",
+      "reference": "Marc is one of the greatest student I ever met. For his age, he showed an extraordinary capacity to analyze complex situations and break them down into simpler processes. Technical skills are not his only assets, he showed a great capacity to lead a team to the success by empowering its members. When he was in Japan to work in NTT Cyber Solutions Laboratories, he flawlessly integrates the Japanese culture and made a great impression."
+    },
+    {
+      "name": "Yoichi Kato, ICT Researcher/Product Designer, NTT Cyber Solutions (on LinkedIn)",
+      "reference": "Marc and I worked for a project of making a prototype of a server-client system. In the project, I noticed he had quite wide knowledge and was a quick learner. The project went much faster than I had expected."
+    }
+  ]
+}

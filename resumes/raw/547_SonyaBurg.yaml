@@ -1,0 +1,174 @@
+cv:
+  name: Sofia Biurganovskaia
+  location: Berlin, Germany
+  email: biurganovskaia@gmail.com
+  phone: tel:+4915259003023
+  social_networks:
+    - network: GitHub
+      username: SonyaBurg
+    - network: LinkedIn
+      username: sofia-biurganovskaia
+    - network: Telegram
+      username: re_discoo
+  sections:
+    # welcome_to_RenderCV!:
+    #   - '[RenderCV](https://github.com/sinaatalay/rendercv) is
+    #     a LaTeX-based CV/resume framework. It allows you to create
+    #     a high-quality CV or resume as a PDF file from a YAML
+    #     file, with **full Markdown syntax support** and **complete
+    #     control over the LaTeX code**.'
+    #   - The boilerplate content was inspired by [Gayle McDowell](https://github.com/dnl-blkv/mcdowell-cv).
+    # quick_guide:
+    #   - bullet: Each section title is arbitrary and each section
+    #       contains a list of entries.
+    #   - bullet: 'There are 7 unique entry types: *BulletEntry*,
+    #       *TextEntry*, *EducationEntry*, *ExperienceEntry*, *NormalEntry*,
+    #       *PublicationEntry*, and *OneLineEntry*.'
+    #   - bullet: Select a section title, pick an entry type, and
+    #       start writing your section!
+    #   - bullet: '[Here](https://docs.rendercv.com/user_guide/),
+    #       you can find a comprehensive user guide for RenderCV.'
+    summary:
+      - 'Backend engineer at JetBrains building and operating JVM services (Java 21, Spring, Kafka) on Kubernetes; background in compilers (Kotlin compiler plugin) and OS internals.'
+    work experience:
+      - company: JetBrains
+        position: Site Reliability Engineer (20%, in parallel with main role)
+        location: Berlin, Germany
+        start_date: 2026-11
+        highlights:
+          - 'Contribute to the SRE team: Kubernetes infrastructure managed with Terraform and Helm.'
+          - 'Work with Kyverno policies for Kubernetes clusters.'
+      - company: JetBrains
+        position: Software Engineer (Backend) at JetBrains Academy
+        location: Berlin, Germany
+        start_date: 2026-01
+        highlights:
+          - 'Primary engineer responsible for maintaining and operating JetBrains Academy backend services.'
+          - 'Design, develop, and maintain Spring-based services running on Kubernetes in GCP and AWS.'
+          - 'Own service reliability: monitoring and alerting with Prometheus and Grafana, incident investigation, and database maintenance.'
+          - 'Remediated JDK trust-store vulnerabilities (compromised CA chains enabling TLS MITM) across 7 services by introducing a shared Java 21 base image on a patched Amazon Corretto release, built in CI and published to a private registry for Jib-based deployments. A follow-up vulnerability wave required only a rebuild instead of per-service patching.'
+          - 'Build and support event-driven integrations using Kafka.'
+      - company: JetBrains
+        position: Intern, then Junior Developer at JetBrains Academy
+        location: Paphos, Cyprus
+        start_date: 2024-03
+        end_date: 2025-12
+        highlights:
+          - 'Developed and maintained features of the JetBrains Academy IntelliJ plugin.'
+          - 'Added [integration of JetBrains Academy plugin with Rider IDE and Unity Editor](https://drive.google.com/file/d/1WoW1RgmzC_QNE1PJSZ3Bqexz9DNVAvin/view?usp=sharing).'
+          - 'As a junior, started contributing to the design and development of Spring-based backend services.'
+      - company: Hyperskill
+        position: Educational content creator
+        location: Paphos, Cyprus
+        start_date: 2023-02
+        end_date: 2024-02
+        highlights:
+          - Created and reviewed programming courses for the Hyperskill platform.
+
+    education:
+      - institution: ITMO University
+        area: Computer Science
+        degree: BS
+        start_date: 2021
+        end_date: 2023
+        highlights:
+          - 'Transferred to Neapolis University Paphos (JetBrains program).'
+
+      - institution: Neapolis University Paphos
+        area: Applied Computer Science JetBrains Program
+        degree: BS
+        start_date: 2023
+        end_date: 2025
+
+    awards and scholarships:
+      - JetBrains Scholarship in Neapolis University Paphos
+
+    projects:
+      - name: '[Constant evaluation in Kotlin](https://drive.google.com/file/d/1AD9tS-M0FZX2eGw5dcnHjX_YyEh3BLGl/view?usp=sharing)'
+        date: 2024-09
+        highlights:
+          - 'Developed a [plugin](https://github.com/SonyaBurg/kotlin-constexpr-support) for the backend of Kotlin Compiler that allows evaluation of constant expressions at compile-time.'
+
+      - name: Custom bootloader and kernel
+        date: 2024-05
+        highlights:
+          - Developed a custom bootloader and a custom kernel from scratch for the operating systems course.
+          - 'Tools Used: C, Assembly, QEMU'
+
+      - name: '[ISP](https://github.com/SonyaBurg/isp)'
+        date: 2024-01
+        highlights:
+          - 'Developed an internet provider from scratch with BGP, NAT, DHCP, DNS using BIRD, FRRouting, iptables, and dnsmasq. Supports IPv4 and IPv6.'
+
+    technologies:
+      - label: Languages
+        details: Kotlin, C/C++, Java, Python
+      - label: Technologies
+        details: Spring, Kafka, PostgreSQL, Docker, Kubernetes, Helm, Terraform, Kyverno, GCP, AWS, Prometheus, Grafana, Git, Gradle, CI/CD
+
+    selected schools and workshops:
+      - company: 'JetBrains'
+        position: 'AI Hackathons'
+        date: 2025
+        highlights:
+          - "AI features for IntelliJ-based IDEs: a voice-controlled agent that performs IDE actions, edits code and runs Git operations (Sept 2025)."
+          - "LLM-based stack trace explanation and refactoring of learner solutions (Feb 2025)."
+
+      - company: 'JetBrains'
+        position: 'Concurrent programming intensive course'
+        location: ''
+        start_date: 2023-05
+        end_date: 2023-06
+
+      - company: 'Wargaming, Forge'
+        position: 'Maintenance course'
+        start_date: 2024-03
+        end_date: 2024-06
+        highlights:
+          - 'Passed with a [certificate of successful completion](https://drive.google.com/file/d/1p-x37Ugsu4JONwdZj5UdreDqEqGhXrW3/view?usp=sharing)'
+
+    miscellaneous:
+      - bullet: 'Work authorization: EU Blue Card holder (Germany), no visa sponsorship required'
+      - bullet: 'English level C1 ([IELTS 8.0](https://drive.google.com/file/d/1d7x1HtVZTvp45cFnm_21eMtTf5pq8atW/view?usp=sharing), taken in Feb 2025)'
+      - bullet: 'French level B2'
+      - bullet: 'German level B1 in progress'
+
+design:
+  theme: classic
+  font: Charter
+  font_size: 10pt
+  page_size: letterpaper
+  color: '#78211a'
+  disable_external_link_icons: true
+  disable_page_numbering: false
+  page_numbering_style: NAME - Page PAGE_NUMBER of TOTAL_PAGES
+  disable_last_updated_date: false
+  last_updated_date_style: Last updated in TODAY
+  header_font_size: 30 pt
+  text_alignment: justified
+  seperator_between_connections: ''
+  use_icons_for_connections: true
+  margins:
+    page:
+      top: 2 cm
+      bottom: 2 cm
+      left: 2 cm
+      right: 2 cm
+    section_title:
+      top: 0.3 cm
+      bottom: 0.2 cm
+    entry_area:
+      left_and_right: 0.2 cm
+      vertical_between: 0.2 cm
+      date_and_location_width: 4.5 cm
+      education_degree_width: 1 cm
+    highlights_area:
+      top: 0.10 cm
+      left: 0.4 cm
+      vertical_between_bullet_points: 0.10 cm
+    header:
+      vertical_between_name_and_connections: 0.3 cm
+      bottom: 0.3 cm
+      horizontal_between_connections: 0.5 cm
+  show_timespan_in:
+    - Experience

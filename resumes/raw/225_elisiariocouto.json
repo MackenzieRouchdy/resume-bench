@@ -1,0 +1,198 @@
+{
+  "$schema": "https://cdn.jsdelivr.net/npm/@jsonresume/schema@1.3.1/schema.json",
+  "basics": {
+    "name": "Elisiário Couto",
+    "label": "Developer, Cloud and Infrastructure Engineer",
+    "image": "https://secure.gravatar.com/avatar/6d966626543f1f90b2365b9d0ffd1238?size=600",
+    "picture": "https://secure.gravatar.com/avatar/6d966626543f1f90b2365b9d0ffd1238?size=600",
+    "url": "https://couto.io/",
+    "email": "hello@couto.io",
+    "website": "https://couto.io/",
+    "summary": "Loves to help others, open source projects, command line tools, design, tinkering and beautiful visualizations.",
+    "location": {
+      "countryCode": "PT",
+      "region": "Porto"
+    },
+    "profiles": [
+      {
+        "network": "GitHub",
+        "username": "elisiariocouto",
+        "url": "https://github.com/elisiariocouto"
+      },
+      {
+        "network": "LinkedIn",
+        "username": "elisiariocouto",
+        "url": "https://linkedin.com/in/elisiariocouto"
+      }
+    ]
+  },
+  "work": [
+    {
+      "name": "Worten",
+      "position": "Cloud Engineer",
+      "url": "https://www.worten.pt/",
+      "startDate": "2021-12-01",
+      "summary": "Part of the Sonae group, Worten is a Portuguese retailer of electronics and home appliances.",
+      "highlights": [
+        "Development of a self-service internal deployment tool that manages the whole lifecycle of the applications, from infrastructure provisioning and micro-services deployment to monitoring, alerting and scaling.",
+        "Introduction of Backstage as the internal developer platform, significantly improving development and system visibility and operational efficiency.",
+        "Daily interaction with Terraform, AWS products like ECS, EKS, Lambda.",
+        "Migration to a Zero Trust architecture, improving security and reducing the attack surface.",
+        "FinOps advocate, reducing costs and improving resource utilization through capacity management automation with proactive monitoring and suggestions.",
+        "Promotion of DevOps culture and practices."
+      ]
+    },
+    {
+      "name": "Metric4",
+      "position": "Partner and Developer",
+      "url": "https://www.metric4.io/",
+      "startDate": "2021-12-01",
+      "summary": "Metric4 uses IoT, sensors, and advanced software to optimize operations and enhance safety. Our data-driven approach empowers businesses to make informed decisions for a smarter, more connected future. Additionally, we offer expert IT consultancy services.",
+      "highlights": [
+        "Interaction with LoRaWAN networks and sensors.",
+        "Ultra-wideband (UWB) tailor-made worker-safety solutions."
+      ]
+    },
+    {
+      "name": "Didimo",
+      "position": "Infrastructure Engineer",
+      "url": "https://www.didimo.co/",
+      "startDate": "2019-07-01",
+      "endDate": "2021-12-01",
+      "summary": "Didimo automates all stages of 3D characters creation process. From a single selfie with optional depth data, Didimo is able to produce an high fidelity model, fully rigged and ready to be integrated in any 3D application.",
+      "highlights": [
+        "Provisioning and management of the whole infrastructure, including bare-metal servers and AWS resources.",
+        "Redesign micro-services architecture and containerize core components.",
+        "Micro-services orchestration with Rancher.",
+        "Introduction of auto-scaling features that enabled serving multiple versions of the product and/or serve a specific version to a specific client.",
+        "Migration to GitLab and introduction of CI/CD processes to most of the repositories.",
+        "Internal processes automation.",
+        "Development of a client-facing CLI to interact with Didimo's API.",
+        "Daily work with Ansible, Terraform and Packer."
+      ]
+    },
+    {
+      "name": "Jscrambler",
+      "position": "DevOps Engineer and Systems Administrator",
+      "url": "https://jscrambler.com/",
+      "startDate": "2017-11-27",
+      "endDate": "2019-06-21",
+      "summary": "Jscrambler is a technology company that specialized in a client-side security solution for JavaScript applications. Code Integrity, one of the modules, performs Polymorphic Javascript obfuscation, code traps, self-defending abilities and real-time notifications in case of attempts to inspect the application. The Webpage Integrity module monitors and protects the application against code injections, Man-in-the-Browser attacks, DOM-tampering and data exfiltration.",
+      "highlights": [
+        "Provisioning and management of the infrastructure, including on-premises Hypervisors, Bare Metals and Virtual Machines using tools such as Terraform and Ansible.",
+        "Responsible for the uptime of the platform.",
+        "Full infrastructure monitoring from a system-level to an application-level.",
+        "Advocate for automation including CI Pipelines focusing on security and performance.",
+        "Daily-basis interaction with Docker containers and container orchestration tools.",
+        "Configuration and management of HTTP servers, databases and load balancers."
+      ]
+    },
+    {
+      "name": "Movvo",
+      "position": "Software Developer/Deployment Engineer/Systems Administrator",
+      "startDate": "2014-07-03",
+      "endDate": "2017-11-20",
+      "summary": "In 2014 AroundKnowledge went through a rebrand. Movvo's product was the same as AroundKnowledge's with a focus on scalability. Thermal sensors were integrated into the system to increase the accuracy. Artificial Intelligence, Machine Learning and Natural Language Processing features were introduced in 2017.",
+      "highlights": [
+        "Containerized micro-services written in golang.",
+        "Orchestration using CoreOS and later Mesos.",
+        "Custom micro-services monitoring solution using InfluxDB and Grafana.",
+        "Logging infrastructure using Graylog.",
+        "Hardware and network configuration for on-premises VMware ESXi hosts.",
+        "Terraform for managing the whole infrastructure including Cloud instances, on-premises Virtual Machines and DNS records.",
+        "Ansible for machine provisioning.",
+        "Custom Virtual Machines monitoring solution using netdata and Docker.",
+        "On-field deployment of sensors and sensor networks.",
+        "Advocate for continuous testing, integration and deployment.",
+        "Experience in Agile methodologies."
+      ]
+    },
+    {
+      "name": "AroundKnowledge",
+      "position": "Software Developer",
+      "startDate": "2013-02-19",
+      "endDate": "2014-07-03",
+      "summary": "Founded in 2009, AroundKnowledge was a company that provided a business analytics platform. It used a sensor network that captured anonymized radio signals from people's mobile phones and was able to generate key performance indicators from where the system was installed, such as how many people visited a shopping mall or how many time do they spent there.",
+      "highlights": [
+        "Wi-Fi packet capturing software in C with MQTT protocol support.",
+        "Custom-built OpenWRT/LEDE distribution for the sensors with multiple bash script utilities to provide easy installation, configuration and maintenance.",
+        "Cassandra clusters deployment and maintenance.",
+        "Backend micro-services written in Python 2 and 3."
+      ]
+    },
+    {
+      "name": "DataBits",
+      "position": "Web Developer/Blogger",
+      "startDate": "2009-07-01",
+      "endDate": "2013-12-01",
+      "summary": "DataBits was a technology news website. It was built using WordPress.org and the main focus was technology news articles written in Portuguese in a non-technical vocabulary. This personal project grew to become economically self-sustained.",
+      "highlights": [
+        "Complete WordPress configuration with a custom theme.",
+        "Regular writing experience."
+      ]
+    }
+  ],
+  "education": [
+    {
+      "institution": "Stanford University",
+      "area": "Machine Learning",
+      "studyType": "Complementary (Coursera)",
+      "startDate": "2017-10-01",
+      "endDate": "2017-12-31",
+      "score": "",
+      "courses": []
+    },
+    {
+      "institution": "Berkeley, University of California",
+      "area": "Foundations of Computer Graphics",
+      "studyType": "Complementary (edX)",
+      "startDate": "2012-11-01",
+      "endDate": "2012-12-17",
+      "score": "",
+      "courses": []
+    },
+    {
+      "institution": "Instituto Superior de Engenharia do Porto",
+      "area": "Computer Engineering",
+      "studyType": "Degree",
+      "startDate": "2009-09-01",
+      "endDate": "2013-10-22",
+      "score": "",
+      "courses": []
+    }
+  ],
+  "certificates": [
+    {
+      "name": "GitLab Certified Git Associate",
+      "date": "2021-05-20",
+      "issuer": "GitLab",
+      "url": "https://www.credly.com/badges/daef807e-0587-4d12-abd7-adc420c52721"
+    },
+    {
+      "name": "Foundations of Computer Graphics",
+      "date": "2012-12-21",
+      "issuer": "BerkeleyX",
+      "url": "https://s3.amazonaws.com/verify.edx.org/downloads/8aef389471354ba99fa793a2b7fc2279/Certificate.pdf"
+    }
+  ],
+  "languages": [
+    {
+      "language": "Portuguese",
+      "fluency": "Native"
+    },
+    {
+      "language": "English",
+      "fluency": "Advanced"
+    },
+    {
+      "language": "Spanish",
+      "fluency": "Advanced"
+    }
+  ],
+  "meta": {
+    "theme": "jsonresume-theme-elegant",
+    "canonical": "https://raw.githubusercontent.com/jsonresume/resume-schema/master/resume.json",
+    "version": "v1.0.0",
+    "lastModified": "2017-12-24T15:53:00"
+  }
+}

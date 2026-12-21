@@ -1,0 +1,455 @@
+{
+  "$schema": "https://raw.githubusercontent.com/jsonresume/resume-schema/v1.0.0/schema.json",
+  "basics": {
+    "name": "Illia Tkachuk",
+    "label": "Software Engineer",
+    "image": "https://avatars.githubusercontent.com/u/427642",
+    "email": "illia@tkachuk.xyz",
+    "summary": "As a Senior Scala Engineer at AMV, I apply my passion for functional programming and distributed systems to build scalable and reliable backend services for the online marketplace platform.\n\nI have over 15 years of experience in software development, with a strong focus on Scala and JVM technologies.\n\nI have successfully led and contributed to multiple projects involving microservices, REST API, Kafka, Akka, cats, cats-effect and http4s. I also have proficiency in Python, Kotlin, Rust, GCP, AWS and various databases.\n\nI hold a master's degree in Mathematics and Informatics from Kherson State University, where I developed my analytical and problem-solving skills.\n\nI enjoy learning new tools and frameworks, collaborating with other engineers, and delivering high-quality code that meets the business needs and user expectations.",
+    "url": "https://resume.tkachuk.xyz",
+    "location": {
+      "city": "Amsterdam",
+      "region": "North Holland",
+      "countryCode": "NL"
+    },
+    "profiles": [
+      {
+        "network": "LinkedIn",
+        "username": "illia-tkachuk",
+        "url": "https://www.linkedin.com/in/illia-tkachuk/"
+      },
+      {
+        "network": "Github",
+        "username": "jctim",
+        "url": "https://github.com/jctim"
+      }
+    ]
+  },
+  "work": [
+    {
+      "name": "Automotive MediaVentions",
+      "description": "Internet Marketplace Platforms. The new unique collaboration between DPG Media and Mediahuis that enables car companies to reach Dutch car buyers faster and more efficiently.",
+      "location": "Amsterdam, NL",
+      "position": "Senior Backend Engineer",
+      "url": "https://www.automotive-mediaventions.nl/",
+      "startDate": "2024-05-15",
+      "summary": "Backend developer on Automotive marketplace  platform",
+      "highlights": [
+        "Perform design, development and bug-fixing tasks",
+        "Deploy and maintain services in a Kubernetes cluster",
+        "Optimization of backend services performance",
+        "Integration with external exchanges and internal core services",
+        "Docker / Kubernetes / Microservices / NewRelic / AWS",
+        "**Programming languages**: Scala / Java / Python",
+        "**Scala**: cats / cats-effect / fs2 / http4s / tapir",
+        "Kafka",
+        "Postgres",
+        "REST API / OpenAPI",
+        "CICD: Github Actions"
+      ]   
+    },
+    {
+      "name": "BUX",
+      "description": "BUX is one of Europe's fastest-growing neo-brokers and has been making it easy and affordable for Europeans to do more with their money since 2014.",
+      "location": "Amsterdam, NL",
+      "position": "Senior Scala Engineer",
+      "url": "https://getbux.com/",
+      "startDate": "2022-03-01",
+      "endDate": "2024-04-30",
+      "summary": "Backend developer responsible for the cryptocurrency trading services of BUX app.",
+      "highlights": [
+        "Perform design, development and bug-fixing tasks",
+        "Deploy and maintain services in a Kubernetes cluster",
+        "Optimization of backend services performance",
+        "Integration with external exchanges and internal core services",
+        "On-call support",
+        "Docker / Kubernetes / Microservices /  Prometheus / Grafana / GCP",
+        "**Programming languages**: Scala / Kotlin / Python",
+        "**Scala Lightbend**: Akka / Akka Streams / Akka HTTP",
+        "**Scala Typelevel**: cats / cats-effect / fs2 / http4s / tapir",
+        "Kafka / Kafka Streams",
+        "Postgres",
+        "REST API / OpenAPI / OAuth 2.0",
+        "Gitlab Pipelines / Github Actions"
+      ]
+    },
+    {
+      "name": "DataArt",
+      "description": "Founded in 1997, DataArt is a global software engineering firm and the trusted technology partner of market leaders.",
+      "location": "Wroclaw, PL",
+      "position": "Senior Scala Engineer | Team Lead",
+      "url": "https://www.dataart.com/",
+      "startDate": "2021-03-01",
+      "endDate": "2022-02-28",
+      "summary": "Backend developer responsible for a warehouse's management services and integration with the company's internal systems.",
+      "highlights": [
+        "Perform design, development and bug-fixing tasks",
+        "Site Reliability Engineering",
+        "Integration with internal services",
+        "On-call support",
+        "Leading a team of Scala and Java developers (_Sep 2021 - Feb 2022_)",
+        "Docker / Docker compose / Microservices / ELK",
+        "**Programming languages**: Scala / Java",
+        "**Scala**: Akka / Akka HTTP / cats / cats-effect / http4s",
+        "Apache ActiveMQ",
+        "Postgres / Oracle DB",
+        "REST API / OAuth 2.0",
+        "Jenkins"
+      ]
+    },
+    {
+      "name": "Luxoft",
+      "description": "Luxoft empowers business leaders with enhanced analytics and software engineering capabilities that stabilize enterprises and help them thrive in shifting and complex markets.",
+      "location": "Wroclaw, PL",
+      "position": "Senior Scala Engineer | Technical Lead",
+      "url": "https://www.luxoft.com/",
+      "startDate": "2019-03-01",
+      "endDate": "2021-02-28",
+      "summary": "Backend developer responsible for a Bank's services aimed to facilitate documents archiving via providing REST API and automated pipelines handling event-based archiving processes.",
+      "highlights": [
+        "Perform development and bug-fixing tasks",
+        "Participate in designing of the archiving pipelines",
+        "Integration with documents indexing engine",
+        "Leading a team of Scala developers (_Jun 2021 - Feb 2021_)",
+        "Microservices / ELK",
+        "Scala / Gradle",
+        "Akka / Akka Streams / Akka HTTP / cats",
+        "Kafka, Kafka Streams",
+        "Postgres",
+        "Apache Solr / Distributed indexing",
+        "TeamCity"
+      ]
+    },
+    {
+      "name": "Luxoft",
+      "description": "Luxoft empowers business leaders with enhanced analytics and software engineering capabilities that stabilize enterprises and help them thrive in shifting and complex markets.",
+      "location": "Wroclaw, PL",
+      "position": "Senior Software Engineer | Technical Lead",
+      "url": "https://www.luxoft.com/",
+      "startDate": "2016-10-01",
+      "endDate": "2019-02-28",
+      "summary": "Backend developer responsible for a Bank's OTC trading platform services, with the backend services running on JVM, mainly Java and Scala.",
+      "highlights": [
+        "Perform development and bug-fixing tasks",
+        "Develop a scalable connector to particular affirmation system with negotiating between deal parties",
+        "Participate in development of a system health web dashboard",
+        "UAT and production support",
+        "Leading a team  (_Mar 2017 - Feb 2019_)",
+        "Microservices / REST API / Event bus",
+        "**Programming languages**: Scala / Java",
+        "**Java**: Spring / JMS / JPA",
+        "**Scala**: Akka",
+        "Apache Camel / Apache Zookeeper",
+        "Oracle DB / Oracle Coherence Cache",
+        "TeamCity"
+      ]
+    },
+    {
+      "name": "Star",
+      "description": "Star is a global team of product creators. Whether you are a start-up or an enterprise, we help you innovate, transform, grow and prosper.",
+      "location": "Wroclaw, PL",
+      "position": "Senior Java Engineer",
+      "url": "https://star.global/",
+      "startDate": "2014-10-01",
+      "endDate": "2016-09-30",
+      "summary": "A software developer responsible for the backend for branded mobile applications for fitness and health clubs.",
+      "highlights": [
+        "Perform development and bug-fixing tasks",
+        "Develop back-end for mobile and web applications",
+        "Integration with particular partner's APIs",
+        "Java / Gradle",
+        "Spring / Spring MVC / Spring Security / Hibernate / JMS / JPA",
+        "Apache ActiveMQ / Amazon SNS",
+        "Memcached",
+        "MySQL",
+        "Jenkins"
+      ]
+    },
+    {
+      "name": "Luxoft",
+      "description": "Luxoft empowers business leaders with enhanced analytics and software engineering capabilities that stabilize enterprises and help them thrive in shifting and complex markets.",
+      "location": "Kyiv, UA",
+      "position": "Senior Java Developer | Senior Scala Developer",
+      "url": "https://www.luxoft.com/",
+      "startDate": "2010-07-01",
+      "endDate": "2014-09-30",
+      "summary": "Backend developer responsible for a Bank's OTC trading platform services, with the backend services running on JVM, mainly Java and Scala.",
+      "highlights": [
+        "Perform development and bug-fixing tasks",
+        "Continuous development and maintenance of backend server for a front-office UI application",
+        "Design and develop a trade matching engine",
+        "Participate in development of core rule-based XML enrichment engine",
+        "UAT and production support",
+        "REST API / Event bus",
+        "**Programming languages**: Scala / Java",
+        "**Java**: Spring / JMS / JPA",
+        "**Scala**: Akka, Liftweb",
+        "Apache Camel / Apache Zookeeper",
+        "Oracle DB / Oracle Coherence Cache",
+        "Jenkins"
+      ]
+    },
+    {
+      "name": "GeeksForLess",
+      "description": "IT Outsourcing Services. GeeksForLess (GFL) - your trusted IT partner. Creating customer success stories for over 20 years.",
+      "location": "Mykolaiv, UA",
+      "position": "Senior Java Developer",
+      "url": "https://geeksforless.com/",
+      "startDate": "2009-02-01",
+      "endDate": "2010-06-30",
+      "summary": "A Java developer involved in various projects with different responsibilities.",
+      "highlights": [
+        "Development of Web and Android applications of an electronic species guide",
+        "Development of cross-platform desktop installer for Solr indexing engine with a dedicated backed for plugins management",
+        "Backend services for processing coupon feeds from various e-shops",
+        "Java / Maven",
+        "Spring / JPA / JSF / Swing",
+        "Hibernate",
+        "Google Maps API / Amazon S3 / Amazon EC2",
+        "MySQL",
+        "Jenkins"
+      ]
+    },
+    {
+      "name": "DataArt",
+      "description": "Founded in 1997, DataArt is a global software engineering firm and the trusted technology partner of market leaders.",
+      "location": "Kherson, UA",
+      "position": "Java Developer",
+      "url": "https://www.dataart.com/",
+      "startDate": "2007-07-01",
+      "endDate": "2008-12-31",
+      "summary": "Web development of an electronic school management system.",
+      "highlights": [
+        "Develop events management module consists of a calendar view and the corresponding back-end",
+        "Java / Ant",
+        "J2EE / GWT / ExtJS",
+        "Hibernate",
+        "MySQL",
+        "Jenkins"
+      ]
+    }
+  ],
+  "education": [
+    {
+      "institution": "Kherson State University",
+      "url": "https://www.linkedin.com/school/kherson-state-university/",
+      "area": "Mathematics and Informatics",
+      "studyType": "Master",
+      "startDate": "2002-09-01",
+      "endDate": "2007-06-01"
+    }
+  ],
+  "skills": [
+    {
+      "name": "Programming Languages",
+      "keywords": [
+        "Scala",
+        "Kotlin",
+        "Java",
+        "JavaScript",
+        "Rust",
+        "Python",
+        "Erlang",
+        "SQL"
+      ]
+    },
+    {
+      "name": "Scala",
+      "keywords": [
+        "ScalaTest",
+        "Akka",
+        "Akka Streams",
+        "Akka HTTP",
+        "Play",
+        "Slick",
+        "cats",
+        "cats-effect",
+        "skunk",
+        "ciris",
+        "http4s",
+        "fs2",
+        "sttp",
+        "tapir"
+      ]
+    },
+    {
+      "name": "JVM",
+      "keywords": [
+        "JDBC",
+        "JMS",
+        "JPA",
+        "JMX",
+        "JSP",
+        "Servlets",
+        "JFC (Swing)",
+        "JAXB",
+        "JAX-RS",
+        "Spring",
+        "Spring MVC",
+        "Spring Security",
+        "Hibernate",
+        "JUnit",
+        "Apache Camel",
+        "Apache ActiveMQ",
+        "Apache Zookeeper",
+        "Apache Solr"
+      ]
+    },
+    {
+      "name": "Build tools",
+      "keywords": [
+        "SBT",
+        "Gradle",
+        "Maven",
+        "Make"
+      ]
+    },
+    {
+      "name": "Backend Development",
+      "keywords": [
+        "Functional programming",
+        "Object-oriented programming",
+        "Test Driven Development",
+        "Microservices architecture",
+        "Memcached",
+        "OpenAPI",
+        "OAuth 2.0",
+        "Cloud Computing",
+        "Kafka",
+        "Kafka Streams",
+        "Docker",
+        "Kubernetes",
+        "ELK",
+        "Prometheus",
+        "Grafana",
+        "CI/CD"
+      ]
+    },
+    {
+      "name": "Web",
+      "keywords": [
+        "HTML",
+        "CSS",
+        "XML",
+        "XSL",
+        "JSON"
+      ]
+    },
+    {
+      "name": "Databases",
+      "keywords": [
+        "Postgres",
+        "MySQL",
+        "Oracle DB"
+      ]
+    },
+    {
+      "name": "Source Control",
+      "keywords": [
+        "Git",
+        "Perforce",
+        "SVN"
+      ]
+    }
+  ],
+  "languages": [
+    {
+      "language": "English",
+      "fluency": "Fluent"
+    },
+    {
+      "language": "Ukrainian",
+      "fluency": "Native"
+    },
+    {
+      "language": "Russian",
+      "fluency": "Native"
+    },
+    {
+      "language": "Polish",
+      "fluency": "Fluent"
+    }
+  ],
+  "projects": [
+    {
+      "name": "OTP Auth Widget for Garmin Connect IQ",
+      "type": "App for Garmin Smartwatch",
+      "entity": "Individual",
+      "startDate": "2018-01-01",
+      "endDate": "2018-02-01",
+      "roles": [
+        "Software developer"
+      ],
+      "highlights": [
+        "Design and development",
+        "Implementing of HOTP (RFC 4226) in Monkey C language",
+        "Publishing to ConnectIQ Store"
+      ],
+      "description": "A manager of one-time passwords right on a Garmin wearable device.",
+      "url": "https://github.com/jctim/otp-ciq",
+      "keywords": [
+        "Connect IQ SDK",
+        "Monkey C",
+        "Make"
+      ]
+    },
+    {
+      "name": "Air Quality Index Widget for Garmin Connect IQ",
+      "type": "App for Garmin Smartwatch",
+      "entity": "Individual",
+      "startDate": "2018-02-01",
+      "endDate": "2018-03-01",
+      "roles": [
+        "Software developer"
+      ],
+      "highlights": [
+        "Design and development",
+        "Publishing to ConnectIQ Store"
+      ],
+      "description": "A widget aimed to display AQI (Air Quality Index) for current geo position or desired city station right on a Garmin wearable device.",
+      "url": "https://github.com/jctim/aqi-ciq",
+      "keywords": [
+        "Connect IQ SDK",
+        "Garmin Monkey C",
+        "Make"
+      ]
+    }
+  ],
+  "interests": [
+    {
+      "name": "Music",
+      "keywords": [
+        "Listening a lot",
+        "Playing sometimes"
+      ]
+    },
+    {
+      "name": "Indoor",
+      "keywords": [
+        "Reading books",
+        "Watching movies",
+        "Video gaming"
+      ]
+    },
+    {
+      "name": "Outdoor",
+      "keywords": [
+        "Travelling",
+        "Cycling",
+        "Biking"
+      ]
+    },
+    {
+      "name": "Personal development",
+      "keywords": [
+        "Learning",
+        "Open Source"
+      ]
+    }
+  ],
+  "meta": {
+    "canonical": "https://raw.githubusercontent.com/jctim/resume/master/resume.json",
+    "version": "v1.0.0",
+    "lastModified": "2024-01-08T16:10:29+0100"
+  }
+}

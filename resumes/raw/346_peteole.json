@@ -1,0 +1,556 @@
+{
+  "$schema": "https://raw.githubusercontent.com/jsonresume/resume-schema/master/schema.json",
+  "basics": {
+    "name": "Ole Petersen",
+    "label": "Founding Engineer @ Listen Labs",
+    "email": "peteole2707@gmail.com",
+    "summary": "Founding engineer and ML researcher at Listen Labs in San Francisco, building the core agent behind Listen's platform along with its eval infrastructure, durable workflows, and statistical modeling. First-author ICLR 2026 paper (GraphBSI), with a background spanning scientific computing, HPC, ML, and game theory.",
+    "url": "https://ole-petersen.vercel.app",
+    "location": {
+      "city": "San Francisco",
+      "region": "CA",
+      "countryCode": "US"
+    },
+    "profiles": [
+      {
+        "network": "GitHub",
+        "username": "peteole",
+        "url": "https://github.com/peteole"
+      },
+      {
+        "network": "LinkedIn",
+        "username": "olepetersen",
+        "url": "https://www.linkedin.com/in/olepetersen"
+      },
+      {
+        "network": "Email",
+        "username": "peteole2707@gmail.com",
+        "url": "mailto:peteole2707@gmail.com"
+      }
+    ]
+  },
+  "work": [
+    {
+      "name": "Listen Labs",
+      "position": "Founding Engineer",
+      "location": "San Francisco, CA",
+      "startDate": "2025-10",
+      "summary": "Core agent development, agent eval infrastructure, and full-stack engineering for Listen's AI research platform.",
+      "url": "https://listenlabs.ai"
+    },
+    {
+      "name": "Check24",
+      "position": "Data Scientist (Working Student)",
+      "location": "Munich, Germany",
+      "startDate": "2024-08",
+      "endDate": "2025-06",
+      "summary": "Production machine learning in the Loans team of Germany's largest comparison platform.",
+      "url": "https://www.talents.check24.de/gendev"
+    },
+    {
+      "name": "QAware / Telekom",
+      "position": "DevOps & Software Engineer (Working Student)",
+      "summary": "Cloud-native platform engineering, DevOps, and full-stack tooling for the Telekom smart-speaker backend.",
+      "startDate": "2020-09",
+      "endDate": "2023-09",
+      "url": "https://www.qaware.de",
+      "location": "Munich, Germany"
+    },
+    {
+      "name": "DLR Braunschweig",
+      "position": "Intern",
+      "description": "Student internship at the German Aerospace Center, getting to know the basics of CFD",
+      "startDate": "2018-01",
+      "endDate": "2018-02",
+      "url": "https://www.dlr.de/en",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f5/DLR_Logo.svg/1433px-DLR_Logo.svg.png"
+    }
+  ],
+  "publications": [
+    {
+      "name": "GraphBSI: Discrete Bayesian Sample Inference for Graph Generation",
+      "publisher": "ICLR 2026",
+      "type": "paper",
+      "releaseDate": "2026-04",
+      "url": "https://openreview.net/forum?id=py2NPbAdvH",
+      "summary": "First-author ICLR 2026 paper introducing GraphBSI, a one-shot graph generative model based on Bayesian Sample Inference. Achieves state-of-the-art molecular and synthetic graph generation on the Moses and GuacaMol benchmarks, with ~12 GPU-months of experiments in PyTorch."
+    },
+    {
+      "name": "Algorithmic Predation: Equilibrium Analysis in Dynamic Oligopolies",
+      "publisher": "CIST 2025",
+      "type": "paper",
+      "releaseDate": "2025-10",
+      "url": "https://arxiv.org/abs/2510.27008",
+      "summary": "Co-authored work that uses deep reinforcement learning (PPO) to compute and verify equilibria in finite-horizon dynamic oligopoly games, showing predatory pricing can emerge as a rational equilibrium strategy under asymmetric costs."
+    },
+    {
+      "name": "Autoresearch at Listen",
+      "publisher": "Listen Labs",
+      "type": "blog",
+      "releaseDate": "2026-07",
+      "url": "https://listenlabs.ai/blog/autoresearch-at-listen",
+      "summary": "How we applied the autoresearch pattern on four different levels of ambiguity, from objective metrics to preference-based judgments — and what each level demands of the eval loop.",
+      "image": "https://framerusercontent.com/images/2NrxfTfXgwnFndEPa1L1FNigSQ.png?width=1800&height=941"
+    },
+    {
+      "name": "The Maths behind MaxDiff",
+      "publisher": "Listen Labs",
+      "type": "blog",
+      "releaseDate": "2026-06",
+      "url": "https://listenlabs.ai/blog/maxdiff-questions",
+      "summary": "How a hierarchical Bayesian model reveals hidden preference rankings from best/worst (MaxDiff) choices — covering the choice model, population-level correlations, and NUTS sampling for efficient inference.",
+      "image": "https://framerusercontent.com/images/HYFIT90HMk2849kCX0Jd127ksq0.webp?width=1200&height=627"
+    },
+    {
+      "url": "https://peteole.github.io/julia-2d-heat-equation-paper/conference_101719.html",
+      "type": "blog",
+      "name": "Solving the 2D Heat Equation with Julia on the GPU",
+      "releaseDate": "2024-07",
+      "summary": "In scientific computation, programming languages must enable high programmer productivity without sacrificing performance. The Julia programming language follows a novel approach utilizing a just-in-time compiler to provide performance comparable to low-level languages like C or C++ in a syntax similar to high-level scripting languages like Python. Its LLVM backend allows compiling Julia code for CPU and GPU. In this work, we explore how the performance of Julia code in different programming styles compares to Numpy, PyTorch, C++, and CUDA-C implementations of a typical structured grid stencil code.",
+      "image": "https://peteole.github.io/julia-2d-heat-equation-paper/figures/speedup_gpu_implementations.pdf.png"
+    },
+    {
+      "url": "https://peteole.github.io/blog/trophy_simulation/index.html",
+      "type": "blog",
+      "name": "Are you in the top 1% of brawl stars players?",
+      "releaseDate": "2024-05",
+      "summary": "Have you ever wondered how good you are at the game Brawl Stars? Are you in the top 1% of players? In this post, we will find out by simulating the game with a million players using Julia.",
+      "image": "https://peteole.github.io/blog/trophy_simulation/index_files/figure-markdown_strict/fig-skills-vs-trophies-output-1.svg"
+    },
+    {
+      "url": "https://peteole.github.io/blog/martingale_analysis/index.html",
+      "type": "blog",
+      "name": "Simulating the Martingale betting strategy",
+      "releaseDate": "2024-02",
+      "summary": "Imagine you are in a casino with your best friend and your life savings, playing roulette. Your friend has an awesome idea: “Let’s always bet on red, so we win with a 50% chance in each round. If we lose, we double our bet in the next round until we win. Once we win, we have made back all our losses and we start over with our initial bet. We can’t lose!”",
+      "image": "https://peteole.github.io/blog/martingale_analysis/index_files/figure-markdown_strict/fig-histograms-output-1.svg"
+    },
+    {
+      "url": "https://peteole.github.io/blog/openfoam_gmsh_2d_aerofoil/index.html",
+      "type": "blog",
+      "releaseDate": "2022-12",
+      "name": "OpenFOAM and Gmsh: 2D Aerofoil",
+      "summary": "In this tutorial, I will show from end to end how to do a 2d CFD simulation of an aerofoil including the generation of the geometry, the meshing using gmsh and the simulation using OpenFoam."
+    },
+    {
+      "url": "https://peteole.github.io/blog/huddle_ory_authentication/index.html",
+      "type": "blog",
+      "name": "Huddle: Authentication with ORY",
+      "releaseDate": "2022-05",
+      "summary": "In this series, we are exploring the steps we took to build a student project platform where students can share their sideprojects and explore what their peers are doing. After looking at the architecture of our GraphQL backend and how we consume it in a typesafe way, we will take a deeper dive into authentication."
+    },
+    {
+      "url": "https://peteole.github.io/blog/huddle_gql_client/index.html",
+      "type": "blog",
+      "name": "Huddle: Type safe GraphQL Client",
+      "releaseDate": "2022-04",
+      "summary": "After explaining how we built our student project graphql API in a typesafe way, we will continue by having a look at the client side. In terms of technology we use React (typescript) with the Apollo GraphQL Client as well as a code generator for type safety."
+    },
+    {
+      "url": "https://peteole.github.io/blog/huddle_gql_server/index.html",
+      "type": "blog",
+      "name": "Huddle: GraphQL Server",
+      "releaseDate": "2022-03",
+      "summary": "I started my studies at university in times of Covid. With limited contact to other students, but lots of ideas for side projects, I often dreamed of a platform to share such project ideas on and check out what existing student projects do."
+    }
+  ],
+  "education": [
+    {
+      "institution": "Technical University of Munich",
+      "studyType": "Master of Science",
+      "area": "Computational Science and Engineering (Honors)",
+      "url": "https://www.cit.tum.de/en/cit/studies/degree-programs/master-computational-science-engineering",
+      "startDate": "2023-09",
+      "endDate": "2025-10",
+      "score": "GPA 3.9 / 1.1 — best program grade in 3 years",
+      "summary": "Honors program (best.in.tum), tutor for Advanced Programming. relAI and Check24 GenDev scholarships.",
+      "courses": [
+        "Machine Learning",
+        "Deep Generative Models",
+        "Scientific Computing",
+        "Advanced Programming",
+        "Numerical Programming",
+        "GPU Programming",
+        "MPI / OpenMP",
+        "Spark Data Engineering",
+        "Conformal Prediction",
+        "Computational Social Choice"
+      ],
+      "image": "https://lh3.googleusercontent.com/pw/AP1GczPbRkjgtivAFKkJpRZNRvV-w7aCdTCrhxbgspdswNzq-Ui8u3wgqjPXM4EXDUGmEPnmmFrfydqJe0Gc7QmevcKxjbzBboXZCNAkDd8c4Ze6_4l5k1YMflvDPtvAacXsk0VJmefdJmo2Rr7U77VeRtxHzw=w968-h1288-s-no?authuser=0"
+    },
+    {
+      "institution": "Technical University of Munich",
+      "studyType": "Bachelor of Science",
+      "area": "Engineering Science",
+      "url": "https://www.tum.de/en/studies/degree-programs/detail/engineering-science-bachelor-of-science-bsc",
+      "startDate": "2020-09",
+      "endDate": "2023-09",
+      "score": "GPA 3.7 / 1.3 — top 3%, 135% of required credits",
+      "summary": "Thesis: Learning Predatory Pricing in Dynamic Oligopolies through Reinforcement Learning (grade 1.0), leading to a paper submission. Deutschlandstipendium; passed with distinction.",
+      "courses": [
+        "Algorithmic Game Theory",
+        "Theoretical Physics (Mechanics & Quantum Mechanics)",
+        "Computational Social Choice",
+        "Distributed Systems",
+        "Introduction to Deep Learning",
+        "Fluid Mechanics",
+        "Thermodynamics",
+        "Linear Algebra",
+        "Analysis",
+        "Tensor Calculus"
+      ],
+      "image": "https://lh3.googleusercontent.com/pw/AP1GczNEhtFgfS129sdqpnAcFnCp95YaBXVVY2-j8cgiW7HbcjrCwg1TGIZ9LnW5bbuqJ_R0rOwq4pi5_yS2BsqfClzoequ6ZFWsicXPq01Qz2NL_dFCcs5-lJqDbm9CrV4_kBSJi2DlIW4RECYHEehn68i3qA=w1716-h1288-s-no?authuser=0"
+    },
+    {
+      "institution": "University of Exeter",
+      "studyType": "Term abroad",
+      "url": "https://www.exeter.ac.uk/study/undergraduate/courses/engineering/engineering/",
+      "startDate": "2022-09",
+      "endDate": "2023-01",
+      "courses": [
+        "Fluid Dynamics and CFD",
+        "Finite Element Analysis for HVM",
+        "Multi-Objective Optimization"
+      ],
+      "score": "1.3 (1.0-5.0 scale)"
+    },
+    {
+      "institution": "Gymnasium Mainz-Oberstadt",
+      "studyType": "Abitur",
+      "startDate": "2011-08",
+      "endDate": "2020-03",
+      "score": "GPA 4.0 / 1.0",
+      "summary": "Advanced courses in Mathematics, Physics, and English. Math Olympiad (federal level 2018 & 2020); BWINF — one of 10 final-round awardees in Germany.",
+      "courses": ["Mathematics", "Physics", "English"],
+      "url": "https://www.gymnasium-oberstadt.de"
+    }
+  ],
+  "projects": [
+    {
+      "name": "CoolData — Large-Scale Electronics-Cooling ML Dataset",
+      "description": "Built a 4 TB data pipeline and ML baselines for flow-field prediction in an honors project with Siemens; presented at Realize LIVE Europe 2025.",
+      "startDate": "2024-05",
+      "endDate": "2025-05",
+      "url": "https://cooldata.readthedocs.io/",
+      "entity": "Siemens / TUM",
+      "type": "research",
+      "roles": ["Lead Developer", "Researcher"],
+      "keywords": [
+        "Machine Learning",
+        "Data Engineering",
+        "CFD",
+        "Spark",
+        "Scientific Computing"
+      ]
+    },
+    {
+      "name": "LLM Writing Tool (VSCode Extension)",
+      "description": "Open-source VSCode extension: an agent-based grammar checker that runs on a local LLM for privacy, with editor context, inline suggestions, and one-click fixes.",
+      "startDate": "2025-01",
+      "url": "https://github.com/peteole/lm-writing-tool",
+      "demo": "https://marketplace.visualstudio.com/items?itemName=OlePetersen.lm-writing-tool",
+      "type": "software",
+      "highlights": [
+        "32★ on GitHub with 1,548+ marketplace installs",
+        "Runs on a local LLM for full privacy",
+        "Configurable prompts and models, inline suggestions, and one-click fixes"
+      ],
+      "keywords": ["TypeScript", "LLM", "VSCode", "Developer Tools"]
+    },
+    {
+      "name": "GPU-Accelerated Discontinuous Galerkin Solver",
+      "description": "Implemented Julia GPU kernels for a 2D transient PDE solver, achieving a 1200x speedup over the CPU baseline.",
+      "startDate": "2024-06",
+      "endDate": "2024-06",
+      "url": "https://github.com/peteole/dg-on-gpu",
+      "entity": "TUM",
+      "type": "software",
+      "keywords": ["Julia", "CUDA", "GPU", "PDE", "HPC"]
+    },
+    {
+      "name": "Bachelor Thesis in Multi-Agent Reinforcement Learning",
+      "startDate": "2023-05",
+      "endDate": "2023-10",
+      "highlights": [
+        "Investigated multi-stage oligopoly model, deriving new analytical Nash equilibrium",
+        "Demonstrated convergence of reinforcement learning algorithms to analytical equilibrium strategies",
+        "Discovered and verified new approximate equilibrium in multi-stage oligopoly",
+        "Grade: 1.0"
+      ],
+      "entity": "TUM",
+      "type": "thesis",
+      "roles": ["Developer", "Researcher"],
+      "keywords": [
+        "Reinforcement Learning",
+        "Multi-Agent Systems",
+        "Game Theory",
+        "Python",
+        "PyTorch"
+      ],
+      "url": "/petersen-bachelor-thesis.pdf"
+    },
+    {
+      "name": "Probabilistic Data Integration Engine",
+      "description": "A data-integration engine that works with probabilistic data sources, written in Rust.",
+      "startDate": "2022-10",
+      "endDate": "2023-05",
+      "url": "https://github.com/peteole/probabilistic-data-integration",
+      "roles": ["Developer"],
+      "keywords": ["Rust", "Data Science", "Data Integration"]
+    },
+    {
+      "name": "Huddle",
+      "description": "Founded a student group building a platform that helps students discover and join other student projects.",
+      "url": "https://gitlab.lrz.de/projecthub",
+      "startDate": "2021-06",
+      "endDate": "2023-09",
+      "entity": "TUM",
+      "type": "volunteering",
+      "roles": ["Founder", "Developer"],
+      "keywords": ["React", "PostgreSQL", "Docker", "Kubernetes", "GraphQL"]
+    },
+    {
+      "name": "testdata-loader",
+      "description": "Open-source Go library for loading test data from files into typed structures.",
+      "url": "https://github.com/peteole/testdata-loader",
+      "type": "software",
+      "keywords": ["Go", "Open Source", "Testing"]
+    },
+    {
+      "name": "Collaborative Drone Interactions",
+      "description": "Part of the Decentralized Drone Interactions team at the Ferienakademie, investigating decentralized deployment of drones with a focus on automated auctions.",
+      "entity": "Ferienakademie",
+      "type": "seminar",
+      "startDate": "2021-09",
+      "endDate": "2021-09",
+      "roles": ["Participant"],
+      "keywords": ["Drones", "Auctions", "Decentralized Systems"],
+      "url": "https://ferienakademie.de"
+    },
+    {
+      "name": "Covid Simulation",
+      "description": "Monte-Carlo estimation of Covid infection risks based on contacts.",
+      "type": "simulation",
+      "startDate": "2020-12",
+      "endDate": "2021-01",
+      "roles": ["Developer"],
+      "keywords": ["Simulation", "Probability Theory", "Web App"],
+      "url": "https://github.com/peteole/covidSim",
+      "demo": "https://peteole.github.io/covidsim/dist/home.html"
+    },
+    {
+      "name": "H7-Jet",
+      "description": "Designed and built a flying-wing radio-controlled plane from the ground up — airframe, electronics, and live telemetry software for a 1.6 m carbon-balsa composite drone.",
+      "type": "engineering",
+      "url": "https://www.instagram.com/h7_jet",
+      "startDate": "2018-01",
+      "endDate": "2020-06",
+      "keywords": ["CAD", "Aerospace", "Hardware", "Engineering"],
+      "demo": "https://photos.app.goo.gl/oCmr1LBJdxNVH1DR8",
+      "image": "https://lh3.googleusercontent.com/pw/AP1GczNT_HzBmEv-8RcP5aku2V-fwJqTYu9ForcS2QdSHRQxca49DWvpkEeVPKqTu046pKWERVXfZK5gjqNplVJ-icS1sb0XjW33ND_Fb3gF9_sffiVNzIO8L13VpAzBqYJ1g0CcHW-Uahu5pElnl1qjxG87NQ=w2582-h1936-s-no-gm?authuser=0"
+    },
+    {
+      "name": "Flight Data Telemetry for RC Airplanes",
+      "description": "Built the hardware and software to stream live flight data from an RC plane to a laptop.",
+      "type": "engineering",
+      "url": "https://github.com/peteole/telemetry",
+      "startDate": "2019-07",
+      "endDate": "2020-06",
+      "keywords": ["Aerospace", "C++", "Arduino", "PlatformIO"],
+      "demo": "https://photos.app.goo.gl/sYq2kwMRGCRZjt2m9"
+    },
+    {
+      "name": "AI-Autopilot",
+      "description": "Developed an AI-based autopilot prototype in a team of four.",
+      "type": "engineering",
+      "url": "https://github.com/fynsta/Intelliplane",
+      "startDate": "2020-06",
+      "endDate": "2020-08",
+      "keywords": ["Python", "TensorFlow", "Keras", "Aerospace"],
+      "entity": "BWKI"
+    },
+    {
+      "name": "ANN-Modules",
+      "description": "A custom library to flexibly build neural networks, with experiments in GPU acceleration and a port to WebAssembly.",
+      "type": "software",
+      "url": "https://github.com/peteole/ann-modules",
+      "startDate": "2019-09",
+      "endDate": "2020-06",
+      "keywords": ["C++", "OpenCL", "WebAssembly", "Neural Networks"]
+    }
+  ],
+  "volunteer": [
+    {
+      "organization": "San Francisco Paper Plane Competition",
+      "position": "Organizer",
+      "summary": "Hosted a paper-plane competition in San Francisco, attracting 100+ signups."
+    },
+    {
+            "organization": "Konrad Zuse School of Excellence in Reliable AI",
+            "position": "Scholarship Student Representative",
+            "url": "https://zuseschoolrelai.de/",
+            "startDate": "2023-10",
+            "endDate": "2026",
+            "summary": "Built a community of 80+ scholarship holders together with the coordinators, hosting 10+ social and academic events, and created a wiki centralizing scholarship resources."
+    },
+    {
+      "organization": "Hochschulhaus Garching",
+      "position": "Dormitory Tutor",
+      "url": "https://www.studierendenwerk-muenchen-oberbayern.de/kultur/tutorenprogramm/",
+      "startDate": "2023-10",
+      "endDate": "2025-05",
+      "summary": "Organized 40+ social events, fostering an inclusive community for over 100 residents.",
+      "image": "https://static.hochschulhaus-garching.de/gfx/header/hhglogo.png"
+    },
+    {
+      "organization": "Bundeswettbewerb Informatik",
+      "position": "Jury Member",
+      "summary": "Part of the evaluation team for Germany's national computer science competition, twice a year.",
+      "startDate": "2020-11",
+      "url": "https://bwinf.de/"
+    },
+    {
+      "organization": "Gymnasium Mainz-Oberstadt",
+      "position": "Voluntary Tutor",
+      "summary": "Voluntarily supported mathematics and IT courses at my old school, helping students through the difficulties of Covid restrictions.",
+      "startDate": "2020-05",
+      "endDate": "2020-06"
+    }
+  ],
+  "awards": [
+    {
+      "awarder": "Bavarian Graduate School of Computational Engineering",
+      "date": "2024-04",
+      "summary": "Honors program participant, engaging in a collaborative scientific research project, summer academies, and soft-skill seminars.",
+      "title": "BGCE Honors Program",
+      "url": "https://www.bgce.de/"
+    },
+    {
+      "awarder": "DAAD / Konrad Zuse School of Excellence in Reliable AI",
+      "date": "2023-10",
+      "title": "relAI Scholarship",
+      "url": "https://zuseschoolrelai.de/scholarship-association/",
+      "summary": "Scholarship for outstanding students in reliable AI; also served as student representative."
+    },
+    {
+      "awarder": "Check24",
+      "date": "2023-06",
+      "title": "Check24 GenDev Scholarship",
+      "url": "https://www.talents.check24.de/en/gendev",
+      "summary": "Selected as a scholar of the Check24 GenDev software-engineering scholarship."
+    },
+    {
+      "awarder": "TUM",
+      "date": "2021-09",
+      "title": "Deutschlandstipendium",
+      "summary": "Scholarship awarded for academic excellence and social commitment (2021-23).",
+      "image": "https://www.deutschlandstipendium.de/SiteGlobals/Frontend/Images/icons/deutschlandstipendium/logo-deutschlandstipendium.jpg?__blob=normal&v=6"
+    },
+    {
+      "title": "Top-10 Awardee, 38th BWINF (National CS Competition)",
+      "awarder": "Bundeswettbewerb Informatik",
+      "date": "2020-09",
+      "summary": "Recognized as one of ten final-round awardees in Germany's prestigious computer science competition.",
+      "url": "https://www.heise.de/news/Bundeswettbewerb-Informatik-Die-Sieger-der-38-Ausgabe-stehen-fest-4906184.html"
+    },
+    {
+      "title": "National Mathematics Olympiad (Federal Level)",
+      "awarder": "Mathematik-Olympiaden e.V.",
+      "date": "2020-06",
+      "url": "https://www.mo2020.de",
+      "summary": "Qualified for the federal round of the national mathematics olympiad."
+    },
+    {
+      "title": "National Mathematics Olympiad (Federal Level)",
+      "awarder": "Mathematik-Olympiaden e.V.",
+      "date": "2018-06",
+      "url": "https://mo2018.de/teilnehmende",
+      "summary": "Qualified for the federal round of the national mathematics olympiad.",
+      "image": "https://www.mathematik-olympiaden.de/moev/images/my/logo_202.png"
+    }
+  ],
+  "skills": [
+    { "name": "Python", "level": "Expert", "keywords": ["programming"] },
+    {
+      "name": "TypeScript",
+      "level": "Expert",
+      "keywords": ["programming", "web"]
+    },
+    { "name": "Go", "level": "Advanced", "keywords": ["programming"] },
+    { "name": "C++", "level": "Advanced", "keywords": ["programming"] },
+    { "name": "Julia", "level": "Advanced", "keywords": ["programming"] },
+    {
+      "name": "SQL",
+      "level": "Advanced",
+      "keywords": ["programming", "database"]
+    },
+    { "name": "Rust", "level": "Intermediate", "keywords": ["programming"] },
+    { "name": "Java", "level": "Intermediate", "keywords": ["programming"] },
+    { "name": "PyTorch", "level": "Expert", "keywords": ["AI"] },
+    { "name": "LLM Evals", "level": "Expert", "keywords": ["AI"] },
+    { "name": "Agent Architecture", "level": "Expert", "keywords": ["AI"] },
+    { "name": "MCP", "level": "Advanced", "keywords": ["AI"] },
+    {
+      "name": "Reinforcement Learning",
+      "level": "Advanced",
+      "keywords": ["AI"]
+    },
+    { "name": "Weights & Biases", "level": "Advanced", "keywords": ["AI"] },
+    { "name": "MLflow", "level": "Advanced", "keywords": ["AI"] },
+    { "name": "NumPy", "level": "Advanced", "keywords": ["AI"] },
+    { "name": "TensorFlow", "level": "Intermediate", "keywords": ["AI"] },
+    {
+      "name": "Kubernetes",
+      "level": "Advanced",
+      "keywords": ["cloud", "devops"]
+    },
+    { "name": "Docker", "level": "Advanced", "keywords": ["cloud", "devops"] },
+    {
+      "name": "Terraform",
+      "level": "Intermediate",
+      "keywords": ["cloud", "devops"]
+    },
+    {
+      "name": "Helm",
+      "level": "Intermediate",
+      "keywords": ["cloud", "devops"]
+    },
+    {
+      "name": "Ansible",
+      "level": "Intermediate",
+      "keywords": ["cloud", "devops"]
+    },
+    { "name": "GitLab CI/CD", "level": "Advanced", "keywords": ["devops"] },
+    {
+      "name": "GPU Programming (CUDA)",
+      "level": "Advanced",
+      "keywords": ["systems"]
+    },
+    { "name": "MPI / OpenMP", "level": "Advanced", "keywords": ["systems"] },
+    { "name": "Spark", "level": "Intermediate", "keywords": ["data"] },
+    {
+      "name": "Supabase",
+      "level": "Intermediate",
+      "keywords": ["data", "cloud"]
+    },
+    { "name": "Google Cloud", "level": "Intermediate", "keywords": ["cloud"] },
+    { "name": "Prometheus", "level": "Advanced", "keywords": ["monitoring"] },
+    { "name": "Grafana", "level": "Advanced", "keywords": ["monitoring"] },
+    { "name": "React / Next.js", "level": "Advanced", "keywords": ["web"] },
+    { "name": "Linux", "level": "Advanced", "keywords": ["systems"] }
+  ],
+  "languages": [
+    { "language": "German", "fluency": "Native" },
+    { "language": "English", "fluency": "Fluent" },
+    { "language": "Spanish", "fluency": "Elementary" },
+    { "language": "French", "fluency": "Elementary" }
+  ],
+  "interests": [
+    { "name": "Scientific writing & blogging" },
+    { "name": "RC aircraft & drones" },
+    { "name": "Piano" },
+    { "name": "Hiking & camping" },
+    { "name": "Microcontrollers" },
+    { "name": "Parkour" }
+  ]
+}

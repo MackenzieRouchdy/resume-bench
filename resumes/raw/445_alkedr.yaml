@@ -1,0 +1,77 @@
+cv:
+  name: Alex Kedryk
+  email: alexander.kedrik@gmail.com
+  social_networks:
+    - network: LinkedIn
+      username: alex-kedryk
+    - network: GitHub
+      username: alkedr
+  sections:
+    # Concerned about existential risks from AI, looking for ways to make a positive impact.
+    _:
+      - label: TL;DR
+        details: An experienced software engineer looking for ways to make a positive impact on AI safety.
+    publications:
+      - bullet: 'Replicated a part of the "Alignment Faking in LLMs" paper and published a [LessWrong post about it](https://www.lesswrong.com/posts/pCMmLiBcHbKohQgwA).'
+    experience:
+      - company: Apollo Research
+        position: Software Engineer
+        start_date: 2025-09
+        highlights:
+          - Built or significantly improved several internal tools for running LLM evals.
+
+      - company: Yandex, YandexGPT training infrastructure
+        position: Senior Software Engineer
+        start_date: 2024-04
+        end_date: 2025-08
+        highlights:
+          - Sped up model checkpoint uploading during training 2x to make it possible to make checkpoints more often and lose less progress after failures.
+          - Wrote a tool for benchmarking different methods of checkpoint uploading.
+
+      - company: Yandex, SportTechCV infrastructure
+        position: Senior Software Engineer
+        start_date: 2023-09
+        end_date: 2024-04
+        highlights:
+          - Designed and implemented infrastructure for a real-time video processing pipeline for tracking player movements on a football field. Python, PostgreSQL, a message queue similar to Kafka, FFmpeg.
+          - Wrote a tool for visualizing the progress of each video chunk in real-time.
+
+      - company: Yandex, VR and 3D reconstruction infrastructure
+        position: Senior Software Engineer
+        start_date: 2022-11
+        end_date: 2023-09
+        highlights:
+          - Sped up video 3D reconstruction pipeline 4x by finding and fixing infrastructural issues and profiling with Torch profiler.
+          - Researched and tested alternatives to the differentiable 3D-renderer that we were using. Nvdiffrast, Mitsuba 3, Pytorch3d.
+          - Wrote a tool for converting reconstructed animated 3D model back into video for easy viewing.
+
+      - company: Yandex, Self-driving cars simulator infrastructure
+        position: Software Engineer
+        start_date: 2020-05
+        end_date: 2022-11
+        highlights:
+          - Designed and implemented a task queue service for launching simulator tests that could scale to thousands of workers. Python, PostgreSQL.
+          - Designed, prototyped, and helped implement an inference server cluster that could handle over 12k RPS and tens of GBit/s of incoming traffic. Python, C++, Nvidia Triton Inference Server.
+
+      - company: Yandex, Yandex.Market infrastructure
+        position: Software Engineer
+        start_date: 2017-06
+        end_date: 2020-05
+        highlights:
+          - Worked on a CI/CD web service and a log parsing service. Java, MongoDB.
+
+      - company: Yandex, Yandex.Market
+        position: Test Automation Engineer
+        start_date: 2013-08
+        end_date: 2017-06
+    education:
+      - institution: Saint-Petersburg National Research University of Information Technologies, Mechanics and Optics (ITMO)
+        area: Computer Science
+        degree: BS
+        start_date: 2011-09
+        end_date: 2015-06
+    __:
+      - label: Technologies
+        details: Python, C++, PyTorch, Jupyter, Cursor
+design:
+  theme: classic

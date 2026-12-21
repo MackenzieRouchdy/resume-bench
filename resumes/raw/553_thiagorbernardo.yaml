@@ -1,0 +1,154 @@
+cv:
+  name: Thiago Ramos Bernardo
+  location: Curitiba, Brazil
+  email: thiago.ramos.bernardo@gmail.com
+  phone: "+55 (41) 98807-4237"
+  website: https://armazenai.app.br/
+  social_networks:
+    - network: LinkedIn
+      username: thiagorbernardo
+    - network: GitHub
+      username: thiagorbernardo
+  sections:
+    summary:
+      - Full-Stack Software Engineer with expertise in TypeScript, Flutter and Go. Experienced in building scalable platforms, high-traffic APIs, and internal tools. Seeking to leverage background in distributed systems and data automation to improve developer experience.
+    education:
+      - institution: Faculdade Full Cycle de Tecnologia - FCTech
+        area: Advanced Go Development (Go Expert)
+        degree: Postgraduate Lato Sensu
+        start_date: 2025-02
+        end_date: 2025-08
+        location: Brazil
+        highlights:
+          - "Core topics: Go internals; concurrency/multithreading; APIs: gRPC, GraphQL; clean architecture; databases; Docker; Kubernetes"
+      - institution: Universidade Tecnológica Federal do Paraná - UTFPR
+        area: Computer Engineering
+        degree: Bachelor
+        start_date: 2019
+        end_date: 2024
+        location: Paraná, Brazil
+        highlights:
+          - "Relevant coursework: AWS Foundations; Image Processing; Backend Development"
+      - institution: Instituto Federal de Educação, Ciência e Tecnologia de São Paulo - IFSP
+        area: Mechatronics
+        degree: Technician
+        start_date: 2016
+        end_date: 2018
+        location: São Paulo, Brazil
+    skills:
+      - label: Backend
+        details: Go (Golang), Node.js (Express, NestJS), Python, REST APIs, gRPC, GraphQL, Clean Architecture, Microservices
+      - label: Cloud/DevOps
+        details: Microsoft Azure, Docker, Kubernetes (K8s), CI/CD Pipelines, Observability (OpenTelemetry), Sentry, Infrastructure as Code
+      - label: Mobile
+        details: Flutter (Dart), iOS & Android Development, Mobile CI/CD, App Store & Play Store Publishing
+      - label: Frontend
+        details: React, TypeScript, JavaScript (ES6+), HTML5, CSS3, Responsive Web Design
+      - label: Databases
+        details: PostgreSQL, MongoDB, Redis, Data Migration, PySpark, Scala
+      - label: Soft Skills
+        details: Technical Leadership, Client Communication, Cross-functional Collaboration, Agile/Scrum
+      - label: Languages
+        details: Portuguese (Native), English (C2 - Fluent), French (A2 - Basic)
+    experience:
+      - company: iFood
+        position: Software Engineer (Backend & Mobile) — iFood Pago
+        start_date: 2024-06
+        end_date: present
+        location: São Paulo, SP, Brazil
+        highlights:
+          - Core development for payment and credit products (Pix transfers, Compre e Pague Depois) impacting millions of users; Flutter and Go services.
+          - Reduced app startup and navigation latency by ~10% through mobile banking features in Flutter and Go.
+          - Integrated FaceTec in Flutter for biometric authentication and security; multiplatform and microservices architecture.
+          - Built AI agents for team automation and app review analysis.
+          - Mentor interns and collaborate with multidisciplinary teams across Flutter, Go, React, and native mobile (Kotlin/Java, Swift).
+      - company: CI&T Software S/A
+        position: Senior Fullstack Developer (Backend & Mobile)
+        start_date: 2022-11
+        end_date: 2024-06
+        location: Campinas, SP, Brazil
+        highlights:
+          - Led backend architecture for Vivo Money, designing custom Typescript and Python automation scripts to validate data integrity during the migration of 500k+ users, resulting in zero critical data loss.
+          - Point of contact for Flutter team (DM Card), raising app store rating from 3.6 to 4.7 via performance and UX improvements.
+          - Improved API reliability and performance across NodeJS/Typescript services.
+          - Built responsive web dashboards using React and TypeScript, integrating with Node.js backend services to visualize real-time transaction data.
+      - company: CI&T Software S/A
+        position: Mid-Level Software Developer (Backend)
+        start_date: 2021-08
+        end_date: 2022-11
+        location: Campinas, SP, Brazil
+        highlights:
+          - Delivered high-traffic APIs with robust validation, security, and scalability (OAuth, OWASP).
+          - Supported cross-squad initiatives by building internal tools with Python and Node.js to unblock releases and monitor system health.
+      - company: Dextra
+        position: Junior Software Developer
+        start_date: 2021-02
+        end_date: 2021-08
+        location: Campinas, SP, Brazil
+        highlights:
+          - Built and maintained NodeJS services; contributed to data pipelines (PySpark/Scala).
+      - company: Dextra
+        position: Software Developer Intern
+        start_date: 2020-01
+        end_date: 2021-01
+        location: Campinas, SP, Brazil
+        highlights:
+          - Developed an AR app (Sky) and voice apps (Alexa/Google Actions) for Claro.
+          - Contributed across cloud stacks (Azure, Google Cloud, Vercel) and data (Redis, MongoDB).
+    certifications:
+      - name: "LangGraph - Develop LLM powered AI agents with LangGraph"
+        location: Udemy
+        date: 2024-03
+      - name: "LangChain - Develop LLM powered applications with LangChain"
+        location: Udemy
+        date: 2024-03
+    projects:
+      - name: "[Armazenaí](https://armazenai.app.br/)"
+        location: Founder
+        highlights:
+          - Mobile app for the Brazilian market providing pantry inventory tracking, expiration alerts, and smart shopping list features. Built with Flutter for mobile and NestJS backend on cloud infrastructure.
+          - "Available on [Google Play Store](https://play.google.com/store/apps/details?id=com.ramosbernardo.pantry_trackr) and [Apple App Store](https://apps.apple.com/br/app/armazena%C3%AD/id6451331899)"
+    key_achievements:
+      - name: Vivo Money
+        location: Backend Developer (1 year)
+        highlights:
+          - Migrated 500k+ users with zero critical data loss; led backend architecture with client stakeholders.
+      - name: DM Card
+        location: Flutter Developer (6 months)
+        highlights:
+          - Led 3 developers; improved app rating from 3.6 to 4.7 via performance and UX optimizations.
+      - name: Banco Pan
+        location: Flutter Developer (6 months)
+        highlights:
+          - Delivered financing features in client-native stacks; improved release cadence and collaboration.
+design:
+  theme: sb2nov
+  page:
+    size: us-letter
+    top_margin: 1.5cm
+    bottom_margin: 1.5cm
+    left_margin: 1.5cm
+    right_margin: 1.5cm
+  colors:
+    name: rgb(0, 0, 0)
+    connections: rgb(0, 0, 0)
+    section_titles: rgb(0, 0, 0)
+    links: rgb(0, 0, 0)
+  links:
+    underline: false
+  header:
+    alignment: center
+  section_titles:
+    type: with_full_line
+  entries:
+    date_and_location_width: 4.5cm
+locale:
+  language: english
+  month: month
+  months: months
+  year: year
+  years: years
+  present: present
+rendercv_settings:
+  date: "2025-12-23"
+  bold_keywords: []

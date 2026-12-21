@@ -1,0 +1,125 @@
+basics:
+  name: Vidhan Bhatt
+  label: Software Developer
+  email: me@vidhan.io
+  url: vidhan.io
+  profiles:
+    - network: GitHub
+      username: vidhanio
+      url: https://github.com/vidhanio
+    - network: LinkedIn
+      username: /in/vidhanio
+      url: https://www.linkedin.com/in/vidhanio
+
+education:
+  - institution: McMaster University
+    degree: Bachelor of Computer Science
+    startDate: 2022-09-01
+    highlights:
+      - title: Coursework
+        content: Data Structures & Algorithms, Operating Systems, Computer Architecture, Databases & SQL, Computer Networks & Security, Concurrent Systems, Compilers, Programming Languages, Software Engineering, Data Mining, Automata & Computability
+      - title: Technical Foundations
+        content: Algorithm design & complexity analysis, object-oriented and functional programming, multithreading & synchronization, relational database design, TCP/IP networking, compiler construction, software correctness
+    score: 3.83/4.0
+
+work:
+  - name: Sun Life
+    position: Associate Software Engineer
+    startDate: 2024-05-06
+    endDate: 2024-08-30
+    highlights:
+      - Migrated database queries to PostgreSQL and updated documentation for the Java backend
+      - Researched web notification technologies and evaluated potential implementation approaches
+      - Developed and iterated on a complete front end of a proof of concept, presenting it to stakeholders
+
+  - name: Flipp
+    position: Associate Software Engineer
+    startDate: 2025-05-01
+    endDate: 2026-04-30
+    highlights:
+      - Led a comprehensive refactor of a critical advertising component and implemented the majority of the changes
+      - Refactored backend request handling and introduced caching, reducing requests to some internal endpoints by up to 98%
+      - Co-led the research and implementation of video advertising capabilities
+      - Pioneered and promoted agentic development practices within the team
+
+projects:
+  - name: hypertext
+    url: https://github.com/vidhanio/hypertext
+    description: A blazing fast type-checked HTML macro library for Rust.
+    startDate: 2024-01-07
+    keywords:
+      - Rust
+      - GitHub Actions
+    highlights:
+      - Uses Rust's type system to ensure that HTML tags and attributes are valid
+      - Published as an open-source project/library, and has accumulated almost 300 stars on GitHub and is used in 10+ other websites
+
+  - name: viz
+    url: https://github.com/vidhanio/viz
+    description: A single-user workspace for running ACP coding agents across environments.
+    startDate: 2026-11-17
+    keywords:
+      - Rust
+      - Tokio
+      - SQLite
+      - ACP
+    highlights:
+      - Runs persistent ACP agent threads per environment with SQLite-backed history
+      - Built the Rune desktop client and CLI on shared Serde wire types
+
+  - name: meowland
+    url: https://github.com/vidhanio/meowland
+    description: A Wayland compositor that runs graphical apps inside terminal panes.
+    startDate: 2026-09-15
+    keywords:
+      - Rust
+      - Wayland
+      - Smithay
+      - Kitty Graphics Protocol
+    highlights:
+      - Built a headless Wayland compositor that renders apps as images in terminal panes
+      - Implemented damage tracking, DMA-BUF readback, and per-pane frame pacing
+
+skills:
+  - name: Programming Languages
+    keywords:
+      - Nix
+      - Rust
+      - Go
+      - JavaScript
+      - TypeScript
+      - Python
+      - Haskell
+      - Java
+      - Shell Scripting
+      - HTML
+      - CSS
+      - C++
+      - C
+      - Elm
+
+  - name: Frameworks & Databases
+    keywords:
+      - llama.cpp
+      - Agent Client Protocol
+      - Discord API
+      - React
+      - Next.js
+      - Node.js
+      - Svelte
+      - Tailwind CSS
+      - SQL (PostgreSQL, SQLite, Supabase)
+      - MongoDB
+      - Sled
+
+  - name: DevOps
+    keywords:
+      - NixOS
+      - Docker
+      - Git
+      - GitHub
+      - GitHub Actions
+      - Kubernetes
+      - Fly.io
+      - Vercel
+      - Google Cloud Platform

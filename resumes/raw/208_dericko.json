@@ -1,0 +1,410 @@
+{
+  "meta": {
+    "theme": "macchiato"
+  },
+  "basics": {
+    "name": "Derick Olson-Chan",
+    "label": "Software Engineer",
+    "image": "https://avatars0.githubusercontent.com/u/5404230?s=400&u=796a4392511e91287b5ee67533ea43e9c416227c&v=4",
+    "email": "olsonderick@gmail.com",
+    "website": "https://detc.cc",
+    "phone": "209.450.3948",
+    "summary": "I'm a full stack software engineer with 5 years of experience building and shipping apps for millions of users at startups like Remind, 1stDibs, and Foursquare. I also have an MFA in Creative Writing. I have a passion for storytelling, community engagement, and libraries. I’m looking to contribute my skills and experience to an innovative team working at the intersection of technology, language, and education to work together toward a sustainable future.",
+    "location": {
+      "city": "Cambridge,",
+      "region": "MA"
+    },
+    "profiles": [
+      {
+        "network": "Github",
+        "username": "github.com/dericko",
+        "url": "https://github.com/dericko"
+      },
+      {
+        "network": "LinkedIn",
+        "username": "/in/derickolson",
+        "url": "https://www.linkedin.com/in/derickolson"
+      }
+    ]
+  },
+  "work": [
+    {
+      "company": "Self-Employed",
+      "position": "Freelance Software Developer",
+      "location": "Cambridge, MA",
+      "website": "https://detc.cc/contact",
+      "startDate": "2023-01-01",
+      "summary": "Need help with a project? Drop me a line. I'm based in Cambridge, MA and am available for short and long-term freelance work.",
+      "highlights": [
+        "Professional services: React/Next apps, Personal sites, API integrations, Python scripts, and GraphQL servers.",
+        "Hobby projects: I'm open to collaborating on projects involving: generative fiction, digital books, and education.",
+        "Currently Learning: React Native for mobile and cross-platform apps."
+      ]
+    },
+    {
+      "company": "University of Virginia",
+      "position": "University Instructor",
+      "location": "Charlottesville, VA",
+      "website": "https://english.as.virginia.edu/",
+      "startDate": "2021-06-01",
+      "endDate": "2022-06-01",
+      "summary": "At UVA, I was a Poe/Faulkner Fellow in Fiction from 2020-2022. As a graduate instructor in UVA's Creative Writing program, I taught multiple sections of undergrads, helping students discover what, how, and why they write.",
+      "highlights": [
+        "Public speaking, workshops, and group facilitation.",
+        "Pedagogy and Mentorship.",
+        "Syllabus design and course planning."
+      ]
+    },
+    {
+      "company": "1stDibs",
+      "position": "Software Engineer",
+      "location": "New York, NY",
+      "website": "https://1stdibs.com",
+      "startDate": "2017-11-11",
+      "endDate": "2020-09-01",
+      "summary": "1stDibs is a marketplace for one-of-a-kind items with 5M+ monthly visitors. I worked as a frontend-leaning JavaScript developer on the Core Engagement and International teams with a focus on React, Node, GraphQL, SEO, mobile web, a11y, A/B Testing, i18n, API Integrations, and Server-Side Rendering.",
+      "highlights": [
+        "Built automated translations system for launch of International websites in: Germany, France, & UK using React-Intl, Node scripts, Smartling API, Github API, and Jenkins build server.",
+        "Shipped 'Discover Page' by taking a Company Hack-a-thon prototype to production to launch 1stDibs' first personalized recommendation engine using React, Relay, and GraphQL on Node.",
+        "Shipped responsive Mobile Web UX across Search / Browse / Product Detail Pages using React, Scss, and React Storybook.",
+        "Re-built login modals and sign-up flows across site to support new user account types for increased engagement and decreased time to first sale.",
+        "Built location-based recommendations and filters to connect buyers and sellers from closer locales",
+        "Re-wrote internal tooling for A/B tests and SEO optimizations, improving Product-Developer time to launch across teams.",
+        "Organized onsite Student Hack-a-thon with students from three NYC Public High Schools, internal stakeholders, and a team of volunteer teachers from CodeNation"
+      ]
+    },
+    {
+      "company": "Remind",
+      "position": "Software Engineer",
+      "location": "San Francisco, CA",
+      "website": "https://remind.com/chat",
+      "startDate": "2015-12-01",
+      "endDate": "2017-09-01",
+      "summary": "Remind helps students, teachers, and parents safely communicate in K-12 schools. As a Product Engineer on the Core Engagement team, I worked across the stack to ship features support a user base of 20M+ using: Ruby on Rails, Go, React, GraphQL, Node, AWS, Docker, and CircleCI.",
+      "highlights": [
+        "Launched full-stack implementations on a large SPA React application for: an iOS-based Redesign, Message Reactions, File Uploading, and Message Composition.",
+        "Contributed to team-wide adoption of React frameworks: Apollo GraphQL, Redux, and Flow",
+        "Re-wrote the Twilio integration for a core messaging service using modern JavaScript and Node (no more callbacks!)",
+        "Joined twice-monthly on-call rotations to monitor backend infrastructure and front end services",
+        "Successfully ran a multi-week migration from Rails-based PostgreSQL to Go service built on DynamoDB with zero downtime."
+      ]
+    },
+    {
+      "company": "Foursquare",
+      "position": "Software Engineer (Co-op)",
+      "location": "New York, NY",
+      "website": "https://foursquare.com/",
+      "startDate": "2015-05-01",
+      "endDate": "2015-08-01",
+      "summary": "Foursquare is a location-based social network with 50M+ monthly users with a recommendations platform leveraging the power of geolocation. As a Data Engineering intern, I launched a new feature (Recently Viewed Venues) for Foursquare's LambdaMART Learning-to-Rank model, which became top-ten score in successful geolocation ranking problems.",
+      "highlights": [
+        "Improved product-engineering communication by creating internal dashboard for testing location models with various scores and weights.",
+        "Re-wrote notifications pipeline in Scala to fetch data in concurrent stages.",
+        "Decreased machine utilization by batching service calls for similar notifications."
+      ]
+    },
+    {
+      "company": "University of Pennsylvania",
+      "position": "Teaching Assistant",
+      "location": "Philadelphia, PA",
+      "website": "https://www.cis.upenn.edu/",
+      "startDate": "2013-09-01",
+      "endDate": "2015-05-01",
+      "summary": "I was a teaching assistant for several undergraduate courses, including: Functional Programming, Data Structures, and Theory of Computation.",
+      "highlights": [
+        "Java, OCaml, LaTeX, and Javascript.",
+        "Led weekly presentations and assignments for groups 20-students.",
+        "Provided one-on-one mentorship on homework and exam preparation.",
+        "Assisted professors in various tasks such as improving course documentation, assignment updates, and grading exams."
+      ]
+    },
+    {
+      "company": "Symposium Inc.",
+      "position": "Product Manager",
+      "location": "Philadelphia, PA",
+      "startDate": "2014-09-01",
+      "endDate": "2015-03-01",
+      "summary": "Crowd was a recruitment platform for web and mobile focused on good conversation. As one of the first three employees, I designed, implemented, and deployed the company's first landing page. I also served as the primary liason between a non-technical founder and a team of software contractors."
+    },
+    {
+      "company": "Capvision Partners",
+      "location": "Shanghai, China",
+      "position": "iOS Engineering Intern",
+      "website": "https://capvision.com/",
+      "startDate": "2013-09-01",
+      "endDate": "2015-05-01",
+      "summary": "During a summer internship in Shanghai, I worked with members of the IT and Marketing department to prototype the company's first iOS app: a News Aggregator for financial consultants based in China and abroad. I built 凯盛汇 (KaiShengHui) on an OSX environment using Objective-C, Core Data, and AFNetworking. I also worked with the Marketing team to proofread translated content in English. By the end of the summer, I had a testable prototype to hand off to a new full-time iOS developer, made lasting friends, and upped my Badminton game 20x."
+    },
+    {
+      "company": "Sustrana",
+      "location": "Philadelphia, PA",
+      "position": "Product Development Intern",
+      "website": "https://capvision.com/",
+      "startDate": "2013-09-01",
+      "endDate": "2015-05-01",
+      "summary": "Sustrana was an Environmental Sustanability consultancy. I joined them for a summer and one academic year as a Product Development intern to develop a curriculum and launch strategy for a SaaS-based subscription service for local businesses to develop their own Sustainability Management plans."
+    }
+  ],
+  "volunteer": [
+    {
+      "organization": "Post-CRIT",
+      "position": "Writing Group Member",
+      "website": "https://crit.works/",
+      "startDate": "2018-01-01",
+      "summary": "I'm a member of a wonderful writing group based in NYC. Together, we run bi-weekly workshop meetings for pieces fiction, essay, and poetry. I've workshopped and edited 100+ pieces of writing including 3 novels, 1 essay collection, and dozens of short stories and poems, helped colleagues with submissions to literary journals, contests, and MFA applications, resulting in 10+ publications and acceptances to top programs."
+    },
+    {
+      "organization": "JBird Supply Coffee Roasters",
+      "position": "Barista",
+      "website": "https://jbirdsupply.com/",
+      "startDate": "2021-04-01",
+      "endDate": "2022-09-01",
+      "summary": "Helped setup mobile cafe in farmer's markets across Charlottesville, VA and assisted in the cafe / roastery."
+    },
+    {
+      "organization": "Enna Chocolate",
+      "position": "Barista",
+      "website": "https://ennachocolate.com/",
+      "startDate": "2022-12-01",
+      "endDate": "2023-04-30",
+      "summary": "Helped bean-to-bar chocolate maker in Exeter, NH improve cafe experience with specialty drinks, tastings, and customer service."
+    },
+    {
+      "organization": "D Squared Java",
+      "position": "Barista",
+      "website": "https://ennachocolate.com/",
+      "startDate": "2022-09-01",
+      "endDate": "2023-04-30",
+      "summary": "Helped local specialty coffee shop in Exeter, NH during employee shortage."
+    },
+    {
+      "organization": "Code Nation",
+      "position": "Web Development Teacher",
+      "website": "https://codenation.org",
+      "startDate": "2017-09-01",
+      "endDate": "2019-06-01",
+      "summary": "For two academic years, I spent two afternoons per week teaching web development fundamentals (js/html/css) to high schools in New York City. I worked with team of volunteer teachers in Brooklyn (Uncommon Charter) and Manhattan (Seward Park Campus, Essex, LoMa, Dual-Language) and organized and hosted Student/Teacher Hack-a-thon at 1stdibs HQ."
+    },
+    {
+      "organization": "Literature in Context (UVA)",
+      "position": "Digital Humanities Associate",
+      "startDate": "2022-06-01",
+      "endDate": "2022-08-01"
+    },
+    {
+      "organization": "Fralin Museum of Art",
+      "position": "Poetry / Fiction Judge",
+      "website": "https://uvafralinartmuseum.virginia.edu/",
+      "startDate": "2021-12-01",
+      "endDate": "2021-12-31",
+      "summary": "I led in-person Ekphrastic workshops based on a tour of museum galleries. Selected winners from 300+ entries for the Ekphrastic Poetry and Fiction for the Fralin Museum of Art's annual 'Writer's Eye' contest."
+    },
+    {
+      "organization": "Abhaya Yoga",
+      "position": "Yoga Exchange Volunteer",
+      "website": "https://abhayayoga.com/",
+      "startDate": "2017-10-01",
+      "endDate": "2018-04-30",
+      "summary": "Assisted teachers with studio management: pening and closing of studio 2-3 times per week, helping owners with moving logistics to setup new studio in Gowanus, Brooklyn."
+    },
+    {
+      "organization": "Yoga Society of San Francisco",
+      "position": "Resident Yoga Teacher",
+      "startDate": "2016-01-01",
+      "endDate": "2017-09-01",
+      "summary": "As a Resident Yoga Teacher at an urban ashram in San Francisco, I led twice-weekly Hatha Yoga classes, led Agnihotra fire ceremonies and meditations most weekdays, and led three two-hour workshops on Meditative Breathwork."
+    },
+    {
+      "organization": "oikos Penn",
+      "position": "Board Member",
+      "website": "https://oikospennblog.wordpress.com/about/",
+      "startDate": "2017-09-01",
+      "endDate": "2019-06-01",
+      "summary": "Oikos is a student organization for sustainable economics. As a board member, I represented US universities at the oikos International President's meet in St. Gallen, Switzerland. I also organized events to highlight sustainable businesses in Philadelphia such as a brewery tour, an exploration of Philadelphia's Green City, Clean Water initiative, and a featured tasting of local fruit and produce."
+    }
+  ],
+  "education": [
+    {
+      "institution": "University of Virginia",
+      "website": "https://virginia.edu",
+      "area": "Creative Writing",
+      "studyType": "Master of Fine Arts",
+      "startDate": "2020-09-01",
+      "endDate": "2023-01-01",
+      "score": "4.0",
+      "courses": [
+        "Fiction Workshop",
+        "Structuring the Novel",
+        "Forms and Theory of Poetry",
+        "Rhetoric and Pedagogy",
+        "Reading the Esoteric",
+        "Introduction to Pali"
+      ]
+    },
+    {
+      "institution": "University of Pennsylvania",
+      "website": "https://upenn.edu",
+      "area": "Computer Science, East Asian Studies",
+      "studyType": "Bachelor of Arts",
+      "startDate": "2011-09-01",
+      "endDate": "2015-05-01",
+      "score": "3.6",
+      "courses": [
+        "Internet & Web Systems",
+        "Operating Systems",
+        "Linux",
+        "Theory of Computation",
+        "Introduction to Buddhism",
+        "Daoist Scripture and Traditions"
+      ]
+    }
+  ],
+  "certificates": [
+    {
+      "name": "200 Hour Yoga Teacher Training",
+      "date": "2017-05-01",
+      "issuer": "Yoga Society of San Francisco",
+      "url": "https://yogasocietysanfrancisco.com/"
+    }
+  ],
+  "publications": [
+    {
+      "name": "Snakes (havehashad.com)",
+      "publisher": "HAD Magazine",
+      "releaseDate": "2020-12-12",
+      "website": "https://www.havehashad.com/hadposts/snakes"
+    },
+    {
+      "name": "Novel Excerpt: Dry Creek Bridge (lib.virginia.edu)",
+      "publisher": "University of Virginia Libraries",
+      "releaseDate": "2023-04-18",
+      "website": "https://libraetd.lib.virginia.edu/public_view/ff365641t"
+    },
+    {
+      "name": "Censorship on Sina Weibo (sino-platonic.org)",
+      "publisher": "Sino Platonic Papers",
+      "releaseDate": "2016-12-12",
+      "website": "https://sino-platonic.org/complete/spp264_sinitic_language_script.pdf"
+    },
+    {
+      "name": "Sarina (creative.writing.upenn.edu)",
+      "publisher": "Peregrine Magazine",
+      "releaseDate": "2016-04-01",
+      "website": "https://creative.writing.upenn.edu/honors-awards/creative-writing-prizes"
+    }
+  ],
+  "skills": [
+    {
+      "name": "Frontend",
+      "level": "Expert",
+      "keywords": [
+        "React / Next",
+        "Javascript / Typescript",
+        "HTML / JSX",
+        "SCSS / CSS Modules",
+        "GraphQL / Apollo / Relay",
+        "Webpack / esbuild",
+        "Jest / Unit Testing",
+        "Accessibility / a11y"
+      ]
+    },
+    {
+      "name": "Communication",
+      "level": "Expert",
+      "keywords": [
+        "Documentation",
+        "Technical writing",
+        "Wikis",
+        "Organizational communication",
+        "Public speaking",
+        "Interviewing",
+        "Mentorship",
+        "Teaching"
+      ]
+    },
+    {
+      "name": "Backend",
+      "level": "Strong",
+      "keywords": [
+        "Node",
+        "Ruby on Rails",
+        "Python",
+        "Postgres",
+        "DynamoDB",
+        "S3",
+        "AWS",
+        "End-to-End Testing",
+        "Accessibility (a11y) development"
+      ]
+    },
+    {
+      "name": "Product Development",
+      "level": "Strong",
+      "keywords": [
+        "SEO",
+        "Feature Testing",
+        "Spring Planning",
+        "Retrospectives",
+        "React",
+        "GraphQL"
+      ]
+    },
+    {
+      "name": "Open Source Software",
+      "level": "Curious",
+      "keywords": ["Writing", "Interactive Fiction", "React Native"]
+    }
+  ],
+  "languages": [
+    {
+      "language": "English",
+      "fluency": "Native speaker"
+    },
+    {
+      "language": "Mandarin Chinese",
+      "fluency": "Basic Proficiency"
+    },
+    {
+      "language": "German",
+      "fluency": "Basic Proficiency (B2)"
+    }
+  ],
+  "interests": [
+    {
+      "name": "Reading and Writing"
+    },
+    {
+      "name": "Music and Jamming"
+    },
+    {
+      "name": "Yoga"
+    },
+    {
+      "name": "Meditation"
+    }
+  ],
+  "references": [],
+  "projects": [
+    {
+      "name": "Open Meditations Podcast",
+      "startDate": "2019-01-01",
+      "endDate": "2021-01-01",
+      "summary": "Learning into the technical constraints of a noisy NYC apartment by opting to record everything outside, letting the sounds of the city become part of the experience.",
+      "url": "https://openmeditations.org/"
+    },
+    {
+      "name": "Narrative Charts",
+      "startDate": "2019-01-01",
+      "endDate": "2021-01-01",
+      "summary": "A visual essay inspired by Sepharad, a novel by Antonio Munoz Molina.",
+      "url": "https://www.detc.cc/work/sepharad"
+    },
+    {
+      "name": "Sample Syllabus",
+      "startDate": "2021-06-01",
+      "endDate": "2022-06-01",
+      "summary": "Sample Syllabus for a course in creative writing.",
+      "url": "https://www.detc.cc/work/syllabi"
+    }
+  ]
+}

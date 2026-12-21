@@ -1,0 +1,756 @@
+{
+  "$schema": "https://raw.githubusercontent.com/jsonresume/resume-schema/v1.0.0/schema.json",
+  "basics": {
+    "name": "Bruno Bronosky",
+    "label": "Principal DevOps Engineer | Team Lead & Trainer",
+    "image": "http://www.gravatar.com/avatar/959ccd33301cb3c15953c1a632a36763?s=500",
+    "email": "job-application@bronosky.com",
+    "phone": "(404) 992-7866",
+    "url": "https://bronosky.com/resume/",
+    "urlPrintable": "https://bronosky.com/resume/",
+    "urlPdf": "https://bronosky.com/resume/pdf/",
+    "urlSource": "https://bronosky.com/resume/",
+    "summary": "Principal DevOps engineer with 30+ years building and running production systems, from data center racks to\nAWS, Azure, and GCP. I replace manual operations with tested automation (Terraform, Ansible, GitHub Actions,\nPython, Bash, PowerShell) and teach teams to own it: DevOps trainer for four enterprise clients worth $3B to\n$1T, and co-manager of a 30-developer team. I use AI coding agents daily (Claude Code, Codex, Gemini CLI,\nOpenClaw) and self-hosted LLMs to ship infrastructure work faster.",
+    "exhaustiveSummary": "Born in the Appalachian mountains of West Virginia to a radio electronics technician, Bruno grew up in coal mining\ncountry where most of his classmates remain. He never threw a ball with his father, though they did attend a\nhandful of Cincinnati Reds baseball games. They spent their nights and weekends soldering Heathkit projects from\nRadio Shack (my first computer was a [Heathkit H89](https://vintagecomputer.com/heathkit-h89.html)) and writing\ngames and equation solvers in Borland Turbo Basic, then Turbo Pascal, and eventually Delphi.\nWhen calling his father in 1995 to tell him Bruno got his first professional programming gig, they both saw this\nlike getting drafted into MLB. Every day Bruno feels like \"the luckiest man in baseball\" to have escaped the coal\nmines.\n\n# What Bruno does:\n\n- cloud computing: OpenStack Amazon Web Services, Microsoft Azure, Google Cloud Platform, Linode, DigitalOcean, Heroku\n- container services: Docker, Kubernetes, Nomad, ECS, EKS\n- infrastructure orchestration and automation with Terraform, Ansible, Chef, Argo\n- infrastructure and capacity planning\n- data center operations\n- OpenVPN, SSH tunneling, network security\n- troubleshoot network issues\n- DBA for DynamoDB, Kafka, Cassandra, MongoDB, CouchDB, PostgreSQL, MySQL\n- administer various Unix and GNU/Linux\n- administer virtualization hosts and guests\n- optimize RAID, swap, cache\n- archaeology of code, protocol, process\n- manage systems engineers, software developers\n- manage vendors, contractors\n- manage client SLAs, vendor SLAs\n- study complex systems and make them accessible to various audiences\n- {review, recommend} application {architecture, code}\n- maintain SDLC process\n- develop web and mobile applications\n- architect {cloud, web, mobile} solutions\n- {develop, deploy} {iPhone, Android} apps\n- {develop, deploy} {Cordova, React Native} HTML5+CSS3+JS apps\n- {audit, deploy} {developer code, data migrations}\n- {transform, migrate} data\n- audit application code for security and performance\n\n# What Bruno is:\n\n- teacher\n- strong verbal and written communicator\n- excellent troubleshooter, debugger, and problem bisector\n- unrepentant command line addict\n- ambiguity assassin",
+    "location": {
+      "address": "French Quarter",
+      "postalCode": "70116",
+      "city": "New Orleans",
+      "countryCode": "US",
+      "region": "LA"
+    },
+    "profiles": [
+      {
+        "network": "Not a Cover Letter",
+        "username": "Community Involvement",
+        "url": "https://bronosky.com/resume/community/"
+      },
+      {
+        "network": "Github",
+        "username": "RichardBronosky",
+        "url": "https://github.com/RichardBronosky"
+      },
+      {
+        "network": "StackOverflow",
+        "username": "Bruno-Bronosky",
+        "url": "https://stackexchange.com/users/40542/bruno-bronosky"
+      },
+      {
+        "network": "LinkedIn",
+        "username": "RichardBronosky",
+        "url": "https://www.linkedin.com/in/RichardBronosky"
+      },
+      {
+        "network": "X ; Twitter",
+        "username": "RichardBronosky",
+        "url": "https://x.com/RichardBronosky"
+      }
+    ]
+  },
+  "work": [
+    {
+      "name": "Intelerad Medical Systems",
+      "position": "Technology Consultant",
+      "startDate": "2025-11-17",
+      "endDate": "Present",
+      "summary": "Medical imaging software. Hourly contract, concurrent with Triton.",
+      "highlights": [
+        "Build AI pipelines that work whole categories of ServiceNow tickets, cutting ticket completion times.",
+        "Package infrastructure and process context for AI agents, which also speeds up onboarding for new team members.",
+        "Document DevOps processes and infrastructure so AI tools work from accurate context.",
+        "Automate and document repeatable infrastructure operations instead of relying on manual procedures.",
+        "Handle day-to-day DevOps across AWS and Azure with Terraform, Ansible, PowerShell, and CI/CD."
+      ],
+      "skills": [
+        "PowerShell",
+        "AWS",
+        "Azure",
+        "Bash",
+        "Python",
+        "Terraform",
+        "Ansible",
+        "CI/CD",
+        "OpenClaw",
+        "OpenCode",
+        "Gemini CLI",
+        "Claude Code",
+        "GPT Codex",
+        "Grok Build"
+      ]
+    },
+    {
+      "name": "Triton",
+      "position": "Research Fellow",
+      "startDate": "2023-07-31",
+      "endDate": "Present",
+      "summary": "Alternative fuel research. Hourly contract, concurrent with Intelerad.",
+      "highlights": [
+        "Manage 4–6 engineers or projects at a time.",
+        "Develop secure API endpoints and OpenClaw agent skills to automate infrastructure interaction and monitoring.",
+        "Deploy local, privacy-compliant LLMs that speed up engineering while keeping proprietary data in-house.",
+        "Use AI coding agents to refactor complex systems and automate infrastructure as code.",
+        "Mentor engineering teams on AI-augmented workflows and on integrating LLMs into CI/CD pipelines.",
+        "Design and implement sensor arrays that monitor temperature and vibration in mechanical processes.",
+        "Predict equipment failure with AI analysis of out-of-spec temperature and vibration data.",
+        "Develop real-time monitoring and edge-processing systems in Python.",
+        "Use Python for API-driven infrastructure automation, real-time systems, robotics, monitoring, and data analysis.",
+        "Validate R&D plans and results.",
+        "3D model and CNC-machine custom parts.",
+        "Oversee safety and fire suppression.",
+        "Plan and administer a Digital Arts division."
+      ],
+      "skills": [
+        "AWS",
+        "GCP",
+        "Azure",
+        "Bash",
+        "Python",
+        "Rust",
+        "C/C++",
+        "cybersecurity",
+        "DevOps",
+        "GitOps",
+        "CI/CD",
+        "OpenClaw",
+        "OpenCode",
+        "Gemini CLI",
+        "Claude Code",
+        "GPT Codex",
+        "Grok Build"
+      ]
+    },
+    {
+      "name": "(Confidential) International Airline",
+      "position": "(Contract) Trainer of DevOps Engineers",
+      "startDate": "2022-09-30",
+      "endDate": "2023-07-31",
+      "summary": "Value: $10B+ Employees: 90k+",
+      "highlights": [
+        "CI/CD with Harness.io, AWS infrastructure with CDK+CFN, Migration to Github Enterprise from 5 other VCS",
+        "Architect and develop an internal ML/AI Software Development Co-Pilot trained on internal code repos to reduce code \"re-invention\" and time/effort"
+      ],
+      "skills": [
+        "AWS",
+        "GitOps"
+      ]
+    },
+    {
+      "name": "(Confidential) Cybersecurity and Biometric Identity Org",
+      "position": "(Contract) Trainer of DevOps Engineers",
+      "startDate": "2022-05-01",
+      "endDate": "2022-09-30",
+      "summary": "Value: $3B+ Employees: 10k+",
+      "highlights": [
+        "CI/CD with CloudBees/Jenkins and Argo-CD",
+        "software testing with SonarQube, JMeter, and various other tools"
+      ],
+      "skills": [
+        "AWS",
+        "FedRAMP",
+        "GitOps"
+      ]
+    },
+    {
+      "name": "(Confidential) Financial Services Org",
+      "position": "(Contract) Trainer of Robotics, Computer Vision, and ML Engineers",
+      "startDate": "2021-11-01",
+      "endDate": "2022-04-30",
+      "summary": "Value: $1T+ Employees: 225k+",
+      "highlights": [
+        "Robotics R&D, GCP, Machine Learning, Computer Vision, Software Development, Network & Physical Architecture, DevSecOps, Linux System Administration",
+        "ROS 1&2 [Robotics Operating System], Dobot CR5, Python, C++"
+      ],
+      "skills": [
+        "AWS",
+        "GCP",
+        "GitOps"
+      ]
+    },
+    {
+      "name": "(Confidential) Chemical Engineering R&D and Production Org",
+      "position": "(Contract) Trainer of DevOps Engineers",
+      "startDate": "2021-02-01",
+      "endDate": "2021-09-30",
+      "summary": "Value: $10B+ Employees: 90k+",
+      "highlights": [
+        "CI/CD with Jenkins, SonarQube, JMeter, various software testing tools",
+        "Azure & AWS infrastructure and network security architecture",
+        "Architect an internal ML/AI Software Development Co-Pilot trained on internal code repos to reduce code \"re-invention\" and time/effort"
+      ],
+      "skills": [
+        "AWS",
+        "Azure",
+        "GitOps"
+      ]
+    },
+    {
+      "name": "Rooms To Go",
+      "location": "Dunwoody, GA",
+      "position": "Principal DevOps Engineer",
+      "startDate": "2018-11-01",
+      "endDate": "2021-02-01",
+      "highlights": [
+        "Direct and train a 4-engineer DevOps/SRE department.",
+        "Take releases from Friday-only deploys to multiple deploys a day with CI/CD.",
+        "Keep the platform up through live sale events like Black Friday, and lead the response to outages, migrations, and security events.",
+        "Build and maintain [Fargate] ECS, EKS, and Kubernetes clusters serving microservices across ~9 AWS accounts.",
+        "Own AWS cost management, a role I took on because spend was growing too fast.",
+        "Train developers to follow DevOps and CI/CD processes.",
+        "Architect hybrid-cloud and multi-cloud infrastructure.",
+        "Set and enforce security practices.",
+        "Automate and orchestrate infrastructure with Packer and Terraform.",
+        "Build GitHub Actions workflows (since 2020), offloading heavy jobs to cloud-native services when appropriate.",
+        "Build Python automation against cloud and service APIs for infrastructure operations.",
+        "Develop tools and services in Bash, Node.js, Python, and Go.",
+        "Design, build, and deploy Docker containers and API gateways.",
+        "Make and document changes to AWS infrastructure via aws-cli.",
+        "Manage network security with AWS Security Groups, iptables, and OpenVPN.",
+        "Maintain MongoDB and DynamoDB databases."
+      ],
+      "skills": [
+        "AWS",
+        "GitOps",
+        "GitHub Actions",
+        "Python REST API Automation",
+        "PowerShell"
+      ]
+    },
+    {
+      "name": "MidAmerican Energy Services",
+      "location": "Dunwoody, GA",
+      "position": "DevOps Team Leader",
+      "startDate": "2016-10-01",
+      "endDate": "2018-07-01",
+      "highlights": [
+        "Lead a 3-engineer DevOps team.",
+        "Cut server provisioning from days to minutes by replacing word-of-mouth procedures with Packer, Terraform, Chef, and Ansible.",
+        "Build and maintain 8 Kubernetes clusters (hundreds of nodes) serving microservices.",
+        "Build custom Embedded Linux kernels, init, and images for thousands of IoT devices across ~10 client sites, with edge processing.",
+        "Design circuits and PCBs, including design, etching, and ordering.",
+        "Build and maintain Cassandra, MongoDB, and MySQL databases.",
+        "Design, 3D model, and CNC mill custom IoT hardware cases.",
+        "Automate infrastructure and operational workflows with Python and PowerShell where Windows administration or executable documentation is needed.",
+        "Maintain database-backed production systems for operational health, performance, and reliability.",
+        "Develop tools in Python, Go, Bash, awk, sed, CircuitPython, and Arduino."
+      ],
+      "skills": [
+        "AWS",
+        "GitOps",
+        "PowerShell",
+        "SQL Server"
+      ]
+    },
+    {
+      "name": "Cox Media Group",
+      "location": "Atlanta, GA",
+      "position": "Solution Architect, Mobile",
+      "startDate": "2012-12-02",
+      "endDate": "2016-10-01",
+      "highlights": [
+        "Manage and deploy the mobile apps for 180 newspaper, TV, and radio stations.",
+        "Lead mobile architecture and technical strategy.",
+        "Architect and deploy cloud infrastructure.",
+        "Develop mobile client and backend proofs of concept.",
+        "Develop and maintain original open source software projects.",
+        "Automate Windows and cloud administration with PowerShell and Python instead of undocumented manual GUI procedures.",
+        "Integrate ServiceNow ticket and workflow data into CI/CD and operational analysis.",
+        "Automate workflows and processes.",
+        "Present and teach."
+      ],
+      "skills": [
+        "AWS",
+        "GitOps",
+        "PowerShell",
+        "ServiceNow",
+        "Python REST API Automation"
+      ]
+    },
+    {
+      "name": "Cox Media Group",
+      "location": "Atlanta, GA",
+      "position": "Software Development Manager",
+      "startDate": "2009-11-01",
+      "endDate": "2012-12-02",
+      "highlights": [
+        "Co-manage a ~30-developer team.",
+        "Improve performance through coaching.",
+        "Encourage and inspire developers and vendors to give great service.",
+        "Script workflow automation.",
+        "Partner with ServiceNow administrators to extract ticket and request data for analysis and process automation.",
+        "Architect and develop software."
+      ],
+      "skills": [
+        "AWS",
+        "GitOps"
+      ]
+    },
+    {
+      "name": "Cox Media Group",
+      "location": "Atlanta, GA",
+      "position": "Internet Systems Manager & MySQL DBA",
+      "startDate": "2008-07-01",
+      "endDate": "2009-11-01",
+      "highlights": [
+        "Administer GNU/Linux servers.",
+        "Manage a department of sysadmins.",
+        "Automate workflows and manage configuration.",
+        "Work ServiceNow tickets and requests, and later use it as a workflow data source for operational analysis."
+      ],
+      "skills": [
+        "AWS"
+      ]
+    },
+    {
+      "name": "Cox Media Group",
+      "location": "Atlanta, GA",
+      "position": "MySQL DBA",
+      "summary": "Atlanta Journal-Constitution",
+      "startDate": "2007-01-01",
+      "endDate": "2008-07-01",
+      "highlights": [
+        "Administer MySQL.",
+        "Optimize developer code.",
+        "Maintain high availability and performance.",
+        "Develop extra Django and Rails projects.",
+        "Build internal tooling in Python/Django."
+      ],
+      "skills": [
+        "MySQL",
+        "RAID",
+        "Linux Administration"
+      ]
+    },
+    {
+      "name": "Yahoo!",
+      "location": "Atlanta, GA and Sunnyvale, CA",
+      "position": "Technical Yahoo!",
+      "startDate": "2004-03-01",
+      "endDate": "2007-01-01",
+      "highlights": [
+        "Manage teams, projects, SLAs.",
+        "Automate workflows.",
+        "Develop PHP web applications.",
+        "Administer FreeBSD, Apache, MySQL."
+      ],
+      "skills": [
+        "PHP"
+      ]
+    },
+    {
+      "name": "Apple Computer",
+      "location": "Atlanta, GA",
+      "position": "Business Sales Specialist",
+      "startDate": "2004-03-01",
+      "endDate": "2004-06-01",
+      "highlights": [
+        "Exploit my expertise to lure businesses away from Microsoft products for the greater good of the universe."
+      ]
+    },
+    {
+      "name": "Lanier Worldwide",
+      "location": "Atlanta, GA",
+      "position": "Full Stack Developer",
+      "startDate": "2002-10-01",
+      "endDate": "2004-03-01",
+      "highlights": [
+        "Manage and train developers on CVS, security policies, and best practices.",
+        "Develop PHP CMS and software deployment system."
+      ],
+      "skills": [
+        "PHP"
+      ]
+    },
+    {
+      "name": "Independent Consulting",
+      "position": "Industrial Controls / Automation Consultant",
+      "startDate": "2002-01-01",
+      "endDate": "2009-12-31",
+      "highlights": [
+        "Programmed, commissioned, and troubleshot Allen-Bradley PLCs using RSLogix (ladder logic)",
+        "Programmed AutomationDirect DirectLOGIC PLCs using DirectSOFT"
+      ],
+      "skills": [
+        "Allen-Bradley PLCs",
+        "RSLogix",
+        "AutomationDirect DirectLOGIC",
+        "DirectSOFT",
+        "Ladder Logic",
+        "Industrial Controls"
+      ]
+    },
+    {
+      "name": "MedCenterDirect",
+      "location": "Atlanta, GA",
+      "position": "Lead Solutions Developer",
+      "startDate": "2000-12-02",
+      "endDate": "2002-10-01",
+      "highlights": [
+        "Develop PHP applications, portals, and commerce solutions.",
+        "Architect custom deployment strategy.",
+        "Script data migrations."
+      ],
+      "skills": [
+        "PHP",
+        "HTML",
+        "JS",
+        "C",
+        "C++",
+        "TCP/IP",
+        "Unix",
+        "Solaris",
+        "Data Center"
+      ]
+    },
+    {
+      "name": "Amazing Graphics",
+      "location": "Atlanta, GA",
+      "position": "Digital Designer/Production Artist",
+      "startDate": "1999-04-01",
+      "endDate": "2000-08-01",
+      "highlights": [
+        "Create graphics for vinyl wrapping busses, buildings, trade shows, etc.",
+        "Administer network and Mac, NT, Solaris/Unix systems."
+      ],
+      "skills": [
+        "Adobe Photoshop",
+        "Adobe Illustrator",
+        "Adobe InDesign",
+        "Quark Express",
+        "Macromedia Shockwave",
+        "Macromedia Flash"
+      ]
+    },
+    {
+      "name": "World Wide Development",
+      "location": "Ashland, KY",
+      "position": "Webmaster",
+      "startDate": "1995-08-01",
+      "endDate": "1998-01-01",
+      "highlights": [
+        "Develop and administer market-pioneer DB-driven web solutions using HTML, JS, Perl, C/C++, ColdFusion, and MS SQL Server.",
+        "Rack servers, run cables, and miscellaneous data center work.",
+        "Answer phones on the customer support line (while writing code)."
+      ],
+      "skills": [
+        "HTML",
+        "JS",
+        "C",
+        "C++",
+        "TCP/IP",
+        "Unix",
+        "Solaris",
+        "SQL Server",
+        "Data Center"
+      ]
+    }
+  ],
+  "volunteer": [
+    {
+      "organization": "DecaturMakers",
+      "position": "Instructor",
+      "url": "https://decaturmakers.org/about/whats-in-the-space/",
+      "startDate": "2015-01-16",
+      "summary": "With the mission \"to empower a community of builders, creatives, and learners\", Decatur Makers \"envisions a world where anyone can make anything\".",
+      "highlights": [
+        "Built and raced 2 Power Racing Series electric vehicles",
+        "Taught skills in programming, Arduino and other microprocessors, soldering, electrical engineering, lithium battery assembly and safety",
+        "Taught skills in welding, wood working, maintenance of bicycles, motorcycles, and cars",
+        "Taught skills in machining, milling, lathe, sheet metal brake, forge, kiln, CNC, and addressable LEDs (WS2812/neopixel)"
+      ]
+    },
+    {
+      "organization": "Habitat for Humanity International",
+      "position": "Roofing Skill Supervisor",
+      "url": "https://atlantahabitat.org/volunteer/",
+      "startDate": "2013-01-10",
+      "summary": "I started out as a Cox employee volunteering for a single day on a Clark Howard build. It was Day 1, so I came back every weekend to see the whole project completed. (Because I'm that kind of person.) At the end of the build the leader said, \"Great! Now that you've completed the 7 week training, pick a specialty so we can get you certified and put you to work.\" So, I didn't really set out to be a supervisor, but it has been one of the best experiences of my life.",
+      "highlights": [
+        "Made sure plans and standards were followed",
+        "Kept unskilled people safe"
+      ]
+    }
+  ],
+  "education": [],
+  "skills": [
+    {
+      "name": "Industrial Controls",
+      "keywords": [
+        "Allen-Bradley PLCs",
+        "RSLogix",
+        "AutomationDirect DirectLOGIC",
+        "DirectSOFT",
+        "Ladder Logic",
+        "Industrial Controls"
+      ]
+    },
+    {
+      "name": "AI & Agentic Automation",
+      "level": "master",
+      "keywords": [
+        "OpenClaw & OpenCode",
+        "Agentic Workflows (MCP)",
+        "AI-to-API Integration",
+        "Local / Private LLMs",
+        "AI-Assisted CI/CD",
+        "Prompt Engineering"
+      ]
+    },
+    {
+      "name": "Amazon Web Services",
+      "level": "master",
+      "keywords": [
+        "CDK",
+        "CFN",
+        "EC2",
+        "ECS",
+        "EKS",
+        "Fargate",
+        "EBS",
+        "ELB",
+        "RDS",
+        "S3",
+        "SNS",
+        "SQS",
+        "IAM",
+        "VPC",
+        "SSM",
+        "Lambda",
+        "Route53",
+        "CloudFront",
+        "CloudWatch",
+        "GuardDuty",
+        "DynamoDB",
+        "Auto Scaling"
+      ]
+    },
+    {
+      "name": "Automation/Orchestration & CI/CD",
+      "level": "master",
+      "keywords": [
+        "GitOps",
+        "Terraform",
+        "Packer",
+        "Ansible",
+        "GitHub Actions",
+        "Chef",
+        "CloudFormation",
+        "CDK",
+        "Jenkins",
+        "ArgoCD"
+      ]
+    },
+    {
+      "name": "Observability/Monitoring",
+      "level": "master",
+      "keywords": [
+        "Prometheus",
+        "Grafana",
+        "OpenTelemetry",
+        "OpenMetrics",
+        "Nagios",
+        "Datadog",
+        "New Relic",
+        "Splunk",
+        "ELK; Elasticsearch, Logstash, Kibana"
+      ]
+    },
+    {
+      "name": "Machine Learning, Artificial Intelligence",
+      "level": "intermediate",
+      "keywords": [
+        "Language Model",
+        "LLM",
+        "Neural Network",
+        "Transformer",
+        "GAN; Generative Adversarial Network",
+        "Computer Vision",
+        "NLP; Natural Language Processing",
+        "TensorFlow",
+        "PyTorch",
+        "Mojo",
+        "automatic1111",
+        "oobabooga"
+      ]
+    },
+    {
+      "name": "Kubernetes, Docker, and containers",
+      "level": "advanced",
+      "keywords": [
+        "containerd",
+        "Podman",
+        "Helm",
+        "Argo-CD; Argo Project"
+      ]
+    },
+    {
+      "name": "GNU/Linux and BSD Server Administration",
+      "level": "master",
+      "keywords": [
+        "Linux",
+        "FreeBSD",
+        "OpenBSD",
+        "MacOS",
+        "Arch Linux, BTW",
+        "Debian",
+        "RHEL",
+        "Red Hat Enterprise Linux",
+        "CLI",
+        "SSH",
+        "Systemd",
+        "System V",
+        "LSB",
+        "Linux Standard Base"
+      ]
+    },
+    {
+      "name": "Bash/Shell Scripting",
+      "level": "master",
+      "keywords": [
+        "POSIX sh",
+        "GNU Bash",
+        "Zsh"
+      ]
+    },
+    {
+      "name": "PowerShell Automation",
+      "level": "master",
+      "keywords": [
+        "Windows administration as executable documentation",
+        "Active Directory / Exchange / O365 automation",
+        "SQL Server administration automation",
+        "VMware automation",
+        "Cloud and CI/CD automation",
+        "ServiceNow integration"
+      ]
+    },
+    {
+      "name": "Service Management and Database Operations",
+      "level": "advanced",
+      "keywords": [
+        "ServiceNow workflow and catalog integration",
+        "ServiceNow data extraction for analysis",
+        "Microsoft SQL Server administration",
+        "Production database reliability"
+      ]
+    },
+    {
+      "name": "Graphics",
+      "level": "master",
+      "keywords": [
+        "Adobe Illustrator, Adobe Creative Suite, Open Source alternatives",
+        "OpenSCAD",
+        "FreeCAD",
+        "Fusion 360"
+      ]
+    },
+    {
+      "name": "Fabrication and Making",
+      "level": "advanced",
+      "keywords": [
+        "DecaturMakers instructor: machining, milling, lathe, sheet metal brake, forge, kiln, CNC, addressable LEDs, welding, woodworking",
+        "Habitat for Humanity roofing supervisor: plans and standards, site safety"
+      ]
+    },
+    {
+      "name": "Web Development",
+      "level": "master",
+      "keywords": [
+        "HTML",
+        "CSS",
+        "JavaScript; ECMAScript",
+        "PHP"
+      ]
+    },
+    {
+      "name": "Interpreted Languages",
+      "level": "advanced",
+      "keywords": [
+        "Node.js",
+        "Python",
+        "Python REST/API automation",
+        "Python AWS automation before official AWS CLI",
+        "Django"
+      ]
+    },
+    {
+      "name": "Compiled Languages",
+      "level": "beginner",
+      "keywords": [
+        "Rust",
+        "Go/GoLang",
+        "C/C++"
+      ]
+    }
+  ],
+  "interests": [
+    {
+      "name": "Outdoors",
+      "keywords": [
+        "Camping",
+        "Hiking",
+        "Rock Climbing"
+      ]
+    },
+    {
+      "name": "Maker",
+      "keywords": [
+        "Welding",
+        "Metal Machining",
+        "Woodworking",
+        "3D modeling",
+        "3D Printing",
+        "PEV; Personal Electronic Vehicles",
+        "FPV; multirotors/drones"
+      ]
+    },
+    {
+      "name": "Automation",
+      "keywords": [
+        "Home Assistant",
+        "Tasmota",
+        "Node-RED",
+        "MQTT"
+      ]
+    },
+    {
+      "name": "Electrical Engineering",
+      "keywords": [
+        "SBCs; RaspberryPi",
+        "MPUs; Arduino, ESP32",
+        "IoT",
+        "DIY Mechanical Keyboards",
+        "Ham Radio, LoRa, Software Defined Radio"
+      ]
+    },
+    {
+      "name": "Robotics",
+      "keywords": [
+        "ROS Robotics Operating System",
+        "Arm, Actuator, and End Effector design",
+        "BLDC; Brushless DC Motors",
+        "ESC development; [Vetter] Electronic Speed Control"
+      ]
+    },
+    {
+      "name": "Jeeps and Motorcycles",
+      "keywords": [
+        "Jeep Wrangler",
+        "Harley-Davidson Dyna Glide",
+        "Kawasaki KLR650"
+      ]
+    },
+    {
+      "name": "Skydiving",
+      "keywords": [
+        "USPA Class A License",
+        "Packing my own PD Sabre-2 190 parachute"
+      ]
+    }
+  ],
+  "meta": {
+    "theme": "./themes/jsonresume-theme-kendall-markdown",
+    "canonical": "https://raw.githubusercontent.com/jsonresume/resume-schema/main/resume.json",
+    "version": "v1.0.0",
+    "lastModified": "2023-06-01T00:42:42"
+  }
+}

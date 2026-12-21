@@ -1,0 +1,162 @@
+# If you have a `resume.json` file, copy it into `_data` and delete this file.
+# If you don't have a JSON Resume you can just edit this YAML file instead.
+# See also: <https://jsonresume.org/>.
+basics:
+  name: "John Rogers"
+  label: "Software Engineer"
+  picture: "./assets/img/240avatar.png"
+  email: "john.deja.vu.rogers@gmail.com"
+#  phone: "(847) 406-0663"
+  website: "https://john-rogers.com"
+  summary: >
+    John is a US Marine Corps Veteran and Senior Software & Solutions Engineer at USMEPCOM, where he is the technical lead for GitLab CI/CD, AWS GovCloud deployments, and AI pilots built on AWS Bedrock. He holds a B.S. in I.T. Security and Management from Campbell University and CompTIA Security+. He builds full-stack web and iOS apps through his company, 3 Stags, LLC, and brings proven leadership in analysis, coaching, and team building, with a strength for translating business requirements into delivered technical solutions.
+  location:
+    # address: "2712 Broadway St"
+    # postalCode: "IL 60073"
+    city: "Round Lake Beach"
+    countryCode: "US"
+    region: "Illinois"
+  profiles:
+    - network: "LinkedIn"
+      username: "john-e-rogers"
+      url: "https://www.linkedin.com/in/john-e-rogers"
+    - network: "GitHub"
+      username: "14traits"
+      url: "https://github.com/14traits"
+    - network: "Twitter"
+      username: "14traits"
+      url: "https://twitter.com/14traits"
+work:
+  - company: "3 Stags, LLC"
+    position: "Software Engineer and Owner"
+    website: "https://www.3-stags.com"
+    startDate: "2023-06-01"
+    endDate: ""
+    summary: >
+      3 Stags, LLC is small veteran owned business that specializes in software engineering and performs limited consulting. With a rich legacy of experience, we bring a wealth of knowledge and expertise to the table, developing cutting-edge full-stack web and mobile applications that meet the evolving needs of our clients. Our commitment to innovation extends beyond just software development; we also provide specialized consulting services in Cloud solutions (AWS), DevOps, AI & ML, and for local small businesses only tailored networking solutions. Our diverse portfolio showcases our ability to support a wide range of clients, including Non-Profits, academic institutions, businesses of all sizes, and even the US Federal Government.
+  - company: "USMEPCOM"
+    position: "Senior Software & Solutions Engineer"
+    website: "https://www.mepcom.army.mil"
+    startDate: "2024-05-01"
+    endDate: ""
+    summary: >
+      The United States Military Entrance Processing Command is a Major Command of the U.S. Department of Defense, which primarily screens and processes enlisted personnel applicants into the United States Armed Forces.
+    highlights:
+      - "Technical Lead for architecture, system deployment, and migration from AWS CodeCommit to a Self-Hosted GitLab instance with 40+ production repositories."
+      - "Technical Lead for the architecture and development of production GitLab Runner CI/CD pipelines, including unit tests, linting, and SAST, that deployed to AWS CodeBuild or CodePipeline jobs."
+      - "Co-authored the ARK pilot, a Human Resource Assistant Chatbot (for policy and regulation questions) powered by AWS Lambda functions and the Bedrock API, with a TypeScript SPA that stored user sessions in DynamoDB."
+      - "Technical Lead hosting bi-monthly collaboration sessions with our AWS Vendor Team."
+  - company: "USMEPCOM"
+    position: "DevSecOps Branch Chief"
+    website: "https://www.mepcom.army.mil"
+    startDate: "2021-05-21"
+    endDate: "2024-03-31"
+    summary: >
+      The United States Military Entrance Processing Command is a Major Command of the U.S. Department of Defense, which primarily screens and processes enlisted personnel applicants into the United States Armed Forces.
+    highlights:
+      - "Reengineered cloud database services in AWS RDS to reduce over-provisioning based on system performance metrics, saving USMEPCOM $443,198 annually in their operations budget."
+      - "Developed and maintained multiple CI/CD pipelines that automated deployment and delivery of networks, systems, and web applications in a Secure Cloud Computing Architecture compliant with DoD CC SRG and DISA requirements."
+      - "Established a DevSecOps culture in an IT department with 200 employees, transitioning from Waterfall methodology to empowering employees and implementing Agile best practices."
+  - company: "USMEPCOM"
+    position: "System Development Team Lead"
+    website: "https://www.mepcom.army.mil"
+    startDate: "2019-07-01"
+    endDate: "2021-05-20"
+    summary: >
+      The United States Military Entrance Processing Command is a Major Command of the U.S. Department of Defense, which primarily screens and processes enlisted personnel applicants into the United States Armed Forces.
+    highlights:
+      - "Led a DevOps Team that deployed USMEPCOM’s first entire network in the AWS GovCloud."
+      - "Designed and developed Infrastructure as Code (IaC) in Terraform to deploy the first fully automated on-prem or cloud deployment of an entire network and systems for USMEPCOM."
+  - company: "USMEPCOM"
+    position: "Analyst"
+    website: "https://www.mepcom.army.mil"
+    startDate: "2015-11-15"
+    endDate: "2019-07-01"
+    summary: >
+      The United States Military Entrance Processing Command is a Major Command of the U.S. Department of Defense, which primarily screens and processes enlisted personnel applicants into the United States Armed Forces.
+    highlights:
+      - "Led multiple teams of business analysts through a 2-year comprehensive review of the existing candidate accession processes, identifying inefficiencies and recommending solutions to improve the candidate experience."
+  # Archived
+  # - company: "Cape Fox Professional Services"
+  #   position: "Midwest Regional Traffic Safety Program Manager"
+  #   website: "https://www.capefoxfcg.com"
+  #   startDate: "2008-08-01"
+  #   endDate: "2015-07-01"
+  #   summary: >
+  #     Contracted service for the administration of the DoD Motor Vehicle Safety Program who's goal was to reduce deaths, injuries, and property damage caused by vehicular mishaps.
+  #   highlights:
+  #     - "Increased operational capacity by 47% and product delivery by 8% while decreasing waste by 2% region-wide in 2013."
+  #     - "Managed a remote staff of 15 in delivering traffic safety programs across 16 states, providing training and individualized coaching, facilitating all HR processes, and resolving personnel issues."
+  #     - "Implemented procedure changes to regional workflow to an electronic/paperless workflow for reports and most commonly used regional forms/documents, thus reducing costs and increasing the efficiency of regional paperwork."
+  #     - "Created and continuously updated curriculum to be used by both classroom instructors and individual safety reps for the US Navy and Marine Corps."
+  #     - "Routinely presented safety training to audiences ranging from 5 - 600 service members."
+
+education:
+  - institution: "Actualize Coding Bootcamp"
+    area: "Full-Stack Web Development"
+    studyType: "Certificate"
+    endDate: "2022-01-01"
+    gpa: ""
+  - institution: "DoD Civilian Emerging Leadership Program"
+    area: "Leadership"
+    studyType: "Certificate"
+    endDate: "2020-01-01"
+    gpa: ""
+  - institution: "Campbell University"
+    area: "I.T. Security and Management"
+    studyType: "Bachelor of Science"
+    endDate: "2017-08-01"
+    gpa: ""
+  - institution: "Army Management Staff College"
+    area: "Leadership"
+    studyType: "Intermediate Course"
+    endDate: "2017-01-01"
+    gpa: ""
+skills:
+  - name: "Software Engineering"
+    keywords:
+      - "Ruby"
+      - "Ruby on Rails"
+      - "TypeScript"
+      - "React"
+      - "GraphQL"
+      - "Go"
+      - "Swift"
+      - "Terraform"
+      - "Postgres"
+  - name: "Site Reliability Engineering"
+    keywords:
+      - "IaC"
+      - "AWS - GovCloud"
+      - "Cloudflare"
+      - "Docker"
+      - "K8's"
+      - "GitLab"
+      - "GitHub"
+      - "DoD CC SRG"
+      - "FedRAMP"
+      - "HIPAA"
+  - name: "Certifications"
+    keywords:
+      - "Security+"
+      - "Enterprise Architecture (DoDAF)"
+# languages:
+#   - language: "English"
+#     # fluency: "Native speaker"
+interests:
+  - name: "Motorcycles"
+    keywords:
+      - "Indian Motorcycles"
+      - "Touring"
+  - name: "Travel"
+    keywords:
+      - "Sailing"
+      - "Touring"
+  - name: "Photography"
+    keywords:
+      - "Nature Photography"
+      - "Travel Photography"
+references:
+  - name: "Tyron Merrell"
+    reference: >
+      "John takes the time necessary to understand the circumstances he has to operate in and acts accordingly. His strengths are assessing situations as they are and determining a favorable path forward. As well as gaining allies and influence people. He is know for being the person to go to for his ability to solve/resolve complex problems."

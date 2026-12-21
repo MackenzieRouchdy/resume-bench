@@ -1,0 +1,137 @@
+% resume.tex
+
+\documentclass[a4paper,10pt]{article}
+
+\usepackage[utf8]{inputenc}
+\usepackage[scale=0.90]{geometry}
+\usepackage{parskip}
+\usepackage{titlesec}
+\usepackage{tabularx}
+\usepackage{enumitem}
+\usepackage{xcolor}
+\usepackage[hidelinks]{hyperref}
+\usepackage[protrusion=true,expansion=true]{microtype}
+\input{glyphtounicode}
+\pdfgentounicode=1
+
+\titleformat{\section}{\Large\scshape\raggedright}{}{0em}{}[\titlerule]
+\titlespacing{\section}{0pt}{4pt}{4pt}
+\newcolumntype{C}{>{\centering\arraybackslash}X}
+\urlstyle{same}
+\newlength{\mpwidth}
+\setlength{\mpwidth}{\textwidth}
+
+\newenvironment{orgblock}[2]{%
+  \par\noindent\textbf{#1} \hfill #2\\%
+}{\par\vspace{3pt}}
+
+\newenvironment{subxp}[2]{%
+  \noindent\textit{#1} \hfill #2\\%
+  \begin{minipage}[t]{\mpwidth}%
+    \begingroup
+      \setlength{\leftskip}{0pt}\setlength{\parindent}{0pt}\setlength{\parskip}{0pt}
+      \makeatletter
+      \def\my@itemize{%
+        \list{\labelitemi}{%
+          \setlength{\leftmargin}{0.8em}%
+          \setlength{\itemindent}{0pt}%
+          \setlength{\labelsep}{0.6em}%
+          \setlength{\labelwidth}{0pt}%
+          \setlength{\parsep}{0pt}%
+          \setlength{\topsep}{0pt}%
+          \setlength{\partopsep}{0pt}%
+          \setlength{\itemsep}{2pt}%
+        }%
+      }%
+      \makeatother
+      \renewcommand{\labelitemi}{\raisebox{0.15ex}{\scriptsize\textbullet}}%
+      \my@itemize
+}{%
+      \endlist
+    \endgroup
+  \end{minipage}%
+  \par\vspace{2pt}%
+}
+
+\begin{document}
+\pagestyle{empty}
+
+\begin{tabularx}{\linewidth}{@{} C @{}}
+\Huge{KIERAN KLUKAS} \\[6pt]
+\center
+Columbus, OH \textbar{} \href{mailto:kieran@dunkirk.sh}{kieran@dunkirk.sh} \textbar{} \href{https://linkedin.com/in/kieran-klukas}{linkedin.com/in/kieran-klukas} \textbar{} \href{https://github.com/taciturnaxolotl}{github.com/taciturnaxolotl}
+\end{tabularx}
+
+\section{EDUCATION}
+\textbf{Cedarville University} \hfill Cedarville, OH\\
+\textit{B.S., Cyber Operations and Computer Science (double major)} \hfill Anticipated May 2030\\
+Programs: ABET-accredited; NSA CAE-CD and CAE-CO designated\\
+\underline{Relevant Coursework:} Basic \& Advanced Cyber Maneuvers; Object-Oriented Design (C++); Digital Logic Design
+
+\section{TECHNICAL SKILLS}
+\noindent\begin{tabularx}{\linewidth}{@{}l X@{}}
+\textbf{Languages} & C, C++, Python, Go, Rust, TypeScript, SQL \\
+\textbf{Hardware} & KiCad, I2C/SPI/UART, logic analyzer, oscilloscope \\
+\textbf{Security} & Ghidra, reverse engineering, firmware hardening, vulnerability disclosure \\
+\textbf{Systems} & Linux, NixOS, Git, Docker, PostgreSQL \\
+\end{tabularx}
+
+\section{SECURITY \& EMBEDDED PROJECTS}
+\begin{orgblock}{MITRE eCTF -- Hardware security module (C, MSPM0, wolfSSL)}{MITRE}
+  \begin{subxp}{Team Member: Design, Implementation \& Attack}{Jan.--Mar.\ 2026}
+    \item Built an HSM gating design files behind PIN authentication and per-group permissions.
+    \item Implemented path counters to detect skipped authorization checks; encrypted transfers with AES-GCM.
+    \item Added constant-time comparisons at randomized offsets and randomized delays around crypto operations.
+    \item Found and exploited permission bypasses in competing teams' designs during the attack phase.
+  \end{subxp}
+\end{orgblock}
+
+\begin{orgblock}{Holy Guacamole -- Meltybrain combat robot (C, KiCad, RP2350)}{github.com/taciturnaxolotl/holy-guacamole}
+  \begin{subxp}{Hardware \& Firmware}{June--Aug.\ 2026}
+    \item Designed and built a 4-layer PCB with a triple-IMU array.
+    \item Wrote a gyro-free extended Kalman filter (EKF) for heading lock while spinning at 2{,}000--4{,}000 RPM.
+    \item Validated the control loop in a software-in-the-loop (SITL) simulator running the production firmware.
+  \end{subxp}
+\end{orgblock}
+
+\begin{orgblock}{Cachet -- Slack profile/emoji cache (TypeScript/Bun, SQLite)}{github.com/taciturnaxolotl/cachet}
+  \begin{subxp}{Author \& Operator}{2024--Present}
+    \item Touch-to-refresh TTLs and off-peak queues cut server response time from $\sim$10\,ms to $\sim$0.1\,ms; serves 5.5M+ requests/month.
+  \end{subxp}
+\end{orgblock}
+
+\section{EXPERIENCE}
+\begin{orgblock}{Charm}{Remote}
+  \begin{subxp}{Software Engineer (Part-time)}{Aug.\ 2026--Present}
+    \item Authored and landed 250+ pull requests across Charm's open-source repositories since May 2026.
+  \end{subxp}
+  \begin{subxp}{Software Engineering Intern}{May--Aug.\ 2026}
+    \item Ran coordinated disclosure: triaged 15+ reports, published 9 advisories (1 critical, 4 high).
+    \item Shipped Crush's question tool: inline binary, single-choice, and multi-select prompts.
+    \item Reviewed contributor PRs, managed Charm's Discord community, and supported developers on Slack and GitHub.
+  \end{subxp}
+\end{orgblock}
+
+\begin{orgblock}{Hack Club}{Remote}
+  \begin{subxp}{Volunteer Software Developer}{Oct.\ 2023--Present}
+    \item Maintained Hackatime, a Go/PostgreSQL coding-time tracker used by 25{,}000+ teens.
+    \item Migrated from CockroachDB to PostgreSQL, cutting infrastructure cost from $\sim$\$7{,}000 to $\sim$\$100/month.
+  \end{subxp}
+\end{orgblock}
+
+\begin{orgblock}{FIRST Robotics (FRC Team 1317)}{Columbus, OH}
+  \begin{subxp}{Programming Team Co-Lead}{Nov.\ 2023--Aug.\ 2026}
+    \item Designed a hybrid Theta* path-planning and artificial potential field (APF) autonomous navigation system.
+    \item Team won the Innovation in Control award at the 2026 Pittsburgh Regional.
+  \end{subxp}
+\end{orgblock}
+
+\section{AWARDS \& COMPETITIONS}
+\begin{itemize}[nosep,leftmargin=1em,itemsep=1pt,label=\raisebox{0.15ex}{\scriptsize\textbullet}]
+  \item University of Alabama CDCTF: 3rd/82 teams; perfect score on red team technical writeup \hfill Oct.\ 2026
+  \item NCAE Cyber Games Midwest Regional: 1st Place; voted MVP in 8-hour live-fire blue team competition \hfill Feb.\ 2026
+  \item GoCyber Collective CTF: 1st/27 teams; exploited CVEs to compromise simulated infrastructure \hfill Nov.\ 2025
+  \item National Cyber League (Fall 2025): 120th/7{,}852 individually; 103rd/4{,}215 teams \hfill Oct.\ 2025
+\end{itemize}
+
+\end{document}

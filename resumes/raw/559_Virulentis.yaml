@@ -1,0 +1,335 @@
+cv:
+  name: William Ramsay
+  location: Vancouver, BC
+  email: me@wramsay.com
+  phone: +1 (250) 302-9268
+  website: https://terminal.wramsay.com
+  social:
+    - network: LinkedIn
+      username: william-ramsay-b2b45617b
+      url: https://www.linkedin.com/in/william-ramsay-b2b45617b
+    - network: GitHub
+      username: 
+      url: https://github.com/virulentis
+  
+  sections:
+
+
+    skills:
+     
+      
+      - label: " "
+        details: "C/C++, Python, Java, Bash, Git, SQL, Linux, Docker, REST APIs, Power Automate"
+        tags: [onelineskills]
+
+      - label: "CAD & Design"
+        details: "Siemens NX, Solidworks"
+        itags: [onelineskills]
+        tags: [mechatronics]
+      - label: "Programming"
+        details: "C/C++, MATLAB/Simulink, Bash, Python, Git, SQL"
+        itags: [onelineskills]
+        tags: [mechatronics]
+      - label: "Systems & Automation"
+        details: "Linux, Docker, REST APIs, Power Automate"
+        itags: [onelineskills]
+        tags: [mechatronics]
+      - label: "Hardware & Electronics"
+        details: "Raspberry Pi, Microcontrollers"
+        itags: [onelineskills]
+        tags: [mechatronics]
+    education:
+
+        - institution: Simon Fraser University
+          area: Mechatronics System Engineering
+          degree: B.Sc.
+          location: Surrey, BC
+          start_date: 2024-09
+          end_date: present
+
+        - institution: University of Northern British Columbia
+          area: Computer Science
+          degree: B.Sc.
+          location: Prince George, BC
+          start_date: 2019-09
+          end_date: 2023-05
+      
+   
+   
+    experience: 
+     
+      - company: Ascention Robotics, SFU
+        position: OpenCV Team member
+        location: Surrey, BC
+        start_date: 2026-01
+        end_date: present
+        spacing_after: different_company
+        highlights:
+          - Contributing to OpenCV-based vision systems for autonomous robotics applications using Python, OpenCV, and C++
+          - Leading codebase refactoring initiative to improve maintainability and performance
+
+      - company: Kontec
+        position: Web Infrastructure Consultant (Contract)
+        location: Remote
+        start_date: 2026-01
+        end_date: 2026-02
+        spacing_after: different_company
+        highlights:
+          - Migrated 6 client-acquired websites to Cloudflare, configuring nameservers and DNS records to ensure seamless transitions with minimal downtime
+          - Diagnosed and resolved SSL certificate issues across client websites, restoring secure HTTPS connections and eliminating browser security warnings
+          - Consulted directly with client to gather requirements and translate business needs into technical solutions
+        tags: [it, consultant]
+        
+
+
+      - company: Over the Edge
+        position: Software Engineer Intern
+        location: Remote
+        start_date: 2025-04
+        end_date: 2025-12
+        spacing_after: different_company
+        highlights:
+          flavors:
+            default:
+              - Analyzed existing manual processes and identified key bottlenecks, resulting in targeted automation solutions that improved overall workflow efficiency
+              - Implemented error-handling procedures that caught and resolved data validation issues before they reached end users
+              - Automated repetitive tasks, allowing team to reallocate 5+ hours/week to higher-value work
+            numbers:
+              - Architected and iterated through 3 major revisions of an end-to-end article submission pipeline using Power Automate, SharePoint, and Microsoft Forms, processing submissions from intake through cost calculation, approval, and print-ready export
+              - Built 5 interconnected automation flows orchestrated via a state-machine pattern using SharePoint status columns, eliminating manual handoffs between review stages
+              - Migrated file storage to SharePoint DocSets, reducing data duplication by ~67% and consolidating previously scattered references into a single source of truth
+              # - Authored comprehensive technical documentation covering all flows, including Mermaid workflow diagrams, maintenance notes, and a glossary for future developers
+
+      - company: Ministry of Forests
+        position: Administrative Assistant
+        location: Williams Lake, BC
+        start_date: 2021-05
+        end_date: 2022-08
+        spacing_after: different_company
+        highlights:
+          flavors:
+            numbers:
+              - Temporarily deployed to the Williams Lake Fire Centre for one month during active fire season, working 12-hour shifts in the planning department to audit and correct field contract manifests for crew deployments
+              - Cleared the full manifest backlog 2–3 months ahead of the typical Oct/Nov timeline by systematically identifying errors, tracking missing information, and coordinating with field staff to resolve discrepancies
+
+      - company: University of Northern British Columbia
+        position: Teaching Assistant
+        location: Prince George, BC
+        start_date: 2022-09
+        end_date: 2023-04
+        spacing_after: different_company
+        highlights:
+          flavors:
+            numbers:
+              - Supported 20+ students in CPSC 101, providing debugging assistance and explaining core concepts in data structures
+        tags: [archived]
+
+      
+
+      - company: Surplus Herby's
+        position: Sales Associate
+        location: Williams Lake, BC
+        start_date: 2019-05
+        end_date: 2021-01
+        spacing_after: different_company
+        highlights:
+          - Provided excellent customer service, assisting customers in finding products and answering questions about inventory and promotions
+          - Operated cash register and handled transactions accurately and efficiently
+          - Maintained a clean and organized store environment, including restocking shelves and organizing displays
+        tags: [archived]
+      
+
+      
+    
+      
+        
+    projects:
+      - name: Custom Mechanical Keyboard PCB
+        date: 2026
+        # summary: Designed a custom mechanical keyboard PCB from scratch in KiCad, including schematic capture, component selection, and board layout. Fabrication in progress.
+        highlights:
+          flavors:
+            default:
+              - Designed schematic and PCB layout in KiCad, including key matrix wiring with anti-ghosting diodes and microcontroller integration
+              - Selected components based on datasheet review, footprint availability, and mechanical compatibility with chosen switch and case dimensions
+              - Generated manufacturing files (gerbers, BOM, pick-and-place) and coordinated fabrication through a PCB manufacturer
+              - Technologies – KiCad, QMK, electronics design, PCB layout
+            numbers:
+              - Designed full schematic and 2-layer PCB layout in KiCad for a custom mechanical keyboard, including key matrix with anti-ghosting diodes, USB-C interface, and microcontroller integration
+              - Selected and footprinted all components from datasheets, balancing cost, availability, and mechanical fit with chosen switches and case
+              # - Generated complete manufacturing package (gerbers, drill files, BOM, CPL) and submitted to PCB fab house for production
+              # - Planning firmware implementation using QMK for matrix scanning, debouncing, and custom keymap configuration
+              - Technologies – KiCad, QMK, C, electronics design, PCB layout
+        tags: [mechatronics]
+      
+      - name: E-Bike Wheelchair Adapter
+        date: 2025
+        summary: Collaborated on design of a mechanical adapter system to integrate e-bike drive components with wheelchair frames, enabling powered mobility assistance.
+        highlights:
+          - Contributed to material selection balancing weight, strength, and manufacturability
+          - Technologies – Siemens NX, mechanical design, material selection
+        tags: [archived]
+        
+      - name: Personal Server & Infrastructure
+        date: 2025
+        # summary: Repurposed consumer hardware into a dedicated server running containerized services. Designed supporting network architecture with segmented VLANs for security and performance.
+        highlights:
+          flavors:
+            default:
+              - Configured bare-metal hypervisor with containerized services and segmented VLANs across IoT, server, and personal devices
+              - Set up secure remote access via encrypted tunnels
+              - Technologies – Proxmox, Docker, Linux, VLANs, Wireguard, Nginx
+            numbers:
+              - Designed segmented network with UniFi hardware with VLANs for IoT, servers and a DMZ for internet-facing services
+              - Implemented 3-2-1 backup strategy using rclone with client-side encryption to cloud storage for sensitive data
+              - Developing Ansible playbooks for provisioning of containerized services, enabling reproducible single-command deployment
+              - Technologies — Proxmox, Docker, LXC, Ansible, Wireguard, Nginx, UniFi, VLANs, rclone
+
+      
+      - name: Resume Builder (Contributor)
+        date: 2025
+        url: https://github.com/Virulentis/resume
+        # summary: 
+        highlights:
+          - Developed a tagging and filtering system for an open-source resume builder
+          - Technologies – Python, Typst, YAML
+        tags: [archived]
+        
+      
+      - name: Computer-Craft Scripts
+        date: 2025
+        url: https://github.com/Virulentis/ComputerCraft-Scripts
+        summary: Made multiple programs that focus on state management, movement and spacial awareness.
+        highlights:
+          - Technologies – lua
+        tags: [archived]
+
+      - name: Automated Data Retrieval System
+        date: 2025
+        url: https://github.com/Virulentis/auto-podcast-download
+        # summary: Designed an automated pipeline that interfaces with external APIs, implements state tracking to prevent redundant operations, and executes on a scheduled basis without user intervention.
+        highlights:
+          - Built state persistence logic to track system status between executions
+          - Deployed on Linux with cron-based scheduling and cross-device synchronization
+          - Technologies – Python, REST APIs, Cron, Linux
+        tags: [archived]
+      
+      - name: Engineering Competitions
+        date: 2025
+        highlights:
+        - Western Canada Engineering Competition – Junior Design
+        - Engineering Competition – Junior Design – 2nd Place
+        - SFU Hackathon – Sillyhacks – Best Solo Project
+      
+        tags: [mechatronics]
+
+      - name: MTG Card Scraper
+        url: https://github.com/Virulentis/Card-Web-Scraper
+        date: 2024
+        highlights:
+          - Created a web scraper that collects data on MTG cards from various online sources, collecting structured data including card attributes, set information, and market prices.
+          - Technologies – Python, BeautifulSoup, Requests, Pandas
+       
+
+
+      
+    
+     
+
+
+      # - name: Western Canada Engineering Competition – Junior Design
+      #   location: University of Alberta
+      #   date: 2026
+      #   summary: "Built a greenhouse prototype engineered for extreme weather conditions including wind, seismic activity,\nand heavy snowfall for Alberta climate."
+      #   highlights:
+      #     - Designed truss-based structural system for stability against lateral loads
+      #     - Implemented butterfly roof that channels rainfall directly into plant irrigation system
+      #     - Integrated snow removal mechanism to prevent structural overload in winter conditions
+      #     - Engineered foundation anchoring using embedded rods with adhesive bonding
+      #   tags: [mech]
+      # - name: Engineering Competition – Junior Design – 2nd Place
+      #   location: Simon Fraser University
+      #   date: 2025
+      #   summary: "Designed and prototyped a gravity-fed water filtration system in 7 hours using constrained materials. Placed 2nd and qualified for Western Canada Engineering Competition."
+      #   highlights:
+      #     - Rapidly iterated through designs optimizing for filtration effectiveness, pH balance, and flow rate
+      #     - Selected and configured filtration media (activated charcoal, sand, gravel) to achieve multi-stage purification
+      #     - Validated performance through testing against water quality metrics and design constraints
+      #   tags: [mech]
+      
+      - name: Obstacle Avoidance Robot
+        date: 2022  
+        summary: Programmed a mobile robot to autonomously navigate using ultrasonic sensors for obstacle detection and reactive avoidance behavior.
+        highlights:
+          -   Technologies – Python, Raspberry Pi, Ultrasonic Sensors
+        tags: [archived]
+      
+      - name: Hackathon Competitions
+        date: 2025
+        summary: Participated in 3 hackathons including Western Canada's largest hackathon, Stormhacks, developing projects focused on web scraping, databases and API calls
+        tags: [archived]
+
+    
+
+
+    volunteer:
+      
+
+
+      - company: UNBC Student Society
+        location: Prince George, BC
+        position: Director at Large
+        start_date: 2020-11
+        end_date: 2021-03
+        spacing_after: different_company
+        highlights:
+          - Represented the interests of the student body in university governance and decision-making processes
+          - Organized and promoted events and initiatives to enhance student engagement and campus life
+          - Collaborated with other board members to develop and implement policies and programs that benefit students
+        
+      - company: UNBC Fencing Club
+        location: Prince George, BC
+        position: Secretary
+        start_date: 2019-01
+        end_date: 2020-04
+        spacing_after: different_company
+        highlights:
+          - Diligently recorded accurate and comprehensive minutes during executive team meetings
+          - Contributed in the event planning process, providing valuable input and ideas to enhance the overall experience for club members
+          - Assisted in the development and implementation of promotional strategies for club events
+        tags: [archived]
+      
+      - company: UNBC Anime Club
+        location: Prince George, BC
+        position: Treasurer
+        start_date: 2018-09
+        end_date: 2019-04
+        spacing_after: different_company
+        highlights:
+          - Assisted in organizing and promoting club events and activities, including movie nights, game nights, and cultural events
+          - Managed club finances and budget, ensuring responsible use of funds and resources
+          - Collaborated with other executive members to develop and implement club policies and procedures
+        tags: [archived]
+
+
+    professional_development:
+      - name: Applied Internet of Things (IoT)
+        date: 2023-05
+        location: Remote
+        summary: British Columbia Institute of Technology
+
+      - name: Ministry of Forests training
+        date: 2021-06
+        location: Williams Lake, BC
+        summary: Various workplace safety and administrative courses including WHMIS, Defensive Driving, Transportation of dangerous goods, Occupational First Aid Level 1, Radio training, ATV training, Trailer towing, Wilderness survival training, Records Management, Records Management Foundations, Information Management and Diversity and Inclusion training.
+        tags: [archived]
+
+design:
+  theme: tylerstyle
+  font_size: 10pt
+  page_size: us-letter
+  keep_sections_together: false  # Prevent page breaks within sections
+  keep_entries_together: true   # Prevent page breaks within individual entries
+  prevent_orphaned_headers: true # Prevent section headers from appearing alone at the bottom of a page
+  section_heading_size: 11pt
+ 

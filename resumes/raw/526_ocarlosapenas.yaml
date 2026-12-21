@@ -1,0 +1,354 @@
+# Single source of truth for the CV. Schema: schemas/cv.schema.json.
+#
+# PHASE 2 (2026-10-16): content confirmed by the owner. A new claim marked
+# `status: verify` still needs the owner's confirmation; releases are blocked while
+# any remain (Phase 3).
+#
+# Conventions
+# - Field names follow JSON Resume (https://jsonresume.org/schema).
+# - A value can differ per variant: {default: ..., ai: ..., fde: ...}.
+# - `tags: [ai, fde]` limits an entry or bullet to those variants; no tags = all.
+# - The `earlier` flag groups an old work entry in the PDF "Earlier experience" block.
+# - No phone or street address here, ever: see CONFIDENTIALITY.md.
+
+meta:
+  variants:
+    backend:
+      sections: [summary, work, skills, projects, volunteer, education, certificates, languages]
+      max_pages: 2
+    ai:
+      sections: [summary, work, skills, projects, volunteer, education, certificates, languages]
+      max_pages: 2
+    fde:
+      sections: [summary, work, projects, volunteer, skills, education, certificates, languages]
+      max_pages: 2
+    # Not a PDF: source of the paste-ready LinkedIn texts (make linkedin).
+    linkedin:
+      sections: [summary, work, projects, volunteer, skills, education, certificates, languages]
+
+basics:
+  name: Carlos Apenas
+  label:
+    default: Senior Backend and DevOps Engineer
+    ai: Senior Backend Engineer, agentic engineering on production systems
+    fde: Senior Backend Engineer, production systems end to end
+    linkedin: Senior Backend and DevOps Engineer | PHP, Laravel, AWS, Linux | Runs AWS infrastructure and releases for a 25M+ pageviews/day platform | Agentic engineering with Claude Code and MCP | Root cause analysis
+  email: cv@carlosapenas.dev
+  url: https://carlosapenas.dev
+  location:
+    city: Ponta Grossa
+    countryCode: BR
+    country: Brazil
+    remote: Remote
+    timezone: UTC-3
+  profiles:
+    - network: LinkedIn
+      username: ocarlosapenas
+      url: https://www.linkedin.com/in/ocarlosapenas
+    - network: GitHub
+      username: ocarlosapenas
+      url: https://github.com/ocarlosapenas
+  summary:
+    default:
+      - >-
+        Backend and DevOps engineer with 15 years in production systems, specializing in PHP,
+        Laravel, AWS, Linux, Docker and CI/CD.
+      - >-
+        Runs the backend services, AWS infrastructure and weekly release train for a U.S. adtech
+        platform serving 25M+ pageviews per day, after delivering software for education,
+        marketing, automotive retail, e-commerce, financial services and government.
+      - >-
+        Strongest at root cause analysis that ends in automated prevention: CI quality gates,
+        deploy verification with rollback and alerting.
+    ai:
+      - >-
+        Backend engineer with 15 years in production systems, specializing in PHP, Laravel, AWS
+        and agentic engineering with Claude Code and MCP.
+      - >-
+        Owns the backend services, AWS infrastructure and releases for a U.S. adtech platform
+        serving 25M+ pageviews per day, after delivering software for education, marketing,
+        automotive retail, e-commerce, financial services and government.
+      - >-
+        Directs coding agents on real brownfield code with Claude Code skills, MCP tooling and
+        multi-agent workflows with adversarial review, and treats agent output as a hypothesis
+        until tests, logs and runtime data confirm it.
+    fde:
+      - >-
+        Backend engineer with 15 years shipping and running production systems, specializing in
+        PHP, Laravel, AWS, Linux and Docker.
+      - >-
+        Owns backend services, AWS infrastructure, releases and incident response for a U.S.
+        adtech platform serving 25M+ pageviews per day, after delivering software for education,
+        marketing, automotive retail, e-commerce, financial services and government.
+      - >-
+        Fluent in English and used to working remotely with U.S. teams.
+    linkedin: |-
+      Backend and DevOps engineer with 15 years in production systems, working remotely from Brazil with U.S. teams.
+
+      Backend: PHP, Laravel, REST APIs, MySQL/MariaDB, Redis. Cloud and DevOps: AWS, Linux, Docker, GitHub Actions, OpenTofu, Ansible. AI: Claude Code, MCP, multi-agent workflows. Markets: adtech, education, marketing, automotive retail, e-commerce, financial services and government.
+
+      I started programming as a teenager. My friends and I played GTA San Andreas, found a way to play our own music on the in-game car radios, and decided to build our own web radio, website included. I have always liked taking things apart to see how they work inside, and backend work is the software version of that. Infrastructure came next: containers and virtualization, even before Docker, showed me how to stop code that works on a developer's machine from failing in staging or production. At AdMetricsPro I put that into practice: I earned the AWS certification and went on to design and run the production infrastructure myself.
+
+      Today I run the backend services, AWS infrastructure and weekly multi-repository release train for a U.S. adtech platform that serves 25M+ pageviews per day. Recent work: a VPS-to-AWS migration that moved a 250 GB database with under 2 hours of downtime, an AWS spend cut of about 25%, an org-wide CI quality gate, and post-deploy verification with automatic rollback.
+
+      What I do best is root cause analysis that ends in prevention: I debug to the actual cause, prove it is neutralized, and add the check or alert that keeps it from coming back.
+
+      I also direct coding agents on real brownfield code: Claude Code skills, MCP tooling and multi-agent workflows with adversarial review, where agent output stays a hypothesis until tests, logs and runtime data confirm it.
+  keyline: PHP, Laravel, AWS, Linux, Docker, CI/CD, infrastructure as code (OpenTofu, Ansible), TDD, AI-assisted engineering (Claude Code, MCP)
+
+work:
+  - name: AdMetricsPro
+    position:
+      default: Senior Backend Engineer
+      fde: Senior Backend and Infrastructure Engineer
+    location:
+      default: Remote, U.S. company
+      linkedin: United States
+    employmentType: Full-time
+    startDate: "2023-07"
+    summary: >-
+      Backend services, AWS infrastructure and releases for a U.S. programmatic advertising
+      platform. Contractor through Proxify from Jul 2023; hired directly as a full-time
+      employee in Jun 2024.
+    stack:
+      - PHP
+      - Laravel
+      - Lumen
+      - REST APIs
+      - MySQL
+      - MariaDB
+      - SQL
+      - Redis
+      - AWS
+      - AWS EC2
+      - AWS RDS
+      - AWS S3
+      - AWS SQS
+      - AWS SNS
+      - AWS Lambda
+      - AWS ElastiCache
+      - Linux
+      - Bash
+      - Docker
+      - Git
+      - GitHub Actions
+      - CI/CD
+      - Cloudflare
+      - Vue.js
+      - JavaScript
+      - HTML
+      - CSS
+      - PHPUnit
+      - {name: OAuth2, startDate: "2026-08", note: Laravel Passport upgrade is the first evidence}
+      - {name: Stripe, startDate: "2026-06", note: first evidence in session notes}
+      - {name: Infection, startDate: "2026-06"}
+      - {name: PHPMD, startDate: "2026-06"}
+      - {name: Deptrac, startDate: "2026-06"}
+      - {name: PHPStan, startDate: "2026-08"}
+      - {name: Renovate, startDate: "2026-09"}
+      - {name: Claude Code, startDate: "2026-05", note: first evidence in session notes}
+      - {name: MCP, startDate: "2026-05", note: first evidence in session notes}
+      - {name: Cursor, startDate: "2026-10", note: first evidence in the 2026-10-15 CV}
+    highlights:
+      - Architected and executed the move from a VPS to AWS (EC2, RDS, ALB, ACM) as the sole engineer, including a 250 GB MariaDB migration with under 2 hours of downtime.
+      - Build and operate PHP/Laravel APIs and queue-driven ingestion services on AWS that scaled from 20M+ to 25M+ pageviews per day.
+      - Coordinate the weekly release train across 5 services with GitHub Actions, cutting it from about 2.5 hours of manual SSH work to under 10 minutes, with atomic deploys and automatic rollback on failure.
+      - text: Cut AWS spend by about 25% with right-sizing, RDS Reserved Instances and Compute Savings Plans.
+      - text: Created an org-wide GitHub Actions quality gate (Infection mutation testing, PHPStan, PHPMD, Deptrac) and raised a mutation score from 69% to 93% as an acceptance criterion.
+        tags: [backend, linkedin]
+      - text: Integrated Stripe billing, carried the PCI DSS SAQ A remediation through confirmation by moving card entry to Stripe's Payment Element with a per-tenant canary rollout, and closed 26 of 29 dependency security advisories with self-hosted Renovate.
+        tags: [backend, fde]
+      - text: Built Claude Code skills and MCP-based tooling for branch creation, the weekly release train and the dependency security cycle; no deploy from a wrong branch since the branch skill shipped.
+        tags: [ai]
+      - text: Run multi-agent workflows on legacy multi-repository code with worktree-per-epic isolation, adversarial review by a fresh agent and a triple-evidence rule; with one coordinating session dispatching approval-gated agent sessions, shipped a payments compliance epic across several repositories to production in three weeks.
+        tags: [ai, fde, linkedin]
+
+  - name: Revenda Mais
+    position: Senior Software Engineer
+    location: Remote
+    startDate: "2022-03"
+    endDate: "2023-05"
+    summary: SaaS for car dealership management.
+    stack: [PHP, Yii, Laravel, MySQL, PostgreSQL, SQL, MongoDB, JavaScript, Vue.js, HTML, CSS, Docker, AWS, AWS EC2, AWS S3, AWS SQS, AWS Lambda, REST APIs, OpenAPI/Swagger, PHPUnit, Git, Jira, Scrum, Postman]
+    highlights:
+      - Main engineer on the rebuild of the core product, from a Yii 1.1 monolith on end-of-life PHP 5 to a Laravel REST API on PHP 7 and a separate Vue.js frontend, with unit and feature tests; the more common stack let the team grow by 37% in 2022.
+      - text: Cut image-processing servers from 6 to 2 with an AWS Lambda proof of concept, lowering infrastructure cost by about 30%.
+
+  - name: Softeo Tecnologia
+    position: Senior Software Engineer
+    location: Remote
+    startDate: "2019-10"
+    endDate: "2022-03"
+    summary: Platform where the franchisees of an advertising network create and manage marketing media.
+    stack: [PHP, Laravel, MySQL, SQL, JavaScript, HTML, CSS, Bootstrap, Docker, CI/CD, Bash, DigitalOcean, OAuth2, Git, Jira, Scrum, Postman]
+    highlights:
+      - Introduced Docker, CI/CD pipelines and code review to the team, building the Docker setup and pipelines from scratch and training the developers to use them.
+      - Replaced manual billing with integrated payment methods and recurring subscriptions, and built PDF tools that let franchisees create marketing artwork in minutes instead of waiting days for a designer.
+
+  - name: Military Police of Paraná (PMPR)
+    position: Software Engineer
+    location: Ponta Grossa, Brazil
+    startDate: "2013-11"
+    endDate: "2022-01"
+    summary: In-house software for a Brazilian state police force.
+    stack:
+      - PHP
+      - Laravel
+      - MySQL
+      - SQL
+      - JavaScript
+      - HTML
+      - CSS
+      - Linux
+      - Bash
+      - Apache
+      - Git
+      - Selenium
+      - SQLMap
+      - {name: Vue.js, startDate: "2020-07", note: first commit of the Luure repository}
+      - {name: jQuery, startDate: "2020-07", note: first commit of the Luure repository}
+      - {name: Bootstrap, startDate: "2020-07", note: first commit of the Luure repository}
+      - {name: Python, years: 1, note: Proxify profile says 1 year; when inside this period is unknown}
+      - {name: Electron, years: 1, note: Proxify profile says 1 year; when inside this period is unknown}
+    highlights:
+      - Designed and built Luure end to end, a Laravel and MySQL system for the intelligence unit that replaced paper and spreadsheet records; it grew from a pilot with 5 officers in one battalion to every battalion in the state and cut report preparation from several weeks to a few days.
+      - Ran an authorized penetration test with SQLMap on an internal application and found a critical SQL injection; it was fixed, and the work earned a formal commendation in the official bulletin.
+
+  - name: ICoop Sistemas
+    position: Freelance PHP Developer
+    location: Remote
+    startDate: "2019-07"
+    endDate: "2020-09"
+    earlier: true
+    summary: Decision-support tools for the branches of a credit union network.
+    stack: [PHP, Laravel, CodeIgniter, MySQL, SQL, JavaScript, jQuery, HTML, CSS, Google Cloud, Selenium, REST APIs, Git]
+    highlights:
+      - text: Migrated 100+ databases to Google Cloud and introduced Git for version control.
+    tags: [backend, fde, linkedin]
+
+  - name: Make Acelerador de Vendas
+    position: Freelance PHP Developer
+    location: Ponta Grossa, Brazil
+    startDate: "2018-01"
+    endDate: "2019-07"
+    earlier: true
+    stack: [PHP, Laravel, Git]
+    compact: true
+    tags: [backend, linkedin]
+
+  - name: Dr. Designs
+    position: Freelance PHP Developer
+    location: Ponta Grossa, Brazil
+    startDate: "2013-11"
+    endDate: "2018-01"
+    earlier: true
+    stack: [PHP, Joomla]
+    compact: true
+    tags: [backend, linkedin]
+
+  - name: Revenda Mais
+    position: Mid-Level Software Engineer
+    location: Curitiba, Brazil
+    startDate: "2013-01"
+    endDate: "2013-10"
+    earlier: true
+    stack: [PHP]
+    compact: true
+    tags: [linkedin]
+
+  - name: WebStorm Internet
+    position: PHP Developer
+    location: Ponta Grossa, Brazil
+    startDate: "2011-03"
+    endDate: "2013-01"
+    earlier: true
+    stack: [PHP]
+    compact: true
+
+projects:
+  - name: Infrastructure as code homelab
+    description: Personal Proxmox production environment, fully declarative.
+    startDate: "2026-06"
+    highlights:
+      - text: Rebuilt it with OpenTofu and Ansible (10 roles), then destroyed and recreated production from code in under 20 minutes to prove recovery.
+      - CI with fmt and validate, tflint, ansible-lint, gitleaks and zizmor; Renovate updates; offsite backups with failure alerts and a dead man's switch.
+    keywords: [OpenTofu, Ansible, Proxmox, GitHub Actions]
+    stack: [Linux, Bash, Cloudflare, Renovate]
+    tags: [backend, fde, linkedin]
+  - name: QuietRadar
+    description: SaaS that monitors adblock filter lists.
+    highlights:
+      - text: Founder and sole engineer; in validation, on hold since Jun 2026.
+
+volunteer:
+  - organization: Renovo Church
+    position: Volunteer Senior Software Engineer
+    startDate: "2020-05"
+    endDate: "2023-07"
+    stack: [PHP, Laravel, Vue.js, JavaScript, HTML, CSS, Docker, DigitalOcean, Git]
+    highlights:
+      - text: Designed and built from scratch a Laravel and Vue.js e-learning platform for 500+ active students on Docker and DigitalOcean, and led the volunteers who maintained it.
+  - organization: TALKNTALK
+    position: English Conversation Facilitator
+    startDate: "2022-11"
+    endDate: "2025-09"
+    highlights:
+      - text: Led online English conversation sessions, averaging 90% participant satisfaction.
+    tags: [fde, linkedin]
+
+skills:
+  - name: Backend
+    keywords: ["PHP 8", "Laravel", "Lumen", "REST APIs", "OpenAPI/Swagger", "OAuth2", "queues and async jobs", "Stripe", "Python (scripting and tooling)"]
+  - name: Cloud and operations
+    keywords:
+      - "AWS (EC2, RDS, ALB, ACM, ElastiCache, Lambda, S3, SQS, SNS)"
+      - "Google Cloud"
+      - "DigitalOcean"
+      - "Linux (Debian, Amazon Linux)"
+      - "Bash and shell scripting"
+      - "Nginx"
+      - "Apache"
+      - "Docker"
+      - "Cloudflare"
+  - name: IaC and CI/CD
+    keywords: ["GitHub Actions", "OpenTofu", "Ansible", "Renovate", "release automation", "automated rollback"]
+  - name: Data
+    keywords: ["MySQL", "MariaDB", "PostgreSQL", "Redis/Valkey", "MongoDB"]
+  - name: Quality and reliability
+    keywords: ["PHPUnit", "TDD", "mutation testing (Infection)", "PHPStan", "root cause analysis", "postmortems"]
+  - name: Agentic engineering
+    keywords: ["Claude Code (custom skills, MCP, multi-agent workflows)", "Cursor", "verification loops"]
+  - name: Frontend
+    keywords: ["Vue.js", "JavaScript"]
+  - name: Collaboration
+    keywords: ["Scrum", "code review", "mentoring"]
+
+education:
+  - institution: Federal University of Technology – Paraná (UTFPR)
+    studyType: Technologist degree (3-year undergraduate)
+    area: Systems Analysis and Development
+    startDate: "2008"
+    endDate: "2012"
+
+certificates:
+  - name: AWS Certified Cloud Practitioner
+    issuer: Amazon Web Services
+    date: "2024-04"
+    url: https://www.credly.com/badges/1a0e2486-27ee-427d-9dc2-e0f01bf495a1
+  # Kept on LinkedIn by decision (2026-10-16), not on the CV.
+  - name: EF SET English Certificate 71/100 (C2 Proficient)
+    issuer: EF SET
+    date: "2022-07"
+    url: https://www.efset.org/cert/dKA1SG
+    tags: [linkedin]
+  - name: Introduction to Digital Currencies
+    issuer: University of Nicosia
+    date: "2022-03"
+    url: https://app.block.co/certificate/0506953b-e288-4546-8887-913e3c52603c/
+    tags: [linkedin]
+
+languages:
+  - language: English
+    fluency: C2 Proficient, EF SET 2022
+  - language: Portuguese
+    fluency: Native

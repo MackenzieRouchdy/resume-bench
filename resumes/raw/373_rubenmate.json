@@ -1,0 +1,152 @@
+{
+    "meta": {
+        "theme": "professional"
+    },
+    "basics": {
+        "name": "Rubén Maté Iturriaga",
+        "label": "Full Stack Web Developer",
+        "image": "https://www.rubenmate.com/images/profileimage.png",
+        "email": "contacto@rubenmate.com",
+        "phone": "[redacted]",
+        "url": "https://rubenmate.com",
+        "summary": "As a committed Software Engineering graduate, I have a deep passion for coding and love to tinker with tools, especially through the command-line interface. My interests mostly lie in web development, where I have mastered my skills and best practices to provide strong, effective, and scalable solutions. I really enjoy solving difficult problems and constantly strive to increase my knowledge and competencies.",
+        "website": "https://rubenmate.com",
+        "location": {
+            "countryCode": "ES",
+            "city": "Madrid"
+        },
+        "profiles": [
+            {
+                "network": "LinkedIn",
+                "username": "ruben-mate",
+                "url": "https://www.linkedin.com/in/ruben-mate/"
+            },
+            {
+                "network": "github",
+                "username": "rubenmate",
+                "url": "https://github.com/rubenmate/"
+            }
+        ]
+    },
+    "work": [
+        {
+            "name": "Implemental Systems",
+            "position": "Full Stack Web Developer",
+            "startDate": "2023-08-01",
+            "endDate": "2024-08-31",
+            "highlights": [
+                "Frontend development with React, using Tailwind CSS, Material UI, Next UI, and Shadcn UI",
+                "Backend development with Express.js and Spring Boot",
+                "Experience in deploying applications and infrastructure using Docker",
+                "Specialization in GIS (Geographical Information Systems)",
+                "Three.js for rendering GIS objects in 3D",
+                "OpenLayers and Leaflet for interactive mapping",
+                "Design and implementation of microservices architecture for scalable and maintainable backend systems"
+            ],
+            "summary": "Working on both frontend and backend web development, with a strong emphasis on creating GIS systems based on the web environment. On the frontend, I've utilized technologies such as React, Three.js, Leaflet, and OpenLayers. For backend development, I've worked with Express and Spring Boot. Additionally, I have experience deploying applications and infrastructure using Docker, and I've designed and implemented microservices architecture to ensure scalability and maintainability.",
+            "url": "https://www.linkedin.com/company/1173649",
+            "location": "Madrid, Community of Madrid, Spain"
+        },
+        {
+            "name": "Globant",
+            "position": "Backend Software Developer",
+            "startDate": "2024-09-01",
+            "highlights": [
+                "Worked on an internal application for Iberia flight crew (TCP) employees",
+                "Backend Development: Designed and implemented RESTful APIs and microservices using Java and Spring Boot, integrating with SQL databases",
+                "Frontend Development: Built an iOS app using Angular and Ionic to deliver a native-like experience",
+                "Cloud Infrastructure: Deployed and managed application components on AWS to ensure scalability and reliability",
+                "Cross-functional Collaboration: Worked closely with product owners and teams to deliver features aligned with business needs"
+            ],
+            "summary": "Developed and maintained an internal app for Iberia’s flight crew, focusing on backend APIs, frontend mobile app, and cloud deployment to improve operational workflows.",
+            "url": "https://www.linkedin.com/company/globant",
+            "location": "Madrid, Community of Madrid, Spain"
+
+        }
+    ],
+    "education": [
+        {
+            "institution": "Universidad de Burgos",
+            "studyType": "Grado en Ingeniería Informática",
+            "startDate": "2013-09-30",
+            "endDate": "2024-07-31",
+            "summary": "I began my degree in Software Engineering in 2013, dedicating three years to my studies. In 2016, I decided to pause my academic journey to prepare for the National Police entrance exam. After several years of preparation, I chose to return to my true passion and resumed my studies in 2022-2023."
+        }
+    ],
+    "skills": [
+        {
+            "name": "Backend",
+            "keywords": [
+                "Java",
+                "Spring Boot",
+                "SQL Databases",
+                "JUnit",
+                "Maven / Gradle",
+                "Express",
+                "Node"
+            ]
+        },
+        {
+            "name": "Frontend",
+            "keywords": [
+                "Angular",
+                "Ionic",
+                "React",
+                "HTML / JSX",
+                "CSS",
+                "Javascript / Typescript"
+            ]
+        },
+        {
+            "name": "Cloud & DevOps",
+            "keywords": [
+                "AWS",
+                "Docker",
+                "Continuous Integration (CI)",
+                "Continuous Deployment (CD)"
+            ]
+        },
+        {
+            "name": "Quality Assurance",
+            "keywords": [
+                "Testing",
+                "Unit Testing",
+                "Integration Testing"
+            ]
+        },
+        {
+            "name": "Programming Paradigms",
+            "keywords": [
+                "Object-Oriented Programming (OOP)",
+                "Functional Programming",
+                "Microservices Architecture"
+            ]
+        },
+        {
+            "name": "Basic",
+            "keywords": [
+                "Git",
+                "CLI Tools",
+                "Agile Methodologies",
+                "Scrum"
+            ]
+        },
+        {
+            "name": "APIs",
+            "keywords": [
+                "RESTful APIs",
+                "API Design"
+            ]
+        }
+    ],
+    "languages": [
+        {
+            "fluency": "Professional Working",
+            "language": "English"
+        },
+        {
+            "fluency": "Native Speaker",
+            "language": "Spanish"
+        }
+    ]
+}

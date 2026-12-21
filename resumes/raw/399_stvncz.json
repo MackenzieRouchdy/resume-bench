@@ -1,0 +1,319 @@
+{
+  "basics": {
+    "name": "Steven Coz",
+    "label": "Senior IT Project Manager / Full Stack Developer",
+    "image": "bitmoji.png",
+    "email": "coz.steven@gmail.com",
+    "phone": "+33 616680290",
+    "url": "https://www.linkedin.com/in/steven-coz-100978a9",
+    "summary": "Full Stack Developer and versatile IT Project Manager, I work across the entire project lifecycle — from needs analysis to deployment. Curious, autonomous, and adaptable, I draw on a broad range of technical and methodological experiences (Agile, Waterfall) to address both business and technical challenges with a pragmatic mindset.",
+    "theme": "blue",
+    "location": {
+      "address": "",
+      "postalCode": "",
+      "city": "Brest",
+      "countryCode": "FR",
+      "region": "France"
+    },
+    "profiles": [
+      {
+        "network": "LinkedIn",
+        "username": "steven-coz",
+        "url": "https://linkedin.com/in/steven-coz-100978a9"
+      },
+      {
+        "network": "GitHub",
+        "username": "stvncz",
+        "url": "https://github.com/stvncz"
+      }
+    ]
+  },
+  "work": [
+    {
+      "name": "Viveris",
+      "position": "IT Project Manager",
+      "location_type": "On site",
+      "location": "Lyon, France",
+      "url": "https://www.viveris.fr/",
+      "startDate": "2021-01-01",
+      "endDate": "2024-06-21",
+      "summary": "Developing and maintaining web applications using JavaScript, HTML, and CSS. Collaborating with the team to implement new features and fix bugs.",
+      "highlights": [
+        "Led development and maintenance of business-critical applications.",
+        "Managed cross-functional teams and collaborated closely with stakeholders."
+      ],
+      "responsibilities": [
+        "Collaborated with senior developers to design and implement web applications using modern JavaScript frameworks.",
+        "Assisted in debugging and optimizing front-end code to ensure smooth user experiences.",
+        "Participated in code reviews and contributed to improving coding standards within the team."
+      ],
+      "achievements": [
+        "Developing and maintaining web applications using JavaScript, HTML, and CSS. Collaborating with the team to implement new features and fix bugs."
+      ],
+      "skills": [
+        "Java",
+        "AngularJS",
+        "Angular",
+        "VueJS",
+        "Oracle",
+        "PostgreSQL",
+        "Git",
+        "Redmine",
+        "SonarQube"
+      ]
+    },
+    {
+      "name": "AXA France",
+      "position": "IT Business Analyst / Scrum Master",
+      "location": "Paris, France",
+      "location_type": "On site",
+      "startDate": "2018-04-01",
+      "endDate": "2020-12-01",
+      "summary": "Business Analyst for inbound data flows of Guidewire claim management software.",
+      "highlights": [
+        "Facilitated the integration of inbound data flows into Guidewire, a major insurance claim management system.",
+        "Operated within an agile organization structured in autonomous squads.",
+        "Acted as a bridge between business stakeholders and development teams to ensure clear communication and effective delivery."
+      ],
+      "responsibilities": [
+        "Analyzed and clarified business needs related to claim intake workflows.",
+        "Collaborated with product owners, developers, and QA within an autonomous squad structure to define user stories and acceptance criteria.",
+        "Led agile ceremonies including sprint planning, daily stand-ups, reviews, and retrospectives.",
+        "Maintained a prioritized and refined product backlog aligned with business goals."
+      ],
+      "skills": [
+        "Scrum",
+        "Agile",
+        "Guidewire",
+        "Jira"
+      ]
+    },
+    {
+      "name": "JP Colonna",
+      "position": "Business Analyst (Digital Transformation)",
+      "location_type": "On site",
+      "location": "Paris, France",
+      "startDate": "2017-04-01",
+      "endDate": "2018-04-08",
+      "summary": "Contributed to a major digital transformation initiative involving extranet redesign and mobile platform creation for insurance clients, within an agile squad.",
+      "highlights": [
+        "Key contributor to a major digital transformation project.",
+        "Participated in workshops, authored business and technical specifications.",
+        "Supported the end-to-end functional specification process."
+      ],
+      "responsibilities": [
+        "Participated in business workshops to gather and refine user needs and expectations.",
+        "Drafted General and Detailed Functional Specifications (GFS & DFS).",
+        "Authored user journey documentation and UAT cases.",
+        "Collaborated closely with UI/UX teams and front-end developers.",
+        "Served as functional liaison for a team of ~5 developers."
+      ],
+      "achievements": [
+        "Delivered comprehensive functional documentation that guided development and testing phases.",
+        "Facilitated effective communication between business and technical teams, reducing delivery cycles.",
+        "Helped build a user-centered product aligned with business goals."
+      ],
+      "skills": ["Agile", "Functional Analysis", "Specification Writing", "Angular", "UX Collaboration"]
+    },
+    {
+      "name": "Agence de la Biomédecine",
+      "position": "Software Engineer & Intern",
+      "location_type": "On site",
+      "location": "Paris, France",
+      "startDate": "2016-06-01",
+      "endDate": "2017-04-01",
+      "summary": "Worked on critical healthcare IT systems related to organ donation and post-transplant tracking, in both internship and full-time engineering roles.",
+      "highlights": [
+        "Developed and maintained systems managing sensitive health data.",
+        "Contributed to both frontend and backend development under MVC architecture.",
+        "Operated within a Tierce Maintenance Applicative (TMA) team."
+      ],
+      "responsibilities": [
+        "As a full-time engineer, enhanced and tested the Eurocord system for post-transplant patient follow-up.",
+        "As an intern, helped develop a registration platform for the National Register of Refusals.",
+        "Used Java/J2EE, PostgreSQL, and JavaScript in a full-stack context.",
+        "Collaborated with functional analysts and testers in an agile framework."
+      ],
+      "achievements": [
+        "Improved system stability and compliance for Eurocord.",
+        "Delivered a live production-ready registration module with strong data protection practices.",
+        "Gained experience in regulated healthcare software environments."
+      ],
+      "skills": ["Java", "PostgreSQL", "JavaScript", "MVC", "Healthcare IT", "TMA", "Agile"]
+    }
+  ],
+  "education": [
+    {
+      "institution": "Universit\u00e9 de Sherbrooke",
+      "url": "https://www.usherbrooke.ca/",
+      "area": "Electrical and Computer Engineering",
+      "studyType": "Master",
+      "startDate": "2015-01-01",
+      "endDate": "2016-12-31"
+    },
+    {
+      "institution": "ISEN Brest",
+      "url": "https://isen-ouest.fr/",
+      "area": "General Engineering in Electronics and Digital Technologies",
+      "studyType": "Dipl\u00f4me d'ing\u00e9nieur",
+      "startDate": "2011-09-01",
+      "endDate": "2016-06-30"
+    }
+  ],
+  "certificates": [
+    {
+      "name": "First Certificate in English",
+      "issuer": "Cambridge Assessment English",
+      "url": "https://www.cambridgeenglish.org/fr/exams-and-tests/first/"
+    }
+  ],
+  "skills": [
+    {
+      "name": "Angular",
+      "level": "Intermediate",
+      "keywords": [
+        "Web Development",
+        "Frontend",
+        "JavaScript Library",
+        "UI"
+      ]
+    },
+    {
+      "name": "Java",
+      "level": "Intermediate",
+      "keywords": [
+        "Backend",
+        "JavaEE"
+      ]
+    },
+    {
+      "name": "Gitlab",
+      "level": "Intermediate",
+      "keywords": [
+        "Version Control",
+        "Collaboration",
+        "Source Code"
+      ]
+    },
+    {
+      "name": "HTML",
+      "level": "Intermediate",
+      "keywords": [
+        "Web Development",
+        "Frontend"
+      ]
+    },
+    {
+      "name": "CSS",
+      "level": "Intermediate",
+      "keywords": [
+        "Web Development",
+        "Frontend",
+        "Responsive Design"
+      ]
+    },
+    {
+      "name": "JavaScript",
+      "level": "Intermediate",
+      "keywords": [
+        "Web Development",
+        "Frontend",
+        "Backend",
+        "Fullstack"
+      ]
+    },
+    {
+      "name": "Tailwind",
+      "level": "Beginnner",
+      "keywords": [
+        "Web Development",
+        "Frontend",
+        "CSS Framework",
+        "Responsive Design"
+      ]
+    },
+    {
+      "name": "TypeScript",
+      "level": "Intermediate",
+      "keywords": [
+        "Web Development",
+        "Frontend",
+        "Backend",
+        "JavaScript Superset"
+      ]
+    },
+    {
+      "name": "Node",
+      "level": "Beginner",
+      "keywords": [
+        "Web Development",
+        "Backend",
+        "JavaScript",
+        "Server"
+      ]
+    },
+    {
+      "name": "Postgres",
+      "level": "Intermediate",
+      "keywords": [
+        "Databases",
+        "SQL",
+        "Data Storage",
+        "Backend"
+      ]
+    },
+    {
+      "name": "Git",
+      "level": "Intermediate",
+      "keywords": [
+        "Version Control",
+        "Collaboration",
+        "Source Code"
+      ]
+    },
+    {
+      "name": "GitHub",
+      "level": "Beginner",
+      "keywords": [
+        "Version Control",
+        "Collaboration",
+        "Source Code",
+        "Git"
+      ]
+    }
+  ],
+  "languages": [
+    {
+      "language": "French",
+      "fluency": "Native speaker"
+    },
+    {
+      "language": "English",
+      "fluency": "Fluent"
+    },
+    {
+      "language": "Spanish",
+      "fluency": "Intermediate"
+    }
+  ],
+  "interests": [
+    {
+      "name": "Green Tech, Social Tech"
+    }
+  ],
+  "references": [
+  ],
+  "projects": [
+    {
+      "name": "Quiz journalier",
+      "isActive": true,
+      "description": "A self hosted daily quiz application in French, inspired by quizoftheday.co.uk. It allows users to test their knowledge with a new quiz every day.",
+      "highlights": [
+        "API built with Node.js and Express",
+        "Front built with Svelte"
+      ],
+      "url": "https://quiz.stvn.cz",
+      "github": "https://github.com/stvncz"
+    }
+  ]
+}

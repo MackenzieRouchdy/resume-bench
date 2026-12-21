@@ -1,0 +1,299 @@
+{
+  "basics": {
+    "name": "Fernando Arteaga",
+    "label": "Software Engineer - Passionate about technology - Team worker - Always available for a chat - Love sports, coffee, music and food",
+    "image": "https://lh3.googleusercontent.com/a/ACg8ocKJil_BCMcCAcwi9BhXJVHmee5IuYV06dT1Hrqio1gmuMQ=s576-c-no",
+    "email": "me@fernandoarteaga.dev",
+    "phone": "",
+    "url": "https://fernandoarteaga.dev",
+    "summary": "Software engineer with ~10 years building and operating cloud-native systems, specialized in platform engineering. Currently leading platform engineering for a virtual care platform handling PHI/PII across Canada.\nMy work sits on the reliability side of the platform: 99.95% availability sustained over 24+ months across ~150 microservices, on-call rotation, and a habit of turning incident findings into standards other teams inherit.\nComfortable owning a platform end to end (architecture, k8s, IaC, CI/CD, observability, security) and equally comfortable writing the runbook so the rest of the team can run it without me.",
+    "location": {
+      "address": "",
+      "postalCode": "",
+      "city": "",
+      "countryCode": "CA",
+      "region": "Quebec"
+    },
+    "profiles": []
+  },
+  "work": [
+    {
+      "name": "Telus Health",
+      "position": "Lead Platform Engineer",
+      "icon": "telus",
+      "url": "https://www.telus.com/en/health",
+      "startDate": "March 2024",
+      "endDate": "",
+      "summary": "Built and led the Platform Engineering team for MyCare, a virtual care platform handling PHI/PII for primary care, mental health, and prescription services across Canada. Owned the platform from cloud architecture down to developer experience for ~30 engineers shipping ~150 microservices.",
+      "highlights": [
+        "Held 99.95% availability across 24+ months against a 98% SLA, on a platform SLO of 99% of external requests completing under 3s over rolling 30-day windows. Carried on-call and ran COE postmortems through to closed action items.",
+        "Standardized IaC across the org with a Terragrunt + reusable Terraform module system built against Telus CSO security standards, giving service teams secure defaults out of the box. Cut time-to-environment for new services and materially reduced SOC 2 audit prep effort.",
+        "Shipped GitOps deployments with FluxCD and a reusable GitHub Actions library adopted across 200+ repos. Backend and frontend teams now deploy to production multiple times a day on a consistent, reviewable path with a known rollback.",
+        "Migrated EKS via blue/green through 1.27 → 1.30 → 1.35 with no customer-facing downtime, upgraded 50+ RDS instances, and moved AMI patching onto a planned release cycle.",
+        "Hardened the security posture end to end: tightened IAM and security groups and moved CI to self-hosted runners inside private VPCs.",
+        "Cut infrastructure spend ~40% (~$300K/year) through fleet-wide modernization: decommissioned legacy infra and reclaimed ~24 TB of MSK/EBS storage by fixing topic retention policies. Availability and performance held flat throughout.",
+        "Built the platform team from 2 to 7, then right-sized to 5. Set the hiring bar, wrote the runbooks new engineers onboard against (EKS upgrades, RDS migrations, AMI patching), and ran demos and lunch-and-learns that brought product engineers up the k8s curve and cut platform-team interrupt load.",
+        "Built shared AI tooling for the team (Claude plugins and skills, including IaC scaffolding) and contributed to the org-wide skills repo, speeding up development and giving every engineer's AI-assisted work the same conventions and consistent results."
+      ]
+    },
+    {
+      "name": "Dimonoff",
+      "position": "Solution Architect (Part-time Contract)",
+      "icon": "dimonoff",
+      "url": "https://www.dimonoff.com/",
+      "startDate": "July 2023",
+      "endDate": "June 2026",
+      "summary": "As the sole cloud engineer, designed and built the event-driven backend for RVE's Connect Portal, the new EV charger management platform Dimonoff delivered end to end (hardware, firmware, software, cloud) to replace RVE's legacy system. Live one year after development started, it manages ~10,000 chargers in production today.",
+      "highlights": [
+        "Designed the greenfield event-driven architecture (Redpanda, PostgreSQL + TimescaleDB, Redis on Kubernetes), sized to scale well past 10,000 chargers.",
+        "Built fault-tolerant, duplicate-safe telemetry ingestion for high charger volumes, fine-grained authorization with SpiceDB, and an event service powering custom usage reports for RVE.",
+        "Ran production end to end (IaC, CI/CD, on-call), shipping releases multiple times a week.",
+        "Led the cloud workstream: produced the initial cost and effort estimate, planned every sprint, mentored internal engineers, and onboarded and reviewed RVE's developers."
+      ]
+    },
+    {
+      "name": "Unity",
+      "position": "DevOps Engineer",
+      "icon": "unity",
+      "url": "https://unity.com/",
+      "startDate": "January 2023",
+      "endDate": "January 2024",
+      "summary": "Core DevOps engineer on a 3-person platform team that delivered the new Unity Cloud platform launch in 9 months, working on the Cloud Media Platform (asset storage & Digital Twins).",
+      "highlights": [
+        "Co-led the GCP → Azure migration of the Cloud Media Platform: ~10 services across 3 environments, with the Terraform codebase rewritten from scratch and new Helm charts and Skaffold-based CI/CD. Delivered on time for the launch.",
+        "Cut the cluster node count by 70% with a node pool strategy that matched memory-optimized, GPU (3D processing, Digital Twin conversion) and standard workloads to the right hardware through node labels and affinities.",
+        "Moved the platform's monitoring onto Unity's central observability stack, run by the o11y team, and set up its alerts and dashboards."
+      ]
+    },
+    {
+      "name": "Dimonoff",
+      "position": "Senior Full Stack Developer",
+      "icon": "dimonoff",
+      "url": "https://www.dimonoff.com/",
+      "startDate": "March 2021",
+      "endDate": "December 2022",
+      "summary": "Three roles across IoT and mobility products over two years: Lead Developer on Tero Plus, DevOps lead on Fundamentum, then Solution Architect on RVE next-gen cloud.",
+      "highlights": [
+        "Tero Plus (Lead Developer): Led development of the React Native + Firebase mobile IoT app and its Angular admin platform, with device telemetry flowing through Google IoT Core into BigQuery.",
+        "Fundamentum (DevOps): Helped lay the foundations of Fundamentum, Amotus' IoT PaaS, as it moved from a monolith to ~10 microservices on Kubernetes. Built the Helm charts the whole company deployed with, replaced the home-grown event bus with Kafka and later Redpanda, and set up CI/CD that let every team deploy on its own schedule.",
+        "RVE (Solution Architect): Led the initial architecture phase and proof of concept for RVE's next-gen IoT charger platform, then returned in 2023 as a contractor to build it through to production."
+      ]
+    },
+    {
+      "name": "Axes Network",
+      "position": "Full Stack Developer",
+      "icon": "briefcase",
+      "url": "https://axes.ai/",
+      "startDate": "September 2018",
+      "endDate": "March 2021",
+      "summary": "Casino management SaaS for operators in Canada and the US.",
+      "highlights": [
+        "LID (Lead Backend): Took over the Java/Akka system that ran Ticket-In Ticket-Out (TiTo) and talked to the controller wired into the casino gaming machines. Led its breakup into Python microservices with Kafka and RabbitMQ, giving the LID a real API in place of a proprietary protocol only those two devices understood. That API became the foundation Cashdesk was built on.",
+        "Cashdesk (Software Architect / Lead Backend): Architected a kiosk-style cashless operator platform on top of the new LID API, including an in-house IAM system modeled on AWS IAM for multi-tenant roles and permissions. Led the backend microservices and Angular frontend, and took it to production on Azure via Azure DevOps."
+      ]
+    },
+    {
+      "name": "",
+      "position": "Freelance Software Developer",
+      "icon": "briefcase",
+      "url": "",
+      "startDate": "March 2016",
+      "endDate": "September 2018",
+      "summary": "Full-stack web apps for SMBs in hospitality and e-commerce (PHP/Yii2, MySQL), alongside my engineering degree.",
+      "highlights": []
+    },
+    {
+      "name": "Gamma S.A.",
+      "position": "Software Developer Intern",
+      "icon": "briefcase",
+      "url": "",
+      "startDate": "March 2016",
+      "endDate": "January 2018",
+      "summary": "BI web application for industrial maintenance operations.",
+      "highlights": []
+    }
+  ],
+  "volunteer": [],
+  "education": [
+    {
+      "institution": "Technological University of Havana",
+      "url": "",
+      "area": "Computer Science Engineering",
+      "studyType": "B.Eng.",
+      "startDate": "2013",
+      "endDate": "2018",
+      "score": "",
+      "courses": []
+    }
+  ],
+  "awards": [],
+  "certificates": [],
+  "publications": [],
+  "skills": [
+    {
+      "name": "Kubernetes & delivery",
+      "level": "",
+      "keywords": [
+        "EKS",
+        "AKS",
+        "GKE",
+        "Helm",
+        "FluxCD (GitOps)",
+        "GitHub Actions",
+        "Docker",
+        "Terraform",
+        "Terragrunt"
+      ]
+    },
+    {
+      "name": "Reliability & observability",
+      "level": "",
+      "keywords": [
+        "SLO definition",
+        "on-call",
+        "COE postmortems",
+        "Grafana",
+        "Prometheus",
+        "OpenTelemetry",
+        "Datadog"
+      ]
+    },
+    {
+      "name": "Distributed systems",
+      "level": "",
+      "keywords": [
+        "Kafka",
+        "MSK",
+        "Redpanda",
+        "RabbitMQ",
+        "PostgreSQL",
+        "TimescaleDB",
+        "Redis"
+      ]
+    },
+    {
+      "name": "Cloud",
+      "level": "",
+      "keywords": [
+        "AWS",
+        "Azure",
+        "GCP"
+      ]
+    },
+    {
+      "name": "Backend",
+      "level": "",
+      "keywords": [
+        "Python (FastAPI, Flask)",
+        "Go (Gin)",
+        "Node.js"
+      ]
+    },
+    {
+      "name": "Frontend",
+      "level": "",
+      "keywords": [
+        "Angular",
+        "SvelteKit",
+        "Vue/Nuxt",
+        "Tailwind"
+      ]
+    },
+    {
+      "name": "Security",
+      "level": "",
+      "keywords": [
+        "IAM design",
+        "SpiceDB",
+        "Kubernetes RBAC",
+        "secrets management",
+        "image scanning",
+        "network hardening",
+        "SOC 2 readiness"
+      ]
+    }
+  ],
+  "languages": [
+    {
+      "language": "Spanish",
+      "fluency": "Native speaker"
+    },
+    {
+      "language": "English",
+      "fluency": "Full professional proficiency"
+    },
+    {
+      "language": "French",
+      "fluency": "Full professional proficiency"
+    }
+  ],
+  "interests": [],
+  "references": [],
+  "projects": [
+    {
+      "name": "The Easy Link",
+      "description": "Effortlessly save and access your copied links across all your devices.",
+      "highlights": [
+        "Firebase",
+        "Sveltekit"
+      ],
+      "url": "https://the-easy-link.web.app",
+      "repository": "https://github.com/FernandoArteaga/easy-link"
+    },
+    {
+      "name": "Dev Website",
+      "description": "Personal website for sharing my personal projects, experiences and knowledge.",
+      "highlights": [
+        "Astro"
+      ],
+      "url": "https://fernandoarteaga.dev",
+      "repository": "https://github.com/FernandoArteaga/dev-website"
+    },
+    {
+      "name": "Agent Kit",
+      "description": "AI skills that make software development smoother and faster.",
+      "highlights": [
+        "Claude Code",
+        "Agent Skills"
+      ],
+      "url": "",
+      "repository": "https://github.com/FernandoArteaga/agent-kit"
+    },
+    {
+      "name": "Doodo Shop",
+      "status": "archived",
+      "description": "E-commerce web store.",
+      "highlights": [
+        "Firebase",
+        "Stripe",
+        "Sveltekit"
+      ],
+      "url": "https://doodo-dev.web.app",
+      "repository": ""
+    },
+    {
+      "name": "Housemaking",
+      "status": "archived",
+      "description": "Web application for household management.",
+      "highlights": [
+        "Firebase",
+        "Angular"
+      ],
+      "url": "",
+      "repository": "https://gitlab.com/groups/housemaking/-/archived"
+    },
+    {
+      "name": "Bookkeeper",
+      "status": "archived",
+      "description": "Web application for personal finances management.",
+      "highlights": [
+        "FastAPI",
+        "Angular",
+        "MongoDB",
+        "Elasticsearch"
+      ],
+      "url": "",
+      "repository": "https://gitlab.com/groups/my-bookkeeper/-/archived"
+    }
+  ]
+}

@@ -1,0 +1,315 @@
+# yaml-language-server: $schema=https://raw.githubusercontent.com/rendercv/rendercv/refs/tags/v2.8/schema.json
+cv:
+  name: Luca Domeniconi
+  headline: AI Researcher graduated in Artificial Intelligence at the University of Bologna
+  # location: Rimini, Italy
+  email: luca24ever@gmail.com
+  photo: pro_pic_2.png
+  phone:
+  website: https://liuktc.github.io/
+  social_networks:
+    - network: LinkedIn
+      username: "[LinkedIn](https://www.linkedin.com/in/lucadomeniconi01/)"
+    - network: GitHub
+      username: "[liuktc](https://github.com/liuktc)"
+  custom_connections:
+  sections:
+    education:
+      - institution: University of Bologna
+        area: Artificial Intelligence
+        degree: M.Sc.
+        date:
+        start_date: 2023-09
+        end_date: 2026-03
+        location: Bologna, Italy
+        summary:
+        highlights:
+          - "Thesis: *Using Sparse Features to Characterize and Mitigate Concept-Dependent Modality Gap in Vision-Language Models*"
+          - "Grade: 110/110 *with honors*"
+      - institution: University of Bologna
+        area: Computer Engineering
+        degree: B.Sc.
+        date:
+        start_date: 2020-09
+        end_date: 2023-10
+        location: Bologna, Italy
+        summary:
+        highlights:
+          - "Grade: 109/110"
+    publications:
+      - title: "How to Evaluate and Refine your CAM"
+        authors:
+          - "*Luca Domeniconi*"
+          - Alessandra Stramiglio
+          - Michele Lombardi
+          - Samuele Salti
+        summary:
+        doi:
+        url: https://arxiv.org/abs/2605.14641
+        journal: ICPR 2026
+        date: "[*Publication Repository*](https://github.com/liuktc/RefineCAM)"
+    experience:
+      - company: EPFL
+        position: Research Intern (Master's Thesis)
+        start_date: 2025-10
+        end_date: 2026-03
+        location: Lausanne, Switzerland
+        summary: "Conducted research on interpretability and vision-language models for my Master's thesis project in [MINTS Lab](https://www.epfl.ch/labs/mints/), under the supervision of Prof. Andrea Cavallaro."
+        highlights:
+          - "Studied the semantical structure of the modality gap inside CLIP's embedding space"
+          - "Proposed to use Sparse Autoencoders to better characterize the modality gap"
+
+      - company: Belluzzi Fioravanti High School
+        position: Computer Science Teacher
+        start_date: 2024-01
+        end_date: 2024-02
+        location: Bologna, Italy
+        summary: "Taught students about computer architecture and networking using sockets"
+        highlights:
+
+      - company: Gruppo Finmatica
+        position: Software Engineer Intern
+        date:
+        start_date: 2023-03
+        end_date: 2023-06
+        location: Bologna, Italy
+        summary: "Deployment of a web based collaborative document editor and development of a React Native prototype for barcode scanning to assist warehouse personnel in inventory management"
+        highlights:
+
+      - company: ""
+        position: "*Private Tutor*"
+        date:
+        start_date: 2019
+        end_date: 2025
+        location: Rimini, Italy
+        summary: "Private computer science and mathematics lessons for undergratuate and high school students"
+        highlights:
+
+    achievements:
+      - name: "[1st Place at EPFL LauzHack 2024, BMS Challenge](https://github.com/francesco-gramegna/lauehack2024team)"
+        location: Lausanne, Switzerland
+        summary: Developed an explainable time-series forecasting model using Gaussian Processes and Shapley values to predict pharmaceutical demand, ranking 1st out of 12 teams in the Bristol Myers Squibb 24-hour hackathon challenge.
+
+      - name: "[1st Place at Tablut AI Agent Challenge](https://github.com/liuktc/tablut-player)"
+        location: University of Bologna
+        summary: Designed and developed an AI player for the asymmetric board game Tablut using adversarial search and heuristic evaluation, ranking 1st out of 10 agents.
+
+    Selected Projects:
+      - name: "ICD Multimodal Diagnosis"
+        date: "[*Project Repository*](https://github.com/liuktc/multimodal-icd-diagnosis)"
+        summary: "Implemented a Tree-constrained multimodal ICD-9 generation pipelinefrom chest X-rays and clinical text using custom made VLMs"
+      - name: "Semantic Segmentation of Unexpected Objects on Roads"
+        date: "[*Project Repository*](https://github.com/liuktc/ML4CV_Assignment)"
+        summary: "Implemented an open-world semantic segmentation model using a pre-trained DINOv3 plus metric learning to segment known classes while detecting anomalous regions."
+      - name: "Constraint Programming for Multiple Couriers Optimization"
+        date: "[*Project Repository*](https://github.com/liuktc/couriers-optimization)"
+        summary: "Modelled the Capacitated Vehicle Routing Problem using CP, SAT, SMT, and MILP (MiniZinc, OR-Tools, Z3, Gurobi)"
+      - name: "Shelves Product Detection"
+        date: "[*Project Repository*](https://github.com/liuktc/opencv-instance-detection)"
+        summary: "Instance detection of products on shelves using only classical computer vision techniques with OpenCV"
+    
+    Open Source Contributions:
+      - name: "[`pytorch-grad-cam`](https://github.com/jacobgil/pytorch-grad-cam) (⭐ 12.8k stars)"
+        summary: "Contributed to the development of a new CAM method and a new CAM evaluation framework."
+      - name: "[`manim-slides`](https://github.com/jeertmans/manim-slides) (⭐ 862 stars)"
+        summary: "Developed a new template to sync manim presentations over the internet in real time."
+
+
+    skills:
+      - label: Research Interests
+        details: Explainability, Attribution Mehthods, Vision-Language Models
+      - label: Computer Vision
+        details: Python, OpenCV, PyTorch
+      - label: Machine Learning
+        details: Keras, numpy, pandas, scikit-learn, Matplotlib
+      - label: Web and Mobile Development
+        details: JavaScript, NodeJS, React, React Native, Android Native
+      - label: Programming Languages and Tools
+        details: Java, C, C#, \LaTeX, SQL, MATLAB, Minizinc, Unity 3D, Docker, Blender
+
+design:
+  theme: classic
+  page:
+    size: us-letter
+    top_margin: 1.2cm
+    bottom_margin: 1.2cm
+    left_margin: 1.2cm
+    right_margin: 1.2cm
+    show_footer: true
+    show_top_note: true
+  # colors:
+  #   body: rgb(0, 0, 0)
+  #   name: rgb(0, 79, 144)
+  #   headline: rgb(0, 79, 144)
+  #   connections: rgb(0, 79, 144)
+  #   section_titles: rgb(0, 79, 144)
+  #   links: rgb(0, 79, 144)
+  #   footer: rgb(128, 128, 128)
+  #   top_note: rgb(128, 128, 128)
+  typography:
+    line_spacing: 0.5em
+    alignment: justified
+    date_and_location_column_alignment: right
+    font_family:
+      body: Source Sans 3
+      name: Source Sans 3
+      headline: Source Sans 3
+      connections: Source Sans 3
+      section_titles: Source Sans 3
+    font_size:
+      body: 10pt
+      name: 26pt
+      headline: 10pt
+      connections: 10pt
+      section_titles: 1.4em
+    small_caps:
+      name: false
+      headline: false
+      connections: false
+      section_titles: false
+    bold:
+      name: true
+      headline: false
+      connections: false
+      section_titles: true
+  links:
+    underline: false
+    show_external_link_icon: true
+  header:
+    alignment: center
+    photo_width: 3cm
+    photo_position: left
+    photo_space_left: 0.4cm
+    photo_space_right: 0.4cm
+    space_below_name: 0.5cm
+    space_below_headline: 0.7cm
+    space_below_connections: 0.5cm
+    connections:
+      phone_number_format: national
+      hyperlink: true
+      show_icons: true
+      display_urls_instead_of_usernames: false
+      separator: ""
+      space_between_connections: 0.5cm
+  # section_titles:
+  #   type: with_partial_line
+  #   line_thickness: 0.5pt
+  #   space_above: 0.5cm
+  #   space_below: 0.3cm
+  sections:
+    allow_page_break: true
+    space_between_regular_entries: 0.8em
+    space_between_text_based_entries: 0.3em
+    show_time_spans_in:
+      - experience
+  # entries:
+  #   date_and_location_width: 4.15cm
+  #   side_space: 0.2cm
+  #   space_between_columns: 0.1cm
+  #   allow_page_break: false
+  #   short_second_row: true
+  #   degree_width: 1cm
+  #   summary:
+  #     space_above: 0cm
+  #     space_left: 0cm
+  #   highlights:
+  #     bullet: •
+  #     nested_bullet: •
+  #     space_left: 0.15cm
+  #     space_above: 0cm
+  #     space_between_items: 0cm
+  #     space_between_bullet_and_text: 0.5em
+  # templates:
+  #   footer: '*NAME -- PAGE_NUMBER/TOTAL_PAGES*'
+  #   top_note: '*LAST_UPDATED CURRENT_DATE*'
+  #   single_date: MONTH_ABBREVIATION YEAR
+  #   date_range: START_DATE – END_DATE
+  #   time_span: HOW_MANY_YEARS YEARS HOW_MANY_MONTHS MONTHS
+  #   one_line_entry:
+  #     main_column: '**LABEL:** DETAILS'
+  #   education_entry:
+  #     main_column: |-
+  #       **INSTITUTION**, AREA
+  #       SUMMARY
+  #       HIGHLIGHTS
+  #     degree_column: '**DEGREE**'
+  #     date_and_location_column: |-
+  #       LOCATION
+  #       DATE
+  #   normal_entry:
+  #     main_column: |-
+  #       **NAME**
+  #       SUMMARY
+  #       HIGHLIGHTS
+  #     date_and_location_column: |-
+  #       LOCATION
+  #       DATE
+  #   experience_entry:
+  #     main_column: |-
+  #       **COMPANY**, POSITION
+  #       SUMMARY
+  #       HIGHLIGHTS
+  #     date_and_location_column: |-
+  #       LOCATION
+  #       DATE
+  #   publication_entry:
+  #     main_column: |-
+  #       **TITLE**
+  #       SUMMARY
+  #       AUTHORS
+  #       URL (JOURNAL)
+  #     date_and_location_column: DATE
+locale:
+  language: english
+  # last_updated: Last updated in
+  # month: month
+  # months: months
+  # year: year
+  # years: years
+  # present: present
+  # phrases:
+  #   degree_with_area: DEGREE in AREA
+  # month_abbreviations:
+  #   - Jan
+  #   - Feb
+  #   - Mar
+  #   - Apr
+  #   - May
+  #   - June
+  #   - July
+  #   - Aug
+  #   - Sept
+  #   - Oct
+  #   - Nov
+  #   - Dec
+  # month_names:
+  #   - January
+  #   - February
+  #   - March
+  #   - April
+  #   - May
+  #   - June
+  #   - July
+  #   - August
+  #   - September
+  #   - October
+  #   - November
+  #   - December
+settings:
+  current_date: today
+  render_command:
+    output_folder: rendercv_output
+    design:
+    locale:
+    typst_path: OUTPUT_FOLDER/NAME_IN_SNAKE_CASE_CV.typ
+    pdf_path: OUTPUT_FOLDER/NAME_IN_SNAKE_CASE_CV.pdf
+    markdown_path: OUTPUT_FOLDER/NAME_IN_SNAKE_CASE_CV.md
+    html_path: OUTPUT_FOLDER/NAME_IN_SNAKE_CASE_CV.html
+    png_path: OUTPUT_FOLDER/NAME_IN_SNAKE_CASE_CV.png
+    dont_generate_markdown: false
+    dont_generate_html: false
+    dont_generate_typst: false
+    dont_generate_pdf: false
+    dont_generate_png: false
+  bold_keywords: []
+  pdf_title: NAME - CV

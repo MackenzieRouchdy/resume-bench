@@ -1,0 +1,136 @@
+{
+  "basics": {
+    "name": "Daniel Riley",
+    "label": "Full Stack Developer",
+    "picture": "",
+    "email": "driley3@gmail.com",
+    "phone": "(901) 626-0345",
+    "website": "http://danielriley.tech",
+    "summary": "After working with closely with developers earlier in my career, it occurred to me that I was ready for a career change. I spent the past two years self-teaching and then enrolled in the Flatiron School's Full Stack Developer program. I am eagerly working daily towards mastering Node, React, and JavaScript, while improving upon my front-end and Ruby skills. I recently completed a React-Redux application served by a Rails API that utilizes Webpack, Babel, ImmutableJS, Lodash, Material-UI components, and ChartJS.",
+    "location": {
+      "address": "175 Main Street Apt B-Rt",
+      "postalCode": "NJ 07041",
+      "city": "Millburn",
+      "countryCode": "US"
+    },
+    "profiles": [
+      {
+        "network": "LinkedIn",
+        "username": "driley3",
+        "url": "https://www.linkedin.com/in/driley3"
+      }
+    ]
+  },
+  "work": [
+    {
+      "company": "Freelance",
+      "position": "Content Writer & Web Development",
+      "startDate": "2016-01-01",
+      "endDate": "2016-11-04",
+      "summary": "Content writing for two seperate companies, and part-time freelance development for FreeBox."
+    },
+    {
+      "company": "UltraShipTMS",
+      "position": "Logistics Technology Analyst",
+      "website": "http://www.ultrashiptms.com/",
+      "startDate": "2015-03-20",
+      "endDate": "2015-12-20",
+      "summary": "Managed the YMS web application, including onboarding, change requests, roadmaps, and hardware.",
+      "highlights": [
+        "Managed the transition to an AWS implementation for image storage.",
+        "QA testing for all bug fixes and improvements"
+      ]
+    },
+    {
+      "company": "Cornerstone Systems",
+      "position": "Pricing Analyst",
+      "website": "http://www.cornerstone-systems.com/",
+      "startDate": "2012-07-01",
+      "endDate": "2015-03-18",
+      "summary": "Handled pricing requests and bid process for top 5 accounts.",
+      "highlights": [
+        "Implemented changes to bid process to drastically cut time and increase revenue."
+      ]
+    }
+  ],
+  "education": [
+    {
+      "institution": "University of Tennessee",
+      "area": "Supply Chain Management",
+      "studyType": "Bachelor",
+      "startDate": "2007-08-01",
+      "endDate": "2012-05-01"
+    },
+    {
+      "institution": "Flatiron School",
+      "area": "Fullstack Web Development Program",
+      "startDate": "2016-04-01",
+      "endDate": "2016-08-01"
+    }
+  ],
+  "skills": [
+    {
+      "name": "Web Development",
+      "keywords": [
+        "HTML",
+        "CSS",
+        "Javascript",
+        "Rails",
+        "React",
+        "Redux",
+        "Webpack",
+        "GraphQL",
+        "Front-end frameworks (Bootstrap 3/4, Material-UI, etc.)",
+        "Docker",
+        "GSAP",
+        "AJAX",
+        "OAuth",
+        "JWT",
+        "SQL",
+        "RSpec"
+      ]
+    },
+    {
+      "name": "Design",
+      "keywords": [
+        "Adobe Photoshop",
+        "Adobe Illustrator",
+        "Sketch"
+      ]
+    }
+  ],
+  "languages": [
+    {
+      "language": "English",
+      "fluency": "Native speaker"
+    }
+  ],
+  "volunteer": [
+    {
+      "organization": "H.A.R.T",
+      "position": "Animal Rescue Team",
+      "website": "http://www.rescuegroup.org/hart/docs/AdoptionApplication.html",
+      "startDate": "2015-03-29",
+      "endDate": "2016-09-16",
+      "summary": "Assist with saving homeless animals."
+    }
+  ],
+  "interests": [
+    {
+      "name": "Outdoors",
+      "keywords": []
+    },
+    {
+      "name": "Photography",
+      "keywords": []
+    },
+    {
+      "name": "Graphic Design",
+      "keywords": []
+    },
+    {
+      "name": "VR/AR",
+      "keywords": []
+    }
+  ]
+}

@@ -1,0 +1,182 @@
+
+{
+  "meta": {
+    "theme": "elegant"
+  },
+  "basics": {
+    "name": "Kyle Oliver",
+    "picture": "https://avatars.githubusercontent.com/u/43910687?u=0b0d686112b61765f6d8048fa36bc382255914e7&v=4",
+    "label": "Software Developer",
+    "summary": "Software Developer with 6 years of Professional experience including data pipelines, game dev, surgical robotics, cloud services, and more. Recently have been focusing on improving dev workflows and application development through a mixture of Python and Rust.",
+    "website": "https://github.com/56kyle",
+    "email": "56kyleoliver@gmail.com",
+    "location": {
+      "city": "Cincinnati",
+      "countryCode": "USA"
+    },
+    "profiles": [
+      {
+        "url": "https://www.linkedin.com/in/kyle-oliver-uc/",
+        "username": "kyle-oliver-uc",
+        "network": "LinkedIn"
+      }
+    ]
+  },
+  "education": [
+    {
+      "startDate": "2018-08-12",
+      "area": "Chemistry",
+      "studyType": "Bachelors",
+      "institution": "The University of Cincinnati"
+    }
+  ],
+  "skills": [
+    {
+      "name": "Python/Etc  Packaging / App Dev",
+      "keywords": ["Data Pipelines", "CLI Tools", "Backends", "Robotics (ROS)"]
+    },
+    {
+      "name": "Dev Tool / Workflow Development",
+      "keywords": ["Robust Template Design", "CICD Design", "Package Design"]
+    },
+    {
+      "name": "An Unhealthy Amount of Pytest",
+      "keywords": ["Usage with Docker", "Pytest Plugin Creation"]
+    },
+    {
+      "name": "Containerization",
+      "keywords": ["Docker Image design", "Familiar with multistage builds/etc"]
+    }
+  ],
+  "work": [
+    {
+      "summary": "Developed exploits and demonstrated policy violating behaviors through various modalities.",
+      "pinned": true,
+      "name": "OpenAI (Contracted through Handshake)",
+      "position": "Red Team Specialist",
+      "startDate": "2026-07-08",
+      "highlights": [
+        "Created tailored prompts targeting requested vulnerability modalities.",
+        "Automated persona generation for use in vulnerability assessments.",
+        "Analyzed existing vulnerabilities and created variations to search for particular points of failure."
+      ]
+    },
+    {
+      "summary": "Developed prompt injections and various other red team utilities targeting ChatGPT Atlas.",
+      "pinned": true,
+      "name": "Joint Research for Demo",
+      "position": "AI Red Team / Pentester",
+      "startDate": "2025-11-06",
+      "endDate": "2026-01-25",
+      "highlights": [
+        "Tasked with getting a disallowed output from ChatGPT Atlas to prove an attack vector's neccesity of research.",
+        "Created prompt injections based around gamification and tangentially running into the blocked target's topic.",
+        "Wrote an external automation library to enable scaled testing of newly developed prompts and the collection of stats.",
+        "Presented a demo and discussed our findings with a higher up in OpenAI's Red Team department."
+      ]
+    },
+    {
+      "summary": "Developed data-centric Python architectures, while also pushing forward better development standards and processes.",
+      "website": "https://kinetic-vision.com/",
+      "pinned": true,
+      "name": "Kinetic Vision",
+      "position": "Software Developer II",
+      "startDate": "2023-01-03",
+      "endDate": "2025-10-16",
+      "highlights": [
+        "Worked on data collection and transportation for surgical robotics testing.",
+        "Wrote a computer vision package for informing liquid area coverage on a 3D geometry.",
+        "Created an ML pipeline for checking for errors in a 3D voxel.",
+        "Created project templates and helped develop better inhouse Python standards.",
+        "Created reproducible project setups and test environments using docker/kubernetes.",
+        "Created an ML pipeline for measuring void coefficient from cat scans in a defined geometry.",
+        "Created a Python package for interfacing with GCP, along with automating GCP setup through Terraform.",
+        "Setup gitlab CICD for use with GCP and created optimized dockerfile builds of the project to run in GCP."
+      ]
+    },
+    {
+      "summary": "Added new features and fixed existing bugs using test driven development in a Python, Pyramid, and SQLAlchemy stack. Additionally, created a schema caching system that was responsible for cutting load times down to a fraction of their original times.",
+      "website": "https://www.slashdb.com/",
+      "pinned": true,
+      "name": "SlashDB",
+      "position": "Full Stack Developer - SlashDB",
+      "startDate": "2021-05-05",
+      "endDate": "2022-02-05",
+      "highlights": [
+        "Worked as a full stack developer on a Python Pyramid application.",
+        "Improved test coverage, and refactored existing code.",
+        "Fixed issues and debugged various SQL interfaces and edge cases.",
+        "Added to the angular front end and designed new interfaces."
+      ]
+    },
+    {
+      "summary": "Worked as one of the core developers for Custom Hero Clash, a Dota 2 custom game that has around 1.2 million players. I was responsible mostly for the backend Lua code relating to core gameplay mechanics.",
+      "website": "https://github.com/arcadia-redux",
+      "name": "Arcadia Redux (Dota 2 Unofficial)",
+      "location": "Australia",
+      "position": "Dota 2 Custom Game Developer - Arcadia Redux (Dota 2 Unofficial)",
+      "startDate": "2020-07-05",
+      "endDate": "2021-05-05",
+      "highlights": [
+        "Ensured consistent and stable changes for a large community of 1.2 Million players",
+        "Surveyed consumers and translated feedback into product changes",
+        "Adapted to a custom interface for Lua on the go."
+      ]
+    },
+    {
+      "summary": "Automated a large portion of the accounting through Quickbooks as to the specifications set by the accounting department. Additionally estimated and communicated needed time for desired features.",
+      "website": "https://brandsinsurance.com/",
+      "name": "Brands Insurance",
+      "location": "West Chester, OH",
+      "position": "Rails Developer - Brands Insurance",
+      "startDate": "2019-10-05",
+      "endDate": "2020-03-05",
+      "highlights": [
+        "Created a Ruby Gem for integrating into an existing Rails application.",
+        "Created an interface for automating entry of an existing database into Quickbooks."
+      ]
+    }
+  ],
+  "projects": [
+    {
+      "name": "cookiecutter-robust-python",
+      "description": "An open-source Cookiecutter template for Python projects emphasizing best practices and long-term adaptability. Provides out-of-the-box CI/CD for GitHub, GitLab, and Bitbucket; cross-platform testing across all supported Python versions; and a modern toolchain (uv, nox, ruff, basedpyright, commitizen) designed to evolve as the ecosystem changes. Supports optional Rust integration via maturin and uses cruft for seamless template updates.",
+      "highlights": [
+        "Designed for adaptability — major tooling transitions (e.g. pure Python to maturin/Rust) can be made without breaking CI/CD or docs",
+        "Full CI/CD coverage for GitHub, GitLab, and Bitbucket with automated integration-testing via live demo repositories showing each version",
+        "Toolchain includes uv, nox, ruff, basedpyright, commitizen, and pip-audit for a security-aware, modern development workflow"
+      ],
+      "keywords": ["Python", "Cookiecutter", "CI/CD", "uv", "nox", "ruff", "maturin", "Rust", "DevOps"],
+      "url": "https://github.com/robust-python/cookiecutter-robust-python",
+      "roles": ["Creator", "Maintainer"],
+      "type": "application"
+    },
+    {
+      "name": "pytest-static",
+      "description": "A published PyPI pytest plugin that automates parametric test generation from Python type annotations. Allows developers to annotate test parameters with types (including generics like tuple[bool, bool]) and have pytest automatically expand them into exhaustive or representative test cases, reducing boilerplate for statically-typed codebases.",
+      "highlights": [
+        "Published on PyPI with 12 releases; installable via pip install pytest-static",
+        "Leverages Python's type system to auto-generate test parameter sets, including edge-case coverage for unbounded types like int and str",
+        "Extensible via type_handlers.register decorator, allowing custom type resolution strategies"
+      ],
+      "keywords": ["Python", "pytest", "pytest-plugin", "type annotations", "testing", "PyPI"],
+      "url": "https://github.com/56kyle/pytest-static",
+      "roles": ["Creator", "Maintainer"],
+      "type": "application"
+    }
+  ],
+  "interests": [
+    {
+      "name": "EMG / Neural Interface research and development"
+    },
+    {
+      "name": "Creating makeshift tools and equipment"
+    },
+    {
+      "name": "Automating video games"
+    },
+    {
+      "name": "Open source development"
+    }
+  ]
+}

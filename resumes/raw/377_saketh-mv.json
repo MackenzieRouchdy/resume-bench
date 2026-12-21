@@ -1,0 +1,146 @@
+{
+  "basics": {
+    "name": "Sakethram Madhuvarasu",
+    "image": "",
+    "email": "sakethmvsaketh@gmail.com",
+    "phone": "(858)267-8170",
+    "url": "https://saketh-mv.github.io",
+    "summary": "Perception engineer working on 3D vision for robotics — depth estimation, segmentation, scene reconstruction, and deploying models on real hardware.",
+    "location": {
+      "city": "Sausalito",
+      "countryCode": "US",
+      "region": "California"
+    }
+  },
+  "work": [
+    {
+      "name": "Seneca",
+      "position": "Software Engineer - Perception",
+      "url": "https://www.flyseneca.com",
+      "location": "Sausalito, CA",
+      "startDate": "2026-05",
+      "endDate": "present",
+      "summary": "Building the perception stack for autonomous drones — automated data annotation and training pipelines, custom depth models, and LiDAR-based detection deployed on the edge.",
+      "highlights": [
+        "Built an automated data annotation and training pipeline by adapting SAM3 and FoundationStereo, used to train YOLO and custom depth models for drone-specific scenarios",
+        "Designed and deployed an end-to-end fine-tuning pipeline for LiDAR-based human detection on AGX-Orin"
+      ]
+    },
+    {
+      "name": "Meta - Reality Labs",
+      "position": "Machine Learning Engineer, Computer Vision",
+      "url": "https://about.meta.com/realitylabs/",
+      "location": "Burlingame, CA",
+      "startDate": "2025-08",
+      "endDate": "2026-03",
+      "summary": "Computer vision for AR/VR perception — segmentation, stereo depth, synthetic data generation, and 3D scene understanding.",
+      "highlights": [
+        "Optimized a hand-object segmentation pipeline, improving GPU utilization by 75%, and integrated SAM3 with box + text prompting into an auto-labeling and QA workflow",
+        "Built end-to-end stereo depth estimation pipelines using a customized NVIDIA Foundation Stereo model for real-world AR/VR perception workloads",
+        "Developed a synthetic data generation pipeline from low-quality multi-view AR/VR captures using Gaussian Splatting (2D/3DGS), evaluating 4DGS variants for fidelity and temporal consistency on a CVPR-scale dataset",
+        "Fine-tuned a language-grounded 3D-VLM for scene understanding and geometry-aware AR/VR panel placement, delivering results on 360K samples"
+      ]
+    },
+    {
+      "name": "Vimaan Robotics",
+      "position": "Geometric Computer Vision",
+      "url": "https://vimaan.ai/",
+      "location": "San Jose, CA",
+      "startDate": "2024-04",
+      "endDate": "2024-09",
+      "summary": "Detection, segmentation, and camera calibration for warehouse inventory automation.",
+      "highlights": [
+        "Deployed a transformer-based (DETR) detection and segmentation system on cloud for pallet/ground recognition, improving mAP50-95 by 5% by customizing decoder outputs",
+        "Developed a camera calibration module with noise modeling, achieving pose estimation accuracy within 0.25 degrees and 2 cm"
+      ]
+    },
+    {
+      "name": "Larsen & Toubro Infotech",
+      "position": "Engineer",
+      "url": "https://www.ltimindtree.com/",
+      "startDate": "2022-06",
+      "endDate": "2023-05",
+      "summary": "",
+      "highlights": []
+    }
+  ],
+  "education": [
+    {
+      "institution": "University of California, San Diego",
+      "location": "La Jolla, CA",
+      "url": "https://ucsd.edu/",
+      "area": "Robotics and AI",
+      "studyType": "Master of Science, Electrical and Computer Engineering",
+      "startDate": "2023-09",
+      "endDate": "2025-06",
+      "courses": ["Statistical Learning", "Computer Vision", "Visual Learning", "Motion Planning", "Robot Manipulation"]
+    },
+    {
+      "institution": "Indian Institute of Technology, Tirupati",
+      "location": "Tirupati, India",
+      "url": "https://www.iittp.ac.in/",
+      "area": "Electrical Engineering",
+      "studyType": "Bachelor of Technology",
+      "startDate": "2018-07",
+      "endDate": "2022-05",
+      "courses": []
+    }
+  ],
+  "publications": [
+    {
+      "name": "Ego-1K: A Large-Scale Multiview Video Dataset for Egocentric Vision",
+      "publisher": "IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR)",
+      "releaseDate": "2026-03-14",
+      "url": "https://arxiv.org/abs/2603.13741",
+      "summary": ""
+    },
+    {
+      "name": "3D Scene Rendering with Multimodal Gaussian Splatting",
+      "publisher": "Asilomar Conference on Signals, Systems, and Computers (ACSSC)",
+      "releaseDate": "2026-02-19",
+      "url": "https://arxiv.org/abs/2602.17124",
+      "summary": ""
+    },
+    {
+      "name": "ActiveInitSplat: How Active Image Selection Helps Gaussian Splatting",
+      "publisher": "arXiv preprint",
+      "releaseDate": "2025-03-10",
+      "url": "https://arxiv.org/abs/2503.06859",
+      "summary": ""
+    },
+    {
+      "name": "Fog-based Distributed Camera Network system for Surveillance Applications",
+      "publisher": "IEEE International Conference on Robotics and Biomimetics (ROBIO)",
+      "releaseDate": "2023-12-06",
+      "url": "https://ieeexplore.ieee.org/document/10355008",
+      "summary": ""
+    }
+  ],
+  "skills": [
+    {
+      "name": "Languages",
+      "level": "",
+      "icon": "fa-solid fa-code",
+      "keywords": ["Python", "C++", "CUDA", "Java", "C", "Matlab"]
+    },
+    {
+      "name": "ML / Vision",
+      "level": "",
+      "icon": "fa-solid fa-eye",
+      "keywords": ["PyTorch", "JAX", "OpenCV", "Open3D", "TensorRT", "Gaussian Splatting", "SLAM", "Stereo Depth"]
+    },
+    {
+      "name": "Tools & Infrastructure",
+      "level": "",
+      "icon": "fa-solid fa-screwdriver-wrench",
+      "keywords": ["ROS", "ROS2", "Foxglove", "AWS SageMaker", "Kubernetes", "REST", "React"]
+    }
+  ],
+  "languages": [
+    {
+      "language": "English",
+      "fluency": "Fluent",
+      "icon": ""
+    }
+  ]
+}

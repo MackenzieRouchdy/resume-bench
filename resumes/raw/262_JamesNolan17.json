@@ -1,0 +1,193 @@
+{
+  "basics": {
+    "name": "Chenyu Wang (王晨语)",
+    "label": "PhD Candidate & Research Engineer — LLMs for Software Engineering",
+    "image": "",
+    "email": "chenyuwang@smu.edu.sg",
+    "url": "https://jamesnolan17.github.io/",
+    "summary": "PhD candidate and Research Engineer at SMU's SOAR Lab (advisor Prof. David Lo). First-author research on inference-time control of coding agents, code-model security, and repository-level vulnerability detection; published at ASE and EASE, with a paper under review at a top-tier (CORE A*) venue.",
+    "location": {
+      "city": "Singapore (Permanent Resident)",
+      "countryCode": "SG"
+    },
+    "profiles": [
+      { "network": "GitHub", "username": "JamesNolan17", "url": "https://github.com/JamesNolan17" },
+      { "network": "Google Scholar", "username": "Chenyu Wang", "url": "https://scholar.google.com/citations?user=fGg1YJUAAAAJ" },
+      { "network": "LinkedIn", "username": "wang-chenyu", "url": "https://www.linkedin.com/in/wang-chenyu/" }
+    ]
+  },
+  "work": [
+    {
+      "name": "SMU SOAR Lab",
+      "position": "Research Engineer",
+      "url": "https://soarsmu.github.io/",
+      "startDate": "2023-01-01",
+      "endDate": "",
+      "summary": "Research on LLMs for software engineering under Prof. David Lo.",
+      "highlights": [
+        "First-author research on inference-time control of coding agents and code-model security (ASE 2025; EASE 2026 → IEEE Software; one paper under review at a CORE A* venue).",
+        "Own projects end-to-end: empirical study, dataset construction, model training & fine-tuning, evaluation, and research tooling.",
+        "In collaboration with GovTech Singapore (from 2026): repository-level agentic vulnerability detection — code property graphs plus an LLM-as-a-judge context-extraction stage."
+      ]
+    }
+  ],
+  "volunteer": [],
+  "education": [
+    {
+      "institution": "Singapore Management University",
+      "location": "Singapore",
+      "url": "https://www.smu.edu.sg/",
+      "area": "Computer Science — Software Engineering & Trustworthy AI",
+      "studyType": "Ph.D. (part-time)",
+      "startDate": "2023-01-01",
+      "endDate": "2027-01-01",
+      "score": "",
+      "courses": ["Advisor: Prof. David Lo (SOAR Lab)"]
+    },
+    {
+      "institution": "Singapore University of Technology & Design",
+      "location": "Singapore",
+      "url": "https://www.sutd.edu.sg/",
+      "area": "Computer Science & Design",
+      "studyType": "B.Eng.",
+      "startDate": "2019-05-01",
+      "endDate": "2022-08-01",
+      "score": "GPA 4.83/5.0 — Honours with Highest Distinction",
+      "courses": ["Minor in Artificial Intelligence", "Exchange: NUS School of Computing (2021)"]
+    }
+  ],
+  "awards": [
+    {
+      "title": "SCIS Research Excellence Award — Tier 1",
+      "date": "2025-07-01",
+      "awarder": "SMU School of Computing and Information Systems",
+      "url": "",
+      "summary": "Awarded for a first-author A* publication (50% tuition-fee waiver)."
+    },
+    {
+      "title": "Best Student Award (Term 3) — ranked 1st of 400+ students",
+      "date": "2020-01-01",
+      "awarder": "Singapore University of Technology & Design",
+      "url": "",
+      "summary": "Top-ranked student in the cohort."
+    },
+    {
+      "title": "Honours with Highest Distinction",
+      "date": "2022-08-01",
+      "awarder": "Singapore University of Technology & Design",
+      "url": "",
+      "summary": "GPA 4.83/5.0; SUTD Honours List (multiple terms)."
+    },
+    {
+      "title": "Senior Middle 2 Scholarship",
+      "date": "2019-01-01",
+      "awarder": "Singapore Ministry of Education",
+      "url": "",
+      "summary": ""
+    },
+    {
+      "title": "Selected for NUS Exchange (SUSEP)",
+      "date": "2021-08-01",
+      "awarder": "NUS School of Computing",
+      "url": "",
+      "summary": "One of 7 students selected from the pillar."
+    }
+  ],
+  "certificates": [],
+  "publications": [
+    {
+      "name": "Fail-Fast, Restart-Smart: Early Failure Prediction and Restart for SWE Agentic Tasks",
+      "publisher": "Under review, 2027 · CORE A*",
+      "releaseDate": "2027-01-01",
+      "url": "https://arxiv.org/abs/2608.03222",
+      "summary": "A two-stage controller with two complementary modes. Fail-Fast (cost): a 0.6B monitor early-terminates doomed runs — 14.6–20.4% token savings at a 5% false-positive rate, transferring across four policies including a closed-API model. Restart-Smart (quality): on an alarm, relaunches a fresh rollout with the prior repo diff as an optional overlay — SWE-bench Verified resolution 66.6% → 71.8%."
+    },
+    {
+      "name": "Backdoors in Code Summarizers: How Bad Is It?",
+      "publisher": "ASE 2025 · CORE A*",
+      "releaseDate": "2025-11-01",
+      "url": "https://arxiv.org/abs/2506.01825",
+      "summary": "First systematic (9-factor) study of data-poisoning backdoors in code LLMs: just 20 of 454,451 samples (0.004%) implant a backdoor the standard spectral-signature defense fails to remove, and smaller training batches make the attack stronger — a concrete, under-estimated AI supply-chain risk."
+    },
+    {
+      "name": "Industry Practitioners' Perspectives on AI Model Quality",
+      "publisher": "EASE 2026 · invited to IEEE Software · CORE A",
+      "releaseDate": "2026-06-01",
+      "url": "https://arxiv.org/abs/2402.16391",
+      "summary": "Mixed-methods study (15 interviews + 50-practitioner survey) of how industry actually manages AI quality — e.g., most practitioners never monitor deployed models for data drift, a critical blind spot for production ML."
+    },
+    {
+      "name": "Unveiling Memorization in Code Models",
+      "publisher": "ICSE 2024 · CORE A* · co-author",
+      "releaseDate": "2024-04-01",
+      "url": "https://arxiv.org/abs/2308.09932",
+      "summary": "Empirical study of how large code models memorize training data, with security and privacy implications."
+    },
+    {
+      "name": "Gotcha! This Model Uses My Code! Evaluating Membership Leakage Risks in Code Models",
+      "publisher": "IEEE TSE 2024 · co-author",
+      "releaseDate": "2024-12-01",
+      "url": "https://arxiv.org/abs/2310.01166",
+      "summary": "A membership-inference attack for code models that jointly uses model input, output, and ground truth to detect training-data membership."
+    },
+    {
+      "name": "What Do Users Ask in Open-Source AI Repositories? An Empirical Study of GitHub Issues",
+      "publisher": "MSR 2023 · CORE A · co-author",
+      "releaseDate": "2023-05-01",
+      "url": "https://arxiv.org/abs/2303.09795",
+      "summary": "A taxonomy of GitHub issues across 576 open-source AI repositories, characterizing what users ask and how issues get resolved."
+    }
+  ],
+  "skills": [
+    {
+      "name": "AI-Agent Orchestration & AI-Native Software Engineering",
+      "icon": "fa-solid fa-diagram-project",
+      "keywords": [
+        "Autonomous task decomposition",
+        "Multi-agent coordination",
+        "Multi-server GPU pipelines",
+        "GitHub / cloud-storage synchronization",
+        "Experiment & research-workflow automation",
+        "Human-in-the-loop agent supervision"
+      ]
+    },
+    {
+      "name": "ML / LLM",
+      "icon": "fa-solid fa-robot",
+      "keywords": [
+        "PyTorch",
+        "Hugging Face",
+        "LoRA / PEFT fine-tuning",
+        "LLM agents & SWE-bench benchmarking",
+        "Code LLMs (Qwen, CodeT5, Gemma)"
+      ]
+    },
+    {
+      "name": "Program Analysis & Security",
+      "icon": "fa-solid fa-shield-halved",
+      "keywords": [
+        "Code property graphs",
+        "Program slicing & taint analysis",
+        "Backdoor & adversarial robustness",
+        "Vulnerability detection"
+      ]
+    },
+    {
+      "name": "Programming",
+      "icon": "fa-solid fa-code",
+      "keywords": [
+        "Python, Java, JavaScript (proficient)",
+        "C, TypeScript, Shell (working)",
+        "Docker, Git, Linux",
+        "React / full-stack web"
+      ]
+    }
+  ],
+  "languages": [
+    { "language": "English", "fluency": "Fluent", "icon": "" },
+    { "language": "Mandarin Chinese", "fluency": "Native speaker", "icon": "" }
+  ],
+  "interests": [],
+  "references": [],
+  "projects": []
+}

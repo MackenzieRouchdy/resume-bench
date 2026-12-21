@@ -1,0 +1,190 @@
+{
+  "basics": {
+    "name": "Arjun Parasuram Prasad",
+    "email": "ap9334@nyu.edu",
+    "phone": "+1-914-336-0944",
+    "website": "https://prasadboi.github.io",
+    "summary": "MS CS @ NYU | SWE Intern @ Corvic AI | ex-Providence, SuperPe",
+    "location": {
+      "address": "",
+      "postalCode": "",
+      "city": "New York",
+      "countryCode": "US",
+      "region": ""
+    },
+    "profiles": [
+      {
+        "network": "LinkedIn",
+        "username": "arjun-p-prasad",
+        "url": "https://linkedin.com/in/arjun-p-prasad"
+      },
+      {
+        "network": "GitHub",
+        "username": "prasadboi",
+        "url": "https://github.com/prasadboi"
+      }
+    ]
+  },
+  "work": [
+    {
+      "company": "Corvic AI",
+      "position": "Software Engineer Intern, AI/ML",
+      "website": "https://corvic.ai",
+      "startDate": "2026-02-01",
+      "endDate": "",
+      "summary": "Built AI-driven data enrichment pipeline (Web Augment) with Temporal workflows, batched execution, and row-level retry (~2,500 lines across 28 files). Redesigned DataApp embedding API with dynamic dimension resolution via HuggingFace AutoConfig. Implemented full-stack MCP tool integration for AI agent platform (~1,500+ lines across ~20 files).",
+      "highlights": []
+    },
+    {
+      "company": "Providence Health Care",
+      "position": "Data Analytics Engineer",
+      "website": "https://www.providence.in/",
+      "startDate": "2023-06-01",
+      "endDate": "2024-08-01",
+      "summary": "Engineered ETL pipelines using Azure Data Factory for an in-house data migration tool (Ultrasonic), handling 10M+ row datasets across diverse source/target systems. Partnered with marketing stakeholders to build a Snowflake-based analytics framework; integrated advanced stored procedures with Power BI dashboards to internalize campaign KPI tracking, eliminating >$2M in outsourcing costs. Shipped CI/CD pipelines to automate SQL script deployments, reducing manual effort by ~60 hours/month.",
+      "highlights": []
+    },
+    {
+      "company": "SuperPe.in",
+      "position": "Machine Learning Intern",
+      "website": "https://www.linkedin.com/company/superpe/",
+      "startDate": "2023-01-01",
+      "endDate": "2023-06-01",
+      "summary": "Built analytical dashboards to track merchant onboarding and financial KPIs; identified bottlenecks that reduced drop-offs by 40%. Developed an OCR pipeline to extract/validate merchant document numbers with 97% accuracy (Google Vision + OpenCV), removing manual entry; deployed via AWS Lambda and Amazon EFS. Created a RAG-based conversational agent (LangChain + Milvus) to automate customer query resolution via agent–tool workflows.",
+      "highlights": []
+    }
+  ],
+  "education": [
+    {
+      "institution": "NYU, Courant Institute of Mathematical Sciences",
+      "area": "Master of Science in Computer Science",
+      "studyType": "",
+      "startDate": "2024-08-01",
+      "endDate": "2026-05-01",
+      "gpa": "3.85/4",
+      "courses": [
+        "Machine Learning, Computer Vision, Big Data & ML Systems, GPU Programming, Algorithms, Operating Systems"
+      ]
+    },
+    {
+      "institution": "BITS Pilani — Hyderabad Campus, India",
+      "area": "Bachelor of Engineering (Computer Science)",
+      "studyType": "",
+      "startDate": "2019-08-01",
+      "endDate": "2023-06-01",
+      "gpa": "8.65/10",
+      "courses": [
+        "Deep Learning, NLP, Data Structures & Algorithms, Database Systems, Probability & Statistics"
+      ]
+    }
+  ],
+  "skills": [
+    {
+      "name": "Languages",
+      "level": "",
+      "keywords": [
+        "Python, C++, C, SQL, Java, TypeScript, JavaScript"
+      ]
+    },
+    {
+      "name": "ML / AI Engineering",
+      "level": "",
+      "keywords": [
+        "PyTorch, Hugging Face, vLLM, DeepSpeed, LangChain, LangGraph, CUDA, OpenCV, scikit-learn, TensorFlow, Search & Ranking, RAG, Vector DBs (Milvus, FAISS), Distributed Training/Inference, LLMs"
+      ]
+    },
+    {
+      "name": "Data Engineering",
+      "level": "",
+      "keywords": [
+        "Snowflake, PostgreSQL, Polars, PyArrow, HDFS, MapReduce, Hive, Trino, Kafka, Azure Data Factory, Power BI, ETL, CI/CD"
+      ]
+    },
+    {
+      "name": "Infrastructure & DevOps",
+      "level": "",
+      "keywords": [
+        "Docker, Kubernetes (GKE), AWS (Lambda, S3, EFS), GCP (Vertex AI, Artifact Registry), Singularity, SLURM, gRPC, Protobuf, Temporal, FastAPI, Git, BAML, MCP"
+      ]
+    }
+  ],
+  "languages": [],
+  "interests": [],
+  "references": [],
+  "publications": [
+    {
+      "name": "Context-Aware Behavioral Fingerprinting of IoT Devices via Network Traffic Analysis",
+      "publisher": "20th International Conference on Security and Cryptography (SECRYPT 2023)",
+      "releaseDate": "2023-07-12",
+      "website": "https://dblp.org/rec/conf/secrypt/PrasadBSM23",
+      "summary": ""
+    },
+    {
+      "name": "Auto-Markup Benchmark: Towards an Industry-standard Benchmark for Evaluating Automatic Document Markup",
+      "publisher": "Balisage: The Markup Conference 2023",
+      "releaseDate": "2023-08-01",
+      "website": "https://www.balisage.net/Proceedings/vol28/html/Prescod01/BalisageVol28-Prescod01.html",
+      "summary": ""
+    }
+  ],
+  "presentations": [],
+  "teaching": [],
+  "portfolio": [
+    {
+      "name": "CoBaLI – Continuous Batching for LLM Inference",
+      "category": "portfolio",
+      "date": "2025-11-01",
+      "url": "",
+      "description": "Developed C++/CUDA inference engine on top of llama.cpp for Qwen2.5-0.5B-Instruct on RTX 4070. Implemented sequential serving, continuous batching, and chunked prefill. Achieved 6.2× throughput improvement (154s→25s) via GPU-assisted scheduling without modifying model kernels."
+    },
+    {
+      "name": "EcoScan – Sustainable Fashion Scanner (1st Place HackNYU 2025)",
+      "category": "portfolio",
+      "date": "2025-11-01",
+      "url": "",
+      "description": "Built mobile app scanning clothing for Eco-Scores (0–100) with AI explanations and greener alternatives. React Native/Expo frontend, FastAPI backend, Supabase datastore. Integrated Gemini 2.5-flash, Cloud Vision OCR, and Lykdat API. Won 1st place in HackNYU 2025 Sustainability Track (MLH)."
+    },
+    {
+      "name": "RepoRecSys – GitHub Repository Recommendation System",
+      "category": "portfolio",
+      "date": "2025-12-01",
+      "url": "",
+      "description": "Two-tower neural recommender with 64d embeddings, InfoNCE contrastive loss, cold-start handling via Pub/Sub, and hot model reloading from GCS. Containerized FastAPI inference with <100ms median latency."
+    },
+    {
+      "name": "Fine-Tuning Llama 3.2–3B on IPCC Climate Reports",
+      "category": "portfolio",
+      "date": "2025-04-01",
+      "url": "",
+      "description": "Applied 4-bit quantization, BF16, and LoRA (r=8, α=32) with gradient checkpointing. Orchestrated data/tensor/pipeline parallelism across 2×A100s; doubled throughput (337→169 min) and cut per-GPU memory by ~48%."
+    },
+    {
+      "name": "MOT-TR — Fine-Tuning DETR for Moved-Object Detection",
+      "category": "portfolio",
+      "date": "2025-05-01",
+      "url": "",
+      "description": "Fine-tuned DETR for scene-change analysis in image pairs. Reduced eval loss from 2.38 to 0.60 via 3-stage training with progressive unfreezing and cosine annealing."
+    },
+    {
+      "name": "Limit Order Book Midpoint Prediction for Crypto",
+      "category": "portfolio",
+      "date": "2024-12-01",
+      "url": "https://github.com/prasadboi/Limit_Order_Book_Mid_Point_Prediction",
+      "description": "Custom neural-SVR with dynamically scaled ε-insensitive loss and trend-alignment penalty. MSE 28.05, R² 0.998. Benchmarked KNN, SVR, MLP, LSTM, CNN+LSTM, CNN+SVR."
+    },
+    {
+      "name": "OS Simulation Suite",
+      "category": "portfolio",
+      "date": "2024-12-01",
+      "url": "",
+      "description": "Four self-contained OS kernel-concept simulators in C++ covering linking, CPU scheduling (FCFS/SJF/SRTF/RR/Priority), virtual memory (FIFO/Clock/Aging/Working-Set), and disk I/O scheduling (FIFO/SSTF/LOOK/C-LOOK/FLOOK)."
+    },
+    {
+      "name": "VisaPulse – AI-Powered F-1 Visa Mock Interview",
+      "category": "portfolio",
+      "date": "2025-06-01",
+      "url": "",
+      "description": "LangGraph state machine orchestrating voice-based mock interviews with RAG over Reddit cases, document analysis, and personalized PDF evaluations via reportlab."
+    }
+  ]
+}

@@ -1,0 +1,392 @@
+{
+  "$schema": "https://raw.githubusercontent.com/jsonresume/resume-schema/v1.0.0/schema.json",
+  "basics": {
+    "name": "Max Bachhuber",
+    "label": "Software-Entwickler, Backend Developer, Full-Stack-Developer, Serien-Junkie, Kolpingjugendlicher, Open Source Liebhaber, Early Adopter, Smart Home Spezialist",
+    "image": "https://bahuma.de/img/about.jpg",
+    "email": "max.bachhuber@bahuma.io",
+    "phone": "+49 175 422 4666",
+    "url": "https://bahuma.de",
+    "summary": "Ich habe mich auf cloudbasierte Softwareentwicklung spezialisiert und in diesem Bereich auch schon viele Projekte realisiert und Erfahrung sowohl in der Backend- als auch in der Frontend-Entwicklung aufgebaut.",
+    "location": {
+      "address": "Dietfurter Weg 4",
+      "postalCode": "92363",
+      "city": "Breitenbrunn",
+      "countryCode": "DE",
+      "region": "Bayern"
+    },
+    "birth": {
+      "place": "Regensburg",
+      "state": "Germany",
+      "date": "1996-08-20"
+    },
+    "profiles": [
+      {
+        "network": "Github",
+        "username": "bahuma20",
+        "url": "https://github.com/bahuma20",
+        "icon": "fab fa-github"
+      },
+      {
+        "network": "Mastodon",
+        "username": "bahuma20@noitl.space",
+        "url": "https://noitl.space/@bahuma20",
+        "icon": "fab fa-mastodon"
+      },
+      {
+        "network": "Pixelfed",
+        "username": "bahuma20@pixelfed.de",
+        "url": "https://pixelfed.de/bahuma20",
+        "icon": "fa fa-camera-retro"
+      }
+    ]
+  },
+  "work": [
+    {
+      "company": "Kassenärztliche Vereinigung Bayerns",
+      "position": "Senior Developer",
+      "location": "München",
+      "startDate": "2024-05-01",
+      "summary": "Full-Stack Entwicklung im Team \"Mammasoft\"",
+      "highlights": [
+        "Dynamische Termineinladung und -buchung mit Auslastungsplanung für Mammographie-Screenings",
+        "Ablöse einer Spring Webflow Applikation mit Angular",
+        "Einbinden der Elektronischen Patientenakte (ePA) in Praxisverwaltungssystem MammaSoft"
+      ],
+      "url": "https://www.kvb.de"
+    },
+    {
+      "company": "Conrad Electronic SE",
+      "position": "Expert Digital Development",
+      "location": "Amberg",
+      "startDate": "2021-05-02",
+      "endDate": "2024-04-30",
+      "summary": "Backend-Entwicklung in einem Scrum-Team für eine angepasste Version des Conrad Electronic Onlineshops, der als E-Procurement-Plattform in SAP Systeme eingebunden werden kann, sowie einer Management-Plattform dafür. Betreuung des kompletten Development-Cycles inklusive Konzeption, Entwicklung, Deployment und Monitoring.",
+      "highlights": [
+        "OCI-Shop der Conrad Sourcing Platform",
+        "Kunden Selfservice-Portal",
+        "Portal zur Automatisierung der Lieferantenanbindung (EDI)"
+      ],
+      "url": "https://conrad.de"
+    },
+    {
+      "company": "bewegewas GmbH",
+      "position": "Senior Web Developer",
+      "location": "Amberg",
+      "startDate": "2018-02-01",
+      "endDate": "2021-05-01",
+      "summary": "Entwicklung und Integration von Kundenspezifischen Anforderungen mit dem Content-Management-System „Drupal“, Planung und Architektur von Plattformen, Hybride App-Entwicklung mit Angular und React.",
+      "url": "https://bewegewas.com",
+      "highlights": [
+        "Studierendenportal für die Hochschule Coburg",
+        "Content-Management System für Siemens",
+        "Intranet-Plattform für die Rummelsberger Diakonie",
+        "Internet of Things Device zum Analysieren von Motoröl",
+        "App zur Steuerung von smarten Matratzen"
+      ]
+    },
+    {
+      "company": "Grasenhiller GmbH",
+      "position": "Webentwickler",
+      "location": "Neumarkt i.d.Opf.",
+      "startDate": "2015-07-01",
+      "endDate": "2018-01-31",
+      "summary": "Drupal-Backend-Entwicklung, Frontend-Entwicklung, Webhosting.",
+      "highlights": [
+        "Intranet-Plattform für Fichtner Hof",
+        "Developer-Portal für DATEV",
+        "Mandantenfähige Digital Signage Lösung",
+        "Digital Signage mit Einbindung von Überwachungskameras und Statistiken",
+        "Über 50 Unternehmenswebsites"
+      ],
+      "url": "https://grasenhiller.de"
+    },
+    {
+      "company": "Grasenhiller GmbH",
+      "location": "Neumarkt i.d.Opf.",
+      "position": "Ausbildung Fachinformatiker - Anwendungsentwicklung",
+      "startDate": "2012-09-01",
+      "endDate": "2015-06-30",
+      "summary": "Drupal-Entwicklung, Drupal-Templating, Webhosting",
+      "highlights": [],
+      "url": "https://grasenhiller.de"
+    }
+  ],
+  "education": [
+    {
+      "institution": "Staatl. Berufsschulzentrum Wiesau",
+      "url": "https://www.bsz-wiesau.de",
+      "area": "Fachinformatiker - Anwendungsentwicklung",
+      "studyType": "Ausbildung",
+      "startDate": "2012-09-01",
+      "endDate": "2015-06-30",
+      "score": "1,87 / 1,9",
+      "courses": []
+    },
+    {
+      "institution": "Altmühltal Realschule Beilngries",
+      "url": "https://www.realschule-beilngries.de/",
+      "area": "Wirtschafts-Zweig",
+      "studyType": "Mittlere Reife",
+      "startDate": "2006-09-01",
+      "endDate": "2012-07-31",
+      "score": "",
+      "courses": []
+    }
+  ],
+  "volunteer": [
+    {
+      "organization": "Kolpingsfamilie Dietfurt",
+      "position": "Öffentlichkeitsarbeit",
+      "url": "https://kolping-dietfurt.de",
+      "startDate": "2024-03-10",
+      "summary": "Betreuung der Social Media Profile, der Website und Gestaltung von Flyern, Broschüren und co."
+    },
+    {
+      "organization": "STARTKLAR - Jugendfestival 2023",
+      "position": "Leitung AG Öffentlichkeitsarbeit",
+      "url": "https://www.startklar.bayern",
+      "startDate": "2022-03-01",
+      "endDate": "2023-04-19",
+      "summary": "Für das Jugendfestival STARTKLAR der Kolpingjugend Bayern übernehme ich die Verantwortung für die Arbeitsgruppe Öffentlichkeitsarbeit. Diese kümmert sich um die Website, Anmeldeprozess, Flyer, Plakate, Werbemittel, Pressekontakte, Social-Media und co.",
+      "highlights": []
+    },
+    {
+      "organization": "Kolpingsfamilie Dietfurt",
+      "position": "Leitungsteam",
+      "url": "https://kolping-dietfurt.de",
+      "startDate": "2021-10-03",
+      "endDate": "2023-03-19",
+      "summary": "Leitung der Kolpingsfamilie Dietfurt.",
+      "highlights": []
+    },
+    {
+      "organization": "Kolpingjugend Diözesanverband Eichstätt",
+      "position": "Diözesanleiter",
+      "url": "https://kolpingjugend-eichstaett.de",
+      "startDate": "2017-11-30",
+      "endDate": "2022-10-23",
+      "summary": "Vertretung der Interessen der Kolpingjugendlichen im Diözesanverband Eichstätt im Diözesanvorstand, beim BDKJ, und auf überörtlichen Gremien.\n\nOrganisation, Planung und Leitung von Aktionen der Kolpingjugend DV Eichstätt.",
+      "highlights": []
+    },
+    {
+      "organization": "Kolpingsfamilie Dietfurt",
+      "position": "Öffentlichkeitsarbeit",
+      "url": "https://kolping-dietfurt.de",
+      "startDate": "2019-03-24",
+      "endDate": "2023-03-19",
+      "summary": "Betreuung der Social Media Profile, der Website und Gestaltung von Flyern, Broschüren und co.",
+      "highlights": [
+        "Youtube-Serie \"#Herzenssach\""
+      ]
+    },
+    {
+      "organization": "Kolpingsfamilie Dietfurt",
+      "position": "Jugendvertretung",
+      "url": "https://kolping-dietfurt.de/jugend",
+      "startDate": "2016-03-13",
+      "endDate": "2019-03-23",
+      "summary": "Vertretung der Kolpingjugend in der Vorstandschaft. Organisation und Verwaltung von Veranstaltungen, Zuschüssen, ...",
+      "highlights": [
+        "Selbstständige Organisation von Jugendwochenenden",
+        "Lagerleitung des Zeltlagers"
+      ]
+    },
+    {
+      "organization": "Kolpingjugend Dietfurt",
+      "position": "Gruppenleiter",
+      "url": "https://kolping-dietfurt.de/jugend",
+      "startDate": "2010-12-31",
+      "endDate": "2019-12-31",
+      "summary": "Organisieren und Leiten von Gruppenstunden und Freizeiten für Kinder und Jugendliche.",
+      "highlights": []
+    }
+  ],
+  "awards": [],
+  "publications": [],
+  "certificates": [
+    {
+      "date": "2022-12-22",
+      "issuer": "The Linux Foundation",
+      "name": "CKAD: Certified Kubernetes Application Developer",
+      "url": "https://www.credly.com/badges/618d726f-7f97-4bbe-a15e-235c7687a9c9/public_url",
+      "badge": "https://bahuma.io/files/badges/ckad-certified-kubernetes-application-developer.png"
+    },
+    {
+      "date": "2022-02-10",
+      "issuer": "Gitlab",
+      "name": "Certified Security Specialist",
+      "url": "https://www.credly.com/badges/cfbf5f06-0daa-4fed-8277-d3d13057aa99/public_url",
+      "badge": "https://bahuma.io/files/badges/gitlab-certified-security-specialist.png"
+    },
+    {
+      "date": "2014-07-01",
+      "issuer": "Cisco",
+      "name": "CCNA Discovery: Working at a Small-to-Medium Business or ISP",
+      "url": "https://bahuma.io/files/certificates/ccna-2.pdf"
+    },
+    {
+      "date": "2013-09-01",
+      "issuer": "Cisco",
+      "name": "CCNA Discovery: Networking for Home and Small Business",
+      "url": "https://bahuma.io/files/certificates/ccna-1.pdf"
+    },
+    {
+      "date": "2011-12-01",
+      "issuer": "Kolpingjugend DV Eichstätt",
+      "name": "Gruppenleiterschulung",
+      "url": "https://bahuma.io/files/certificates/grusl.pdf"
+    }
+  ],
+  "skills": [
+    {
+      "name": "Backend Development",
+      "level": "Master",
+      "keywords": [
+        "Java",
+        "Spring",
+        "Micronaut",
+        "Drupal Framework",
+        "PHP",
+        "Symfony",
+        "MySQL",
+        "Solr",
+        "Redis",
+        "Elasticsearch / OpenSearch",
+        "express.js"
+      ],
+      "icon": "fa fa-server"
+    },
+    {
+      "name": "Cloud",
+      "level": "Intermediate",
+      "keywords": [
+        "Google Cloud",
+        "GCP Datastore",
+        "GCP BigQuery",
+        "GCP Pub/Sub",
+        "GCP IAM",
+        "GCP Compute Engine",
+        "GCP Dataflow",
+        "Firebase",
+        "Apigee",
+        "AWS"
+      ],
+      "icon": "fa fa-cloud"
+    },
+    {
+      "name": "DevOps",
+      "level": "Master",
+      "keywords": [
+        "Kubernetes",
+        "Gitlab CI",
+        "Docker",
+        "Helm",
+        "Terraform",
+        "Flux CD"
+      ],
+      "icon": "fa fa-cog"
+    },
+    {
+      "name": "Frontend Development",
+      "level": "Master",
+      "keywords": [
+        "Angular",
+        "React",
+        "JavaScript",
+        "TypeScript",
+        "HTML 5",
+        "CSS 3",
+        "Web Components",
+        "Progressive Web Apps"
+      ],
+      "icon": "fa fa-desktop"
+    },
+    {
+      "name": "Videoproduktion",
+      "level": "Beginner",
+      "keywords": [
+        "Adobe Premiere Pro",
+        "Adobe After Effects",
+        "Regie, Planung, Organisation",
+        "Live-Streams"
+      ],
+      "icon": "fa fa-video"
+    }
+  ],
+  "languages": [
+    {
+      "language": "Deutsch",
+      "fluency": "Muttersprache"
+    },
+    {
+      "language": "Englisch",
+      "fluency": "Fließend"
+    }
+  ],
+  "interests": [
+    {
+      "name": "Gaming",
+      "keywords": ["RPGs", "Fabrik-Simulation", "Puzzle", "Minecraft", "Point and Click Adventures"],
+      "icon": "fa fa-gamepad"
+    },
+    {
+      "name": "Filme & Serien",
+      "keywords": ["Science Fiction", "Fantasy", "Drama", "Action", "Adventure", "Mystery", "MCU", "Comedy", "Animated"],
+      "icon": "fa fa-film"
+    },
+    {
+      "name": "Jugendarbeit",
+      "icon": "fa fa-child"
+    },
+    {
+      "name": "Open Source",
+      "icon": "fa fa-code"
+    },
+    {
+      "name": "Fediverse",
+      "keywords": ["Mastodon", "Bookwyrm", "Pixelfed", "Lemmy"],
+      "icon": "fa fa-project-diagram"
+    },
+    {
+      "name": "Self-Hosting",
+      "keywords": ["Matrix / Dendrite", "Mastodon", "Collabora", "Paperless", "TrueNAS", "Nextcloud", "Kubernetes"],
+      "icon": "fa fa-server"
+    },
+    {
+      "name": "Cloud-Technologien",
+      "icon": "fa fa-cloud"
+    },
+    {
+      "name": "Urban Art",
+      "keywords": ["Street Art", "Graffiti", "Architektur"],
+      "icon": "fa fa-city"
+    },
+    {
+      "name": "Politik",
+      "keywords": ["Netzpolitik", "Energie", "Solziales", "Gesellschaft", "Umwelt", "Digitalisierung"],
+      "icon": "fa fa-landmark"
+    },
+    {
+      "name": "Kochen",
+      "keywords": ["Italienisch", "Deutsch", "Indisch", "Asiatisch"],
+      "icon": "fa fa-pizza-slice"
+    },
+    {
+      "name": "Podcasts",
+      "keywords": ["Discovery Panel", "WRINT", "Expertengespräche", "Der Weisheit", "Parlamentsrevue", "hock di her", "Deutschland 3000", "Cui Bono", "Lauwarmduscher", "Space Radio", "Chaosradio", "Wochendämmerung", "Einfach Marvel"],
+      "icon": "fa fa-podcast"
+    },
+    {
+      "name": "Smart Home",
+      "keywords": ["Home Assistant", "Zigbee", "Matter", "Thread"],
+      "icon": "far fa-lightbulb"
+    }
+  ],
+  "references": [],
+  "projects": [],
+  "meta": {
+    "canonical": "https://raw.githubusercontent.com/bahuma20/bahuma.io/master/resume.json",
+    "theme": "elegant"
+  }
+}

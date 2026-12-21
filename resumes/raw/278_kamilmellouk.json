@@ -1,0 +1,154 @@
+{
+  "basics": {
+    "name": "Kamil Mellouk",
+    "label": "Data Science & Financial Engineering Master Student",
+    "image": "",
+    "email": "kamilmellouk@gmail.com",
+    "phone": "+41 (0) 76 503 54 10",
+    "url": "https://www.linkedin.com/in/kamilmellouk",
+    "summary": "Data Science & Financial Engineering Master student at EPFL with professional experience in AI-driven solutions and deep learning, alongside leadership in student-run technical consulting projects.",
+    "location": {
+      "address": "Route Louis Favre 4",
+      "postalCode": "1024",
+      "city": "Ecublens VD",
+      "countryCode": "CH",
+      "region": "Vaud"
+    },
+    "profiles": [
+      {
+        "network": "LinkedIn",
+        "username": "kamilmellouk",
+        "url": "https://www.linkedin.com/in/kamilmellouk"
+      }
+    ]
+  },
+  "work": [
+    {
+      "name": "Atos Technology Services",
+      "position": "Data Scientist",
+      "url": "",
+      "startDate": "2023-07-01",
+      "endDate": "Present",
+      "summary": "Developed RAG-enabled LLM platform with AI agent automations, leveraging cloud infrastructure. Contributed to computer vision solutions using satellite imagery for climate impact assessment on Swiss mountain territories.",
+      "highlights": ["Developed AI platform", "Presented client-focused innovations to AWS solutions architects"]
+    },
+    {
+      "name": "Dynamilis — EPFL DeepTech Spinoff",
+      "position": "Machine Learning & Software Engineer",
+      "url": "",
+      "startDate": "2022-07-01",
+      "endDate": "2023-06-01",
+      "summary": "Contributed to the development of an iPad app for diagnosing dysgraphia in children, focused on feature engineering and machine learning model optimization.",
+      "highlights": ["Reduced inputs for ML model", "Presented research results to EPFL board members"]
+    }
+  ],
+  "volunteer": [
+    {
+      "organization": "Junior Entreprise EPFL",
+      "location": "Lausanne, Switzerland",
+      "position": "Project Manager",
+      "url": "",
+      "startDate": "2023-01-01",
+      "endDate": "Present",
+      "summary": "Managed 12 client projects, ensuring high satisfaction and successful delivery for a non-profit student-run consulting company with CHF 300k yearly turnover.",
+      "highlights": ["Managed 12 projects", "Exceeded client expectations"]
+    },
+    {
+      "organization": "Fika — subscription-based coffee service on campus",
+      "location": "Lausanne, Switzerland",
+      "position": "President",
+      "url": "",
+      "startDate": "2022-09-01",
+      "endDate": "2023-06-01",
+      "summary": "Led a team of 13 students in launching a coffee subscription service on EPFL campus, exceeding sales targets.",
+      "highlights": ["Sold over 150 subscriptions", "Served 860+ coffees in one week"]
+    },
+    {
+      "organization": "The Finance Association EPFL",
+      "location": "Lausanne, Switzerland",
+      "position": "Head of IT & Trading Game Organizer",
+      "url": "https://jeuboursier.ch/",
+      "startDate": "2021-01-01",
+      "endDate": "2023-06-01",
+      "summary": "Managed the ranking system and cheating detection for Switzerland's largest Trading Game, while also revamping the association’s website.",
+      "highlights": ["Redesigned website", "Ensured fair play in the Trading Game"]
+    }
+  ],
+  "education": [
+    {
+      "institution": "École Polytechnique Fédérale de Lausanne (EPFL)",
+      "location": "Lausanne, Switzerland",
+      "url": "https://www.epfl.ch/",
+      "area": "Data Science (Major), Financial Engineering (Minor)",
+      "studyType": "Master of Science",
+      "startDate": "2022-01-01",
+      "endDate": "Present",
+      "courses": ["Modern Natural Language Processing", "Machine Learning", "Large Scale Data Analysis", "Information Security & Privacy", "Stochastic Calculus", "Financial Big Data"]
+    },
+    {
+      "institution": "KTH Royal Institute of Technology",
+      "location": "Stockholm, Sweden",
+      "url": "https://www.kth.se/en",
+      "area": "Computer Science",
+      "studyType": "Exchange Year",
+      "startDate": "2021-01-01",
+      "endDate": "2022-01-01",
+      "courses": ["Keyboard Autocomplete using Neural Networks", "Interactive Progressive Web Application"]
+    },
+    {
+      "institution": "École Polytechnique Fédérale de Lausanne (EPFL)",
+      "location": "Lausanne, Switzerland",
+      "url": "https://www.epfl.ch/",
+      "area": "Communication Systems",
+      "studyType": "Bachelor of Science",
+      "startDate": "2019-01-01",
+      "endDate": "2022-01-01",
+      "courses": ["Object-Oriented Programming", "Functional Programming", "Algorithms", "Parallelism and Concurrency"]
+    }
+  ],
+  "skills": [
+    {
+      "name": "Programming",
+      "keywords": ["Python", "Java", "C", "Matlab", "Swift", "Scala", "Git", "Spark", "SQL", "Pandas", "PyTorch", "TensorFlow", "Streamlit", "AWS S3", "AWS SageMaker", "ReactJS"]
+    },
+    {
+      "name": "Software",
+      "keywords": ["Final Cut Pro", "Adobe Premiere Pro", "Photoshop", "Lightroom"]
+    }
+  ],
+  "languages": [
+    {
+      "language": "French",
+      "fluency": "Native"
+    },
+    {
+      "language": "English",
+      "fluency": "C2"
+    },
+    {
+      "language": "Arabic",
+      "fluency": "Native (dialect), B1 (classical)"
+    },
+    {
+      "language": "Spanish",
+      "fluency": "B1"
+    }
+  ],
+  "projects": [
+    {
+      "name": "RAG-enabled DPO-tuned LLM for MCQ answering",
+      "summary": "Developed an LLM system optimized for answering MCQs based on EPFL exam questions.",
+      "highlights": ["RAG-enabled system", "DPO-tuning"]
+    },
+    {
+      "name": "Interactive Robust Journey Planning on CFF network",
+      "summary": "Developed a robust journey planning system for Swiss railways, scoring full points and used as reference for future editions.",
+      "highlights": ["Full points", "Used as reference project"]
+    },
+    {
+      "name": "Dynamic Correlation Analysis of Cryptocurrency Markets",
+      "summary": "Conducted an analysis of cryptocurrency markets using intraday data to examine dynamic correlations.",
+      "highlights": ["Intraday data analysis", "Cryptocurrency market research"]
+    }
+  ]
+}

@@ -1,0 +1,247 @@
+{
+  "basics": {
+    "name": "Gülce Apaydın",
+    "label": "Computer Science & Mathematics Student",
+    "image": "./profile_me.jpg",
+    "email": "gulce.apaydin@mail.mcgill.ca",
+    "url": "https://johndoe.dev",
+    "summary": "Driven by curiosity and a passion for math & computer science. There’s so much more to learn, and I’m excited for the journey ahead. Ad astra!",
+    "theme": "green",
+    "location": {
+      "city": "Montréal",
+      "countryCode": "QC",
+      "region": "QC"
+    },
+    "profiles": [
+      {
+        "network": "LinkedIn",
+        "username": "gulceapaydin",
+        "url": "https://www.linkedin.com/in/gulceapaydin/"
+      },
+      {
+        "network": "GitHub",
+        "username": "gcc4p",
+        "url": "https://github.com/gcc4p"
+      },
+      {
+        "network": "YouTube",
+        "username": "gulceapaydn9413",
+        "url": "https://www.youtube.com/@gulceapaydin"
+      }
+    ]
+  },
+  "work": [
+    {
+      "name": "Microsoft",
+      "position": "Software Engineer Intern",
+      "location_type": "On site",
+      "location": "Vancouver, BC",
+      "url": "https://blogs.microsoft.com/vancouver/",
+      "startDate": "2025-06-06",
+      "endDate": "2025-08-22",
+      "summary": null,
+      "achievements": null
+    },
+    {
+      "name": "McGill AI Society",
+      "position": "VP Kernel",
+      "location_type": "On site",
+      "location": "Montréal, QC",
+      "url": "https://mcgillai.com/",
+      "startDate": "2024-10-10",
+      "endDate": "2025-04-01",
+      "summary": "Leading recruitment and management for research and project teams in the Kernel initiative.",
+      "achievements": [
+        "Recruiting and managing research and project teams.",
+        "Finding companies and researchers around Montréal to collaborate with.",
+        "Regular check-ins with each team on their progress.",
+        "Aid in publishing new research in different scientific journals.",
+        "Help in promoting the project.",
+        "Constant communication with different portfolios."
+      ]
+    },
+    {
+      "name": "Autodesk",
+      "position": "Software Developer Intern",
+      "location_type": "On site",
+      "location": "Montréal, QC",
+      "url": "https://www.autodesk.com/ca-en",
+      "startDate": "2024-05-06",
+      "endDate": "2024-08-23",
+      "summary": "Worked on Autodesk's MotionBuilder and Maya products.",
+      "achievements": [
+        "In MotionBuilder,enhanced application stability by fixing critical defects for HiDPI support.",
+        "Facilitated collaboration with external partners by resolving a CUDA build issue on Windows and Linux platforms.",
+        "Increased development efficiency by creating a script to locate all icons within the application, then integrated the first batch of SVG icons, modernizing the UI from outdated PNG formats.",
+        "In Maya, contributed to application reliability by fixing defects and adding small features.",
+        "Improved code quality and future-proofing by implementing unit tests, enhancing the overall stability of the code base."
+      ],
+      "skills": [
+        "C++",
+        "Qt",
+        "Python",
+        "GitHub",
+        "MEL"
+      ]
+    },
+    {
+      "name": "Hack4Impact",
+      "position": "Software Developer",
+      "location_type": "On site",
+      "location": "Montréal, QC",
+      "url": "https://mcgill.hack4impact.org/",
+      "startDate": "2024-01-10",
+      "endDate": null,
+      "summary": "Developing websites for non-profit organizations.",
+      "achievements": [
+        "Improved website usability by fixing several defects, enabling smooth donation tracking for UAEM through the MERN stack.",
+        "Currently working on another project for the Welcome Collective, developing an inventory website for volunteers to be able to check in and out items."
+      ],
+      "skills": [
+        "React",
+        "TypeScript"
+      ]
+    },
+    {
+      "name": "Computer Science Undergraduate Society",
+      "position": "Helpdesk Tutor",
+      "location_type": "On site",
+      "location": "Montréal, QC",
+      "url": "https://www.mcgill-csus.ca/",
+      "startDate": "2024-01-10",
+      "endDate": null,
+      "summary": "Providing help to students with their computer science courses.",
+      "achievements": [
+        "Enhanced student success by providing targeted debugging assistance and assignment guidance at the Helpdesk, which supports approximately 300 students per semester, resulting in improved understanding and performance in challenging courses.",
+        "Tutoring for the following courses: COMP 202 (Foundations of Programming), COMP 206 (Intro to Software Systems), COMP 250 (Intro to Computer Science), COMP 251 (Algorithms and Data Structures), COMP 273 (Intro to Computer Systems)."
+      ],
+      "skills": [
+        "Python",
+        "Java",
+        "C",
+        "Data Structures and Algorithms",
+        "Bash"
+      ]
+    },
+    {
+      "name": "McGill Robotics",
+      "position": "Software Developer",
+      "location_type": "On site",
+      "location": "Montréal, QC",
+      "url": "https://mcgillrobotics.com/auv",
+      "startDate": "2023-09-01",
+      "endDate": "2024-10-10",
+      "summary": "Developing software for the Autonomous Underwater Vehicle (AUV) team.",
+      "achievements": [
+        "Increased vision accuracy by resolving 100% of defects in the Autonomous Underwater Vehicle’s ROS-based navigation system, significantly enhancing object detection for the RoboSub competition."
+      ],
+      "skills": [
+        "Python",
+        "ROS",
+        "Docker"
+      ]
+    },
+    {
+      "name": "Girls Who Code",
+      "position": "Facilitator",
+      "location_type": "On site",
+      "location": "Montréal, QC",
+      "url": "https://girlswhocodemcgill.wordpress.com/",
+      "startDate": "2023-09-01",
+      "endDate": "2024-05-01",
+      "summary": "Volunteered to teach coding at local schools.",
+      "achievements": [
+        "Improved coding literacy among 17 high school and elementary students through over 25 weekly lessons in Python and Scratch, by designing and delivering engaging lesson plans that led to significant improvements in their programming skills."
+      ],
+      "skills": [
+        "Python",
+        "Scratch"
+      ]
+    }
+  ],
+  "education": [
+    {
+      "institution": "McGill University",
+      "url": "https://www.mcgill.ca/",
+      "area": "Computer Science & Mathematics",
+      "studyType": "Bachelor",
+      "startDate": "2022-08-31",
+      "endDate": "2026-05-31",
+      "score": "3.8",
+      "courses": [
+        "CS101 - Introduction to Computer Science",
+        "CS102 - Data Structures"
+      ]
+    }
+  ],
+  "certificates": [
+    {
+      "name": "Learn C++ Course",
+      "date": "2024-01-10",
+      "issuer": "Codecademy",
+      "url": "https://www.codecademy.com/learn/learn-c-plus-plus"
+    }
+  ],
+  "skills": [
+    {
+      "name": "Python",
+      "level": "Intermediate"
+    },
+    {
+      "name": "C++",
+      "level": "Intermediate"
+    },
+    {
+      "name": "Java",
+      "level": "Intermediate"
+    },
+    {
+      "name": "React",
+      "level": "Beginner"
+    }
+  ],
+  "projects": [
+    {
+      "name": "Melo-N",
+      "isActive": true,
+      "description": "An AI-enhanced music genre transformation platform.",
+      "highlights": [
+        "Developed at McHacks'11",
+        "Secured 2nd place overall out of 500 hackers.",
+        "Leveraged API integration and backend development with Python."
+      ],
+      "url": "https://melo-n.co/",
+      "github": "https://github.com/gcc4p/melo-n"
+    },
+    {
+      "name": "CookCheap",
+      "isActive": true,
+      "description": "A culinary budget companion website.",
+      "highlights": [
+        "Developed at CodeJam'13",
+        "Enhanced user experience through API integration and advanced web scraping which streamlined recipe selection and meal planning."
+      ],
+      "url": "https://github.com/thabnir/CookCheap",
+      "github": "https://github.com/thabnir/CookCheap"
+    },
+    {
+      "name": "Fine Dining: A Survival Game",
+      "isActive": true,
+      "description": "Engaging choose-your-own-adventure game taking a satirical approach to fine dining etiquette.",
+      "highlights": [
+        "Built for Harvard's CS50x course",
+        "Used Scratch and enhanced player engagement through interactive storytelling."
+      ],
+      "url": "https://scratch.mit.edu/projects/852580269/"
+    },
+    {
+      "name": "Swap Party",
+      "isActive": true,
+      "description": "A website that connects users to swap clothes.",
+      "highlights": [
+        "Developed at HackHarvard 2023"
+      ],
+      "url": "https://devpost.com/software/swap-party"
+    }  
+  ]
+}

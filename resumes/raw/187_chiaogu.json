@@ -1,0 +1,168 @@
+{
+  "basics": {
+    "name": "Ian Chiao",
+    "label": "Frontend Engineer",
+    "picture": "",
+    "email": "chiaogu@gmail.com",
+    "phone": "",
+    "website": "",
+    "summary": "7 years of software experience developing web, mobile, and desktop applications for various industries. Solid knowledge of web development and continuously adopt new technologies. Focus on developer experience as well as user experience. Passionate about building things that people enjoy or make their life easier.",
+    "location": {
+      "address": "",
+      "postalCode": "",
+      "city": "Seattle",
+      "countryCode": "US",
+      "region": "WA"
+    },
+    "profiles": [
+      {
+        "network": "Github",
+        "username": "chiaogu",
+        "url": "https://github.com/chiaogu"
+      },
+      {
+        "network": "LinkedIn",
+        "username": "chiaogu",
+        "url": "https://linkedin.com/in/chiaogu"
+      }
+    ]
+  },
+  "work": [
+    {
+      "company": "PayPal",
+      "position": "Senior Software Engineer",
+      "website": "https://www.paypal.com",
+      "startDate": "2020/11",
+      "endDate": null,
+      "summary": "",
+      "highlights": []
+    },
+    {
+      "company": "Positive Grid",
+      "position": "Lead Frontend Engineer",
+      "website": "https://www.positivegrid.com",
+      "startDate": "2017/10",
+      "endDate": "2020/09",
+      "summary": "",
+      "highlights": [
+        "Developed graphic intensive and highly interactive UI for music software using React, Canvas, and modern web technologies.",
+        "Optimized rendering performance, reduced startup time by 10 seconds, and decreased CPU consumption by 30%.",
+        "Implemented landing pages and improved accessibility and SEO ranking for an eCommerce site with 40k+ daily unique visitors.",
+        "Revamped checkout process from scratch, responsible for requirements gathering, technical planning, and implementation.",
+        "Migrated legacy code from AngularJS to React and refined state management to Redux pattern using Hooks and Context API.",
+        "Applied test-driven development using Jest and modularized code to improve debuggability and testability.",
+        "Eliminated time-waste by automating repetitive work and integrated into CI/CD pipeline.",
+        "Optimized data tracking and provided technical feedback during discussions to maximize design possibilities.",
+        "Responsible for frontend interviews, onboarding, and PR reviews; constantly refined the process.",
+        "Arranged weekly sharing meetings, workshops, and study groups; helped team members learn and inspire each other.",
+        "Gave tech talks on topics such as Arduino, Game Dev, Web Audio, and E2E testing."
+      ]
+    },
+    {
+      "company": "8 Interactive",
+      "position": "Frontend Engineer",
+      "website": "https://no8.ai/home-en.html",
+      "startDate": "2016/11",
+      "endDate": "2017/09",
+      "summary": "",
+      "highlights": [
+        "Implemented webhook handler to process messages from external services using Serverless framework and AWS Lambda.",
+        "Architected the web app for a messaging platform; implemented features ranging from chat room to data visualization using Angular, RxJS, MQTT, Express, and Handlebars."
+      ]
+    },
+    {
+      "company": "Herxun",
+      "position": "Android Engineer",
+      "website": "",
+      "startDate": "2014/07",
+      "endDate": "2016/11",
+      "summary": "",
+      "highlights": [
+        "Designed and developed Android SDK for an IoT management service; maintained tutorials, documents, and example apps.",
+        "Developed various types of Android apps such as social feed, messaging, camera filter, calendar, and location-based service; push UX and graphics to the limit without sacrificing the performance."
+      ]
+    },
+    {
+      "company": "Union Technology",
+      "position": "Android Engineer",
+      "website": "",
+      "startDate": "2013/09",
+      "endDate": "2014/01",
+      "summary": "",
+      "highlights": []
+    }
+  ],
+  "education": [
+    {
+      "institution": "Fu Jen Catholic University",
+      "area": "Computer Science",
+      "studyType": "B.S.",
+      "startDate": "2009/09/01",
+      "endDate": "2014/02/01"
+    }
+  ],
+  "projects": [
+    {
+      "name": "Stolen Sword",
+      "description": "A one finger action platform game for js13k 2020.",
+      "url": "https://chiaogu.github.io/stolen-sword",
+      "endDate": "2020/09"
+    },
+    {
+      "name": "Planetfall",
+      "description": "A 10kb planetary exploration game designed and developed in one month using vanilla javascript, Canvas API, and Rollup.",
+      "url": "https://chiaogu.github.io/planetfall",
+      "endDate": "2018/09"
+    }
+  ],
+  "awards": [
+    {
+      "title": "1st place in Mobile category",
+      "date": "2018/09",
+      "awarder": "Js13kGames",
+      "website": "https://2018.js13kgames.com/#winners-mobile",
+      "summary": ""
+    },
+    {
+      "title": "2nd place in Mobile category",
+      "date": "2020/09",
+      "awarder": "Js13kGames",
+      "website": "https://2020.js13kgames.com/#winners-mobile",
+      "summary": ""
+    }
+  ],
+  "skills": [
+    {
+      "name": "Languages",
+      "keywords": [
+        "JavaScript",
+        "HTML",
+        "CSS",
+        "Node.js",
+        "Java",
+        "Android"
+      ]
+    },
+    {
+      "name": "Frameworks & Libraries",
+      "keywords": [
+        "React",
+        "Angular",
+        "Redux",
+        "RxJS",
+        "Emotion",
+        "Sass"
+      ]
+    },
+    {
+      "name": "Tools",
+      "keywords": [
+        "Git",
+        "Webpack",
+        "Jest",
+        "Puppeteer",
+        "Storybook"
+      ]
+    }
+  ]
+}

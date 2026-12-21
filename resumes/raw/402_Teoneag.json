@@ -1,0 +1,241 @@
+{
+  "$schema": "https://raw.githubusercontent.com/jsonresume/resume-schema/v1.0.0/schema.json",
+  "basics": {
+    "name": "Teodor Neagoe",
+    "dateOfBirth": 21,
+    "label": "Software Engineer | MSc Quantum Student | Founder",
+    "image": "",
+    "email": "teodor.neagoe.climber@gmail.com",
+    "phone": "+40 773 837 073",
+    "url": "https://github.com/Teoneag",
+    "summary": "Software Engineer and MSc Quantum Information student with experience in app development (Uber internship; Recollect CTO; YellowDocs Technical Co-Founder), robotics (RoboCup participant), AI(honours research; Ekkie.ai founding-engineer), and quantum (PushQuantum hackathon winner)",
+    "location": {
+      "city": "Delft",
+      "region": "South Holland",
+      "countryCode": "NL"
+    },
+    "profiles": [
+      {
+        "network": "GitHub",
+        "username": "Teoneag",
+        "url": "https://github.com/Teoneag"
+      },
+      {
+        "network": "LinkedIn",
+        "username": "teodor-neagoe",
+        "url": "https://www.linkedin.com/in/teodor-neagoe"
+      }
+    ]
+  },
+  "education": [
+    {
+      "institution": "Delft University of Technology & Leiden University",
+      "area": "Quantum Information Science & Technology",
+      "studyType": "Master of Science",
+      "startDate": "2026-09-01",
+      "endDate": "2028-06-30"
+    },
+    {
+      "institution": "Delft University of Technology",
+      "area": "Computer Science & Engineering with Quantum Science & Quantum Information Minor",
+      "studyType": "Bachelor of Science (Honours)",
+      "startDate": "2023-09-01",
+      "endDate": "2026-06-30",
+      "courses": [
+        "<a href=\"https://github.com/Teoneag/Splitty_TU-Delft_OOP-Project\">OOP Project</a>: Full-stack expense splitter (Spring Boot, JavaFX)",
+        "Interpreter with desugarer & type checker in Scala; <a href=\"https://github.com/Teoneag/Cpp-Ray-tracer-Computer-Graphics-project\">Ray tracer</a> in C++ with OpenGL",
+        "Quantum Engineering Project: Implemented qkNN in Python (Qiskit)"
+      ]
+    }
+  ],
+  "work": [
+    {
+      "name": "IMC Trading",
+      "location": "Amsterdam, Netherlands",
+      "position": "Incoming Software Engineer Intern",
+      "startDate": "2027-06-21",
+      "endDate": "2027-08-27",
+      "url": "https://www.imc.com",
+      "highlights": []
+    },
+    {
+      "name": "YellowDocs.com",
+      "location": "Delft, Netherlands",
+      "position": "Technical Co-Founder",
+      "startDate": "2025-12-01",
+      "url": "https://yellowdocs.com/",
+      "highlights": [
+        "Secured 2 paying customers within the first 2 months (both interested in investing)",
+        "Tech stack: Supabase, TypeScript (React + Vite). Developed both Web & mobile UI"
+      ]
+    },
+    {
+      "name": "Ekkie.ai",
+      "location": "Roosendaal, Netherlands",
+      "position": "Founding Engineer (Part-time)",
+      "startDate": "2026-01-01",
+      "endDate": "2026-07-01",
+      "summary": "",
+      "url": "https://www.ekkie.ai",
+      "highlights": [
+        "Rebuilt the dispatcher (1 of the 3 products sold to customers) from 0 in Python within the first 2 weeks",
+        "Designed & built new labeler & dispatcher (2 of 3 products sold to customers) from 0 in Spring Boot Kotlin in 1 month",
+        "Tech stack: Kotlin (Spring Boot), Python (Microsoft Agent Framework), TypeScript (Next.js), Autotask, Topdesk, Azure suite (Graph, SQL, Blob)"
+      ]
+    },
+    {
+      "name": "Uber",
+      "location": "Amsterdam, Netherlands",
+      "position": "Software Engineer Intern",
+      "startDate": "2025-07-01",
+      "endDate": "2026-01-01",
+      "highlights": [
+        "Designed & implemented an internal tool to simplify data retrieval for our team; built endpoints & frontend",
+        "Re-designed & implemented ui routing (for our team products) to support scalable deployment across multiple UI versions",
+        "Onboarded the team to a new observability tool, improving monitoring & debugging capabilities for our product with funneling",
+        "Tech stack: Go (Fx), TypeScript (React + Fusion.js), Protobuf, Phabricator, nginx"
+      ]
+    },
+    {
+      "name": "WTSS",
+      "location": "Rotterdam, Netherlands",
+      "position": "Software Engineer Intern",
+      "startDate": "2025-04-01",
+      "endDate": "2025-07-01",
+      "highlights": [
+        "As part of team of 5 students, we created a proof of concept architecture from the ground up for their whole software",
+        "Built a code generation platform for e2e tests for Playwright, Appium, and API testing",
+        "Tech stack: Java (Spring Boot), TypeScript (React), Playwright, Appium, Docker"
+      ]
+    },
+    {
+      "name": "Recollect",
+      "location": "Delft, Netherlands",
+      "position": "CTO",
+      "url": "https://recollectsapp.com/",
+      "startDate": "2024-10-01",
+      "endDate": "2025-12-01",
+      "highlights": [
+        "Designed, built, and shipped a photo-journaling app to iOS and Android",
+        "Tech stack: Dart (Flutter), Firebase"
+      ]
+    },
+    {
+      "name": "Delft Mercurians - TU Delft's RoboCup Team",
+      "location": "Delft, Netherlands",
+      "position": "Software Engineer",
+      "url": "https://delftmercurians.nl/",
+      "startDate": "2023-09-01",
+      "endDate": "2025-02-01",
+      "highlights": [
+        "Built a Rust-based physics simulator using Bevy & Rapier"
+      ]
+    }
+  ],
+  "projects": [
+    {
+      "name": "1st Place @ PushQuantum Hackathon - QAOA",
+      "url": "https://lnkd.in/p/eE-NfnXd",
+      "highlights": [],
+      "roles": []
+    },
+    {
+      "name": "<a href='https://github.com/Teoneag/CoinSky'>CoinSky</a> (crypto wallet) & <a href='https://github.com/Teoneag/Jarvis-2'>Jarvis</a> (assistant: Alexa, Todoist, Notion) - Flutter Firebase",
+      "highlights": [],
+      "roles": []
+    },
+    {
+      "name": "GDB Driver for Java - Java library for easier GDB debugging",
+      "description": "",
+      "url": "https://github.com/Teoneag/GDB-Driver-for-Java",
+      "highlights": [],
+      "roles": []
+    },
+    {
+      "name": "Ultimate Tic-Tac-Toe in Assembly x86_64",
+      "url": "https://github.com/Teoneag/Ultimate-Tic-Tac-Toe-Assembly",
+      "highlights": [],
+      "roles": []
+    }
+  ],
+  "skills": [
+    {
+      "name": "Programming languages & Frameworks",
+      "keywords": [
+        "Dart (Flutter, Firebase)",
+        "Java (Spring Boot, JavaFX)",
+        "Python",
+        "Kotlin (Spring Boot)",
+        "Go (Fx)",
+        "TypeScript (React, Fusion.js, Next.js, Supabase)",
+        "Rust (Bevy, Rapier)",
+        "C++ (Arduino, OpenGL)",
+        "Scala, Haskell, Agda",
+        "Assembly (x86_64)",
+        "HTML, CSS, JavaScript",
+        "SQL"
+      ]
+    },
+    {
+      "name": "Other Tools & Platforms",
+      "keywords": [
+        "Git, GitHub, GitLab, Phabricator",
+        "Playwright, Appium",
+        "Microsoft Azure",
+        "Docker"
+      ]
+    }
+  ],
+  "interests": [
+    {
+      "name": "Robotics"
+    },
+    {
+      "name": "Aeromodelling"
+    },
+    {
+      "name": "Bouldering"
+    },
+    {
+      "name": "Chess"
+    },
+    {
+      "name": "Skiing"
+    }
+  ],
+  "publications": [
+    {
+      "name": "Beyond the Face: A Taxonomy of Situation Context Cues in Audio-Visual Emotion Perception",
+      "publisher": "Bachelor Thesis (BSc), Delft University of Technology (EEMCS)",
+      "releaseDate": "2024-07-01",
+      "url": "https://resolver.tudelft.nl/uuid:afa10467-9437-4b84-bc45-8f735b9883a1",
+      "summary": "Bachelor's Thesis: Established a 3-pillar taxonomy of situation context (Objective Environment, Social Array, Semantic/Narrative Information) through a systematic literature review to structure context-aware affective computing models."
+    },
+    {
+      "name": "How Expert Consultation Affects Creativity: The Role of Expert Input in Early Stage Innovation",
+      "publisher": "CIJ (CERN IdeaSquare Journal of Experimental Innovation)",
+      "releaseDate": "2025-12-01",
+      "url": "https://e-publishing.cern.ch/index.php/CIJ/article/view/1787",
+      "summary": "Co-authored empirical research on expert input in early-stage innovation following participation in the TU Delft CERN IdeaSquare Summer School."
+    }
+  ],
+  "-languages": [
+    {
+      "language": "English",
+      "fluency": "Fluent"
+    },
+    {
+      "language": "Romanian",
+      "fluency": "Native"
+    }
+  ],
+  "volunteer": [],
+  "awards": [],
+  "references": [],
+  "meta": {
+    "canonical": "https://raw.githubusercontent.com/jsonresume/resume-schema/v1.0.0/sample.resume.json",
+    "version": "33",
+    "lastModified": "2026-12-05T13:24:50.768Z",
+    "theme": "jsonresume-theme-teon-parsable-1"
+  }
+}

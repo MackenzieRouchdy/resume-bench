@@ -1,0 +1,434 @@
+{
+  "basics": {
+    "name": "Josef Doornink",
+    "label": "Senior SRE/Platform Engineer",
+    "resumeLabel": "Senior SRE and AI Infrastructure Engineer",
+    "email": "jdoorarg@gmail.com",
+    "phone": "1.503.927.0358",
+    "location": "Portland, Oregon",
+    "url": "https://jdoornink.github.io/",
+    "summary": "Senior SRE/Platform Engineer with 10+ years of experience building reliable cloud infrastructure, Kubernetes platforms, observability systems, and deployment automation, now specializing in AI/ML systems. Currently developing telemetry and evaluation infrastructure for a production agentic platform using OpenTelemetry, New Relic, and Langfuse. CKS/CKA certified, with an earlier decade in FDA-cleared medical hardware that produced 10 peer-reviewed publications and two U.S. patents and shaped a rigorous approach to reliability in complex systems.",
+    "profiles": [
+      {
+        "network": "LinkedIn",
+        "username": "josefdoornink",
+        "url": "https://www.linkedin.com/in/josefdoornink/"
+      },
+      {
+        "network": "GitHub",
+        "username": "JDoornink",
+        "url": "https://github.com/JDoornink"
+      }
+    ]
+  },
+  "work": [
+    {
+      "company": "Trimble",
+      "position": "Lead Site Reliability Engineer",
+      "startDate": "Jan 2019",
+      "endDate": "Present",
+      "summary": "",
+      "highlights": [
+        "Leading the observability and evaluation architecture for a production .NET-based AI financial assistant, instrumenting agent workflows with OpenTelemetry and integrating New Relic and Langfuse to provide performance, reliability, and quality metrics across a 25+ engineer organization.",
+        "Architected and operated AKS production environments supporting 30+ microservices, 14K+ daily requests, and a 99.9% uptime SLA for an HRIS product generating $8.3M+ in ARR and 43% YoY growth.",
+        "Implemented New Relic distributed tracing and service-level monitoring, improving visibility across distributed systems and reducing mean time to resolution by 50%.",
+        "Automated infrastructure and operational workflows using Python and Go, eliminating 80+ hours of monthly manual work and increasing deployment velocity by 3x.",
+        "Built an Azure DevOps release orchestration workflow for 15+ microservices across five to seven environments, simplifying version selection, coordinating multi-service deployments, and providing a consistent rollback mechanism.",
+        "Led Kubernetes capacity planning and scaling strategies that supported a 200% increase in production traffic without compromising platform reliability.",
+        "Managed 100+ Azure cloud resources through Terraform and implemented Kubernetes security controls supporting SOC 2 compliance."
+      ]
+    },
+    {
+      "company": "Trimble",
+      "position": "Software Developer II",
+      "startDate": "Oct 2018",
+      "endDate": "Jan 2019",
+      "summary": "",
+      "highlights": [
+        "Developed .NET and Angular SaaS applications and helped migrate legacy on-premises products to Azure, contributing to Trimble’s transition toward cloud-based delivery."
+      ]
+    },
+    {
+      "company": "Trimble",
+      "position": "Software Developer I",
+      "startDate": "Mar 2018",
+      "endDate": "Oct 2018",
+      "summary": "",
+      "highlights": [
+        "Built and optimized RESTful APIs for multi-tenant applications serving thousands of users, with a focus on performance, scalability, and tenant isolation."
+      ]
+    },
+    {
+      "company": "Onfulfillment",
+      "position": "Software Developer I",
+      "startDate": "Mar 2014",
+      "endDate": "Mar 2018",
+      "summary": "B2B marketing technology and global fulfillment company",
+      "highlights": [
+        "Engineered a multi-tenant B2B e-commerce and fulfillment platform using .NET, C#, and SQL Server, integrating third-party SaaS APIs to support customer ordering and fulfillment workflows.",
+        "Led the migration of a legacy codebase to a greenfield platform, improving application response times by 40% as measured through New Relic APM while increasing scalability and maintainability."
+      ]
+    },
+    {
+      "company": "Legacy Biomechanics Research Lab",
+      "position": "Biomechanical Research Engineer II",
+      "startDate": "Feb 2007",
+      "endDate": "Jan 2013",
+      "summary": "",
+      "highlights": [
+        "Led testing and product development for a multimillion-dollar NIH-funded research program advancing bone-fixation technologies and FDA-regulated medical devices.",
+        "Designed and executed biomechanical testing that contributed to 10 peer-reviewed publications and two U.S. patents."
+      ]
+    },
+    {
+      "company": "Google",
+      "position": "Quality Assurance Associate",
+      "startDate": "Sep 2006",
+      "endDate": "Nov 2007",
+      "summary": "",
+      "highlights": [
+        "Evaluated search-result relevance and digital advertising layouts, providing quality insights to distributed web development teams to improve accuracy and user experience."
+      ]
+    }
+  ],
+  "skills": [
+    {
+      "name": "AI Safety & Agent Infrastructure",
+      "level": "Advanced",
+      "keywords": [
+        "MCP Servers",
+        "OPA Gatekeeper",
+        "Human-in-the-Loop Gating",
+        "Agentic Workflows",
+        "LLM-Powered RCA",
+        "Eval Infrastructure",
+        "Drift Detection"
+      ]
+    },
+    {
+      "name": "GPU Infrastructure & LLM Serving",
+      "level": "Advanced",
+      "keywords": [
+        "vLLM",
+        "GPU Sizing & Capacity Planning",
+        "KV Cache Tuning",
+        "Model Quantization (AWQ)",
+        "KEDA / HPA Autoscaling",
+        "Inference Load Testing",
+        "GPU Node Pools (AKS)"
+      ]
+    },
+    {
+      "name": "MLOps & Distributed Training",
+      "level": "Advanced",
+      "keywords": [
+        "LLM Model Serving",
+        "ML Pipelines",
+        "Distributed Training Systems",
+        "Azure Machine Learning",
+        "Vertex AI",
+        "Model Finetuning Systems"
+      ]
+    },
+    {
+      "name": "Observability & Reliability",
+      "level": "Expert",
+      "keywords": [
+        "New Relic",
+        "Azure Monitor",
+        "Distributed Tracing",
+        "CI/CD Pipelines",
+        "GitHub Actions",
+        "Performance Profiling",
+        "Incident Response",
+        "Prometheus",
+        "Grafana",
+        "Azure DevOps",
+        "Langfuse"
+      ]
+    },
+    {
+      "name": "Core Technologies",
+      "level": "Advanced",
+      "keywords": [
+        "Kubernetes (AKS)",
+        "Docker",
+        "Terraform",
+        "Azure",
+        "AWS",
+        "GCP",
+        "Kafka",
+        "Python",
+        "Go/Golang",
+        "Bash",
+        "C#",
+        "SQL",
+        "Helm",
+        "YAML"
+      ]
+    }
+  ],
+  "projects": [
+    {
+      "name": "Reason Benefit AI Corporation, Lead MLOps Engineer",
+      "startDate": "Aug 2025",
+      "endDate": "Jan 2026",
+      "highlights": [
+        "Architected and built an AKS-based ML training and inference platform for an early-stage AI company, establishing the foundational cloud architecture required to move toward production.",
+        "Designed Azure resource-management patterns for distributed model training, balancing infrastructure cost, workload reliability, and research iteration speed.",
+        "Built automated training pipelines, validation checks, and reliability safeguards from the ground up, translating evolving research requirements into repeatable infrastructure that allowed the team to experiment faster."
+      ]
+    },
+    {
+      "name": "vLLM on Kubernetes: GPU Sizing & Autoscaling",
+      "highlights": [
+        "Deployed Qwen2.5-7B-Instruct-AWQ with vLLM across Azure A10 GPU nodes, creating a reproducible Kubernetes environment for cloud-based LLM inference.",
+        "Implemented event-driven autoscaling with KEDA and workload monitoring through Prometheus and Grafana, identifying and resolving scaling flaps caused by an unsuitable autoscaling signal.",
+        "Published a three-part Dev.to guide covering GPU selection based on model weights and KV-cache requirements, inference deployment, and reliable autoscaling."
+      ],
+      "url": "https://github.com/JDoornink/vLLM_on_K8s",
+      "articleUrl": "https://dev.to/josef_doornink_930b2caf1c/your-vllm-autoscaler-is-flapping-because-you-picked-the-wrong-signal-not-the-wrong-number-24lf",
+      "keywords": [
+        "vLLM",
+        "LLM Inference",
+        "GPU",
+        "KV Cache",
+        "AKS",
+        "KEDA Autoscaling",
+        "Quantization (AWQ)",
+        "Prometheus",
+        "Grafana"
+      ]
+    },
+    {
+      "name": "K8gentS, Guardrailed Kubernetes RCA Agent",
+      "highlights": [
+        "Built an agentic Kubernetes root-cause analysis tool that uses Gemini to diagnose cluster failures and recommend remediation actions.",
+        "Added code-enforced safety controls through confidence thresholds, human approval gates, RBAC, and OPA Gatekeeper policies, creating clear boundaries around AI-generated actions.",
+        "Exposed diagnostic capabilities through an MCP server and published the project on the official MCP Registry, with documented failure modes and confidence-calibration tradeoffs."
+      ],
+      "url": "https://github.com/JDoornink/K8gentS",
+      "registryUrl": "https://registry.modelcontextprotocol.io/?search=k8gents",
+      "keywords": [
+        "AI Safety",
+        "Kubernetes",
+        "MCP",
+        "OPA Gatekeeper",
+        "Gemini",
+        "Python"
+      ]
+    },
+    {
+      "name": "OmniSight-Core, Agent-Driven ML Reliability",
+      "highlights": [
+        "Built a multimodal semantic video search engine using CLIP embeddings and Qdrant, enabling natural-language queries such as “find a red truck at night.”",
+        "Instrumented model and system health using Prometheus and Evidently AI to detect performance degradation and embedding drift.",
+        "Integrated an LLM-based reliability agent that interprets monitoring signals and triggers retraining workflows through GitHub Actions, extending the guardrailed automation approach developed in K8gentS."
+      ],
+      "url": "https://github.com/JDoornink/OmniSight-Core",
+      "keywords": [
+        "LLM Agent",
+        "Self-Healing",
+        "CLIP",
+        "Vector Search",
+        "Drift Detection",
+        "Evidently AI",
+        "GKE",
+        "Python"
+      ]
+    },
+    {
+      "name": "Agent-Lint-CLI, Security Analysis for AI Agents",
+      "highlights": [
+        "Built and published a Python CLI that validates MCP servers and scans AI-agent implementations for security vulnerabilities.",
+        "Added configurable security levels and threshold-based failure conditions, enabling automated security enforcement within CI/CD pipelines.",
+        "Generated SARIF-compatible results for integration with existing code-scanning and security tools; released publicly on PyPI as Agent-Lint-CLI."
+      ],
+      "url": "https://github.com/JDoornink/agent-lint",
+      "pypiUrl": "https://pypi.org/project/agent-lint-cli/",
+      "keywords": [
+        "MCP",
+        "AI Safety",
+        "Eval Infrastructure",
+        "Python",
+        "CLI",
+        "Security",
+        "CI/CD"
+      ]
+    }
+  ],
+  "certifications": [
+    {
+      "name": "CNCF Certified Kubernetes Security Specialist (CKS)",
+      "issuer": "CNCF",
+      "date": "Mar 2024",
+      "badge": "/img/certificates/badge/CKS-New.png",
+      "url": "/img/certificates/josef-doornink-cks-certificate.pdf"
+    },
+    {
+      "name": "CNCF Certified Kubernetes Administrator (CKA)",
+      "issuer": "CNCF",
+      "date": "Jun 2021",
+      "badge": "/img/certificates/badge/CKA.png",
+      "url": "/img/certificates/josef-doornink-cka-certificate.pdf"
+    },
+    {
+      "name": "Machine Learning Specialization",
+      "issuer": "Stanford / Coursera",
+      "date": "Sep 2025",
+      "badge": "/img/certificates/badge/MachineLearning-Stanford.png",
+      "url": "/img/certificates/josef-doornink-machine-learning.pdf"
+    },
+    {
+      "name": "HashiCorp Certified Terraform Associate",
+      "issuer": "HashiCorp",
+      "date": "Jul 2022",
+      "badge": "/img/certificates/badge/Terraform.png",
+      "url": "/img/certificates/josef-doornink-terraform-certificate.pdf"
+    },
+    {
+      "name": "Microsoft Certified Azure Developer Associate",
+      "issuer": "Microsoft",
+      "date": "Aug 2019",
+      "badge": "/img/certificates/badge/AzureDevAssociate.png",
+      "url": "/img/certificates/josef-doornink-azure-certificate.pdf"
+    },
+    {
+      "name": "Production Machine Learning Systems",
+      "issuer": "Google Cloud / Coursera",
+      "date": "Apr 2026",
+      "badge": "/img/certificates/badge/VertexAI.svg",
+      "url": "/img/certificates/josef-doornink-production-machine-learning-systems.pdf"
+    }
+  ],
+  "education": [
+    {
+      "institution": "University of California, Davis",
+      "degree": "Master of Science in Biomedical Engineering",
+      "date": "2006"
+    },
+    {
+      "institution": "California State University, Chico",
+      "degree": "Bachelor of Science in Mechanical Engineering",
+      "date": "2003"
+    }
+  ],
+  "patents": [
+    {
+      "title": "Bone screw with multiple thread profiles for far cortical locking and flexible engagement to a bone (US10918430B2)",
+      "date": "Granted: February 2021",
+      "url": "https://patents.google.com/patent/US10918430B2/en",
+      "description": "Continuation patent for the far cortical locking bone screw. A bone screw with dual thread profiles enabling flexible engagement to the far cortex only, allowing dynamic fixation that promotes superior fracture healing."
+    },
+    {
+      "title": "Bone screw with multiple thread profiles for far cortical locking and flexible engagement to a bone (US9314286B2)",
+      "date": "Granted: April 2016",
+      "url": "https://patents.google.com/patent/US9314286B2/en",
+      "description": "A bone screw including a head, a shaft, and a tip. The shaft includes a first threaded section, a second threaded section, and an unthreaded section positioned between the first and second threaded sections. Designed to enable dynamic fixation."
+    },
+    {
+      "title": "Bone screw with multiple thread profiles... (US8740955B2)",
+      "date": "Granted: June 2014",
+      "url": "https://patents.google.com/patent/US8740955B2/en",
+      "description": "Original patent formulation for the orthopedic implant enabling far cortical locking via a flexible-engagement thread profile."
+    },
+    {
+      "title": "Scientific Exhibit Award of Excellence",
+      "description": "Awarded at the American Academy of Orthopaedic Surgeons (AAOS) 2010 Annual Meeting for the landmark exhibit: 'Effects of Construct Stiffness on Healing of Fractures Stabilized With Locking Plates' (Bottlang M., Doornink J., Fitzpatrick DC, Marsh JL, Augat P., von Rechenberg B., Lesser M., Madey SM).",
+      "date": "Awarded: 2010",
+      "url": "https://www.ovid.com/jnls/jbjsjournal/abstract/10.2106/jbjs.j.00780~effects-of-construct-stiffness-on-healing-of-fractures"
+    }
+  ],
+  "publications": [
+    {
+      "title": "Far cortical locking can reduce stiffness of locked plating constructs while retaining construct strength",
+      "authors": "M Bottlang, J Doornink, DC Fitzpatrick, SM Madey",
+      "journal": "The Journal of Bone and Joint Surgery (JBJS)",
+      "date": "2009",
+      "cited by": "301",
+      "isFirstAuthor": false,
+      "url": "https://journals.lww.com/jbjsjournal/fulltext/2009/08000/Far_Cortical_Locking_Can_Reduce_Stiffness_of.20.aspx"
+    },
+    {
+      "title": "A nonlocking end screw can decrease fracture risk caused by locked plating in the osteoporotic diaphysis",
+      "authors": "M Bottlang, J Doornink, GD Byrd, DC Fitzpatrick, SM Madey",
+      "journal": "The Journal of Bone and Joint Surgery (JBJS)",
+      "date": "2009",
+      "cited by": "121",
+      "isFirstAuthor": false,
+      "url": "https://journals.lww.com/jbjsjournal/fulltext/2009/03000/A_Nonlocking_End_Screw_Can_Decrease_Fracture_Risk.14.aspx"
+    },
+    {
+      "title": "Relative stability of conventional and locked plating fixation in a model of the osteoporotic femoral diaphysis",
+      "authors": "DC Fitzpatrick, J Doornink, SM Madey, M Bottlang",
+      "journal": "Clinical Biomechanics",
+      "date": "2009",
+      "cited by": "140",
+      "isFirstAuthor": false,
+      "url": "https://www.sciencedirect.com/science/article/pii/S0268003308003185"
+    },
+    {
+      "title": "Far cortical locking can improve healing of fractures stabilized with locking plates",
+      "authors": "M Bottlang, M Lesser, J Koerber, J Doornink, B von Rechenberg, P Augat, DC Fitzpatrick, SM Madey, JL Marsh",
+      "journal": "The Journal of Bone and Joint Surgery (JBJS)",
+      "date": "2010",
+      "cited by": "299",
+      "isFirstAuthor": false,
+      "url": "https://journals.lww.com/jbjsjournal/fulltext/2010/07070/far_cortical_locking_can_improve_healing_of.12.aspx"
+    },
+    {
+      "title": "Effects of construct stiffness on healing of fractures stabilized with locking plates",
+      "authors": "M Bottlang, J Doornink, TJ Lujan, DC Fitzpatrick, JL Marsh, P Augat, B von Rechenberg, M Lesser, SM Madey",
+      "journal": "The Journal of Bone and Joint Surgery (JBJS)",
+      "date": "2010",
+      "cited by": "246",
+      "isFirstAuthor": false,
+      "url": "https://journals.lww.com/jbjsjournal/fulltext/2010/12002/effects_of_construct_stiffness_on_healing_of.3.aspx"
+    },
+    {
+      "title": "Effects of hybrid plating with locked and nonlocked screws on the strength of locked plating constructs in the osteoporotic diaphysis",
+      "authors": "J Doornink, DC Fitzpatrick, S Boldhaus, SM Madey, M Bottlang",
+      "journal": "Journal of Trauma and Acute Care Surgery",
+      "date": "2010",
+      "cited by": "67",
+      "isFirstAuthor": true,
+      "url": "https://journals.lww.com/jtrauma/fulltext/2010/08000/Effects_of_Hybrid_Plating_With_Locked_and.25.aspx"
+    },
+    {
+      "title": "Far cortical locking enables flexible fixation with periarticular locking plates",
+      "authors": "J Doornink, DC Fitzpatrick, SM Madey, M Bottlang",
+      "journal": "Journal of Orthopaedic Trauma",
+      "date": "2011",
+      "cited by": "97",
+      "isFirstAuthor": true,
+      "url": "https://journals.lww.com/jorthotrauma/fulltext/2011/02001/far_cortical_locking_enables_flexible_fixation.6.aspx"
+    },
+    {
+      "title": "Biplanar fixation of a locking plate in the diaphysis improves construct strength",
+      "authors": "PJ Denard, J Doornink, D Phelan, SM Madey, DC Fitzpatrick, M Bottlang",
+      "journal": "Clinical Biomechanics",
+      "date": "2011",
+      "cited by": "32",
+      "isFirstAuthor": false,
+      "url": "https://www.sciencedirect.com/science/article/pii/S0268003310003359"
+    },
+    {
+      "title": "Rapid cVEMP and oVEMP responses elicited by a novel head striker and recording device",
+      "authors": "PA Wackym, JA Ratigan, JD Birck, SH Johnson, J Doornink, M Bottlang, SK Gardiner, FO Black",
+      "journal": "Otology & Neurotology",
+      "date": "2012",
+      "cited by": "31",
+      "isFirstAuthor": false,
+      "url": "https://journals.lww.com/otology-neurotology/fulltext/2012/10000/Rapid_cVEMP_and_oVEMP_Responses_Elicited_by_a.19.aspx"
+    },
+    {
+      "title": "Dynamic fixation of distal femur fractures using far cortical locking screws: a prospective observational study",
+      "authors": "M Bottlang, DC Fitzpatrick, D Sheerin, E Kubiak, R Gellman, C Vande Zandschulp, J Doornink, K Earley, SM Madey",
+      "journal": "Journal of Orthopaedic Trauma",
+      "date": "2014",
+      "cited by": "140",
+      "isFirstAuthor": false,
+      "url": "https://journals.lww.com/jorthotrauma/fulltext/2014/04000/Dynamic_Fixation_of_Distal_Femur_Fractures_Using.1.aspx"
+    }
+  ]
+}

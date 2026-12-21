@@ -1,0 +1,228 @@
+basics:
+  name: Brian Sinkovec
+  label: Software Engineer
+  image: ''
+  email: bsin1807@gmail.com
+  phone: ''
+  url: https://briansinkovec.dev
+  summary: A summary of brian…
+  location:
+    address: ''
+    postalCode: ''
+    city: Aachen
+    countryCode: DE
+    region: Germany
+  profiles:
+  - network: Website
+    icon: material-symbols:globe
+    title: briansinkovec.dev
+    url: https://briansinkovec.dev
+  - network: GitHub
+    icon: fa6-brands:github
+    title: Github
+    url: https://www.github.com/sinkovec
+  - network: LinkedIn
+    icon: fa6-brands:linkedin
+    title: LinkedIn
+    url: https://linkedin.com/in/brian-sinkovec
+
+work:
+- company: "]init[ AG für digitale Kommunikation"
+  url: https://init.de/en
+  positions:
+  - name: Senior DevOps Engineer
+    startDate: 2024-06-01
+  summary: Contributing to the german public sector digitization in the area of DevOps and automation within the cloud and on premise.
+  highlights:
+  - Designing and implementing automated CI/CD golden path pipelines for multiple development teams working with various technologies including Maven, Node, Docker, Helm, Kubernetes
+  - Leading, documenting, and guiding developers for standardized best practices, e.g., versioning, Git workflows, processes
+  - Initiating development of an internal development platform to provide developer self-services
+  - Troubleshooting and remediating infrastructure-related incidents and bugs
+  - Supporting engineers adopting ArgoCD and GitOps flow to deploy their apps to OKD and RKE2
+  - Coordinating and mentoring junior and professional developers to DevOps best practices
+  tags:
+  - Kubernetes
+  - OKD
+  - Docker
+  - Gitlab
+  - Jenkins
+  - Azure DevOps
+  - Bash
+  - Linux
+  - Harbor
+  - ArgoCD
+  - Helm
+  - Azure
+  - Prometheus
+  - Grafana
+  - Graylog
+  - SAST
+  - SCA
+  - Maven
+  - Java
+  - Spring Boot
+- company: Arvato Systems GmbH
+  url: https://arvato-systems.com
+  positions:
+  - name: Software Engineer
+    startDate: 2023-02-01
+    endDate: 2024-05-31
+  summary: Built and maintained features to improve customer and developer experience for a CoreMedia CMS platform hosted on Microsoft Azure.
+  highlights:
+  - Developed automated deployments of API Gateways (APIM) configurations with APIOps
+  - Automated management of Kubernetes secrets using secrets store CSI driver and Keyvault
+  - Designed and implemented platform services to share technical documents and related products between sales and customers
+  tags:
+  - Java
+  - Spring Boot
+  - OpenAPI
+  - Azure
+  - Azure Api Mangement
+  - Azure Java SDK
+  - Jenkins
+  - Docker
+  - Kubernetes
+  - Helm
+  - Azure Keyvault
+  - Azure DevOps
+  - CoreMedia
+  - OWASP Dependency Check
+- company: 
+  url: 
+  positions:
+  - name: Early Career | Software Developer
+    startDate: 2016-09-01
+    endDate: 2023-01-31
+  summary: Gained practical experience as working student at various companies during B.Sc./M.Sc. studies. 
+  highlights:
+  - Developed full-stack applications (Java, Spring Boot) and initiated CI/CD automations
+  - Gained foundational experience in Kubernetes, DevOps, and cloud workloads
+
+education:
+- institution: iSAQB®
+  url: https://www.isaqb.org/
+  area: Certified Professional for Software Architecture
+  degree: Foundation Level
+  endDate: 2025-05-19
+  highlights:
+  - Foundational knowledge about software architecture design
+  - Documentation, decision-making, and tradeoff analysis methodologies
+- institution: RWTH Aachen University
+  url: https://rwth-aachen.de/
+  area: Computer Science
+  degree: M.Sc.
+  startDate: 2019-10-01
+  endDate: 2023-01-31
+  score: with distinction (1,1); ECTS-grading A
+  thesis: Towards a software engineering view of security for microservice-based applications
+  courses:
+  - IT-Security
+  - Network Security
+  - Security Lab
+  - Advanced Internet Technology
+  - Object-oriented Software Construction
+  - Software Project Management
+  - Software Language Engineering
+  - Operations Research
+  - Functional Programming
+  - Compiler Construction
+  - Complexity Theory
+- institution: FH Aachen - University of Applied Sciences
+  url: https://fh-aachen.de/
+  area: Scientific Programming
+  degree: B.Sc.
+  startDate: 2016-09-01
+  endDate: 2019-08-31
+  score: good (1,5); ECTS-grading B+
+  thesis: Generating time-synchronous, distributed component & connector architectures
+  description: Dual study program (MATSE apprenticeship)
+  courses:
+  - Software Engineering
+  - Algorithms & Data structures
+  - Java
+  - Database Theory
+  - Analysis
+  - Linear Algebra
+  - Data Anaylsis
+  - Data Science
+  - C++
+  - Android Development
+  - Component-based Software Engineering
+
+projects:
+- title: Kubernetes homelab
+  repo: sinkovec/homelab
+  url: https://github.com
+  summary: A self-hosted Talos Linux Kubernetes cluster running open-source apps for personal use.
+  highlights:
+  - Built on GitOps principles using FluxCD, Helm, Kustomize, and Terraform
+  - Integrated OIDC authentication with Authentik to kube-apiserver and hosted apps
+  - Continuous monitoring, policy and security auditing with Prometheus, Kyverno, Trivy
+  - RDBMS with CloudNativePG, scheduled database and volume backups to S3 using k8up
+  - Automated and continuous patching with Renovate bot
+  tags:
+
+
+skills:
+- category: Cloud & Infrastructure
+  icon: codicon:cloud
+  tags:
+  - Kubernetes
+  - Docker
+  - Linux
+  - Azure
+  - Helm
+  - Kustomize
+  - Terraform
+  - ArgoCD
+  - Flux
+  - Rancher
+  - Harbor
+  - Trivy
+  - Nginx
+  - Kyverno
+  - Prometheus
+  - Grafana
+  - Keyvault
+  - Sealed Secrets
+- category: CI/CD
+  icon: codicon:rocket
+  tags:
+  - Gitlab CI
+  - Azure DevOps
+  - Jenkins
+  - Github Actions
+  - Sonarqube
+  - Renovate
+- category: Programming
+  icon: codicon:code
+  tags:
+  - Bash
+  - Python
+  - Java
+  - TypeScript
+  - Git
+  - Spring Boot
+  - Nuxt
+  - Tailwind
+  - FastAPI
+  - Maven
+  - OIDC
+  - Postgres
+  - MongoDB
+- category: Principles
+  icon: codicon:lightbulb-empty
+  tags:
+  - DevSecOps
+  - GitOps
+  - IaC
+  - Architecture
+  - Clean Code
+  - arc42
+  - Scrum
+  - Kanban
+- category: Languages
+  icon: codicon:globe
+  tags:
+  - English
+  - German

@@ -1,0 +1,130 @@
+# Save as: Arik_Rahman_CV.yaml
+# Build: rendercv render Arik_Rahman_CV.yaml
+
+design:
+  # theme: engineeringresumes
+  theme: moderncv
+# The built-in design.theme values are: classic (default), engineeringclassic, engineeringresumes, moderncv, and sb2nov.
+cv:
+  name: Arik Rahman
+  phone: "+1 832-709-3931"
+  email: arik@tamu.edu
+
+  social_networks:
+    - network: LinkedIn
+      username: arikrahman
+    - network: GitHub
+      username: arikrahman
+
+  sections:
+    Education:
+      - institution: Texas A&M University
+        area: College of Engineering - Electronic Systems Engineering Technology
+        degree: Bachelor's of Science
+        start_date: 2021-08
+        end_date: 2025-12
+        # summary: "GPA: 3.05"
+        highlights:
+          - "Minor in Cybersecurity, seeking Service for Scholarship (SFS)."
+          - "CLDP cohort member (Senior Military College DoD Cyber Leader Development Program)."
+          - "VICEROY recipient (National cybersecurity program)."
+
+    Experience:
+      - company: "AI Integrated mmWave Weapon Scanner"
+        position: "Software Engineer"
+        summary: "Matlab, TI mmWave Studio"
+        start_date: 2025-01
+        end_date: 2025-12
+        highlights:
+          - "Built a holistic security apparatus consisting of a gantry system and proprietary TI mmWave sensors."
+          - "Synchronized a controls system with an ML-assisted heatmap generation framework."
+
+      - company: "Title-Close"
+        position: "Software Engineer"
+        summary: ".NET, MySQL, Flutter, Dart"
+        start_date: 2024-06
+        end_date: 2024-08
+        highlights:
+          - "Created a responsive website for a title closing company."
+          - "Created a corresponding app via WebView and published to the App Store."
+          - "Secured connection between gateway and the database."
+
+      - company: TEES Cybersecurity Center
+        position: Threat Analyst
+        location: College Station, TX
+        start_date: 2022-06
+        end_date: 2024-05
+        highlights:
+          - "Orchestrated automated dynamic analysis in Xen Orchestrated operating systems."
+          - "Developed in-house scientific gateway with public-facing API hosted at the Texas A&M Cyber Range."
+          - "Collaborated with a small team on GitHub using a Scrum workflow."
+          - "Processed thousands of malware samples for dynamic analysis."
+
+      - company: Texas A&M Dept. of Computer Science & Engineering
+        position: Teaching Assistant
+        location: College Station, TX
+        start_date: 2023-09
+        end_date: 2023-12
+        highlights:
+          - "Responsible for instruction of C++ to hundreds of computer science students."
+          - "Checked students’ work and planned effective instruction."
+
+      - company: "Phantom Invent"
+        position: "Product Design Lead"
+        summary: "United States Armored Corps ITN Upgrade"
+        start_date: 2023-12
+        end_date: 2024-01
+        highlights:
+          - "Addressed high power draw from an integrated tactical network (ITN) reducing armored corps battery life."
+          - "Worked alongside military professionals to deliver a winning product."
+
+      - company: Association of Former Students
+        position: Aggie Network Ambassador
+        location: College Station, TX
+        start_date: 2022-08
+        end_date: 2023-01
+        highlights:
+          - "Developed soft skills such as rapport-building and effective communication."
+          - "Connected with hundreds of former students."
+
+    Projects:
+      - name: "Nixwig (Bitwig Studio for NixOS)"
+        date: "2025-01 - Present"
+        highlights:
+          - "Maintainer of [Nixwig](https://github.com/ArikRahman/Nixwig), a flake-based configuration enabling Bitwig 6 beta compatibility on NixOS."
+          - "Patched proprietary dependencies and configured Nix derivations to ensure stable audio engine performance."
+          - "Resolved dynamic linking and windowing GUI issues for VST plugins in a pure Nix environment with flakes"
+
+      - name: "Dorion NixOS Maintainer"
+        date: "2025-01 - Present"
+        highlights:
+          - "NixOS upstream package maintainer for [Dorion](https://github.com/SpikeHD/Dorion"
+          - "Maintainer for the popular Rust based Discord refactor"
+
+      - name: "Godot Nim Maintainer"
+        date: "2024-08 - Present"
+        highlights:
+          - "Community Maintainer for [gdext-nim](https://github.com/godot-nim/gdext-nim), the Nim GDExtension library for Godot 4."
+          - "Maintained the community forums and contributed landing page documentation updates"
+
+    Activities & Societies:
+      - name: "CLDP"
+        summary: "Cyber Leader Development Program"
+        date: "Sept 2023 - Fall 2024"
+        highlights:
+          - "Selected for a limited cohort of 20 to pursue cybersecurity initiatives (for example DEFCON, Security+)."
+          - "Pursued DoD-8570 certifications and coursework to prepare for federal placement."
+
+      - name: "DEEP"
+        summary: "Discovery, Exploration, and Enjoyment of Physics"
+        start_date: 2023-01
+        end_date: 2025-08
+        highlights:
+          - "Demonstrated spring oscillation without springs; learned CAD to design the physical demonstration."
+          - "Replicated signal manipulation on NFC and sub-GHz spectrums and jammed Bluetooth communications."
+
+    Technical Skills:
+      - bullet: "**Coursework:** Data Structures and Algorithms, Electromagnetics in High Frequency Systems, Advanced Network Systems and Security, Control Systems, IoT."
+      - bullet: "**Certifications:** AWS Cloud-Practitioner CLF-C02, [CompTIA Security+ SY0-701](https://cp.certmetrics.com/comptia/en/public/verify/credential/29P4SYG50EREK22J)"
+      - bullet: "**Languages:** Matlab, Java/Clojure, Python, SQL, Dart, Nix, Lisp; English (SAT 760/800)."
+      - bullet: "**Dev Tools:** Emacs, Linux (NixOS), Git, Zsh"
