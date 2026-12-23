@@ -1,0 +1,147 @@
+\documentclass[10pt,letterpaper]{article}
+
+\usepackage[margin=0.58in]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage{microtype}
+\usepackage{enumitem}
+\usepackage{titlesec}
+\usepackage[hidelinks]{hyperref}
+\usepackage{xcolor}
+
+\input{glyphtounicode}
+\pdfgentounicode=1
+
+\pagestyle{empty}
+\setlength{\parindent}{0pt}
+\setlength{\tabcolsep}{0pt}
+\urlstyle{same}
+\raggedright
+\hypersetup{
+  pdftitle={Hongzhe Xie Resume},
+  pdfauthor={Hongzhe Xie},
+}
+
+\definecolor{accent}{HTML}{17365D}
+\titleformat{\section}
+  {\normalsize\bfseries\color{accent}}
+  {}{0pt}{\MakeUppercase}[\vspace{-2pt}\color{accent}\titlerule]
+\titlespacing*{\section}{0pt}{7pt}{4pt}
+
+\setlist[itemize]{
+  leftmargin=1.25em,
+  label=\textbullet,
+  itemsep=1.5pt,
+  parsep=0pt,
+  topsep=2pt,
+  partopsep=0pt
+}
+
+\newcommand{\resumeEntry}[4]{%
+  \begin{tabular*}{\textwidth}{@{\extracolsep{\fill}}lr}
+    \textbf{#1} & \textbf{#2} \\
+    \textit{#3} & \textit{#4}
+  \end{tabular*}\vspace{-2pt}
+}
+
+
+\begin{document}
+
+% ---------- Header ----------
+% To add your website, insert this after the LinkedIn entry below:
+%   \;|\; \href{https://hongzhexie.com}{hongzhexie.com}
+\begin{center}
+  {\fontsize{20}{22}\selectfont\textbf{HONGZHE XIE}}\\[-1pt]
+  {\small
+    [phone redacted] \;|\;
+    \href{mailto:[email redacted]}{[email redacted]} \;|\;
+    \href{https://github.com/MacroXie04}{github.com/MacroXie04} \;|\;
+    \href{https://www.linkedin.com/in/hongzhexie/}{linkedin.com/in/hongzhexie}
+  }
+\end{center}
+\vspace{-7pt}
+
+% ---------- Education ----------
+% Add GPA if it is above ~3.5, e.g.:  {B.S. Computer Science and Engineering \;|\; GPA 3.8/4.0}
+\section{Education}
+\resumeEntry
+  {University of California, Davis}
+  {Expected May 2028}
+  {}
+  {Davis, CA}
+
+\resumeEntry
+  {University of California, Merced}
+  {}
+  {Computer Science and Engineering \;|\; Major GPA 3.992/4.0}
+  {Merced, CA}
+
+% ---------- Experience ----------
+\section{Experience}
+\resumeEntry
+  {Full-Stack Software Engineer}
+  {Oct 2025--Present}
+  {School of Engineering, University of California, Merced}
+  {Merced, CA}
+\begin{itemize}
+  \item Architected and now operate the program's official production platform (Django REST Framework, React 19 + TypeScript + Vite), which runs partner intake, team matching, and milestone tracking for capstone collaborations between industry sponsors and student teams.
+  \item Built the platform's block-based CMS, registration flow, barcode ticketing, and check-in, giving staff an auditable trail of every administrative action.
+  \item Designed a dual-tier agentic workflow separating authenticated admin operations from read-only public event queries, isolated by RBAC, bounded context, per-IP token budgets, and privilege-escalation guards.
+  \item Built an AI-assisted phishing detector validating SPF/DKIM/DMARC and sender alignment plus punycode, typosquat, and URL heuristics, with Amazon Bedrock review over a deterministic rules-only fallback.
+  \item Mentor undergraduate teams on scoping, system design, and code review, holding student work to production standards for industry sponsors.
+\end{itemize}
+
+\resumeEntry
+  {Computer Vision / AI Engineering Intern}
+  {Jul 2023--Oct 2023}
+  {China Academy of Building Research}
+  {Shanghai, China}
+\begin{itemize}
+  \item Built a Python semantic-segmentation pipeline that identifies deployable rooftop photovoltaic area in aerial imagery of rural villages.
+  \item Annotated and curated the training dataset, then converted segmented rooftop area into estimated annual solar generation capacity.
+\end{itemize}
+
+% ---------- Projects ----------
+\section{Selected Projects}
+
+% Repo: github.com/MacroXie04/TokenRouter
+\resumeEntry
+  {TokenRouter}
+  {2026}
+  {Go, React, OpenAI/Anthropic/Google APIs, GORM, Redis, Casbin, Docker}
+  {}
+\begin{itemize}
+  \item Built an OpenAI-compatible LLM gateway that converts between provider protocols, routes by priority and weight with failure-aware retries, and reserves and settles token quotas concurrency-safely.
+  \item Hardened relay and control planes with SSRF-safe outbound dialing, JWT refresh rotation with replay detection, Casbin RBAC, and WebAuthn/TOTP step-up verification; validated quota accounting under race-condition tests.
+\end{itemize}
+
+% Repo: github.com/MacroXie04/MobileID
+\resumeEntry
+  {MobileID}
+  {2025--2026}
+  {Python, Django, Vue, PostgreSQL, DynamoDB, Docker, GitHub Actions}
+  {}
+\begin{itemize}
+  \item Built a Django/Vue identity platform for PDF417 barcode generation, profile management, and device-aware sessions on PostgreSQL and DynamoDB.
+  \item Layered authentication defenses: HTTP-only cookie JWTs, CSRF validation, refresh-token rotation and blacklisting, immediate session revocation, and Argon2 hashing.
+  \item Gated CI on Bandit, Safety, Trivy, and dependency audits at a 70\% coverage floor, plus Playwright E2E suites and Docker/Vite build validation.
+\end{itemize}
+
+% ---------- Skills ----------
+\section{Technical Skills}
+{\small
+\textbf{Languages:} Python, Go, C/C++, TypeScript/JavaScript, SQL \\
+\textbf{Web \& Data:} Django REST Framework, React, Vue, Vite, PostgreSQL, MySQL, DynamoDB, Redis \\
+\textbf{AI \& Agents:} Google ADK, Gemini, Amazon Bedrock, agent orchestration, structured tool calling, LLM application security \\
+\textbf{Security:} WebAuthn/FIDO2, TOTP/MFA, JWT/OAuth, RBAC (Casbin), CSRF/XSS/SSRF mitigation, rate limiting, audit logging; CodeQL, Bandit, Trivy, Gitleaks \\
+\textbf{Cloud, DevOps \& Testing:} AWS (ECS Fargate, Amplify, S3, SES, CloudWatch), GCP, Docker, Nginx, GitHub Actions, CI/CD, Playwright
+}
+
+% ---------- Additional ----------
+\section{Additional}
+{\small
+\textbf{Programs:} Citigroup Financial Investment Analysis Training Program, Shanghai (Jul 2023) --- selective cohort; built Excel and Python models for company-performance analysis. \\[2pt]
+\textbf{Conferences:} Google Cloud Next 2026; Google I/O 2025; Microsoft AI Day 2024.
+}
+
+\end{document}

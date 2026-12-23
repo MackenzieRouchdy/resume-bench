@@ -1,0 +1,200 @@
+% Kanit Mann - Resume
+% Content source: D:/20-projects/scratch/kanit-updated-resume-2026-12-15.md (pasted by user 2026-12-15).
+% Build: .\scripts\resume\build.ps1   (pdflatex / MiKTeX; see scripts/resume/README.md)
+\documentclass[10pt,letterpaper]{article}
+
+\usepackage[letterpaper,left=0.62in,right=0.62in,top=0.5in,bottom=0.5in]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{XCharter}
+\usepackage[scaled=0.93]{helvet}
+\usepackage{microtype}
+\DisableLigatures{encoding = T1, family = *}
+\usepackage{xcolor}
+\usepackage{enumitem}
+\usepackage{titlesec}
+\usepackage{needspace}
+\usepackage{xurl}
+\usepackage[hidelinks]{hyperref}
+
+\definecolor{ink}{HTML}{1A1A1A}
+\definecolor{navy}{HTML}{173A5E}
+\definecolor{slate}{HTML}{4B5563}
+
+\hypersetup{
+  colorlinks=true,
+  linkcolor=navy,
+  urlcolor=navy,
+  pdftitle={Kanit Mann - Resume},
+  pdfauthor={Kanit Mann},
+  pdfsubject={Resume: Associate Forward Deployed Engineer},
+  pdfkeywords={Forward Deployed Engineer, AI, LLM, MCP, RAG, Machine Learning, Cloud, GCP, AWS, Python}
+}
+
+% Display URL that never hyphenates or wraps mid-address.
+\newcommand{\link}[2]{\href{#1}{\mbox{#2}}}
+
+\pagestyle{empty}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{0pt}
+\setlength{\emergencystretch}{1.5em}
+\tolerance=1200
+
+% Section headings: uppercase, navy, thin rule underneath.
+\titleformat{\section}
+  {\sffamily\bfseries\fontsize{10.2}{12}\selectfont\color{navy}}
+  {}{0pt}{}
+  [\vspace{-3pt}{\color{navy}\rule{\linewidth}{0.75pt}}]
+\titlespacing*{\section}{0pt}{8.5pt plus 2pt minus 2pt}{4.5pt}
+
+\setlist[itemize]{leftmargin=1.25em,labelsep=0.42em,topsep=1.5pt,itemsep=1.1pt,parsep=0pt,partopsep=0pt}
+\renewcommand{\labelitemi}{\textcolor{navy}{\raisebox{0.12ex}{\scriptsize\textbullet}}}
+
+% Role header: company + dates, then role + engagement context.
+\newcommand{\role}[4]{%
+  \needspace{6\baselineskip}%
+  \noindent{\sffamily\bfseries\fontsize{11.2}{13.2}\selectfont\color{ink}#1}\hfill{\sffamily\bfseries\fontsize{9}{11}\selectfont\color{navy}#2}\par
+  \vspace{1pt}%
+  \noindent{\itshape\fontsize{10.2}{12.2}\selectfont #3}\hfill{\fontsize{8.8}{10.8}\selectfont\color{slate}#4}\par
+  \vspace{2pt}%
+}
+
+% Small supporting fact line (Client need, Architecture, Outcome, Evidence, Artifacts, links).
+\newcommand{\meta}[2]{%
+  \vspace{1.6pt}%
+  \noindent{\fontsize{9.2}{11.3}\selectfont\color{slate}\textbf{\color{navy}#1:} #2}\par
+}
+
+% Project header (compact): name + type on one line, stack right-aligned.
+\newcommand{\project}[3]{%
+  \needspace{4\baselineskip}%
+  \noindent{\sffamily\bfseries\fontsize{10.8}{12.8}\selectfont\color{ink}#1}\;{\itshape\fontsize{9.6}{11.6}\selectfont\color{navy}\textemdash\ #2}\hfill{\fontsize{8.8}{10.8}\selectfont\color{slate}#3}\par
+  \vspace{2.6pt}%
+}
+
+% Project header (wide): name + stack on one line, type on the next.
+\newcommand{\projectwide}[3]{%
+  \needspace{5\baselineskip}%
+  \noindent{\sffamily\bfseries\fontsize{10.8}{12.8}\selectfont\color{ink}#1}\hfill{\fontsize{8.8}{10.8}\selectfont\color{slate}#3}\par
+  \vspace{1pt}%
+  \noindent{\itshape\fontsize{9.6}{11.6}\selectfont\color{navy}#2}\par
+  \vspace{2.2pt}%
+}
+
+\begin{document}
+\color{ink}
+
+% ------------------------------------------------------------------ Header
+\begin{center}
+  {\sffamily\bfseries\fontsize{26}{28}\selectfont\color{navy}\textls[80]{Kanit Mann}}\par
+  \vspace{4pt}
+  {\sffamily\bfseries\fontsize{11}{13}\selectfont Associate Forward Deployed Engineer}\par
+  \vspace{5pt}
+  {\fontsize{9}{11.5}\selectfont
+    Princeton, NJ \;\textbar\; [phone redacted] \;\textbar\; \href{mailto:[email redacted]}{\mbox{[email redacted]}} \;\textbar\; \link{https://kanitmann.com}{kanitmann.com}\par
+    \vspace{1.5pt}
+    \link{https://github.com/kanitmann01}{github.com/kanitmann01} \;\textbar\; \link{https://linkedin.com/in/kanitmann}{linkedin.com/in/kanitmann}\par}
+\end{center}
+\vspace{-2pt}
+
+% ------------------------------------------------------------------ Summary
+\section{EXECUTIVE SUMMARY}
+Associate Forward Deployed Engineer at Momentuum Blue, building AI systems for enterprise clients: multi-agent platforms and the MCP servers that let agents act on client systems. MS in Data Science (University of Arizona, May 2026) with 2.5 years building production cloud and data systems: phishing detection at about 96\% accuracy on an evaluation set, and a migration of 2,000+ live servers from on-prem to GCP that cut infrastructure cost by an estimated 30\% at a 99.9\% uptime SLA.
+
+% ------------------------------------------------------------------ Skills
+\section{AI-LINKED TECHNICAL SKILLS}
+\textbf{Languages \& Engineering:} Python, TypeScript, C++, SQL, Django, mypy, Ruff, Node.js, JavaScript, REST APIs, Linux, Unix, VMware\par
+\textbf{AI / ML Frameworks:} TensorFlow, PyTorch, Hugging Face Transformers, CrewAI, LangChain, LLM APIs, RAG (retrieval-augmented generation) with vector search, BERT, FastText, XGBoost, LightGBM\par
+\textbf{Data, Cloud \& MLOps:} AWS, Azure, GCP, Docker, PostgreSQL, Snowflake, Spark, Kafka, dbt, Tableau\par
+\textbf{AI-Native Delivery:} AI coding agents (Cursor, Claude Code, ZCode), Personalized AI Harness (Hermes), LLM application deployment\par
+
+% ------------------------------------------------------------------ AI Expertise
+\section{AI EXPERTISE}
+\textbf{LLM \& Agentic Systems:} MCP; RAG pipelines (local Ollama + pgvector; enterprise RAG / hybrid retrieval); multi-agent systems (CrewAI); human approval gates on sensitive actions; audit logs of every tool call.\par
+\textbf{Evaluation \& Trust:} Accuracy reported on held-out data, separate from operating scale; evaluation spans architecture, data pipelines, backend services, and agent systems.\par
+\textbf{Adaptation \& Efficiency:} Adaptive between layers as the work needs: cloud, ML models, and database design.\par
+
+% ------------------------------------------------------------------ Experience
+\section{PROFESSIONAL EXPERIENCE}
+
+\role{Momentuum Blue}{08/2026 -- Present}{Associate Forward Deployed Engineer}{Enterprise AI delivery \textperiodcentered{} Hi-Tech, cross-industry enterprise AI}
+{\small\color{slate}\textit{Client need:} Enterprise clients need production AI with provable cost, latency, and business value, not demo-grade prototypes.\par}
+\begin{itemize}
+  \item Build MCP servers that connect agents to client systems and multi-agent orchestration frameworks clients run in production, with the model and data store behind thin adapters that swap without a rewrite.
+  \item Pair prompt caching with models served locally on Ollama to cut inference cost and keep client data inside the client network.
+  \item Log every agent tool call for audit and require human approval before sensitive actions.
+  \item Wrote a golden test set and a CI gate that blocks agent releases when pass rates drop.
+  \item Walk client teams through designs with a one-page flowchart and state cost and latency tradeoffs in plain terms.
+\end{itemize}
+\meta{AI / Technical Architecture}{MCP servers; LLM APIs with prompt caching; local LLM serving on Ollama with fallback; multi-agent orchestration frameworks; tool-call audit logging; adapter interfaces for model and data-store portability}
+\meta{Outcome / Evidence}{Excellent standing with leadership, evident in internal evaluations}
+
+\role{NetSTAR Global Inc.}{01/2026 -- 05/2026}{Machine Learning Engineer}{Automated threat intelligence platform \textperiodcentered{} Cybersecurity (Hi-Tech)}
+{\small\color{slate}\textit{Client need:} Client security teams needed automated detection of deceptive URLs and brand spoofing, including zero-day phishing.\par}
+\begin{itemize}
+  \item Built a hybrid phishing detector combining FastText, an XGBoost/LightGBM ensemble, and distance-based rules to catch lookalike brand domains that signature-based tools miss.
+  \item Ran the detector in Docker and streamed results to a live Power BI dashboard for client security teams.
+\end{itemize}
+\meta{AI / Technical Architecture}{FastText; XGBoost and LightGBM; SQL at billion-record scale; REST API integration; Docker; Power BI}
+\meta{Evidence}{Detected zero-day phishing at about 96\% in evaluation; cut manual investigation work for client security teams}
+\meta{Artifacts / References}{\link{https://github.com/kanitmann01/capstone}{github.com/kanitmann01/capstone}}
+
+\role{Ericsson}{02/2023 -- 12/2024}{Engineer}{On-premises to GCP cloud migration \textperiodcentered{} Telecom (Hi-Tech, cloud infrastructure)}
+{\small\color{slate}\textit{Client need:} Move a large production estate to GCP without breaching uptime SLAs while cutting run cost.\par}
+\begin{itemize}
+  \item Led the migration of 2,000+ live Citrix VDA/VDI servers from on-prem to GCP, delivered ahead of schedule while maintaining a 99.9\% uptime SLA.
+  \item Cut run cost with a cloud cost optimization policy built on committed use discounts (CUD).
+  \item Automated database and IAM workflows across the infra, cutting maintenance time by 40\% and increasing team efficiency by 20\%.
+  \item Tuned Google Cloud DNS to lower network latency and reduce network-related tickets.
+\end{itemize}
+\meta{Technical Architecture}{GCP; Citrix virtualization; DNS; Bash scripting; database automation tooling}
+\meta{Outcome / Evidence}{Infrastructure cost cut an estimated 30\% while holding a 99.9\% uptime SLA}
+\meta{Artifacts / References}{Internal; not shareable}
+
+% ------------------------------------------------------------------ Projects
+\section{SELECTED AI PROJECTS}
+
+\project{Fake Brand Login Page Detection}{MS Capstone}{Python, FastAPI}
+Built a dataset-first detector for fake brand login pages, extending the NetSTAR threat-intelligence work, and shipped it as a standalone, deployable FastAPI service.\par
+\meta{Code}{\link{https://github.com/kanitmann01/capstone}{github.com/kanitmann01/capstone}}
+
+\project{MindMirror}{Personal Project}{Next.js 15, TypeScript, Firebase}
+Self-discovery platform that maintains a living personality profile: Big Five/OCEAN scores updated by Bayesian inference from logged media, moods, and cognitive games (dual n-back, Stroop). AI insights through the Gemini API and a 3D force-directed mind map.\par
+\meta{Live}{\link{https://mind-mirror-ashy.vercel.app}{mind-mirror-ashy.vercel.app} \quad \textbar \quad Code: \link{https://github.com/kanitmann01/MindMirror}{github.com/kanitmann01/MindMirror}}
+
+\projectwide{Unified Bharat Policy Lakehouse}{Team Data-Engineering Project}{Apache Spark 3.5, PySpark, Iceberg, MinIO, Docker Compose}
+Integrates five Indian government datasets (CSR spending, groundwater quality, education institutions, plus reference data) into a medallion lakehouse: 245,965 rows in bronze, cleaned tables in silver, and a unified state-year gold panel feeding panel regressions and cluster analysis.\par
+\meta{Code}{\link{https://github.com/kanitmann01/unified-bharat}{github.com/kanitmann01/unified-bharat}}
+
+\project{Employee Transfer Dashboard}{Data Science Intern, Tata Power}{SQL}
+Analyzed records of 400+ employees, designed the database schema, and built the transfer dashboard. Projected impact on 1,000+ employees pan-India. The paperwork time fell from 2 weeks to under 4 hours. Internal project.\par
+
+% ------------------------------------------------------------------ Education
+\section{EDUCATION}
+\noindent{\sffamily\bfseries\fontsize{10.6}{12.6}\selectfont University of Arizona}\;{\itshape\textemdash\ MS, Data Science}\hfill{\sffamily\bfseries\color{navy}May 2026}\par
+\vspace{3.5pt}%
+\noindent{\sffamily\bfseries\fontsize{10.6}{12.6}\selectfont Vellore Institute of Technology}\;{\itshape\textemdash\ BTech, Computer Science}\hfill{\sffamily\bfseries\color{navy}2023}\par
+
+% ------------------------------------------------------------------ Certifications
+\section{INDUSTRY CERTIFICATIONS (ALL EARNED 2026)}
+\begin{itemize}
+  \item Claude Certified Developer - Foundations \;\textbar\; Anthropic
+  \item AWS Partner: Forward Deployed Engineer (FDE) - Validated \;\textbar\; AWS
+  \item AWS Certified Generative AI Developer - Professional \;\textbar\; AIP-C01 \;\textbar\; AWS
+  \item Claude Certified Architect - Professional \;\textbar\; Anthropic
+  \item SpaceXSI Partner Network Accreditation: Forward Deployed Engineer \;\textbar\; SpaceXSI
+  \item AWS Partner: Forward Deployed Engineer (FDE) - Advanced \;\textbar\; AWS
+  \item SpaceX Super Intelligence Technical Architect Accreditation \;\textbar\; SpaceXSI
+  \item AWS Certified CloudOps Engineer - Associate \;\textbar\; SOA-C03 \;\textbar\; AWS
+\end{itemize}
+
+% ------------------------------------------------------------------ FDE Readiness
+\section{FDE READINESS \& ADDITIONAL INFORMATION}
+{\fontsize{9.5}{11.8}\selectfont
+\textbf{Client \& Communication:} Architected GCP cost-saving and automation plans and presented them to leadership; approval reduced cloud cost by 30\% and team load by 20\%.\par
+\vspace{2.5pt}
+\textbf{Domain \& Delivery:} Enterprise cloud, cybersecurity, telecom.\par
+\vspace{2.5pt}
+\textbf{Technical Footprint:} GitHub: \link{https://github.com/kanitmann01}{github.com/kanitmann01} \,\textbar\, LinkedIn: \link{https://linkedin.com/in/kanitmann}{linkedin.com/in/kanitmann} \,\textbar\, Portfolio: \link{https://kanitmann.com}{kanitmann.com}\par}
+
+\end{document}

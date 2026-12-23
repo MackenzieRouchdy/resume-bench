@@ -1,0 +1,173 @@
+%-------------------------
+% Resume in Latex
+% Author : Jake Gutierrez
+% Based off of: https://github.com/sb2nov/resume
+% License : MIT
+%------------------------
+
+\documentclass[letterpaper,11pt]{article}
+
+\usepackage{latexsym}
+\usepackage[empty]{fullpage}
+\usepackage{titlesec}
+\usepackage{marvosym}
+\usepackage[usenames,dvipsnames]{color}
+\usepackage{verbatim}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+\usepackage{fancyhdr}
+\usepackage[english]{babel}
+\usepackage{tabularx}
+\input{glyphtounicode}
+
+\pagestyle{fancy}
+\fancyhf{}
+\fancyfoot{}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+
+\addtolength{\oddsidemargin}{-0.5in}
+\addtolength{\evensidemargin}{-0.5in}
+\addtolength{\textwidth}{1in}
+\addtolength{\topmargin}{-.5in}
+\addtolength{\textheight}{1.0in}
+
+\urlstyle{same}
+
+\raggedbottom
+\raggedright
+\setlength{\tabcolsep}{0in}
+
+\titleformat{\section}{
+  \vspace{-4pt}\scshape\raggedright\large
+}{}{0em}{}[\color{black}\titlerule \vspace{-5pt}]
+
+\pdfgentounicode=1
+
+%-------------------------
+% Custom commands
+\newcommand{\resumeItem}[1]{
+  \item\small{
+    {#1 \vspace{-2pt}}
+  }
+}
+
+\newcommand{\resumeSubheading}[4]{
+  \vspace{-2pt}\item
+    \begin{tabular*}{0.97\textwidth}[t]{l@{\extracolsep{\fill}}r}
+      \textbf{#1} & #2 \\
+      \textit{\small#3} & \textit{\small #4} \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeProjectHeading}[2]{
+    \item
+    \begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
+      \small#1 & #2 \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeSubItem}[1]{\resumeItem{#1}\vspace{-4pt}}
+
+\renewcommand\labelitemii{$\vcenter{\hbox{\tiny$\bullet$}}$}
+
+\newcommand{\resumeSubHeadingListStart}{\begin{itemize}[leftmargin=0.15in, label={}]}
+\newcommand{\resumeSubHeadingListEnd}{\end{itemize}}
+\newcommand{\resumeItemListStart}{\begin{itemize}}
+\newcommand{\resumeItemListEnd}{\end{itemize}\vspace{-5pt}}
+
+%-------------------------------------------
+\begin{document}
+
+%----------HEADING----------
+\begin{center}
+  \textbf{\Huge \scshape Gev Ararat Chalikyan} \\ \vspace{1pt}
+  \href{mailto:[email redacted]}{\underline{[email redacted]}} $|$
+  \href{https://github.com/GevChalikyan}{\underline{github.com/GevChalikyan}}
+\end{center}
+
+%-----------EDUCATION-----------
+\section{Education}
+  \resumeSubHeadingListStart
+    \resumeSubheading
+      {California State University, Northridge}{Northridge, CA}
+      {Bachelor of Science in Computer Science, Minor in Data Science}{Aug. 2023 -- May 2026}
+    \resumeSubheading
+      {TryHackMe.com}{Online}
+      {PT1, SAL1}{May 2026 -- Present}
+  \resumeSubHeadingListEnd
+
+%-----------EXPERIENCE-----------
+\section{Experience}
+  \resumeSubHeadingListStart
+
+    \resumeSubheading
+      {ARCS Student Associate}{Aug. 2024 -- Jan. 2025}
+      {California State University, Northridge}{Northridge, CA}
+      \resumeItemListStart
+        \resumeItem{Studied computer vision and convolution in YOLOv3}
+        \resumeItem{Analyzed data handling and processing in the current implementation of Complex-YOLO}
+        \resumeItem{Developed shell scripts to train models and streamline setup processes for an optimal development environment}
+      \resumeItemListEnd
+
+    \resumeSubheading
+      {ACM Club Vice President}{Aug. 2025 -- May 2026}
+      {California State University, Northridge}{Northridge, CA}
+      \resumeItemListStart
+        \resumeItem{Conduct seminars to offer learning and growth opportunities to students studying computer-related subjects}
+        \resumeItem{Foster an interactive learning environment by developing programming activities to emphasize the utilization and proficiencies of C++}
+        \resumeItem{Bolster students' passion for programming through the gamification of problem solving in coding competitions}
+      \resumeItemListEnd
+
+  \resumeSubHeadingListEnd
+
+%-----------PROJECTS-----------
+\section{Projects}
+    \resumeSubHeadingListStart
+      \resumeProjectHeading
+        {\textbf{NeuraSect} $|$ \emph{Python, TensorFlow}}{June 2025 -- Present}
+        \resumeItemListStart
+          \resumeItem{A web application that serves as a learning tool to help develop an intuitive understanding of the inner workings of neural networks}
+          \resumeItem{Utilizes TensorFlow and visualizes the training process and results in an interactive manner}
+        \resumeItemListEnd
+
+
+      \resumeProjectHeading
+        {\textbf{Flight Savor} $|$ \emph{Python, Gym, StableBaselines3, PyBullet}}{Jan. 2026 -- May 2026}
+        \resumeItemListStart
+          \resumeItem{A proof-of-concept to train a model using reinforcement learning to land a drone after one of its propellers fails}
+          \resumeItem{Designed the training pipeline and reward system to optimize the training process and results}
+        \resumeItemListEnd
+
+
+
+      \resumeProjectHeading
+        {\textbf{PathFinder} $|$ \emph{Python, TensorFlow, OpenCV, numpy, matplotlib}}{Aug. 2024 -- Dec. 2024}
+        \resumeItemListStart
+          \resumeItem{A proof-of-concept to train a model to suggest path edits in a rock climbing gym setting}
+          \resumeItem{Implements PoseNet model to approximate a user's movements for tracking purposes}
+        \resumeItemListEnd
+        
+
+
+      \resumeProjectHeading        
+        {\textbf{Eeter} $|$ \emph{Swift}}{Aug. 2023 -- Dec. 2023}
+        \resumeItemListStart
+          \resumeItem{Served as project leader for a team of 3 student peers in the development of a diet-tracking, iOS-based app}
+          \resumeItem{Developed animated visualizations of the user's data to be presented in a digestible and user-friendly manner}
+        \resumeItemListEnd
+    \resumeSubHeadingListEnd
+
+%-----------TECHNICAL SKILLS-----------
+\section{Technical Skills}
+ \begin{itemize}[leftmargin=0.15in, label={}]
+    \small{\item{
+      \textbf{Languages}{: C/C++, Java, Python, SQL (Postgres), JavaScript, HTML/CSS} \\
+      \textbf{Frameworks}{: Node.js, SwiftUI} \\
+      \textbf{Developer Tools}{: Git, Docker, VS Code} \\
+      \textbf{Relevant Coursework}{: Computer Networking \& Security, Machine Learning, Statistical Modeling, Operating Systems \& Resource Management, Database Design}
+    }}
+ \end{itemize}
+
+%-------------------------------------------
+\end{document}

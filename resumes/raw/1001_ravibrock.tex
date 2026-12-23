@@ -1,0 +1,103 @@
+%-------------------------------------------------%
+% Resume in LaTeX                                 %
+% Author : Ravi Brock                             %
+% Based off of: https://github.com/jakegut/resume %
+% License : MIT                                   %
+%-------------------------------------------------%
+
+\documentclass[letterpaper,11pt]{article}
+\usepackage{resume}
+
+\begin{document}
+\begin{center}
+    \textbf{\Huge Ravi Brock} \\ \vspace{1pt}
+    \small
+    \href{mailto:[email redacted]}{\myuline{[email redacted]}} $|$
+    \href{https://ravibrock.com}{\myuline{ravibrock.com}} $|$
+    \href{https://linkedin.com/in/ravibrock}{\myuline{LinkedIn}} $|$
+    \href{https://github.com/ravibrock}{\myuline{GitHub}}
+\end{center}
+
+\section{Experience}
+\resumeSubHeadingListStart
+    \resumeSubheading{Quantitative Software Engineering Intern}{Jun. 2026 - Aug. 2026}{Virtu Financial}{New York City, NY}
+    \resumeItemListStart
+        \resumeItem{Interned on the Research Tech team in Virtu's NYC office, using C++ and Python}
+        \resumeItem{Improved analytics for querying, indexing, and assessing quality of petabyte-scale market data}
+    \resumeItemListEnd
+
+    \resumeSubheading{Forward Deployed Software Engineering Intern}{May 2025 - Aug. 2025}{Palantir Technologies}{New York City, NY}
+    \resumeItemListStart
+        \resumeItem{Interned on the US Government team, based out of Palantir's New York office}
+        \resumeItem{Worked directly with clients to design and implement solutions using Foundry, LLMs, Python, and TypeScript}
+    \resumeItemListEnd
+
+    \resumeSubheading{Data Engineering Intern}{Apr. 2024 - Aug. 2024}{OwnersBox Fantasy Sports}{Waterloo, ON}
+    \resumeItemListStart
+        \resumeItem{Rearchitected Google Cloud backups system to require 90\% fewer cloud functions}
+        \resumeItem{Built data pipeline and implemented Bayesian model with a Kalman filter to predict daily revenue}
+    \resumeItemListEnd
+
+    \resumeSubheading{Student Data Journalist}{Jan. 2021 - May 2021}{University of Arkansas - Arkansascovid}{Fayetteville, AR}
+    \resumeItemListStart
+        \resumeItem{Used R, Excel, Tableau, and Flourish to process data and create meaningful visualizations}
+        \resumeItem{Wrote, researched, and fact-checked stories about COVID-19 in Arkansas}
+    \resumeItemListEnd
+
+    \resumeSubheading{Founder}{Nov. 2018 - Nov. 2021}{Arkansashype Reselling}{Fayetteville, AR}
+    \resumeItemListStart
+        \resumeItem{Started buying shoes and selling them on the aftermarket at 13; scaled to \$60,000+ a year of revenue}
+        \resumeItem{Used AWS EC2 to deploy automation software and R to scrape data to optimize purchasing}
+    \resumeItemListEnd
+\resumeSubHeadingListEnd
+
+\section{Education}
+\resumeSubHeadingListStart
+    \resumeSubheading{Rice University}{Aug. 2024 - May 2027}{Bachelor of Arts, Computer Science and Philosophy}{Houston, TX}
+    \resumeSubheading{University of Waterloo}{Sept. 2023 - Apr. 2024}{Bachelor of Mathematics \textit{(transferred to Rice)}}{Waterloo, ON}
+\resumeSubHeadingListEnd
+
+\section{Projects}
+\resumeSubHeadingListStart
+    \resumeProjectHeading{{\href{https://github.com/ravibrock/orderbook}{\myuline{\textbf{Orderbook} \textnormal{\faGithub}}}} $|$ \textit{C++, CMake}}{}
+    \resumeItemListStart
+        \resumeItem{Implemented client/server order book in C++ that supports adding, cancelling, and matching orders}
+        \resumeItem{Wrote custom queue-based data structures and callback logic to efficiently process orders and return fills}
+    \resumeItemListEnd
+
+    \resumeProjectHeading{{\href{https://github.com/ravibrock/spellwarn.nvim}{\myuline{\textbf{Spellwarn.nvim} \textnormal{\faGithub}}}} $|$ \textit{Lua, Neovim}}{}
+    \resumeItemListStart
+        \resumeItem{Wrote Neovim plugin using Lua and Neovim APIs to show spelling errors as diagnostics}
+        \resumeItem{Maintained plugin with 100+ stars on GitHub, pushed updates, and responded to issues}
+    \resumeItemListEnd
+
+    \resumeProjectHeading{{\href{https://github.com/ravibrock/texts-ai}{\myuline{\textbf{Texts AI} \textnormal{\faGithub}}}} $|$ \textit{Python, Regex, SQL, Transformers}}{}
+    \resumeItemListStart
+        \resumeItem{Designed and built a program that uses custom MacOS integrations to automatically read and reply to new texts}
+        \resumeItem{Queries messages with SQL and Regex and generates responses using multithreading and \textit{LLaMA} or \textit{GPT} LLMs}
+    \resumeItemListEnd
+\resumeSubHeadingListEnd
+
+\section{Open-Source Contributions}
+\resumeSubHeadingListStart
+    \resumeProjectHeading{{\href{https://github.com/lewis6991/hover.nvim/pull/55}{\myuline{\textbf{Hover.nvim} \textnormal{\faGithub}}}} $|$ \textit{Lua, Neovim}}{}
+    \resumeItemListStart
+        \resumeItem{Implemented feature with Lua and Neovim APIs to allow the user to toggle between info sources (like LSPs)}
+        \resumeItem{Resolved pre-existing GitHub issue, added useful functionality to the plugin, and updated documentation}
+    \resumeItemListEnd
+
+    \resumeProjectHeading{{\href{https://github.com/joshcai/leetcode-sync/pull/46}{\myuline{\textbf{LeetCode Sync} \textnormal{\faGithub}}}} $|$ \textit{JavaScript, GitHub Actions}}{}
+    \resumeItemListStart
+        \resumeItem{Added options to show more submission information (runtime, memory, etc.) and customize file locations}
+        \resumeItem{Used JavaScript and the LeetCode API to query details and improve commit messages based on user settings}
+    \resumeItemListEnd
+\resumeSubHeadingListEnd
+
+\section{Skills}
+\begin{itemize}[leftmargin=0.15in, label={}]
+    \small{\item{
+        \textbf{Languages}{: Bash, C, C++, Java, JavaScript, Lua, Python, R, Racket, SQL, TypeScript, x86} \\
+        \textbf{Technologies}{: AWS, CMake, Git, Google Cloud, \LaTeX, Make, Regex, Valgrind, (Neo)vim} \\
+    }}
+\end{itemize}
+\end{document}

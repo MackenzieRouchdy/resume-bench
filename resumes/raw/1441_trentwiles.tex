@@ -1,0 +1,235 @@
+%-------------------------
+% Resume in LateX
+% Author : Sourabh Bajaj
+% Modifications: Trent Wiles
+% License : MIT
+%------------------------
+
+\documentclass[letterpaper,10.8pt]{article}
+
+\usepackage{latexsym}
+\usepackage[empty]{fullpage}
+\usepackage{titlesec}
+\usepackage{marvosym}
+\usepackage[usenames,dvipsnames]{color}
+\usepackage{verbatim}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+\usepackage{fancyhdr}
+\usepackage[english]{babel}
+\usepackage{tabularx}
+\input{glyphtounicode}
+
+\pagestyle{fancy}
+\fancyhf{} % clear all header and footer fields
+\fancyfoot{}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+
+% Adjust margins
+\addtolength{\oddsidemargin}{-0.5in}
+\addtolength{\evensidemargin}{-0.5in}
+\addtolength{\textwidth}{1in}
+\addtolength{\topmargin}{-.5in}
+\addtolength{\textheight}{1.0in}
+
+\urlstyle{same}
+
+\raggedbottom
+\raggedright
+\setlength{\tabcolsep}{0in}
+
+% Sections formatting
+\titleformat{\section}{
+  \vspace{-11pt}\scshape\raggedright\large
+}{}{0em}{}[\color{black}\titlerule \vspace{-6pt}]
+
+% PDF is machine readable/ATS parsable
+\pdfgentounicode=1
+
+%-------------------------
+% custom commands
+\newcommand{\resumeItem}[1]{
+  \item\small{
+    {#1 \vspace{-3pt}}
+  }
+}
+
+\newcommand{\resumeHeading}[4]{
+    \begin{tabular*}{0.99\textwidth}[t]{l@{\extracolsep{\fill}}r}
+      \textbf{#1} & #2 \\
+      \textit{\small#3} & \textit{\small #4} \\
+    \end{tabular*}\vspace{-4.5pt}
+}
+
+\newcommand{\resumeSubheading}[4]{
+  \vspace{-2pt}\item
+    \begin{tabular*}{0.97\textwidth}[t]{l@{\extracolsep{\fill}}r}
+      \textbf{#1} & #2 \\
+      \textit{\small#3} & \textit{\small #4} \\
+    \end{tabular*}\vspace{-2pt}
+}
+
+\newcommand{\resumeSubSubheading}[2]{
+    \begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
+      \textit{\small#1} & \textit{\small #2} \\
+    \end{tabular*}\vspace{-4.5pt}
+}
+
+\newcommand{\resumeSubItem}[1]{\resumeItem{#1}\vspace{-3.5pt}}
+
+\renewcommand{\labelitemii}{$\circ$}
+
+\newcommand{\resumeSubHeadingListStart}{\begin{itemize}[leftmargin=0.15in, label={}]}
+\newcommand{\resumeSubHeadingListEnd}{\end{itemize}}
+\newcommand{\resumeItemListStart}{\begin{itemize}[itemsep=2pt]}
+\newcommand{\resumeItemListEnd}{\end{itemize}\vspace{-8pt}}
+
+\newcommand{\resumeProjectHeading}[2]{
+    \item
+    \begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
+      \small#1 & #2 \\
+    \end{tabular*}\vspace{-6pt}
+}
+
+%-------------------------------------------
+%%%%%%  CV STARTS HERE  %%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+
+\begin{document}
+
+%----------HEADING-----------------
+\begin{center}
+\textbf{\href{https://trentwil.es/?utm_source=resume}{\Large Trent Wiles}}
+\vspace{1pt}
+\\
+\href{mailto:[email redacted]}{[email redacted]} $|$ \href{https://trentwil.es/?utm_source=resume}{\underline{trentwil.es}} $|$ \href{https://github.com/trentwiles}{\underline{github.com/trentwiles}} $|$ \href{https://www.linkedin.com/in/trentwiles/}{\underline{linkedin.com/in/trentwiles}} \\
+% temporary looking for job availability header
+% {Available from January-August 2026 anywhere in the United States \& Canada} \\
+\end{center}
+
+%-----------EDUCATION-----------------
+\section{Education}
+  \resumeSubHeadingListStart
+    \resumeSubheading
+      {Northeastern University | Khoury College of Computer Sciences}{Boston, MA}
+      {Candidate for Bachelor of Science in Computer Science and Criminal Justice}{August 2023 | Present}
+	\small
+		\begin{itemize}[itemsep=-1.5pt]
+		    \item {GPA: 3.7/4.0; Dean's List for all semesters; expected graduation: May 2027}
+		    \item {Clubs \& Organizations: ACM Chapter, Content Club, OSCRR Student Board Member}
+        \item{Relevant Coursework: Object-Oriented Programming, Database Design, Software Development, Algorithms \& Data Structures, Introduction to Math Reasoning, Discrete Math, Networking Fundamentals}
+      \end{itemize}
+	\normalsize
+
+  \resumeSubHeadingListEnd
+
+%-----------EXPERIENCE-----------
+\vspace{4pt}
+\section{Experience}
+\resumeSubHeadingListStart
+\resumeSubheading
+ {Amazon}{June 2026 - August 2026}
+ {Security \& Loss Prevention Intern}{}
+\resumeItemListStart
+\resumeItem{Designed and helped implement a security screening plan at one of Amazon's top 3 highest-throughput fulfillment centers, screening the items of all 5,000 site associates to reduce insider theft, involving up to 800 associates at a time during peak hours}
+\resumeItem{Trained on standard loss prevention tools, discovering three theft cases valued at \$1,500 in three weeks}
+\resumeItem{Developed multiple iterations of a plexiglass conveyor belt prototype for associate possession screening, then authored a complete build guide with safety information, photos, and step-by-step instructions}
+\resumeItemListEnd
+\vspace{4pt}
+
+\resumeSubheading
+ {HITE Hedge Asset Management LLC}{January 2026 - June 2026}
+ {Software Engineer Co-op}{}
+\resumeItemListStart
+% claude generated bullets - clean these up before github sync
+\resumeItem{Built a React and TypeScript AI chatbot UI under senior supervision that gives portfolio managers natural language access to commodities and automotive data from internal S3 and Databricks sources, surfacing company metrics to support investment decisions}
+\resumeItem{Deployed the chatbot to the company's production web infrastructure on EC2 and hardened it with Microsoft OAuth and firewall-level IP whitelisting to block unauthorized external access and maintain regulatory compliance}
+\resumeItem{Eliminated the repetitive cycle of downloading data, editing in Excel, and re-feeding it to the model by embedding a live-syncing CSV editor with formula support directly into the chat interface}
+\resumeItemListEnd
+\vspace{4pt}
+
+\resumeSubheading
+ {Kaleidoscope at Khoury College}{September 2025 - Present}
+ {Co-President}{}
+\resumeItemListStart
+\resumeItem{Will co-lead a student organization of 10 members alongside a fellow Co-President, coordinating events and initiatives with a faculty advisor to support Khoury College's club ecosystem}
+\resumeItem{Led the software team to manage and investigate technical resources for Northeastern Kaleidoscope, a club council overseeing 50+ student organizations funded by Khoury College}
+\resumeItem{Partnered with the operations team to automate Slack notifications integrated with Notion, streamlining communication across 10,000+ dollars in annual club distributions}
+\resumeItemListEnd
+
+% \vspace{0cm}
+%
+% \resumeSubheading
+%  {Guilford Racquet and Swim Club}{May 2021 -- August 2023}
+%  {Junior Tennis Pro}{}
+% \resumeItemListStart
+% \resumeItem{Delivered quality tennis coaching to children ages 4-15 and ran private lessons}
+% \resumeItem{Addressed parent questions and concerns; tailored lessons to reflect conversations}
+% \resumeItemListEnd
+\resumeSubHeadingListEnd
+
+  \vspace{4pt}
+  \section{Projects}
+  \resumeSubHeadingListStart
+% \resumeProjectHeading
+%       {\href{https://trace.trentwiles.com/}{\textbf{Trace TL;DR}} $|$ \emph{Python, Flask, MongoDB}}{November 2024}
+%       \resumeItemListStart
+%         \resumeItem{Built an automated pipeline to ingest and summarize hundreds of daily teacher evaluations using Python, BeautifulSoup, and Google's Gemini API, storing processed data in MongoDB for instant student access}
+%         \resumeItem{Designed a full-stack platform that transformed hours of professor research into seconds, attracting 150+ daily active users and validating strong product-market fit}
+%       \resumeItemListEnd
+%
+%     \resumeProjectHeading
+%       {\href{https://github.com/trentwiles/SitDownAndStudy}{\textbf{Sit Down And Study}} $|$ \emph{JavaScript, React, Google Gemini}}{October 2024}
+%       \resumeItemListStart
+%         \resumeItem{Collaborated with a teammate to build an interactive learning platform where users master CS concepts through AI-generated explanations, then validate understanding by solving LeetCode-style coding problems}
+%         \resumeItem{Engineered a full-stack application using Express.js, React, Judge0, and MongoDB that generated personalized concept explanations via OpenAI's API and automatically validated code submissions in real-time}
+%         \resumeItem{Attracted 85 unique users who collectively generated 340+ practice questions and placed among top winners}      \resumeItemListEnd
+
+    \resumeProjectHeading
+      {\href{https://github.com/trentwiles/hackernews}{\textbf{HackerNews Clone}} $|$ \emph{Go, React, TypeScript, PostgreSQL, Docker}}{July 2025}
+      \resumeItemListStart
+      \resumeItem{Built a production-grade HackerNews clone with magic link authentication, submission/comment posting with reCAPTCHA v3 protection, and community moderation flagging, deployed via Docker and Caddy}
+      \resumeItem{Implemented full voting and sorting systems, user customization features, and comprehensive HTTP/business logic logging to enable 2,000+ monthly active users}
+      \resumeItem{Engineered a Go backend and React/TypeScript frontend using ShadCN components, achieving sub-100ms API response times and support for 500+ users in production}
+      \resumeItemListEnd
+
+    \resumeProjectHeading
+  {\href{https://github.com/Camille-Ferrell/rag-project/tree/basic-rag}{\textbf{RAG Pipeline Metrics}} $|$ \emph{Python, gRPC, PostgreSQL, Clickhouse, Cassandra, OpenSearch}}{June 2025}
+  \resumeItemListStart
+  \resumeItem{Partnered with NetApp Instaclustr in a team of 8 during Northeastern's Software Engineering in Australia program to design a RAG pipeline using Mistral 7B that benchmarked query latency across four distributed database backends}
+  \resumeItem{Developed scalable FastAPI microservices for document ingestion and embedding generation, leveraging gRPC for modular inter-service communication in a fast-paced Agile environment}
+  \resumeItem{Optimized document processing pipeline using SPECTER2 embeddings to achieve 10,000 documents per hour throughput, demonstrating production-grade scalability for scientific PDF ingestion}
+  \resumeItemListEnd
+
+%       \resumeProjectHeading
+%  {\href{https://github.com/trentwiles/flag}{\textbf{Flag}} $|$ \emph{PHP, MySQL, Apache, Cloudflare}}{December 2020}
+% \resumeItemListStart
+% \resumeItem{Built a video sharing platform enabling users to upload, stream, and rate videos with a MySQL database backend and PHP server-side rendering, achieving 240+ hosted videos and 100 concurrent users}
+% \resumeItem{Self-hosted the application on Ubuntu Linux using Apache HTTP Server on a home network while leveraging Cloudflare for video caching and content delivery, demonstrating early DevOps and infrastructure management skills}
+% \resumeItemListEnd
+
+\resumeSubHeadingListEnd
+
+  \section{Technical Skills}
+\begin{itemize}[leftmargin=0.15in, label={}, itemsep=-2.5pt]
+   \small{\item{
+\textbf{Languages}{: Java, Python, JavaScript, TypeScript, HTML/CSS, Go, C, Kotlin} \\
+\textbf{Frameworks}{: Node.js, Flask, ExpressJS, React, WSGI, JUnit, Jest, JQuery} \\
+\textbf{Databases}{: MySQL, PostgreSQL, SQLite, MongoDB, Redis} \\
+\textbf{Tools}{: Git, GitHub, Bash, Linux, Notion, LaTeX, Docker, DigitalOcean, Caddy, Apache2, Nginx}
+   }}
+\end{itemize}
+
+%--------Interests------------
+\section{Interests}
+\vspace{2pt}
+  \resumeSubHeadingListStart
+    \item{
+      {Cycling, Traveling, Urban Exploration, Tennis, Kayaking}
+      \hfill
+    }
+  \resumeSubHeadingListEnd
+
+%-------------------------------------------
+\end{document}

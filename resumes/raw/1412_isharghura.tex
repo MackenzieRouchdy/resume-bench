@@ -1,0 +1,217 @@
+%-------------------------
+% Resume in Latex
+% Author : Jake Gutierrez
+% Based off of: https://github.com/sb2nov/resume
+% License : MIT
+%------------------------
+
+\documentclass[letterpaper,11pt]{article}
+
+\usepackage{latexsym}
+\usepackage[empty]{fullpage}
+\usepackage{titlesec}
+\usepackage{marvosym}
+\usepackage[usenames,dvipsnames]{color}
+\usepackage{verbatim}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+\usepackage{fancyhdr}
+\usepackage[english]{babel}
+\usepackage{tabularx}
+\input{glyphtounicode}
+\usepackage[margin=1in]{geometry}
+
+
+%----------FONT OPTIONS----------
+% sans-serif
+% \usepackage[sfdefault]{FiraSans}
+% \usepackage[sfdefault]{roboto}
+% \usepackage[sfdefault]{noto-sans}
+% \usepackage[default]{sourcesanspro}
+
+% serif
+% \usepackage{CormorantGaramond}
+% \usepackage{charter}
+
+
+\pagestyle{fancy}
+\fancyhf{} % clear all header and footer fields
+\fancyfoot{}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+
+% Adjust margins
+\geometry{
+  a4paper,
+  left=0.25in,
+  right=0.25in,
+  top=0.15in,
+  bottom=0.25in,
+  includeheadfoot % Important if you have headers/footers
+}
+
+\urlstyle{same}
+
+\raggedbottom
+\raggedright
+\setlength{\tabcolsep}{0in}
+
+% Sections formatting
+\titleformat{\section}{
+  \vspace{-4pt}\scshape\raggedright\large
+}{}{0em}{}[\color{black}\titlerule \vspace{-5pt}]
+
+% Ensure that generate pdf is machine readable/ATS parsable
+\pdfgentounicode=1
+
+%-------------------------
+% Custom commands
+\newcommand{\resumeItem}[1]{
+  \item\small{
+    {#1 \vspace{-2pt}}
+  }
+}
+
+\newcommand{\resumeSubheading}[4]{
+  \vspace{-2pt}\item
+    \begin{tabular*}{0.97\textwidth}[t]{l@{\extracolsep{\fill}}r}
+      \textbf{#1} & #2 \\
+      \textit{\small#3} & \textit{\small #4} \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeSubSubheading}[2]{
+    \item
+    \begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
+      \textit{\small#1} & \textit{\small #2} \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeProjectHeading}[2]{
+    \item
+    \begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
+      \small#1 & #2 \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeSubItem}[1]{\resumeItem{#1}\vspace{-4pt}}
+
+\renewcommand\labelitemii{$\vcenter{\hbox{\tiny$\bullet$}}$}
+
+\newcommand{\resumeSubHeadingListStart}{\begin{itemize}[leftmargin=0.15in, label={}]}
+\newcommand{\resumeSubHeadingListEnd}{\end{itemize}}
+\newcommand{\resumeItemListStart}{\begin{itemize}}
+\newcommand{\resumeItemListEnd}{\end{itemize}\vspace{-5pt}}
+
+%-------------------------------------------
+%%%%%%  RESUME STARTS HERE  %%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+
+\begin{document}
+
+%----------HEADING----------
+% \begin{tabular*}{\textwidth}{l@{\extracolsep{\fill}}r}
+%   \textbf{\href{http://sourabhbajaj.com/}{\Large Sourabh Bajaj}} & Email : \href{mailto:[email redacted]}{[email redacted]}\\
+%   \href{http://sourabhbajaj.com/}{http://www.sourabhbajaj.com} & Mobile : [phone redacted] \\
+% \end{tabular*}
+
+\begin{center}
+    \textbf{\Huge \scshape Ishar Ghura} \\ \vspace{1pt}
+    \small \href{mailto:[email redacted]}{\underline{[email redacted]}} $|$
+    \href{https://isharghura.com}{\underline{isharghura.com}} $|$
+    \href{https://www.linkedin.com/in/ishar-ghura/}{\underline{linkedin.com/in/ishar-ghura}} $|$
+    \href{https://github.com/isharghura}{\underline{github.com/isharghura}}
+\end{center}
+
+%-----------EDUCATION-----------
+\section{Education}
+  \resumeSubHeadingListStart
+    \resumeSubheading
+      {Carleton University}{Ottawa, Canada}
+      {Bachelor of Computer Science (Honours), 3.50}{April 2027}
+  \resumeSubHeadingListEnd
+
+%-----------PROGRAMMING SKILLS-----------
+\section{Technical Skills}
+ \begin{itemize}[leftmargin=0.15in, label={}]
+    \small{\item{
+     \textbf{Languages}{: Python, C, C++, SQL, Go, C\#, Java, Bash, JavaScript, TypeScript} \\
+     \textbf{Frameworks}{: TensorFlow, PyTorch, vLLM, AWS, MLflow, Keras, PySpark, Flask, React, Express} \\
+     \textbf{Tools}{: Docker, Pandas, GitHub Actions, Kubernetes, Prometheus, Grafana, Supabase, Azure, SciPy, Linux, NumPy}
+    }}
+ \end{itemize}
+
+%-------------------------------------------
+
+%-----------Experience-----------
+\section{Experience}
+  \resumeSubHeadingListStart
+
+  \resumeSubheading
+{\textbf{ML Engineer Intern} $|$ \textnormal{\emph{Python, GCP, Vertex AI, LangSmith, Azure AI Foundry}}}{Remote}
+{Frizzle (YC S25)}{May 2026 - Aug 2026}
+\resumeItemListStart
+\resumeItem{Engineered a \textbf{unified LLM inference engine} with asynchronous routing across \textbf{Vertex AI, Azure Foundry, AWS Bedrock, and OpenAI}, integrating dynamic \textbf{Pydantic-to-JSON schema parsers} for reliable structured outputs}
+\resumeItem{Built an \textbf{LLM-as-a-Judge} evaluation framework using \textbf{Gemini 2.5 Pro} to benchmark frontier models including \textbf{Claude, GPT, and Llama} for grading accuracy and latency, centralizing experiment tracking via \textbf{LangSmith}}
+\resumeItem{Developed a data quality pipeline using \textbf{Python validation} and programmatic LLM verification to curate real student math datasets, fine-tuning \textbf{Gemini 2.5 Flash Lite} on \textbf{Vertex AI} to optimize domain-specific grading accuracy}
+\resumeItemListEnd
+
+\resumeSubheading
+{\textbf{Software Engineer Fellow} $|$ \textnormal{\emph{Apache Spark, Python, Docker, Kubernetes, GitHub Actions}}}{Remote}
+{G-Research x MLH}{May 2026 - Aug 2026}
+\resumeItemListStart
+\resumeItem{Built a \textbf{Python-based E2E test orchestration tool} for a distributed job scheduler (Armada), automating cluster provisioning and Docker image validation, and replaced fragile shell scripts with a \textbf{robust Python CLI} integrated into GitHub Actions with real-time log streaming and structured error handling}
+\resumeItem{Solved a \textbf{multi-platform Docker image compatibility issue} by resolving manifest-list images to host-specific digests via the Docker/registry API, preventing \texttt{kind load} failures in containerd-backed environments}
+\resumeItem{Redesigned a \textbf{Spark-on-Kubernetes build system}, replacing imperative shell scripts with declarative Maven profiles and an Ant-based validator to support single-command builds across Scala 2.12/2.13 and Spark 3.3/3.5/4.1}
+\resumeItemListEnd
+
+\resumeSubheading
+{\textbf{ML Engineer Intern} $|$ \textnormal{\emph{PyTorch, Hugging Face, NVIDIA Triton, vLLM, Kubernetes, MLflow}}}{Ottawa, Canada}
+{JSI Telecom}{Jan 2026 - Apr 2026}
+\resumeItemListStart
+\resumeItem{Architected an \textbf{enterprise-grade ML benchmarking platform} evaluating \textbf{50+ AI models} (LLMs, Whisper, Florence-2) across \textbf{100+ language pairs} to inform model selection based on accuracy, latency, cost and content policy compliance for sensitive domain tasks (weapons identification, controlled substance classification)}
+\resumeItem{Engineered a unified asynchronous backend abstraction layer over \textbf{vLLM}, \textbf{NVIDIA Triton}, and \textbf{Agno}, deploying containerized pipelines via \textbf{Kubernetes Helm charts} with \textbf{INT8/FP16 quantization} for GPU optimization}
+\resumeItem{Implemented comprehensive evaluation pipelines integrating \textbf{12+ quality metrics} (BLEU, ROUGE, BERTScore, CER, WER) and an \textbf{LLM-as-Judge system}, centralizing experiment tracking in \textbf{Azure ML} and \textbf{MLflow}}
+\resumeItem{Built automated dataset pipelines supporting \textbf{Hugging Face Hub} streaming and \textbf{synthetic data generation} via back-translation, scaling to \textbf{100K+ samples} and reducing manual curation by \textbf{80\%}}
+\resumeItemListEnd
+
+\resumeSubheading
+{\textbf{AI Infra Engineer Intern (Stars Award)} $|$ \textnormal{\emph{Kubernetes, AWS, Helm, Docker, C\#}}}{Ottawa, Canada}
+{JSI Telecom}{Sep 2025 - Dec 2025}
+\resumeItemListStart
+\resumeItem{Designed and operated \textbf{CloudNativePG} on \textbf{Kubernetes (AWS)} to deliver highly available \textbf{PostgreSQL} for AI workloads, including replication, failover testing, and rolling upgrades}
+\resumeItem{Implemented backup, restore, and point-in-time recovery using \textbf{Barman Cloud Plugin} and \textbf{Helm}, enabling zero-downtime recovery and secure archiving to object storage for ML pipelines}
+\resumeItem{Established observability and security using \textbf{Prometheus}, \textbf{Grafana}, and RBAC, with automated secret rotation and hardened container images to protect AI data platforms}
+\resumeItemListEnd
+
+\resumeSubheading
+{\textbf{Production Engineer Fellow} $|$ \textnormal{\emph{Python, Docker, Linux, Bash, MySQL, Flask, NGINX}}}{Remote}
+{Meta x MLH}{Jun 2025 - Sep 2025}
+\resumeItemListStart
+\resumeItem{Selected as one of \textbf{44 from 4,000+} applicants for a \textbf{Meta x MLH} fellowship focused on system reliability}
+\resumeItem{Automated \textbf{CI/CD pipelines} via Bash, reducing manual deployment time by \textbf{90\%} and increasing frequency by \textbf{30\%}}
+\resumeItem{Optimized \textbf{NGINX} to handle \textbf{10k+ req/min}, ensuring \textbf{99.9\% uptime} through custom rate limiting}
+\resumeItem{Deployed \textbf{Prometheus and Grafana} dashboards, cutting incident response times by \textbf{50\%} via real-time monitoring}
+\resumeItemListEnd
+
+  \resumeSubHeadingListEnd
+
+%-----------PROJECTS-----------
+\section{Projects}
+    \resumeSubHeadingListStart
+
+    \resumeProjectHeading
+          {\textbf{\href{https://github.com/isharghura/autonomous-inspection-robot}{\underline{Autonomous Inspection Robot}}} $|$ \emph{Raspberry Pi, OpenCV, Ollama, Python, Ubuntu}}{Apr 2026}
+            \resumeItemListStart
+\resumeItem{Engineered an autonomous robot on \textbf{Raspberry Pi 4B} with vision and LLM-based crack and leak detection}
+\resumeItem{Built a local vision-LLM pipeline using \textbf{OpenCV} and \textbf{Ollama} (LLaVA-Phi3) for offline camera analysis and reporting}
+\resumeItem{Configured \textbf{Ubuntu 22.04} for \textbf{ROS 2}, SLAM mapping, and voice-command system integration}
+\resumeItem{Optimized \textbf{edge AI performance} for multimodal workloads on embedded robotic systems}
+            \resumeItemListEnd
+
+    \resumeSubHeadingListEnd
+%Z
+
+%-------------------------------------------
+
+\end{document}

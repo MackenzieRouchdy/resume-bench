@@ -1,0 +1,123 @@
+\documentclass[a4paper,12pt]{article}
+\usepackage[T1]{fontenc}    % Use T1 font encoding
+\usepackage{lmodern}        % Use the Latin Modern font family
+
+% for paragraph spacing
+\usepackage{parskip}
+
+\usepackage[usenames,dvipsnames]{xcolor}
+\usepackage[scale=.9]{geometry}
+
+% tabularx environment
+\usepackage{tabularx}
+
+% for lists within experience section
+\usepackage{enumitem}
+% spacing of bullet items in lists
+\setlist[itemize]{leftmargin=1.5em, noitemsep, topsep=0pt}
+
+% centered version of 'X' col. type
+\newcolumntype{C}{>{\centering\arraybackslash}X} 
+
+% custom \section
+\usepackage{titlesec}
+
+\titleformat{\section}{\large\scshape\raggedright}{}{0em}{}[\titlerule]
+\titlespacing{\section}{0pt}{10pt}{10pt}
+
+% Setup hyperref package, and colours for links
+\usepackage[unicode, draft=false]{hyperref}
+\definecolor{linkcolour}{rgb}{0,0,0} % black links
+\hypersetup{colorlinks,breaklinks,urlcolor=linkcolour,linkcolor=linkcolour}
+
+%for social icons
+\usepackage{fontawesome5}
+
+%----------------------------------------------------------------------------------------
+%	BEGIN DOCUMENT
+%----------------------------------------------------------------------------------------
+\begin{document}
+
+% non-numbered pages
+\pagestyle{empty} 
+
+\begin{tabularx}{\linewidth}{@{} C @{}}
+\vspace{-2em}
+\Huge{Nebojša Kilibarda} \\[1pt]
+\href{https://github.com/kilibarda4}{\raisebox{-0.05\height}\faGithub\ kilibarda4} \ $|$ \ 
+\href{https://linkedin.com/in/nebojsakili}{\raisebox{-0.05\height}\faLinkedin\ nebojsakili} \ $|$ \ 
+\href{mailto:[email redacted]}{\raisebox{-0.05\height}\faEnvelope \ [email redacted]} \ $|$ \ 
+\raisebox{-0.05\height}\faMobile \ +[phone redacted] \\
+\end{tabularx}
+
+%Interests/ Keywords/ Summary
+\vspace{-0.6em}
+\section{Objective}
+Software developer and product manager with a rich technical background and user-centric approach to feature delivery. A team member that enjoys collaborating with users, colleagues and prospective clients to deliver the highest quality software. Experienced in writing firmware as well as mobile and web apps. Currently working for a startup writing mainly React + TS, Golang and Flutter.
+
+\vspace{-0.3em}
+\section{Technical Skills}
+\begin{tabularx}{\linewidth}{@{}l X@{}}
+\textbf{Languages:} Golang, JavaScript, Python, C, Flutter, SQL, NoSQL \\
+\textbf{Frameworks:} React, PyQt, Gin, Node.js, Spring Boot, Swing, Tkinter, gensim \\
+\textbf{Libraries:} Flask, Django, Pandas, NumPy, Matplotlib, Pytorch, Tensorflow \\
+\textbf{Tech/Tools:} GCP, AWS, Docker, Kubernetes, Terraform, DevOps, scikit, linux, Wireshark, \\ \hspace{6em} Agile/Scrum, Saleae, nRF SDK, Segger SDK, UNIX, Networking, Git
+\end{tabularx}
+
+%Experience
+\vspace{-0.3em}
+\section{Experience}
+
+\begin{tabularx}{\linewidth}{@{}Xr@{}}
+\textbf{Software Developer} & \hfill March 2025 - Present
+\end{tabularx}
+\textit{Counting Trucks}
+\vspace{-0.4em}
+\begin{itemize}
+    \item Build and maintain React + Typescript web apps and Flutter mobile apps that facilitate real-time asset tracking and administrative tasks.
+    \item Design Golang and MySQL-backed APIs and scheduled tasks to ingest telematics data, detect malfunctions in asset tracking hardware, generate reports and perform administrative changes. 
+    \item Integrated Google Maps APIs to render live asset routes on the map and support dynamic rerouting based on device history data.
+    \item Maintain frequent real-time communication (texts, calls) with customers to troubleshoot issues, and formulate new projects that directly improve end-user workflows.
+\end{itemize}
+
+\begin{tabularx}{\linewidth}{@{}Xr@{}}
+\textbf{Software Engineer Internship} & \hfill August 2024 - March 2025
+\end{tabularx}
+\textit{Ommo Technologies, Inc.}
+\vspace{-0.4em}
+\begin{itemize}
+    \item Developed PyQT applications used internally and by operators at sensor manufacturing plants, significantly enhancing the efficiency and usability of sensor data handling software.
+    \item Built CI/CD pipelines through GitHub Actions, \textbf{reducing deployment time of applications by 25\%.}
+    \item Re-architected software used in the manufacturing pipeline to replace serialized, one-at-a-time tasks with parallelized, asynchronous processes, which resulted in a \textbf{5x boost in throughput.}
+\end{itemize}
+
+\begin{tabularx}{\linewidth}{@{}Xr@{}}
+\textbf{Embedded Software Engineer Internship} & \hfill May 2024 - August 2024
+\end{tabularx}
+\textit{Ommo Technologies, Inc.}
+\vspace{-0.4em}
+\begin{itemize}   
+    \item Wrote firmware for a custom PCB with a Nordic micro-controller (SPIM, UART, I2C, USB) resulting in a \textbf{20\% increase in the sampling rate} and \textbf{a 10\% decrease in error rate.}
+    \item Performed hardware testing with logic analyzers and oscilloscopes, as well as unit testing and device calibration, \textbf{ reducing the development time by 20\%}.
+\end{itemize}
+
+%Education
+\begin{tabularx}{\linewidth}{@{}Xr@{}}
+\textbf{Easy-Med - Security, Privacy Assured IoMT} & \hfill May 2023 - July 2023
+\end{tabularx}
+\textit{National Science Foundation}
+\vspace{-0.4em}
+\begin{itemize}
+    \item Trained in smart healthcare, received a \textbf{100\% evaluation} on core aspects of \textbf{cybersecurity and embedded programming} in the medical industry.
+\end{itemize}
+
+\vspace{-0.3em}
+\section{Education}
+\noindent
+\begin{tabularx}{\linewidth}{@{}Xr@{}}
+\textbf{University of Texas at Arlington} & August 2021 -- May 2025 \\
+\textit{Bachelor of Science in Computer Science} & \textit{GPA: (3.72 / 4.0)} \\
+\end{tabularx}
+
+\vfill
+\end{document}

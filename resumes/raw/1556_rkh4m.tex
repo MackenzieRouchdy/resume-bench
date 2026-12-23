@@ -1,0 +1,326 @@
+%-------------------------
+% Resume in Latex
+%------------------------
+\documentclass[letterpaper, 10pt]{article}
+
+\usepackage{latexsym}
+\usepackage[empty]{fullpage}
+\usepackage{titlesec}
+\usepackage{marvosym}
+\usepackage[usenames,dvipsnames]{color}
+\usepackage{verbatim}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+\usepackage{fancyhdr}
+\usepackage[english]{babel}
+\usepackage{tabularx}
+\usepackage{hyphenat}
+\usepackage{fontawesome}
+\input{glyphtounicode}
+
+
+\pagestyle{fancy}
+\fancyhf{} % clear all header and footer fields
+\fancyfoot{}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+
+% Adjust margins
+\addtolength{\oddsidemargin}{-0.5in}
+\addtolength{\evensidemargin}{-0.5in}
+\addtolength{\textwidth}{1in}
+\addtolength{\topmargin}{-.5in}
+\addtolength{\textheight}{1.0in}
+
+\urlstyle{same}
+
+\raggedbottom
+\raggedright
+\setlength{\tabcolsep}{0in}
+
+% Sections formatting
+\titleformat{\section}{
+  \vspace{-4pt}\scshape\raggedright\large
+}{}{0em}{}[\color{black}\titlerule \vspace{-5pt}]
+
+% Ensure that generate pdf is machine readable/ATS parsable
+\pdfgentounicode=1
+
+%-------------------------
+% Custom commands
+
+\newcommand{\resumeItem}[1]{
+  \item\small{
+    {#1 \vspace{-2pt}}
+  }
+}
+
+
+\newcommand{\resumeSubheading}[4]{
+  \vspace{-2pt}\item
+    \begin{tabular*}{0.97\textwidth}[t]{l@{\extracolsep{\fill}}r}
+      \textbf{#1} & #2 \\
+      \textit{\small#3} & \textit{\textbf{\small #4}} \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+
+\newcommand{\resumeSubSubheading}[2]{
+    \vspace{-2pt}\item
+    \begin{tabular*}{0.97\textwidth}[t]{l@{\extracolsep{\fill}}r}
+      \textbf{#1} & #2 \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+
+\newcommand{\resumeEducationHeading}[6]{
+  \vspace{-2pt}\item
+    \begin{tabular*}{0.97\textwidth}[t]{l@{\extracolsep{\fill}}r}
+      \textbf{#1} & #2 \\
+      \textit{\small#3} & \textit{\small #4} \\
+    \end{tabular*}\vspace{-5pt}
+}
+
+\newcommand{\resumeProjectHeading}[2]{
+    \vspace{-2pt}\item
+    \begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
+      \textbf{#1} & \textit{\textbf{\small #2}} \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+
+\newcommand{\resumeOrganizationHeading}[4]{
+  \vspace{-2pt}\item
+    \begin{tabular*}{0.97\textwidth}[t]{l@{\extracolsep{\fill}}r}
+      \textbf{#1} & \textit{\small #2} \\
+      \textit{\small#3}
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeSubItem}[1]{\resumeItem{#1}\vspace{-4pt}}
+
+\renewcommand\labelitemii{$\vcenter{\hbox{\tiny$\bullet$}}$}
+
+\newcommand{\resumeSubHeadingListStart}{\begin{itemize}[leftmargin=0.15in, label={}]}
+\newcommand{\resumeSubHeadingListEnd}{\end{itemize}}
+\newcommand{\resumeItemListStart}{\begin{itemize}}
+\newcommand{\resumeItemListEnd}{\end{itemize}\vspace{-5pt}}
+
+%-------------------------------------------
+%%%%%%  RESUME STARTS HERE  %%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+
+\begin{document}
+
+%---------- HEADING ----------
+
+\begin{center}
+    \textbf{\Huge \scshape Rumi Khamidov} \\ \vspace{3pt}
+    \small
+    \faMobile \hspace{.5pt} \href{tel:[phone redacted]}{[phone redacted]}
+    $|$
+    \faAt \hspace{.5pt} \href{mailto:[email redacted]}{[email redacted]}
+    $|$
+    \faLinkedinSquare \hspace{.5pt} \href{https://www.linkedin.com/in/rumi-khamidov}{rumi-khamidov}
+    $|$
+    \faGithub \hspace{.5pt} \href{https://github.com/rkh4m}{rkh4m}
+    $|$
+    \faMapMarker \hspace{.5pt} \href{https://maps.app.goo.gl/aoi52DAKhQkgQ1MT8}{Washington D.C.}
+\end{center}
+
+
+%----------- EDUCATION -----------
+
+\section{Education}
+  \vspace{3pt}
+  \resumeSubHeadingListStart
+    
+    \resumeEducationHeading
+      {Virginia Tech
+      }{Blacksburg, Virginia}
+      {B.S. Computer Science, Mathematics Minor; \textbf{GPA: 3.74}}{\textbf{May 2026}}
+
+        \resumeItemListStart
+	   \resumeItem{\textbf{Organizations:} BOLT, Russian-Speaking Student Association, SASE, CS Careers, MLH, VioletHacks}
+             \resumeItem{\textbf{Relevant coursework:}  Data Structures and Algorithms, Computer and Operating Systems, Multivariable Calculus, Discrete Math, Applied Combonitorics and Graph Theory}
+	\resumeItem{\textbf{Awards:}  2024-2025 American Bureau of Shipping Scholarship recipient, Dean's List (Spring 2024 and Fall 2024 (with distinction), Fall 2023), VTHacks and HackViolet Winner}
+         \resumeItemListEnd
+
+%----------- SKILLS -----------
+
+\section{Skills}
+  \vspace{2pt}
+  \resumeSubHeadingListStart
+    \small{\item{
+        \textbf{Programming Languages:}{ Python, Java, TypeScript, JavaScript, CSS 3, HTML 5, Bash, SQL, LaTeX, C/C++ } \\ \vspace{3pt}
+                
+        \textbf{Tech Stacks:}{ Docker, Flask, React, React Native, Tailwind CSS, Expo Go, Git, Axios, Express Framework, NodeJS, PostgreSQL, mySQL } \\ \vspace{3pt}
+    }}
+  \resumeSubHeadingListEnd
+
+%----------- Work Experience -----------
+\section{Work Experience}
+    \vspace{3pt}
+    \resumeSubHeadingListStart
+
+	%---------------------- Appian ------------------------
+	\resumeSubheading
+		{Appian}{McLean, VA}
+		{Incoming Software Engineering Intern}{Summer 2025}
+	 \newline
+%	\resumeItemListStart
+%	   \resumeItem{yo}
+%	\resumeItemListEnd
+
+	%---------------------- ClassX ------------------------
+	\resumeSubheading
+		{National Science Foundation}{George Mason University}
+		{Software Engineering Intern}{June 2024 \textbf{--} Present}
+	\resumeItemListStart
+		\resumeItem{Presented ClassX: the Machine Learning based, \textbf{NASA, NSF, and GMU} sponsored, project at the \textbf{2024 Spatiotemporal International Symposium}.}
+		\resumeItem{Optimized \textbf{Docker} image size of web app and environment with a \textbf{65\%} size reduction and over a \textbf{60\%} decrease in build time through \textbf{multi-stage building} and \textbf{volume mounting} using Agile methodology.} 
+		\resumeItem{Constructed a RESTful image and mask Python export script from the tool and offers support for exporting in multiple file types like \textbf{8 and 16 bit PNG, HDF5, JPG, COCO, etc.} in less than \textbf{4 seconds} for over \textbf{100 cropped images}.}
+	 \resumeItemListEnd
+%    \small{\item{
+%        \textit{Tech Used: Docker, Python, Flask, mySQL, HTML, CSS NumPY, OpenCV } \\ \vspace{3pt}
+%    }}
+	
+	%---------------------- VizPI ------------------------
+	\resumeSubheading
+		{Prime Lab}{Virginia Tech}
+		{Software Engineering Intern}{Jan 2024 \textbf{--} May 2024}
+	  \resumeItemListStart
+		\resumeItem{Provided an interactive Java and Python programming learning tool, VizPI, utilizing AI for over \textbf{200} undergraduate students.}
+		\resumeItem{Redesigned \textbf{REST API} calls to ensure seamless backend integration, migrated data handling from Firebase to \textbf{PostgreSQL} database via secure fetch requests using \textbf{Axios and Express}, contributing to robust application and web development.}
+		\resumeItem{Remodeled the UI/UX of the webpage's create-a-session prompt, list of previous sessions, and student error visualization using the \textbf{MUI} and \textbf{React} libraries to ensure a sleek yet informative design on the instuctor end of the product.}
+	 \resumeItemListEnd
+	
+\resumeSubHeadingListEnd
+
+%----------- Projects -----------
+
+\section{Projects}
+    \vspace{3pt}
+    \resumeSubHeadingListStart
+
+	%---------------------- VTHacks 2024 ------------------------
+	\resumeProjectHeading
+	{\textbf{VTHacks 2024 WINNER: VisionLink}}{September 2024}
+	  \resumeItemListStart
+		\resumeItem{Engineered the 'Best Diversity, Inclusion, and Equity Hack' via an AI-implemented, object-detecting visual aid inspired by the \textbf{over 400 visually impared} students at Virginia Tech.}
+		\resumeItem{Implemented haptic feedback that activates based on proximity parameters: \textbf{1.5 meters, 1 meter, and 0.5 meters} and increases in intensity as the user gets closer to objects, people, hazards, etc.}
+	 \resumeItemListEnd
+	
+	%---------------------- HackViolet 2024 ------------------------
+	\resumeProjectHeading
+	{\textbf{HackViolet 2024 WINNER: Baby Blues}}{February 2024}
+	  \resumeItemListStart
+		\resumeItem{Constructed the `Best Hack to Support Women' that implements \textbf{Hume AI API} to quantify emotions based on speech (on a confidence scale of \textbf{0.0 - 1.0}) in tandem with \textbf{Spotify's API} to recommend playlists as part of music therapy for women suffering postpartum depression.}
+		\resumeItem{Coordinated the team and was the lead designer for the front-end using \textbf{React Native} and \textbf{Expo Go} to create a minimalistic \textbf{UI/UX} with playable embedded Spotify playlists and graphs of the most common emotion expressed throughout the day.}
+	 \resumeItemListEnd
+
+	%---------------------- Burg Website ------------------------
+	\resumeProjectHeading
+	{\textbf{Project Torch: The Burg Website}}{April 2024 \textbf{--} June 2024}
+	  \resumeItemListStart
+		\resumeItem{Built a responsive \textbf{Vite + React} website for a local business in Blacksburg for free in a team of other Virginia Tech computer science students.}
+		\resumeItem{Created the home page and navigation bar using the \textbf{Bootstrap and MUI} React libraries with \textbf{Tailwind CSS} for extra customization and creating a unique visual design.}
+	 \resumeItemListEnd
+
+	%---------------------- Workout Schedule ------------------------
+%	\resumeProjectHeading
+%	{\textbf{Personal Workout Schedule}}{}
+%	  \resumeItemListStart
+%		\resumeItem{Developed a daily updating schedule of my planned gym workouts for the week using concepts such as a \textbf{queue} data structure, local storage, and front-end \textbf{CSS} customization via \textbf{JavaScript} and the \textbf{React} library.}
+%		\resumeItem{After the creation of an initial template of the next \textbf{7 days}, the user can choose to change the schedule by editing the focus type of the day and specific workouts associated with each day.}
+%	 \resumeItemListEnd
+
+	%---------------------- BOLT ------------------------
+%	\resumeProjectHeading
+%         {\textbf{BOLT: Wireless Communications}}{September 2023 \textbf{--} February 2024}
+%          \resumeItemListStart
+%	    \resumeItem{Established the functionality to wirelessly transfer \textbf{64 - 128 bytes} of encrypted motorcycle data every \textbf{500 milleseconds} using XBee transmitters within over \textbf{300 meters}.}
+%	    \resumeItem{Collaborated with the \textbf{CAN Testbench team}, which gathered the performance and analytical data from the motorcycle, and wirelessly transmitted that data using \textbf{XCTU} software.}
+%             \resumeItem{Currently \textbf{implementing} a Dashboard feature that would take in \textbf{lean angle} data and display }
+%          \resumeItemListEnd
+      
+	%---------------- Snake Game -----------------------
+%      \resumeProjectHeading
+%        {\textbf{Snake Game}}{}
+%          \resumeItemListStart
+%            \resumeItem{Recreated the infamous game using Carnegie Mellon's \textbf{graphics-based Python} learning website: `CS Academy.' }
+%            \resumeItem{Achieved \textbf{second place} for the DE Programming Unit 10 `Creative Task' May 2022 competition and was featured on Carnegie Mellon's `CMU CS Academy' YouTube channel.}
+%          \resumeItemListEnd
+%
+
+%	%------------------- CS 2114 Group Project -------------------------
+%	\resumeProjectHeading
+%        {\textbf{Influencer Data Visualization}}{}
+%          \resumeItemListStart
+%            \resumeItem{Delegated roles for and coordinated the creation of an algorithm that parsed, visualized, and sorted engagement rates of internet personalities in a monthly/quarterly fashion as part of a collaborative \textbf{Java} project.}
+%          \resumeItemListEnd
+
+	%---------------- Solitaire -----------------------
+%      \resumeProjectHeading
+%        {\textbf{Solitaire}}{}
+%          \resumeItemListStart
+%            \resumeItem{A Java GUI project of 'Solitaire' using Java's LinkedList and Stack libraries to track the position, card properties, and manage cards when they are in a stack.}
+%            \resumeItem{Researched Java GUI methods, classes, and libraries; all 52 cards were made into ImagineIcons that could be dragged and clicked with an update to the location based on the legality of move (alternating suits and the card type is one less than the previous).}
+%          \resumeItemListEnd
+    
+  \resumeSubHeadingListEnd
+     
+
+%----------- Work Experience -----------
+
+%\section{Work Experience}
+%    \vspace{3pt}
+%    \resumeSubHeadingListStart
+%	
+%	%------------------ Refereeing -------------------------------
+%	\resumeSubheading
+%      {US Soccer Certified Referee}{Washington D.C.}
+%      {Assistant/Central Referee}{\textbf{Sep 2019 \textbf{--} May 2023}}
+%        \resumeItemListStart
+%            \resumeItem{Refereed travel leagues such as the ECNL, NCSL, EDP, CCL, and VPSL; recreational leagues such as the VSA and FPYC; and travel tournaments like the VYSA State Cup, President's Cup, VDA College Showcase, and WAGS tournament.}
+%            \resumeItem{Collaborated in three-person teams that were under constant pressure to perform by keeping the players safe, creating a fun playing environment, and ensuring the Laws of the Game were being followed.}
+%        \resumeItemListEnd
+%
+%	%------------------- Referee Internship ------------------------
+%	\resumeSubheading
+%      {JAR Referee Solutions}{Springfield, VA}
+%      {Intern}{\textbf{May 2023}}
+%        \resumeItemListStart
+%            \resumeItem{Discovered outstanding characteristics of young referees; bolstered my understanding of the game assignment process as a whole (there are over 3,000 active referees); identified key moments throughout a match by observing professional and state-certified referees.}
+%           \resumeItem{Devised a calendar of upcoming referee webinars using Excel, wrote and edited an interview of young referees (acquired basic editing and Photoshop skills), and wrote reflections on my performances as a referee.}
+%        \resumeItemListEnd
+%
+%	\resumeSubHeadingListEnd
+
+
+%----------- EXTRACURRICULAR -----------
+
+%\section{Extracurriculars}
+%  \vspace{3pt}
+%  \resumeSubHeadingListStart
+
+	%------------------------- VT BOLT --------------------------------
+%	\resumeSubheading
+%	       {BOLT}{Virginia Tech}
+%	       {Software Developer}{\textbf{Oct 2023 \textbf{--} Present}}
+%	        \resumeItemListStart
+%	            \resumeItem{Club Description: A design team of VT Engineers spearheading the construction of a fully electric motorcycle used for competitions, hands-on experience working with a team, and collaborating on interdisciplinary projects within BOLT.}
+%	     \resumeItem{Role: Remodeled the controls design and established data collection and dispersion algorithms for the electric motorcycle.}
+%	        \resumeItemListEnd
+
+%\resumeSubHeadingListEnd
+	
+%------------- Awards ----------------------------
+%\section{Awards}
+%  \vspace{3pt}
+%  \resumeSubHeadingListStart
+%\small{\item{
+%\textbf{Recognitions: }{Best Hack to Support DEI (VTHacks 2024), Best Hack to Support Women (HackViolet 2024), Dean's List (Fall 2023, Spring 202), Governor's Seal (2023), STEM Seal (2023), FCPS Medal of Honor (2023), Service Learning Cord (2023)}        
+%   	}}
+%  \resumeSubHeadingListEnd
+\end{document}

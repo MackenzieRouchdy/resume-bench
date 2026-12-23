@@ -1,0 +1,612 @@
+%-------------------------
+% Resume in LaTeX
+% Author : Jeremy King
+% Based off of: https://github.com/jakegut/resume
+% License : MIT License
+%------------------------
+
+\documentclass[letterpaper,11pt]{article}
+
+\usepackage{latexsym}
+\usepackage[empty]{fullpage}
+\usepackage{titlesec}
+\usepackage{marvosym}
+\usepackage[usenames,dvipsnames]{color}
+\usepackage{verbatim}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+\usepackage{fancyhdr}
+\usepackage[english]{babel}
+\usepackage{tabularx}
+\usepackage{graphicx}
+\input{glyphtounicode}
+
+
+% FONT OPTIONS -----------------
+
+% sans-serif
+% \usepackage[sfdefault]{FiraSans}
+% \usepackage[sfdefault]{roboto}
+% \usepackage[sfdefault]{noto-sans}
+% \usepackage[default]{sourcesanspro}
+
+% serif
+\usepackage{charter}
+
+\pagestyle{fancy}
+\fancyhf{} % clear all header and footer fields
+\fancyfoot{}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+
+% Adjust margins
+\addtolength{\oddsidemargin}{-0.5in}
+\addtolength{\evensidemargin}{-0.5in}
+\addtolength{\textwidth}{1in}
+\addtolength{\topmargin}{-.5in}
+\addtolength{\textheight}{1.0in}
+
+\urlstyle{same}
+
+\raggedbottom
+\raggedright
+\setlength{\tabcolsep}{0in}
+
+% Sections formatting
+\titleformat{\section}{
+	\vspace{-4pt}\scshape\raggedright\large
+}{}{0em}{}[\color{black}\titlerule \vspace{-5pt}]
+
+% Ensure that generate pdf is machine readable/ATS parsable
+\pdfgentounicode=1
+
+
+% CUSTOM COMMANDS --------------
+
+% Command 'smallpipe'
+% A slightly shorter | character for a nicer look as a section header segment separator.
+\newcommand{\smallpipe}{\textbf{\raisebox{0.2ex}{\scalebox{1}[0.8]{\textbar}}}}
+
+% Command 'resumeItem'
+% A regular, left-aligned, indented bullet point for use in multiple sections.
+\newcommand{\resumeItem}[1]{
+	\item\small{{#1 \vspace{-2pt}}}
+}
+
+% Command 'resumeDoubleSubheading'
+% A section containing one primary header and two secondary headers.
+% The primary header has one bold left-aligned segment and one regular right-aligned segment, in that order.
+% The secondary headers have one italicized left-aligned segment and one italicized right-aligned segment, in that order.
+\newcommand{\resumeDoubleSubheading}[7]{
+	\vspace{-2pt}
+	\item
+		\begin{tabular*}{0.97\textwidth}[t]{l@{\extracolsep{\fill}}r}
+		\textbf{#1} \smallpipe{} \textit{\small{GPA #2}} & #3 \\
+		\textit{\small#4} & \textit{\small #5} \\
+		\textit{\small#6} & \textit{\small #7} \\
+		\end{tabular*}\vspace{-7pt}
+}
+
+% Command 'resumeSubheading'
+% A section containing one primary header and one secondary header.
+% The primary header has one bold left-aligned segment, one bold separator (smallpipe), one italicized left-aligned segment, and one regular right-aligned segment, in that order.
+% The secondary header has one italicized left-aligned segment and one italicized right-aligned segment, in that order.
+\newcommand{\resumeSubheading}[5]{
+	\vspace{-2pt}
+	\item
+		\begin{tabular*}{0.97\textwidth}[t]{l@{\extracolsep{\fill}}r}
+		\textbf{#1} \smallpipe{} \textit{\small#2} & #3 \\
+		\textit{\small#4} & \textit{\small #5} \\
+		\end{tabular*}\vspace{-7pt}
+}
+
+% Command 'resumeSubSubheading'
+% A secondary header with one italicized left-aligned segment and one right-aligned segment.
+\newcommand{\resumeSubSubheading}[2]{
+	\item
+		\begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
+		\textit{\small#1} & \textit{\small #2} \\
+		\end{tabular*}\vspace{-7pt}
+}
+
+% Command 'resumeProjectHeading'
+% A section containing one primary header.
+% The primary header has one bold left-aligned segment, one bold separator (smallpipe), one italicized left-aligned segment, and one regular right-aligned segment, in that order.
+\newcommand{\resumeProjectHeading}[3]{
+	\item
+		\begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
+		\textbf{#1} \smallpipe{} \textit{\small#2} & #3 \\
+		\end{tabular*}\vspace{-7pt}
+}
+
+% Command 'resumeProjectHeadingWebsite'
+% A section containing one primary header.
+% The primary header has one bold left-aligned segment, one bold separator (smallpipe), one italicized hyperlink segment, one bold separator, one italicized left-aligned segment, and one regular right-aligned segment, in that order.
+\newcommand{\resumeProjectHeadingWebsite}[4]{
+	\item
+		\begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
+		\textbf{#1} \smallpipe{} \small{\href{#2}{Link}} \smallpipe{} \textit{\small#3} & #4 \\
+		\end{tabular*}\vspace{-7pt}
+}
+
+\renewcommand\labelitemii{$\vcenter{\hbox{\tiny$\bullet$}}$}
+
+\newcommand{\resumeSubHeadingListStart}{\begin{itemize}[leftmargin=0.15in, label={}]}
+\newcommand{\resumeSubHeadingListEnd}{\end{itemize}}
+\newcommand{\resumeItemListStart}{\begin{itemize}}
+\newcommand{\resumeItemListEnd}{\end{itemize}\vspace{-5pt}}
+
+% ------------------------------
+
+% RESUME STARTS HERE -----------
+
+\begin{document}
+
+% HEADING ----------------------
+
+\begin{center}
+	\textbf{\Huge \scshape Jeremy King} \\ \vspace{4pt}
+%	\small [phone redacted] $|$
+	\href{mailto:[email redacted]}{[email redacted]} $|$ 
+	\href{https://jgking.dev}{jgking.dev} $|$
+%	\href{https://linkedin.com/in/jgkingdev}{linkedin.com/in/jgkingdev}
+	\href{https://github.com/jgkingdev}{github.com/jgkingdev} $|$
+%	\href{https://github.com/codazendev}{github.com/codazendev}
+	\href{https://codazen.itch.io}{codazen.itch.io}
+\end{center}
+
+% EDUCATION --------------------
+
+\section{Education}
+	\resumeSubHeadingListStart
+
+	\resumeDoubleSubheading
+	{Worcester Polytechnic Institute}{3.89}{Worcester, MA}
+	{Bachelor of Science in Computer Science (CS)}{May 2026}
+	{Bachelor of Science in Interactive Media \&	 Game Development (IMGD)}{May 2026}
+	\resumeSubHeadingListEnd
+
+
+% EXPERIENCE SECTION -----------
+
+\section{Experience}
+	\resumeSubHeadingListStart
+
+	% Walmart ASR
+	\resumeSubheading
+	{Software Engineering Intern}{Java, Git, Docker, Kubernetes, Helm, GitLab CI/CD}{June 2024 -- Aug. 2024}
+	{Walmart Advanced Systems \& Robotics}{Andover, MA}
+	\resumeItemListStart
+		\resumeItem{Designed and developed an API to automate import and export of inventory for end-to-end testing using Java}
+		\resumeItem{Implemented functionality for testing in emulated environments using Docker, Helm, and Kubernetes}
+		\resumeItem{Engineered custom database-agnostic logic to support planned migration from MariaDB to Redis}
+%		\resumeItem{Followed weekly sprint structure with daily stand-ups using Jira}
+	\resumeItemListEnd
+
+	% IMGD PLA
+	\resumeSubheading
+	{Peer Learning Assistant}{IMGD Program}{Oct. 2025 -- Dec. 2025}
+	{Worcester Polytechnic Institute}{Worcester, MA}
+	\resumeItemListStart
+		\resumeItem{Mentored students on game production pipelines and version control throughout senior-level design studio course}
+%		\resumeItem{Mentored students on critical play, game studies, and  media analysis in IMGD1000: Critical Studies in Interactive Media \& Game Development}
+	\resumeItemListEnd
+
+	\resumeSubHeadingListEnd
+
+
+% PROJECTS SECTION -------------
+
+\section{Projects}
+	\resumeSubHeadingListStart
+
+	% Project Misfits
+	\resumeProjectHeadingWebsite
+	{Leaves of Fate}
+	{https://projectmisfits.github.io}
+	{Godot, GDScript, Git, Eleventy, GitHub Pages}
+	{June 2025 -- Mar. 2026}
+	\resumeItemListStart
+		\resumeItem{Designed game mechanics and implemented systems for a 2D platformer in a 5-person interdisciplinary team}
+%		\resumeItem{Worked with ten contractors to produce finalized art and audio assets for the game (because the core team was mostly programmers)}
+		\resumeItem{Designed around the core experience of using the player's momentum to nimbly evade enemies and obstacles}
+		\resumeItem{Acted as level design domain owner, setting out design principles for the base game loop and room layouts}
+%		\resumeItem{Routinely evaluated level and mechanic design decisions to identify problems through weekly playtesting}
+		\resumeItem{Developed custom debug, cutscene scripting, dialogue management, and scene loading systems}
+%		\resumeItem{Followed sprint structure with daily stand-ups, weekly playtesting, and weekly sprint planning meetings}
+%		\resumeItem{Acted as team Git administrator, overseeing Git workflow and managing GitHub organization}
+%		\resumeItem{Conducted weekly playtesting and QA sessions to quickly iterate on design decisions}
+%		\resumeItem{Compiled all process documentation on custom website built with Eleventy and GitHub Pages}
+		\resumeItem{Showcased final product at PAX East 2026}
+	\resumeItemListEnd
+
+	% Musically Assured Destruction
+	\resumeProjectHeading
+	{Musically Assured Destruction}
+	{Godot, GDScript, Git}
+	{May 2026 - Present}
+	\resumeItemListStart
+		\resumeItem{Implemented and designed gameplay for a 3D, rhythm-based, spellcasting battler in a 3-person team}
+		\resumeItem{Designed custom spell system using composition to allow for more dynamic and modular spell loadouts and effects}
+	\resumeItemListEnd
+
+	% Chaldur
+	\resumeProjectHeadingWebsite
+	{Chaldur}
+	{https://github.com/codazendev/Chaldur}
+	{Love2D, Lua, Aseprite}
+	{Feb. 2026 -- Present}
+	\resumeItemListStart
+		\resumeItem{Developed mod for the video game Balatro improving the challenge select screen}
+		\resumeItem{Implemented missing support for higher difficulties in challenge runs to provide more gameplay options to players}
+	\resumeItemListEnd
+
+	% D.E.P.T.H. C.H.A.R.G.E.
+	\resumeProjectHeadingWebsite
+	{D.E.P.T.H. C.H.A.R.G.E.}
+	{https://codazen.itch.io/depth-charge}
+	{Godot, GDScript, Git}
+	{Apr. 2026}
+	\resumeItemListStart
+		\resumeItem{Implemented UI and gameplay features for an absurd, score-based 2D arcade game in a 2-person team}
+		\resumeItem{Final product submitted to Cutthroat Game Jam 2026}
+	\resumeItemListEnd
+
+	% Scritters
+	\resumeProjectHeadingWebsite
+	{Scritters}
+	{https://codazen.itch.io/scritters}
+	{Godot, GDScript, Git, Aseprite}
+	{Aug. 2025}
+	\resumeItemListStart
+		\resumeItem{Designed gameplay and implemented systems for a 2D tile-based word game in a 2-person team}
+		\resumeItem{Designed around the core experience of turning Scrabble into an open-world experience that rewards curiosity}
+%		\resumeItem{Final product submitted to Godot Wild Jam \#84}
+	\resumeItemListEnd
+
+	% S.C.A.R.E.
+	\resumeProjectHeadingWebsite
+	{S.C.A.R.E.}
+	{https://baguettery.itch.io/scare}
+	{Godot, GDScript, Git, Aseprite, Blender}
+	{Oct. 2024}
+	\resumeItemListStart
+		\resumeItem{Designed gameplay and puzzles for a 3D sokoban-style game in a 2-person team}
+		\resumeItem{Designed around the core experience of solving puzzles efficiently to narrowly evade a spreading threat}
+%		\resumeItem{Final product submitted to Jam-O-Lantern 2024}
+	\resumeItemListEnd
+
+	% Runicon Gate
+	\resumeProjectHeadingWebsite
+	{Runicon Gate}
+	{https://codazen.itch.io/runicon-gate}
+	{GameMaker Studio, Git, Aseprite, Adobe Photoshop}
+	{Sept. 2023 -- Oct. 2023}
+	\resumeItemListStart
+		\resumeItem{Designed levels and implemented systems for a 2D bullet-hell RPG in a 4-person interdisciplinary team}
+	\resumeItemListEnd
+
+	% Travelling with Taste
+	\resumeProjectHeadingWebsite
+	{Travelling with Taste}
+	{https://ratgoosesuitstudios.github.io}
+	{Unreal Engine, Blueprints, C++, Git, Jekyll, GitHub Pages}
+	{Mar. 2025 -- May 2025}
+	\resumeItemListStart
+		\resumeItem{Designed and implemented dynamic levels for a 3D puzzle platformer in a 7-person interdisciplinary team}
+%		\resumeItem{Concepted and implemented stealth-oriented levels for a 3D platformer in a 7-person interdisciplinary team}
+		\resumeItem{Designed around the core experience of trying to be stealthy as an unwieldy suitcase full of rats}
+		\resumeItem{Led the iterative level design process to align gameplay with high-level experience goal}
+		\resumeItem{Collaborated closely with environment artists to give feedback on visual design and develop artistic direction}
+		\resumeItem{Documented development cycle with weekly posts to a custom blog built with Jekyll and GitHub Pages}
+		\resumeItem{Showcased final product at PAX East 2025}
+	\resumeItemListEnd
+
+	% Billionaires are Bad
+	\resumeProjectHeading
+	{Billionaires are Bad}
+	{Unreal Engine, C++, Perforce}
+	{Oct. 2025 -- Dec. 2025}
+	\resumeItemListStart
+		\resumeItem{Developed a custom Unreal Engine 5 plugin that scripted making changes to actor class types and meshes in C++}
+        \resumeItemListEnd
+
+	% Dragonfly Engine
+	\resumeProjectHeading
+	{Dragonfly Engine}
+	{C++, Make, SFML, Git}
+	{Sept. 2025 -- Oct. 2025}
+	\resumeItemListStart
+		\resumeItem{Developed a 2D game engine in C++ and SFML with rendering, input, audio, and physics modules}
+		\resumeItem{Developed custom unit test and integration test manager}
+	\resumeItemListEnd
+
+	% Pinsect
+	\resumeProjectHeadingWebsite
+	{Pinsect}
+	{https://qksjeli.itch.io/pinsect}
+	{C++, Make, SFML, Git}
+	{Oct. 2025}
+	\resumeItemListStart
+		\resumeItem{Designed gameplay and implemented systems for a score-based 2D arcade game in a 2-person team}
+		\resumeItem{Designed around the core experience of fulfilling orders with an exponentially rising difficulty}
+		\resumeItem{Developed the game in a custom game engine written in C++}
+	\resumeItemListEnd
+
+	% Computer Animation Museum Exhibit
+	\resumeProjectHeading
+	{OpenGL Museum Exhibit}
+	{JavaScript, OpenGL, Git}
+	{Apr. 2026}
+	\resumeItemListStart
+		\resumeItem{Developed an interactive, first-person museum exhibit showcasing 3D animation techniques in a 3-person team}
+	\resumeItemListEnd
+
+	% 2D A* Pathfinding Algorithm, Combat Behavior Tree
+	\resumeProjectHeading
+	{2D Platformer NPC Tech Demo}
+	{Godot, GDScript, Git}
+	{Sept. 2025 -- Oct. 2025}
+	\resumeItemListStart
+		\resumeItem{Developed an A* algorithm for NPC pathfinding in a 2D platformer context from scratch}
+		\resumeItem{Developed a behavior tree for NPC combat behavior that responds to player actions}
+	\resumeItemListEnd
+
+	% Hidden History Club ARG
+	\resumeProjectHeading
+	{Hidden History Club ARG}
+	{Python, Flask, SQLAlchemy, Bootstrap, HTML, CSS, Git}
+	{Mar. 2024 -- May 2024}
+	\resumeItemListStart
+		\resumeItem{Led puzzle design and execution for a 5-day alternate reality game}
+		\resumeItem{Acted as puzzle subteam representative for coordination with other subteams handling non-puzzle ARG elements}
+		\resumeItem{Developed an interactive website with user logins that were unlocked progressively based on real-world player actions}
+	\resumeItemListEnd
+
+	% Fall in New England Context Free Grammar
+	\resumeProjectHeading
+	{Fall in New England Generator}
+	{Tracery}
+	{Sept. 2025}
+	\resumeItemListStart
+		\resumeItem{Designed and implemented a context free grammar to generate short stories about going for a hike in the fall}
+	\resumeItemListEnd
+
+
+% Missing:
+
+% CS1102: Accelerated Introduction to Program Design
+%	Assignment 1:
+%	Assignment 2: Traffic
+%	Assignment 3: Warehouse of Widgets
+%	Assignment 4: Tic Tac Toe
+%	Assignment 5: BSTs
+%	Assignment 6:
+
+% CS2103: Accelerated Object-Oriented Design Principles
+%	Project 1: Band
+%	Project 2: Graph Search
+%	Project 3: Particle Simulator
+%	Project 4: Graphing Calculator
+
+% CS2303: Systems Programming Concepts
+
+
+% CS2223: Algorithms
+%	HW1
+%	HW2
+%	HW3
+%	HW4
+
+% CS3133
+
+
+% CS2011: Introduction to Machine Organization and Assembly Language
+%	Attacklab
+%	Bomblab
+%	Datalab
+
+% CS3013
+
+% CS3733: Software Engineering
+%	Student/Teacher Research Position App
+
+% IMGD2900: Digital Game Design I
+%	I Got Cancelled!
+
+% IMGD2030: Game Audio I
+%	Wwizard sound effects projects
+
+% IMGD4099: Cozy Games
+
+% CS3041
+
+% CS4120: Analysis of Algorithms
+
+% London IQP: Dr. Johnson's House
+
+% CS4342: Machine Learning
+%	HW1 - Linear Regression
+%	HW2 - Linear Classification
+%	HW3 - Neural Networks
+%	HW4 - Automatic Gradient System
+%	HW5 - Deep Neural Networks
+%	HW6 - Attention Mechanism in Deep Neural Networks
+
+% IMGD2000: Social Issues in Interactive Media and Games
+
+% IMGD4100: Artificial Intelligence for Interactive Media and Games
+%	Fall in New England Context Free Grammar
+
+%	% Fall in New England Context Free Grammar
+%	\resumeProjectHeading
+%	{Fall in New England Generator}
+%	{Tracery}
+%	{Sept. 2025}
+%	\resumeItemListStart
+%		\resumeItem{Designed and implemented a context free grammar to generate short stories about going for a hike in the fall}
+%	\resumeItemListEnd
+
+%	The Monster Masher
+
+%	% 2D AStar Pathfinding Algorithm
+%	\resumeProjectHeading
+%	{2D Platformer A* Pathfinding Algorithm}
+%	{Godot, GDScript, Git}
+%	{Sept. 2025}
+%	\resumeItemListStart
+%		\resumeItem{Developed A* algorithm for AI agent pathfinding in a 2D platformer environment from scratch}
+%	\resumeItemListEnd
+%
+%	% Combat Behavior Tree
+%	\resumeProjectHeading
+%	{2D Platformer Combat Behavior Tree}
+%	{Godot, GDScript, Git}
+%	{Oct. 2025}
+%	\resumeItemListStart
+%		\resumeItem{Developed custom behavior tree for AI agent combat actions in a 2D platformer environment}
+%	\resumeItemListEnd
+
+% IMGD2222: 2D Animation I
+
+% CS4732: Computer Animation
+%	Project 1
+%	Project 2
+%	Project 3
+
+% CS4341: Introduction to Artificial Intelligence
+%	Project 1 - Solving Sokoban
+%	Project 2 - Playing Breakthrough
+%	Project 3 - Digit Recognition
+
+% FRC Experience
+	\resumeSubHeadingListEnd
+
+
+% SKILLS SECTION ---------------
+
+\section{Skills}
+	\begin{itemize}[leftmargin=0.15in, label={}]
+	\small{\item{
+		\textbf{Languages}{: GDScript, C, C++, JavaScript, HTML, CSS, GLSL, Python, Java, SQL} \\
+		\textbf{Software}{: Godot, Unreal Engine, Unity, Aseprite, Audacity, Wwise, Blender} \\
+		\textbf{Technologies}{: Git, OpenGL, Docker, Kubernetes, Helm, MariaDB, GitLab CI/CD}
+	}}
+	\end{itemize}
+
+
+% SKILLS CATALOGUE -------------
+
+% Languages
+%	GDScript
+%	C
+%	C++
+%	JavaScript
+%	HTML
+%	CSS
+%	GLSL
+%	Python
+%	C#
+%	Java
+%	SQL
+%	LaTeX
+%	Makefile
+%	JSON
+%	yaml
+%	Lua
+
+% Software
+%	Godot
+%	Unreal Engine
+%	GameMaker Studio
+%	Unity
+%	Wwise
+%	Blender
+%	Aseprite
+%	Krita
+%	Audacity
+
+% Technologies
+%	Git
+%	Perforce
+%	Make
+%	CMake
+%	OpenGL
+%	Docker
+%	Kubernetes
+%	Helm
+%	Bevy
+%	SDL
+%	SFML
+%	MariaDB
+%	MySQL
+%	SQLAlchemy
+%	Redis
+%	Quarkus
+%	Microsoft Azure
+%	JFrog Artifactory
+%	GitHub Actions
+%	GitLab CI/CD
+%	Atlassian Suite
+%	NumPy
+%	PyTorch
+%	Tailscale
+
+% Other/Unsorted
+%	itch.io
+%	linux
+%	Bash
+
+
+% General Skills listing
+% Computer Science/Software Engineering
+% Proficient:
+%	version control, source control
+%	git workflow, github flow, git flow
+%	data structures
+%	algorithms
+%	operating systems, scheduling, locks, mutexes, race conditions
+%	low-level memory management
+%	inheritance, interfaces, classes
+%	extremely strong coding quality / consistency skills
+%	DevOps
+% Familiar:
+%	code review
+%	debug tooling
+% Exposed to:
+
+% Interactive Media & Game Development
+% Proficient:
+%	designing game mechanics
+%	extremely strong sense for game feel / juice
+%	playtesting
+%	scope management
+%	systems integration
+%	cross-discipline collaboration
+%	game development pipeline
+%	creative vision, experience goals, vision and pillars
+%	game physics
+%	behavior trees, decisions trees, state machines
+%	A* pathfinding
+%	flocking, boids, obstacle avoidance, particle simulation
+%	entity-component systems
+%	Git
+%	Perforce
+%	Make
+%	CMake
+% Familiar:
+%	3D vector arithmetic and algorithms
+%	transform matrices
+%	quaternions
+%	computer graphics, computer animation
+%	vertex shader, fragment shader
+%	forward kinematics, inverse kinematics
+% Exposed to:
+%	internationalization (i18n)
+
+
+% ------------------------------
+
+\end{document}
+
+% RESUME ENDS HERE -------------

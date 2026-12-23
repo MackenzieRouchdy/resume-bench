@@ -1,0 +1,235 @@
+%------------------------
+% Resume in Latex
+% Author : Jake Gutierrez
+% Based off of: https://github.com/sb2nov/resume
+% License : MIT
+%------------------------
+
+\documentclass[letterpaper,11pt]{article}
+
+\usepackage{latexsym}
+\usepackage[empty]{fullpage}
+\usepackage{titlesec}
+\usepackage{marvosym}
+\usepackage[usenames,dvipsnames]{color}
+\usepackage{verbatim}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+\usepackage{fancyhdr}
+\usepackage[english]{babel}
+\usepackage{tabularx}
+\usepackage{lmodern}
+\input{glyphtounicode}
+
+
+%----------FONT OPTIONS----------
+% sans-serif
+% \usepackage[sfdefault]{FiraSans}
+% \usepackage[sfdefault]{roboto}
+% \usepackage[sfdefault]{noto-sans}
+% \usepackage[default]{sourcesanspro}
+
+% serif
+% \usepackage{CormorantGaramond}
+\usepackage{charter}
+
+
+\pagestyle{fancy}
+\fancyhf{} % clear all header and footer fields
+\fancyfoot{}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+
+% Adjust margins
+\addtolength{\oddsidemargin}{-0.5in}
+\addtolength{\evensidemargin}{-0.5in}
+\addtolength{\textwidth}{1in}
+\addtolength{\topmargin}{-.5in}
+\addtolength{\textheight}{1.0in}
+
+\urlstyle{same}
+
+\raggedbottom
+\raggedright
+\setlength{\tabcolsep}{0in}
+
+% Sections formatting
+\titleformat{\section}{
+  \vspace{-6pt}\scshape\raggedright\large
+}{}{0em}{}[\color{black}\titlerule \vspace{-5pt}]
+
+% Ensure that generate pdf is machine readable/ATS parsable
+\pdfgentounicode=1
+
+%-------------------------
+% Custom commands
+\newcommand{\resumeItem}[1]{
+  \item\small{
+    {#1\par\vspace{-2pt}}
+  }
+}
+
+\newcommand{\resumeSubheading}[4]{
+  \vspace{-2pt}\item
+    \begin{tabular*}{0.97\textwidth}[t]{l@{\extracolsep{\fill}}r}
+      \textbf{#1} & {#2} \\
+      \textit{\small#3} & \textit{\small #4} \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeBruhheading}[6]{
+  \vspace{-2pt}\item
+    \begin{tabular*}{0.97\textwidth}[t]{l@{\extracolsep{\fill}}r}
+      \textbf{#1} & {#2} \\
+      \textit{\small#3} & \textit{\small #4} \\
+      \textit{\small#5} & \textit{\small #6}
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeSubSubheading}[2]{
+    \item
+    \begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
+      \textit{\small#1} & \textit{\small #2} \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeProjectHeading}[2]{
+    \item
+    \begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
+      \small#1 & #2 \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeSubItem}[1]{\resumeItem{#1}\vspace{-4pt}}
+
+\renewcommand\labelitemii{$\vcenter{\hbox{\tiny$\bullet$}}$}
+
+\newcommand{\resumeSubHeadingListStart}{\begin{itemize}[leftmargin=0.0in, label={}]}
+\newcommand{\resumeSubHeadingListEnd}{\end{itemize}}
+\newcommand{\resumeItemListStart}{\begin{itemize}}
+\newcommand{\resumeItemListEnd}{\end{itemize}\vspace{-5pt}}
+\newcommand{\resumeBruhHeadingListStart}{\begin{itemize}[leftmargin=0.00in, label={}]}
+\newcommand{\resumeBruhHeadingListEnd}{\end{itemize}}
+
+%-------------------------------------------
+%%%%%%  RESUME STARTS HERE  %%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+
+\begin{document}
+
+%----------HEADING----------
+% \begin{tabular*}{\textwidth}{l@{\extracolsep{\fill}}r}
+%   \textbf{\href{http://sourabhbajaj.com/}{\Large Sourabh Bajaj}} & Email : \href{mailto:[email redacted]}{[email redacted]}\\
+%   \href{http://sourabhbajaj.com/}{http://www.sourabhbajaj.com} & Mobile : [phone redacted] \\
+% \end{tabular*}
+
+\begin{center}
+    {\fontsize{30}{34}\selectfont\textbf{\scshape Caleb Mowery}} \\ \vspace{9pt}
+    \small [phone redacted] $|$ \href{mailto:[email redacted]}{\underline{[email redacted]}} $|$ 
+    \href{https://www.linkedin.com/in/caleb-mowery-0baa4b290/}{\underline{linkedin.com/in/calebmowery}} $|$
+    \href{https://github.com/CalebMowery04}{\underline{github.com/CalebMowery04}}
+\end{center}
+
+
+%-----------EDUCATION-----------
+\section{Education}
+  \resumeBruhHeadingListStart
+    \resumeBruhheading
+      {The Pennsylvania State University}{University Park, PA}
+      {College of Engineering \textbar{} B.S. in Computer Science}{Aug. 2023 -- May 2027}
+      {Minor in Entrepreneurship and Innovation}{GPA: 3.62/4.0}
+  \resumeBruhHeadingListEnd
+
+
+%-----------EXPERIENCE-----------
+\section{Experience}
+  \resumeSubHeadingListStart
+
+    \resumeSubheading
+      {Platform Engineering Intern}{May 2026 -- Present}
+      {IBM}{University Park, PA}
+      \resumeItemListStart
+        \resumeItem{Developed and deployed \textit{Project Orchestrate}, an automation application integrating IBM’s Salesforce implementation with watsonx 
+        Orchestrate to streamline Technical Sales Activity generation, saving each manager 1-2 hrs/week}
+        \resumeItem{Led technical demonstrations of IBM’s post-quantum cryptography solutions for 3 enterprise clients, developing technical documentation and presenting 
+        product capabilities, achieving a 100\% adoption rate among clients engaged}
+        \resumeItem{Co-architecte AI automation solutions integrating IBM watsonx with existing file-sharing, project management, and media production 
+        platforms, reducing client employee workloads by 1–5 hours per employee per week.}
+        \resumeItem{\textbf{Skills:} Red Hat OpenShift, IBM watsonx Orchestrate, MCP Server Deployment, JavaScript, Sales}
+      \resumeItemListEnd
+      
+% -----------Multiple Positions Heading-----------
+%    \resumeSubSubheading
+%     {Software Engineer I}{Oct 2014 - Sep 2016}
+%     \resumeItemListStart
+%        \resumeItem{Apache Beam}
+%          {Apache Beam is a unified model for defining both batch and streaming data-parallel processing pipelines}
+%     \resumeItemListEnd
+%    \resumeSubHeadingListEnd
+%-------------------------------------------
+    \resumeSubheading
+      {Director of Technology}{Apr 2026 -- Present}
+      {Penn State \href{https://www.thon.org}{\underline{THON\textsuperscript{TM}}}}{University Park, PA}
+      \resumeItemListStart
+        \resumeItem{Oversee all Technology usage for the largest student-run philanthropy in the world, which has raised over \$273 
+        million for Four Diamonds, a fund for cancer research and out-of-pocket cancer treatment expenses for Pennsylvania families}
+        \resumeItem{Manage 26 student developers who are responsible for maintaining, optimizing, and enhancing thon.org, store.thon.org, our 
+        volunteer database, our THON event dashboard, and our AWS architecture}
+        \resumeItem{Coordinate 16,500+ student volunteers, 25,000+ alumni supporters, and 600+ participating families, collaborating with a
+         19-member executive committee to support year-round fundraising and event operations}
+        \resumeItem{\textbf{Skills:} AWS (EC2, ECS, RDS, CloudFront), Terraform, PowerShell, Docker, Python, Django, HTML/CSS}
+      \resumeItemListEnd
+
+
+    \resumeSubheading
+      {Research Assistant}{Aug 2024  -- Present}
+      {Pennsylvania State University}{University Park, PA and Kisumu, Kenya}
+      \resumeItemListStart
+        \resumeItem{Designed \textit{Walimu Kwanza}, a web app used by 200+ teachers
+         which allows Kenyan teachers to share lesson plans and classroom resources, as well as upload and answer questions to community forums, built using Adalo}
+        \resumeItem{Researched teacher struggles in Kisumu, holding 2-4 stakeholder meetings a week focused on
+        co-designing a digital solution to address issues with understaffing, low government funding, and a recent curriculum change in Kenya}
+        \resumeItem{Co-authored a published \href{https://drive.google.com/file/d/1CU3l_hCSALaeqdU16yC3cD25_rtbwR_I/view?usp=sharing}{\underline{research paper}} analyzing stakeholder interviews and Walimu Kwanza usage data to
+         evaluate the effectiveness of educational technology in addressing challenges faced by teachers in low-resource Kenyan schools.}
+        \resumeItem{\textbf{Skills:} Stakeholder Engagement, UI/UX Design, Adalo, Figma, Academic Writing}
+    \resumeItemListEnd
+
+  \resumeSubHeadingListEnd
+
+
+%-----------PROJECTS-----------
+\section{Projects}
+    \resumeSubHeadingListStart
+      \resumeProjectHeading
+          {\textbf{Multivac Hero} $|$ \emph{Python, Go, React, JavaScript, OpenAI API, Three.js}}{July 2026 -- Present}
+          \resumeItemListStart
+            \resumeItem{Built a full-stack application that converts uploaded music files into playable Guitar Hero guitar charts}
+            \resumeItem{Integrated an audio-capable LLM with paired reference songs and MIDI charts to generate note timing and fret patterns}
+            \resumeItem{Developed a Go API managing asynchronous Python jobs, file uploads, and token estimates before generation}
+            \resumeItem{Implemented tempo-aware MIDI processing, selectable reference difficulty, and a chart view synchronized with audio}
+          \resumeItemListEnd
+      \resumeProjectHeading
+          {\textbf{Recruitment Database} $|$ \emph{Python, Google Apps Script}}{May 2024 -- Present}
+          \resumeItemListStart
+            \resumeItem{Developed a scoring algorithm to evaluate student applicants to Alpha Kappa Psi, a business fraternity on campus}
+            \resumeItem{Utilized Google Apps Script to generate scoring forms that show current members each applicant's photo and resume}
+            \resumeItem{Form responses alongside interview scores are then ingested into a Python script that ranks applicants}
+            \resumeItem{Slides of applicants are generated with GAS to show applicant rankings and resume highlights for deliberation}
+          \resumeItemListEnd
+    \resumeSubHeadingListEnd
+
+
+
+%
+%-----------PROGRAMMING SKILLS-----------
+\section{Honors and Interests}
+ \begin{itemize}[leftmargin=0.0in, label={}]
+    \small{\item{
+     \textbf{Honors}{: Eagle Scout Award, The President Walker Award} \\
+     \textbf{Interests}{: Breaking Bad, Guitar Hero, Leg Day, Noah Kahan, Outer Banks, Philosophy, Pearl Jam, Texas Hold ‘Em} \\
+    }}
+ \end{itemize}
+
+
+%-------------------------------------------
+\end{document}

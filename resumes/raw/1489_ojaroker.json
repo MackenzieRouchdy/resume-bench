@@ -1,0 +1,284 @@
+{
+  "basics": {
+    "name": "Oscar Jaroker",
+    "image": "",
+    "email": "[email redacted]",
+    "phone": "[redacted]",
+    "url": "https://oscar.jaroker.com/",
+    "summary": "I am a senior at Colgate University studying Applied Mathematics and Physics, with an interest in mathematical modeling, data analysis, and the computational methods behind simulation and optimization. My experience spans high performance computing in C, statistical modeling in R and Python, embedded sensing with Arduino, and quantitative work in corporate finance.",
+    "location": {
+      "address": "[redacted]",
+      "postalCode": "[redacted]",
+      "city": "Chatham",
+      "countryCode": "US",
+      "region": "New Jersey"
+    },
+    "profiles": [
+      {
+        "network": "LinkedIn",
+        "username": "oscarjaroker",
+        "url": "https://linkedin.com/in/oscar-jaroker/"
+      }
+    ]
+  },
+  "education": [
+    {
+      "institution": "Colgate University",
+      "location": "Hamilton, NY",
+      "url": "https://colgate.edu",
+      "area": "Applied Mathematics and Physics Double Major with Coursework in Computer Science",
+      "studyType": "Bachelors",
+      "startDate": "2023",
+      "endDate": "2027",
+      "gpa": "3.96 / 4.00 Overall and 4.00 / 4.00 in Majors",
+      "courses": [
+        "Data Analysis",
+        "Statistical Learning",
+        "Combinatorics",
+        "Real Analysis",
+        "Lagrangian Mechanics",
+        "Nonlinear Dynamics & Chaos",
+        "Quantum Mechanics",
+        "Electronics",
+        "Object-Oriented Programming"
+      ]
+    }
+  ],
+  "work": [
+    {
+      "name": "National Security Agency",
+      "position": "High-Performance Computing Intern",
+      "location": "Catonsville, MD",
+      "startDate": "2026-06",
+      "endDate": "2026-08",
+      "summary": "High performance data movement for large-scale compute systems",
+      "highlights": [
+        "Co-developed a multithreaded C file-transfer utility slated to replace the incumbent HPC transfer tool, outperforming every alternative benchmarked; raised sustained throughput over a 200 Gbit/s InfiniBand fabric by 29% over the incumbent on RAM-backed storage and 32% on a Lustre parallel filesystem",
+        "Designed the tool's shipped congestion-control algorithm, keyed on delivery rate and minimum RTT rather than packet loss: 260% higher throughput than TCP CUBIC on a lossy emulated WAN and 74% lower transfer time on high-bandwidth-delay paths, eliminating a throughput-collapse failure mode",
+        "Delivered weekly progress presentations to interns and staff; co-authored the project's technical paper and a second paper documenting the team's AI-assisted software engineering workflow, for use as an internal resource",
+        "Code cleared agency review and was released as open source under the MIT License; now a maintainer of the project at <a href=\"https://github.com/fcsi-msc/msc\">github.com/fcsi-msc/msc</a>"
+      ]
+    },
+    {
+      "name": "Colgate University, Physics Department",
+      "position": "Undergraduate Teaching Assistant",
+      "startDate": "2026-01",
+      "highlights": [
+        "Teaching Assistant, PHYS 125 <i>Introductory Physics</i> (Fall 2026): leading discussion sections and holding office hours",
+        "Course Teaching Assistant, <i>Introduction to Quantum Mechanics and Special Relativity</i> (Spring 2026): led homework discussion sections and held office hours",
+        "Laboratory Teaching Assistant, <i>Digital and Analog Electronics</i> (Spring 2026): supported laboratory experiments and circuit troubleshooting"
+      ],
+      "location": "Hamilton, NY"
+    },
+    {
+      "name": "Colgate University, Geography Laboratory",
+      "position": "Undergraduate Research Assistant",
+      "startDate": "2025-09",
+      "summary": "Designed and built remote sensing devices",
+      "highlights": [
+        "Integrated CH<sub>4</sub> and CO<sub>2</sub> sensors with an Arduino microcontroller for AQUA-Flux, a low-cost autonomous floating chamber for long-term monitoring of gasses in wetlands",
+        "Programmed the Arduino microcontroller for actuator movement, data collection and reporting over the I<sup>2</sup>C protocol",
+        "Design and code at <a href=\"https://github.com/ojaroker/AQUA_Flux_Colgate\">github.com/ojaroker/AQUA_Flux_Colgate</a>"
+      ],
+      "location": "Hamilton, NY",
+      "endDate": "2026-05"
+    },
+    {
+      "name": "Art of Problem Solving",
+      "position": "Teaching Assistant",
+      "url": "https://artofproblemsolving.com",
+      "startDate": "2025-07",
+      "endDate": "2025-08",
+      "summary": "TA for Middle School Science Contest",
+      "highlights": [
+        "Prepared students for the Science Olympiad through hands-on demonstrations and experiments in optics, circuits, mechanics, robotics, electricity and magnetism",
+        "Guided 18 students through complex concepts and problem-solving, fostering collaboration and critical thinking",
+        "Prepared and organized all materials, ensuring smooth execution of lessons and Olympiad practice"
+      ],
+      "location": "Millburn, NJ"
+    },
+    {
+      "name": "Pfizer Corporate Treasury",
+      "position": "Corporate Finance Intern",
+      "url": "https://pfizer.com",
+      "startDate": "2024-06",
+      "endDate": "2024-08",
+      "summary": "Financial modeling and analysis of corporate treasury operations",
+      "highlights": [
+        "Conducted financial research of pharmaceutical industry by coding drug-industry benchmarking program, accessing Bloomberg data through Python API, to compare key company metrics across peer groups",
+        "Simulated and reproduced S&P/Moody's credit rating of Pfizer debt to understand the credit rating process",
+        "Developed pricing simulator for interest-rate swaps using Bloomberg API and R programming language to understand how interest rate movements might affect Pfizer’s portfolio",
+        "Presented results through multiple PowerPoint presentations to Capital Markets, Capital Strategy, Risk Management groups to show how company metrics and potential movements could impact future strategy"
+      ],
+      "location": "New York, NY"
+    },
+    {
+      "name": "International Ivy Summer Enrichment Program",
+      "position": "Instructor",
+      "url": "https://internationalivy.com",
+      "startDate": "2023-06",
+      "endDate": "2023-08",
+      "summary": "Taught middle school students electronics",
+      "highlights": [
+        "Taught Arduino and Makey Makey courses by building off of the existing curriculum to provide half-day instruction to students ages 8-14, developing their collaboration, design, and programming skills",
+        "Awarded bonus as a top instructor based on positive feedback from students & parents"
+      ],
+      "location": "Summit, NJ"
+    }
+  ],
+  "awards": [
+    {
+      "title": "Osborn Mathematics Prize",
+      "date": "2026-05",
+      "awarder": "Colgate University, Dept of Mathematics",
+      "summary": "Awarded for achieving the highest score on a 3rd-year level mathematics exam"
+    },
+    {
+      "title": "RIT Physics Olympiad",
+      "date": "2025",
+      "awarder": "Second Place",
+      "summary": "Won second place out of 23 teams in 2025 and received a cash prize"
+    },
+    {
+      "title": "MCM Competition",
+      "date": "2025",
+      "awarder": "Honorable Mention",
+      "summary": "Developed a model to predict 2028 Olympics medals distribution, presenting findings in a 25-page report. Designated as 'Honorable Mention', placing in the top 30% out of over 21000 teams. Code at github.com/ojaroker/MCM2025; Report at oscar.jaroker.com/assets/pdf/MCMReport.pdf"
+    },
+    {
+      "title": "Edwin Foster Kingsbury Prize",
+      "date": "2024-05",
+      "awarder": "Colgate University, Dept of Physics",
+      "url": "https://www.colgate.edu/academics/departments-programs/department-physics-and-astronomy/academic-program",
+      "summary": "Award to students whose performance and promise is 'most outstanding'"
+    },
+    {
+      "title": "Deans Award with Distinction",
+      "date": "2023, 2024, 2025, 2026",
+      "awarder": "Colgate University",
+      "url": "https://www.colgate.edu/about/offices-centers-institutes/dean-college/student-awards-and-honors/deans-award-distinction#J",
+      "summary": "Award to students with a term GPA above 3.6"
+    },
+    {
+      "title": "Kean University Hackathon",
+      "date": "2023",
+      "summary": "SetBreach, matching student’s survey responses to colleges using public datasets. Won Most Innovative Project award"
+    }
+  ],
+  "volunteer": [
+    {
+      "organization": "Engineering & Design Club",
+      "location": "Colgate University",
+      "position": "President, Co-Founder",
+      "startDate": "2025-02",
+      "summary": "Founded and led a 40+ member engineering club, recruiting members and working with the Colgate Office of Student Involvement and Physics Department; secured $3,000 in project funding for the Spring 2026 semester"
+    },
+    {
+      "organization": "CS Base",
+      "location": "Chatham, NJ",
+      "position": "Regional Director",
+      "startDate": "2022",
+      "endDate": "2024",
+      "summary": "Developed Curricula for Robotics, Python and Java Courses",
+      "highlights": ["Recruited Instructors, Developed Course Schedules, Managed Student Registrations", "Software Programming Instructor"]
+    }
+  ],
+  "certificates": [
+    {
+      "name": "Bloomberg Market Concepts Certificate",
+      "date": "2024-07",
+      "issuer": "Bloomberg",
+      "icon": "fa-solid fa-location-dot"
+    }
+  ],
+  "languages": [
+    {
+      "language": "English",
+      "fluency": "Native speaker",
+      "icon": ""
+    },
+    {
+      "language": "Spanish",
+      "fluency": "Intermediate",
+      "icon": ""
+    }
+  ],
+  "projects": [
+    {
+      "name": "Koopman Analysis of Chua's Circuit",
+      "summary": "Final Project for Nonlinear Dynamics and Chaos",
+      "highlights": [
+        "Built Chua's Circuit in lab and collected time-series data across four dynamical regimes: fixed point, limit cycle, period-doubled, and double scroll",
+        "Applied Extended Dynamic Mode Decomposition (EDMD) to approximate the Koopman operator and extract dominant frequencies and geometric structure from each regime",
+        "Characterized the chaotic double scroll attractor via Lyapunov exponent estimation, correlation dimension, and box-counting dimension"
+      ],
+      "startDate": "2026-03-01",
+      "endDate": "2026-05-01",
+      "url": "https://oscar.jaroker.com/projects/koopman"
+    },
+    {
+      "name": "glmOJ: Count Regression R Package",
+      "summary": "Final Project for MATH 454 Statistical Learning",
+      "highlights": [
+        "Developed an R package providing a unified workflow for fitting, diagnosing, and interpreting count and semi-continuous regression models",
+        "Supports Poisson, quasi-Poisson, negative binomial, Tweedie, and zero-inflated counterparts (ZIP, ZINB, ZI-Tweedie) with automatic model selection by AIC, BIC, log-likelihood, or McFadden pseudo-R²",
+        "Package site at <a href=\"https://oscar.jaroker.com/glmOJ\">oscar.jaroker.com/glmOJ</a>"
+      ],
+      "startDate": "2026-02-01",
+      "endDate": "2026-05-01",
+      "url": "https://oscar.jaroker.com/glmOJ"
+    },
+    {
+      "name": "Optimal Harvesting in Stochastic Predator-Prey Environment",
+      "summary": "Personal Project",
+      "highlights": [
+        "Applying stochastic control to find optimal harvesting in 2-species fishery following highly nonlinear dynamics",
+        "Using MATLAB to implement numerical methods such as FB Sweep, Euler-Maruyama, Backward Euler"
+      ],
+      "startDate": "2025-06-10"
+    },
+    {
+      "name": "Spring System Simulation",
+      "summary": "Simulator and eigenmode calculator",
+      "highlights": [
+        "Personal project from Summer 2025",
+        "Users can create a spring system by placing masses and springs, then visualize eigenmodes (frequencies where every mass exhibits purely harmonic motion)",
+        "Project at <a href=\"https://oscar.jaroker.com/spring-system/\">oscar.jaroker.com/spring-system/</a>"
+      ],
+      "startDate": "2025-05-20",
+      "endDate": "2025-06-05"
+    },
+    {
+      "name": "Data Analysis of \"Allentown\": Measuring Musical Influence",
+      "summary": "Final Project for Computational Statistics",
+      "highlights": [
+        "Conducted analysis of the song “Allentown”, a collaboration between 3 bands, answering the questions of which band(s) had the greatest influence on the lyrics and music in the song",
+        "Utilized R to clean and summarize the data and perform various analyses, including t-tests and bootstrap analysis",
+        "Communicated results clearly in a written report, including visualizations and explanations"
+      ],
+      "startDate": "2024-04-16",
+      "endDate": "2024-05-04"
+    }
+  ],
+  "skills": [
+    {
+      "name": "Programming",
+      "level": "Advanced",
+      "icon": "fa-solid fa-code",
+      "keywords": ["Python (Pandas, Matplotlib)", "C", "C++", "R (tidyr, ggplot2)", "MATLAB", "Java", "SQL", "Mathematica"]
+    },
+    {
+      "name": "Methods",
+      "level": "Advanced",
+      "icon": "fa-solid fa-chart-line",
+      "keywords": [
+        "Mathematical modeling",
+        "Numerical methods",
+        "Statistical learning",
+        "High performance computing",
+        "Data analysis",
+        "Embedded systems"
+      ]
+    }
+  ]
+}

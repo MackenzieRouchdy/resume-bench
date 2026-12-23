@@ -1,0 +1,714 @@
+
+
+% Sept 2026
+
+%-------------------------
+% Resume in Latex
+% Author : Jake Gutierrez
+% Based off of: https://github.com/sb2nov/resume
+% License : MIT
+%------------------------
+
+\documentclass[letterpaper,11pt]{article}
+
+\usepackage{latexsym}
+\usepackage[empty]{fullpage}
+\usepackage{titlesec}
+\usepackage{marvosym}
+\usepackage[usenames,dvipsnames]{color}
+\definecolor{DarkBlue}{RGB}{10, 35, 66}
+\usepackage{verbatim}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+\usepackage{fancyhdr}
+\usepackage[english]{babel}
+\usepackage{tabularx}
+\usepackage{iftex}
+\ifPDFTeX
+  \input{glyphtounicode}
+\fi
+
+\usepackage[sfdefault]{roboto}
+
+\pagestyle{fancy}
+\fancyhf{}
+\fancyfoot{}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+
+\addtolength{\oddsidemargin}{-0.8in}
+\addtolength{\evensidemargin}{-0.8in}
+\addtolength{\textwidth}{1.6in}
+\addtolength{\topmargin}{-0.8in}
+\addtolength{\textheight}{1.6in}
+
+\urlstyle{same}
+
+\raggedbottom
+\raggedright
+\setlength{\tabcolsep}{0in}
+
+\titleformat{\section}{
+  \vspace{-4pt}\raggedright\large\color{DarkBlue}
+}{}{0em}{}[\color{DarkBlue}\titlerule \vspace{-5pt}]
+
+\ifPDFTeX
+  \pdfgentounicode=1
+\fi
+
+\newcommand{\resumeItem}[1]{
+  \item\small{
+    {#1 \vspace{-2pt}}
+  }
+}
+
+\newcommand{\resumeSubheading}[4]{
+  \vspace{-2pt}\item
+    \begin{tabular*}{0.97\textwidth}[t]{l@{\extracolsep{\fill}}r}
+      \textbf{#1} & #2 \\
+      \textit{\small#3} & \textit{\small #4} \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeSubSubheading}[2]{
+    \item
+    \begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
+      \textit{\small#1} & \textit{\small #2} \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeProjectHeading}[2]{
+    \item
+    \begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
+      \small#1 & #2 \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeResearchHeading}[2]{
+  \vspace{-2pt}\item
+    \begin{tabular*}{0.97\textwidth}[t]{l@{\extracolsep{\fill}}r}
+      \textbf{#1} & #2 \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeSubItem}[1]{\resumeItem{#1}\vspace{-4pt}}
+
+\renewcommand\labelitemii{$\vcenter{\hbox{\tiny$\bullet$}}$}
+
+\newcommand{\resumeSubHeadingListStart}{\begin{itemize}[leftmargin=0.15in, label={}]}
+\newcommand{\resumeSubHeadingListEnd}{\end{itemize}}
+\newcommand{\resumeItemListStart}{\begin{itemize}}
+\newcommand{\resumeItemListEnd}{\end{itemize}\vspace{-5pt}}
+
+\begin{document}
+
+\begin{center}
+    {\color{DarkBlue}\textbf{\Huge Vikram Anantha}} \\ \vspace{1pt}
+    \small US Citizen $|$ Ann Arbor, MI $|$ [phone redacted] $|$ \href{mailto:[email redacted]}{\underline{[email redacted]}} $|$ 
+    \href{https://linkedin.com/in/vikramanantha}{\underline{linkedin.com/in/vikramanantha}} $|$
+    \href{https://vikramanantha.github.io}{\underline{vikramanantha.github.io}}
+\end{center}
+
+%-----------EDUCATION-----------
+\section{Education}
+  \resumeSubHeadingListStart
+    \resumeSubheading
+      {University of Michigan}{Aug. 2024 -- May 2028 (expected)}
+      {B.S. Computer Science \& Electrical Engineering}{3.93/4.00 GPA}
+      %ALT[Dates]{Dec 2027 grad}{Aug. 2024 -- Dec. 2027 (expected)}
+      %ALT[Dates]{May 2027 grad}{Aug. 2024 -- May 2027 (expected)}
+      \resumeItemListStart
+        \resumeItem{\textbf{Relevant coursework:} Logic Design, SLAM, Machine Learning, Computer Vision, Data Structures \& Algorithms, Operating Systems, Digital Circuits, Computer Organization, Linear Algebra, Discrete Math, Differential Equations}
+        %LABEL{All coursework}
+        \resumeItem{\textbf{Coursework:} Data Structures \& Algorithms, Operating Systems, Machine Learning, Computer Vision}
+        %LABEL{Four core courses}
+        %OFF
+        \resumeItem{\textbf{Relevant coursework:} Data Structures \& Algorithms, Operating Systems, Foundations of Computer Science}
+        %LABEL{Systems, three courses}
+        %OFF
+        \resumeItem{\textbf{Relevant coursework:} Data Structures \& Algorithms, Operating Systems, Foundations of Computer Science, Machine Learning}
+        %LABEL{Systems plus ML}
+        %OFF
+        \resumeItem{\textbf{Relevant coursework:} Machine Learning, Data Structures \& Algorithms, Foundations of Computer Science, Linear Algebra}
+        %LABEL{ML and linear algebra}
+        %OFF
+        \resumeItem{\textbf{Relevant coursework:} Computer Organization, Logic Design, Digital Circuits, Operating Systems, Machine Learning}
+        %LABEL{Hardware and OS}
+        %OFF
+        \resumeItem{\textbf{Relevant coursework:} Machine Learning, Computer Vision, Digital Circuits, Logic Design, Computer Organization}
+        %LABEL{ML, vision, hardware}
+        %OFF
+        \resumeItem{\textbf{Relevant coursework:} Machine Learning, Computer Vision, Data Structures \& Algorithms, Operating Systems, Linear Algebra}
+        %LABEL{ML, vision, systems}
+        %OFF
+        \resumeItem{\textbf{Relevant coursework:} Data Structures \& Algorithms (C++), Operating Systems, Computer Vision, Machine Learning, SLAM, Computer Organization, Digital Circuits, Logic Design, Linear Algebra, Discrete Math}
+        %LABEL{All coursework, C++ noted}
+        %OFF
+        \resumeItem{\textbf{Relevant coursework:} SLAM, Machine Learning, Computer Vision, Data Structures \& Algorithms, Operating Systems, Logic Design, Computer Organization, Linear Algebra}
+        %LABEL{SLAM and vision first}
+        %OFF
+        \resumeItem{\textbf{Clubs:} Head Photo Editor of the Michiganensian Yearbook, Active member of Tau Beta Pi Engineering Honors Society}
+        %LABEL{Clubs and yearbook}
+        \resumeItem{\textbf{Competitions:} Immerse the Bay (Stanford) 1st Place, Sponsored Track; USACO Silver; 2-time AIME Qualifier}
+        %LABEL{Competitions instead}
+        %OFF
+        \resumeItem{\textbf{Honors:} 1/6 recipients of 1931e Merit Scholarship for Engineering, 3-term James B. Angell Scholar, Tau Beta Pi Scholarship}
+        %LABEL{Scholarships only}
+        \resumeItem{\textbf{Honors:} 1/6 recipients of 1931e Merit Scholarship, 3-term James B. Angell Scholar, 2x AIME Qualifier, USACO Silver}
+        %LABEL{Scholarships and contests}
+        %OFF
+        \resumeItem{\textbf{Competitions:} USA Coding Olympiad (USACO) Silver Division, 2-time AIME Qualifier}
+        %LABEL{Competitions only}
+        %OFF
+        \resumeItem{\textbf{Honors:} 1/6 recipients of 1931e Merit Scholarship for Engineering, 3-term James B. Angell Scholar, Tau Beta Pi Scholarship; 36/36 ACT}
+        %LABEL{Scholarships plus ACT}
+        %OFF
+      \resumeItemListEnd
+
+    \resumeSubheading
+      {Lexington High School}{Sept. 2020 -- Jun. 2024}
+      {Lexington, MA}{4.00/4.00 GPA}
+      \resumeItemListStart
+        \resumeItem{36/36 ACT score • 5/5 on AP Computer Science A, AP Calculus BC, AP Physics C, AP Chemistry, AP Statistics, AP Biology}
+        %LABEL{ACT and AP scores}
+      \resumeItemListEnd
+  \resumeSubHeadingListEnd
+
+%-----------INDUSTRY EXPERIENCE-----------
+\section{Industry Experience}
+  \resumeSubHeadingListStart
+
+    \resumeSubheading
+      {Meta}{May 2026 -- Jul. 2026}
+      {Software Eng. Intern}{Menlo Park, CA}
+      \resumeItemListStart
+        \resumeItem{Architected/shipped first Server-Side Rendering pipeline for React Native at Meta, cutting client load}
+        %LABEL{SSR pipeline, client load}
+        \resumeItem{Architected first Server-Side Rendering pipeline for React Native at Meta using React Server Components}
+        %LABEL{SSR pipeline via RSC}
+        %OFF
+        \resumeItem{Built and shipped React Native and web frontends backed by a Hack controller and existing services}
+        %LABEL{Frontends on Hack backend}
+        %OFF
+        \resumeItem{Architected first Server-Side Rendering pipeline for React Native at Meta, validated in an internal production app}
+        %LABEL{SSR pipeline, shipped internally}
+        %OFF
+        \resumeItem{Shifted UI rendering from phone to server via React Server Components, cutting client bundle size 30\%}
+        %LABEL{Rendering moved server-side}
+        %OFF
+        \resumeItem{Architected first Server-Side Rendering pipeline for React Native at Meta, cutting client load}
+        %LABEL{SSR pipeline only}
+        %OFF
+        \resumeItem{Built PHP/Hack controller routing RSC requests to the web backend; shipped in internal employee app}
+        %LABEL{Hack controller, internal app}
+        %OFF
+        \resumeItem{Reduced client bundle size 30\% and presented findings org-wide to drive RSC adoption across apps}
+        %LABEL{Bundle size and adoption}
+        \resumeItem{Cut bundle size 30\% with no load-time regression; built migration path for partner teams to adopt RSC}
+        %LABEL{Bundle size, migration path}
+        %OFF
+        \resumeItem{Turned a personal learning exercise into an RSC-for-web demo site now used by engineers across Meta}
+        %LABEL{Demo site used org-wide}
+        %OFF
+        \resumeItem{Built Hack controller routing RSC requests to existing web backend, validated in an internal production app}
+        %LABEL{Hack controller, validated}
+        %OFF
+        \resumeItem{Turned a self-directed learning exercise into an RSC demo web app now used by engineers across Meta}
+        %LABEL{Self-directed demo app}
+        %OFF
+        \resumeItem{Instrumented demo apps to measure a 30\% bundle size reduction with no load-time regression}
+        %LABEL{Measured the bundle win}
+        %OFF
+        \resumeItem{Reduced client bundle size 30\% with no load-time regression; presented org-wide to drive RSC adoption}
+        %LABEL{Bundle size, no regression}
+        %OFF
+        \resumeItem{Cut client bundle size \textasciitilde30\%; gathered partner-team needs and built a system for org-wide RSC adoption}
+        %LABEL{Bundle size, partner needs}
+        %OFF
+      \resumeItemListEnd
+      
+    \resumeSubheading
+      {Capoom}{Jan. 2025 -- Dec. 2025}
+      {Software Eng. Intern, via Perot Jain Tech Lab at U of M's Center for Entrepreneurship}{Ann Arbor, MI}
+      \resumeItemListStart
+        \resumeItem{Delivered prod. 3D segmentation pipeline benchmarked on fleet camera/lidar data for AV training, lead 3 student-eng. team}
+        %LABEL{Pipeline shipped, team led}
+        \resumeItem{Benchmarked Gaussian Grouping, LangSplat, and SAM against real Mcity/Ford sensor data for AV training}
+        %LABEL{Three models benchmarked}
+        %OFF
+        \resumeItem{Set technical roadmap for an ambiguous scope; led 3 engineers to ship segmentation pipeline to production}
+        %LABEL{Roadmap and team lead}
+        %OFF
+        \resumeItem{Delivered 3D segmentation pipeline to production while leading a team of 3 student engineers}
+        %LABEL{Shipped while leading three}
+        %OFF
+        \resumeItem{Wrote test plans comparing model renders to ground truth, triaging failures on overlapping objects}
+        %LABEL{Test plans and triage}
+        %OFF
+        \resumeItem{Defined accuracy, zero-shot, and retraining-cost metrics to compare 3 segmentation models on Mcity/Ford data}
+        %LABEL{Comparison metrics defined}
+        %OFF
+        \resumeItem{Built pipeline turning real Mcity/Ford camera captures into editable 3D scenes for synthetic AV training data}
+        %LABEL{Captures to editable scenes}
+        %OFF
+        \resumeItem{Benchmarked 3D semantic segmentation (LangSplat, Gaussian Grouping, SAM) on real Mcity/Ford sensor data}
+        %LABEL{Semantic segmentation benchmark}
+        %OFF
+        \resumeItem{Evaluated LangSplat, Gaussian Grouping, and SAM on accuracy, zero-shot ability, and GPU retraining cost}
+        %LABEL{Accuracy, zero-shot, GPU cost}
+        %OFF
+        \resumeItem{Benchmarked 3D segmentation (LangSplat, Gaussian Grouping, SAM) on real Mcity/Ford camera and lidar data}
+        %LABEL{Benchmark, camera and lidar}
+        %OFF
+        \resumeItem{Benchmarked Gaussian Grouping, LangSplat, SAM on real Mcity/Ford sensor data to select AV pipeline}
+        %LABEL{Benchmark to pick pipeline}
+        %OFF
+        \resumeItem{Benchmarked Gaussian Grouping, LangSplat, SAM against Mcity/Ford sensor data for AV perception}
+        %LABEL{Benchmark for AV perception}
+        %OFF
+      \resumeItemListEnd
+
+    \resumeSubheading
+      {Stellantis (F.K.A. Fiat-Chrysler Automotive)}{May 2025 -- Aug. 2025}
+      {ADAS Functional Integration Eng. Intern}{Auburn Hills, MI}
+      \resumeItemListStart
+        \resumeItem{Engineered CAPL script to analyze CAN-bus signals, surfacing a 10\% fault rate for ADAS teams}
+        %LABEL{CAPL script, fault rate}
+        \resumeItem{Engineered CAPL scripts to analyze in-vehicle CAN-bus signals, surfacing a 10\% fault rate for ADAS teams}
+        %LABEL{In-vehicle signal analysis}
+        %OFF
+        \resumeItem{Analyzed fleet CAN-bus signal logs with CAPL scripts in Vector CANalyzer, surfacing a 10\% fault rate}
+        %LABEL{Fleet logs in CANalyzer}
+        %OFF
+        \resumeItem{Analyzed CAN-bus vehicle signal data with CAPL scripts in Vector CANalyzer, surfacing a 10\% fault rate}
+        %LABEL{Signal data in CANalyzer}
+        %OFF
+        \resumeItem{Engineered CAPL diagnostic scripts in Vector CANalyzer to analyze CAN-bus signals, surfacing a 10\% fault rate}
+        %LABEL{Diagnostic scripts}
+        %OFF
+        \resumeItem{Debugged CAN-bus signal data with CAPL scripts in Vector CANalyzer, surfacing a 10\% fault rate for ADAS teams}
+        %LABEL{Debugged signal data}
+        %OFF
+        \resumeItem{Analyzed logged CAN-bus signals via CAPL scripting, surfacing 10\% fault rate in Level 2 ADAS stack}
+        %LABEL{Logged signals, Level 2}
+        %OFF
+        \resumeItem{Debugged CAN-bus network signals via CAPL scripting, surfacing 10\% fault rate across ADAS stack}
+        %LABEL{Debugged network signals}
+        %OFF
+        \resumeItem{Built MATLAB Simulink model to validate Level 2 autonomy CAN-bus behavior for ADAS integration}
+        %LABEL{Simulink model built}
+        \resumeItem{Validated Level 2 autonomy CAN-bus behavior against expected signal ranges with a Simulink model}
+        %LABEL{Validated against ranges}
+        %OFF
+        \resumeItem{Validated Level 2 autonomy CAN-bus behavior against expected signal ranges with a MATLAB Simulink model}
+        %LABEL{Validated, MATLAB named}
+        %OFF
+        \resumeItem{Built Simulink regression model to validate CAN-bus behavior across Level 2 autonomy test cases}
+        %LABEL{Regression across test cases}
+        %OFF
+      \resumeItemListEnd
+
+    \resumeSubheading
+      {Constant Therapy Health}{Jun. 2024 -- Aug. 2024}
+      {Software Eng. Intern}{Newton, MA}
+      \resumeItemListStart
+        \resumeItem{Fine-tuned Wav2Vec ASR on noisy aphasia phonemes, achieving 4x lower false negative rate than Google's}
+        %LABEL{Wav2Vec on phonemes}
+        \resumeItem{Fine-tuned Wav2Vec2 ASR on noisy aphasia speech, achieving 4x lower false negative rate than Google's}
+        %LABEL{Wav2Vec2 on speech}
+        %OFF
+        \resumeItem{Fine-tuned Wav2Vec2 ASR on noisy aphasia speech, cutting false negatives 4x vs. Google's off-the-shelf ASR}
+        %LABEL{Beat off-the-shelf ASR}
+        %OFF
+        \resumeItem{Fine-tuned Wav2Vec2 speech model on noisy aphasia audio, cutting false negatives 4x vs. Google's ASR}
+        %LABEL{Speech model on audio}
+        %OFF
+        \resumeItem{Fine-tuned Wav2Vec ASR on noisy aphasia phonemes, cutting false negative rate 4x vs. stock ASR}
+        %LABEL{Phonemes vs stock ASR}
+        %OFF
+        \resumeItem{Built task visualizer and LLM grammar detector to support stroke patient speech therapy}
+        %LABEL{Visualizer and detector}
+        \resumeItem{Built clinician-facing task visualizer and LLM grammar detector to support stroke patient speech therapy}
+        %LABEL{Clinician-facing visualizer}
+        %OFF
+        \resumeItem{Built LLM-based grammar detector and clinician-facing visualizer to support stroke patient speech therapy}
+        %LABEL{Detector named first}
+        %OFF
+        \resumeItem{Built LLM-based grammar detector and clinician-facing visualizer for stroke patient speech therapy}
+        %LABEL{Detector first, shorter}
+        %OFF
+        \resumeItem{Built LLM-based grammar detection system, applying prompt engineering to patient speech analysis}
+        %LABEL{Prompt engineering}
+        %OFF
+      \resumeItemListEnd
+
+    \resumeSubheading
+      {KTBYTE Computer Science Academy}{Apr. 2018 -- May 2024}
+      {Lead instructor, Web+Curriculum Developer}{Lexington, MA}
+      \resumeItemListStart
+        \resumeItem{Lead instructor \& curriculum developer of Python, Java, Arduino classes for 100+ students, ages 8-18}
+        %LABEL{Lead instructor, curriculum}
+        \resumeItem{Robotics lead instructor, mentored students to create inventions w/ Arduino+Raspberry Pi; 15+ student awards nationally}
+        %LABEL{Robotics, student awards}
+      \resumeItemListEnd
+
+  \resumeSubHeadingListEnd
+
+%-----------PROJECTS-----------
+\section{Selected Projects}
+  \resumeSubHeadingListStart
+
+    \resumeResearchHeading
+      {Eous AR-Car}{Nov. 2025}
+      \resumeItemListStart
+        \resumeItem{Built AR-glasses assistant enabling gesture-based robot control and live video/audio streaming, 1st place at Hackathon}
+        %LABEL{Assistant, hackathon win}
+        \resumeItem{Built AR-glasses assistant for gesture robot control, streaming live video and speech transcripts to HUD}
+        %LABEL{Transcripts to HUD}
+        %OFF
+        \resumeItem{Built AR-glasses assistant that drives a robot car by hand gesture and streams live video/audio to the HUD}
+        %LABEL{Robot car by gesture}
+        %OFF
+        \resumeItem{Built AR-glasses assistant for gesture-based robot control with live video and audio streaming}
+        %LABEL{Assistant, no award}
+        %OFF
+        \resumeItem{Engineered thread-safe Unity HTTP server and Python backend for video encoding, transcription}
+        %LABEL{Unity server and backend}
+        \resumeItem{Engineered thread-safe Unity HTTP server on Android plus Python backend linking glasses, phone, robot}
+        %LABEL{Android, three devices}
+        %OFF
+        \resumeItem{Designed HTTP API (command, video, audio, transcript) on a thread-safe C\# server bridging glasses, phone, robot}
+        %LABEL{HTTP API endpoints}
+        %OFF
+        \resumeItem{Debugged thread-safety and latency issues across a 3-device pipeline under live demo load}
+        %LABEL{Debugged under demo load}
+        %OFF
+        \resumeItem{Engineered thread-safe C\# HTTP server in Unity and Python backend linking glasses, phone, and robot in real time}
+        %LABEL{Three devices, real time}
+        %OFF
+        \resumeItem{Designed HTTP API (command, video, audio, transcript endpoints) on a thread-safe C\# server in Unity}
+        %LABEL{API endpoints in Unity}
+        %OFF
+        \resumeItem{Engineered thread-safe C\# HTTP server and Python backend for audio/video encoding and speech-to-text}
+        %LABEL{Encoding and speech-to-text}
+        %OFF
+        \resumeItem{Engineered thread-safe Unity HTTP server and Python backend for video encoding and speech-to-text}
+        %LABEL{Server, video, speech-to-text}
+        %OFF
+      \resumeItemListEnd
+
+    \resumeResearchHeading
+      {HELM Learning}{Apr. 2020 - Present}
+      \resumeItemListStart
+        \resumeItem{Created Peer-to-peer free online learning platform for K-12 students; published, arXiv:2209.03489}
+        %LABEL{Platform and paper}
+        \resumeItem{Founded and built full-stack peer-to-peer learning platform serving 4,200+ students in 10+ countries}
+        %LABEL{Founded, reach in countries}
+        %OFF
+        \resumeItem{Shipped frontend and backend for helmlearning.com, releasing features continuously to 4.2k+ students}
+        %LABEL{Continuous releases}
+        %OFF
+        \resumeItem{Iterated 6 versions against a popularity baseline, lifting accuracy 30\%$\to$93\%; published, arXiv:2209.03489}
+        %LABEL{Six versions vs baseline}
+        %OFF
+        \resumeItem{Deployed ML recommender in production on AWS, iterating accuracy 30\%$\to$93\% across 6 versions; arXiv paper}
+        %LABEL{Recommender in production}
+        %OFF
+        \resumeItem{Founded \& architected full-stack Flask/AWS/MySQL platform for 4.2k+ students in 10+ countries}
+        %LABEL{Founded, stack named}
+        %OFF
+        \resumeItem{Scaled Flask/AWS/MySQL backend for 90+ classes, 4.2k+ students worldwide, course recom. algo w/ 93\% accuracy}
+        %LABEL{Scaled backend, recommender}
+        \resumeItem{Automated class ops: signups, reminder emails, Zoom links, recordings, and a teacher admin dashboard}
+        %LABEL{Class ops automated}
+        %OFF
+        \resumeItem{Built responsive class-signup and teacher admin UIs on Flask, deployed on AWS EC2, RDS, and S3}
+        %LABEL{Signup and admin UIs}
+        %OFF
+        \resumeItem{Automated class operations (Zoom links, reminder emails, recordings) against a MySQL class database}
+        %LABEL{Class ops on MySQL}
+        %OFF
+        \resumeItem{Shipped and maintained Flask/AWS/MySQL platform for 4.2k+ students, fixing user-reported issues}
+        %LABEL{Maintained, fixed issues}
+        %OFF
+        \resumeItem{Automated class operations (Zoom links, reminder emails, recordings) and built a teacher admin dashboard}
+        %LABEL{Class ops and dashboard}
+        %OFF
+        \resumeItem{Deployed and ran Flask/MySQL platform on AWS EC2, RDS, and S3 for 4.2k+ students across 10+ countries}
+        %LABEL{Deployed on AWS services}
+        %OFF
+        \resumeItem{Queried MySQL enrollment data for 4.2k+ students to build teacher dashboards and reporting emails}
+        %LABEL{Enrollment data queries}
+        %OFF
+        \resumeItem{Co-founded and built full-stack Flask/AWS/MySQL platform serving 4.2k+ students in 10+ countries}
+        %LABEL{Co-founded, full stack}
+        %OFF
+        \resumeItem{Built per-class supervised recommenders (logistic regression, MLP) on 4.2k+ students' enrollment data}
+        %LABEL{Supervised recommender models}
+        %OFF
+        \resumeItem{Integrated ML recommendation engine into the live site, iterating accuracy 30\%$\to$93\% across 6 versions}
+        %LABEL{Recommender on live site}
+        %OFF
+        \resumeItem{Iterated ML recommendation engine 30\%$\to$93\% accuracy across 6 versions; published, arXiv:2209.03489}
+        %LABEL{Recommender accuracy, paper}
+        %OFF
+        \resumeItem{Iterated ML course recommender from 30\% to 93\% accuracy over 6 versions; published arXiv:2209.03489}
+        %LABEL{Course recommender, six versions}
+        %OFF
+      \resumeItemListEnd
+
+    \resumeResearchHeading
+      {Quantum-Enhanced ML Algorithm to Detect Alzheimer's}{Oct. 2021 - May 2022}
+      \resumeItemListStart
+        \resumeItem{Co-built MLP/CNN ensemble using Quantum Preprocessing to diagnose Alzheimer's with over 85\% accuracy}
+        %LABEL{Quantum preprocessing ensemble}
+        \resumeItem{Validated by neuroscience experts at MIT and Harvard; won MSEF Regionals and States 2022}
+        %LABEL{Expert validation, fair wins}
+      \resumeItemListEnd
+
+    \resumeResearchHeading
+      {My Automated Communication Companion}{Feb. 2019 - Jun 2021}
+      \resumeItemListStart
+        \resumeItem{Built smart-hat using object detection and speech recognition to teach non-verbal kids to speak}
+        %LABEL{Smart-hat, two models}
+        \resumeItem{Built smart-hat pairing object detection and speech recognition to teach non-verbal kids to speak; user-tested}
+        %LABEL{Smart-hat, user-tested}
+        %OFF
+        \resumeItem{Tested with a non-verbal autistic child, who successfully repeated a word using the device}
+        %LABEL{Tested with a child}
+      \resumeItemListEnd
+
+  \resumeSubHeadingListEnd
+
+%-----------RESEARCH EXPERIENCE-----------
+\section{Research Experience}
+  \resumeSubHeadingListStart
+
+    \resumeResearchHeading
+      {University of Michigan, ROAHM Robotics Lab}{Aug. 2024 -- Present}
+      \resumeItemListStart
+        \resumeItem{Built real-time 3D scene pipeline (Gaussian Splat, SAM-2, Grounding DINO) on ROS2/Linux for Fetch arm}
+        %LABEL{Scene pipeline for Fetch}
+        \resumeItem{Ran 8+ architecture ablations and hyperparameter sweeps in PyTorch, tracking MAE across runs}
+        %LABEL{Ablations and sweeps}
+        %OFF
+        \resumeItem{Built Linux/CUDA training and evaluation pipelines, scripting sweeps across runs and logging per-run metrics}
+        %LABEL{Training and eval pipelines}
+        %OFF
+        \resumeItem{Built ROS2 pipeline turning live RGB-D camera streams into 3D Gaussian Splat scenes with ORB-SLAM3 poses}
+        %LABEL{RGB-D to splat scenes}
+        %OFF
+        \resumeItem{Trained 8+ PyTorch/CUDA architectures (MLP to cross-attention transformer) via ablations and sweeps}
+        %LABEL{Eight architectures trained}
+        %OFF
+        \resumeItem{Built real-time open-vocabulary 3D segmentation (Gaussian Splatting, SAM-2, Grounding DINO) on ROS2}
+        %LABEL{Open-vocabulary segmentation}
+        %OFF
+        \resumeItem{Built RGB-D (Azure Kinect) perception pipeline with ORB-SLAM3 poses, Grounding DINO, and SAM-2 on ROS2}
+        %LABEL{Azure Kinect perception}
+        %OFF
+        \resumeItem{Built real-time 3D scene pipeline (Gaussian Splatting, SAM-2, Grounding DINO) on ROS2 for Fetch robot}
+        %LABEL{Scene pipeline, Fetch robot}
+        %OFF
+        \resumeItem{Building feed-forward ViT-to-SDF network for sub-second, collision-aware 3D scene queries for VLA robots, targeting ICRA}
+        %LABEL{SDF network, ICRA target}
+        \resumeItem{Building feed-forward ViT-to-SDF network in PyTorch/CUDA for sub-second collision-aware scene queries}
+        %LABEL{SDF network in PyTorch}
+        %OFF
+        \resumeItem{Building feed-forward ViT-to-SDF network for sub-second 3D reconstruction from unposed images, targeting ICRA}
+        %LABEL{SDF from unposed images}
+        %OFF
+        \resumeItem{Iterated 8+ PyTorch architectures (MLP to cross-attention transformer) via ablations and hyperparameter sweeps}
+        %LABEL{Eight architectures iterated}
+        %OFF
+        \resumeItem{Developing Transformer VLA that predicts sparse waypoints, cutting inference calls for faster arm control}
+        %LABEL{Sparse waypoint VLA}
+        %OFF
+        \resumeItem{Designed custom PyTorch SDF models and data pipelines, training on MSE + Eikonal loss and evaluating by MAE}
+        %LABEL{Loss functions and metrics}
+        %OFF
+        \resumeItem{Projected 3D query points into each camera view via intrinsics/extrinsics to fuse multi-view ViT features}
+        %LABEL{Multi-view feature fusion}
+        %OFF
+        \resumeItem{Iterating 8+ archs. in PyTorch/CUDA via loss analysis and sweeps; in submission to WACV workshop}
+        %LABEL{Architectures, WACV submission}
+        %OFF
+        \resumeItem{Building feed-forward ViT-to-SDF network for sub-second, collision-aware 3D scene reconstruction}
+        %LABEL{SDF network, reconstruction}
+        %OFF
+        \resumeItem{Iterated 8+ PyTorch/CUDA model archs., diagnosing failures via loss analysis and hyperparameter sweeps}
+        %LABEL{Architectures, failure diagnosis}
+        %OFF
+        \resumeItem{Developing Transformer-based VLA models for generalist robot policies across diverse tasks}
+        %LABEL{Generalist robot policies}
+        %OFF
+        \resumeItem{Building feed-forward network decoding SDFs from ViT latents for millisecond 3D reconstruction}
+        %LABEL{SDF from ViT latents}
+        %OFF
+        \resumeItem{Iterated 8+ model archs. in PyTorch w/ CUDA, diagnosing failures via loss analysis, ran hyperparameter sweeps}
+        %LABEL{Architectures, loss analysis}
+        %OFF
+      \resumeItemListEnd
+
+    \resumeResearchHeading
+      {Columbia University, Center for Smart Streetscapes}{May 2023 -- Feb. 2024}
+      \resumeItemListStart
+        \resumeItem{Built camera-based localization + MQTT pedestrian alert system; co-authored 2024 IEEE IV paper}
+        %LABEL{Alert system and paper}
+        \resumeItem{Built camera-localized MQTT pedestrian alert app at $<$1.5s latency; co-authored 2024 IEEE IV paper}
+        %LABEL{Alert app with latency}
+        %OFF
+        \resumeItem{Built event-driven MQTT pub/sub messaging between roadside cameras and phones with $<$1.5s latency}
+        %LABEL{Pub/sub cameras to phones}
+        %OFF
+        \resumeItem{Tested app in simulation, then root-caused field failures in New York and redesigned localization}
+        %LABEL{Simulation then field failures}
+        %OFF
+        \resumeItem{Rebuilt alerts on camera localization + MQTT at $<$1.5s latency; co-authored 2024 IEEE IV paper}
+        %LABEL{Rebuilt alerts, paper}
+        %OFF
+        \resumeItem{Built map-based alert pipeline computing time-to-collision at a NYC intersection; IEEE IV 2024 paper}
+        %LABEL{Time-to-collision at intersection}
+        %OFF
+        \resumeItem{Root-caused GPS failure in dense urban canyons and replaced it with camera-based pedestrian localization}
+        %LABEL{GPS replaced with cameras}
+        %OFF
+        \resumeItem{Built event-driven MQTT pub/sub pedestrian alert pipeline with $<$1.5s latency; co-authored 2024 IEEE IV paper}
+        %LABEL{Event-driven pipeline, paper}
+        %OFF
+        \resumeItem{Built digital-twin pedestrian safety system computing time-to-collision at a NYC intersection; IEEE IV paper}
+        %LABEL{Digital twin safety system}
+        %OFF
+        \resumeItem{Replaced unreliable urban GPS with camera-based localization, keeping alerts under 1.5s end-to-end latency}
+        %LABEL{GPS replaced, latency held}
+        %OFF
+        \resumeItem{Built camera localization + MQTT pedestrian alert system with $<$1.5s latency; co-authored 2024 IEEE IV paper}
+        %LABEL{Alert system, latency, paper}
+        %OFF
+        \resumeItem{Built real-time camera localization + MQTT pedestrian alert system with under 1.5s end-to-end latency}
+        %LABEL{Real-time alert system}
+        %OFF
+        \resumeItem{Built low-latency MQTT-based distributed messaging system for real-time traj. prediction; co-authored 2024 IEEE IV paper}
+        %LABEL{Distributed messaging system}
+        %OFF
+        \resumeItem{Optimized alert pipeline to $<$1.5s latency, meeting human reaction time to prevent accidents}
+        %LABEL{Latency vs reaction time}
+        \resumeItem{Optimized camera-to-phone alert pipeline to $<$1.5s latency, meeting human reaction time; IEEE IV 2024 paper}
+        %LABEL{Camera-to-phone latency}
+        %OFF
+      \resumeItemListEnd
+
+    \resumeResearchHeading
+      {Massachusetts Institute of Technology, Auto ID Lab}{Jun. 2023 -- Sep. 2023}
+      \resumeItemListStart
+        \resumeItem{Built YOLOv8 + binary-image 2FA system to verify AV headlight patterns, securing V2I communication}
+        %LABEL{Headlight 2FA, YOLOv8}
+        \resumeItem{Built device-side 2FA over vehicle headlight patterns, authenticating V2I messages with YOLOv8 verification}
+        %LABEL{Device-side V2I auth}
+        %OFF
+      \resumeItemListEnd
+
+    \resumeResearchHeading
+      {Massachusetts Institute of Technology, MetaConscious Group}{Jul. 2022 -- Aug. 2022}
+      \resumeItemListStart
+        \resumeItem{Created RL agent modeling primate learning under a changing environment}
+        %LABEL{RL agent, primate learning}
+      \resumeItemListEnd
+
+  \resumeSubHeadingListEnd
+
+%-----------PHOTOGRAPHY EXPERIENCE-----------
+\section{Photography Experience}
+  \resumeSubHeadingListStart
+
+    \resumeSubheading
+      {Michiganensian Yearbook }{Sept. 2024 -- Present}
+      {Head Photo Editor}{University of Michigan, Ann Arbor, MI}
+      \resumeItemListStart
+        \resumeItem{Manage photographic workflow, organize assignments, deadlines, credentials}
+        %LABEL{Workflow and assignments}
+        \resumeItem{Lead meetings for development and critiques, proof and re-edit for aesthetic coherence}
+        %LABEL{Meetings and critiques}
+      \resumeItemListEnd
+
+    \resumeSubheading
+      {Lexington Observer}{Jun. 2023 -- Present}
+      {Staff Photographer}{Lexington, MA}
+      \resumeItemListStart
+        \resumeItem{Official Photographer for the Town of Lexington MA's online journal; 50+ photos; My articles: \href{https://lexobserver.org/author/vikram-anantha}{lexobserver.org/author/vikram-anantha}}
+        %LABEL{Town journal photographer}
+      \resumeItemListEnd
+    \resumeSubheading
+      {Town of Lexington, Lexington Public Schools}{Jun. 2023 -- Present}
+      {Freelance Photographer}{Lexington, MA}
+      \resumeItemListStart
+        \resumeItem{Official Photographer for the Lexington MA's town government and public schools; 100+ photos}
+        %LABEL{Town and schools photographer}
+      \resumeItemListEnd
+
+    \resumeSubheading
+      {Lexington High School Yearbook + newspaper \emph{The Musket}}{Sept. 2022 -- Jun. 2024}
+      {Head Photo Editor}{Lexington High School, Lexington, MA}
+      \resumeItemListStart
+        \resumeItem{Managed photographic workflow, organized assignments, deadlines, credentials}
+        %LABEL{Workflow and assignments}
+        \resumeItem{Lead meetings for development and critiques, proofed and re-edited for aesthetic coherence}
+        %LABEL{Meetings and critiques}
+      \resumeItemListEnd
+
+  \resumeSubHeadingListEnd
+
+%-----------PROGRAMMING SKILLS-----------
+\section{Technical Skills}
+ \begin{itemize}[leftmargin=0.15in, label={}]
+    \small{\item{
+     \textbf{Programming Languages}{: Python, C++, C, Java, JavaScript, CAPL, ReactJS, Assembly, Bash, LaTeX} \\
+     \textbf{Frameworks \& Tools}{: ROS/ROS2, Linux, AWS, Vector CANalyzer, MATLAB/Simulink, OpenCV, TensorFlow/PyTorch, Git/GitHub, CUDA, Docker, Gaussian Splatting, LLMs, YOLOv8, SAM-2, SLAM}
+    }}
+ \end{itemize}
+
+%-----------HONORS & AWARDS-----------
+\section{Selected Honors \& Awards}
+    \resumeSubHeadingListStart
+      \resumeProjectHeading
+          {\textbf{Immerse The Bay Hackathon, Stanford University}, \emph{1st Place Winner}}{Nov. 2025}
+      \resumeProjectHeading
+          {\textbf{Lexington Public Schools Core Values award}, \emph{Recipeint, awarded by LPS superintendent}}{Oct. 2023}
+      \resumeProjectHeading
+          {\textbf{Diamond Challenge Business Competition}, \emph{1st Place Winner for HELM Learning}}{Mar. 2023}
+      \resumeProjectHeading
+          {\textbf{Drexel University High School Photo Contest}, \emph{Selected for Photo Exhibition}}{Dec. 2022 \& 2023}
+      \resumeProjectHeading
+          {\textbf{Kurt Giessler Foundation}, \emph{Prize for Achievement for HELM Learning (\$750 grant money)}}{Oct. 2022}
+      \resumeProjectHeading
+          {\textbf{Mass. Science \& Engineering Fair (MSEF)}, \emph{Outstanding AI Project Winner}}{Mar. \& May 2022}
+      \resumeProjectHeading
+          {\textbf{American Invitational Mathematics Exam (AIME)}, \emph{2 Time Qualifier}}{Mar. 2021 \& Feb. 2022}
+      \resumeProjectHeading
+          {\textbf{Presidential Volunteer Service Award (PVSA)}, \emph{Gold Award Recipient}}{Nov. 2021}
+      \resumeProjectHeading
+          {\textbf{USA Coding Olympiad (USACO)}, \emph{Silver Division}}{Dec. 2019}
+      \resumeProjectHeading
+          {\textbf{Invention Convention Worldwide (ICW)}, \emph{UTC Best in Show: Most Innovative Project}}{May 2019}
+    \resumeSubHeadingListEnd
+
+%-----------PUBLICATIONS-----------
+\section{Publications \& Academic Service}
+    \resumeSubHeadingListStart
+      \resumeProjectHeading
+          {\textbf{CVPR Workshop for Autonomous Driving (WAD)}, \emph{Peer Reviewer}}{2026}
+      \resumeProjectHeading
+          {\textbf{Digital Twin for Pedestrian Safety Warning at a Single Urban Traffic Intersection}}{2024}
+          \resumeItemListStart
+            \resumeItem{V. Anantha, et al., 2024 IEEE Intelligent Vehicles Symposium (IV), pp. 2640-2645, doi: 10.1109/IV55156.2024.10588544}
+            %LABEL{IEEE IV citation}
+          \resumeItemListEnd
+      \resumeProjectHeading
+          {\textbf{Peer to Peer Learning Platform Optimized With Machine Learning}}{2022}
+          \resumeItemListStart
+            \resumeItem{V. Anantha, arXiv:2209.03489, 2022}
+            %LABEL{arXiv citation}
+          \resumeItemListEnd
+    \resumeSubHeadingListEnd
+
+\end{document}

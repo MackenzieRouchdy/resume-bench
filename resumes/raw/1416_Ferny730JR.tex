@@ -1,0 +1,214 @@
+%-------------------------
+% Resume in Latex
+% Author : Jake Gutierrez
+% Based off of: https://github.com/sb2nov/resume
+% License : MIT
+%------------------------
+
+\documentclass[letterpaper,11pt]{article}
+
+\usepackage{latexsym}
+\usepackage[empty]{fullpage}
+\usepackage{titlesec}
+\usepackage{marvosym}
+\usepackage[usenames,dvipsnames]{color}
+\usepackage{verbatim}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+\usepackage{fancyhdr}
+\usepackage[english]{babel}
+\usepackage{tabularx}
+\usepackage{bookmark}
+\input{glyphtounicode}
+
+\usepackage{natbib}
+\usepackage{bibentry}
+
+%----------FONT OPTIONS----------
+\usepackage{times}
+
+
+\pagestyle{fancy}
+\fancyhf{} % clear all header and footer fields
+\fancyfoot{}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+
+% Adjust margins
+\addtolength{\oddsidemargin}{-0.5in}
+\addtolength{\evensidemargin}{-0.5in}
+\addtolength{\textwidth}{1in}
+\addtolength{\topmargin}{-.5in}
+\addtolength{\textheight}{1.0in}
+\setlength{\footskip}{5pt}
+
+\urlstyle{same}
+
+\raggedbottom
+\raggedright
+\setlength{\tabcolsep}{0in}
+
+% Sections formatting
+\titleformat{\section}{
+  \vspace{-4pt}\scshape\raggedright\large
+}{}{0em}{}[\color{black}\titlerule \vspace{-5pt}]
+
+% Ensure that generate pdf is machine readable/ATS parsable
+\input{glyphtounicode}
+\pdfgentounicode=1
+
+%-------------------------
+% Custom commands
+\newcommand{\resumeItem}[1]{
+  \item\small{
+    {#1 \vspace{-2pt}}
+  }
+}
+
+\newcommand{\resumeSubheading}[4]{
+  \vspace{-2pt}\item
+    \begin{tabular*}{0.97\textwidth}[t]{l@{\extracolsep{\fill}}r}
+      \textbf{#1} & #2 \\
+      \textit{\small#3} & \textit{\small #4} \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeSubSubheading}[2]{
+  \item
+    \begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
+      \textit{\small#1} & \textit{\small #2} \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeProjectHeading}[2]{
+  \item
+    \begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
+      \small#1 & #2 \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeSubItem}[1]{\resumeItem{#1}\vspace{-4pt}}
+
+\renewcommand\labelitemii{$\vcenter{\hbox{\tiny$\bullet$}}$}
+
+\newcommand{\resumeSubHeadingListStart}{\begin{itemize}[leftmargin=0.15in, label={}]}
+\newcommand{\resumeSubHeadingListEnd}{\end{itemize}}
+\newcommand{\resumeItemListStart}{\begin{itemize} \setlength\itemsep{0em}}
+\newcommand{\resumeItemListEnd}{\end{itemize}\vspace{-5pt}}
+
+%-------------------------------------------
+%%%%%%  RESUME STARTS HERE  %%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+\begin{document}
+
+% \nobibliography{publications.bib}
+% \bibliographystyle{unsrt}
+\endlinechar=-1\relax % Don't count line endings as white space
+
+%----------HEADING----------
+\begin{center}
+  \textbf{\Huge \scshape Francisco Fernando Cavazos} \\ \vspace{1pt}
+  \small [phone redacted] $|$ \href{mailto:[email redacted]}{\underline{[email redacted]}} $|$ 
+  \href{https://linkedin.com/in/francisco-cavazos}{\underline{in/francisco-cavazos}} $|$
+  \href{https://github.com/Ferny730JR}{\underline{github.com/Ferny730JR}}
+\end{center}
+
+
+%-----------EDUCATION-----------
+\section{Education}
+
+\resumeSubHeadingListStart
+  \resumeSubheading{University of Texas at El Paso}{Anticipated: December 2025}{Bachelor of Science in Computer Science, Minor in Mathematics}{GPA: 3.74}
+\resumeSubHeadingListEnd
+
+
+%-----------PROGRAMMING SKILLS-----------
+\section{Technical Skills}
+
+\begin{itemize}[leftmargin=0.15in, label={}]
+  \small{\item{
+    \textbf{Languages}{: Java, Python, C/C++, R, MATLAB, PHP, JavaScript/TypeScript, HTML/CSS, Bash, AWK} \\
+    \textbf{Developer Tools}{: Git, RStudio, CMake, Unix/Linux, JUnit, VS Code, PyCharm, IntelliJ} \\
+    \textbf{Libraries}{: pandas, NumPy, Svelte, SvelteKit, Node.js, Matplotlib, ggplot2} \\
+    \textbf{Relevant Courses}{: Software Engineering, Computer Architecture, Parallel Computing, Adv. Object Oriented Programming}
+  }}
+ \end{itemize}
+
+
+%-----------EXPERIENCE-----------
+\section{Experience}
+
+\resumeSubHeadingListStart    
+
+\resumeSubheading
+  {Undergraduate Research Assistant}{Feb. 2025 -- Present}
+  {W.M. Keck Center for 3D Innovation}{El Paso, TX}
+  \resumeItemListStart
+    % \resumeItem{Software developer in a multidisciplinary team researching hypersonic vehicle applications with LPBF additive manufacturing}
+    \resumeItem{Upgraded and maintained a Flask web app to interface with embedded systems, enabling real-time argon flow monitoring (100ms latency) in LPBF printers, reducing manual setup and data processing time by \textgreater 500\% to support manufacturing}
+    \resumeItem{Developed MATLAB model for melt-pool simulations, achieving 80\% accuracy by predicting thermal/material interactions}
+    \resumeItem{Optimized STL cross-section algorithm, reducing runtime by 93\%, improving accuracy and accelerating model verification}
+    % \resumeItem{Worked under Controlled Unclassified Information (CUI) in support of sensitive research aligned with defense applications}
+    \resumeItem{Researched under CUI, supporting defense-aligned projects in additive manufacturing for hypersonic vehicle applications}
+  \resumeItemListEnd
+
+\resumeSubheading
+  {Undergraduate Research Assistant}{Jan. 2024 -- Dec. 2024}
+  {University of North Carolina at Chapel Hill}{Chapel Hill, NC}
+  \resumeItemListStart
+    \resumeItem{Analyzed high-throughput sequencing data to support genomic research using computational analysis aiding 4 publications}% for biological discovery}
+    \resumeItem{Developed scalable C and R-based sequence analysis tools on Linux HPC systems, automating large-scale data processing}
+    \resumeItem{Developed ASPIIRE, a program for detecting IREs built in C; enabled scanning of human genome in under 1 minute, which identified 600 potential IREs (including all 12 known with \textgreater 78\% confidence) and extended to mouse genomes (\textgreater 500 IREs)}
+    \resumeItem{Built the KATSS web app to expand accessibility of tools using SvelteKit (TypeScript), Node.js, PostgreSQL, and AWS}
+  \resumeItemListEnd
+
+\resumeSubheading
+  {Robotics Research Intern}{June 2023 -- Aug. 2023}
+  {Texas A\&M University}{College Station, TX}
+  \resumeItemListStart
+    \resumeItem{Developed a real-time reinforcement learning model for autonomous vehicle navigation using python and pytorch}
+    \resumeItem{Implemented reduced-information training to boost training efficiency and decision-making in real-world scenarios}
+    \resumeItem{Evaluated performance over 85 episodes with the reward increasing by 20\% until convergence by penalizing off-track actions}
+    \resumeItem{Collaborated with the professor, undergraduate, and graduate students to write a technical paper and present a research poster}
+  \resumeItemListEnd
+
+\resumeSubHeadingListEnd
+
+
+%-----------PROJECTS-----------
+\section{Projects}
+
+\resumeSubHeadingListStart
+
+\resumeProjectHeading
+{\textbf{KATSS - K-mer Analysis Tools for Sequence and Structure} $|$ \emph{C, CMake, R, RStudio, Unix, Bash}}{}
+  \resumeItemListStart
+    \resumeItem{Developed a suite of tools for analyzing RNA-binding protein (RBP) interactions using RNA sequence and structure}
+    \resumeItem{Developed a high-performance, thread-safe library in C for large-scale sequence analysis, achieving 2x faster performance than industry-standard libraries by optimizing I/O and memory management for large datasets (\textgreater50 million sequences)}
+    \resumeItem{Created efficient algorithms for motif discovery by leveraging multi-threading, achieving a 35\% speed improvement}
+    \resumeItem{Enabled cross-compatibility for KATSS on Unix/Linux, MacOS, and Windows systems by utilizing CMake for configuration}
+  \resumeItemListEnd
+
+\resumeProjectHeading
+{\textbf{MWC - Multithreaded Word Count} $|$ \emph{C, POSIX Threads, Semaphores, Unix/Linux}}{}
+  \resumeItemListStart
+    \resumeItem{Implemented a parallel version of the \texttt{wc} utility in C using POSIX threads and a producer–consumer model with semaphores}
+    \resumeItem{Scaled efficiently on a 1 GB dataset, cutting runtime from 2.9s to 0.82s using 8 threads, achieving a 3.5x speedup}
+    \resumeItem{Applied workload partitioning, concurrency control, and synchronization for high-performance text processing}
+    \resumeItem{Designed as a general-purpose drop-in replacement for \texttt{wc}, delivering identical results with faster throughput}
+  \resumeItemListEnd
+
+\resumeSubHeadingListEnd
+
+%-----------PUBLICATIONS-------------
+\section{Publications}
+
+\begin{itemize}[leftmargin=0.15in, label={}, noitemsep]
+  \small \item Sarah E. Harris, \dots, \textbf{Francisco F. Cavazos}, \dots, Daniel Dominguez. Dissecting rna selectivity mediated by tandem rna-binding domains. \textit{Journal of Biological Chemistry}, 301(5), 2025
+  \small \item Sarah E. Harris, \dots, \textbf{Francisco F. Cavazos}, \dots, Daniel Dominguez. Understanding species-specific and conserved rna-protein interactions in vivo and in vitro. \textit{Nature Communications}, 15(1):8400, 2024
+  \small \item Maya L. Gosztyla, \dots, \textbf{Francisco F. Cavazos}, \dots, Gene W. Yeo. Integrated multi-omics analysis of zinc-finger proteins uncovers roles in rna regulation. \textit{Molecular Cell}, 2024
+\end{itemize}
+
+
+%-------------------------------------------
+\end{document}

@@ -1,0 +1,126 @@
+# yaml-language-server: $schema=https://raw.githubusercontent.com/rendercv/rendercv/refs/tags/v2.8/schema.json
+#
+# This is the only file you edit. Push to main and GitHub Actions rebuilds
+# the PDF and the website. Markdown works everywhere: **bold**, *italic*, [link](https://...).
+
+cv:
+  name: Yevhen Mishchenko
+  headline: Software Engineer · AI / LLM Systems
+  location: Agoura Hills, CA
+  # No email or phone on purpose: this repo is public. People reach you via LinkedIn / GitHub.
+  social_networks:
+    - network: LinkedIn
+      username: yevhen-mishchenko-a51a20303
+    - network: GitHub
+      username: Draganoider
+  sections:
+    summary:
+      - 'CS senior at CSUN who designs and ships LLM agent systems in production at Vitu, plus an LLM agent framework for Unity. Python and C#/.NET backends; also game development. US Permanent Resident.'
+
+    experience:
+      - company: Vitu
+        position: Junior Software Engineer
+        start_date: 2026-05
+        end_date: present
+        location: Agoura Hills, CA (remote)
+        highlights:
+          - 'Created the **AI Agent Service** (Python, FastAPI, Kubernetes): runs Claude Code and OpenAI Codex agents behind one API, with 7 agent types, sandboxed workspaces, an MCP tool, async callbacks and **1,000+ tests**. Main author (76% of commits).'
+          - 'Built and deployed **Calculator Audit** across 5 services: an AI agent checks the fee/tax calculator against real DMV receipts and proposes fixes proven by replay. Compared Claude vs GPT over 114 runs; fixes raised exact matches **66.3% → 71.4%**.'
+          - 'Built the rule-governance side of the **AI Document Audit Platform** (C#/.NET, PostgreSQL): auditor feedback in an AI chat becomes rule proposals that AI drafts, reviews and regression-tests before a person approves; the new agentic evaluator was judged right in 14 of 19 disputed cases.'
+      - company: Vitu
+        position: Team Lead
+        start_date: 2025-09
+        end_date: 2026-05
+        location: Agoura Hills, CA
+        highlights:
+          - 'Led a team of 5 mapping document templates for every US state; built the team''s **template editor** from scratch (Python, PyQt6, OpenCV) and extended the production extraction API.'
+          - 'Authored 75% of the extraction template library: **~2,400 field templates** for 229 document types across **54 US jurisdictions**.'
+      - company: Vitu
+        position: Data Auditor
+        start_date: 2025-05
+        end_date: 2025-09
+        location: Agoura Hills, CA
+        highlights:
+          - Checked the accuracy of automated data extraction from vehicle title and registration documents.
+      - company: Vitu
+        position: Software Development Intern
+        start_date: 2022-06
+        end_date: 2022-08
+        location: Agoura Hills, CA
+        highlights:
+          - Built and tested REST API clients in Python and C#, including OAuth token handling and error-path tests.
+
+    projects:
+      - name: '[Agenerela](https://github.com/agenerela/agenerela)'
+        start_date: 2026-09
+        end_date: present
+        summary: 'Senior design project: Unity framework where an LLM drives game agents, picking only from developer-registered actions. Main author (~1,500 of 1,570+ commits) · C#, Unity 6, Ollama'
+        highlights:
+          - Schema-constrained actions plus a guard pipeline let a local 4B model reach **88% on 209 labelled prompts**. A/B runs showed a guarded 2B model beating an unguarded one twice its size.
+      - name: Self-hosted AI server
+        start_date: 2026-11
+        end_date: present
+        summary: 'Home GPU server: wrote the API gateway in front of Ollama, llama.cpp and ComfyUI (per-client keys, GPU job queue, leases, usage logs); serves a 35B model · Python, Docker, Ubuntu'
+      - name: '[Beatex](https://github.com/Draganoider/Beatex)'
+        date: 2026
+        summary: Turns any song into a rhythm-game beatmap with a local timing transformer on the GPU · Python, JavaScript
+      - name: '[Code Alarm](https://github.com/Draganoider/code-alarm)'
+        date: 2026
+        summary: Rings your phone when Claude Code or Codex finishes or needs you · CLI, Claude Code plugin, Android app · TypeScript, Kotlin
+
+    education:
+      - institution: California State University, Northridge
+        area: Computer Science
+        degree: BS
+        start_date: 2025-08
+        end_date: 2027-05
+        location: Northridge, CA
+      - institution: Moorpark College
+        area: Computer Science
+        degree: AS-T
+        start_date: 2023-08
+        end_date: 2025-05
+        location: Moorpark, CA
+
+    skills:
+      - label: AI / LLM
+        details: LLM agent design, Claude Agent SDK, Claude Code, OpenAI Codex, MCP, evals and benchmarking, structured outputs, QLoRA fine-tuning, Ollama, llama.cpp, ComfyUI, OCR / computer vision (OpenCV)
+      - label: Languages
+        details: Python, C#, SQL, C++, TypeScript, Java, Kotlin, C
+      - label: Backend and infra
+        details: FastAPI, .NET 8 / ASP.NET MVC, EF Core, Flask, PostgreSQL, Docker, Kubernetes (GKE), Google Cloud, Jenkins, GitHub Actions, Prometheus, Grafana, pytest, xUnit
+      - label: Game dev and languages
+        details: 'Unity 6, Unreal Engine 5, Minecraft modding (Fabric) · Spoken: English, Ukrainian, Russian'
+
+design:
+  theme: engineeringresumes # also: classic, sb2nov, engineeringclassic, moderncv
+  page:
+    top_margin: 1cm
+    bottom_margin: 1cm
+    left_margin: 1.4cm
+    right_margin: 1.4cm
+  typography:
+    font_size:
+      body: 9.5pt
+      name: 20pt
+  section_titles:
+    space_above: 0.3cm
+    space_below: 0.18cm
+  sections:
+    space_between_regular_entries: 0.25cm
+    space_between_text_based_entries: 0.1cm
+  entries:
+    highlights:
+      space_above: 0.05cm
+      space_between_items: 0.04cm
+
+settings:
+  current_date: today
+  render_command:
+    output_folder: site
+    # Fixed file names so the public links never change
+    pdf_path: OUTPUT_FOLDER/resume.pdf
+    png_path: OUTPUT_FOLDER/resume.png
+    markdown_path: OUTPUT_FOLDER/resume.md
+    html_path: OUTPUT_FOLDER/resume.html
+    typst_path: OUTPUT_FOLDER/resume.typ

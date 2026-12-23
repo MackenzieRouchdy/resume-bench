@@ -1,0 +1,214 @@
+%-------------------------------------------------------------------------------
+% One-Page Resume Template (compact Jake's Resume variant)
+%
+% Based on Jake Gutierrez's resume template, tuned to fit more on one page:
+%   - Tighter margins and taller text area
+%   - One-line role headings: Title | Company ........ Dates
+%   - Reduced vertical space around sections, headings and bullets
+%
+% BULLET FORMULA:  [Action verb] + [what you built/did] + [tech] + [measurable result]
+%-------------------------------------------------------------------------------
+
+\documentclass[letterpaper,11pt]{article}
+\usepackage{textcomp}
+\usepackage{latexsym}
+\usepackage[empty]{fullpage}
+\usepackage{titlesec}
+\usepackage{marvosym}
+\usepackage[usenames,dvipsnames]{color}
+\usepackage{verbatim}
+\usepackage{enumitem}
+\usepackage[hidelinks,pdfnewwindow=true]{hyperref}
+\usepackage{fancyhdr}
+\usepackage[english]{babel}
+\usepackage{tabularx}
+\input{glyphtounicode}
+
+\pagestyle{fancy}
+\fancyhf{}
+\fancyfoot{}
+\setlength{\footskip}{4.08003pt}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+
+%----------------------------- PAGE GEOMETRY -----------------------------------
+% Wider text block and taller page than stock Jake's. If you have extra room,
+% you can loosen these; if you overflow, cut words before shrinking further.
+\addtolength{\oddsidemargin}{-0.625in}
+\addtolength{\evensidemargin}{-0.625in}
+\addtolength{\textwidth}{1.25in}
+\addtolength{\topmargin}{-0.75in}
+\addtolength{\textheight}{1.5in}
+
+\urlstyle{same}
+\raggedbottom
+\raggedright
+\setlength{\tabcolsep}{0in}
+
+% Section titles: small caps with a rule underneath, pulled up tight.
+\titleformat{\section}{
+  \vspace{-4pt}\scshape\raggedright\large
+}{}{0em}{}[\color{black}\titlerule \vspace{-5pt}]
+
+\pdfgentounicode=1
+\frenchspacing % normal single space after colons and periods
+
+%------------------------------- COMMANDS --------------------------------------
+\newcommand{\resumeItem}[1]{
+  \item\small{#1}\vspace{-2pt}
+}
+
+% Two-line heading (classic Jake's): used here for Education.
+%   {Bold left}{Right}{Italic left}{Italic right}
+\newcommand{\resumeSubheading}[4]{
+  \vspace{-2pt}\item
+    \begin{tabular*}{0.97\textwidth}[t]{l@{\extracolsep{\fill}}r}
+      \textbf{#1} & #2 \\
+      \textit{\small#3} & \textit{\small #4} \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+% One-line heading: Title | Company on the left, Date on the right.
+% Drops the second (location) line to save vertical space on every entry.
+%   {Title}{Company / Tech stack}{Dates (can be left empty)}
+\newcommand{\resumeSubheadingOneLine}[3]{
+  \vspace{-2pt}\item
+    \begin{tabular*}{0.97\textwidth}[t]{l@{\extracolsep{\fill}}r}
+      \textbf{#1} $|$ \emph{#2} & #3 \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+% Second role at the same company (optional).
+\newcommand{\resumeSubSubheading}[2]{
+    \item
+    \begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
+      \textit{\small#1} & \textit{\small #2} \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeProjectHeading}[2]{\item #1 \hfill {#2}}
+\newcommand{\resumeSubItem}[1]{\resumeItem{#1}\vspace{-4pt}}
+
+\renewcommand\labelitemii{$\vcenter{\hbox{\tiny$\bullet$}}$}
+
+\newcommand{\resumeSubHeadingListStart}{\begin{itemize}[leftmargin=0.15in, label={}]}
+\newcommand{\resumeSubHeadingListEnd}{\end{itemize}}
+\newcommand{\resumeItemListStart}{\begin{itemize}}
+\newcommand{\resumeItemListEnd}{\end{itemize}\vspace{-5pt}}
+
+%===============================================================================
+\begin{document}
+
+%-------------------------------- HEADING --------------------------------------
+\begin{center}
+    \textbf{\Huge \scshape Keith Singh} \\ \vspace{1pt}
+    \small \href{mailto:[email redacted]}{\underline{[email redacted]}} $|$
+    \href{https://www.linkedin.com/in/keith-singh/}{\underline{linkedin.com/in/keith-singh}} $|$
+    \href{https://github.com/KVS-ALT}{\underline{github.com/KVS-ALT}}
+    \vspace{-8pt}
+\end{center}
+
+%---------------------------- TECHNICAL SKILLS ---------------------------------
+\section{Technical Skills}
+ \begin{itemize}[leftmargin=0.15in, label={}]
+    \small{\item{
+     \textbf{Languages}{: TypeScript, JavaScript, Python, Java, C, HTML/CSS} \\
+     \textbf{Frameworks \& Libraries}{: Node.js, React (Ink), Pandas, Matplotlib, Vitest} \\
+     \textbf{Developer Tools}{: Git, GitHub, GitHub Actions (CI), npm, Jupyter, Claude Code} \\
+     \textbf{Certifications}{: Google AI Professional Certificate, Programming with JavaScript (Meta); in progress: AWS Certified Cloud Practitioner, Meta Front-End Developer}
+    }}
+    \vspace{-8pt}
+ \end{itemize}
+
+%-------------------------------- PROJECTS -------------------------------------
+\section{Projects}
+  \resumeSubHeadingListStart
+
+    \resumeSubheadingOneLine{\href{https://github.com/KVS-ALT/Duely}{\underline{Duely}}}{TypeScript, Node.js, React (Ink), Vitest, GitHub Actions}{}
+      \resumeItemListStart
+        \resumeItem{Published an \textbf{npm} CLI that turns Laurier's Brightspace calendar into a color-coded, urgency-sorted deadline list}
+        \resumeItem{Designed a \textbf{fetch $\rightarrow$ parse $\rightarrow$ rules $\rightarrow$ dedupe $\rightarrow$ sort} pipeline over the \textbf{iCal} feed that filters out noise events and pulls course codes out of messy location fields}
+        \resumeItem{Treated the feed URL like a password: stored with \textbf{owner-only file permissions}, cache files named by a \textbf{hash} of the URL, and the token redacted from all output}
+        \resumeItem{Added an \textbf{offline cache} and \textbf{-{}-json} and \textbf{-{}-next} flags for scripting; kept the parsing engine separate from the \textbf{Ink} UI, with \textbf{86 tests} running in \textbf{CI} on Linux and Windows}
+      \resumeItemListEnd
+
+    \resumeSubheadingOneLine{\href{https://github.com/ayuubhagi/handover}{\underline{Handover}}}{MongoDB Atlas, Vector Search}{}
+      \resumeItemListStart
+        \resumeItem{Built at MongoDB's \textbf{Agents in Context} hackathon: a voice agent that captures a retiring expert's know-how}
+        \resumeItem{Co-designed how the agent stores that knowledge as \textbf{memory} in \textbf{MongoDB Atlas}, searches it with \textbf{vector search}, and limits which coworkers can see each piece; built features with AI coding tools and led the demo}
+      \resumeItemListEnd
+
+    \resumeSubheadingOneLine{\href{https://devpost.com/software/scotiastack}{\underline{STACK: Proactive Wealth Engine}}}{Scotiabank-sponsored CaseHacks 2026}{}
+      \resumeItemListStart
+        \resumeItem{Pitched a nudge engine that routes post-payday surplus into \textbf{CIRO}-approved portfolios through automated alerts}
+        \resumeItem{Proposed the ``Stress Gate,'' a rule that holds back alerts when any of \textbf{5} financial stress signals appear, to protect user trust; built the deck and led pitch strategy in a team of \textbf{3}, missing the finalist cutoff by \textbf{0.02\%}}
+      \resumeItemListEnd
+
+    \resumeSubheadingOneLine{\href{https://github.com/KVS-ALT/keith-paper-trading-analysis/tree/main}{\underline{Paper Trading Portfolio Analysis}}}{Python, Pandas, Matplotlib, Jupyter}{}
+      \resumeItemListStart
+        \resumeItem{Analyzed a \textbf{\$171K} paper trading history in \textbf{Pandas}: capital per stock, broker fees, and dividend yield by holding}
+        \resumeItem{Charted portfolio concentration and capital deployed over time in \textbf{Matplotlib}; reported net dividends after fees}
+      \resumeItemListEnd
+
+  \vspace{-8pt}
+  \resumeSubHeadingListEnd
+
+%------------------------------- LEADERSHIP ------------------------------------
+\section{Leadership \& Involvement}
+  \resumeSubHeadingListStart
+
+    \resumeSubheadingOneLine{Events Team Executive}{AWS Student Builders Group, Laurier}{Aug 2026 -- Present}
+      \resumeItemListStart
+        \resumeItem{Plan hackathons, workshops, and community events with the club president and events team}
+        \resumeItem{Partnered with Laurier's \textbf{Startup Lab} on a startup event and recruited speakers at \textbf{AWS Community Day}}
+      \resumeItemListEnd
+
+    \resumeSubheadingOneLine{Challenge Associate}{CaseHacks, Laurier}{Sep 2026 -- Present}
+      \resumeItemListStart
+        \resumeItem{Write problem statements and judging rubrics for case hackathons that test both coding and business skills}
+        \resumeItem{Led a hackday workshop on building AI apps with \textbf{Lovable} front ends and serverless \textbf{Cloudflare Workers}}
+      \resumeItemListEnd
+
+    \resumeSubheadingOneLine{Operations Team Member}{Machine Learning \& AI Club, Laurier}{Sep 2026 -- Present}
+      \resumeItemListStart
+        \resumeItem{Run logistics and tech setup for ML workshops and panels; organize Laurier teams for \textbf{MLH} hackathons}
+      \resumeItemListEnd
+
+    \resumeSubheadingOneLine{Events Team Executive}{Google Developer Groups On Campus, Laurier}{Oct 2026 -- Present}
+      \resumeItemListStart
+        \resumeItem{Plan workshops, hackathons, speaker panels, and fundraisers, and help run Waterloo \textbf{DevFest}}
+      \resumeItemListEnd
+
+  \vspace{-8pt}
+  \resumeSubHeadingListEnd
+
+%-------------------------------- AWARDS / WORK --------------------------------
+\section{Awards \& Work}
+  \resumeSubHeadingListStart
+
+    \resumeSubheadingOneLine{Best Submission \& Presentation}{BU111 Cineplex Live Case Lab, Laurier}{}
+      \resumeItemListStart
+        \resumeItem{Pitched ``CineMarket,'' a gamified \textbf{Scene+} rewards platform to win back Gen Z moviegoers}
+      \resumeItemListEnd
+
+    \resumeSubheadingOneLine{Cashier / Self-Checkout Attendant}{Walmart, Kitchener}{May 2026 -- Sep 2026}
+      \resumeItemListStart
+        \resumeItem{Handled high-volume transactions and fixed self-checkout and payment issues on the spot to keep lines moving}
+      \resumeItemListEnd
+
+  \vspace{-8pt}
+  \resumeSubHeadingListEnd
+
+%-------------------------------- EDUCATION ------------------------------------
+\section{Education}
+  \resumeSubHeadingListStart
+    \resumeSubheading
+      {Bachelor of Science, Computer Science}{Expected 2029}
+      {Wilfrid Laurier University}{Waterloo, ON}
+  \resumeSubHeadingListEnd
+  \vspace{-4pt}
+  \begin{itemize}[leftmargin=0.15in, label={}]
+    \small{\item{\textbf{Relevant Coursework}{: Data Structures I \& II, Object-Oriented Programming (Java), Digital Electronics, Generative AI}}}
+  \end{itemize}
+
+\end{document}

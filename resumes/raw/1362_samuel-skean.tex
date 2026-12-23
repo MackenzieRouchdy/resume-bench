@@ -1,0 +1,247 @@
+%-------------------------
+% Resume in Latex
+% Author : Jake Gutierrez
+% Based off of: https://github.com/sb2nov/resume
+% License : MIT
+%------------------------
+
+\documentclass[letterpaper,11pt]{article}
+
+\usepackage{latexsym}
+\usepackage[empty]{fullpage}
+\usepackage{titlesec}
+\usepackage{marvosym}
+\usepackage[usenames,dvipsnames]{color}
+\usepackage{verbatim}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+\usepackage{fancyhdr}
+\usepackage[english]{babel}
+\usepackage{tabularx}
+\usepackage{hyperref}
+\usepackage[normalem]{ulem}
+
+\urlstyle{same}
+\input{glyphtounicode}
+
+
+%----------FONT OPTIONS----------
+% sans-serif
+% \usepackage[sfdefault]{FiraSans}
+% \usepackage[sfdefault]{roboto}
+% \usepackage[sfdefault]{noto-sans}
+% \usepackage[default]{sourcesanspro}
+
+% serif
+% \usepackage{CormorantGaramond}
+% \usepackage{charter}
+
+
+\pagestyle{fancy}
+\fancyhf{} % clear all header and footer fields
+\fancyfoot{}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+
+% Adjust margins
+\addtolength{\oddsidemargin}{-0.5in}
+\addtolength{\evensidemargin}{-0.5in}
+\addtolength{\textwidth}{1in}
+\addtolength{\topmargin}{-.5in}
+\addtolength{\textheight}{1.0in}
+
+\urlstyle{same}
+
+\raggedbottom
+\raggedright
+\setlength{\tabcolsep}{0in}
+
+% Sections formatting
+\titleformat{\section}{
+  \vspace{-4pt}\scshape\raggedright\large
+}{}{0em}{}[\color{black}\titlerule \vspace{-5pt}]
+
+% Ensure that generate pdf is machine readable/ATS parsable
+\pdfgentounicode=1
+
+%-------------------------
+% Custom commands
+\newcommand{\resumeItem}[1]{
+  \item\small{
+    {#1 \vspace{-2pt}}
+  }
+}
+
+\newcommand{\resumeSubheading}[4]{
+  \vspace{-2pt}\item
+    \begin{tabular*}{0.97\textwidth}[t]{l@{\extracolsep{\fill}}r}
+      \textbf{#1} & #2 \\
+      \textit{\small#3} & \textit{\small #4} \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeSubSubheading}[2]{
+    \item
+    \begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
+      \textit{\small#1} & \textit{\small #2} \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeProjectHeading}[2]{
+    \item
+    \begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
+      \small#1 & #2 \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeSubItem}[1]{\resumeItem{#1}\vspace{-4pt}}
+
+\renewcommand\labelitemii{$\vcenter{\hbox{\tiny$\bullet$}}$}
+
+\newcommand{\resumeSubHeadingListStart}{\begin{itemize}[leftmargin=0.15in, label={}]}
+\newcommand{\resumeSubHeadingListEnd}{\end{itemize}}
+\newcommand{\resumeItemListStart}{\begin{itemize}}
+\newcommand{\resumeItemListEnd}{\end{itemize}\vspace{-5pt}}
+
+%-------------------------------------------
+%%%%%%  RESUME STARTS HERE  %%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+
+\begin{document}
+
+%----------HEADING----------
+% \begin{tabular*}{\textwidth}{l@{\extracolsep{\fill}}r}
+%   \textbf{\href{http://sourabhbajaj.com/}{\Large Sourabh Bajaj}} & Email : \href{mailto:[email redacted]}{[email redacted]}\\
+%   \href{http://sourabhbajaj.com/}{http://www.sourabhbajaj.com} & Mobile : [phone redacted] \\
+% \end{tabular*}
+
+\begin{center}
+    \textbf{\Huge \scshape Samuel Skean} \\ \vspace{1pt} \href{mailto:[email redacted]}{\uline{[email redacted]}} $|$ 
+    \href{https://www.linkedin.com/in/samuel-skean-nod}{\uline{linkedin.com/in/samuel-skean-nod}} $|$ \href{https://samuel-skean.net}{\uline{samuel-skean.net}}
+\end{center}
+
+
+%-----------EDUCATION-----------
+\section{Education}
+  \resumeSubHeadingListStart
+    \resumeSubheading
+      {University of Illinois at Chicago}{Chicago, IL}
+      {B.S. + Pursuing Master's in Computer Science}{Aug. 2020 -- B.S. Earned May 2024 -- Left December 2025}
+      \begin{itemize}
+        \item \textbf{Undergraduate GPA}{: \emph{Major:} 4.0 \emph{Overall:} 3.93} \quad \quad \textbf{Graduate GPA}{: 3.85}
+        \item \textbf{Relevant Coursework}: Databases, Networking, Operating Systems, Systems Performance, Concurrent Computing, Compilers, Interpreters, Provably Correct Programming, Web App Development, Data Structures, Algorithms, Cloud Computing, Graphics
+      \end{itemize}
+    % \resumeSubheading
+    %   {Wheaton Warrenville South High School}{Wheaton, IL}
+    %   {Graduated While Taking Only AP and Honors Level Classes}{Aug. 2017 -- May 2020}
+    %   \begin{itemize}
+    %     \item \textbf{GPA: 3.9/4.0, ACT: 36, SAT: 1530}
+    %     \item Relevant College Level Classes: AP Computer Science A, AP Calculus BC, AP Physics C: Electricity And Magnetism.
+    %   \end{itemize}
+  \resumeSubHeadingListEnd
+
+%
+%-----------PROGRAMMING SKILLS-----------
+\section{Technical Skills}
+ \begin{itemize}[leftmargin=0.15in, label={}]
+    \small{\item{
+     \textbf{Languages}{: Rust, C/C++, Java, C\verb|#|, Dart, Swift, Go, Python, SQL (SQLite + PostgreSQL), JavaScript, HTML/CSS, F\verb|#|, OCaml, Bash, AWK, x86 Assembly} \\
+     \textbf{Other Tools}{: Ansible, Wireshark, Git, JavaFX, React.js, Flutter, Axum (Rust web framework), WebGL2} \\
+    }}
+ \end{itemize}
+ 
+%-----------EXPERIENCE-----------
+\section{Experience}
+  \resumeSubHeadingListStart
+    \resumeSubheading
+      {CS Research Assistant (Grad)}{May 2025 -- August 2025}
+      {UIC}{Chicago, IL}
+      \resumeItemListStart
+        \resumeItem{Working on Compound, a project to improve inter-process communication speed by emulating Linux kernel behavior in userspace}
+        \resumeItem{Debugging quirks of signal handlers and race conditions to ensure clean termination of processes}
+      \resumeItemListEnd
+    \resumeSubheading
+      {CS Teaching Assistant (Undergrad and Grad)}{January 2023 -- May 2025}
+      {UIC}{Chicago, IL}
+      \resumeItemListStart
+        \resumeItem{\textbf{6} semesters of teaching experience, helping over 50 students personally}
+        \resumeItem{Explained data structures in \textbf{C++}; motivated and troubleshooted \textbf{SQL}, \textbf{F\#}, and \textbf{Go} programming}
+        \resumeItem{Led students in debugging simple embedded projects in C++ with \textbf{Arduino} and breadboards}
+        \resumeItem{Asked probing questions to help students understand principles of correct concurrent programming in \textbf{Java}}
+        \resumeItem{Graded and proctored exams, homework, and labs}
+      \resumeItemListEnd
+    \resumeSubheading
+      {Student Ambassador for National Science Foundation Engineering Scholarship}{August 2024, July 2025}
+      {UIC}{Chicago, IL}
+      \resumeItemListStart
+        \resumeItem{Taught a short, custom lesson on algorithmic thinking, and helped with lessons on logic gates}
+        \resumeItem{Offered advice on classes, professors, and skills relevant to CS and engineering}
+    \resumeItemListEnd
+    \resumeSubheading
+      {Information Technology Support Specialist}{August 2021 -- December 2022}
+      {UIC Technology Solutions}{Chicago, IL}
+      \resumeItemListStart
+        \resumeItem{Demonstrated patience with older/technology-unfamiliar people and those in stressful, unfamiliar situations}
+        \resumeItem{Troubleshooted new services and software packages daily, including overlapping IAM systems}
+      \resumeItemListEnd
+      
+% -----------Multiple Positions Heading-----------
+
+    % \resumeSubheading
+    %   {Frontend Sales Associate At Grocery Store}{June 2019 -- August 2020}
+    %   {Mariano's Fresh Market}{Wheaton, IL}
+    %   \resumeItemListStart
+    %     \resumeItem{Presented a friendly face to customers when bagging groceries and pushing carts}
+    %     \resumeItem{Helped customers with occasional questions and issues with the store}
+    %   \resumeItemListEnd
+
+  \resumeSubHeadingListEnd
+
+
+%-----------PROJECTS-----------
+\section{Projects}
+    \resumeSubHeadingListStart
+        \resumeProjectHeading
+          {\textbf{\href{https://github.com/samuel-skean/My_Raytracing_Adventures.git}{\uline{Path Tracer}} and \href{https://github.com/samuel-skean/SkeanSplinesFun.git}{\uline{Bezier Drawer}}} $|$ \emph{Rust, pixels, winit, serde}}{February 2024 -- August 2024}
+          \resumeItemListStart
+            \resumeItem{Rendered spheres, planes, and reflections, mostly following \href{https://raytracing.github.io/books/RayTracingInOneWeekend.html}{\uline{Raytracing in One Weekend by Peter Shirley et al.}}}
+            \resumeItem{Added lights and a real-time graphical preview of the render}
+            \resumeItem{Gained an \emph{8x} speedup by parallelizing the code across multiple cores}
+            \resumeItem{Also wrote a similar tool to draw bezier curves and splines, with a simple GUI}
+          \resumeItemListEnd
+        \resumeProjectHeading
+          {\textbf{\href{https://github.com/samuel-skean/xv6-public/tree/hw4-mmap}{\uline{MMap and Other Extensions for XV6}}} $|$ \emph{C}}{September 2024}
+          \resumeItemListStart
+            \resumeItem{Enabled user programs to treat inode files as though they were part of memory for flexible random access}
+            \resumeItem{User can choose to load each page lazily for minimum memory usage - or all-at-once for predictable performance}
+            \resumeItem{Also implemented color terminal and graphical display drivers, saving and restoring state for a clean interface}
+          \resumeItemListEnd
+        \newpage
+        \resumeProjectHeading
+          {\textbf{\href{https://github.com/samuel-skean/mark_and_sweep_garbage_collector_in_c}{\uline{Tracing Garbage Collector}}} $|$ \emph{C}}{December 2022}
+          \resumeItemListStart
+            \resumeItem{Implemented a mark-and-sweep garbage collector in C}
+            \resumeItem{Allocated memory using sbrk(), maintaining an intrusive free list}
+            \resumeItem{Manipulated pointers to find all allocated, unused memory on the heap and free it without the user calling free}
+          \resumeItemListEnd
+        \resumeProjectHeading
+          {\textbf{\href{https://github.com/samuel-skean/FifteenPuzzle}{\uline{15-Puzzle Graphical Game}}} $|$ \emph{Java, JavaFX}}{November 2021}
+          \resumeItemListStart
+            \resumeItem{Developed a GUI application to let the player solve a 15-puzzle, a puzzle where numbers must be arranged in a certain way in a grid}
+            \resumeItem{Used A* search and worker threads to solve the puzzle in the background if the player asks, visualizing solution step-by-step}
+          \resumeItemListEnd
+
+        
+      
+      % \resumeProjectHeading
+      %     {\textbf{Nullability in a Simple OO Programming Language} $|$ \emph{OCaml}}{December 2023}
+      %     \resumeItemListStart
+      %       \resumeItem{Added the feature of nullability as seen in Swift, Dart, and Kotlin to a simple object-oriented programming language}
+      %       \resumeItem{Statically ensured programs could not crash by dereferencing null}
+      %       \resumeItem{Implemented typechecker and interpreter in OCaml in pure functional style}
+      %     \resumeItemListEnd
+    \resumeSubHeadingListEnd
+
+
+%-------------------------------------------
+\end{document}

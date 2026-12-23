@@ -1,0 +1,256 @@
+% !TEX program = xelatex
+\documentclass[letterpaper,11pt]{article}
+\usepackage{latexsym}
+\usepackage[empty]{fullpage}
+\usepackage{titlesec}
+\usepackage{enumitem}
+\usepackage{ifthen}
+\usepackage[hidelinks]{hyperref}
+\hypersetup{
+  hidelinks,
+  pdfborder={0 0 0},
+  colorlinks=true,
+  urlcolor=black,
+  linkcolor=black,
+  citecolor=black
+}
+\usepackage{fancyhdr}
+\usepackage{multirow}
+\usepackage{xcolor}
+\usepackage{fontawesome5}
+
+% ---------- Emoji/Icon support ----------
+% Previously used fontspec+system emoji (Xe/Lua only). For pdfLaTeX we use image icons.
+% If you prefer XeLaTeX, uncomment fontspec and the lines below and compile with xelatex.
+% \usepackage{fontspec}
+% \newfontfamily\emoji{Apple Color Emoji}
+% \newcommand{\emo}[1]{{\emoji #1}}
+
+% Use graphicx to include vector/bitmap icons under icons/ (pdf/png).
+\usepackage{graphicx}
+% Macro: \emoji[<scale>]{<filename-with-ext>} — height is scale * \baselineskip
+\newcommand{\emoji}[2][0.9]{%
+  \raisebox{-0.15\height}{\includegraphics[height=#1\baselineskip]{icons/#2}}%
+}
+\newcommand{\iconEmail}{%
+  \IfFileExists{icons/envelope.pdf}{\emoji[0.95]{envelope.pdf}}{\raisebox{-0.05\height}{\textcolor{gray}{\Large\faEnvelope}}}%
+}
+\newcommand{\iconPhone}{%
+  \IfFileExists{icons/phone.pdf}{\emoji[0.95]{phone.pdf}}{\raisebox{-0.05\height}{\textcolor{gray}{\Large\faPhone}}}%
+}
+\newcommand{\iconSite}{%
+  \IfFileExists{icons/globe.pdf}{\emoji[0.95]{globe.pdf}}{\raisebox{-0.05\height}{\textcolor{teal}{\Large\faGlobe}}}%
+}
+\newcommand{\iconGit}{%
+  \IfFileExists{icons/github.pdf}{\emoji[0.95]{github.pdf}}{\raisebox{-0.05\height}{\textcolor{purple!70!black}{\Large\faGithub}}}%
+}
+\newcommand{\iconLink}{%
+  \IfFileExists{icons/linkedin.pdf}{\emoji[0.95]{linkedin.pdf}}{\raisebox{-0.05\height}{\textcolor{blue!70!black}{\Large\faLinkedin}}}%
+}
+% ----------------------------------------------------------------------
+
+\pagestyle{fancy}
+\fancyhf{}
+\fancyfoot{}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+
+\addtolength{\oddsidemargin}{-0.5in}
+\addtolength{\evensidemargin}{-0.5in}
+\addtolength{\textwidth}{1in}
+\addtolength{\topmargin}{-.7in}
+\addtolength{\textheight}{1.4in}
+
+% ensure footskip is large enough for fancyhdr
+\setlength{\footskip}{12pt}
+
+\urlstyle{same}
+
+\raggedbottom
+\raggedright
+\setlength{\tabcolsep}{0in}
+
+\titleformat{\section}{
+  \vspace{-14pt}\scshape\raggedright\large
+}{}{0em}{}[\color{black}\titlerule \vspace{-5pt}]
+
+% Adjust spacing for lists
+\setlist[itemize]{leftmargin=1.5em, topsep=2pt, parsep=1pt, itemsep=1.5pt, itemindent=0em}
+
+\newcommand{\resumeItem}[2]{\item\small{\textbf{#1}{: #2 \vspace{-1pt}}}}
+\newcommand{\resumeItemNH}[1]{\item\small{{#1 \vspace{-1pt}}}}
+\newcommand{\resumeSubheading}[4]{%
+  \vspace{0pt}\item
+  \begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
+  % Left: title + location (location kept in document font). Right: date (either #3 or #4)
+  \textbf{#1} \hspace{6pt} \textnormal{\small #2} & \textit{\small \ifthenelse{\equal{#4}{}}{#3}{#4}} \\
+    % If #4 provided, show #3 (subtitle/degree) on second line; otherwise leave second line blank
+    \ifthenelse{\equal{#4}{}}{}{\textbf{\small #3} & } \\
+  \end{tabular*}\vspace{-12pt}
+}
+\newcommand{\resumeSubItem}[2]{\resumeItem{#1}{#2}\vspace{-4pt}}
+\renewcommand{\labelitemii}{$\circ$}
+\newcommand{\resumeSubHeadingListStart}{\begin{itemize}[leftmargin=*,label={}]}
+\newcommand{\resumeSubHeadingListEnd}{\end{itemize}}
+\newcommand{\resumeItemListStart}{\begin{itemize}[topsep=0pt]}
+\newcommand{\resumeItemListEnd}{\end{itemize}}
+
+\begin{document}
+
+\begin{tabular*}{\textwidth}{l@{\extracolsep{\fill}}r}
+  % Name on left | location, phone, email on right
+  {\bfseries\Large Henry J. Bonomolo} & {\normalsize Berkeley, CA \space $\bullet$ \space \href{tel:[phone redacted]}{[phone redacted]} \space $\bullet$ \space \href{mailto:[email redacted]}{[email redacted]}} \\
+  % Second row: evenly distribute portfolio, github, linkedin, leetcode with dividers
+  \multicolumn{2}{@{}l}{\begin{tabular*}{\textwidth}{@{\extracolsep{\fill}} l c l c l c l}  
+    \href{https://henrybonomolo.com}{henrybonomolo.com} & $\bullet$ & \href{https://github.com/henrybon806}{github.com/henrybon806} & $\bullet$ & \href{https://linkedin.com/in/henrybonomolo}{linkedin.com/in/henrybonomolo} & $\bullet$ & \href{https://leetcode.com/u/hbono4/}{leetcode.com/u/hbono4} \\
+  \end{tabular*}}
+\end{tabular*}
+
+%-----------SUMMARY-----------------
+% \section{Summary}
+% To apply my technical expertise, problem-solving skills, and leadership in software engineering to advance my studies and career in STEM fields.
+
+%-----------EDUCATION-----------------
+\section{Education}
+\resumeSubHeadingListStart
+  \resumeSubheading
+    {University of California, Berkeley}{Berkeley, CA}
+    {B.A. in Computer Science; GPA:3.74}{Anticipated Graduation May 2028}
+    \vspace{14pt}\resumeItemListStart
+      \resumeItem{Relevant Coursework}{Data Structures, Algorithms, Artificial Intelligence, Linear Algebra, Discrete Mathematics.}
+    \resumeItemListEnd
+\resumeSubHeadingListEnd
+
+%-----------EXPERIENCE-----------------
+\section{Technical Experience}
+\resumeSubHeadingListStart
+  \resumeSubheading
+    {Reader $|$ CS 188 @ UC Berkeley}{Berkeley, CA}
+    {June 2026 -- Present}{}
+    \resumeItemListStart
+      \resumeItemNH{On course staff for Introduction to Artificial Intelligence, supporting exam infrastructure and holding office hours.}
+    \resumeItemListEnd
+
+  \resumeSubheading
+    {AI \& Cloud Engineer Intern $|$ Oracle}{Redwood Shores, CA}
+    {May 2026 -- August 2026}{}
+    \resumeItemListStart
+      \resumeItemNH{Built agent tooling and AI platform features directly for customers, working across Oracle's cloud infrastructure stack.}
+      \resumeItemNH{Collaborated with engineering teams to design and integrate AI-driven workflows into internal cloud systems.}
+    \resumeItemListEnd
+
+  \resumeSubheading
+    {Research Assistant $|$ Lawrence Berkeley National Lab}{Berkeley, CA}
+    {Sep 2025 -- Present}{}
+    \resumeItemListStart
+      \resumeItemNH{Conducting autonomous systems research in the Laser Technologies Group, focusing on advanced control automation.}
+      \resumeItemNH{Automating laser experimental workflows across stations with high-precision 3-axis autonomous gantry systems.}
+    \resumeItemListEnd
+
+  \resumeSubheading
+    {Project Manager $|$ Baro (Contract)}{Berkeley, CA}
+    {Jan 2025 -- Present}{}
+    \resumeItemListStart
+      \resumeItemNH{Developing for Baro, an early-stage startup, to design and implement web UI components and data workflows.}
+      \resumeItemNH{Completed intensive training in React Native and Swift, focusing on ML and database integrations for mobile apps.}
+    \resumeItemListEnd
+
+  \resumeSubheading
+    {Solar Data API Intern $|$ Energesque}{Los Angeles, CA}
+    {Aug 2024 -- May 2025}{}
+    \resumeItemListStart
+      \resumeItemNH{Built solar data APIs to process, clean, and aggregate irradiance datasets for machine learning energy forecast models.}
+      \resumeItemNH{Developed a modular Java utility to normalize large JSON datasets into CSV formats, improving analysis efficiency.}
+    \resumeItemListEnd
+
+  \resumeSubheading
+    {EKG Research Developer $|$ University of Arizona ECE}{Tucson, AZ}
+    {May 2023 -- August 2024}{}
+    \resumeItemListStart
+      \resumeItemNH{Built an Android EKG application with sensor integration to compute RMSSD data in controlled human trials.}
+      % \resumeItemNH{Collaborated in a 3-person team to deliver a full mobile health data collection system for research deployment.}
+    \resumeItemListEnd
+
+  % \resumeSubheading
+  %   {President \& Lead Programmer $|$ FIRST Tech Challenge}{Tucson, AZ}
+  %   {Aug 2020 -- May 2024}{}
+  %   \resumeItemListStart
+  %     \resumeItemNH{Managed and directed a 20-member robotics team to 1st place at State Championships for three consecutive years.}
+  %     \resumeItemNH{Architected an autonomous Java robotics codebase optimized for reliability and speed, achieving top state rankings.}
+  %   \resumeItemListEnd
+\resumeSubHeadingListEnd
+
+%-----------PROJECTS-----------------
+\section{Primary Projects}
+\resumeSubHeadingListStart
+  \resumeSubheading
+    {\href{https://github.com/flow-kode/flow-kode}{\textbf{Flow-kode}~{\raisebox{.25pt}{\scalebox{0.7}{\faExternalLink*}}}} $|$ Agentic AI, Typescript, Visual Studio Code}{}
+    {Oct 2025 -- Present}{}
+    \resumeItemListStart
+      \resumeItemNH{AI code-agent platform leveraging multi-step workflows, tool-chain automation, and developer productivity agents.}
+      \resumeItemNH{VS Code wrapper with a custom task UI for project workflow, refactoring, and autonomous development tasks.}
+    \resumeItemListEnd
+
+  \resumeSubheading
+    {\href{https://apps.apple.com/us/app/spike-inclusive/id6751004045}{\textbf{Spike Inclusive}~{\raisebox{.25pt}{\scalebox{0.7}{\faExternalLink*}}}} $|$ Bluetooth Low Energy (BLE), React Native, Accessibility}{}
+    {Jan 2023 -- Present}{}
+    \resumeItemListStart
+      \resumeItemNH{iPad app allowing students with disabilities to program LEGO robots through a custom BLE command layer.}
+      \resumeItemNH{Deployed on the App Store and implemented in district curricula, enabling 10+ challenged students to learn robotics.}
+    \resumeItemListEnd
+
+  \resumeSubheading
+    {\href{https://ares-bot.com}{\textbf{ARES}~{\raisebox{.25pt}{\scalebox{0.7}{\faExternalLink*}}}} $|$ Python, Oracle Cloud Infrastructure, Supabase Studio}{}
+    {Jan 2024 -- Present}{}
+    \resumeItemListStart
+      \resumeItemNH{Real-time FTC robotics statistics dashboard app, website and Discord bot serving 500+ students nationwide.}
+      \resumeItemNH{Built scalable backend on Oracle Cloud Infrastructure for match analytics and OPR rankings via REST API.}
+    \resumeItemListEnd
+
+  \resumeSubheading
+    {\href{https://github.com/henrybon806/fit-realm}{\textbf{FitRealm}~{\raisebox{.25pt}{\scalebox{0.7}{\faExternalLink*}}}} $|$ React Native, Supabase, OpenAI API}{}
+    {Jan 2025 -- May 2025}{}
+    \resumeItemListStart
+      \resumeItemNH{Built a gamified fitness app combining AI-generated workouts, social guilds, user progress, and motivational feedback.}
+      \resumeItemNH{Leveraged the OpenAI API to generate personalized quests, dynamic narratives, and adaptive reinforcement loops.}
+    \resumeItemListEnd
+
+  \resumeSubheading
+    {\href{https://apps.apple.com/us/app/hoax-hunter/id6472394711}{\textbf{Hoax Hunter}~{\raisebox{.2pt}{\scalebox{0.7}{\faExternalLink*}}}} $|$ Swift, Create ML, Firebase Firestore}{}
+    {Aug 2023 -- Nov 2023}{}
+    \resumeItemListStart
+      \resumeItemNH{Fact-checking iOS app with a custom ML model trained on 100+ curated news articles; published on the App Store.}
+    \resumeItemListEnd
+\resumeSubHeadingListEnd
+
+%-----------LEADERSHIP-----------------
+\section{Leadership \& Activities}
+\resumeSubHeadingListStart
+  \resumeSubheading
+    {Coach \& Judge $|$ FIRST LEGO League}{Tucson, AZ}
+    {Aug 2020 -- Present}{}
+    \resumeItemListStart
+    \resumeItemNH{Mentored 15+ teams in programming and design, with several first-place finishes at regional and state competitions.}    \resumeItemListEnd
+  % \resumeSubheading
+  %   {Lifeguard \& Swim Instructor $|$ City of Tucson}{Tucson, AZ}
+  %   {Mar 2023 -- Oct 2024}{}
+  %   \resumeItemListStart
+  %   \resumeItemNH{Taught swimming and water safety to 50+ students, emphasizing technique and risk awareness across varied ages.}    \resumeItemListEnd
+\resumeSubHeadingListEnd
+
+%-----------AWARDS-----------------
+\section{Awards \& Achievements}
+\resumeSubHeadingListStart
+  \resumeItemNH{\textbf{National Hispanic Scholar} (2023) · \textbf{AP Scholar with Distinction} (2022–24) — Academic scholar recognitions.}
+  \resumeItemNH{\textbf{Oracle Java Certified Foundations Associate} (2023) — Validates fluency in Java and object-oriented design.}
+\resumeItemNH{\textbf{FIRST LEGO League Mentor \& Coach Award} (2023) — Recognized for outstanding robotics mentorship.}
+\resumeSubHeadingListEnd
+
+%-----------SKILLS-----------------
+\section{Technical Skills}
+\resumeSubHeadingListStart
+\resumeItem{Languages}{Java, Python, Swift, TypeScript, JavaScript, SQL, HTML/CSS, Scheme.}
+\resumeItem{Frameworks/Libraries}{React Native, React, Node.js, Express, FastAPI, Flask, NumPy, Pandas, Tailwind CSS.}
+\resumeItem{Tools/Platforms}{Supabase, Firebase, MongoDB, PostgreSQL, AWS, Oracle Cloud Infrastructure (OCI), Azure Cosmos DB, Docker, GitHub Actions, Cloudflare, Xcode, Postman, Vercel, Netlify, Google Cloud, REST + GraphQL APIs.}
+  \resumeSubHeadingListEnd
+\end{document}

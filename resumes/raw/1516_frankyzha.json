@@ -1,0 +1,275 @@
+{
+  "basics": {
+    "name": "Yulin (Frank) Zhang",
+    "label": "Computer Science and Mathematics Undergraduate",
+    "email": "[email redacted]",
+    "phone": "[redacted]",
+    "website": "https://frankyzha.github.io",
+    "summary": "Duke undergraduate studying Computer Science and Mathematics, with research and engineering experience in machine learning, NLP, interpretability, AI safety, and secure software systems.",
+    "location": {
+      "address": "[redacted]",
+      "postalCode": "[redacted]",
+      "city": "Durham",
+      "countryCode": "US",
+      "region": "NC"
+    },
+    "profiles": [
+      {
+        "network": "GitHub",
+        "username": "frankyzha",
+        "url": "https://github.com/frankyzha"
+      },
+      {
+        "network": "LinkedIn",
+        "username": "yulin-frank-zhang",
+        "url": "https://www.linkedin.com/in/yulin-frank-zhang/"
+      }
+    ]
+  },
+  "work": [
+    {
+      "company": "Baidu",
+      "position": "ML Engineer Intern",
+      "startDate": "2025",
+      "endDate": "Summer 2025",
+      "summary": "Built computer-vision systems for industrial safety analytics.",
+      "highlights": [
+        "Implemented real-time multi-object detection pipelines in PyTorch and PaddleDetection using YOLOv11 to identify safety-critical items and human behaviors in industrial video streams.",
+        "Integrated ByteTrack, BotSort with ReID, and related methods to track objects through occlusions, detect wrong-way movement, and deliver automated safety alerts and behavior analytics."
+      ]
+    },
+    {
+      "company": "Scale AI",
+      "position": "GenAI Technical Trainer",
+      "startDate": "2024",
+      "endDate": "Present",
+      "summary": "Trains and evaluates generative AI systems through RLHF, code reasoning, localization, and safety-alignment workflows.",
+      "highlights": [
+        "Trained LLMs via RLHF to reduce hallucinations, improve localization, and align multilingual AI responses with prompt intent across culture, math, and coding.",
+        "Wrote efficient programs that outperform LLM code responses in code generation, reasoning, and refactoring.",
+        "Rated and edited generated text to improve response accuracy and safety alignment."
+      ]
+    },
+    {
+      "company": "DukeNLP Lab",
+      "position": "Developer & Research Assistant",
+      "startDate": "2025",
+      "endDate": "Present",
+      "summary": "Evaluates AI search agents under lazy-search and search-time contamination settings.",
+      "highlights": [
+        "Evaluated agents such as Gemini Deep Research by rewriting benchmark questions and measuring robustness against injected distracting rewritten question-answer pairs."
+      ]
+    },
+    {
+      "company": "Interpretable Machine Learning Lab",
+      "position": "Research Assistant",
+      "startDate": "2026",
+      "endDate": "Present",
+      "summary": "Works on interpretable and efficient decision-tree methods.",
+      "highlights": [
+        "Designed algorithms for multiway-split decision trees using LightGBM preprocessing and an improved SPLIT framework to reduce depth, optimize decision sparsity, and improve expressivity, accuracy, and performance."
+      ]
+    },
+    {
+      "company": "CS+ Program",
+      "position": "Research Intern",
+      "startDate": "2026",
+      "endDate": "Present",
+      "summary": "Studies internal concept representations in LLMs.",
+      "highlights": [
+        "Studying how LLMs form callable internal representations of concepts to provide a mechanistic interpretation of grokking and compression."
+      ]
+    },
+    {
+      "company": "Michigan Institute for Data and AI in Society",
+      "position": "Research Assistant",
+      "startDate": "2024",
+      "endDate": "2026",
+      "summary": "Researched Android app security, malware detection, and app-longevity prediction.",
+      "highlights": [
+        "Investigated secure Android app use with VirusTotal, Quark-Engine, and custom ML classifiers built on XGBoost, ExcelFormer, and Trompt.",
+        "Trained an XGBoost model to predict whether an app would be removed from a web store, achieving 80%+ accuracy.",
+        "Created and validated extensive datasets with VirusTotal and Quark-Engine scan analysis results."
+      ]
+    },
+    {
+      "company": "Living Systems Research Lab, University of Michigan",
+      "position": "Research Assistant",
+      "startDate": "2025",
+      "endDate": "Spring 2025",
+      "summary": "Modeled dynamic cellular movement and biological pattern formation.",
+      "highlights": [
+        "Animated biological phenomena such as morphogenesis, tissue growth, and pattern formation in MATLAB and Python.",
+        "Simulated complex biophysical processes based on tissue forces and tensions."
+      ]
+    },
+    {
+      "company": "Columbia University Data Science Institute",
+      "position": "Research Intern",
+      "startDate": "2024",
+      "endDate": "Summer 2024",
+      "summary": "Modeled car-crash casualty estimates for medical resource allocation.",
+      "highlights": [
+        "Trained robust polynomial regression models in R to predict mean casualties from factors such as driver's age and lighting conditions, minimizing mean bias to 0.12 people per accident."
+      ]
+    },
+    {
+      "company": "SoftCom Lab, Cal State Polytechnic University",
+      "position": "Research Intern",
+      "startDate": "2020",
+      "endDate": "2023",
+      "summary": "Built NLP-powered software for reducing digital distractions.",
+      "highlights": [
+        "Developed Concentration, a Chrome extension using NLP, LLMs, Flask, and Firebase that reached 2.2K+ users and a 4.6/5 Chrome Web Store rating.",
+        "Filed provisional patent application 63/383,080 for the website-blocking algorithm.",
+        "Published and presented the related paper as lead author at the 9th International Conference on Software Engineering in Copenhagen, Denmark."
+      ]
+    }
+  ],
+  "education": [
+    {
+      "institution": "Duke University",
+      "area": "B.S. in Computer Science and Mathematics",
+      "studyType": "",
+      "startDate": "",
+      "endDate": "Expected May 2028",
+      "gpa": "4.0/4.0",
+      "courses": [
+        "Graduate Machine Learning (A+)",
+        "Graduate Deep Learning (A)",
+        "Graduate Real Analysis (A)"
+      ]
+    },
+    {
+      "institution": "University of Michigan",
+      "area": "B.S. in Computer Science and Mathematics, Honors Program",
+      "studyType": "",
+      "startDate": "2024",
+      "endDate": "2025",
+      "gpa": "4.0/4.0",
+      "courses": [
+        "Programming & Data Structures (A+)",
+        "Probability Theory (A+)",
+        "Honors Multivariable Calculus (A+)"
+      ]
+    }
+  ],
+  "skills": [
+    {
+      "name": "Programming Languages",
+      "keywords": [
+        "Python",
+        "R",
+        "C++",
+        "Java",
+        "JavaScript",
+        "HTML & CSS",
+        "SQL"
+      ]
+    },
+    {
+      "name": "Machine Learning",
+      "keywords": [
+        "Deep learning frameworks",
+        "ML interpretability",
+        "NLP",
+        "Computer vision",
+        "RLHF",
+        "LLM evaluation"
+      ]
+    },
+    {
+      "name": "Software and Security",
+      "keywords": [
+        "Backend development",
+        "Cybersecurity",
+        "Google Cybersecurity Professional Certificate",
+        "Android app security",
+        "Data pipelines"
+      ]
+    }
+  ],
+  "languages": [],
+  "interests": [
+    {
+      "name": "Research Interests",
+      "keywords": [
+        "Machine learning",
+        "Natural language processing",
+        "Interpretability",
+        "AI safety",
+        "Secure software systems"
+      ]
+    }
+  ],
+  "references": [],
+  "publications": [
+    {
+      "name": "Lazy Grounding: Attacking Search Agents with Factual Evidence",
+      "publisher": "EMNLP 2026",
+      "releaseDate": "2026",
+      "website": "https://arxiv.org/pdf/2608.30303",
+      "summary": "Zhang, Y.; Huang, Y.; Chen, S.; Lin, T.; Yang, Z.; Yin, X.; Dhingra, B."
+    },
+    {
+      "name": "Interpretable Multiway-Split Trees",
+      "publisher": "NeurIPS 2026",
+      "releaseDate": "2026",
+      "website": "https://drive.google.com/file/d/174tbuSj7aHri2mQhUkjewoykkSEpWMf8/view?usp=sharing",
+      "summary": "Chi, B.*; Zhang, Y.*; Zhong, C.; Rudin, C. *Equal contribution."
+    },
+    {
+      "name": "An NLP-Learning Powered Customizable Approach Towards Auto-Blocking Distracting Websites",
+      "publisher": "9th International Conference on Software Engineering",
+      "releaseDate": "2023",
+      "website": "https://doi.org/10.5121/csit.2023.130209",
+      "summary": "Zhang, Y.; Sun, Y."
+    },
+    {
+      "name": "Validated and enriched Android application dataset: integration of VirusTotal and Quark-Engine intelligence",
+      "publisher": "Data in Brief",
+      "releaseDate": "2026",
+      "website": "https://doi.org/10.1016/j.dib.2026.113152",
+      "summary": "Mohsen, F.; Zhang, Y.; Gültekin, A. M.; Bisgin, H.; Buchta, K."
+    },
+    {
+      "name": "Revisiting early detection of violating android applications: Multi-source dataset validation and feature enrichment",
+      "publisher": "Array",
+      "releaseDate": "2026",
+      "website": "https://www.sciencedirect.com/science/article/pii/S2590005626006399",
+      "summary": "Mohsen, F.; Zhang, Y.; Gultekin, A. M.; Bisgin, H.; Buchta, K."
+    }
+  ],
+  "presentations": [],
+  "teaching": [],
+  "portfolio": [
+    {
+      "name": "MHacks 2024: MentalAI",
+      "category": "project",
+      "date": "2024-09",
+      "url": "",
+      "description": "Led a team of 4 to fine-tune GPT-4o mini for mental health support; built the frontend with React, TypeScript, Tailwind CSS, MongoDB, and the OpenAI API."
+    },
+    {
+      "name": "Email Automation Service Development",
+      "category": "project",
+      "date": "2022",
+      "url": "",
+      "description": "Built an open-source timed email delivery service with 25K+ downloads, attachment and embedded-image support, custom fonts, and 30% lower latency through persistent SMTP connections."
+    },
+    {
+      "name": "Web Crawler Development for Uni Good News",
+      "category": "project",
+      "date": "2022",
+      "url": "",
+      "description": "Built a multithreaded crawler that downloaded 1K+ news articles and checked daily for new content to support offline access for Uni Good News visitors."
+    },
+    {
+      "name": "Concentration Chrome Extension",
+      "category": "project",
+      "date": "2020",
+      "url": "",
+      "description": "Developed an NLP-powered Chrome extension with a Flask backend and Firebase database to auto-block distracting websites; reached 2.2K+ users and a 4.6/5 Chrome Web Store rating."
+    }
+  ]
+}

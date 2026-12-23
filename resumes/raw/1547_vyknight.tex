@@ -1,0 +1,304 @@
+%-------------------------
+% Resume in Latex
+% Author : Jake Gutierrez
+% Based off of: https://github.com/sb2nov/resume
+% License : MIT
+%------------------------
+
+%-------------------------
+% author: Zekun Liu
+% date: September 2 2025
+% version: 2.0
+%-------------------------
+
+\documentclass[letterpaper,11pt]{article}
+
+\usepackage{latexsym}
+\usepackage[empty]{fullpage}
+\usepackage{titlesec}
+\usepackage{marvosym}
+\usepackage[usenames,dvipsnames]{color}
+\usepackage{verbatim}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+\usepackage{fancyhdr}
+\usepackage[english]{babel}
+\usepackage{tabularx}
+\input{glyphtounicode}
+
+
+%----------FONT OPTIONS----------
+% sans-serif
+% \usepackage[sfdefault]{FiraSans}
+% \usepackage[sfdefault]{roboto}
+% \usepackage[sfdefault]{noto-sans}
+% \usepackage[default]{sourcesanspro}
+
+% serif
+% \usepackage{bmorantGaramond}
+% \usepackage{charter}
+
+
+\pagestyle{fancy}
+\fancyhf{} % clear all header and footer fields
+\fancyfoot{}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+
+% Adjust margins
+\addtolength{\oddsidemargin}{-0.5in}
+\addtolength{\evensidemargin}{-0.5in}
+\addtolength{\textwidth}{1in}
+\addtolength{\topmargin}{-.5in}
+\addtolength{\textheight}{1.0in}
+
+\urlstyle{same}
+
+\raggedbottom
+\raggedright
+\setlength{\tabcolsep}{0in}
+
+% Sections formatting
+\titleformat{\section}{
+  \vspace{-4pt}\scshape\raggedright\large
+}{}{0em}{}[\color{black}\titlerule \vspace{-5pt}]
+
+% Ensure that generate pdf is machine readable/ATS parsable
+\pdfgentounicode=1
+
+%-------------------------
+% Custom commands
+\newcommand{\resumeItem}[1]{
+  \item\small{
+    {#1 \vspace{-2pt}}
+  }
+}
+
+\newcommand{\resumeSubheading}[4]{
+  \vspace{-2pt}\item
+    \begin{tabular*}{0.97\textwidth}[t]{l@{\extracolsep{\fill}}r}
+      \textbf{#1} & #2 \\
+      \textit{\small#3} & \textit{\small #4} \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+% \newcommand{\educationSubheading}[6]{
+\newcommand{\educationSubheading}[5]{
+  \vspace{-2pt}\item
+    \begin{tabular*}{0.97\textwidth}[t]{l@{\extracolsep{\fill}}r}
+      \textbf{#1} & #2 \\
+      \textit{\small#3} & \textit{\small #4} \\
+      \textit{\small#5}
+      % \textit{\small#5} \\  
+      % \textit{\small#6}
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeSubSubheading}[2]{
+    \item
+    \begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
+      \textit{\small#1} & \textit{\small #2} \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeProjectHeading}[2]{
+    \item
+    \begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
+      \small#1 & #2 \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeSubItem}[1]{\resumeItem{#1}\vspace{-4pt}}
+
+\renewcommand\labelitemii{$\vcenter{\hbox{\tiny$\bullet$}}$}
+
+\newcommand{\resumeSubHeadingListStart}{\begin{itemize}[leftmargin=0.15in, label={}]}
+\newcommand{\resumeSubHeadingListEnd}{\end{itemize}}
+\newcommand{\resumeItemListStart}{\begin{itemize}}
+\newcommand{\resumeItemListEnd}{\end{itemize}\vspace{-5pt}}
+
+%-------------------------------------------
+%%%%%%  RESUME STARTS HERE  %%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+
+\begin{document}
+
+%----------HEADING----------
+% \begin{tabular*}{\textwidth}{l@{\extracolsep{\fill}}r}
+%   \textbf{\href{http://sourabhbajaj.com/}{\Large Sourabh Bajaj}} & Email : \href{mailto:[email redacted]}{[email redacted]}\\
+%   \href{http://sourabhbajaj.com/}{http://www.sourabhbajaj.com} & Mobile : [phone redacted] \\
+% \end{tabular*}
+
+\begin{center}
+    \textbf{\Huge \scshape Zekun Liu} \\ \vspace{1pt}
+    \small [phone redacted] $|$ \href{mailto:[email redacted]}{\underline{[email redacted]}} $|$ 
+    \href{https://linkedin.com/in/matthewzekunliu}{\underline{linkedin.com/in/matthewzekunliu}} $|$
+    \href{https://github.com/vyknight}{\underline{github.com/vyknight}}
+\end{center}
+
+
+%-----------EDUCATION-----------
+\section{Education}
+  \resumeSubHeadingListStart
+    \educationSubheading
+      {University of Toronto}{Toronto, ON}
+      {Bachelor of Science in Computer Science, Computer Systems Specialist}{Sep. 2021 -- Feb 2026}
+      {Dean's List Scholar}
+      % {University of Toronto Machine Intelligence Student Team, Software Developer}  
+  \resumeSubHeadingListEnd
+
+
+%-----------EXPERIENCE-----------
+\section{Work Experience}
+  \resumeSubHeadingListStart
+
+    \resumeSubheading
+      {Amazon}{May 2025 -- July 2025}
+      {Software Engineering Intern}{Toronto, ON}
+      \resumeItemListStart
+        \resumeItem{
+        Reduced search times for vendor chargeback disputes by 99\% and expanded search coverage to include new types.
+        }
+        \resumeItem{
+        Implemented Elasticsearch mirrors of existing DynamoDB tables and automated data ingestion.
+        }
+        \resumeItem{
+        Configured AWS infrastructure to securely handle data encryption, data access policies and VPC network access.
+        }
+        \resumeItem{
+        Interviewed users and worked backwards to design the project around user needs. 
+        }
+        \resumeItem{
+        Optimized user interfaces to suit customer usage patterns with internal React framework.
+        }
+      \resumeItemListEnd
+      
+% -----------Multiple Positions Heading-----------
+%    \resumeSubSubheading
+%     {Software Engineer I}{Oct 2014 - Sep 2016}
+%     \resumeItemListStart
+%        \resumeItem{Apache Beam}
+%          {Apache Beam is a unified model for defining both batch and streaming data-parallel processing pipelines}
+%     \resumeItemListEnd
+%    \resumeSubHeadingListEnd
+%-------------------------------------------
+
+    \resumeSubheading
+      {Huawei}{January 2025 -- April 2025}
+      {Software Development Intern}{Markham, ON}
+      \resumeItemListStart
+        \resumeItem{
+        Improved GaussDB multi-node TPC-H benchmark times from 24 seconds to 6 seconds.
+        }
+        \resumeItem{
+        Developed Python test scripts and unit tests to prevent regressions and improve continuous development.
+        }
+        \resumeItem{
+        Built an automated benchmarking system to build and test the latest GaussDB commits on schedule. 
+        }
+        \resumeItem{
+        Generated flame graphs and reports to support database designers' decision making.
+        }
+    \resumeItemListEnd
+
+    \resumeSubheading
+      {IBM}{January 2024 -- August 2024}
+      {Software Engineering Intern}{Markham, ON}
+      \resumeItemListStart
+        \resumeItem{
+        Maintained and enhanced services supporting IBM’s online education platform with 9M+ users.
+        }
+        \resumeItem{
+        Developed an online IDE application based on Eclipse Theia and compatible with VSCode plugins.
+        }
+        \resumeItem{
+        Implemented a container pool system to quickly provision MySQL, PostgreSQL, and Cassandra instances.
+        }
+        \resumeItem{
+        Implemented and improved user interfaces on several applications using React and Tailwind.
+        }
+        \resumeItem{
+        Optimized CI/CD by engineering a method to build oversized Docker containers on GitHub Actions runners.
+        }
+        \resumeItem{
+        Created a new microservice to provision end user Kubernetes credentials to access IBMCloud services.
+        }
+      \resumeItemListEnd
+
+    \resumeSubheading
+    {UNICEF}{September 2023 -- December 2023}
+    {Volunteer Project Intern}{Toronto, ON}
+    \resumeItemListStart
+      \resumeItem{
+      Developed a React application to gather software usage telemetry.
+      }
+      \resumeItem{
+      Implemented OAuth and data storage using UNICEF's Microsoft Azure.
+      }
+      \resumeItem{
+      Designed database schema, and implemented API endpoints using Django REST.
+      }
+    \resumeItemListEnd
+
+    \resumeSubheading
+      {Onova}{May 2023 -- December 2023}
+      {Software Development Intern}{Toronto, ON}
+      \resumeItemListStart
+        \resumeItem{
+        Developed an enterprise event management application using React, ChakraUI, and Next.js.
+        }
+        \resumeItem{
+        Optimized blob file storage, designed PostgreSQL database schema, and implemented data access APIs.
+        }
+        \resumeItem{
+        Developed an LLM-powered poker coach using LangChain and RAG for improved accuracy.
+        }
+        \resumeItem{
+        Engineered an application to host PokerGPT; implemented user interface, auth, user messaging, and data storage.
+        }
+      \resumeItemListEnd
+    
+
+  \resumeSubHeadingListEnd
+
+
+% %-----------PROJECTS-----------
+% \section{Projects}
+%     \resumeSubHeadingListStart
+%       \resumeProjectHeading
+%           {\textbf{Gitlytics} $|$ \emph{Python, Flask, React, PostgreSQL, Docker}}{June 2020 -- Present}
+%           \resumeItemListStart
+%             \resumeItem{Developed a full-stack web application using with Flask serving a REST API with React as the frontend}
+%             \resumeItem{Implemented GitHub OAuth to get data from user’s repositories}
+%             \resumeItem{Visualized GitHub data to show collaboration}
+%             \resumeItem{Used Celery and Redis for asynchronous tasks}
+%           \resumeItemListEnd
+%       \resumeProjectHeading
+%           {\textbf{Simple Paintball} $|$ \emph{Spigot API, Java, Maven, TravisCI, Git}}{May 2018 -- May 2020}
+%           \resumeItemListStart
+%             \resumeItem{Developed a Minecraft server plugin to entertain kids during free time for a previous job}
+%             \resumeItem{Published plugin to websites gaining 2K+ downloads and an average 4.5/5-star review}
+%             \resumeItem{Implemented continuous delivery using TravisCI to build the plugin upon new a release}
+%             \resumeItem{Collaborated with Minecraft server administrators to suggest features and get feedback about the plugin}
+%           \resumeItemListEnd
+%     \resumeSubHeadingListEnd
+
+
+
+%
+%-----------PROGRAMMING SKILLS-----------
+\section{Technical Skills}
+ \begin{itemize}[leftmargin=0.15in, label={}]
+    \small{\item{
+     \textbf{Languages}{: Bash/Zsh, C/C++, Java, JavaScript/TypeScript, Kotlin, Python, SQL, HTML/CSS} \\
+     \textbf{Frameworks}{: Django, FastAPI, Flask, LangChain, NumPy, Pandas, React, Next.js, Tailwind CSS, Express.js, Bootstrap, Spring, OpenGL} \\
+     \textbf{Cloud \& DevOps}{: AWS (API Gateway, CDK, CloudFormation, CloudWatch, EC2, Lambda, OpenSearch, S3, SNS, SQS, Step Functions, VPC), IBMCloud, Docker, Kubernetes/OpenShift, Helm, Git, Swagger/OpenAPI, Smithy} \\
+     \textbf{Databases}{: PostgreSQL, MySQL, MongoDB, DynamoDB, Redis, SQLite, Supabase, Amazon Aurora, GaussDB, Pinecone, Elasticsearch/OpenSearch} \\
+     \textbf{Testing \& Auth}{: Pytest, PyUnit, JUnit, JWT, OAuth, SAML
+     }
+    }}
+ \end{itemize}
+
+
+%-------------------------------------------
+\end{document}

@@ -1,0 +1,165 @@
+\documentclass[letterpaper,11pt]{article}
+
+\usepackage[empty]{fullpage}
+\usepackage{titlesec}
+\usepackage{enumitem}
+\setlist[itemize]{left=5pt..1.2em}
+\usepackage[hidelinks]{hyperref}
+\usepackage[english]{babel}
+\usepackage{iftex}
+\ifPDFTeX
+  \input{glyphtounicode}
+\fi
+
+\pagestyle{empty}
+
+% Adjust margins
+\addtolength{\oddsidemargin}{-0.5in}
+\addtolength{\evensidemargin}{-0.5in}
+\addtolength{\textwidth}{1in}
+\addtolength{\topmargin}{-.5in}
+\addtolength{\textheight}{1.1in}
+
+\urlstyle{same}
+
+\raggedbottom
+\raggedright
+\linespread{1.0}
+\setlength{\tabcolsep}{0in}
+
+% Sections formatting
+\titleformat{\section}{
+  \scshape\raggedright\large
+}{}{0em}{}[\titlerule]
+\titlespacing*{\section}{0pt}{4pt}{4pt}
+
+% Ensure that pdfLaTeX output is machine readable/ATS parsable
+\ifPDFTeX
+  \pdfgentounicode=1
+\fi
+
+%-------------------------
+% Custom commands
+\newcommand{\resumeItem}[1]{
+  \item\small{
+    {#1 \vspace{-2pt}}
+  }
+}
+
+\newcommand{\resumeSubheading}[4]{
+  \vspace{-2pt}\item
+    \begin{tabular*}{\textwidth}[t]{l@{\extracolsep{\fill}}r}
+      \textbf{#1} & #2 \\
+      \textit{\small#3} & \textit{\small #4} \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeProjectHeading}[2]{
+    \item
+    \begin{tabular*}{\textwidth}{l@{\extracolsep{\fill}}r}
+      \small#1 & #2 \\
+    \end{tabular*}\vspace{-5pt}
+}
+
+
+\renewcommand\labelitemii{$\vcenter{\hbox{\tiny$\bullet$}}$}
+
+\newcommand{\resumeSubHeadingListStart}{\begin{itemize}[leftmargin=0in, rightmargin=0in, label={}, itemsep=1.5pt]}
+\newcommand{\resumeSubHeadingListEnd}{\end{itemize}}
+\newcommand{\resumeItemListStart}{\begin{itemize}[leftmargin=0.16in, rightmargin=0in, topsep=2pt, itemsep=1pt, parsep=0pt, partopsep=0pt]}
+\newcommand{\resumeItemListEnd}{\end{itemize}\vspace{-5pt}}
+\newcommand{\resumeExperienceItemListEnd}{\end{itemize}\vspace{-3pt}}
+
+%-------------------------------------------
+%%%%%%  RESUME STARTS HERE  %%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+
+\begin{document}
+
+%----------HEADING----------
+\begin{center}
+  \textbf{\Huge Mohammed Mamdouh} \\ \vspace{2pt}
+  \small [phone redacted] $|$
+  \href{mailto:[email redacted]}{\underline{[email redacted]}} $|$
+  \href{https://www.linkedin.com/in/mohmamdouh/}{\underline{linkedin.com/in/mohmamdouh}} $|$
+  \href{https://github.com/mmamdouh4370}{\underline{github.com/mmamdouh4370}}
+\end{center}\vspace{-10pt}
+
+%-----------WORK EXPERIENCE-----------
+\section{Work Experience}
+\resumeSubHeadingListStart
+\resumeSubheading
+{AI Engineer}{May 2025 -- Present}
+{\href{https://corporate.universaldestinationsandexperiences.com/universal-creative/}{Universal Creative}}{Orlando, FL}
+\resumeItemListStart
+\resumeItem{Built internal machine learning pipelines and full-stack tools for Universal Creative's theme park operation and design teams, developing scalabe software for safety analysis, legal workflows, and digital asset generation across Universal}
+\resumeItem{Trained a \textbf{random forest} on \textbf{241,000+ labeled records} to classify weather conditions by operational risk, achieving \textbf{0.88 ROC-AUC}, and vectorized policy simulations in \textbf{PyTorch/CUDA} to accelerate large scale experiments by \textbf{${\sim}$5$\times$}}
+\resumeItem{Built a production \textbf{agentic RAG} platform with \textbf{FastAPI, React, and MCP}, combining streamed tool execution with cited contract, policy, and database retrieval to reduce legal workflow time by \textbf{${\sim}$85\%}}
+\resumeItem{Engineered a generative 2D/3D asset pipeline using \textbf{SAM3, InstantMesh, and TRELLIS 2.0} with FastAPI workers and an async job queue, reducing manual asset preparation time by \textbf{${\sim}$60\%}}
+\resumeItem{Created and led team wide adoption of the team's engineering standards handbook, standardizing code quality, tooling, documentation, security, CI, and release practices to shorten average project timelines by \textbf{${\sim}$25\%}}
+\resumeExperienceItemListEnd
+
+\resumeSubheading
+{Research Assistant}{Feb 2025 -- Jan 2026}
+{\href{https://cakcora.github.io/}{UCF FData Lab}}{Orlando, FL}
+\resumeItemListStart
+\resumeItem{Researched and benchmarked AI models that detect fraud and forecast crypto market behavior in evolving cryptocurrency and social networks, focusing on \textbf{temporal graph neural networks}, topology aware optimization}
+\resumeItem{Developed topology aware learning rate schedulers for temporal graph neural networks by extracting homology information across multiple graph snapshots, improving mean accuracy by \textbf{14\%} over state of the art baselines}
+\resumeItem{Built a unified \textbf{PyTorch Geometric} benchmarking pipeline that evaluated state-of-the-art models for dynamic node, link, and graph prediction, identifying scalability and generalization limits through large scale experimentation for a lab wide survey}
+\resumeExperienceItemListEnd
+
+\resumeSubheading
+{Contract ML Engineer}{Mar 2025 -- Aug 2025}
+{Confidential Client (NDA)}{San Francisco, CA}
+\resumeItemListStart
+\resumeItem{Delivered production ML services that categorize usernames and analyze audio for an online marketplace serving \textbf{10,000+ active users}, spanning model training, APIs, and low latency inference}
+\resumeItem{Deployed a multi-label username classifier that assigned marketplace tags with \textbf{90.7\% accuracy and 93.6\% precision} and inference \textbf{under one second}, using \textbf{sentence-transformer and phoneme encoders}, dynamic time warping, and a Flask REST API with concurrent batch updates}
+\resumeItem{Trained a \textbf{2D CNN/LSTM} speech emotion classifier using audio feature extraction, batch normalization, and data augmentation, raising F1 by \textbf{45 percentage points} and achieving \textbf{89\% accuracy}}
+\resumeExperienceItemListEnd
+
+\resumeSubHeadingListEnd
+
+%-----------PROJECTS-----------
+\section{Projects}
+\resumeSubHeadingListStart
+
+\resumeProjectHeading
+{\href{https://www.cecs.ucf.edu/SeniorDesignShowcase/team/autonomous-campus-taxi/}{\underline{\textbf{ACT: Autonomous Campus Taxi}}} $|$ \emph{ROS 2, Nav2, PyTorch, C++, ONNX, Jetson Orin}}{}
+\resumeItemListStart
+\resumeItem{Designed and built a self-driving campus taxi from scratch to provide safe on demand campus transportation, with the project placing as a \textbf{finalist among 180+ competing teams} in the 2026 UCF Senior Design Showcase}
+\resumeItem{Implemented \textbf{ROS 2/Nav2} navigation with A* routing over \textbf{13,279 nodes and 15,043 edges}, utilized hybrid A* planning, and Ackermann MPPI control configured at \textbf{25 Hz}, adding speed limits based on the local environment}
+\resumeItem{Integrated GNSS/IMU localization with camera/LiDAR perception, deploying YOLO11 and DDRNet as ONNX C++ ROS 2 nodes and fusing outputs into voxel costmaps for real-time obstacle avoidance}
+\resumeItemListEnd
+
+\resumeProjectHeading
+{\href{https://devpost.com/software/birdseye-ck0j12}{\underline{\textbf{BirdsEye}}} $|$ \emph{YOLO11, OpenCV, React, TypeScript, Flask, FFmpeg}}{}
+\resumeItemListStart
+\resumeItem{Built a live traffic analysis app that recommends safer lanes using public roadway camera feeds, winning \textbf{1st place} in the Waymo and Assurant challenges at ShellHacks 2025 among \textbf{1,500+ participants}}
+\resumeItem{Built a \textbf{YOLO11/OpenCV} pipeline that ingested raw FDOT camera streams through FFmpeg, tracked vehicle bounding boxes, assigned lanes, and computed lane traffic counts and average speeds}
+\resumeItem{Mapped Google Maps routes to a sliding window of the next three traffic cameras and served live annotated streams, traffic trends, and lane recommendations through a Flask API and React/TypeScript interface}
+\resumeItemListEnd
+
+\resumeSubHeadingListEnd
+
+%-----------EDUCATION-----------
+\section{Education}
+\resumeSubHeadingListStart
+\resumeSubheading
+{Georgia Institute of Technology}{Dec 2028}
+{M.S. in Computer Science}{}
+\resumeSubheading
+{University of Central Florida}{May 2026}
+{B.S. in Computer Science, Honors $|$ Minor in Intelligent Robotic Systems}{\textit{GPA: 3.8}}
+\resumeSubHeadingListEnd
+
+%-----------PROGRAMMING SKILLS-----------
+\section{Technical Skills}
+\begin{itemize}[leftmargin=0in, rightmargin=0in, label={}, topsep=2pt, partopsep=0pt]
+  \small{\item{
+        \textbf{Languages}{: Python, C++, SQL, TypeScript, JavaScript} \\
+        \textbf{ML Libraries}{: PyTorch, scikit-learn, PyTorch Geometric, TensorFlow, CUDA, ROS 2, Nav2, OpenCV, ONNX, TensorRT} \\
+        \textbf{Full-Stack}{: FastAPI, Flask, PostgreSQL, React, Docker, Linux, Git, CI/CD, pytest, Playwright} \\
+        }}
+\end{itemize}
+
+\end{document}

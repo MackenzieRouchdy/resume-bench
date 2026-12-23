@@ -1,0 +1,233 @@
+%-------------------------
+% Resume in Latex
+% Author : Jake Gutierrez
+%------------------------
+
+\documentclass[letterpaper,10pt]{article}
+
+\usepackage{latexsym}
+\usepackage[empty]{fullpage}
+\usepackage{titlesec}
+\usepackage{marvosym}
+\usepackage[usenames,dvipsnames]{color}
+\usepackage{verbatim}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+\hypersetup{
+  pdftitle={Aneesh Grover - Resume},
+  pdfauthor={Aneesh Grover},
+  pdfsubject={Software Engineer, Computer Science student at the University of Toledo},
+  pdfkeywords={Aneesh Grover, Software Engineer, University of Toledo, Backend, Infrastructure, MCP, AI Agents}
+}
+\usepackage{fancyhdr}
+\usepackage[english]{babel}
+\usepackage{tabularx}
+\usepackage{multicol}
+\usepackage[normalem]{ulem}
+\setlength{\multicolsep}{-3.0pt}
+\setlength{\columnsep}{-1pt}
+\input{glyphtounicode}
+
+\pagestyle{fancy}
+\fancyhf{}
+\fancyfoot{}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+
+
+
+\addtolength{\oddsidemargin}{-0.65in}
+\addtolength{\textwidth}{1.25in}
+\addtolength{\topmargin}{-.8in}
+\addtolength{\textheight}{1.55in}
+
+\urlstyle{same}
+\raggedbottom
+\raggedright
+\setlength{\tabcolsep}{0in}
+
+% Sections formatting
+\titleformat{\section}{
+  \vspace{-4pt}\scshape\raggedright\large\bfseries
+}{}{0em}{}[\color{black}\titlerule \vspace{-5pt}]
+
+\pdfgentounicode=1
+\renewcommand{\ULdepth}{1.2pt}
+
+% Custom commands
+\newcommand{\resumeItem}[1]{\item\small{{#1 \vspace{-2pt}}}}
+\newcommand{\resumeSubheading}[4]{
+  \vspace{-2pt}\item
+    \begin{tabular*}{1.0\textwidth}[t]{l@{\extracolsep{\fill}}r}
+      \textbf{#1} & \textbf{\small #2} \\
+      \textit{\small#3} & \textit{\small #4} \\
+    \end{tabular*}\vspace{-7pt}
+}
+% Compact: role + company on one line, location + dates on the other side -- saves a row vs. \resumeSubheading.
+\newcommand{\resumeSubheadingCompact}[4]{
+  \vspace{-2pt}\item
+    \begin{tabular*}{1.0\textwidth}[t]{l@{\extracolsep{\fill}}r}
+      \textbf{#1}, #2 & \textit{\small #3 | #4} \\
+    \end{tabular*}\vspace{-7pt}
+}
+\newcommand{\resumeProjectHeading}[2]{
+    \item
+    \begin{tabular*}{1.001\textwidth}{l@{\extracolsep{\fill}}r}
+      \small#1 & \textbf{\small #2}\\
+    \end{tabular*}\vspace{-6.1pt}
+}
+\newcommand{\resumeSubHeadingListStart}{\begin{itemize}[leftmargin=0.0in, label={}]}
+\newcommand{\resumeSubHeadingListEnd}{\end{itemize}}
+\newcommand{\resumeItemListStart}{\begin{itemize}}
+\newcommand{\resumeItemListEnd}{\end{itemize}\vspace{-5pt}}
+
+% ATS note: no icon glyphs anywhere in this document. FontAwesome5 icon
+% glyphs were tested (pdftotext extraction) and found to extract as garbage
+% characters interleaved with real text (e.g. contact line, link labels) on
+% every build path tried (CID/Identity-H and Type1 font embedding alike).
+% No documented pdflatex-compatible fix exists short of a LuaLaTeX toolchain
+% migration (see Lucid CV precedent). Plain text is the only verified-safe
+% option, so \clickable is just the label -- no trailing glyph.
+\newcommand{\clickable}[2]{\href{#1}{\uline{#2}}}
+
+
+%-------------------------------------------
+%%%%%%  RESUME STARTS HERE  %%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+
+\begin{document}
+%----------HEADING----------
+\begin{center}
+    {\Huge \scshape Aneesh Grover} \\ \vspace{1pt}
+    \href{mailto:[email redacted]}{\uline{[email redacted]}} ~
+    \href{https://www.linkedin.com/in/aneesh-grover/}{\uline{LinkedIn}} ~
+    \href{https://github.com/Aneesh-382005}{\uline{GitHub}} ~
+    \href{https://www.aneeshgrover.me/}{\uline{Website}}
+\end{center}
+
+
+
+
+%-----------EXPERIENCE-----------
+
+\section{Experience}
+  \resumeSubHeadingListStart
+
+\resumeSubheadingCompact
+    {Software Engineering Intern}{\clickable{https://www.eventpin.com/}{EventPin, Inc.}}
+    {Holland, OH}{Sept 2026 -- Jan 2027}
+    \resumeItemListStart
+        \resumeItem{Found the most cost-effective option for the team's cloud needs, then stood up the Oracle Cloud server running the pipeline and classifier under a hard overspend-blocking quota.}
+        \resumeItem{Fine-tuned a transformer classifier to auto-categorize events, matching the reviewer's category on \textbf{90.4\%} of \textbf{3,368} real kept events in a December run.}
+        \resumeItem{Automated the manual spreadsheet cleanup (time-zone fixes, de-duplication, multi-day merges) a reviewer previously did by hand, row by row, on every scrape.}
+    \resumeItemListEnd
+
+\resumeSubheadingCompact
+    {Computer Science Tutor}{University of Toledo Learning Enhancement Center}
+    {Toledo, OH}{Sept 2026 -- Present}
+    \resumeItemListStart
+        \resumeItem{Course tutor for Non-Linear Data Structures, Software Engineering, and DBMS.}
+    \resumeItemListEnd
+
+  \resumeSubHeadingListEnd
+
+
+
+%-----------PROJECTS-----------
+
+
+\section{Projects}
+\resumeSubHeadingListStart
+
+
+\resumeProjectHeading
+  {\textbf{\clickable{https://mcp.aneeshgrover.me/}{folio.mcp} - Personal MCP Server}}
+  {\hfill\small\textcolor{Gray}{TypeScript, Cloudflare Workers, Hono, MCP SDK}}
+\resumeItemListStart
+  \resumeItem{Deployed a remote MCP server on Cloudflare Workers exposing \textbf{4 tools} covering GitHub activity, portfolio data, and an LLM-invocable contact tool; \textbf{live in production}.}
+  \resumeItem{Configured a KV layer for GitHub response caching with TTLs and IP-based rate limiting on the contact tool to prevent abuse.}
+  \resumeItem{Shipped a companion frontend at \textbf{\clickable{https://mcp.aneeshgrover.me/}{mcp.aneeshgrover.me}} with dynamic tool discovery, backed by tests covering cache revalidation and rate-limit enforcement.}
+\resumeItemListEnd
+
+
+\resumeProjectHeading
+  {\textbf{\clickable{https://github.com/Focus-Board}{FocusBoard} - Whiteboard Task Capture System}}
+  {\hfill\small\textcolor{Gray}{Kotlin, FastAPI, CRAFT, TrOCR, Phi-3 Mini, TFLite}}
+\resumeItemListStart
+  \resumeItem{Developed the Android app in Kotlin with ML Kit document scanning and an experimental on-device \textbf{YOLO/TFLite} whiteboard detector chosen for mobile size constraints.}
+  \resumeItem{Engineered a \textbf{3-stage OCR pipeline} using CRAFT for line segmentation, TrOCR for transcription, and Phi-3 Mini for structured calendar JSON generation from handwritten input.}
+  \resumeItem{Introduced per-device request queues to prevent race conditions under concurrent load.}
+\resumeItemListEnd
+
+
+\resumeProjectHeading
+  {\textbf{\clickable{https://github.com/Aneesh-382005/Orbital}{Orbital} - Cloud Dev Environment Manager}}%
+  {\hfill\small\textcolor{Gray}{Go, Docker, JWT, REST APIs}}
+\resumeItemListStart
+  \resumeItem{Built a Go control plane that provisions per-user VS Code workspaces on Docker and reconciles state every 30s.}
+  \resumeItem{Benchmarked workspace startup time and found it took \textbf{35x longer} the first time vs. later runs; traced the slowdown to a redundant image check on every request.}
+\resumeItemListEnd
+
+
+\resumeProjectHeading
+  {\textbf{\clickable{https://github.com/Aneesh-382005/AcademicAlly}{AcademicAlly}} (ACM Thapar Student Chapter)}
+  {\hfill\small\textcolor{Gray}{React, Python, Pandas, BeautifulSoup}}
+\resumeItemListStart
+  \resumeItem{Built a responsive timetable portal for instant class schedule lookup: \textbf{10,000+ students}.}
+  \resumeItem{Wrote ETL pipelines processing \textbf{50,000+ Excel rows} with custom error handling, reducing parsing failures by \textbf{95\%}.}
+\resumeItemListEnd
+
+\resumeSubHeadingListEnd
+
+
+
+%-----------CONTRIBUTIONS & INVOLVEMENT-----------
+\section{Contributions \& Involvement}
+\resumeSubHeadingListStart
+
+\resumeProjectHeading
+  {\textbf{Open Source Contributions}}
+  {\hfill\small\textcolor{Gray}{Rust, TypeScript}}
+\resumeItemListStart
+  \resumeItem{Designed and shipped \textbf{\clickable{https://github.com/rust-lang/rustup/pull/4986}{\texttt{rustup doc --serve}}} to \textbf{rust-lang/rustup} in Rust, fixing sandboxed-browser \texttt{file://} doc-access failures; merged after maintainer review.}
+  \resumeItem{Fixed local-model validation in an open-source AI coding CLI (\textbf{\clickable{https://github.com/ultraworkers/claw-code/pull/3271}{merged PR}}) so legitimate local model names work, while keeping remote routing strict enough that a typo can't hit a paid API.}
+\resumeItemListEnd
+
+\resumeSubheadingCompact
+  {President}{Association for Computing Machinery (ACM) at University of Toledo}
+  {Toledo, OH}{Nov 2026 -- Present}
+  \resumeItemListStart
+    \resumeItem{Proposed and ran \textbf{\clickable{https://events.mlh.com/events/15562-hacktoberfest-meetup-toledo-x-acm-utoledo}{Hacktoberfest Meetup Toledo}}, an MLH-recognized event.}
+  \resumeItemListEnd
+
+\resumeSubHeadingListEnd
+
+
+%-----------SKILLS-----------
+
+
+\section{Skills}
+\begin{itemize}[leftmargin=0.15in, label={}]
+  \small{\item{
+    \textbf{Languages:} Python, Go, Java, C++, JavaScript, TypeScript, SQL \\
+    \textbf{Interfaces for Agents:} Model Context Protocol (MCP), LLM tool integration, Cloudflare Workers, Hono, REST APIs \\
+    \textbf{Infrastructure for Developers:} distributed systems, WebSockets, JWT authentication, system design, Docker, Oracle Cloud Infrastructure (OCI), CI/CD, Git \\
+    \textbf{Data \& Platforms:} Supabase, PostgreSQL, Pandas, transformer fine-tuning}}
+\end{itemize}
+
+
+%-----------EDUCATION-----------
+\section{Education}
+\resumeSubHeadingListStart
+
+\resumeSubheading
+  {University of Toledo}{Toledo, OH}
+  {Bachelor of Science in Computer Science and Engineering \quad|\quad GPA: 3.4/4.0}{Expected May 2028}
+
+
+\resumeSubHeadingListEnd
+
+
+
+
+\end{document}

@@ -1,0 +1,199 @@
+%-------------------------
+% Resume in Latex
+% Author: Janne Wald
+% Based off of: https://github.com/sb2nov/resume
+%------------------------
+
+\documentclass[letterpaper,11pt]{article}
+
+\usepackage{latexsym}
+\usepackage[empty]{fullpage}
+\usepackage{titlesec}
+\usepackage{marvosym}
+\usepackage[usenames,dvipsnames]{color}
+\usepackage{verbatim}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+\usepackage{fancyhdr}
+\usepackage[english]{babel}
+\usepackage{tabularx}
+\input{glyphtounicode}
+
+\pagestyle{fancy}
+\fancyhf{}
+\fancyfoot{}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+
+% Adjust margins
+\addtolength{\oddsidemargin}{-0.5in}
+\addtolength{\evensidemargin}{-0.5in}
+\addtolength{\textwidth}{1in}
+\addtolength{\topmargin}{-.5in}
+\addtolength{\textheight}{1.0in}
+
+\urlstyle{same}
+
+\raggedbottom
+\raggedright
+\setlength{\tabcolsep}{0in}
+
+% Sections formatting
+\titleformat{\section}{
+  \vspace{-4pt}\scshape\raggedright\large
+}{}{0em}{}[\color{black}\titlerule \vspace{-5pt}]
+
+% Ensure that generated pdf is machine readable/ATS parsable
+\pdfgentounicode=1
+
+%-------------------------
+% Custom commands
+\newcommand{\resumeItem}[1]{
+  \item\small{
+    {#1 \vspace{-2pt}}
+  }
+}
+
+\newcommand{\resumeSubheading}[4]{
+  \vspace{-2pt}\item
+    \begin{tabular*}{0.97\textwidth}[t]{l@{\extracolsep{\fill}}r}
+      \textbf{#1} & #2 \\
+      \textit{\small#3} & \textit{\small #4} \\
+    \end{tabular*}\vspace{-5pt}
+}
+
+\newcommand{\resumeSubSubheading}[2]{
+    \item
+    \begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
+      \textit{\small#1} & \textit{\small #2} \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeProjectHeading}[2]{
+    \item
+    \begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
+      \small#1 & #2 \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeSubItem}[1]{\resumeItem{#1}\vspace{-4pt}}
+
+\renewcommand\labelitemii{$\vcenter{\hbox{\tiny$\bullet$}}$}
+
+\newcommand{\resumeSubHeadingListStart}{\begin{itemize}[leftmargin=0.15in, label={}]}
+\newcommand{\resumeSubHeadingListEnd}{\end{itemize}}
+\newcommand{\resumeItemListStart}{\begin{itemize}}
+\newcommand{\resumeItemListEnd}{\end{itemize}\vspace{-5pt}}
+
+%-------------------------------------------
+%%%%%%  RESUME STARTS HERE  %%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+\begin{document}
+
+%----------HEADING----------
+\begin{center}
+    \textbf{\Huge \scshape Janne Wald} \\ \vspace{1pt}
+    \small [phone redacted] $|$ \href{mailto:[email redacted]}{\underline{[email redacted]}} $|$
+    \href{https://linkedin.com/in/jannewald}{\underline{linkedin.com/in/jannewald}} $|$
+    \href{https://github.com/JanneWald}{\underline{github.com/JanneWald}} $|$
+    \small Salt Lake City, UT
+\end{center}
+
+
+%-----------EDUCATION-----------
+\section{Education}
+  \resumeSubHeadingListStart
+    \resumeSubheading
+      {University of Utah}{Salt Lake City, UT}
+      {B.S. in Computer Science, Minor in Mathematics}{Aug. 2021 -- Dec. 2027 (Expected)}
+        \resumeItemListStart
+            \resumeItem{GPA: 3.6 $|$ Dean's List $|$ Capstone Award Winner $|$ Member/Officer, Cybersecurity \& Data Science Clubs}
+            \resumeItem{Coursework: Software Dev. I/II, Mobile Dev., Machine Learning, Data Science, Robotics, Networking}
+        \resumeItemListEnd
+    \resumeSubheading
+      {University of Helsinki}{Online}
+      {Full Stack Open Certificate (React, Node.js, TypeScript, GraphQL)}{Oct. 2025}
+  \resumeSubHeadingListEnd
+
+
+%-----------EXPERIENCE-----------
+\section{Experience}
+  \resumeSubHeadingListStart
+
+    \resumeSubheading
+      {Software Engineer Intern}{Sep. 2026 -- Present}
+      {University of Utah, Center for High Performance Computing (CHPC)}{Salt Lake City, UT}
+      \resumeItemListStart
+        \resumeItem{Building a \textbf{retrieval-augmented generation (RAG)} AI assistant for the Utah Education \& Telehealth Network}
+        \resumeItem{Built scrapers to ingest Confluence wiki and Cisco documentation into a searchable \textbf{vector knowledge base}}
+        \resumeItem{Benchmarked open-source \textbf{LLM}, embedding, reranking, and vision models to select the production stack}
+        \resumeItem{Improved answer quality with \textbf{hybrid search} (keyword + semantic), \textbf{reranking}, and agentic multi-step retrieval}
+        \resumeItem{Containerized the agent server, knowledge base, dashboard, and Microsoft Teams bot with \textbf{Docker Compose}}
+      \resumeItemListEnd
+
+    \resumeSubheading
+      {Data Science Intern}{May 2026 -- July 2026}
+      {Chartway Credit Union}{Virginia Beach, VA}
+      \resumeItemListStart
+        \resumeItem{Clustered \textbf{146K} members across \textbf{120} engineered features with \textbf{machine learning} to build customer segments}
+        \resumeItem{Automated new-member classification, model deployment, and retraining with \textbf{Databricks} on \textbf{Azure}}
+        \resumeItem{Presented findings to the \textbf{Board of Directors}, shaping a marketing campaign targeting \textbf{\$40M+} in new deposits}
+      \resumeItemListEnd
+
+    \resumeSubheading
+      {High Performance Computing Assistant}{Oct. 2024 -- May 2026}
+      {University of Utah, CHPC}{Salt Lake City, UT}
+      \resumeItemListStart
+        \resumeItem{Automated daily server health reports in \textbf{Python/Bash}, saving each engineer \textbf{7 hours/week}}
+        \resumeItem{Integrated the Redfish \textbf{REST API} (industry standard for server hardware management) for richer telemetry}
+        \resumeItem{\textbf{Doubled usable monitoring data} by implementing fault-tolerant logging}
+        \resumeItem{Replaced paper/ad-hoc server service records with a \textbf{PostgreSQL} database and command-line tool}
+      \resumeItemListEnd
+
+    \resumeSubheading
+      {Student Node Wrangler (Systems Technician)}{June 2024 -- Oct. 2024}
+      {University of Utah, CHPC}{Salt Lake City, UT}
+        \resumeItemListStart
+        \resumeItem{Kept \textbf{10 research computing clusters} operational as part of the data center systems team}
+        \resumeItem{Repaired and upgraded \textbf{300+ Dell and Lenovo servers}, restoring compute capacity for researchers}
+      \resumeItemListEnd
+
+  \resumeSubHeadingListEnd
+
+
+%-----------PROJECTS-----------
+\section{Projects}
+    \resumeSubHeadingListStart
+
+    \resumeProjectHeading
+        {\textbf{Carvis -- AI Car Diagnostics App (Capstone Award Winner)} $|$ \emph{Flutter, React, FastAPI, LLM/RAG, Bluetooth}}{}
+            \resumeItemListStart
+                \resumeItem{Built a \textbf{Flutter} mobile app and \textbf{React} web dashboard that pair with a Bluetooth OBD-II car diagnostic scanner}
+                \resumeItem{Read live engine metrics and fault codes via the ELM327 protocol; cross-referenced public vehicle recall APIs}
+                \resumeItem{Developed an \textbf{LLM ``AI mechanic''} using RAG that recommends repairs and finds replacement parts}
+                \resumeItem{Served data through a \textbf{FastAPI} backend with automatic scanner reconnection and \textbf{Apple CarPlay} display}
+            \resumeItemListEnd
+
+    \resumeProjectHeading
+        {\textbf{Multilingual Voice-Controlled Device} $|$ \emph{Python, React, Node.js, Express, Vosk, Raspberry Pi}}{}
+            \resumeItemListStart
+                \resumeItem{Built a Raspberry Pi \textbf{Express} server with on-device \textbf{speech recognition and translation} (Vosk)}
+                \resumeItem{Voice commands switch hardware circuits via GPIO; a \textbf{React} dashboard shows live transcripts and controls}
+            \resumeItemListEnd
+
+    \resumeSubHeadingListEnd
+
+
+%-----------TECHNICAL SKILLS-----------
+\section{Technical Skills}
+ \begin{itemize}[leftmargin=0.15in, label={}]
+    \small{\item{
+     \textbf{Languages}{: Python, JavaScript/TypeScript, C\#, C++, Java, Kotlin, SQL, Bash} \\
+     \textbf{Frameworks}{: React, Redux, Node.js, Express, FastAPI, Flutter} \\
+     \textbf{AI/ML \& Data}{: PyTorch, scikit-learn, Pandas, NumPy, RAG, LLMs, Databricks, Azure, PostgreSQL} \\
+     \textbf{Tools}{: Docker, Docker Compose, Git, Linux (Arch), REST APIs, Agile/Scrum} \\
+     \textbf{Spoken Languages}{: English, German, Spanish}
+    }}
+ \end{itemize}
+
+\end{document}

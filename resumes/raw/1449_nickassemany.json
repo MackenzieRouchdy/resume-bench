@@ -1,0 +1,115 @@
+{
+  "basics": {
+    "name": "Nicholas J. Assemany",
+    "email": "[email redacted]",
+    "phone": "[redacted]",
+    "website": "https://nickassemany.github.io",
+    "summary": "Data Analytics Intern at Stoneridge. Finance major and CS minor at MSU with experience in analytics, food service, fashion resale, and music production.",
+    "location": {
+      "city": "Novi",
+      "countryCode": "US",
+      "region": "MI"
+    },
+    "profiles": [
+      {
+        "network": "LinkedIn",
+        "url": "https://www.linkedin.com/in/nicholas-assemany"
+      },
+      {
+        "university": "MSU",
+        "url": "https://msu.edu"
+      },
+      {
+        "network": "Stoneridge",
+        "username": "academicpages",
+        "url": "https://www.stoneridge.com/"
+      }
+    ]
+  },
+  "work": [
+    {
+      "position": "Data Analytics Intern",
+      "company": "Stoneridge",
+      "location": "Novi, MI",
+      "startDate": "2025-05",
+      "summary": "Working with data analysis tools to support business decisions at Stoneridge."
+    },
+    {
+      "position": "Sushi Chef",
+      "company": "Maru",
+      "location": "Lansing, MI",
+      "startDate": "2024-08",
+      "endDate": "2025-05",
+      "summary": "Prepared sushi for a high-volume restaurant while maintaining quality and presentation."
+    },
+    {
+      "position": "Opening Technician",
+      "company": "Roman\u2019s Pool Supplies and Service",
+      "location": "Howell, MI",
+      "startDate": "2023-05",
+      "summary": "Led a team of 3 to open pools, handle equipment, test water, and manage sales."
+    },
+    {
+      "position": "Line Cook",
+      "company": "Omelette and Waffle Cafe",
+      "location": "Plymouth, MI",
+      "startDate": "2020-09",
+      "endDate": "2022-08",
+      "summary": "Prepared meals, maintained cleanliness, managed opening/closing responsibilities."
+    },
+    {
+      "position": "Clothing Reseller",
+      "company": "Self-Employed",
+      "location": "Northville, MI",
+      "startDate": "2019-12",
+      "endDate": "2022-08",
+      "summary": "Bought and sold fashion goods; maintained 5-star seller rating."
+    },
+    {
+      "position": "Music Producer",
+      "company": "Freelance",
+      "location": "Northville, MI",
+      "startDate": "2018-05",
+      "endDate": "2021-01",
+      "summary": "Produced hip-hop and RNB beats; collaborated with artists and producers."
+    }
+  ],
+  "education": [
+    {
+      "institution": "Michigan State University",
+      "area": "Bachelor of Arts in Finance, Minor in Computer Science",
+      "location": "East Lansing, MI",
+      "startDate": "2022-08",
+      "endDate": "2026-05",
+      "gpa": "3.95",
+      "courses": [
+        "Marketing",
+        "Microeconomics",
+        "Macroeconomics",
+        "Computer Science"
+      ]
+    },
+    {
+      "institution": "Livonia Career Technical Center",
+      "area": "Fashion Merchandising",
+      "location": "Livonia, MI",
+      "startDate": "2021-09",
+      "endDate": "2022-06",
+      "summary": "Learned about fashion history, design, merchandising, and hosted a fashion show."
+    }
+  ],
+  "skills": [
+    "Python",
+    "Excel",
+    "Word",
+    "PowerPoint",
+    "Intermediate Spanish"
+  ],
+  "interests": [
+    "Cooking",
+    "Travel",
+    "Computer Programming",
+    "Fashion"
+  ]
+
+}

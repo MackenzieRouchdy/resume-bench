@@ -1,0 +1,122 @@
+\documentclass[10pt]{article}
+
+\usepackage[margin=0.68in]{geometry}
+\usepackage{enumitem}
+\usepackage{titlesec}
+\usepackage[colorlinks=true, linkcolor=black, urlcolor=black]{hyperref}
+\usepackage{xcolor}
+\usepackage{parskip}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{newtxtext}
+
+\titleformat{\section}
+  {\large\bfseries\color{black}}
+  {}
+  {0em}
+  {}
+  [\vspace{-0.35em}\titlerule]
+
+\titlespacing*{\section}{0pt}{7pt}{4pt}
+
+\setlist[itemize]{
+  noitemsep,
+  topsep=2pt,
+  partopsep=0pt,
+  parsep=0pt,
+  leftmargin=1.15em
+}
+
+\setlength{\parskip}{1.5pt}
+\setlength{\parindent}{0pt}
+\urlstyle{same}
+
+\begin{document}
+\thispagestyle{empty}
+
+% --- HEADER ---
+{\LARGE\bfseries Annabel Marie Goldman}\\[4pt]
+\href{mailto:[email redacted]}{[email redacted]}
+\hfill
+\href{https://annabelgoldman.com}{annabelgoldman.com}
+\hfill
+[phone redacted]\\[-3pt]
+
+% --- PROFESSIONAL EXPERIENCE ---
+\section*{Professional Experience}
+
+\textbf{Software Engineer, Latitude}
+\hfill Jan 2026 -- Present\\[-1pt]
+\textit{Remote; Part-time Jan 2026 -- Jun 2026, Full-time Jul 2026 -- Present}
+
+\begin{itemize}
+    \item Designed and shipped a configurable level-up rewards system for Voyage, translating player-progression goals into reusable rules that game designers can tune without engineering support.
+    \item Led UI and UX improvements across status effects, character portraits, combat, scrollback, and mobile layouts.
+    \item Synthesized community QA, Slack reports, and internal testing to prioritize and resolve 15+ production bugs involving audio, UI rendering, and state-management race conditions across mobile and web.
+\end{itemize}
+
+\textbf{Software Engineer, Becise}
+\hfill Jun 2025 -- Sep 2025\\[-1pt]
+\textit{Evanston, IL}
+
+\begin{itemize}
+    \item Translated cognitive science research on data-driven argumentation into Vue.js product workflows, collaborating with researchers to turn experimental requirements into usable interactions.
+    \item Built and owned Docker- and GitHub Actions-based CI/CD, end-to-end testing, and AWS ECS/ECR deployment infrastructure, enabling faster validation and release of full-stack product changes.
+\end{itemize}
+
+\textbf{Software Engineer, Crosswordr}
+\hfill May 2024 -- May 2025\\[-1pt]
+\textit{Remote, Vancouver, BC}
+
+\begin{itemize}
+    \item Shipped full-stack features in React and PostgreSQL for an online crossword platform serving 100+ monthly active users.
+    \item Ran Meta advertising experiments and implemented SEO improvements, using acquisition data to refine positioning and quadruple new site visitors.
+\end{itemize}
+
+\textbf{Founder, MistakenTales}
+\hfill Jun 2023 -- Aug 2023\\[-1pt]
+\textit{San Francisco, CA}
+
+\begin{itemize}
+    \item Took an AI-powered alternate reality game from concept to launch, combining physical clues, web experiences, and AI-generated phone interactions for 42 players.
+    \item Owned product design, development, operations, incorporation, and post-launch analysis, using player interaction data to evaluate engagement and improve the end-to-end experience.
+\end{itemize}
+
+% --- SELECTED PRODUCT AND RESEARCH WORK ---
+\section*{Selected Product and Research Work}
+
+\textbf{Ripplet: AI-Assisted Assessment Authoring}
+\hfill Mar 2025 -- Jun 2026\\[-1pt]
+\textit{Profs. Matthew Kay and Fumeng Yang}
+
+\begin{itemize}
+    \item Co-designed and built an LLM-assisted authoring product through a seven-month participatory design process with 13 teachers, translating observed workflows into product requirements and interface iterations.
+    \item Conducted mixed-methods studies with 15 teachers and co-authored a \href{https://arxiv.org/abs/2602.22186}{CHI 2026 paper} on the system's design, implementation, and evaluation.
+\end{itemize}
+
+\textbf{Point Taken: Collaborative Game for Civic Discourse}
+\hfill Sep 2025 -- Jun 2026
+
+\begin{itemize}
+    \item Developed a collaborative web game for critical thinking and civic discourse, converting in-person behaviors such as turn-taking, negotiation, and consensus-building into digital mechanics.
+\end{itemize}
+
+% --- EDUCATION ---
+\section*{Education}
+
+\textbf{Northwestern University}
+\hfill Evanston, IL\\[-1pt]
+M.S. Computer Science, GPA: 4.0
+\hfill Jun 2026\\[-1pt]
+B.A. Computer Science, GPA: 3.936, \textit{cum laude}
+\hfill Jun 2025\\[-1pt]
+NSF Graduate Research Fellowship Program Awardee, 2026
+
+% --- SKILLS ---
+\section*{Skills}
+
+\textbf{Languages and Frameworks:} TypeScript, JavaScript, Python, Java, C++, C\#, SQL; React, Next.js, Vue.js, Node.js, Express.js, Flask, GraphQL, Apollo, Tamagui\\
+\textbf{Data and Infrastructure:} PostgreSQL, MongoDB, AWS, Docker, GitHub Actions, Git, Cypress\\
+\textbf{Product and Research:} User interviews, usability testing, participatory design, experimentation, product analytics, mixed-methods analysis, Figma
+
+\end{document}

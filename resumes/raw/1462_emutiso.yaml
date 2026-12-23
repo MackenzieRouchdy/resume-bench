@@ -1,0 +1,119 @@
+cv:
+  name: Enzo Mutiso
+  location: Calgary, AB, Canada
+  email: [email redacted]
+  social_networks:
+    - network: GitHub
+      username: emutiso
+    - network: LinkedIn
+      username: enzo-mutiso
+
+  sections:
+    Education:
+      - institution: University of Toronto
+        area: Computer Science (Theory Group)
+        degree: M.Sc.
+        start_date: 2026-09
+        end_date: present
+
+      - institution: University of Calgary
+        area: Honours Computer Science
+        degree: B.Sc.
+        start_date: 2022-09
+        end_date: 2026-06
+        highlights:
+          - 'GPA: 3.9/4.0'
+          - 'Coursework: Machine Learning, Natural Language Processing, Quantum Computing, Distributed Computing, Cryptography'
+
+    Research Experience:
+      - company: University of Calgary
+        position: Honours Thesis Research (CPSC 502)
+        start_date: 2025-09
+        end_date: 2026-04
+        highlights:
+          - 'Investigated linearizable data structures and developed a strongly linearizable hash table'
+          - 'Supervised by Prof. Philipp Woelfel'
+
+      - company: University of Calgary
+        position: Undergraduate Research Assistant (NSERC USRA)
+        start_date: 2025-04
+        end_date: 2025-09
+        highlights:
+          - 'Developed a virtual exam room with Unity and Meta Quest headsets'
+          - 'Presented research at FutureFWD Expo 2025'
+          - 'Supervised by Prof. Mea Wang'
+
+    Teaching Experience:
+      - company: University of Toronto
+        position: Teaching Assistant, CSC236 and CSC263
+        date: Fall 2026
+
+      - company: University of Calgary
+        position: Teaching Assistant, CPSC 351
+        date: Winter 2026
+
+    Projects:
+      - name: Strongly Linearizable Hash Tables
+        start_date: 2025-09
+        end_date: present
+        highlights:
+          - 'Continued honors thesis research at the University of Calgary'
+          - 'Developed a strongly linearizable hash table for randomized algorithms'
+          - 'Supervised by Prof. Philipp Woelfel'
+
+      - name: Virtual Exam Room
+        start_date: 2025-04
+        end_date: 2025-09
+        highlights:
+          - 'Received NSERC USRA funding for this project'
+          - 'Developed a virtual exam room with Unity and Meta Quest headsets'
+          - 'Presented research at FutureFWD Expo 2025'
+
+      - name: English-Swahili Machine Translation with SRL
+        start_date: 2025-01
+        end_date: 2025-04
+        highlights:
+          - 'Natural language processing project on machine translation using PyTorch'
+          - 'Applied semantic role labeling to improve English-to-Swahili translation quality'
+
+    Skills:
+      - label: Research & Technical Areas
+        details: 'Distributed computing, virtual reality, machine learning, cryptography, natural language processing, quantum computing'
+      - label: XR & Game Development
+        details: 'Unity, Unreal Engine, Meta Quest VR'
+      - label: Programming Languages
+        details: 'Python, C/C++, C#, Java, Haskell, Prolog, HTML/CSS'
+      - label: Frameworks & Tools
+        details: 'PyTorch, TensorFlow/Keras, Git, LaTeX, Docker'
+
+    Awards:
+      - label: NSERC Undergraduate Student Research Award
+        details: '$7,500 (2025)'
+      - label: Jason Lang Scholarship
+        details: '$2,000 (×2)'
+      - label: 25th Anniversary Scholarship in Mathematics and Statistics
+        details: '$1,233'
+      - label: Dean's Honour List
+        details: '(×3)'
+      - label: President's Admission Scholarship
+        details: '$5,000'
+
+design:
+  theme: classic
+  page:
+    size: us-letter
+    top_margin: 1cm
+    bottom_margin: 1cm
+    left_margin: 1.2cm
+    right_margin: 1.2cm
+  section_titles:
+    space_above: 0.4cm
+    space_below: 0.25cm
+  sections:
+    space_between_regular_entries: 1em
+  header:
+    space_below_name: 0.4cm
+    space_below_connections: 0.4cm
+
+settings:
+  pdf_title: 'Enzo Mutiso - Resume'

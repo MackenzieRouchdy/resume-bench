@@ -1,0 +1,321 @@
+% 2025
+
+\documentclass[letterpaper,11pt]{article}
+
+\usepackage{latexsym}
+\usepackage[empty]{fullpage}
+\usepackage{titlesec}
+\usepackage{marvosym}
+\usepackage[usenames,dvipsnames]{color}
+\usepackage{verbatim}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+\usepackage{fancyhdr}
+\usepackage[english]{babel}
+\usepackage{tabularx}
+\input{glyphtounicode}
+\usepackage{fontawesome}
+
+
+%----------FONT OPTIONS----------
+% sans-serif
+% \usepackage[sfdefault]{FiraSans}
+% \usepackage[sfdefault]{roboto}
+% \usepackage[sfdefault]{noto-sans}
+% \usepackage[default]{sourcesanspro}
+
+% serif
+% \usepackage{CormorantGaramond}
+% \usepackage{charter}
+
+
+\pagestyle{fancy}
+\fancyhf{} % clear all header and footer fields
+\fancyfoot{}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+
+% Adjust margins
+\addtolength{\oddsidemargin}{-0.5in}
+\addtolength{\evensidemargin}{-0.5in}
+\addtolength{\textwidth}{1in}
+\addtolength{\topmargin}{-.5in}
+\addtolength{\textheight}{1.0in}
+
+\urlstyle{same}
+
+\raggedbottom
+\raggedright
+\setlength{\tabcolsep}{0in}
+
+% Sections formatting
+\titleformat{\section}{
+  \vspace{-4pt}\scshape\raggedright\large
+}{}{0em}{}[\color{black}\titlerule \vspace{-5pt}]
+
+% Ensure that generate pdf is machine readable/ATS parsable
+\pdfgentounicode=1
+
+%-------------------------
+% Custom commands
+\newcommand{\resumeItem}[1]{
+  \item\small{
+    {#1 \vspace{-2pt}}
+  }
+}
+
+\newcommand{\resumeSubheading}[4]{
+  \vspace{-2pt}\item
+    \begin{tabular*}{0.97\textwidth}[t]{l@{\extracolsep{\fill}}r}
+      \textbf{#1} & #2 \\
+      \textit{\small#3} & \textit{\small #4} \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeSubSubheading}[2]{
+    \item
+    \begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
+      \textit{\small#1} & \textit{\small #2} \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeProjectHeading}[2]{
+    \item
+    \begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
+      \small#1 & #2 \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeSubItem}[1]{\resumeItem{#1}\vspace{-4pt}}
+
+\renewcommand\labelitemii{$\vcenter{\hbox{\tiny$\bullet$}}$}
+
+\newcommand{\resumeSubHeadingListStart}{\begin{itemize}[leftmargin=0.15in, label={}]}
+\newcommand{\resumeSubHeadingListEnd}{\end{itemize}}
+\newcommand{\resumeItemListStart}{\begin{itemize}}
+\newcommand{\resumeItemListEnd}{\end{itemize}\vspace{-5pt}}
+
+%-------------------------------------------
+%%%%%%  RESUME STARTS HERE  %%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+
+\begin{document}
+
+%----------HEADING----------
+
+\begin{center}
+    \textbf{\Huge \scshape Ashish Job} \\ \vspace{1pt}
+    \small \href{mailto:[email redacted]}{{[email redacted]}} $|$ 
+    \href{https://linkedin.com/in/ashish-job/}{{linkedin.com/in/ashish-job}} 
+    $|$ \href{https://github.com/Ashishjob}{{github.com/Ashishjob}}
+    $|$ \href{https://ashishjob.com/}{{ashishjob.com}}
+    
+\end{center}
+
+
+%-----------EDUCATION-----------
+\section{Education}
+  \resumeSubHeadingListStart
+    \resumeSubheading
+      {University of Houston - Honor's College}{Expected: May 2025}
+      {Bachelor of Science in Computer Science, Minor in Mathematics}{GPA: 4.00}
+    % \resumeSubheading{Relevant Coursework:}{}{}{}{Data Structures \& Algorithms, Database Systems, Data Science \& Machine Learning, Discrete Math, Digital Image Processing, Cluster Computing, R for Data Science, Computer Organization and Architecture}
+  \resumeSubHeadingListEnd
+
+
+%-----------EXPERIENCE-----------
+\section{Experience}
+  \resumeSubHeadingListStart
+  \resumeSubheading
+      {J.P. Morgan Chase}{Incoming}
+      {Incoming Software Engineering Intern}{Houston, TX}
+      \resumeItemListStart
+        \resumeItem{Will be working on the Infrastructure Platforms team.}
+      \resumeItemListEnd
+
+  \resumeSubheading
+      {NASA}{January 2024 - Present}
+      {Machine Learning Engineer Intern}{Houston, TX}
+      \resumeItemListStart
+        \resumeItem{Optimized a \textbf{machine learning}, model reducing total processing time by \textbf{11.35\%} and CPU time by \textbf{12.31\%}.}
+        \resumeItem{Designed and implemented a \textbf{database} using \textbf{MS Access}, streamlining data storage and retrieval processes.}
+        \resumeItem{Developed a \textbf{Neural Network} model using \textbf{Numpy, PyTorch,} and \textbf{Pandas}, achieving high accuracy rates.}
+      \resumeItemListEnd
+  \resumeSubheading
+      {University of Houston - College of NSM}{August 2023 -- Present}
+      {Undergraduate Teaching Assistant}{Houston, TX}
+      \resumeItemListStart
+        \resumeItem{Supported \textbf{400+ students} in structured procedural programming and elementary functions in \textbf{Python}.}
+        \resumeItem{Led weekly exercises, code-reviewed, and provided feedback for multiple \textbf{Python} programming assignments.}
+      \resumeItemListEnd
+  \resumeSubheading
+      {Structures and Artificial Intelligence Lab (SAIL)}{May 2023 -- September 2023}
+      {Undergraduate Research Assistant}{Houston, TX}
+      \resumeItemListStart
+        \resumeItem{Acquired and processed \textbf{6 datasets} for computer vision and language modeling, detecting risks within structures.}
+        \resumeItem{Fine-tuned \textbf{NeRFstudio} and \textbf{LERF} resources to improve \textbf{data processing} efficiency and \textbf{analysis accuracy}.}
+        \resumeItem{Investigated and implemented \textbf{CLIP} fine-tuning tasks, \textbf{optimizing image and language relationships}.}
+      \resumeItemListEnd
+    \resumeSubheading
+      {Cyvergance.AI}{March 2023 -- May 2023}
+      {Cybersecurity Intern}{Remote}
+      \resumeItemListStart
+        \resumeItem{Spearheaded evaluations, scrutinizing \textbf{12\%} of the company's security policies through meticulous \textbf{Gap Analyses}.}
+        \resumeItem{Implemented proactive measures, contributing innovative strategies to \textbf{fortify defense} against emerging threats.}
+      \resumeItemListEnd
+    \resumeSubHeadingListEnd
+      
+% -----------Multiple Positions Heading-----------
+%    \resumeSubSubheading
+%     {Software Engineer I}{Oct 2014 - Sep 2016}
+%     \resumeItemListStart
+%        \resumeItem{Apache Beam}
+%          {Apache Beam is a unified model for defining both batch and streaming data-parallel processing pipelines}
+%     \resumeItemListEnd
+%    \resumeSubHeadingListEnd
+%-------------------------------------------
+
+%-----------PROJECTS-----------
+\section{Projects}
+    \resumeSubHeadingListStart
+
+     % \resumeProjectHeading
+          % {\textbf{Anonym-us} $|$ \emph{\textbf{TypeScript, Next.js, TailwindCSS, Figma}}}{June 2023 - Present}
+          % \resumeItemListStart
+          %   \resumeItem{Developed a full-stack social media app and website using \textbf{TypeScript, Next.js, Tailwind CSS}, and \textbf{Figma}.}
+          %   \resumeItem{Integrated authentication/authorization features, for users to  register, log in, and access personalized content.}
+          % \resumeItemListEnd
+
+          % \resumeProjectHeading
+          % {\textbf{Malayalam MNIST} $|$ \emph{\textbf{Python, Docker}}}{April 2023 - Present}
+          % \resumeItemListStart
+          %   \resumeItem{Developed a \textbf{digital classification system} through which all 56 written Malayalam characters can be identified.}
+          %   \resumeItem{Employed a dataset containing handwritten formats of all 56 characters for \textbf{Python} to classify each letter.}
+          % \resumeItemListEnd
+
+    % \resumeProjectHeading
+    %       {\textbf{TBI Dataset Predictor} $|$ \emph{\textbf{Python, TensorFlow, Pandas, NumPy, Scikit-learn, Git, Matplotlib}}}{}
+    %       \resumeItemListStart
+    %       \resumeItem{Utilized \textbf{TensorFlow} to develop predictive models, documenting variable metrics to assess model accuracy.}
+    %         \resumeItem{Conducted data preprocessing and cleaning on datasets with \textbf{Pandas} and \textbf{NumPy}, for high data quality.}
+    %     \resumeItem{Analyzed correlations between GCS and recovery speed, unveiling insights into TBI patients' recovery trajectories.}
+    %       \resumeItemListEnd
+          
+    \resumeProjectHeading
+          {\textbf{CanCare for Good} $|$ \emph{\textbf{ReactJS, Firebase, OpenAI Llama Index, Python, Flask, TypeScript, Vite.js, Git}}}{}
+          \resumeItemListStart
+            \resumeItem{\textbf{Won 1st place} at JPMC's hackathon by implementing strategies to increase the retention rate of a nonprofit org.}
+            \resumeItem{Optimized the matching \textbf{algorithm}, reducing latency in resource matching and improving overall user experience.}
+            \resumeItem{Integrated an \textbf{AI chatbot} to provide clients with quick and efficient resource access, ensuring 24/7 availability.}
+            \resumeItem{Enhanced \textbf{UI/UX design} to achieve form completion, resulting in improved user engagement and satisfaction.}
+          \resumeItemListEnd
+
+\resumeProjectHeading
+    {\textbf{Baker Museum} $|$ \emph{\textbf{JavaScript, React.js, MySQL, Git, Node.js, Postman, Three.js, TailwindCSS}}}{}
+    \resumeItemListStart
+        \resumeItem{Implemented user authentication for Admin, Employee, and User roles using \textbf{Node.js}, \textbf{MySQL}, and \textbf{React.js}.}
+        \resumeItem{Utilized \textbf{MySQL} triggers for automated notifications and bulk discounts to optimize inventory and sales.}
+\resumeItem{Ensured seamless integration of data endpoints with \textbf{Postman}, to deliver a dynamic \textbf{fullstack} website.}
+    \resumeItemListEnd
+
+
+\resumeProjectHeading
+    {\textbf{NeuroScore} $|$ \emph{\textbf{Swift, SwiftUI, Git}}}{}
+    \resumeItemListStart
+        \resumeItem{Constructed a cognitive health tracker app with \textbf{Swift}, aimed at monitoring patients' neurological health.}
+        \resumeItem{Integrated a speech recorder with \textbf{Speech Recognition API}, enabling real-time transcription of spoken text.}
+        \resumeItem{Crafted an intuitive user interface with \textbf{SwiftUI}, ensuring an engaging user experience across iOS devices.}
+    \resumeItemListEnd
+
+
+       %  \resumeProjectHeading
+       %    {\textbf{Templit Website} $|$ \emph{\textbf{TypeScript, React.js, TailwindCSS, Git, Flask, Python, Cloudflare}}}{}
+       %    \resumeItemListStart
+       %      \resumeItem{Enhanced user engagement with interactive components, boosting visitor retention and interest on the website.}
+       %      \resumeItem{Ensured optimal viewing experiences across devices by using \textbf{TailwindCSS'} versatility in responsive web-design.}
+       %      \resumeItem{Conducted extensive \textbf{UI/UX research}, incorporating public opinions to continually refine the design.}
+       %    \resumeItemListEnd
+
+       % \resumeProjectHeading
+       %    {\textbf{DataSoc Project} $|$ \emph{\textbf{Python, Kepler.gl, Next.js, TypeScript, Pandas, NumPy, Git. Scikit-learn, Matplotlib}}}{}
+       %    \resumeItemListStart
+       %      \resumeItem{Spearheaded a project with \textbf{Kepler.gl} for dynamic data visualization, focusing on asthma cases in Harris County.}
+       %      \resumeItem{Integrated \textbf{Python, Pandas, NumPy, scikit-learn, and Matplotlib} for robust linear regression models.}
+       %      \resumeItem{Developed an interactive website with \textbf{Next.js}, seamlessly merging data insights for a dynamic user experience.}
+       %    \resumeItemListEnd
+    
+    
+    % \resumeProjectHeading
+    %       {\textbf{Portfolio Website} $|$ \emph{\textbf{TypeScript, Next.js, TailwindCSS, Git}}}{}
+    %       \resumeItemListStart
+    %         \resumeItem{Enhanced user engagement with interactive components, boosting visitor retention and interest on the website.}
+    %         \resumeItem{Ensured optimal viewing experiences across devices by using \textbf{TailwindCSS'} versatility in responsive web-design.}
+    %       \resumeItemListEnd
+          
+    % \resumeProjectHeading
+    %       {\textbf{Pokemon Tamagotchi/RPG} $|$ \emph{\textbf{C++, Git, Figma, UML}}}{April 2023}
+    %       \resumeItemListStart
+    %         \resumeItem{Developed a Tamagotchi game using \textbf{OOP} with \textbf{C++} and utilized polymorphism and save/load features.}
+    %         \resumeItem{Designed a \textbf{UML} Diagram in \textbf{Figma} and appropriately communicated the project's plans and source code's base.}
+    %       \resumeItemListEnd
+          
+    \resumeSubHeadingListEnd
+
+    
+
+\section{Extracurricular}
+\resumeSubHeadingListStart
+
+%      \resumeProjectHeading
+%           {\textbf{CougarCS Web Dev Committee} $|$ \emph{Admin Portal \& Revamp Team Member}}{February 2023 - Present}
+%           \resumeItemListStart
+%             \resumeItem{Enhanced the user experience of the admin portal by \textbf{20\%} by implementing new features and ensuring bug fixes.}
+%             \resumeItem{Converted \textbf{30\%} of the client code from \textbf{HTML, CSS,} and \textbf{JS} to \textbf{React.js, TypeScript,} and \textbf{TailwindCSS}.}
+%           \resumeItemListEnd
+          
+     \resumeProjectHeading
+          {\textbf{Cougar AI} $|$ \emph{Vice President Internal}}{August 2023 - December 2023}
+          \resumeItemListStart
+          \resumeItem{Increased \textbf{member participation by 9x}, and \textbf{tripled} interactions with related companies and research labs.}
+            \resumeItem{Fostered collaboration and drove initiatives to fulfill the club's mission while significantly enhancing its impact.}
+          \resumeItemListEnd
+
+%     % \resumeProjectHeading
+%     %       {\textbf{Code[Coogs]} $|$ \emph{Teams Director}}{May 2023 - Present}
+%     %       \resumeItemListStart
+%     %         \resumeItem{Led teams with strategic coordination and strong communication, driving success through cohesive collaboration.}
+%     %     \resumeItem{Led 14+ team leads to deliver 7 projects on time and within budget, resulting in a \textbf{10\% increase} in engagement.}
+%     %       \resumeItemListEnd
+
+%      % \resumeProjectHeading
+%      %      {\textbf{CodeRED Hackathon} $|$ \emph{Logistics Officer}}{March 2023 - Present}
+%      %      \resumeItemListStart
+%      %        \resumeItem{Orchestrated intricate operational details and contributed to the largest hackathon in Houston's overall success.}
+%      %        \resumeItem{Fostered collaboration and drove initiatives to fulfill the club's mission while significantly enhancing its impact.}
+%      %      \resumeItemListEnd
+
+
+          
+    \resumeSubHeadingListEnd
+
+
+%
+%-----------PROGRAMMING SKILLS-----------
+\section{Technical Skills}
+ \begin{itemize}[leftmargin=0.15in, label={}]
+    \small{\item{
+     \textbf{Languages}{: Python, C++, JavaScript, TypeScript, HTML, CSS, R, SQL, Swift} \\
+     \textbf{Tools}{: TailwindCSS, Git, Figma, Linux, Shell, Kepler.gl, Docker, Postman} \\
+     \textbf{Frameworks/Libraries}{: Next.js, React.js, Vite, PyTorch, TensorFlow, Pandas, NumPy, Scikit-learn, Matplotlib}}}
+ \end{itemize}
+
+ % \section{Honors / Awards}
+ % \begin{itemize}[leftmargin=0.15in, label={}]
+ %    \small{\item{
+ %     \textbf{}{Asian American Studies Center’s Mentorship Award $|$ UH Foundation Excellence Scholarship $|$ Houston Early Research Experience Scholarship $|$ Dean’s List for the Honors College - Fall 2022, Spring 2023 $|$ Dean’s Freshman Excellence Award $|$ Edith and Robert Zinn Scholarship}{} \\
+ %    }}
+ % \end{itemize}
+
+
+%-------------------------------------------
+\end{document}

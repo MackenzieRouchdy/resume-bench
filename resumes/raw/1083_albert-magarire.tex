@@ -1,0 +1,465 @@
+% Academic CV for Computer Science and Informatics doctoral applications.
+% Prepared 10 September 2026 from candidate documents, public records, and code.
+% See CV_Source_Notes.md for provenance and items to confirm before submission.
+% Compile with pdfLaTeX (twice), XeLaTeX, or Tectonic. No external assets needed.
+% Dates represent the source-supported role/project period, not file timestamps.
+\documentclass[11pt,letterpaper]{article}
+\usepackage{iftex}
+\ifPDFTeX\usepackage[utf8]{inputenc}\fi
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage[margin=0.70in,top=0.65in,bottom=0.65in,headheight=14pt,headsep=12pt,footskip=23pt]{geometry}
+\usepackage{microtype}
+\usepackage{enumitem}
+\usepackage{titlesec}
+\usepackage{xcolor}
+\usepackage{hyperref}
+\usepackage{fancyhdr}
+\usepackage{lastpage}
+\usepackage{needspace}
+
+\definecolor{heading}{HTML}{18334A}
+\hypersetup{colorlinks=true,urlcolor=heading,linkcolor=heading,
+  pdftitle={Betserai Albert Magarire - Academic Curriculum Vitae},
+  pdfauthor={Betserai Albert Magarire},
+  pdfsubject={Computer Science and Informatics doctoral application}}
+\urlstyle{same}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{1.5pt}
+\setlist[itemize]{leftmargin=1.25em,itemsep=1.5pt,topsep=2.5pt,parsep=0pt,partopsep=0pt}
+\setlist[enumerate]{leftmargin=1.5em,itemsep=5pt,topsep=3pt,parsep=0pt}
+\titleformat{\section}{\large\bfseries\color{heading}}{}{0pt}{}[\vspace{2pt}\titlerule]
+\titlespacing*{\section}{0pt}{10pt}{5pt}
+\titleformat{\subsection}{\normalsize\bfseries}{}{0pt}{}
+\titlespacing*{\subsection}{0pt}{6pt}{2pt}
+\pagestyle{fancy}
+\fancyhf{}
+\fancyhead[L]{\small Betserai Albert Magarire}
+\fancyhead[R]{\small Curriculum Vitae}
+\fancyfoot[R]{\small \thepage\ of \pageref*{LastPage}}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+\fancypagestyle{firstpage}{\fancyhf{}\fancyfoot[R]{\small \thepage\ of \pageref*{LastPage}}}
+\newcommand{\entry}[3]{\Needspace{6\baselineskip}\vspace{2pt}
+  \textbf{#1}\hfill\textit{#2}\par
+  {#3}\par}
+\newcommand{\project}[3]{\Needspace{8\baselineskip}\vspace{2pt}
+  \textbf{#1}\hfill\textit{#2}\par
+  {\small #3}\par}
+\newcommand{\skill}[2]{\textbf{#1} #2\par}
+\newcommand{\award}[2]{\textbf{#1}\hfill #2\par}
+\newcommand{\cvsection}[1]{\Needspace{8\baselineskip}\section{#1}}
+\pdfstringdefDisableCommands{\def\hfill{ }\def\normalfont{}\def\itshape{}}
+\emergencystretch=1.5em
+\widowpenalty=10000
+\clubpenalty=10000
+\raggedbottom
+
+\begin{document}
+\fontsize{10.5}{12.2}\selectfont
+\thispagestyle{firstpage}
+{\LARGE\bfseries\color{heading} Betserai Albert Magarire}\par
+\vspace{3pt}
+Greenwood, South Carolina, USA \enspace|\enspace
+\href{mailto:[email redacted]}{[email redacted]}
+\enspace|\enspace [phone redacted]\par
+\href{https://github.com/albert-magarire}{GitHub: albert-magarire}
+\enspace|\enspace
+\href{https://www.linkedin.com/in/betserai-albert-magarire}{LinkedIn: betserai-albert-magarire}
+\enspace|\enspace
+\href{https://albert-magarire.github.io/}{Portfolio}\par
+
+\cvsection{Research Interests}
+Computer vision and biomedical image analysis; interpretable and trustworthy machine learning;
+parameter-efficient adaptation of foundation models; information retrieval and language-model agents;
+privacy and security in data-intensive systems; computational methods for health informatics.
+
+\cvsection{Education}
+% GPA and completed/in-progress coursework: Albert Transcript F26.pdf.
+\entry{Lander University, Honors College}{Aug. 2023 -- May 2027 (expected)}
+{Greenwood, South Carolina}
+B.S. in Computer and Information Systems, Software Development concentration\par
+B.S. in Data Science; Minor in Cybersecurity\par
+\textbf{Cumulative GPA: 3.96/4.00} through Summer 2026; 108 earned credit hours.
+\begin{itemize}
+  \item \textbf{Completed preparation:} Supervised Machine Learning, Unsupervised Machine Learning,
+  Big Data Analysis, Applied Linear Algebra, Statistical Methods I,
+  Single Variable Calculus I, Discrete Mathematics, Database Design, Computer Organization and
+  Architecture, Analysis and Design, Computer Forensics, and Cryptography.
+  \item \textbf{Fall 2026 coursework in progress:} Applied Machine Learning, Data Visualization,
+  Statistical Methods II, and Communication Protocols.
+\end{itemize}
+
+\cvsection{Research Experience}
+% Latest supplied Profile.pdf starts January 2024; earlier resumes say August 2023.
+\entry{Undergraduate Researcher, Department of Applied Computing}{2024 -- Present}
+{Lander University \enspace|\enspace Advisor: Dr. Biplab Poudel}
+
+\subsection{Parameter-Efficient Nuclei Segmentation with SAM2}
+\begin{itemize}
+  \item Co-developed a histopathology nuclei-segmentation framework that adapts a frozen Segment
+  Anything Model 2 (SAM2) encoder through a Gated Dual-Branch Adapter, combining FFT-based
+  structural features with learned semantic representations and context-dependent gating.
+  \item Implemented and investigated feature extraction, branch-specific adapters, fusion modules,
+  and segmentation losses in Python/PyTorch; conducted ablations of component contributions,
+  bottleneck dimensions, and loss functions on GPU infrastructure.
+  \item Evaluated within-dataset, cross-dataset, and five-shot settings across Kumar, MoNuSeg,
+  CryoNuSeg, CPM, TNBC, and CoNSeP, analyzing segmentation accuracy and generalization.
+  Manuscript submitted for review in 2026.
+\end{itemize}
+
+\subsection{HS-CAM: Interpretable Histopathology Models \hfill \normalfont\itshape 2026 -- Present}
+% Candidate confirmed funded and underway on 10 September 2026.
+\begin{itemize}
+  \item Collaborating on a funded Lander University President's Grant project led by
+  Dr. Biplab Poudel to develop Hierarchical Segmentation-Aware Class Activation Mapping (HS-CAM).
+  \item Investigating learnable fusion of activation maps from multiple network depths,
+  alignment with nuclei segmentation masks, and per-nucleus importance scores to improve
+  the interpretability of histopathology models.
+  \item Developing an evaluation framework for localization, faithfulness, stability, and
+  component ablations against CAM baselines using public histopathology datasets.
+\end{itemize}
+
+\Needspace{10\baselineskip}
+\subsection{HoVer-Net Benchmark Implementation and Evaluation \hfill \normalfont\itshape 2026}
+\begin{itemize}
+  \item Adapted HoVer-Net training and evaluation workflows for nuclei segmentation, including
+  image/mask preprocessing, patch extraction, checkpoint diagnostics, and prediction visualization.
+  \item Evaluated a MoNuSeg-trained model on CoNSeP, TNBC, and CPM using pixel and instance metrics,
+  including Dice, IoU, panoptic quality, aggregated Jaccard index, and detection F1; maintained
+  notebooks with stored results, plots, and CSV exports.
+  \href{https://github.com/albert-magarire/Data-Science-and-ML}{Code and research notebooks}.
+\end{itemize}
+
+\cvsection{Publications, Manuscripts, and Research Reports}
+% Venue names must not be guessed. Zenodo is the verified publication venue.
+\subsection{Published Repository Paper}
+\begin{enumerate}
+  \item \textbf{Magarire, A.}, and Hmouda, E. (2026).
+  \textit{Convergent Optimization of URLLC and Data Confidentiality for 5G Medical IoT Pipelines}.
+  Zenodo, published April 2, 2026.
+  \href{https://doi.org/10.5281/zenodo.19388039}{doi:10.5281/zenodo.19388039}.
+\end{enumerate}
+\begin{itemize}
+  \item Analyzed low-latency communication and data confidentiality in medical IoT pipelines;
+  developed a device--edge--cloud architecture combining software-defined networking,
+  predictive congestion control, edge caching, and encryption.
+  \item Examined latency, reliability, resource overhead, and privacy trade-offs through a
+  synthesis of networking and machine-learning approaches. Originated in DSCI 330:
+  Big Data Analysis coursework, 2025--2026.
+\end{itemize}
+\subsection{Manuscript Submitted for Review}
+\begin{enumerate}
+  \item \textbf{Magarire, B. A.}, and Poudel, B. (2026).
+  \textit{Parameter-Efficient Nuclei Segmentation via SAM2 with a Gated Dual-Branch Adapter}.
+  Submitted for review.
+\end{enumerate}
+\subsection{Academic Research Report}
+\begin{enumerate}
+  \item \textbf{Magarire, B. A.} (2026).
+  \textit{The Signal Protocol and Its Post-Quantum Upgrade (PQXDH): End-to-End Encryption in Messaging}.
+  CYBR 345 final research report, Lander University, April 23, 2026.
+  Instructor: Dr. Farha Ali.
+\end{enumerate}
+\begin{itemize}
+  \item Authored a technical analysis of Signal's asynchronous key agreement, Double Ratchet,
+  and hybrid post-quantum PQXDH handshake using protocol specifications and published analyses.
+  \item Compared forward secrecy, post-compromise security, deniability, and remaining
+  security limitations; distinguished protocol design guarantees from implementation concerns.
+\end{itemize}
+
+\cvsection{Professional and Technical Experience}
+\entry{AI \& Cloud Engineering Analyst, Summer Intern}{June -- Aug. 2026}
+{Goldman Sachs \enspace|\enspace Dallas, Texas}
+\begin{itemize}
+  \item Developed an agent workflow for translating natural-language infrastructure requests
+  into AWS Cloud Development Kit (CDK) TypeScript using approved internal implementation patterns.
+  \item Integrated graph-based retrieval-augmented generation, Model Context Protocol (MCP)
+  workspace access, and TypeScript Language Server Protocol (LSP) queries to retrieve relevant
+  symbols and code examples for infrastructure generation.
+  \item Added checks for networking, access-control, and infrastructure-policy requirements;
+  organized reference implementations to guide the agent through supported service combinations.
+  \item Built a Python pipeline for discovering, scoring, and deduplicating reusable agent skills
+  and code patterns through the GitLab API and abstract syntax tree analysis.
+  \item Investigated IAM template failures during user acceptance testing, updated retrieval
+  references, and delivered an MVP that passed UAT and was merged into the main branch.
+\end{itemize}
+
+\entry{IT Services Repair Technician}{Dec. 2025 -- Present}
+{Lander University \enspace|\enspace Greenwood, South Carolina}
+\begin{itemize}
+  \item Diagnose and resolve hardware, software, and network problems on student and faculty
+  computers; support Windows, macOS, and Linux environments.
+  \item Perform system imaging, security updates, and component repairs; document service work
+  and communicate technical resolutions to campus users.
+\end{itemize}
+
+% Role sequence follows the newest Profile.pdf, rather than older resume dates.
+\entry{Technical Program Manager; Technical Project Lead}{Nov. 2024 -- Dec. 2025}
+{Lime Connect \enspace|\enspace Remote, United States \enspace|\enspace Volunteer technical leadership}
+{\small Technical Project Lead, Nov. 2024 -- July 2025; Technical Program Manager, Aug. -- Dec. 2025.}
+\begin{itemize}
+  \item Coordinated technical work for the ``In the Limelight'' video contest, collaborating
+  with creative, production, and marketing teams on submission workflows and delivery.
+  \item Resolved video-production, file-management, and upload issues; guided contributors
+  on technical workflows and supported accessibility and inclusion programming.
+\end{itemize}
+
+\entry{Transformation \& Change Management Analyst, Summer Intern}{June -- Aug. 2025}
+{Goldman Sachs \enspace|\enspace Dallas, Texas}
+\begin{itemize}
+  \item Led Agile stand-ups and coordinated user acceptance testing for engineering teams
+  integrating financial systems; tracked project scope, timelines, risks, and dependencies.
+  \item Mapped and consolidated loan-securitization workflows and supported cross-functional
+  coordination among engineering, product, legal, and compliance stakeholders.
+  \item Prepared process documentation and progress updates to support delivery across
+  distributed teams and resolve implementation obstacles.
+\end{itemize}
+
+\entry{Emerging Leaders Series, Engineering Scholar}{Oct. 2024 -- Apr. 2025}
+{Goldman Sachs}
+\begin{itemize}
+  \item Participated in engineering mentorship and collaborative software development;
+  contributed to a team investment-estimation application using React, Flask, and external APIs.
+\end{itemize}
+
+\entry{Freelance Software Developer}{June 2020 -- June 2023}
+{Spacetime Inc. \enspace|\enspace Glendale, Zimbabwe}
+\begin{itemize}
+  \item Developed web and application software using JavaScript, Python, Java, PHP, and
+  relational databases, contributing to interfaces and backend functionality.
+  \item Contributed to a learning-management system with shared learning resources and
+  group communication using PHP, MySQL, React, and WebSockets.
+  \item Developed mapping and navigation features using Google Maps APIs, Android location
+  services, geocoding, routing, and geofencing.
+\end{itemize}
+
+\entry{Sales Cashier; Barista}{Oct. 2022 -- May 2023}
+{Boss Cafe \enspace|\enspace Harare, Zimbabwe}
+\begin{itemize}
+  \item Analyzed sales and operational workflows and developed a VB.NET/Microsoft Access
+  point-of-sale application for order processing, receipts, product management, and end-of-day reports.
+  \item Combined customer-facing service with software requirements gathering and workflow
+  documentation. Continued development is documented in the
+  \href{https://github.com/albert-magarire/VB.Net-Point-Of-Sale}{point-of-sale repository}.
+\end{itemize}
+
+\cvsection{Selected Software and Applied Machine-Learning Projects}
+% Undated projects are supported by local resumes; dates are not inferred from downloads.
+\project{Bearcat Assist: Campus Information Assistant}{}
+{Flutter/Dart, Python, AWS, Ollama, OpenAI API}
+\begin{itemize}
+  \item Developed a campus-assistant prototype combining an AI knowledge base, interactive
+  maps, an events calendar, and a university-services directory in a mobile interface.
+  \item Integrated university-information retrieval with local and hosted language-model
+  components; implemented local data persistence and document-processing workflows.
+\end{itemize}
+
+\project{Conversation Intelligence System}{}
+{Python, Flask, Whisper, pyannote, ReportLab}
+\begin{itemize}
+  \item Built an audio-processing pipeline for speech transcription, speaker diarization,
+  summarization, and question-and-answer generation.
+  \item Organized conversational outputs into structured PDF reports to support later review
+  of meeting or learning material.
+\end{itemize}
+
+\project{SonicMesh: Peer-to-Peer Communication Prototype}{2026}
+{React Native, JavaScript, Google Nearby Connections, WatermelonDB/SQLite
+\enspace|\enspace \href{https://github.com/albert-magarire/SonicMesh}{GitHub}
+\enspace|\enspace \href{https://devpost.com/software/sonic-mesh}{CUhackit project}}
+\begin{itemize}
+  \item Prototyped messaging for connectivity-constrained settings with local persistence,
+  TTL-based relaying, UUID deduplication, acknowledgments, and Nearby/LAN transport adapters.
+  \item Built peer-lifecycle and message-routing logic with simulated-peer support for
+  development and demonstration; presented the project through CUhackit 2026.
+\end{itemize}
+
+\project{Mutual Fund Investment Estimator}{Jan. -- Feb. 2025}
+{React, Flask, Chart.js, financial-data APIs
+\enspace|\enspace \href{https://github.com/adithiteligi/Goldman-Technical-Project}{Team repository}}
+\begin{itemize}
+  \item Collaborated on a CAPM-based investment-estimation application using FRED and
+  Newton Analytics data through a React interface and Flask service.
+  \item Implemented interactive investment-growth charts and contributed frontend integration,
+  documentation, and demonstration materials.
+\end{itemize}
+
+\project{Lander Thrift Store}{Fall 2024}
+{PHP, MySQL, JavaScript, HTML/CSS, Bootstrap \enspace|\enspace
+\href{https://github.com/albert-magarire/Lander-Thrift-Store}{GitHub} \enspace|\enspace CIS 250}
+\begin{itemize}
+  \item Developed a campus marketplace with buyer and seller profiles, product listings,
+  category browsing, shopping carts, reviews, and inventory-status management.
+  \item Connected user-facing workflows to a MySQL database and implemented listing
+  creation, updates, and deletion.
+\end{itemize}
+
+\project{CryptoAPI Dashboard}{2024}
+{React, Chart.js, Material UI, CoinGecko API \enspace|\enspace
+\href{https://github.com/albert-magarire/CryptoAPI-Dashboard}{GitHub} \enspace|\enspace CodePath WEB102}
+\begin{itemize}
+  \item Built an API-driven market-data dashboard with interactive charts and tabular views,
+  applying frontend development and data-visualization techniques.
+\end{itemize}
+
+\project{Vehicle Price Prediction from Images}{}
+{Python, PyTorch, OpenCV}
+\begin{itemize}
+  \item Developed an image-classification and feature-extraction pipeline for vehicle
+  attributes, combining image features with vehicle-pricing data to investigate price prediction.
+\end{itemize}
+
+\cvsection{Technical and Research Skills}
+\skill{Programming:}{Python, Java, JavaScript, TypeScript, SQL, C/C++, PHP, Dart, VB.NET,
+HTML/CSS, Bash, and \LaTeX.}
+\skill{Machine learning and data analysis:}{PyTorch, TensorFlow, scikit-learn,
+Hugging Face Transformers, OpenCV, NumPy, pandas, SciPy, and scikit-image;
+CNNs, segmentation, foundation models, NLP, and predictive modeling.}
+\skill{Research methods:}{Experimental design, component ablations, cross-dataset evaluation,
+few-shot evaluation, image/mask preprocessing, FFT feature extraction, checkpoint analysis,
+pixel and instance segmentation metrics, visualization, and reproducible notebooks.}
+\skill{Language-model systems:}{Retrieval-augmented generation, knowledge graphs, agent workflows,
+MCP, LSP-based code retrieval, Ollama, OpenAI APIs, Whisper, and speaker diarization.}
+\skill{Application development:}{React, React Native, Flutter, Flask, Django, FastAPI,
+Spring Boot, Node.js, REST APIs, WebSockets, and Chart.js.}
+\skill{Cloud, systems, and databases:}{AWS, CDK, infrastructure as code, Docker, Linux,
+CUDA/GPU computing, Git/GitHub/GitLab, CI/CD, MySQL, PostgreSQL, MongoDB, SQLite,
+DynamoDB, and Microsoft Access.}
+\skill{Security and delivery tools:}{IAM and networking controls, Wireshark, Splunk,
+Cisco Packet Tracer, Jira, SolarWinds Service Desk, Figma, Agile/Scrum,
+UAT, technical documentation, and cross-functional coordination.}
+
+\cvsection{Teaching, Mentoring, and Student Support}
+\entry{Peer Student Tutor}{Apr. 2024 -- May 2025}
+{Lander University \enspace|\enspace Greenwood, South Carolina}
+\begin{itemize}
+  \item Provided individual and group tutoring in Python programming, calculus, algebra,
+  and general chemistry; adapted explanations and problem-solving practice to student needs.
+  \item Helped students prepare for exams and develop study strategies; collaborated with
+  faculty on supplementary learning materials and monitored student progress.
+\end{itemize}
+
+\entry{Registrar's Office Associate}{Apr. 2024 -- May 2025}
+{Lander University \enspace|\enspace Greenwood, South Carolina}
+\begin{itemize}
+  \item Assisted students, faculty, and visitors with registration, academic-record, and
+  transcript inquiries in person and through telephone and email.
+  \item Updated records and supported registration, orientation, and graduation processes
+  while maintaining accuracy and confidentiality.
+\end{itemize}
+
+\entry{Summer Camp Counselor}{June -- Aug. 2024}
+{The Salvation Army, Star Lake Camp}
+\begin{itemize}
+  \item Supervised children aged 7--9 across a five-week residential camp program;
+  supported daily routines, safety, conflict resolution, and participant well-being.
+  \item Planned recreational and educational activities with camp staff and encouraged
+  teamwork, communication, and participation in an inclusive setting.
+\end{itemize}
+
+\cvsection{Leadership, Civic Engagement, and Volunteering}
+\entry{Vice President, African Students Union}{2024 -- Present}
+{Lander University}
+\begin{itemize}
+  \item Coordinate executive-board activities, cultural programming, and student advocacy;
+  support community-building and representation for African students on campus.
+\end{itemize}
+
+\entry{Carnegie Young Leaders for Civic Preparedness}{2025 cohort}
+{Institute for Citizens \& Scholars \enspace|\enspace Bearcat Drop Shop and Tax Workshop team}
+\begin{itemize}
+  \item Worked with a five-person team on the collection and redistribution of campus
+  essentials and gently used dormitory items to support students and reduce waste.
+  \item Co-organized tax-information workshops to help international students navigate
+  filing resources and access peer support.
+\end{itemize}
+
+\entry{Campus Ambassador, CUhackit}{2024 -- Present}
+{Clemson University hackathon \enspace|\enspace Lander campus outreach}
+\begin{itemize}
+  \item Recruit and onboard student participants, share event information, and connect
+  Lander students with the regional hackathon community; supported CUhackit 2026 outreach.
+\end{itemize}
+
+\entry{Student Leader, Baptist Collegiate Ministry}{2023 -- Present}
+{Lander University}
+\begin{itemize}
+  \item Support student programming and service initiatives; mentor incoming international
+  students through campus community involvement and the International Students Organization.
+\end{itemize}
+
+\entry{Ambassador, Yale Young Global Scholars}{Nov. 2023 -- May 2024}
+{Yale Young Global Scholars and Yale Young African Scholars outreach}
+\begin{itemize}
+  \item Shared application and program information with students in Zimbabwe and elsewhere
+  in Africa through online discussion groups, social media, and virtual sessions.
+\end{itemize}
+
+\entry{Students Fellowship Program Coordinator}{June 2021 -- Sept. 2022}
+{The Salvation Army}
+\begin{itemize}
+  \item Coordinated fellowship activities and service efforts, including fundraising for
+  people affected by cancer and donation drives supporting people in prison.
+\end{itemize}
+
+\entry{Member of the Junior Parliament}{June 2018 -- July 2021}
+{Zimbabwe Youth Council \enspace|\enspace Harare, Zimbabwe}
+\begin{itemize}
+  \item Represented youth perspectives in debates and stakeholder discussions on children's
+  rights, education, and civic participation; advocated for youth needs and empowerment.
+\end{itemize}
+
+\textbf{Additional service:} Accessibility and inclusion volunteering with Lime Connect (2024--Present);
+SWBC event greeter, Kenneth Copeland Ministries (July--August 2023).
+\par
+
+\cvsection{Honors, Awards, and Research Support}
+\award{Lander University President's Grant -- HS-CAM}{2026}
+Funded research collaboration; project in progress with Dr. Biplab Poudel.\par
+\award{CIS Software Development Discipline Award, Lander University}{2026}
+\award{CIS Outstanding Intern Award, Lander University}{2026}
+\award{President's List, Lander University}{Spring 2024 -- Spring 2026}
+Five consecutive fall/spring semesters.\par
+\award{Dean's List, Lander University}{Fall 2023}
+\award{Google Lime Scholar}{2024}
+\award{Mufuka Scholar, Lander University}{Undergraduate scholarship}
+\award{Runner-Up, Lander's Got Talent -- original spoken-word performance}{2024}
+\award{Zimbabwe Presidential Scholar}{2022}
+\award{Best Debater, SASA}{2022}
+
+\cvsection{Certifications and Professional Development}
+% Distinguish course credentials from licenses and full professional certifications.
+\subsection{Course Certificates}
+\begin{itemize}
+  \item \textbf{Foundations of Cybersecurity}, Google Career Certificates, September 2023.
+  \item \textbf{Advanced Django Project: Build High-Traffic Websites with Django},
+  LinkedIn, September 2023.
+  \item \textbf{Building Angular and Django Apps}, LinkedIn, September 2023.
+  \item \textbf{Building RESTful Web APIs with Django}, LinkedIn, September 2023.
+  \item \textbf{Machine Learning with Python: Foundations}; \textbf{Detection \& Response};
+  \textbf{Security Risk Management}.
+\end{itemize}
+
+\subsection{Additional Technical Training}
+CodePath coursework and training in web development, software engineering, cybersecurity,
+and technical interview preparation; International Computer Driving License;
+Ruby on Rails 7 training.
+
+\subsection{Academic and Leadership Programs}
+\begin{itemize}
+  \item \textbf{Yale Young Global Scholars -- Solving Global Challenges}, June--July 2023.
+  Academic summer program.
+  \item \textbf{Aspire Institute -- Leadership Development}, January--July 2024.
+  Non-degree professional development.
+\end{itemize}
+
+\cvsection{Additional Background}
+\skill{Memberships:}{Alpha Lambda Delta Honor Society; International Students Organization.}
+\skill{Languages:}{English and Shona (native/bilingual proficiency).}
+\skill{Earlier education:}{Mazowe Boys High, Zimbabwe: Advanced Level sciences in
+Pure Mathematics, Physics, and Computer Science (2021--2022); Ordinary Level (2017--2020).}
+\skill{Additional experience:}{Foreign exchange trader, FTMO, Zimbabwe (April--June 2023),
+focusing on EUR/USD and gold markets.}
+
+\end{document}

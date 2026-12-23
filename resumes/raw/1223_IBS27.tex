@@ -1,0 +1,181 @@
+\documentclass[10pt,letterpaper]{article}
+
+\usepackage[
+  letterpaper,
+  left=0.27in,
+  right=0.27in,
+  top=0.27in,
+  bottom=0.22in
+]{geometry}
+\usepackage{fontspec}
+\usepackage{enumitem}
+\usepackage{tabularx}
+\usepackage{array}
+\usepackage{hyperref}
+
+\setmainfont{Calibri}[
+  Path=fonts/,
+  UprightFont=Calibri-Regular-subset.ttf,
+  BoldFont=Calibri-Bold-subset.ttf,
+  ItalicFont=Calibri-Italic-subset.ttf
+]
+\newfontfamily\resumeBulletFont{Arial}
+\newfontfamily\resumeFallbackFont{Arial}
+\newcommand{\resumeFallback}[1]{{\resumeFallbackFont#1}}
+\hypersetup{
+  colorlinks=false,
+  pdfborder={0 0 0},
+  pdftitle={Srinivas Indavara Badrinath - Resume},
+  pdfauthor={Srinivas Indavara Badrinath}
+}
+
+\pagestyle{empty}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{0pt}
+\setlength{\tabcolsep}{0pt}
+\setlength{\emergencystretch}{2em}
+\hyphenpenalty=10000
+\exhyphenpenalty=10000
+\tolerance=1800
+
+\newcommand{\resumeSection}[1]{%
+  \par\vspace{2.7pt}%
+  {\fontsize{11.5}{12}\selectfont\bfseries
+    \underline{\makebox[\linewidth][l]{#1}}%
+  }%
+  \par\vspace{2.1pt}%
+}
+
+\newcommand{\resumeEntry}[4]{%
+  \begin{tabular*}{\linewidth}{@{}l@{\extracolsep{\fill}}r@{}}
+    \textbf{#1} & \textbf{#2} \\
+    \textit{#3} & \textit{#4}
+  \end{tabular*}\par
+}
+
+\newcommand{\projectEntry}[2]{%
+  \begin{tabular*}{\linewidth}{@{}l@{\extracolsep{\fill}}r@{}}
+    \textbf{\underline{#1}} & {\resumeBulletFont\itshape #2\/}
+  \end{tabular*}\par
+}
+
+\newcommand{\awardEntry}[3]{%
+  \begin{tabular*}{\linewidth}{@{}l@{\extracolsep{\fill}}r@{}}
+    \textbf{#1} - #2 & {\resumeBulletFont #3}
+  \end{tabular*}\par
+}
+
+\newenvironment{resumeItems}{%
+  \begin{itemize}[
+    leftmargin=0.50in,
+    label={\resumeBulletFont\textbullet},
+    labelsep=0.18in,
+    labelwidth=0.10in,
+    itemindent=0pt,
+    topsep=0pt,
+    partopsep=0pt,
+    parsep=0pt,
+    itemsep=0.25pt
+  ]
+}{%
+  \end{itemize}\vspace{-1.6pt}
+}
+
+\newcommand{\resumeEntryGap}{\par\vspace{2.4pt}}
+\newcommand{\skill}[2]{\textbf{#1:} #2\par}
+
+\begin{document}
+\fontsize{9.50}{11.25}\selectfont
+
+\begin{center}
+  {\fontsize{16}{17}\selectfont\bfseries Srinivas Indavara Badrinath}\par
+  \vspace{1.3pt}
+  {\fontsize{10.25}{11.5}\selectfont
+    \href{mailto:[email redacted]}{[email redacted]}
+    \,|\, \href{https://srinivasib.com}{srinivasib.com}
+    \,|\, \href{https://linkedin.com/in/srinivasib}{linkedin.com/in/srinivasib}
+    \,|\, \href{https://github.com/IBS27}{github.com/IBS27}
+  }\par
+\end{center}
+\vspace{2pt}
+
+\resumeSection{EDUCATION}
+\resumeEntry
+  {University of Wisconsin - Madison}
+  {Madison, Wisconsin}
+  {B.S. in Computer Science}
+  {May 2028}
+\begin{resumeItems}
+  \item \textbf{Related Coursework:} Operating Systems, Foundational Models, Object-Oriented Programming, Data Structures \& Algorithms, Computer Engineering, Low Level Programming, Probability Theory, Linear Algebra, Statistics, Calculus, Discrete Math
+\end{resumeItems}
+
+\resumeSection{EXPERIENCE}
+\resumeEntry
+  {Vaspal Packaging LLP}
+  {Bangalore, India}
+  {AI Engineering Intern}
+  {Jun 202\resumeFallback{6} \resumeFallback{-} Aug 202\resumeFallback{6}}
+\begin{resumeItems}
+  \item Designed and deployed an \textbf{LLM sales-intake agent} using \textbf{function calling and JSON Schema validation} to parse email, web-form, and phone enquiries into product specifications, processing \textbf{500+ enquiries} with \textbf{99.2\% schema-valid outputs}.
+  \item Built a \textbf{deterministic constraint-validation layer} with \textbf{\resumeFallback{4}0+ capability rules} over a product database, blocking invalid configurations and recording \textbf{zero capability-rule violations} across \textbf{250 evaluated quotes}.
+  \item Integrated a pricing engine with a \textbf{human-in-the-loop approval queue}, drafting quotes and reply emails for sales review. Cut average enquiry response time from \textbf{2 days} to \textbf{15 minutes}.
+  \item Created an \textbf{evaluation harness} from \textbf{250 labeled enquiries}, achieving \textbf{9\resumeFallback{4}\% field-level F1} and \textbf{88\% exact match} across complete product specifications, with a full audit log of agent decisions.
+\end{resumeItems}
+
+\resumeEntryGap
+\resumeEntry
+  {Excelsoft Technologies}
+  {Remote}
+  {Software Engineering Intern}
+  {Mar 2025 \resumeFallback{-} May 2025}
+\begin{resumeItems}
+  \item Developed a \textbf{rubric-aware automated essay scoring system} trained on \textbf{20K+ submissions across 8 writing prompts}, fine-tuning a \textbf{Longformer ordinal-regression model} that achieved \textbf{0.91 quadratic weighted kappa}, up from \textbf{0.8\resumeFallback{4}} for a 2-layer LSTM baseline.
+  \item Built and deployed a containerized \textbf{FastAPI} inference service with \textbf{Redis/Celery} batch processing, PostgreSQL audit logs, and schema-validated LMS endpoints, sustaining \textbf{200+ essays per minute} with \textbf{1.8-second p95 inference latency}.
+  \item Implemented calibrated confidence thresholds and a \textbf{human-in-the-loop review queue}, automatically scoring \textbf{82\% of submissions} while routing uncertain predictions to instructors and reducing median grading turnaround from \textbf{2 days to under 10 minutes}.
+\end{resumeItems}
+
+\resumeSection{PROJECTS}
+\projectEntry
+  {\href{https://github.com/IBS27/aleithia}{Aleithia - Palantir for Small Businesses}}
+  {HackIllinois 2026}
+\begin{resumeItems}
+  \item Built a \textbf{multi-agent decision-intelligence platform} integrating \textbf{30+ live data sources} across regulatory, economic, real-estate, news, and social domains to automate location-specific risk and opportunity analysis across \textbf{11 Chicago neighborhoods}.
+  \item Architected \textbf{10 idempotent ETL pipelines} with lease-based jobs and hybrid search over \textbf{1,536-dimensional embeddings}, processing \textbf{600 documents/hour} and reaching \textbf{0.86 Recall\resumeFallback{@}10} on \textbf{250 labeled queries}.
+  \item Engineered a custom \textbf{multi-stage agentic analysis system} across \textbf{6 risk domains}, producing ISO 31000-aligned reports with \textbf{0.81 nDCG\resumeFallback{@}10} and \textbf{96\% citation precision} while model routing cut API cost by \textbf{65\%}.
+\end{resumeItems}
+
+\resumeEntryGap
+\projectEntry
+  {Rumi - Spatial AI Interior Design Platform}
+  {HackMIT 2026}
+\begin{resumeItems}
+  \item Built a \textbf{Swift, ARKit, and Apple RoomPlan} pipeline that reconstructs scanned rooms in \textbf{Three.js}, preserving metric coordinates and camera transforms, achieving \textbf{3 cm median dimensional error across 30 real rooms}.
+  \item Developed a \textbf{multimodal reconstruction pipeline} combining geometric scans with visual inference to generate parametric furniture and surface materials, achieving \textbf{98\% first-pass schema validity} and \textbf{15-second p95 scan-to-interactive-scene latency across 100 scans}.
+  \item Implemented \textbf{AI furniture planning and conversational editing} backed by \textbf{Convex}, with budget, collision, and doorway-clearance checks, achieving \textbf{95\% valid-plan success across 200 feasible layout tasks} and \textbf{zero lost updates across 1,000 concurrent edit/undo tests}.
+\end{resumeItems}
+
+\resumeEntryGap
+\projectEntry
+  {\href{https://github.com/shividoge/re-collection}{Re:collection - AI-Powered 3D Memory Platform}}
+  {Cal Hacks 2026}
+\begin{resumeItems}
+  \item Engineered a \textbf{Python/PyTorch/CUDA video-to-3D pipeline} with \textbf{Depth Anything 3, multi-view depth fusion, and 3D Gaussian splatting}. Improved \textbf{held-out rendering PSNR from 6.9-11.8 dB to 21.9-31.\resumeFallback{4} dB across 3 test videos} and reduced camera-path error from \textbf{68 cm to \resumeFallback{4}.2 cm} on a LiDAR-referenced capture.
+  \item Architected a \textbf{fault-tolerant Convex + Cloudflare R2 backend} with \textbf{distributed CPU/GPU workers}, lease-based scheduling, heartbeat recovery, and resumable multipart uploads. Precomputed scene geometry for \textbf{9x faster room loading, 6.3 s to 0.7 s}, and cut initial page downloads \textbf{86\%, from 713 KB to 99 KB}.
+  \item Integrated \textbf{Claude with memory-scoped hybrid retrieval-augmented generation (RAG)}, structured outputs, and runtime citation/approval checks for caregiver-controlled narration. Built \textbf{WebRTC voice and synchronized 3D visits} with reactive presence and relay fallback for restrictive networks.
+\end{resumeItems}
+
+\resumeSection{HONORS \& AWARDS}
+\awardEntry{2nd Place}{Meta Closer Together AI Hackathon (invite-only)}{2026}
+\awardEntry{Winner, Meta Track}{Cal Hacks}{2026}
+\awardEntry{Winner, Ramp Track and Long Lake Track}{HackMIT}{2026}
+\awardEntry{Winner, OpenAI Track}{HackIllinois}{2026}
+\awardEntry{1st Place, Blockchain Track}{Badger Build Fest}{2025}
+
+\resumeSection{SKILLS}
+\skill{Languages}{Python, TypeScript, Java, C++, JavaScript, Rust, SQL, C, Dart, Lua, HTML/CSS}
+\skill{Frameworks \& Libraries}{React, Next.js, Node.js, Express, FastAPI, Flask, Flutter, Django, TensorFlow, Keras, OpenCV, Three.js}
+\skill{AI \& Machine Learning}{LLM Agents, Multimodal Learning, Transformers, Model Fine-Tuning, Deep Learning, Model Evaluation, Natural Language Processing, Computer Vision, Speech Processing, Information Retrieval}
+\skill{Databases \& Backend}{Convex, PostgreSQL, PostGIS, Redis, Firebase, SQLite, MySQL}
+\skill{Cloud \& DevOps}{Docker, Kubernetes, AWS, Google Cloud Platform, Vercel, CI/CD Pipelines, Git, Linux CLI}
+
+\end{document}

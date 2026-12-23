@@ -1,0 +1,215 @@
+%-------------------------
+% Based off of: https://github.com/sb2nov/resume
+% License : MIT
+%------------------------
+
+\documentclass[letterpaper,11pt]{article}
+
+\usepackage{latexsym}
+\usepackage[empty]{fullpage}
+\usepackage{titlesec}
+\usepackage{marvosym}
+\usepackage[usenames,dvipsnames]{color}
+\usepackage{verbatim}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+\usepackage{fancyhdr}
+\usepackage[english]{babel}
+\usepackage{tabularx}
+\input{glyphtounicode}
+
+
+%----------FONT OPTIONS----------
+% sans-serif
+% \usepackage[sfdefault]{FiraSans}
+% \usepackage[sfdefault]{roboto}
+% \usepackage[sfdefault]{noto-sans}
+% \usepackage[default]{sourcesanspro}
+
+% serif
+% \usepackage{CormorantGaramond}
+% \usepackage{charter}
+
+
+\pagestyle{fancy}
+\fancyhf{} % clear all header and footer fields
+\fancyfoot{}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+
+% Adjust margins
+\addtolength{\oddsidemargin}{-0.7in}
+\addtolength{\evensidemargin}{-0.7in}
+\addtolength{\textwidth}{1.4in}
+\addtolength{\topmargin}{-0.8in}
+\addtolength{\textheight}{1.6in}
+
+\urlstyle{same}
+
+\raggedbottom
+\raggedright
+\setlength{\tabcolsep}{0in}
+
+\setlength{\footskip}{4.08003pt}
+
+% Sections formatting
+\titleformat{\section}{
+  \vspace{-4pt}\scshape\raggedright\large
+}{}{0em}{}[\color{black}\titlerule \vspace{-5pt}]
+
+% Ensure that generate pdf is machine readable/ATS parsable
+\pdfgentounicode=1
+
+%-------------------------
+% Custom commands
+\newcommand{\resumeItem}[1]{
+  \item\small{
+    {#1 \vspace{-2pt}}
+  }
+}
+
+\newcommand{\resumeSubheading}[4]{
+  \vspace{-2pt}\item
+    \begin{tabular*}{0.97\textwidth}[t]{l@{\extracolsep{\fill}}r}
+      \textbf{#1} & #2 \\
+      \textit{\small#3} & \textit{\small #4} \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeSubSubheading}[2]{
+    \item
+    \begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
+      \textit{\small#1} & \textit{\small #2} \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeProjectHeading}[2]{
+    \item
+    \begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
+      \small#1 & #2 \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeSubItem}[1]{\resumeItem{#1}\vspace{-4pt}}
+
+\renewcommand\labelitemii{$\vcenter{\hbox{\tiny$\bullet$}}$}
+
+\newcommand{\resumeSubHeadingListStart}{\begin{itemize}[leftmargin=0.15in, label={}]}
+\newcommand{\resumeSubHeadingListEnd}{\end{itemize}}
+\newcommand{\resumeItemListStart}{\begin{itemize}}
+\newcommand{\resumeItemListEnd}{\end{itemize}\vspace{-5pt}}
+
+%-------------------------------------------
+%%%%%%  RESUME STARTS HERE  %%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+
+\begin{document}
+
+%----------HEADING----------
+
+\begin{center}
+    \textbf{\Huge Arnav Surve} \\ \vspace{0pt}
+    \vspace{5pt}
+    \small [phone redacted] $|$
+    Sacramento, CA $|$
+    \href{mailto:[email redacted]}{\underline{[email redacted]}} $|$ 
+    \href{https://linkedin.com/in/arnavsurve/}{\underline{linkedin.com/in/arnavsurve}} $|$
+    \href{https://github.com/arnavsurve}{\underline{github.com/arnavsurve}}
+\end{center}
+
+%-----------EDUCATION-----------
+\section{Education}
+  \resumeSubHeadingListStart
+    \resumeSubheading
+      {California State University - Sacramento}{Sacramento, CA}
+      {Bachelor of Science, Computer Science}{Aug. 2024 -- May 2026}
+    \resumeSubheading
+      {Purdue University}{West Lafayette, IN}
+      {Bachelor of Science, Cybersecurity -- Dean's List, Fall 2023}{Aug. 2022 -- May 2024}
+  \resumeSubHeadingListEnd
+
+
+
+%-----------EXPERIENCE-----------
+\section{Experience}
+  \resumeSubHeadingListStart
+
+    \resumeSubheading
+      {Software Engineer Intern}{March 2025 -- Present}
+      {California Department of Motor Vehicles}{Sacramento, CA}
+      \resumeItemListStart
+      \resumeItem{Developed greenfield Java Spring internal service to modernize mainframe-based vehicle registration sticker printing, refactoring legacy printer orchestration and streamlining document generation pipelines, processing \textbf{\$10 billion} in annual revenue and printing \textbf{3 million} registration stickers monthly.}
+      \resumeItem{Architected and deployed end-to-end ETL pipeline using AWS Lambda, Glue, and Apache Spark, processing mainframe VSAM dataset exports for vehicle registrations and driver licenses, successfully migrating \textbf{198 million} mainframe records to production RDS PostgreSQL database and handling \textbf{200-300k} daily records with upsert/delete operations serving \textbf{California Highway Patrol, FBI}, and other federal law enforcement agencies.}
+        \resumeItem{Maintained infrastructure as code using Terraform, managing deployment lifecycle across dev, UAT, and production environments while supporting UAT testing.}
+	\resumeItem{Refactored and deployed distributed vehicle title management microservices blockchain system using TypeScript monorepo with 5 Tezos smart contracts (FA2 NFTs), implementing multitenant role-based access control and chain bridge worker pools for database-blockchain synchronization. Supporting \textbf{45 million} vehicle title NFTs in production.}
+        \resumeItem{Deployed self-hosted private Tezos blockchain node infrastructure via Kubernetes using ECR and EKS, orchestrating containerized microservices with ArgoCD pipelines and tiered monitoring.}
+      \resumeItemListEnd
+
+    \resumeSubheading
+      {IT Infrastructure Intern}{June 2024 -- Aug. 2024}
+      {MITER Brands -- Milgard Manufacturing}{Tacoma, WA}
+      \resumeItemListStart
+        \resumeItem{Implemented APM pipeline optimizations in Site24x7 and New Relic, reducing alert redundancy by \textbf{60\%} across 6 teams and 2 business units.}
+        \resumeItem{Developed REST API endpoint monitors identifying critical vendor discrepancies, resulting in an average \textbf{20\%} latency reduction across hot paths.}
+        \resumeItem{Automated Active Directory compliance audits using PowerShell scripting, reducing manual audit time by \textbf{75\%}.}
+      \resumeItemListEnd
+
+    % \resumeSubheading
+    %   {Web Developer}{Aug. 2022 -- May 2023}
+    %   {Purdue University Office of Engagement}{West Lafayette, IN}
+    %   \resumeItemListStart
+    %   \resumeItem{Delivered full-stack research grant application platform using Agile Scrum methodology in 10-person development team.}
+    %   \resumeItem{Built RESTful API with Express.js and PostgreSQL using Prisma ORM, implementing federated SSO authentication.}
+    %   \resumeItem{Containerized application with Docker for deployment to Purdue University server cluster infrastructure.}
+    %   \resumeItemListEnd
+
+    % \resumeSubheading
+    %   {IT Support Desk Intern}{March 2021 -- Aug. 2021}
+    %   {California Department of Technology}{Sacramento, CA}
+    %   \resumeItemListStart
+    %     \resumeItem{Imaged and deployed 60 desktop computers with Windows 10 and Office 365}
+    %     \resumeItem{\textbf{Optimized PC cataloging and inventory management by $\sim$30\%} using Excel and Powershell}
+    %     \resumeItem{Configured 30 cubicles with network and power connections as hotels in preparation for remote work following COVID-19}
+    %   \resumeItemListEnd
+
+  \resumeSubHeadingListEnd
+
+
+% -----------PROJECTS-----------
+\section{Projects}
+  \resumeSubHeadingListStart
+    \resumeProjectHeading
+    {\textbf{Grace Programming Language} $|$ \emph{Go, Compiler Design, Type Systems, Code Generation}}{2024}
+        \resumeItemListStart
+        \resumeItem{Built statically-typed programming language (8,407 LOC) that compiles to readable COBOL, featuring complete compiler toolchain with lexer, recursive descent parser using Pratt parsing, and comprehensive AST for semantic analysis.}
+        \resumeItem{Designed novel width-aware type system with compile-time COBOL PIC clause validation, automatic width inference for arithmetic expressions, and overflow detection for mainframe compatibility.}
+        \resumeItem{Implemented code generation translating modern constructs (functions, structs, type inference) into structured COBOL with automatic temporary variable management.}
+        \resumeItemListEnd
+
+    \resumeProjectHeading
+    {\textbf{Grace Orchestration Engine (graceinfra.org)} $|$ \emph{Go, Zowe CLI, DAG Execution, Mainframe Modernization}}{2024}
+        \resumeItemListStart
+        \resumeItem{Engineered hybrid mainframe-cloud orchestration framework (8,366 LOC) modernizing mainframe workflows through declarative YAML configuration and Infrastructure-as-Code principles.}
+        \resumeItem{Built DAG execution engine with concurrent job processing, dependency resolution, dynamic file/dataset resolution, and intelligent state management for complex multi-step mainframe-cloud workflows.}
+        \resumeItem{Implemented extensible plugin architecture supporting multiple job handlers (compile, linkedit, execute, shell) with automatic cleanup of temporary mainframe artifacts and comprehensive error handling.}
+        \resumeItemListEnd
+  \resumeSubHeadingListEnd
+
+
+%-----------SKILLS-----------
+\section{Skills}
+ \begin{itemize}[leftmargin=0.15in, label={}]
+    \small{\item{
+     \textbf{Languages}{: Go, Python, TypeScript, JavaScript, SQL, PostgreSQL, Java, HTML/CSS, YAML, JSON, Bash} \\
+     \textbf{Frameworks}{: React, Node.js, FastAPI, Express.js, Echo, GORM, GraphQL, Prisma, Model Context Protocol} \\
+     \textbf{Cloud/DevOps}{: AWS, Lambda, Glue, RDS, ECR, EKS, Kubernetes, Docker, Terraform, Git, GitHub Actions} \\
+     \textbf{Data/Blockchain}{: PostgreSQL, Redis, ETL, VSAM, Blockchain, Smart Contracts, Tezos, NFTs, Web3} \\
+     \textbf{Practices}{: CI/CD, Microservices, REST APIs, Agile/Scrum, DevOps, Monitoring, IaC} \\
+    }}
+ \end{itemize}
+
+
+%
+
+%-------------------------------------------
+\end{document}

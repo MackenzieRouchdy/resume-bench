@@ -1,0 +1,215 @@
+%-------------------------
+% Resume in LaTeX
+% Author: Neil Thomas
+% Based on: https://github.com/sb2nov/resume, https://github.com/jakegut/resume
+% License: MIT
+%------------------------
+\documentclass[letterpaper,11pt]{article}
+
+% ====== PAGE GEOMETRY ======
+\usepackage[letterpaper, top=0.5in, bottom=0.2in, left=0.3in, right=0.3in]{geometry}
+
+% ====== FONTS & ENCODING ======
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage{lmodern}
+\usepackage{fancyhdr}
+\usepackage{latexsym}
+% \usepackage[empty]{fullpage} % Replaced with geometry package settings below
+\usepackage{titlesec}
+\usepackage[usenames,dvipsnames]{color}
+\usepackage{verbatim}
+\usepackage{enumitem}
+\usepackage{xcolor}
+\usepackage{marvosym}
+\usepackage[english]{babel}
+\usepackage{tabularx}
+\input{glyphtounicode}
+% ====== COLORS & LINKS ======
+\usepackage{xcolor}
+\definecolor{myblue}{HTML}{3399FF}
+\usepackage[colorlinks=true, urlcolor=myblue, linkcolor=myblue, citecolor=myblue]{hyperref}
+\pagecolor{white}
+
+% ====== LAYOUT / HEADERS ======
+\usepackage{fancyhdr}
+\pagestyle{fancy}
+\fancyhf{}      % clear all header/footer
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+
+% ====== SECTION RULE MACRO ======
+\newcommand{\sectionrule}{\noindent\color{black}\rule{\textwidth}{0.5pt}}
+
+% ====== SECTION TITLES ======
+\usepackage{titlesec}
+\titleformat{\section}{
+  \vspace{-6pt}\bfseries\scshape\raggedright\small
+}{}{0em}{}[\vspace{-7pt}\sectionrule\vspace{-7pt}]
+
+% ====== TABLES / LISTS / MISC ======
+\usepackage{tabularx}
+\usepackage{enumitem}
+\setlist[itemize]{leftmargin=0.15in, topsep=0pt, itemsep=1pt}
+\usepackage{verbatim}
+\usepackage{latexsym}
+\usepackage[english]{babel}
+\input{glyphtounicode} % ATS-parsable text extraction
+\pdfgentounicode=1
+\usepackage[normalem]{ulem}
+
+% ====== CUSTOM COLORED UNDERLINE ======
+\newcommand{\blueuline}[1]{\textcolor{myblue}{\uline{\textcolor{myblue}{#1}}}}
+
+% ====== GLOBAL TEXT SETTINGS ======
+\urlstyle{same}
+\raggedbottom
+\raggedright
+\setlength{\tabcolsep}{0in}
+
+% ====== CUSTOM COMMANDS ======
+\newcommand{\resumeItem}[1]{\item\small{#1\vspace{-2pt}}}
+
+% Education entry
+\newcommand{\educationSection}[4]{
+  \vspace{-3pt}\item
+    \begin{tabular*}{0.97\textwidth}[t]{l@{\extracolsep{\fill}}r}
+      \textbf{\small #1} & \textbf{\small #4} \\[-2pt]
+      {\small #3} & {\small #2} \\
+    \end{tabular*}\vspace{-5pt}
+}
+
+% Experience entry
+\newcommand{\resumeSubheading}[4]{
+  \vspace{3pt}\item
+    \begin{tabular*}{0.97\textwidth}[t]{l@{\extracolsep{\fill}}r}
+      \textbf{\small #1} & \textit{\small #4} \\[-1pt]
+      \textit{\small #3} & {\small #2} \\
+    \end{tabular*}\vspace{-3pt}
+}
+
+\newcommand{\resumeSubSubheading}[2]{
+  \item
+  \begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
+    \textit{\small #1} & \textit{\small #2} \\
+  \end{tabular*}\vspace{-8pt}
+}
+
+\newcommand{\resumeProjectHeading}[2]{
+  \item
+  \begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
+    \small #1 & #2 \\
+  \end{tabular*}\vspace{-4pt}
+}
+
+\newcommand{\resumeSubItem}[1]{\resumeItem{#1}\vspace{-4pt}}
+
+% Bullet sizes
+\renewcommand\labelitemi{\normalsize$\bullet$}
+\renewcommand\labelitemii{\normalsize$\bullet$}
+
+%===================================
+%===========  DOCUMENT  ============
+%===================================
+\begin{document}
+
+% ---------- HEADING ----------
+\vspace*{-1.5cm}
+\begin{center}
+  \textbf{\LARGE \scshape Srujan Yamali} \\[4pt]
+  \small
+  \href{tel:[phone redacted]}{\blueuline{[phone redacted]}} $|$
+  \href{mailto:[email redacted]}{\blueuline{[email redacted]}} $|$
+  \href{https://www.srujanyamali.com}{\blueuline{srujanyamali.com}} $|$
+  \href{https://www.github.com/srujyama}{\blueuline{github.com/srujyama}} $|$
+  \href{https://linkedin.com/in/srujanyamali}{\blueuline{linkedin.com/in/srujanyamali}} $|$
+  {US Citizen}
+\end{center}
+
+% -------- EDUCATION --------
+\section{Education}
+\begin{itemize}[label={}]
+  \educationSection
+    {University of California, Berkeley}{GPA: \textbf{3.8/4.0}}
+    {B.S. in Computer Science}{Expected Graduation: May 2028}
+  \item \small \textbf{Relevant Coursework:} Machine Learning, Computer Architecture, Data Structures, Algorithms, Discrete Mathematics \& Probability Theory, Signals \& Systems, Circuits \& Devices, Linear Algebra, Artificial Intelligence, Efficient Algorithms
+\end{itemize}
+
+% -------- EXPERIENCE --------
+\section{Experience}
+\begin{itemize}[label={}]
+  \resumeSubheading
+    {\textbf{Visa}}{January 2026 -- Present}
+    {Software Engineer Intern}{Remote}
+    \begin{itemize}
+        \resumeItem{Led end-to-end development and deployment of internal LLM-powered enterprise automation platforms supporting Visa’s risk and product organizations and reducing manual case verification time by \textbf{95\%}.}
+        \resumeItem{Architected and scaled an AI-driven Statement of Work generation pipeline processing \textbf{1{,}600+} annual client implementations, improving drafting accuracy by \textbf{31\%}, and reducing onboarding timelines by \textbf{45\%}.}
+    \end{itemize}
+
+
+  \resumeSubheading
+    {\textbf{Mercor}}{August 2025 -- January 2026}
+    {Software Engineer}{San Francisco, CA}
+        \begin{itemize}
+            \resumeItem{Engineered enterprise-scale AI/ML developer tooling powering model evaluation, safety benchmarking, and data labeling workflows across top AI labs' production environments, reducing testing latency by \textbf{40\%}.}
+            \resumeItem{Architected and shipped a production experimentation service powering model release decisions, building scalable backend APIs and data pipelines handling \textbf{2,000} daily events and enabling \textbf{30\% faster release cycles}}
+        \end{itemize}
+
+
+  \resumeSubheading
+    {\textbf{Children’s Hospital of Philadelphia}}{June 2024 -- August 2025}
+    {Data Science Intern}{Philadelphia, PA}
+    \begin{itemize}
+        \resumeItem{Built a high-performance \textbf{time-series analysis pipeline} for large-scale change point detection using \texttt{KernelCPD}, identifying distributional shifts in high-dimensional signals and scaling to \textbf{75{,}000} sequences (\textbf{37 TB}) with \texttt{ruptures} and \texttt{KDTree}.}
+        \resumeItem{Designed a \textbf{parallelized analytics framework} using Python multiprocessing to accelerate large-scale sequence analysis, reducing end-to-end runtime through optimized statistical comparisons and clustering-based pruning.}
+    \end{itemize}
+
+  \resumeSubheading
+    {\textbf{Cornell University}}{September 2023 -- May 2024}
+    {Machine Learning Engineer Intern}{Remote}
+    \begin{itemize}
+        \resumeItem{Implemented YOLO-based object detection and multi-object tracking pipelines for automated identification of dynamic entities in unstructured video data, achieving \textbf{85\%+} accuracy across \textbf{500} hours of real-world footage.}
+        \resumeItem{Developed deep learning–based computer vision systems to detect, track, and analyze individual and group-level behaviors in large-scale video datasets, enabling reliable spatiotemporal pattern extraction under noisy, uncontrolled conditions.}
+    \end{itemize}
+
+  \resumeSubheading
+    {\textbf{University of Delaware}}{June 2023 -- August 2023}
+    {Software Development Intern}{Newark, DE}
+    \begin{itemize}
+        \resumeItem{Developed a \texttt{PyQt6}/\texttt{OpenCV} desktop application to automate analysis of \textbf{730 GB} of high-resolution video data, reducing manual annotation effort by \textbf{90\%} and enabling large-scale processing infeasible with manual workflows.}
+        \resumeItem{Implemented a real-time ROI tracking engine using blob detection and centroid-based motion modeling, achieving \textbf{99.7\%} tracking accuracy while streaming live signals to a GUI overlay for automated classification and role attribution.}
+    \end{itemize}
+
+\end{itemize}
+
+% -------- PROJECTS --------
+\section{Projects}
+\begin{itemize}[label={}]
+  \resumeProjectHeading
+    {\textbf{Real-Time Behavioral Detection and Tracking} \,|\, \texttt{Python, OpenCV, PyQt6, Pandas}}
+    {\href{https://github.com/Srujyama/FlyFlirt}{\texttt{FlyFlirt}}}
+    \begin{itemize}
+        \resumeItem{Developed a production-grade computer vision pipeline to automatically detect and track Drosophila behaviors across hundreds of hours of video, reducing manual annotation by \textbf{90\%}.}
+        \resumeItem{Implemented real-time \texttt{OpenCV}/\texttt{NumPy} processing for high-throughput experiments with near–zero latency and automated labeling across thousands of frames.}
+    \end{itemize}
+
+  \resumeProjectHeading
+    {\textbf{Genomic Changepoint Heatmap Engine} \,|\, \texttt{Python, Ruptures, Scikit-learn, Matplotlib}}
+    {\href{https://github.com/microbialARC/Redcarpet}{\texttt{RedCarpet}}}
+    \begin{itemize}
+        \resumeItem{Created a high-performance changepoint detection engine using multiprocessing and \texttt{KDTree}-based similarity search, accelerating large-scale recombination discovery by orders of magnitude.}
+        \resumeItem{Automated visualization of comparative signals via \texttt{Matplotlib} heatmaps for reproducible, large-scale genomic analysis.}
+    \end{itemize}
+\end{itemize}
+
+% -------- SKILLS --------
+\section{Skills \& Interests}
+\begin{itemize}[label={}]
+\small\item{
+    \textbf{Languages/Frameworks:} Python, JavaScript, C/C++, Rust, Java, SQL, HTML/CSS, Node.js \\[2pt]
+    \textbf{Libraries/Tools:} React, AWS (S3, EC2, RDS), GCP, Azure, Git, Linux, Flask, Django, Docker, MySQL, PostgreSQL, SQLAlchemy, Kubernetes, REST API, Tailwind CSS, NumPy, Pandas, LangChain, PineconeDB \\[2pt]
+    \textbf{AI/ML:} PyTorch, TensorFlow, OpenCV, Scikit-Learn, HuggingFace \\
+  }
+\end{itemize}
+
+\end{document}

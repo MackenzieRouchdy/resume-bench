@@ -1,0 +1,392 @@
+\documentclass[10pt, letterpaper]{article}
+
+% ---------------------------------------------------------------------------
+% Packages
+% ---------------------------------------------------------------------------
+\usepackage[
+    ignoreheadfoot, % set margins without considering header and footer
+    top=1.0 cm,
+    bottom=1.0 cm,
+    left=1.6 cm,
+    right=1.6 cm,
+    footskip=1.0 cm,
+    % showframe % for debugging
+]{geometry}
+\usepackage{titlesec}   % customizing section titles
+\usepackage{tabularx}   % tables with fixed width columns
+\usepackage{array}      % required by tabularx
+\usepackage{etoolbox}   % \AtBeginEnvironment
+\usepackage[dvipsnames]{xcolor}
+\definecolor{primaryColor}{RGB}{0, 0, 0}
+\usepackage{enumitem}   % customizing lists
+\usepackage{amsmath}    % math (custom bullet glyph)
+\usepackage{calc}       % length arithmetic used by the entry environments
+\usepackage[
+    pdftitle={Ziqiang (Joe) Zhu -- Resume},
+    pdfauthor={Ziqiang "Joe" Zhu},
+    pdfsubject={Machine Learning / Computer Vision Engineering},
+    pdfkeywords={machine learning, computer vision, PyTorch, CoreML, robotics},
+    colorlinks=true,
+    urlcolor=primaryColor,
+    linkcolor=primaryColor
+]{hyperref}
+\usepackage{changepage}  % adjustwidth environment
+\usepackage{paracol}     % two and three column entries
+\usepackage{needspace}   % avoid a page break right after a section title
+\usepackage{iftex}       % detect pdflatex / xetex / luatex
+
+% Ensure the generated PDF is machine readable / ATS parsable:
+\ifPDFTeX
+    \input{glyphtounicode}
+    \pdfgentounicode=1
+    \usepackage[T1]{fontenc}
+    \usepackage[utf8]{inputenc}
+    \usepackage{lmodern}
+\fi
+
+\usepackage{charter}
+
+% ---------------------------------------------------------------------------
+% Layout settings
+% ---------------------------------------------------------------------------
+\raggedright
+\AtBeginEnvironment{adjustwidth}{\partopsep0pt}
+\pagestyle{empty}
+\setcounter{secnumdepth}{0}
+\setlength{\parindent}{0pt}
+\setlength{\topskip}{0pt}
+\setlength{\columnsep}{0.15cm}
+\pagenumbering{gobble}
+
+\titleformat{\section}{\needspace{4\baselineskip}\bfseries\large}{}{0pt}{}[\vspace{1pt}\titlerule]
+
+\titlespacing{\section}{-1pt}{0.17 cm}{0.12 cm}
+
+\renewcommand\labelitemi{$\vcenter{\hbox{\small$\bullet$}}$}
+
+\newenvironment{highlights}{
+    \begin{itemize}[
+        topsep=0.06 cm,
+        parsep=0.04 cm,
+        partopsep=0pt,
+        itemsep=0pt,
+        leftmargin=0 cm + 10pt
+    ]
+}{
+    \end{itemize}
+}
+
+\newenvironment{highlightsforbulletentries}{
+    \begin{itemize}[
+        topsep=0.06 cm,
+        parsep=0.04 cm,
+        partopsep=0pt,
+        itemsep=0pt,
+        leftmargin=10pt
+    ]
+}{
+    \end{itemize}
+}
+
+\newenvironment{onecolentry}{
+    \begin{adjustwidth}{0 cm + 0.00001 cm}{0 cm + 0.00001 cm}
+}{
+    \end{adjustwidth}
+}
+
+\newenvironment{twocolentry}[2][]{
+    \onecolentry
+    \def\secondColumn{#2}
+    \setcolumnwidth{\fill, 6 cm}
+    \begin{paracol}{2}
+}{
+    \switchcolumn \raggedleft \secondColumn
+    \end{paracol}
+    \endonecolentry
+}
+
+\newenvironment{threecolentry}[3][]{
+    \onecolentry
+    \def\thirdColumn{#3}
+    \setcolumnwidth{, \fill, 4.5 cm}
+    \begin{paracol}{3}
+    {\raggedright #2} \switchcolumn
+}{
+    \switchcolumn \raggedleft \thirdColumn
+    \end{paracol}
+    \endonecolentry
+}
+
+\newenvironment{header}{
+    \setlength{\topsep}{0pt}\par\kern\topsep\centering\linespread{1.5}
+}{
+    \par\kern\topsep
+}
+
+% Spacing between consecutive entries inside a section:
+\newcommand{\entrygap}{\vspace{0.11 cm}}
+
+% save the original href command in a new command:
+\let\hrefWithoutArrow\href
+
+% ---------------------------------------------------------------------------
+% Faculty links.
+% ---------------------------------------------------------------------------
+\newcommand{\profSamKing}{%
+    \hrefWithoutArrow{https://bob.cs.ucdavis.edu/}{Prof.\ Sam King}%
+}
+
+% ---------------------------------------------------------------------------
+\begin{document}
+    \newcommand{\AND}{\unskip
+        \cleaders\copy\ANDbox\hskip\wd\ANDbox
+        \ignorespaces
+    }
+    \newsavebox\ANDbox
+    \sbox\ANDbox{$|$}
+
+    \begin{header}
+        \fontsize{25 pt}{25 pt}\selectfont Ziqiang "Joe" Zhu
+
+        \vspace{4 pt}
+
+        \small
+        \mbox{Davis, CA}%
+        \kern 5.0 pt%
+        \AND%
+        \kern 5.0 pt%
+        \mbox{\hrefWithoutArrow{mailto:[email redacted]}{[email redacted]}}%
+        \kern 5.0 pt%
+        \AND%
+        \kern 5.0 pt%
+        \mbox{\hrefWithoutArrow{https://linkedin.com/in/joe-zhu-032153259}{linkedin.com/in/joe-zhu-032153259}}%
+        \kern 5.0 pt%
+        \AND%
+        \kern 5.0 pt%
+        \mbox{\hrefWithoutArrow{https://github.com/AlundorZhu}{github.com/AlundorZhu}}%
+        \kern 5.0 pt%
+        \AND%
+        \kern 5.0 pt%
+        \mbox{\hrefWithoutArrow{https://alundorzhu.github.io/}{alundorzhu.github.io}}%
+    \end{header}
+
+    \section{Education}
+
+        \begin{twocolentry}{
+            Sept 2021 -- June 2027 (expected)
+        }
+            \textbf{University of California, Davis} -- Davis, CA
+        \end{twocolentry}
+
+        \vspace{0.10 cm}
+        \begin{onecolentry}
+            \begin{highlights}
+                \item \textbf{M.S.\ Computer Science} (expected June 2027); \textbf{B.S.\ Computer
+                      Science} (Aug 2025), Minor in English, GPA 3.7/4.0
+                \item \textbf{Coursework:} Operating Systems, Computer Architecture, Networks,
+                      Security, Machine Learning, Artificial Intelligence
+            \end{highlights}
+        \end{onecolentry}
+
+    % ======================================================================
+    % EXPERIENCE -- deliberately THIN. One or two lines per role: scope,
+    % team, duration. Project-level detail lives in Selected Projects below.
+    % Do not let these grow bullets again.
+    % ======================================================================
+    \section{Experience}
+
+        \begin{twocolentry}{
+            June 2024 -- Present
+        }
+            \textbf{Graduate Research Assistant}, UC Davis CS Department -- Davis, CA
+        \end{twocolentry}
+
+        \vspace{0.06 cm}
+        \begin{onecolentry}
+            Health care research for Type 1 diabetes and stroke rehabilitation with
+            \profSamKing.
+        \end{onecolentry}
+
+
+        \entrygap
+
+        \begin{twocolentry}{
+            Jan 2023 -- Present
+        }
+            \textbf{Vision Mentor \& Team Lead}, Cyclone RoboSub -- Davis, CA
+        \end{twocolentry}
+
+        \vspace{0.06 cm}
+        \begin{onecolentry}
+            Lead the vision stack of an autonomous underwater vehicle (ROS, OpenCV, YOLO) and the
+            team's capture/labeling/training tooling. Semifinals at RoboSub 2025 and 2026.
+        \end{onecolentry}
+
+
+        \entrygap
+
+        \begin{twocolentry}{
+            Sept 2025 -- June 2026
+        }
+            \textbf{Teaching Assistant}, Computer Architecture -- Davis, CA
+        \end{twocolentry}
+
+        \vspace{0.06 cm}
+        \begin{onecolentry}
+            Built the course autograder (Python + Logisim) returning specific, actionable errors
+            instead of pass/fail; wrote and graded assignments and ran office hours.
+        \end{onecolentry}
+
+
+        \entrygap
+
+        \begin{twocolentry}{
+            June 2024 -- Mar 2026
+        }
+            \textbf{Transit Operator}, Unitrans / ASUCD -- Davis, CA
+        \end{twocolentry}
+
+        \vspace{0.06 cm}
+        \begin{onecolentry}
+            Operated a heavy-duty transit bus on a fixed schedule, ${\sim}50$ passengers per hour,
+            on a student-run team of 200+ drivers.
+        \end{onecolentry}
+
+    % ======================================================================
+    % SELECTED PROJECTS -- the substance. One header per project, with its
+    % own stack and outcome. THIS is where new work goes; retire the
+    % weakest entry rather than appending a fourth/fifth.
+    % Ordering: strongest + most role-relevant first.
+    % ======================================================================
+
+    \section{Selected Projects}
+
+        \begin{twocolentry}{
+            2026 -- Present
+        }
+            \textbf{Formally Verified Insulin Pump Firmware} --- Rust, Verus, no\_std, embedded
+        \end{twocolentry}
+
+        \vspace{0.10 cm}
+        \begin{onecolentry}
+            \begin{highlights}
+                \item Verified the dosing core ($\sim$10k lines of Rust and proof, no unsafe, no floats) in Verus
+                      with zero assumes: a type invariant proves every delivered dose and accepted command
+                      passed the safety guard.
+                \item Designed as a reference monitor: the dosing controller and all BLE requests are
+                      untrusted and mediated by one verified guard, so a swapped or faulty controller cannot
+                      exceed insulin-on-board or rate limits.
+                \item Proved fail-safe suspend and overflow-free fixed-point arithmetic; trusted base is
+                      three hardware contracts (pump driver, clock, flash).
+            \end{highlights}
+        \end{onecolentry}
+
+        \entrygap
+
+        \begin{twocolentry}{
+            \href{https://github.com/AlundorZhu/CMORE-app}{github.com/AlundorZhu/CMORE-app}
+        }
+            \textbf{C-MORE Real-Time Clinical Scoring (iOS)} --- Swift, CoreML, Vision, PyTorch
+        \end{twocolentry}
+
+        \vspace{0.10 cm}
+        \begin{onecolentry}
+            \begin{highlights}
+                \item Scores the Box and Blocks Test from video with \textbf{over 99\% agreement} with
+                      physician scoring; fully on-device, no dropped frames at \textbf{60\,fps} on an
+                      iPhone~15~Pro.
+            \end{highlights}
+        \end{onecolentry}
+
+        \entrygap
+
+        \begin{twocolentry}{
+            2023
+        }
+            \textbf{UNIX-style File System} --- C++, pthreads
+        \end{twocolentry}
+
+        \vspace{0.10 cm}
+        \begin{onecolentry}
+            \begin{highlights}
+                \item Multithreaded file system over S3 put/get/delete: inode layout, directory
+                      traversal, and concurrent client sessions.
+            \end{highlights}
+        \end{onecolentry}
+
+    % ======================================================================
+    % PUBLICATIONS -- compressed to two lines each. They are a credibility
+    % signal for SWE hiring, not the main event; the full citations live on
+    % your site and Google Scholar.
+    % ======================================================================
+    \section{Publications}
+
+        \begin{onecolentry}
+            \textbf{\href{https://alundorzhu.github.io/typezero.pdf}{TypeZero: Building Trustworthy Computer Systems for Human
+            Augmentation.}} \textbf{\textit{Ziqiang ``Joe'' Zhu}}, Thomas Screven, Amanda Raybuck, Samuel T. King.
+            \href{https://konstantina-koliogeorgi.github.io/sys4health-sosp26/}{\textit{Sys4Health @ SOSP}} 2026.
+            \href{https://www.youtube.com/watch?v=rzzepjCeo5s\&t=7835s}{Talk}
+            \label{pub:typezero}
+        \end{onecolentry}
+
+        \vspace{0.10 cm}
+
+        \begin{onecolentry}
+            \textbf{A Principled Framework for Safe Algorithm Updates in Automated Insulin Delivery
+            Systems.} Thomas Screven, \textbf{\textit{Ziqiang ``Joe'' Zhu}}, Deniz Cengiz, Rayhan A. Lal,
+            Korey K. Hood, Samuel T. King. \textit{Diabetes Technology \& Therapeutics (DTT)}, 2026 (accepted); leading diabetes-technology journal.
+            preprint doi:~\href{https://doi.org/10.48550/arXiv.2606.13882}{10.48550/arXiv.2606.13882}
+            \label{pub:aid-safe-updates}
+        \end{onecolentry}
+
+        \vspace{0.10 cm}
+
+        \begin{onecolentry}
+            \textbf{C-MORE: Computer Vision for Movement Observation and Recovery Enhancement --- Box
+            and Blocks Test.} Jun Min Kim, \textbf{\textit{Ziqiang ``Joe'' Zhu}}, Hari Venugopalan, Vicky Chan,
+            Matthew K. Farrens, Samuel T. King, Andria J. Farrens.
+            \textit{Bioengineering} 13(6):602, 2026.
+            doi:~\href{https://doi.org/10.3390/bioengineering13060602}{10.3390/bioengineering13060602}
+            \label{pub:cmore}
+        \end{onecolentry}
+
+        \vspace{0.10 cm}
+
+        \begin{onecolentry}
+            \textbf{Markerless Motion Capture Enhances Clinical Assessments: Preliminary Validation
+            with the Box and Blocks Test.} Andria Farrens, Vicky Chan, Luis Garcia-Fernandez,
+            \textbf{\textit{Ziqiang ``Joe'' Zhu}}, Jun Min Kim, Matthew K. Farrens, Samuel T. King.
+            \textit{ICORR} 2025, pp.~1506--1511.
+            doi:~\href{https://doi.org/10.1109/ICORR66766.2025.11063098}{10.1109/ICORR66766.2025.11063098}
+            \label{pub:markerless-motion-capture}
+        \end{onecolentry}
+
+    % ======================================================================
+    % SKILLS -- reordered for SWE: systems languages first, ML last.
+    % ======================================================================
+    \section{Skills}
+
+        \begin{onecolentry}
+            \textbf{Languages:} Rust, Swift, Go, Python, C++, C
+        \end{onecolentry}
+
+        \vspace{0.08 cm}
+
+        \begin{onecolentry}
+            \textbf{Systems \& Tools:} Verus, Kani, nRF5340, ESP32, Linux, Docker, Git, concurrency, ROS, CoreML
+        \end{onecolentry}
+
+        \vspace{0.10 cm}
+
+        \begin{onecolentry}
+            \textbf{ML \& Vision:} PyTorch, TensorFlow/Keras, Ultralytics YOLO, SAM~2/3, OpenCV,
+            MediaPipe, NumPy
+        \end{onecolentry}
+
+        \vspace{0.10 cm}
+
+        \begin{onecolentry}
+            \textbf{Awards:} UC Davis Dean's List --- Fall 2021, Winter 2022, Spring 2022, Spring 2024
+        \end{onecolentry}
+
+\end{document}

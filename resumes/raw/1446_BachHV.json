@@ -1,0 +1,188 @@
+{
+  "basics": {
+    "name": "Bach Hoang",
+    "legalName": "Viet Bach Hoang",
+    "label": "Thesis-track M.S. student in Computer Science · Georgia Tech",
+    "email": "[email redacted]",
+    "website": "https://bachhv.github.io/",
+    "location": {
+      "city": "Atlanta",
+      "region": "GA",
+      "countryCode": "US"
+    },
+    "summary": "Research interests: automated reasoning, AI for mathematics, automated theorem proving, and formal verification.",
+    "profiles": [
+      {
+        "network": "GitHub",
+        "url": "https://github.com/BachHV"
+      },
+      {
+        "network": "LinkedIn",
+        "url": "https://www.linkedin.com/in/bach-hoang-a059a5257/"
+      }
+    ]
+  },
+  "education": [
+    {
+      "institution": "Georgia Institute of Technology",
+      "area": "M.S., Computer Science (AI specialization)",
+      "startDate": "2026",
+      "endDate": "Present",
+      "details": "Thesis track · Advisor: Vijay Ganesh"
+    },
+    {
+      "institution": "University of Illinois Urbana-Champaign",
+      "area": "B.S., Mathematics and Computer Science",
+      "startDate": "2022",
+      "endDate": "2026",
+      "details": "Graduated with Highest Distinction"
+    }
+  ],
+  "work": [
+    {
+      "position": "Research Assistant",
+      "company": "Logic and Learning Group, Georgia Institute of Technology",
+      "startDate": "Oct 2025",
+      "endDate": "Present",
+      "highlights": [
+        "Develop AIProver for research-level theorem proving in Lean and faithful auto-formalization of mathematical statements.",
+        "Curate a benchmark of more than 18,000 Lean proofs across logic, computability theory, number theory, and related areas.",
+        "Develop evaluation pipelines for proof-checking success, semantic correctness, and faithfulness."
+      ]
+    },
+    {
+      "position": "Research Intern",
+      "company": "CIPHER Lab, Georgia Tech Research Institute",
+      "startDate": "Jun 2026",
+      "endDate": "Aug 2026",
+      "highlights": [
+        "Developed AI models and evaluation pipelines for automated theorem proving and faithful auto-formalization."
+      ]
+    },
+    {
+      "position": "Research Assistant",
+      "company": "Reliable Autonomy Research Group, Coordinated Science Lab, UIUC",
+      "startDate": "Jun 2024",
+      "endDate": "Dec 2025",
+      "highlights": [
+        "Formalized hybrid automata and verified safe-autonomy algorithms in Lean, including reachability analysis and control synthesis."
+      ]
+    },
+    {
+      "position": "Research Intern",
+      "company": "Reliable Autonomy Research Group, Coordinated Science Lab, UIUC",
+      "startDate": "May 2025",
+      "endDate": "Aug 2025",
+      "highlights": [
+        "Analyzed and tested Verse, a Python library for reasoning about multi-agent hybrid-system scenarios.",
+        "Documented Verse and investigated integration of its new star-set implementation."
+      ]
+    }
+  ],
+  "publications": [
+    {
+      "name": "AIProver: Agentic Auto-Formalization of Mathematical Research via Certificate-Driven Evolving Harness",
+      "releaseDate": "2026",
+      "publisher": "In submission for ICLR 2027",
+      "summary": "Prithwish Jana, Viet Bach Hoang, Logan Luna, Viresh Pati, Akash Singirikonda, Cy Xie, Lisa Carbone, Wuyang Chen, Walter Moreira, Joe Stubbs, Sriram Vishwanath, Vijay Ganesh.",
+      "website": "https://arxiv.org/abs/2610.05367"
+    },
+    {
+      "name": "Post-Quantum Cryptography (PQC) Network Instrument: Measuring PQC Adoption Rates and Identifying Migration Pathways",
+      "releaseDate": "2024",
+      "publisher": "2024 IEEE International Conference on Quantum Computing and Engineering (QCE’24)",
+      "summary": "Jakub Sowa, Bach Hoang, Steven Qie, Advaith Yeluru, Anita Nikolich, Ravishankar Iyer, Phuong Cao.",
+      "website": "https://doi.org/10.1109/QCE60285.2024.00213"
+    }
+  ],
+  "presentations": [
+    {
+      "name": "Bringing Verification-Aware Languages to Formal Verification of Federated Authentication Protocols",
+      "date": "2024",
+      "event": "USENIX Security Symposium",
+      "location": "Philadelphia, PA",
+      "description": "Poster presentation."
+    }
+  ],
+  "portfolio": [
+    {
+      "name": "LoCoLib",
+      "date": "2025–2026",
+      "category": "Formal mathematics benchmark",
+      "description": "Led creation of a benchmark with more than 18,000 Lean theorems and instances spanning algebraic structures, logic, and number theory. Used to train and evaluate AIProver.",
+      "url": "https://arxiv.org/abs/2610.05367"
+    },
+    {
+      "name": "Verified SQL Rewrite Rules in Lean 4",
+      "date": "2026",
+      "category": "Formal verification",
+      "description": "Formalized SQL rewrite-rule semantics and proved database rewrite correctness in a Lean development spanning more than 3,000 lines of code.",
+      "url": "https://github.com/DBrewriterulesproof/rewrite_DB"
+    },
+    {
+      "name": "NiceGeo",
+      "date": "2026",
+      "category": "Proof assistant",
+      "description": "Contributed to a proof assistant for Euclidean geometry and led work on SMT-based tactics for proof automation.",
+      "url": "https://github.com/nicegeo/nicegeo"
+    },
+    {
+      "name": "VerifiedReachability",
+      "date": "2024–Present",
+      "category": "Hybrid systems",
+      "description": "Formalizing hybrid automata, reachability, Lyapunov stability, control synthesis, and inductive invariants in Lean.",
+      "url": "https://github.com/BachHV/VerifiedReachability"
+    },
+    {
+      "name": "Evaluating LLMs on Generating Formally Verified Code",
+      "date": "2025",
+      "category": "AI and verification",
+      "description": "Evaluated language models on Dafny code generation and prototyped static-analysis support for generating correct code.",
+      "url": "https://github.com/BachHV/CS521/tree/main/project"
+    }
+  ],
+  "skills": [
+    {
+      "name": "Languages",
+      "keywords": ["Lean", "Dafny", "OCaml", "C/C++", "Python"]
+    },
+    {
+      "name": "Tools",
+      "keywords": ["Git", "Docker", "Vim", "Linux"]
+    }
+  ],
+  "honors": [
+    {
+      "year": "2025",
+      "title": "Student Research Fellow, University of Illinois Urbana-Champaign"
+    },
+    {
+      "year": "2024",
+      "title": "Travel Grant to USENIX Security Symposium"
+    },
+    {
+      "year": "2023",
+      "title": "National Science Foundation travel grant to FABRIC KNIT 6"
+    }
+  ],
+  "selectedCourses": [
+    "CS 598 · Building Proof Assistant (A+)",
+    "CS 579 · Computational Complexity (A)",
+    "CS 521 · Technological Foundation of Blockchain (A)",
+    "CS 521 · Trustworthy AI Systems (A-)"
+  ],
+  "references": [
+    {
+      "name": "Vijay Ganesh",
+      "reference": "Professor, College of Computing, Georgia Institute of Technology"
+    },
+    {
+      "name": "Sayan Mitra",
+      "reference": "Director of the Center for Autonomy and Professor of ECE, University of Illinois Urbana-Champaign"
+    },
+    {
+      "name": "Branden Stone",
+      "reference": "Principal Research Engineer, Georgia Tech Research Institute"
+    }
+  ]
+}

@@ -1,0 +1,195 @@
+\documentclass[letterpaper,11pt]{article}
+
+\usepackage{latexsym}
+\usepackage[empty]{fullpage}
+\usepackage{titlesec}
+\usepackage{marvosym}
+\usepackage[usenames,dvipsnames]{color}
+\usepackage{verbatim}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+\usepackage{fancyhdr}
+\usepackage[english]{babel}
+\usepackage{tabularx}
+\ifdefined\pdfglyphtounicode
+  \input{glyphtounicode}
+\fi
+
+
+%----------FONT OPTIONS----------
+% sans-serif
+% \usepackage[sfdefault]{FiraSans}
+% \usepackage[sfdefault]{roboto}
+% \usepackage[sfdefault]{noto-sans}
+% \usepackage[default]{sourcesanspro}
+
+% serif
+% \usepackage{CormorantGaramond}
+% \usepackage{charter}
+
+
+\hypersetup{
+    colorlinks=true,    
+    urlcolor=blue
+    }
+
+\pagestyle{fancy}
+\fancyhf{} % clear all header and footer fields
+\fancyfoot{}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+
+% Adjust margins
+\addtolength{\oddsidemargin}{-0.5in}
+\addtolength{\evensidemargin}{-0.5in}
+\addtolength{\textwidth}{1in}
+\addtolength{\topmargin}{-.5in}
+\addtolength{\textheight}{1.0in}
+
+\urlstyle{same}
+
+\raggedbottom
+\raggedright
+\setlength{\tabcolsep}{0in}
+
+% Sections formatting
+\titleformat{\section}{
+  \vspace{-4pt}\scshape\raggedright\large
+}{}{0em}{}[\color{black}\titlerule \vspace{-5pt}]
+
+% Ensure that generate pdf is machine readable/ATS parsable
+\ifdefined\pdfgentounicode
+  \pdfgentounicode=1
+\fi
+
+%-------------------------
+% Custom commands
+\newcommand{\resumeItem}[1]{
+  \item\small{
+    {#1 \vspace{-2pt}}
+  }
+}
+
+\newcommand{\resumeSubheading}[4]{
+  \vspace{-2pt}\item
+    \begin{tabular*}{0.97\textwidth}[t]{l@{\extracolsep{\fill}}r}
+      \textbf{#1} & #2 \\
+      \textit{\small#3} & \textit{\small #4} \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeSubSubheading}[2]{
+    \item
+    \begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
+      \textit{\small#1} & \textit{\small #2} \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeProjectHeading}[2]{
+    \item
+    \begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
+      \small#1 & #2 \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeSubItem}[1]{\resumeItem{#1}\vspace{-4pt}}
+
+\renewcommand\labelitemii{$\vcenter{\hbox{\tiny$\bullet$}}$}
+
+\newcommand{\resumeSubHeadingListStart}{\begin{itemize}[leftmargin=0.15in, label={}]}
+\newcommand{\resumeSubHeadingListEnd}{\end{itemize}}
+\newcommand{\resumeItemListStart}{\begin{itemize}}
+\newcommand{\resumeItemListEnd}{\end{itemize}\vspace{-5pt}}
+
+%-------------------------------------------
+%%%%%%  RESUME STARTS HERE  %%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+
+\begin{document}
+
+%----------HEADING----------
+% \begin{tabular*}{\textwidth}{l@{\extracolsep{\fill}}r}
+%   \textbf{\href{http://sourabhbajaj.com/}{\Large Sourabh Bajaj}} & Email : \href{mailto:[email redacted]}{[email redacted]}\\
+%   \href{http://sourabhbajaj.com/}{http://www.sourabhbajaj.com} & Mobile : [phone redacted] \\
+% \end{tabular*}
+
+\begin{center}
+    \textbf{\Huge \scshape David Kim} \quad {\small U.S. Citizen} \\ \vspace{1pt}
+    \small [phone redacted] $|$ \href{mailto:[email redacted]}{\underline{[email redacted]}} $|$ 
+    \href{https://www.linkedin.com/in/david-kim-9a6a2927b/}{\underline{linkedin.com/in/david-kim-9a6a2927b/}} $|$
+    \href{https://github.com/bulletpikachu}{\underline{github.com/bulletpikachu}}
+\end{center}
+
+
+%-----------EDUCATION-----------
+\section{Education}
+  \resumeSubHeadingListStart
+    \resumeSubheading
+      {University of California, Irvine}{Irvine, CA}
+      {Bachelor of Science in Software Engineering}{Sept. 2026 -- Expected June 2028}
+    \resumeSubheading
+      {De Anza College}{Cupertino, CA}
+      {Coursework in Computer Science}{Sept. 2025 -- June 2026}
+    \resumeSubheading
+      {Emory University}{Atlanta, GA}
+      {Coursework in Computer Science}{Aug. 2024 -- June 2025}
+  \resumeSubHeadingListEnd
+
+%-----------PROJECTS-----------
+\section{Projects}
+    \resumeSubHeadingListStart
+        \resumeProjectHeading
+          {\href{https://tu.bulletmaji.me/}{\textbf{ttrm2mp4}} $|$ \emph{Electron, C++, Metal, Direct3D 11, Node.js, SQLite, FFmpeg}}{Nov 2026}
+        \resumeItemListStart
+            \resumeItem{Built an offline TETR.IO replay renderer that processed a \textbf{186-second} match in \textbf{17.8 seconds} on Apple M3 Pro (\textbf{10.4× real time}) using Metal rendering and GPU-side NV12 conversion.}
+            \resumeItem{Achieved \textbf{7.2× real time} on an NVIDIA RTX 2060 using parallel Direct3D 11 rendering and NVENC hardware H.264 encoding.}
+            \resumeItem{Built a Discord bot front end with a persistent SQLite render queue, per-user limits, and SHA-256 replay deduplication that returns cached renders instantly.}
+            \resumeItem{Kept videos under Discord's embed limit by computing bitrate from match length and stepping down to 720p/30 fps, served from a self-hosted media server with HTTP range requests for seeking.}
+        \resumeItemListEnd
+      \resumeProjectHeading
+          {\href{https://tcg.bulletmaji.me}{\textbf{BulletTCG}} $|$ \emph{Python, Flask, NumPy, SQLite, Google AI Studio}}
+          {Oct. 2026 -- Present}
+          \resumeItemListStart
+             \resumeItem{Built and deployed a trading card search engine that uses Gemini Embedding 2 to match text and photo queries against \textbf{54,542 card images} across \textbf{625} sets, embedding a photo query in \textbf{$\sim$500 ms}.}
+             \resumeItem{Built a SQLite-backed vector index that ranks all \textbf{3,072-dim} vectors by exact NumPy cosine similarity in \textbf{16 ms} per query, with a query-embedding cache that saves \textbf{$\sim$300 ms} on Gemini calls on repeat searches.}
+             \resumeItem{Added collections, live pricing, public sharing, CSV and image exports, CSRF protection, IP-based rate limiting, account and collection quotas, and secure image proxying.}
+          \resumeItemListEnd
+      \resumeProjectHeading
+          {\href{https://github.com/bulletpikachu/nabemono}{\textbf{LLM Discord Harness}} $|$ \emph{Python, discord.py, Gemini API, Docker, SQLite}}{May 2026 -- Present}
+          \resumeItemListStart
+            \resumeItem{Deployed a discord bot LLM harness \textbf{24/7} to a UCI club Discord server with \textbf{100+ members}, self-hosted on a home server tunneled to a VPS running a Sub2API gateway and a Caddy reverse proxy for a password-protected admin dashboard.}
+            \resumeItem{Designed an image pipeline that lets a text-only response model reason about images: Gemini captions each image in the background, swaps the caption into the prompt, and answers follow-up questions about one image on demand as a tool-call.}
+            \resumeItem{Designed an autonomous-reply system where a decision model scores whether the bot should respond to a conversation, gated by confidence thresholds, quiet-window timers, and race checks.}
+            \resumeItem{Built a Canvas LMS integration delivering per-timezone daily assignment digests, with feed URLs encrypted at rest and stale-cache fallback when Canvas is unavailable.}
+    
+          \resumeItemListEnd
+    \resumeSubHeadingListEnd
+
+%-----------EXPERIENCE-----------
+\section{Experience}
+  \resumeSubHeadingListStart
+
+    \resumeSubheading
+      {Camp Counselor}{July 2024 -- August 2026}
+      {California Youth Symphony}{Palo Alto, California}
+      \resumeItemListStart
+        \resumeItem{Created a lightweight real-time messaging app using Node.js and WebSockets, designed to be hosted on an offline local network to allow instant internal communication in an internet-dead forest.} 
+        \resumeItem{Designed, organized, and led daily recreational and social activities for \textbf{100+ high school musicians}, serving as the primary source of engagement outside rehearsals.}
+      \resumeItemListEnd
+  \resumeSubHeadingListEnd
+
+%
+%-----------PROGRAMMING SKILLS-----------
+\section{Technical Skills}
+ \begin{itemize}[leftmargin=0.15in, label={}]
+    \small{\item{
+     \textbf{Languages}{: Java, Python, JavaScript, TypeScript, SQL, HTML/CSS} \\
+     \textbf{Frameworks}{: React, Next.js, Node.js, Flask} \\
+     \textbf{Developer Tools}{: OCI, Git, Github Actions, Docker, Docker Compose, Linux, Caddy} \\
+     \textbf{Interests}{: Classical music, French horn, modern Tetris, my three cats}
+    }}
+ \end{itemize}
+
+
+%-------------------------------------------
+\end{document}

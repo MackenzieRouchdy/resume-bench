@@ -1,0 +1,185 @@
+%-------------------------
+% Resume in Latex
+% Author : Hilal Morrar
+% Based off of: https://github.com/jakegut/resume
+%------------------------
+\documentclass[letterpaper,11pt]{article}
+
+  \usepackage{latexsym}
+  \usepackage[empty]{fullpage}
+  \usepackage{titlesec}
+  \usepackage{marvosym}
+  \usepackage[usenames,dvipsnames]{color}
+  \usepackage{verbatim}
+  \usepackage{enumitem}
+  \usepackage[hidelinks]{hyperref}
+  \usepackage{fancyhdr}
+  \usepackage[english]{babel}
+  \usepackage{tabularx}
+  \input{glyphtounicode}
+
+  % Font
+  \usepackage{charter}
+
+  \pagestyle{fancy}
+  \fancyhf{} % clear all header and footer fields
+  \fancyfoot{}
+  \renewcommand{\headrulewidth}{0pt}
+  \renewcommand{\footrulewidth}{0pt}
+
+  % Adjust margins
+  \addtolength{\oddsidemargin}{-0.5in}
+  \addtolength{\evensidemargin}{-0.5in}
+  \addtolength{\textwidth}{1in}
+  \addtolength{\topmargin}{-.5in}
+  \addtolength{\textheight}{1.0in}
+
+  \urlstyle{same}
+
+  \raggedbottom
+  \raggedright
+  \setlength{\tabcolsep}{0in}
+
+  % Sections formatting
+  \titleformat{\section}{
+    \vspace{-4pt}\scshape\raggedright\large
+  }{}{0em}{}[\color{black}\titlerule \vspace{-5pt}]
+
+  % Ensure that generate pdf is machine readable/ATS parsable
+  \pdfgentounicode=1
+
+  %-------------------------
+  % Custom commands
+  \newcommand{\resumeItem}[1]{
+    \item\small{
+      {#1 \vspace{-2pt}}
+    }
+  }
+
+  \newcommand{\resumeSubheading}[4]{
+    \vspace{-2pt}\item
+      \begin{tabular*}{0.97\textwidth}[t]{l@{\extracolsep{\fill}}r}
+        \textbf{#1} & #2 \\
+        \textit{\small#3} & \textit{\small #4} \\
+      \end{tabular*}\vspace{-7pt}
+  }
+
+  \newcommand{\resumeSubSubheading}[2]{
+      \item
+      \begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
+        \textit{\small#1} & \textit{\small #2} \\
+      \end{tabular*}\vspace{-7pt}
+  }
+
+  \newcommand{\resumeProjectHeading}[2]{
+      \item
+      \begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
+        \small#1 & #2 \\
+      \end{tabular*}\vspace{-7pt}
+  }
+
+  \newcommand{\resumeSubItem}[1]{\resumeItem{#1}\vspace{-4pt}}
+
+  \renewcommand\labelitemii{$\vcenter{\hbox{\tiny$\bullet$}}$}
+
+  \newcommand{\resumeSubHeadingListStart}{\begin{itemize}[leftmargin=0.15in, label={}]}
+  \newcommand{\resumeSubHeadingListEnd}{\end{itemize}}
+  \newcommand{\resumeItemListStart}{\begin{itemize}}
+  \newcommand{\resumeItemListEnd}{\end{itemize}\vspace{-5pt}}
+
+%-------------------------------------------
+
+\begin{document}
+
+\begin{center}
+  \textbf{\Huge Hilal Morrar} \\ \vspace{1pt}
+  \small U.S. Citizen $|$ [phone redacted] $|$ \href{mailto:[email redacted]}{\underline{[email redacted]}} $|$ \href{https://hilalmorrar.com}{\underline{hilalmorrar.com}}
+\end{center}
+
+  %-----------EDUCATION-----------
+\section{Education}
+  \resumeSubHeadingListStart
+    \resumeSubheading{University of Texas at Austin}{August 2023 -- May 2025}{Masters of Science, Computer Science}{Austin, Texas}
+    %   \resumeItemListStart
+    %     \resumeItem{Coursework: Computer Networks, Database Systems, Distributed Systems, Prediction in Computer Architecture}
+    % \resumeItemListEnd
+
+    \resumeSubheading{University of California, Santa Cruz}{September 2018 -- June 2022}{Bachelors of Science, Computer Science}{Santa Cruz, CA}
+    %   \resumeItemListStart
+    %     \resumeItem{Coursework: Algorithms, Artificial Intelligence, Data Structures, Machine Learning, Software Engineering, Statistics}
+    % \resumeItemListEnd
+  \resumeSubHeadingListEnd
+
+%-----------EXPERIENCE-----------
+\section{Experience}
+  \resumeSubHeadingListStart
+    \resumeSubheading{Software Engineer Intern}{May 2024 -- August 2024}{Cisco Systems - Duo Security}{San Francisco, CA}
+    \resumeItemListStart
+      \resumeItem{Engineered a new feature to an internal performance load testing tool using Python, AWS EC2, and MySQL to dynamically create simulated customers and production HTTP requests.}
+      \resumeItem{Created reports for software release tests executed with GitHub CI/CD pipelines to monitor performance metrics for 
+      \textbf{50,000+ concurrent users} with Datadog, Grafana, and Kibana dashboards for observability.}
+      \resumeItem{Resolved faulty pod monitoring in Kubernetes deployments using Python to eliminate silent job failures or stalled pods and \textbf{saved 10\% on AWS resources}.}
+    \resumeItemListEnd
+
+    \resumeSubheading{Software Engineer Intern}{May 2023 -- August 2023}{Stealth Startup}{Remote}
+    \resumeItemListStart
+      \resumeItem{Designed a RESTful API and implemented DELETE request functionality for a distributed, fault-tolerant, and consistent key-value store using Go and Docker.}
+      \resumeItem{Developed internal API routes to support dynamic server coordination, data rebalancing, and Bash scripts to automate setup/teardown processes to \textbf{improve development efficiency by 30\%}.}
+      \resumeItem{Utilized Goroutines for concurrency when handling client and internal HTTP requests for system communication.}
+    \resumeItemListEnd
+
+    \resumeSubheading{Machine Learning Engineer}{September 2020 -- August 2021}{Applied Machine Learning Lab}{Santa Cruz, CA}
+      \resumeItemListStart
+        \resumeItem{Led the design and training efforts of various CNN model architectures for time-series data with PyTorch.}
+        \resumeItem{Achieved \textbf{95\% accuracy} by tuning machine learning models with hyperparameter optimization.}
+        \resumeItem{Distributed model training with PyTorch DDP in a Kubernetes GPU cloud for a \textbf{50\% reduction in training time}.}
+      \resumeItemListEnd
+  
+    \resumeSubheading{Frontend Software Engineer}{July 2020 -- September 2020}{Resilient Renewable Efficient Energy Systems}{Santa Cruz, CA}
+      \resumeItemListStart
+        \resumeItem{Built a registration UI using React, JavaScript, and AWS S3 for an IoT device with hardware and product teams.}
+        \resumeItem{Coordinated end to end integration with backend services on AWS EC2 to ensure smooth device onboarding.}
+        \resumeItem{Optimized data handling and client-side input validation to \textbf{raise user experience and accessibility scores by 17\%} based on Google Lighthouse audits.}
+      \resumeItemListEnd
+  \resumeSubHeadingListEnd
+
+%-----------PROJECTS-----------
+\section{Projects}
+  \resumeSubHeadingListStart
+    \resumeProjectHeading{\textbf{Bookstore Management Service} $|$ \emph{GitHub, Go, Gin, PostgreSQL}}{}
+      \resumeItemListStart
+        \resumeItem{Developed a RESTful HTTP API in Go with CRUD functionality for a bookstore to manage books, orders, and users.}
+        \resumeItem{Integrated PostgreSQL with migrations for data storage and secured API routes with JWT authentication cookies.}
+        \resumeItem{Facilitated consistent builds and workflows with Docker and GitHub CI/CD to containerize, test, and deploy.}
+      \resumeItemListEnd
+  \resumeSubHeadingListEnd
+
+  \resumeSubHeadingListStart
+    \resumeProjectHeading{\textbf{JuiceFS} $|$ \emph{AWS EC2, AWS S3, GitHub, Go, PostgreSQL, Python}}{}
+      \resumeItemListStart
+        \resumeItem{Extended an open source, distributed file system to support a new object storage API to enhance performance in large-scale distributed environments.}
+        \resumeItem{Implemented a storage interface in Go that resulted in \textbf{up to 14\% improvement in read/write metrics} for larger files using AWS and PostgreSQL.}
+        \resumeItem{Automated performance tests in Python with a dual benchmarking workflow to collect data and validate the custom storage backend.}
+      \resumeItemListEnd
+  \resumeSubHeadingListEnd
+
+  % \resumeSubHeadingListStart
+  %   \resumeProjectHeading{\textbf{Connect4 Artificial Intelligence Agent} $|$ \emph{Python}}{}
+  %     \resumeItemListStart
+  %       \resumeItem{Developed an AI agent using heuristic evaluation to simulate strategic gameplay for multiple player configurations.}
+  %       \resumeItem{Programmed game state tracking and board evaluation algorithms to support turn-based decision-making.}
+  %       \resumeItem{Engineered gameplay framework to support modular AI, human, and random players for dynamic matchups.}
+  %     \resumeItemListEnd
+  % \resumeSubHeadingListEnd
+
+%-----------PROGRAMMING SKILLS-----------
+\section{Technical Skills}
+
+  \begin{itemize}[leftmargin=0.15in, label={}]
+    \small{\item{
+      \textbf{Languages}{: Assembly, C, C++, Go, HTML/CSS, Java, JavaScript, TypeScript, Python} \\
+      \textbf{Frameworks/Libraries}{: Agile, Gin, Keras, NumPy, PyTorch, React, TensorFlow, pandas, scikit-learn} \\
+      \textbf{Developer Tools}{: CI/CD, Docker, Git, Jira, Kubernetes, Linux, MySQL, PostgreSQL, OpenAPI, Slack, Swagger, Terraform}}}
+  \end{itemize}
+
+\end{document}

@@ -1,0 +1,218 @@
+%-------------------------
+% Resume in Latex
+% Author : Bidur Niroula
+% License : MIT
+%------------------------
+
+\documentclass[letterpaper,11pt]{article}
+
+\usepackage{latexsym}
+\usepackage[empty]{fullpage}
+\usepackage{titlesec}
+\usepackage{marvosym}
+\usepackage[usenames,dvipsnames]{color}
+\usepackage{verbatim}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+\usepackage{fancyhdr}
+\usepackage[english]{babel}
+\usepackage{tabularx}
+\usepackage{xcolor}
+\input{glyphtounicode}
+\usepackage{fontawesome}
+
+\pagestyle{fancy}
+\fancyhf{} % clear all header and footer fields
+\fancyfoot{}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+
+% Adjust margins
+\addtolength{\oddsidemargin}{-0.5in}
+\addtolength{\evensidemargin}{-0.5in}
+\addtolength{\textwidth}{1in}
+\addtolength{\topmargin}{-.5in}
+\addtolength{\textheight}{1.5in}
+
+\urlstyle{same}
+\raggedbottom
+\raggedright
+\setlength{\tabcolsep}{0in}
+
+% Sections formatting
+\titleformat{\section}{
+  \vspace{-2pt}\scshape\raggedright\large
+}{}{0em}{}[\color{black}\titlerule \vspace{0pt}]
+
+% Ensure that generate pdf is machine readable/ATS parsable
+\pdfgentounicode=1
+
+%-------------------------
+% Custom commands
+\newcommand{\resumeItem}[1]{
+  \item\small{
+    {#1 \vspace{-1pt}}
+  }
+}
+
+\newcommand{\resumeSubheading}[4]{
+  \vspace{-2pt}\item
+    \begin{tabular*}{0.97\textwidth}[t]{l@{\extracolsep{\fill}}r}
+      \textbf{#1} & #2 \\
+      \textit{\small#3} & \textit{\small #4} \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeSubSubheading}[4]{
+    \item
+    \begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
+      \textit{\small#1} & \textit{\small #2} \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeProjectHeading}[2]{
+    \item
+    \begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
+      \small#1 & #2 \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeSubItem}[1]{\resumeItem{#1}\vspace{-4pt}}
+
+\renewcommand\labelitemii{$\vcenter{\hbox{\tiny$\bullet$}}$}
+
+\newcommand{\resumeSubHeadingListStart}{\begin{itemize}[leftmargin=0.15in, label={}]}
+\newcommand{\resumeSubHeadingListEnd}{\end{itemize}}
+
+\newcommand{\resumeItemListStart}{\begin{itemize}}
+\newcommand{\resumeItemListEnd}{\end{itemize}\vspace{-7pt}}
+
+%-------------------------------------------
+%%%%%%  RESUME STARTS HERE  %%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+\begin{document}
+
+%----------HEADER SETTINGS----------
+\def \emailicon {\faEnvelope}
+\def \emaillink {mailto:[email redacted]}
+\def \emailtext {[email redacted]}
+\def \linkedinicon {\faLinkedin}
+\def \linkedinlink {https://www.linkedin.com/in/B-niroula}
+\def \linkedintext {B-niroula}
+\def \githubicon {\faGithub}
+\def \githublink {https://github.com/B-niroula}
+\def \githubtext {B-niroula}
+\def \websiteicon {\faGlobe}
+\def \websitelink {https://www.bidur.xyz}
+\def \websitetext {bidur.xyz}
+\def \phoneicon {\faPhone}
+\def \phonelink {tel:[phone redacted]}
+\def \phonetext {[phone redacted]}
+
+\definecolor{LinkColor}{HTML}{3e70bb}
+
+\def \linkedin {\linkedinicon\hspace{4pt}\textcolor{LinkColor}{\href{\linkedinlink}{\linkedintext}}}
+\def \email {\emailicon\hspace{4pt}\textcolor{LinkColor}{\href{\emaillink}{\emailtext}}}
+\def \github {\githubicon \hspace{4pt}\textcolor{LinkColor}{\href{\githublink}{\githubtext}}}
+\def \website {\websiteicon\hspace{4pt}\textcolor{LinkColor}{\href{\websitelink}{\websitetext}}}
+\def \phone {\phoneicon\hspace{4pt}\textcolor{LinkColor}{\href{\phonelink}{\phonetext}}}
+
+\begin{center}
+    \textbf{\Huge \scshape Bidur Niroula} \\ \vspace{4pt}
+    {\phone} \hspace{0.15em} $|$ \hspace{0.15em} {\email} \hspace{0.15em} $|$ \hspace{0.15em} {\website} \hspace{0.15em} $|$ \hspace{0.15em} {\linkedin} \hspace{0.15em} $|$ \hspace{0.15em} {\github}
+\end{center}
+
+%-----------EDUCATION-----------
+\section{Education}
+  \resumeSubHeadingListStart
+    \resumeSubheading
+      {University of Texas at El Paso}{Jan 2024 - May 2026 (Expected)}
+      {Master of Science in Computer Science}{El Paso, TX}
+      \resumeItemListStart
+        \resumeItem{\textbf{Courses:} Advanced Algorithms, Software Reverse Engineering, Computer Security, Artificial Intelligence}
+      \resumeItemListEnd
+    
+    \resumeSubheading
+      {Jacobs University Bremen}{Sep 2020 - June 2023}
+      {Bachelor of Science in Computer Science}{Bremen, Germany}
+      \resumeItemListStart
+        \resumeItem{\textbf{Leadership:} Member of the Undergraduate Student Government}
+        \resumeItem{\textbf{Scholarship:} Merit-based full-tuition scholarship; DAAD RISE Worldwide Scholarship}
+      \resumeItemListEnd
+  \resumeSubHeadingListEnd
+
+%-----------PROGRAMMING SKILLS-----------
+\section{Skills}
+ \begin{itemize}[leftmargin=0.15in, label={}]
+    \small{\item{
+     \textbf{Frontend:} \hspace{0.3cm}{React.js, HTML5, CSS3, JavaScript, TypeScript, Redux} \\
+     \textbf{Backend:} \hspace{0.45cm}{Node.js, Java, Python, REST APIs} \\
+     \textbf{Cloud \& Tools:} \hspace{0.05cm}{AWS Lambda, AWS SNS, AWS SQS, Docker, GraphQL} \\
+     \textbf{Databases:} \hspace{0.3cm}{SQL, MySQL, MongoDB, DynamoDB}
+     }}
+ \end{itemize}
+
+%-----------EXPERIENCE-----------
+\section{Experience}
+  \resumeSubHeadingListStart
+    \resumeSubheading
+      {University of Texas at El Paso}{July 2025 - Present}
+      {Graduate Research Assistant}{El Paso, TX}
+      \resumeItemListStart
+        \resumeItem{Conducting a comprehensive Systematization of Knowledge (SoK) on verifiable machine unlearning, critically analyzing the security guarantees and computational tradeoffs of state-of-the-art protocols}
+        \resumeItem{Investigating the application of Zero-Knowledge Proofs (ZKPs) as a Proof-of-Training mechanism, evaluating the feasibility and vulnerabilities of cryptographic certificates for fast unlearning}
+      \resumeItemListEnd
+    
+    \resumeSubheading
+      {University of Texas at El Paso}{Jan 2024 - May 2025}
+      {Teaching Assistant}{El Paso, TX}
+      \resumeItemListStart
+        \resumeItem{Assisted in the instruction of Advanced Object Oriented Programming in Spring 2024 with the course being delivered in Java}
+        \resumeItem{Assisted in the instruction of Programming Language Concepts to 110 junior undergraduate students, with the course being delivered in PHP, Dart, Haskell, and Prolog}
+      \resumeItemListEnd
+    
+    \resumeSubheading
+      {Siemens}{Sep 2022 - Feb 2023}
+      {Working Student}{Munich, Germany}
+      \resumeItemListStart
+        \resumeItem{Led the frontend development of a React.js dashboard for a security report analysis application, focusing on user interaction and visual enhancements}
+        \resumeItem{Integrated RESTful APIs for dynamic data retrieval and employed Redux for state management}
+        \resumeItem{Utilized Git and GitHub for version control and collaborated with team members on code reviews and feature implementations}
+      \resumeItemListEnd
+    
+    % \resumeSubheading
+    %   {Universidade de Coimbra}{June 2022 - Aug 2022}
+    %   {Research Assistant Intern (DAAD RISE Worldwide Scholar)}{Coimbra, Portugal}
+    %   \resumeItemListStart
+    %     \resumeItem{Investigated motor function impairment in Autism Spectrum Disorder patients by collecting EEG datasets and 3D mapping patient motion using twelve infrared cameras}
+    %     \resumeItem{Processed EEG data using Independent Component Analysis (ICA) and synchronized it with corresponding physical activity data to enable in-depth analysis}
+    %   \resumeItemListEnd
+  \resumeSubHeadingListEnd
+
+%-----------CERTIFICATIONS-----------
+\section{Certifications}
+ \begin{itemize}[leftmargin=0.15in, label={}]
+    \small{\item{
+     \textbf{AWS Solutions Architect - Associate} \hspace{0.2cm}{(Credly: bidur-niroula)}
+     }}
+ \end{itemize}
+
+%-----------PROJECTS-----------
+\section{Projects}
+    \resumeSubHeadingListStart
+      \resumeProjectHeading
+          {\textbf{AI Translator SaaS Application} $|$ \emph{Next.js, Firebase, Stripe, MySQL}}{}
+          \resumeItemListStart
+            \resumeItem{Developed a multilingual SaaS translator app integrating Firebase for real-time translations, Stripe for subscription payments, and Next.js for frontend development}
+            \resumeItem{Implemented a full-stack system with MySQL as the backend database, enabling search capabilities and movie management}
+          \resumeItemListEnd
+      
+      \resumeProjectHeading
+          {\textbf{COVID-19 App for Contact Person Tracking} $|$ \emph{JavaScript, Python, Flask, MySQL}}{}
+          \resumeItemListStart
+            \resumeItem{Developed a web application to monitor and archive COVID-19 infections in specific locations, incorporating a QR code-based user sign-in system for tracking and evaluating movements}
+            \resumeItem{Utilized vanilla JavaScript, Python (Flask framework), and MySQL for complete backend development}
+          \resumeItemListEnd
+    \resumeSubHeadingListEnd
+
+\end{document}

@@ -1,0 +1,205 @@
+\documentclass[letterpaper,11pt]{article}
+
+\usepackage{latexsym}
+\usepackage[empty]{fullpage}
+\usepackage{titlesec}
+\usepackage{marvosym}
+\usepackage[usenames,dvipsnames]{color}
+\usepackage{verbatim}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+\usepackage{fancyhdr}
+\usepackage[english]{babel}
+\usepackage{tabularx}
+\input{glyphtounicode}
+
+
+%----------FONT OPTIONS----------
+% sans-serif
+% \usepackage[sfdefault]{FiraSans}
+% \usepackage[sfdefault]{roboto}
+% \usepackage[sfdefault]{noto-sans}
+% \usepackage[default]{sourcesanspro}
+
+% serif
+% \usepackage{CormorantGaramond}
+% \usepackage{charter}
+
+
+\pagestyle{fancy}
+\fancyhf{} % clear all header and footer fields
+\fancyfoot{}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+
+% Adjust margins
+\addtolength{\oddsidemargin}{-0.5in}
+\addtolength{\evensidemargin}{-0.5in}
+\addtolength{\textwidth}{1in}
+\addtolength{\topmargin}{-.5in}
+\addtolength{\textheight}{1.0in}
+
+\urlstyle{same}
+
+\raggedbottom
+\raggedright
+\setlength{\tabcolsep}{0in}
+
+% Sections formatting
+\titleformat{\section}{
+  \vspace{-4pt}\scshape\raggedright\large
+}{}{0em}{}[\color{black}\titlerule \vspace{-5pt}]
+
+% Ensure that generate pdf is machine readable/ATS parsable
+\pdfgentounicode=1
+
+%-------------------------
+% Custom commands
+\newcommand{\resumeItem}[1]{
+  \item\small{
+    {#1 \vspace{-2pt}}
+  }
+}
+
+\newcommand{\resumeSubheading}[4]{
+  \vspace{-2pt}\item
+    \begin{tabular*}{0.97\textwidth}[t]{l@{\extracolsep{\fill}}r}
+      \textbf{#1} & #2 \\
+      \textit{\small#3} & \textit{\small #4} \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeSubSubheading}[2]{
+    \item
+    \begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
+      \textit{\small#1} & \textit{\small #2} \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeProjectHeading}[2]{
+    \item
+    \begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
+      \small#1 & #2 \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeSubItem}[1]{\resumeItem{#1}\vspace{-4pt}}
+
+\renewcommand\labelitemii{$\vcenter{\hbox{\tiny$\bullet$}}$}
+
+\newcommand{\resumeSubHeadingListStart}{\begin{itemize}[leftmargin=0.15in, label={}]}
+\newcommand{\resumeSubHeadingListEnd}{\end{itemize}}
+\newcommand{\resumeItemListStart}{\begin{itemize}}
+\newcommand{\resumeItemListEnd}{\end{itemize}\vspace{-5pt}}
+
+%-------------------------------------------
+%%%%%%  RESUME STARTS HERE  %%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+
+\begin{document}
+
+%----------HEADING----------
+\begin{center}
+    \textbf{\Huge \scshape Aditya Saini} \\ \vspace{1pt}
+    \small [phone redacted] $|$ \href{mailto:[email redacted]}{\underline{[email redacted]}} $|$
+    \href{https://linkedin.com/in/adityavsaini}{\underline{linkedin.com/in/adityavsaini}} $|$
+    \href{https://github.com/Saini-01}{\underline{github.com/Saini-01}} $|$
+    \href{https://sunnyv.surge.sh}{\underline{sunnyv.surge.sh}}
+\end{center}
+
+
+%-----------EDUCATION-----------
+\section{Education}
+  \resumeSubHeadingListStart
+    \resumeSubheading
+      {Purdue University}{West Lafayette, IN}
+      {B.S. Computer Science (Systems Programming)}{Expected Graduation: May 2028}
+    \item{\small Relevant Coursework: Linear Algebra, Multivariate Calculus, Data Structures \& Algorithms, Discrete Mathematics, Computer Architecture, Programming in C, Object-Oriented Programming}
+  \resumeSubHeadingListEnd
+
+
+%-----------EXPERIENCE-----------
+\section{Experience}
+  \resumeSubHeadingListStart
+
+    \resumeSubheading
+      {Robotic Safety Research Assistant}{January 2026 -- Present}
+      {PurSec, Purdue Computer Science}{West Lafayette, IN}
+      \resumeItemListStart
+        \resumeItem{Researched safety of multimodal LLMs controlling embodied agents, formulating attack methods to create physical harm from benign individual steps for over 20 individual attacks spanning 8 different physical attack categories}
+        \resumeItem{Created a dual-brain verification method to measure defensive success, consisting of RoboGuard LTL verification and the ASIMOV constitution checks running on GPT-4o to allow for quicker verifications for each attack}
+        \resumeItem{Built a closed-loop harness through a state machine in Python that returns updated scene state and full action history to the verifier after every robot step, gating each proposed action on both safety brains before execution}
+        \resumeItem{Built the Python simulation/eval pipeline using AI2-THOR rendering, Pillow + FFmpeg video output, and a Dockerized Ubuntu 22.04 + Xvfb headless harness for reproducible runs on machines with or without displays}
+    \resumeItemListEnd
+
+    \resumeSubheading
+      {Embedded Engineer}{Sep. 2025 -- Present}
+      {Purdue Electric Racing}{West Lafayette, IN}
+      \resumeItemListStart
+        \resumeItem{Designed and implemented the driver-facing dashboard UI for the Electric Racing competition vehicle on a Nextion HMI display using Nextion Editor, authoring all screen graphics for live telemetry, fault codes, and sensor data}
+        \resumeItem{Wrote embedded C on an STM32F4 (ARM Cortex-M4) driving 6+ dashboard screens and button-mapped page transitions over UART, mapping CAN fault codes to prioritized driver alerts}
+        \resumeItem{Rewrote the display command queue from fixed-width slots to a packed byte-level ring buffer, eliminating padding on the UART stream and fixing intermittent dropped commands on the Nextion dashboard display}
+    \resumeItemListEnd
+
+    \resumeSubheading
+      {Build President \& Programming Captain}{September 2021 -- August 2025}
+      {FRC Team 2554 - The Warhawks}{Edison, NJ}
+      \resumeItemListStart
+        \resumeItem{Led 60+ students as Build President to District Championships after 18 years, earning 3 regional awards.}
+        \resumeItem{Built a CUDA-accelerated OpenCV vision pipeline in Python for AprilTag detection, improving autonomous positioning accuracy by 66\%, leading to a larger scoring volume with greater scoring efficiency.}
+        \resumeItem{Fabricated a custom 30-button robot controller using a PSoC microcontroller, writing custom embedded C firmware for continuous input polling to ensure reliable driver input under competition conditions}
+        \resumeItem{Diagnosed and resolved cross-system hardware failures across CAN bus-chained motor controllers and sensors}
+        \resumeItem{Designed robot subsystems in Onshape through successive prototyping cycles, including the intake and drivetrain}
+    \resumeItemListEnd
+
+  \resumeSubHeadingListEnd
+
+
+%-----------PROJECTS-----------
+\section{Projects}
+    \resumeSubHeadingListStart
+    \resumeProjectHeading{\textbf{Memory Copier} $|$ \emph{SystemVerilog, RTL Design, Verification}}{July 2026}
+    \resumeItemListStart
+      \resumeItem{Designed a byte-addressed memory copy controller (simple DMA) as a five-state Moore FSM that reads from a source address and writes to a destination address when a start signal goes high}
+      \resumeItem{Split combinational next-state and output logic from a clocked state register with asynchronous reset, and buffered read data in a register so it held stable across the read-to-write cycle}
+      \resumeItem{Verified copy correctness, memory handshake timing, and reset behavior with a SystemVerilog testbench}
+    \resumeItemListEnd
+      \resumeProjectHeading{\textbf{Aptum} $|$ \emph{TypeScript, Next.js, React, Supabase, OpenAI, KaTeX}}{July 2026 -- Present}
+      \resumeItemListStart
+        \resumeItem{Built an on-demand learning platform that generates a full course on any topic from a learner profile, with structured modules, long-form LaTeX notes, and MCQ practice flashcards per chapter}
+        \resumeItem{Generated syllabi with OpenAI structured JSON schemas scaled to depth and duration, then bulk-wrote LaTeX notes and quizzes for every chapter so the entire course is ready up front}
+        \resumeItem{Cached identical syllabi by SHA-256 profile hash, stored per-user courses in Supabase with RLS, and repaired JSON-corrupted LaTeX so chapter notes render math cleanly with KaTeX}
+      \resumeItemListEnd
+      \resumeProjectHeading{\textbf{gcstats} $|$ \emph{Python, SQLite, HTML}}{August 2026 -- Present}
+      \resumeItemListStart
+        \resumeItem{Built a local CLI that snapshots chat.db, decodes iMessage bodies, and nets out removed tapbacks using stdlib}
+        \resumeItem{Shipped an HTML dashboard of per-capita reaction rates, leaderboards, and who-reacts-to-who tapback matrices}
+      \resumeItemListEnd
+      \resumeProjectHeading{\textbf{Tava} $|$ \emph{Python, TypeScript, OpenAI, Firebase, React Native}}{September 2025}
+      \resumeItemListStart
+        \resumeItem{Built AI-powered search and swipe-based matching to recommend collaborators for student project ideas, ranking candidates by shared interests via LLM-assisted retrieval. Includes an interactive, visual node-edge graph for direct and secondary connections.}
+      \resumeItemListEnd
+      \resumeProjectHeading{\textbf{Natural Language Shell} $|$ \emph{C, POSIX, Python, Bash, OpenRouter, OpenAI API}}{June 2025 -- January 2026}
+      \resumeItemListStart
+        \resumeItem{Built NLSH, a custom Unix shell in C with process management, tokenization, and built-ins (cd, help, exit)}
+        \resumeItem{Added natural-language command translation via Python: phrase mappings for common queries, LLM fallback through OpenRouter/DeepSeek when no match exists}
+        \resumeItem{Bridged C and Python with popen, OS-aware prompts, and a Bash installer that puts the shell on PATH}
+      \resumeItemListEnd
+    \resumeSubHeadingListEnd
+
+
+%-----------PROGRAMMING SKILLS-----------
+\vspace{-4pt}
+\section{Technical Skills}
+ \begin{itemize}[leftmargin=0.15in, label={}]
+    \small{\item{
+      \textbf{Languages}{: Python, C, C++, Java, SQL, TypeScript, JavaScript, SystemVerilog, Verilog, RISC-V assembly} \\
+      \textbf{Libraries/APIs}{: OpenAI API, OpenCV, Firebase, Expo, React Native, Mapbox} \\
+      \textbf{Tools}{: Git/GitHub, Linux, CUDA, Docker, AWS EC2, Makefiles, GCC, Cursor, Claude Code} \\
+      \textbf{Hardware/EDA}{: Jetson Orin Nano, STM32, STM32CubeIDE, Cadence Genus, Cadence Innovus, OpenLane, LTspice, FPGA synthesis \& timing, RTL verification}
+    }}
+ \end{itemize}
+
+
+%-------------------------------------------
+\end{document}

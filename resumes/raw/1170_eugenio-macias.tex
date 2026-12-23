@@ -1,0 +1,139 @@
+\documentclass[10.5pt]{article}
+\usepackage[margin=0.5in, top=0.42in]{geometry} % Reduced top margin
+\usepackage{enumitem}
+\usepackage{titlesec}
+\usepackage{parskip}
+\pagenumbering{gobble}
+
+% Custom hyperlink color (mylinkcolor = dark reddish-maroon)
+\usepackage[dvipsnames]{xcolor}
+\definecolor{mylinkcolor}{HTML}{8A2C3F}
+\usepackage[colorlinks=true, urlcolor=mylinkcolor]{hyperref}
+
+% Font Awesome for icons
+\usepackage{fontawesome5}
+
+% Bulletpoint and spacing tuning
+\setlist[itemize]{leftmargin=15pt, itemsep=0.5pt, topsep=0pt, parsep=0pt, label=\raisebox{0.25ex}{\tiny$\bullet$}} % smaller bullets
+
+% Smaller section titles
+\titleformat{\section}{\normalsize\bfseries}{}{0em}{}
+\titlespacing{\section}{0pt}{2pt}{1pt}
+
+\begin{document}
+
+% ===== HEADER =====
+\begin{center}
+    {\Large \textbf{Eugenio D. Macias}} \\
+    \makebox[\linewidth][c]{%
+  \faEnvelope\ \href{mailto:[email redacted]}{[email redacted]} \textbar\ 
+  \faPhone\ [phone redacted] \textbar\ 
+  \faLinkedin\ \href{https://www.linkedin.com/in/eugenio-macias/}{LinkedIn} \textbar\ 
+  \faGlobe\ \href{https://eugenio-macias.github.io}{Personal Portfolio}%
+}
+\end{center}
+\vspace{1pt}
+\section*{\fontsize{11.5pt}{13pt}\selectfont\bfseries\MakeUppercase EDUCATION}
+\vspace{2pt}
+\hrule
+\vspace{1pt}
+\textbf{Brown University} \quad \textit{GPA: 4.0} \hfill Providence, RI \textbar\ \textit{May 2026} \\
+\textit{B.S. Applied Mathematics--Computer Science} \textbf{(Honors)}, \textit{B.A. Mathematics} \\[4pt]
+\textbf{United World College} (UWC) -- \textit{IB Diploma} \hfill Mostar, Bosnia \& Herzegovina \textbar\ \textit{May 2022}
+
+\vspace{2pt}
+\section*{\fontsize{11.5pt}{13pt}\selectfont\bfseries\MakeUppercase EXPERIENCE}
+\vspace{2pt}
+\hrule
+\vspace{1pt}
+% ---- Brown University ----
+\textbf{Brown University}, \textit{Karniadakis Lab} -- \textbf{Undergraduate Research Assistant} \hfill Providence, RI \textbar\ \textit{Jan 2026 -- Present} \\
+\textit{(\textbf{Python}, \textbf{PyTorch}, \textbf{PINNs}, \textbf{L-BFGS-B}, \textbf{SSBroyden}, \textbf{Adam}, \textbf{JAX})} \hfill \href{https://github.com/eugenio-macias/DRP-Cahn-Hilliard-PINN}{\faGithub\ \texttt{DRP-Cahn-Hilliard-PINN}} \textbar\ \href{https://eugenio-macias.github.io/DRP_paper.pdf}{\faFilePdf\ \texttt{Paper}} \vspace{-7pt}
+\begin{itemize}
+  \item Benchmarked \textbf{self-scaled quasi-Newton} optimizers (\textbf{SSBroyden} variants, \textbf{L-BFGS-B}) vs.\ \textbf{Adam} for \textbf{PINNs} on the 2D \textbf{Cahn--Hilliard} 4th-order phase-field \textbf{PDE}; best $\varepsilon_{L_2} = 0.258$ on $64^2$ grid (\textbf{SSBroyden2})
+  \item Ran 100+ experiments across 53 configurations and 3 seeds; analyzed \textbf{loss landscape geometry}, \textbf{convergence rates}, and curvature alignment of quasi-Newton \textbf{Hessian} approximations
+\end{itemize}
+\textbf{Citi} -- \textbf{Quantitative Analyst Intern}: \textit{Equity Derivatives} \hfill NYC \textbar \textit{Jun 2025 -- Aug 2025} \vspace{-7pt}
+\begin{itemize}
+  \item Automated \textbf{pricing diagnostics} in a \textbf{Python}--\textbf{C++} interface for \textbf{exotic derivatives} across EMEA, NAM, APAC books
+  \item Validated live \textbf{fair values} and \textbf{Greeks} via \textbf{stochastic/local vol} \textbf{MC} and \textbf{PDE} solvers; accelerated runtime by \textbf{2.5x}
+  \item Obtained \textbf{1\textsuperscript{st} place} (540+ participants) in Citi's firmwide \textbf{ML Competition} and \textbf{2\textsuperscript{nd}} in internal \textbf{market-making} challenge
+  \item \textbf{LightGBM}+\textbf{DART}+\textbf{SHAP} with \textbf{Bayesian optimization} on 6M+ exotics notes; \textbf{Swish NNs} achieving lowest \textbf{MSE}
+\end{itemize}
+\textbf{Brown University} -- \textbf{Undergraduate Teaching Assistant} \hfill Providence, RI \textbar \textit{Aug 2025 -- Present} \vspace{-7pt}
+\begin{itemize}
+  \item \textit{APMA 1200 -- Operations Research} (Jan 2026--Present): \textbf{Markov chains}, \textbf{Poisson processes}, \textbf{Martingales}, \textbf{Brownian motion}
+  \item \textit{MATH 100 -- Calculus II} (Aug--Dec 2025): integration, sequences \& series, \textbf{Taylor expansions}, \textbf{multivariable calculus}
+\end{itemize}
+\textbf{D. E. Shaw \& Co.} -- \textit{Latitude Fellowship} \hfill NYC \textbar \textit{Apr 2024 -- May 2024} \vspace{-7pt}
+\begin{itemize}
+  \item Built airline sector revenue forecast via \textbf{multivariate time-series regression} in \textbf{Python}; achieved $R^2 = 0.87$ on hold-out test set
+  \item Explored \textbf{alpha-generating signals} and \textbf{execution latency} effects for \textbf{equities} and \textbf{ETFs}
+\end{itemize}
+\textbf{Buddywise AI} -- \textit{Founder's Associate Intern} \hfill Berlin, Germany \textbar \textit{May 2023 -- Jul 2023} \vspace{-7pt}
+\begin{itemize}
+  \item Researched and optimized datasets for \textbf{ML pipelines} in safety-critical \textbf{computer vision}; reduced processing time by \textbf{35\%}
+  \item Secured \$50,000 in Mixpanel credits; improved \textbf{A/B testing} and UI \textbf{KPI} visibility by \textbf{40\%}
+\end{itemize}
+\vspace{1pt}
+\section*{\fontsize{11.5pt}{13pt}\selectfont\bfseries\MakeUppercase PROJECTS \hfill \normalsize \href{https://eugenio-macias.github.io/projects}{\faGlobe\ Projects}}
+\vspace{2pt}
+\hrule
+\vspace{1pt}
+\textbf{Honors Senior Thesis}: \textbf{\textit{Weak-Form PDE Discovery for Stochastic Collective Dynamics}} \textit{(Python, PyTorch, JAX, SciPy)} \\
+\textit{Advisor: Prof. Bjorn Sandstede} \hfill \href{https://github.com/eugenio-macias/wsindy-manifold}{\faGithub\ \texttt{wsindy-manifold}} \textbar\ \href{https://eugenio-macias.github.io/Thesis.pdf}{\faFilePdf\ \texttt{Thesis}} \vspace{-7pt}
+\begin{itemize}
+  \item Applied \textbf{WSINDy} to discover interpretable coupled PDEs for macroscopic density evolution from noisy Vicsek-alignment + Morse attraction--repulsion trajectories; sparsity via MSTLS, integration via ETDRK4
+  \item Benchmarked against equation-free ROMs: FFT-aligned snapshots compressed by POD, evolved in latent space by \textbf{MVAR} and \textbf{LSTM}; evaluated across 7 dynamical regimes, 4 IC families, and multiple noise levels
+\end{itemize}
+\textbf{RL Research: Curiosity-Driven Transfer in ProcGen} \textit{(Python, PyTorch, PPO, ICM, RND, CFN)} \\
+\textit{Advisor: Prof. George Konidaris} \hfill \href{https://github.com/harshitaggarwal01/TransferRL}{\faGithub\ \texttt{TransferRL}} \textbar\ \href{https://eugenio-macias.github.io/Reintegrating_AI_Course__Curiosity_Driven_Transfer_Learning___Final_Paper.pdf}{\faFilePdf\ \texttt{Paper}} \vspace{-7pt}
+\begin{itemize}
+  \item Factorial sweep over four intrinsic signals (ICM, RND, CFN, NLL-Surprise) augmenting \textbf{PPO} with IMPALA-CNN on \textbf{ProcGen}; normalization (clip/RMS) and $\eta \in \{0.001\text{--}0.05\}$ as primary experimental variables
+  \item Zero-shot and fine-tuned transfer; dynamics-aware vs.\ coverage-only signals, 40\% cutoff, VLM-guided (CLIP) reward
+\end{itemize}
+\textbf{Hamiltonian \& Symplectic NNs for Charged Particle Dynamics} \textit{(PINNs, SympNets, PyTorch)} \hfill \href{https://eugenio-macias.github.io/assets/files/electron_dynamics_DL.pdf}{\faFilePdf\ \texttt{Paper}} \vspace{-7pt}
+\begin{itemize}
+  \item Poisson NNs with PDE residual loss learn Hamiltonian structure in EM fields; sub-0.007 MSE, 2\% parameter recovery
+  \item SympNets via Lie-Darboux transforms learn symplectomorphisms from trajectories, preserving phase-space volume
+\end{itemize}
+\textbf{Market-Neutral Long-Short Equity Strategy} \textit{(Python, Scikit-Learn, Pandas)} \hfill \href{https://eugenio-macias.github.io/ECON_1750_PCA\%20(1).pdf}{\faFilePdf\ \texttt{Paper}} \vspace{-7pt}
+\begin{itemize}
+  \item PCA factor decomposition on 5{,}000 equities; OLS idiosyncratic alpha residuals; dollar-neutral long-short top/bottom quintile; Sharpe 2.12 out-of-sample
+\end{itemize}
+\textbf{Research Paper}: Fourier Analysis and Laplace's Equation \textit{(LaTeX)} \hfill \href{https://eugenio-macias.github.io/assets/files/Extended_Essay.pdf}{\faFilePdf\ \texttt{Paper}} \vspace{-7pt}
+\begin{itemize}
+  \item Fourier series for Laplace's 2D BVP; four Dirichlet configs; $L^2$ convergence \& truncation error analysis (50 pp.)
+\end{itemize}
+\vspace{1pt}
+\section*{\fontsize{11.5pt}{13pt}\selectfont\bfseries\MakeUppercase AWARDS}
+\vspace{2pt}
+\hrule
+\vspace{1pt}
+\begin{minipage}[t]{0.48\linewidth}
+\begin{itemize}[itemsep=1pt]
+  \item \textbf{Shelby Davis Scholar}: Full tuition, Brown
+  \item \textbf{Sprint Award}: \$7,000 research internship grant
+  \item \textbf{Citadel} Invitational Terminal 2024
+  \item \textbf{Point72 \& Correlation1}: Data Scholar 2024
+\end{itemize}
+\end{minipage}
+\hfill
+\begin{minipage}[t]{0.48\linewidth}
+\begin{itemize}[itemsep=1pt]
+  \item \textbf{Sigma Xi}: Invited Member, Research Honor Society
+  \item \textbf{Bridgewater Associates}: Investment Immersion 2024
+  \item \textbf{PUTNAM 2024}: top 20\% nationwide
+  \item \textbf{IYMC}: Silver Medalist, Mathematics
+\end{itemize}
+\end{minipage}
+\vspace{1pt}
+\section*{\fontsize{11.5pt}{13pt}\selectfont\bfseries\MakeUppercase SKILLS \& INTERESTS \hfill \normalsize \faIcon{external-link-alt}\ \href{https://eugenio-macias.github.io/notes}{\textbf{\small Math Notes}}}
+\vspace{2pt}
+\hrule
+\vspace{1pt}
+\textbf{Skills}: Exceptional quantitative intuition, rapid mental arithmetic \& probabilistic reasoning; \textbf{AI-augmented} research workflows; competitive chess (\textbf{2070} ELO, top 1\%); strong cross-disciplinary pattern recognition \\
+\textbf{Languages}: Spanish (\textbf{Native}), English (\textbf{Native}), German (\textbf{B1} --- Intermediate), French (\textbf{A2} --- Elementary) \\
+\textbf{Interests}: \href{https://eugenio-macias.github.io/music-repertoire}{Classical Guitar} (\textbf{3\textsuperscript{rd}} National, Mexico), Running (\textbf{5} marathons), Travel (\textbf{45} countries), Asian food
+
+\end{document}

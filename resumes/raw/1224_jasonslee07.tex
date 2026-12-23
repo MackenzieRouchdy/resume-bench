@@ -1,0 +1,268 @@
+\documentclass[letterpaper,11pt]{article}
+
+\usepackage{latexsym}
+\usepackage[empty]{fullpage}
+\usepackage{titlesec}
+\usepackage{marvosym}
+\usepackage[usenames,dvipsnames]{color}
+\usepackage{verbatim}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+\usepackage{fancyhdr}
+\usepackage[english]{babel}
+\usepackage{tabularx}
+\usepackage{comment}
+\input{glyphtounicode}
+
+
+%----------FONT OPTIONS----------
+% sans-serif
+% \usepackage[sfdefault]{FiraSans}
+% \usepackage[sfdefault]{roboto}
+% \usepackage[sfdefault]{noto-sans}
+% \usepackage[default]{sourcesanspro}
+
+% serif
+% \usepackage{CormorantGaramond}
+% \usepackage{charter}
+
+
+\pagestyle{fancy}
+\fancyhf{} % clear all header and footer fields
+\fancyfoot{}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+
+% Adjust margins
+\addtolength{\oddsidemargin}{-0.70in}
+\addtolength{\evensidemargin}{-0.70in}
+\addtolength{\textwidth}{1.4in}
+\addtolength{\topmargin}{-.6in}
+\addtolength{\textheight}{1.288in} %1.288 gives 0.4 margin size for top and bottom
+
+\urlstyle{same}
+
+\raggedbottom
+\raggedright
+\setlength{\tabcolsep}{0in}
+
+% Sections formatting
+\titleformat{\section}{
+  \vspace{-4pt}\scshape\raggedright\large
+}{}{0em}{}[\color{black}\titlerule \vspace{-5pt}]
+
+% Ensure that generate pdf is machine readable/ATS parsable
+\pdfgentounicode=1
+
+%-------------------------
+% Custom commands
+\newcommand{\resumeItem}[1]{
+  \item\small{
+    {#1 \vspace{-2pt}}
+  }
+}
+
+\newcommand{\resumeSubheading}[4]{
+  \vspace{-2pt}\item
+    \begin{tabular*}{\textwidth}[t]{l@{\extracolsep{\fill}}r}
+      \textbf{#1} & #2 \\
+      \textit{\small#3} & \textit{\small #4} \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeSubSubheading}[2]{
+    \item
+    \begin{tabular*}{\textwidth}{l@{\extracolsep{\fill}}r}
+      \textit{\small#1} & \textit{\small #2} \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeProjectHeading}[2]{
+    \item
+    \begin{tabular*}{\textwidth}{l@{\extracolsep{\fill}}r}
+      \small#1 & #2 \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeSubItem}[1]{\resumeItem{#1}\vspace{-4pt}}
+
+\renewcommand\labelitemii{$\vcenter{\hbox{\tiny$\bullet$}}$}
+
+\newcommand{\resumeSubHeadingListStart}{\begin{itemize}[leftmargin=0in, label={}]}
+\newcommand{\resumeSubHeadingListEnd}{\end{itemize}}
+\newcommand{\resumeItemListStart}{\begin{itemize}[leftmargin=0.15in]} % can edit the space on left side of bullets
+\newcommand{\resumeItemListEnd}{\end{itemize}\vspace{-5pt}}
+
+%-------------------------------------------
+%%%%%%  RESUME STARTS HERE  %%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+
+\begin{document}
+
+%----------HEADING----------
+% \begin{tabular*}{\textwidth}{l@{\extracolsep{\fill}}r}
+%   \textbf{\href{http://sourabhbajaj.com/}{\Large Sourabh Bajaj}} & Email : \href{mailto:[email redacted]}{[email redacted]}\\
+%   \href{http://sourabhbajaj.com/}{http://www.sourabhbajaj.com} & Mobile : [phone redacted] \\
+% \end{tabular*}
+
+\begin{center}
+    \textbf{\Huge \scshape Jason Lee} \\ \vspace{4.5pt}
+    \small [phone redacted] $|$ {[email redacted]} $|$ 
+    \href{https://www.linkedin.com/in/lee-s-jason/}{\underline{linkedin.com/in/lee-s-jason}} $|$
+    \href{https://github.com/jasonslee07}{\underline{github.com/jasonslee07}} $|$
+    \href{https://jasonslee.com/}{\underline{jasonslee.com}} $|$
+    {U.S. Citizen}
+\end{center}
+
+
+%-----------EDUCATION-----------
+\section{Education}
+  \resumeSubHeadingListStart
+    \resumeSubheading
+      {University of Maryland $|$ \mdseries College Park, MD}{May 2028}
+      {B.S. in Computer Science and Mathematics, Minor in Business Analytics}{GPA: 3.97/4.00}
+      \item \small{\textbf{Relevant Coursework}{: Advanced Data Structures, Algorithms, Object-Oriented Programming, Parallel Computing, Computer Systems, Programming Languages, Data Science, Discrete Math, Statistics and Probability, Linear Algebra, MATLAB, Calculus}}
+  \resumeSubHeadingListEnd
+
+
+%-----------EXPERIENCE-----------
+\section{Experience}
+  \resumeSubHeadingListStart
+
+    % SWE Intern @ American Operator
+    \resumeSubheading
+      {Software Engineer Intern}{Jun 2026 -- Jul 2026}
+      {American Operator}{Austin, TX}
+      \resumeItemListStart
+        \resumeItem{Deployed a full-stack TypeScript dashboard with React, PostgreSQL, role-based access control, and company-specific KPIs}
+        \resumeItem{Built dlt and dbt pipelines to ingest data from 3 CRMs and 10 financial accounts into BigQuery and sync to Neon via Inngest}
+        \resumeItem{Automated weekly KPI emails across the portfolio, generating \$25,000+ in annual EBITDA and saving 200+ hours annually}
+        \resumeItem{Automated accounts payable with DeepInfra AI to parse invoice PDFs, match costs to jobs, and file 70+ bills per month}
+      \resumeItemListEnd
+      
+% -----------Multiple Positions Heading-----------
+%    \resumeSubSubheading
+%     {Software Engineer I}{Oct 2014 - Sep 2016}
+%     \resumeItemListStart
+%        \resumeItem{Apache Beam}
+%          {Apache Beam is a unified model for defining both batch and streaming data-parallel processing pipelines}
+%     \resumeItemListEnd
+%    \resumeSubHeadingListEnd
+%-------------------------------------------
+
+    % SWE Intern @ Easy Dynamics
+    \resumeSubheading
+      {Software Engineer Intern}{Jan 2026 -- Jan 2026}
+      {Easy Dynamics}{McLean, VA}
+      \resumeItemListStart
+        \resumeItem{Built an IT service desk agent in Copilot Studio, trained on SharePoint libraries, to resolve common employee IT questions}
+        \resumeItem{Created Power Automate flows and OAuth 2.0 (3LO) custom connectors to implement automated ticket creation via Jira’s API}
+        \resumeItem{Configured Azure Blob Storage and wrote PowerShell scripts to automate uploads of Jira ticket JSON files and attachments}
+        \resumeItem{Achieved a 27\% automated resolution rate and reduced average response time from 24 hours to under 10 seconds}
+      \resumeItemListEnd
+
+    % SWE @ Hack4Impact
+    \resumeSubheading
+      {Software Engineer}{Aug 2026 -- Present}
+      {Hack4Impact}{College Park, MD}
+      \resumeItemListStart
+        \resumeItem{Automated residency checks via the U.S. Census Geocoder API in TypeScript, saving staff 40+ hours of manual lookups/year}
+        \resumeItem{Built a tRPC + React barcode label pipeline on Firebase, letting admins print member IDs in under 10 sec vs.\ 5 min by hand}
+        \resumeItem{Shipped a React/Tailwind kiosk check-in flow (navbar, live clock, dropdowns, address popup), cutting check-in time by 40\%}
+      \resumeItemListEnd
+
+    % Research @ UMD
+    \resumeSubheading
+      {Quantum ML Undergraduate Researcher}{Aug 2025 -- Dec 2026}
+      {University of Maryland}{College Park, MD}
+      \resumeItemListStart
+        \resumeItem{Diagnosed a CPU-bound bottleneck in a JAX quantum GAN pipeline, cutting image-generation time 15x (30 to 2 hrs) per run}
+        \resumeItem{Shrank FRQI quantum GAN circuits from 192 to 28 two-qubit gates, cutting simulated IonQ hardware error 4x (33\% to 8\%)}
+        \resumeItem{Built a 72-job IonQ noise benchmark in Python/Qiskit showing 1K shots suffice, achieving a 90\% (\$11.5K) QPU cost cut}
+      \resumeItemListEnd
+
+    % TA @ UMD
+    \resumeSubheading
+      {Data Structures \& Algorithms Teaching Assistant}{Aug 2026 -- Present}
+      {University of Maryland}{College Park, MD}
+      \resumeItemListStart
+        \resumeItem{Lead weekly one-hour lectures for 100+ students on data structures, algorithms, system design, and asymptotic analysis}
+        \resumeItem{Designed 10 Python assignments, wrote test suites, graded 300+ student submissions, and conducted 40+ mock interviews}
+      \resumeItemListEnd
+
+\begin{comment}
+    % Tutor @ UMD
+    \resumeSubheading
+      {Computer Science Tutor}{Aug. 2026 -- Present}
+      {University of Maryland}{College Park, MD}
+      \resumeItemListStart
+        \resumeItem{Tutoring 1:1 for Object-Oriented Programming I \& II, Computer Systems, Discrete Structures, Programming Languages, and}
+        \resumeItem{Running weekly office hours supporting courses with 4,000+ combined enrollment, creating practice problems and exam review}
+      \resumeItemListEnd
+\end{comment}
+
+
+    % Student Ambassador @ Google
+    \resumeSubheading
+      {Student Ambassador}{Aug 2026 -- Present}
+      {Google}{College Park, MD}
+      \resumeItemListStart
+        \resumeItem{Hosted 15 campus events with 400+ total attendees, including 13 workshops teaching students how to use Google Gemini}
+        \resumeItem{Shared student prompts, use cases, and feedback with Google's marketing team to help improve Gemini and other AI products}
+      \resumeItemListEnd
+
+  \resumeSubHeadingListEnd
+
+
+%-----------PROJECTS-----------
+\section{Projects}
+    \resumeSubHeadingListStart
+
+      % Redress
+      \resumeProjectHeading
+          {\href{https://github.com/jasonslee07/redress}{\textbf{Redress}} $|$ \emph{2nd Place Winner, Patriot Games 250 Hackathon}}{}
+          \resumeItemListStart
+            \resumeItem{Full-stack React/TypeScript app where an AI agent helps citizens file complaints and pushes government agencies to respond}
+            \resumeItem{Automated case routing to agencies, emails via AgentMail, escalation of stalled cases, and SMS updates to citizens via Linq}
+            \resumeItem{Cuts constituents’ per-case time by 90\% (2 hrs to 10 min), saving a House office 40+ staff-hours/week at 30 cases/week}
+          \resumeItemListEnd
+      
+      % Sell4Impact
+      \resumeProjectHeading
+          {\href{https://github.com/jasonslee07/sell4impact}{\textbf{Sell4Impact}}}{}% $|$ \emph{list skills here}}{}
+          \resumeItemListStart
+            \resumeItem{Full-stack React/TypeScript marketplace for college students to buy/sell secondhand dorm decor sustainably and affordably}
+            \resumeItem{Integrated Firebase Auth, real-time Firestore inventory sync, role-based dashboards, search, cart, and Cloud Storage uploads}
+            \resumeItem{Offsets colleges’ \$192/student annual furnishing spend and 640 lb/student national furniture waste footprint via resale}
+          \resumeItemListEnd
+      
+\begin{comment}
+      % Gotcha!
+      \resumeProjectHeading
+          {\textbf{Gotcha!}}{}% $|$ \emph{list skills here}}{}
+          \resumeItemListStart
+            \resumeItem{Real-time shoplifting detection app using React (TypeScript), Flask, and Roboflow to analyze video and flag suspicious behavior}
+            \resumeItem{Engineered a synchronized API pipeline (Gemini, ElevenLabs, Twilio) via ngrok to trigger automated, descriptive emergency}
+            \resumeItem{Saves companies ~\$2.5K per \$1M revenue/yr, reduces theft by 30-50\%, and protects shopkeepers from shoplifter violence}
+          \resumeItemListEnd
+\end{comment}
+
+
+    \resumeSubHeadingListEnd
+
+
+
+%
+%-----------PROGRAMMING SKILLS-----------
+\section{Technical Skills}
+ \begin{itemize}[leftmargin=0in, label={}]
+    \small{\item{
+     \textbf{Languages}{: Python, Java, TypeScript; familiar with JavaScript, SQL, C++, C, HTML, CSS, Rust, Assembly, OCaml, MATLAB} \\
+     \textbf{Frameworks/Libraries}{: React, Node.js, Flask, Tailwind CSS, Zod, Drizzle, dbt, dlt} \\
+     \textbf{Developer Tools}{: Git, GitHub, Linux, VSCode, Claude Code, Jira, Google Cloud SDK, Firebase, Vercel, Neon, BigQuery}
+    }}
+ \end{itemize}
+
+
+%-------------------------------------------
+\end{document}

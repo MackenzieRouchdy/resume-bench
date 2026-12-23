@@ -1,0 +1,246 @@
+\documentclass[letterpaper,11pt]{article}
+
+\usepackage{latexsym}
+\usepackage[empty]{fullpage}
+\usepackage{titlesec}
+\usepackage{marvosym}
+\usepackage[usenames,dvipsnames]{color}
+\usepackage{verbatim}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+\usepackage{fancyhdr}
+\usepackage[english]{babel}
+\usepackage{tabularx}
+\input{glyphtounicode}
+
+\pagestyle{fancy}
+\fancyhf{} % clear all header and footer fields
+\fancyfoot{}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+
+% Adjust margins
+\addtolength{\oddsidemargin}{-0.9in}
+\addtolength{\evensidemargin}{-0.9in}
+\addtolength{\textwidth}{1.8in}
+\addtolength{\topmargin}{-.9in}
+\addtolength{\textheight}{1.8in}
+
+\urlstyle{same}
+
+\raggedbottom
+\raggedright
+\setlength{\tabcolsep}{0in}
+
+% Sections formatting
+\titleformat{\section}{
+  \vspace{-4pt}\scshape\raggedright\large
+}{}{0em}{}[\color{black}\titlerule \vspace{-5pt}]
+
+% Ensure that generate pdf is machine readable/ATS parsable
+\pdfgentounicode=1
+
+% Custom commands
+\newcommand{\resumeItem}[1]{
+  \item\small{
+    {#1 \vspace{-2pt}}
+  }
+}
+
+\newcommand{\resumeSubheading}[4]{
+  \vspace{-2pt}\item
+    \begin{tabular*}{0.97\textwidth}[t]{l@{\extracolsep{\fill}}r}
+      \textbf{#1} & #2 \\
+      \textit{\small#3} & \textit{\small #4} \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeSubSubheading}[2]{
+    \item
+    \begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
+      \textit{\small#1} & \textit{\small #2} \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeProjectHeading}[2]{
+    \item
+    \begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
+      \small#1 & #2 \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeSubItem}[1]{\resumeItem{#1}\vspace{-4pt}}
+
+\renewcommand\labelitemii{$\vcenter{\hbox{\tiny$\bullet$}}$}
+
+\newcommand{\resumeSubHeadingListStart}{\begin{itemize}[leftmargin=0.15in, label={}]}
+\newcommand{\resumeSubHeadingListEnd}{\end{itemize}}
+\newcommand{\resumeItemListStart}{\begin{itemize}[leftmargin=0.2in]}
+\newcommand{\resumeItemListEnd}{\end{itemize}\vspace{-5pt}}
+
+
+\begin{document}
+
+%----------HEADING----------
+\begin{center}
+    \textbf{\Huge \scshape Manthra Natarajan} \\ \vspace{1pt}
+    \small [phone redacted] $|$ \href{mailto:[email redacted]}{\underline{Email}} $|$ 
+    \href{https://personal-portfolio-eta-sepia-81.vercel.app/}{\underline{Website}} $|$
+    \href{https://www.linkedin.com/in/manthra-natarajan-423311232/}{\underline{LinkedIn}} $|$
+    \href{https://github.com/manthranatarajan}{\underline{GitHub}} $|$
+    \href{https://devpost.com/manthranatarajan?ref_content=user-portfolio&ref_feature=portfolio&ref_medium=global-nav}{\underline{Devpost}} \\
+\end{center}
+
+
+%-----------EDUCATION-----------
+\section{Education}
+  \resumeSubHeadingListStart
+    \resumeSubheading
+      {The University of Texas at Dallas}{\textbf{Aug. 2023 -- May 2026}}
+      {Bachelor of Science in Computer Science, GPA: 3.7, AES Scholar}{Richardson, TX}
+  \resumeSubHeadingListEnd
+
+  %-----------EXPERIENCE-----------
+\section{Experience}
+  \resumeSubHeadingListStart
+
+    % \resumeSubheading
+    %   {Software Developer Co-op (Part Time)}{Aug 2025 — Present}
+    %   {\href{https://sdata.us/}{\underline{Smart Data Solutions}} $|$ \textit{Python}, \textit{SQL}, \textit{AWS}, \textit{React}}{Remote}
+    %   \resumeItemListStart
+    %     \resumeItem{Engineered a HIPAA-compliant automated orchestration pipeline using {\textbf{Camunda BPM}} and {\textbf{n8n}} logic on {\textbf{AWS}} for proactive claim anomaly detection.}
+    %     \resumeItem{Developed a responsive monitoring dashboard, integrating API endpoints to visualize claims data and anomalies.}
+    %     \resumeItem{Architected the Data Model for the monitoring solution to enable dynamic visualization and efficient reporting of key claims metrics.}
+    % \resumeItemListEnd
+
+    \resumeSubheading
+      {Software Developer}{July 2026 -- Present}
+      {\href{https://www.citigroup.com/global}{\underline{Citi}} $|$ \textit{Python}, \textit{FastAPI}, \textit{Google ADK}, \textit{Vertex AI}, \textit{MCP}, \textit{OpenTelemetry}, \textit{Pytest}, \textit{Docker}, \textit{Kubernetes/OpenShift}}{Irving, TX}
+      \resumeItemListStart
+        \resumeItem{Working on Wholesale Credit Risk agentic AI to streamline risk analysis and decision-support workflows.}
+    \resumeItemListEnd
+
+    \resumeSubheading
+      {Undergraduate Teaching Assistant(TF) → Tech Fellow Manager(TFM)}{Dec 2024 — Present}
+      {\href{https://www.codepath.org/}{\underline{CodePath}}}{Remote}
+      \resumeItemListStart
+        \resumeItem{Mentored students and supported course delivery to help them succeed in technical assignments and sessions.}
+        \resumeItem{Promoted to TFM, overseeing 25 TFs and improving instructional outcomes for 300+ students through data-informed collaboration.}
+    \resumeItemListEnd
+
+    \resumeSubheading
+      {Software Developer Intern}{June 2025 — Aug 2025}
+      {\href{https://www.citigroup.com/global}{\underline{Citi}} $|$ \textit{Kotlin}, \textit{XML}, \textit{Android Studio}, \textit{Gson}}{Irving, TX}
+      \resumeItemListStart
+        \resumeItem{Built dynamic tile rendering system boosting preview access for 30+ feature teams, enabling customer engagement analysis, by developing standalone Kotlin RecyclerView with JSON-driven (logcat) Gson parsing and ViewHolders}
+        \resumeItem{Achieved CDS design compliance across all FICO tile variations by integrating custom POJO classes to resolve rendering issues and enable seamless future tile integration}
+        \resumeItem{Rendered advanced UI elements (CDSGauge) across 100 teams using constraint layouts, view invalidation, and layout inspector debugging tools}
+    \resumeItemListEnd
+
+    \resumeSubheading
+      {Software Developer Intern}{May 2025}
+      {\href{https://www.cvshealth.com/}{\underline{CVS Health}} $|$ \textit{Vertex AI}, \textit{Google Cloud Platform}, \textit{Google Gemini}, \textit{BigQuery}, \textit{SQL}, \textit{NumPy}, \textit{Python}}{Irving, TX}
+      \resumeItemListStart
+        \resumeItem{Increased drug record matching productivity to 66\% from a single dataset by developing VertexAI text embedding system with NumPy cosine similarity matching between inconsistent records}
+        \resumeItem{Enabled AI text embedding generation by extracting and formatting 10K+ drug records via SQL queries in Google Cloud Platform for VertexAI processing}
+        \resumeItem{Reduced false positives in BigQuery master table updates by $>$20\% using NumPy's cosine\_sim with 0.8 similarity threshold to filter low-confidence matches}
+    \resumeItemListEnd
+
+    % \resumeSubheading
+    %   {Software Developer Intern}{Mar 2022 — Dec 2022}
+    %   {\href{https://brains4drones.com/solutions/}{\underline{Brains4Drones (Startup)}}}{Plano, TX}
+    %   \resumeItemListStart
+    %     \resumeItem{Developed an application SeeMore using {\textbf{OpenCV}} with Python for video/image data processing}
+    %     \resumeItem{Spearheaded a {\textbf{Python}} script to detect corrupted and/or empty files in pre-labeled drone images}
+    %     \resumeItem{Parcitipated in tabling events in Ohio to demo the application to a prospective clients}
+    % \resumeItemListEnd
+
+    % \resumeSubheading
+    %   {Lead Instructor}{Oct 2023 — March 2025}
+    %   {iCode}{Plano, TX}
+    %   \resumeItemListStart
+    %     \resumeItem{Mentored students on the basics of Java programming, OOP, python, and Arduino}
+    %     \resumeItem{Managed classes of 16 students, handled summer camps, and increased enrollment by 50\%}
+    %     \resumeItem{Communicated with my director about grading and classroom issues}
+    %   \resumeItemListEnd
+
+  \resumeSubHeadingListEnd
+
+
+%-----------PROJECTS-----------
+\section{Projects}
+    \resumeSubHeadingListStart
+
+      \resumeProjectHeading
+          {\textbf{\href{https://github.com/manthranatarajan/Semestra}{\underline{Semestra}}} $|$ \emph{React, TypeScript, Supabase, OpenAI GPT-4-Turbo, Gemini API, Chart.js, Tailwind CSS}}{Dec 2025}
+          \resumeItemListStart
+            \resumeItem{Saved students 5+ hours per semester by automating syllabus parsing to extract assignments, deadlines, and grade weights from PDF uploads using OpenAI+Gemini APIs}
+            \resumeItem{Reduced missed deadlines for 100+ users by implementing interactive timeline and calendar views with .ics export functionality for seamless integration with student schedules}
+            \resumeItem{Enabled proactive grade management by building what-if scenario calculator using Chart.js to predict final grades based on hypothetical assignment scores and current performance}
+          \resumeItemListEnd 
+
+      \resumeProjectHeading
+          {\textbf{\href{https://github.com/manthranatarajan/hackUTD2025--LeaseEase}{\underline{LeaseEase}}} $|$ \emph{Vite, TS, TailwindCSS, ReactJS, NodeJS, Express, Supabase, ElevenLabs, ThreeJS, Vercel}}{Nov 2025}
+          \resumeItemListStart
+            \resumeItem{Simplified vehicle purchasing decisions for users by engineering a web app delivering personalized vehicle recommendations based on voice-input lifestyle/budget preferences}
+            \resumeItem{Enabled informed comparisons across 50+ vehicle models through side-by-side spec comparison, realistic monthly payment calculator with interest rates, and dealership locator with ThreeJS 3-D visualization}
+            \resumeItem{Made car shopping accessible to visually-impaired users by integrating ElevenLabs text-to-speech synthesis and voice interaction for hands-free navigation}
+          \resumeItemListEnd 
+
+      \resumeProjectHeading
+          {\textbf{\href{https://github.com/manthranatarajan/ExpressifAI}{\underline{ExpressifAI}}} $|$ \emph{Python, OpenCV, PyTorch, Gradio, google-Gemini API}}{Feb 2025 -- April 2025}
+          \resumeItemListStart
+            \resumeItem{Enabled real-time emotional awareness for users by developing webcam application detecting facial emotions and actions using DenseNet-161 and SlowFast-r50 PyTorch models}
+            \resumeItem{Made emotion data understandable to non-technical users by integrating Gemini API semantic generation pipeline to translate detections into natural language descriptions}
+            \resumeItem{Delivered instant feedback for communication training by implementing Gradio interactive UI allowing real-time emotion and action analysis with high accuracy}
+          \resumeItemListEnd
+
+      \resumeProjectHeading
+      {\textbf{\href{https://github.com/manthranatarajan/hackutd_goldmansachs}{\underline{FinanceFlow}}} $|$ \emph{JS, nezt-auth, Next.js, NodeJS, Pinata, ReactJS, shadcn/ui, TS}}{Nov 2024}
+          \resumeItemListStart
+            \resumeItem{Protected user financial data through decentralization by building React/TypeScript dashboard using Pinata IPFS for secure storage and next-auth authentication system}
+            \resumeItem{Democratized stock market insights by displaying real-time trending patterns and integrating OpenAI-powered chatbot to answer investment questions via shadcn/ui}
+          \resumeItemListEnd
+
+      % \resumeProjectHeading
+      % {\textbf{\href{https://github.com/manthranatarajan/HackReason2025}{\underline{GuardAI}}} $|$ \emph{Python, JS, React, CSS, Prolog, C, PowerShell}}{Jan 2025}
+      %     \resumeItemListStart
+      %       \resumeItem{Developed a message analysis system utilizing {\textbf{NLP}} to detect harmful messages, enhancing safety}
+      %       \resumeItem{Implemented {\textbf{sCASP}} to perform non-monotonic reasoning to detect harmful text, leveraging
+      %       {\textbf{Prolog-based}} constraint logic programming to infer implicit threats and toxicity detection}
+      %       \resumeItem{Practiced modular architecture with separate backend and frontend components, increasing scaleability}
+      %     \resumeItemListEnd
+
+      % \resumeProjectHeading
+      % {\textbf{\href{https://github.com/manthranatarajan/UTD-HackFin-Fall-2024---AKPsi-Challenge}{\underline{FratTracker}}} $|$ \emph{Express.js, google-Gemini API, MongoDB, NodeJS, ReactJS, TS}}{Nov 2024}
+      %     \resumeItemListStart
+      %       \resumeItem{Developed a budgeting planner using React and {\textbf{TypeScript}}, streamlining operations for a fraternity}
+      %       \resumeItem{Automated backend workflows with {\textbf{NodeJS}} APIs, enhancing transaction speed and accuracy}
+      %       \resumeItem{Integrated a budget health score and generated a readable pie chart using Google Gemini API}
+      %     \resumeItemListEnd
+
+      % \resumeProjectHeading
+      %     {\textbf{Dr. A-Eye} $|$ \emph{CNN, Flask, JavaScript, Python}}{Aug 2023 -- Dec 2023}
+      %     \resumeItemListStart
+      %       \resumeItem{Collaborated to develop a {\textbf{CNN}} model for detecting the stage of diabetic retinopathy, aiding in early diagnosis}
+      %       \resumeItem{Integrated the model into a {\textbf{Flask}} web interface, supporting doctors in fast paced clinical settings}
+      %       \resumeItem{Presemted the model to a panel of judges, receiving positive feedback for its potential impact on patient care}
+      %     \resumeItemListEnd       
+
+    \resumeSubHeadingListEnd
+
+
+%-----------PROGRAMMING SKILLS-----------
+% \section{Technical Skills}
+%  \begin{itemize}[leftmargin=0.15in, label={}]
+%     \small{\item{
+%      \textbf{Languages}{: Java, Python, C, C++, MySQL, JavaScript, TypeScript, HTML, CSS, Kotlin, Assembly, Bash} \\
+%      \textbf{Frameworks}{: Node.js, Flask, MongoDB, Pinata, Material-UI, .NET, Next.js. Junit} \\
+%      \textbf{Developer Tools}{: AWS, Git, Docker, Google Collab, VS Code, Eclipse, MobaXTerm, Figma, Jira, Jupyter, VertexAI} \\
+%      \textbf{Libraries}{: Pandas, NumPy, Matplotlib, sci-kit-learn, OpenCV, TensorFlow, PyTorch, shadcn}
+%     }}
+%  \end{itemize}
+
+
+%-------------------------------------------
+\end{document}

@@ -1,0 +1,108 @@
+%-------------------------
+% Sample Resume
+%-------------------------
+\documentclass[letterpaper,10pt]{article}
+\usepackage[margin=0.75in]{geometry}
+\usepackage{enumitem}
+\usepackage{graphicx}
+\usepackage{titlesec}
+\usepackage[hidelinks]{hyperref}
+\usepackage{parskip} % adds space between paragraphs instead of indent
+
+\input{glyphtounicode}
+\pdfgentounicode=1
+
+
+\setlength{\parindent}{0pt}
+\pagestyle{empty}
+\setlist[itemize]{label=\textendash}
+
+
+% Section formatting
+\titleformat{\section}{\fontsize{1.3em}{1.5em}\bfseries\scshape}{}{0em}{}[\vspace{0em}\hrule\vspace{0.5em}]
+\titlespacing*{\section}{0pt}{*2}{*1}
+
+\begin{document}
+
+% Header
+\begin{center}
+{\LARGE\bfseries JONATHAN TURNER}\\[0.4em]
+\fontsize{1.5em}{1.5em}\selectfont Software Developer \\[0.2em] 
+\normalsize
+Atlanta, GA \quad \textbar\quad \href{mailto:[email redacted]}{[email redacted]} \quad \textbar\quad [phone redacted] \\
+\end{center}\vspace{1em}
+
+%=========================
+% Professional Experience
+%=========================
+\section{Professional Experience}
+\noindent\textbf{BestBuy GeekSquad}\hfill Kennesaw, GA\\
+\textit{Consultation \& Repair Technician}\hfill 2021--Present
+\begin{itemize}[leftmargin=*]
+    \item Diagnose and repair complex hardware and software issues on desktops, laptops, and peripherals using specialized troubleshooting techniques and diagnostic software.
+    \item Conduct technical consultations to assess customer needs, identify system limitations, and recommend tailored solutions that align with business or personal objectives.
+    \item Document service workflows, resolution steps, and best practices in internal knowledge base, ensuring clear communication among cross-functional teams and promoting consistent service delivery. 
+
+\end{itemize}
+
+\noindent\textbf{Wyzant Tutoring}\hfill Canton, GA\\
+\textit{Undergraduate Computer Science Tutor}\hfill 2024--Present
+\begin{itemize}[leftmargin=*]
+    \item Deliver one-on-one instruction in Machine Learning, Algorithms \& Data Structures, Operating Systems, and Computer Organization \& Architecture, adapting teaching strategies to diverse learning styles.
+    \item Manage student onboarding, scheduling, and progress tracking through the Wyzant platform, consistently maintaining a 5-star rating.
+    \item Develop customized practice exercises and review materials to reinforce core concepts and improve exam readiness.
+\end{itemize}
+
+%=========================
+% Project Experience
+%=========================
+\section{Project Experience}
+
+\noindent\textbf{IcarusEye Machine Vision}\hfill Aug 2024--Present
+\begin{itemize}[leftmargin=*]
+    \item Real-time drone detection \& tracking using YOLOv8s (VisDrone2019-DET) + ByteTrack with live confidence thresholds, model swapping \& class omission
+    \item Edge-optimized deployment for low-latency performance across varied environments
+\end{itemize}
+
+\noindent\textbf{GSO Website Unification}\hfill Jan 2025--May 2025
+\begin{itemize}[leftmargin=*]
+    \item Led consolidation of multiple Georgia Symphony Orchestra domains into a single WordPress platform with custom themes, plugins \& API integrations.
+    \item Delivered responsive design and streamlined ticketing UX to ensure consistent branding and ease of use.
+\end{itemize}
+
+%=========================
+% Education
+%=========================
+\section{Education}
+
+\noindent\textbf{Kennesaw State University}\hfill Kennesaw, GA\\
+Bachelor of Science in Computer Science; Concentration in Artificial Intelligence\hfill 2021--2025\\
+\textit{Magna Cum Laude}
+
+%=========================
+% Additional Information
+%=========================
+\section*{Technical Skills}
+\begin{itemize}[leftmargin=*]
+  \item \textbf{Programming:} Python (4+ yrs), Java (4+ yrs), HTML5/CSS3, Vue.js (3+ yrs), MATLAB, R, C\#
+  \item \textbf{Frameworks \& Libraries:} PyTorch, OpenCV, YOLO, Docker \& Docker Compose
+  \item \textbf{Tools \& Platforms:} Git/GitHub, JetBrains IDEs, VS Code, Script Automation, RegEx, Virtualization
+%   \item \textbf{Databases:} MySQL, MariaDB
+%   \item \textbf{Coursework:} Artificial Intelligence, Machine Vision, Deep Learning, NLP
+\end{itemize}
+
+%=========================
+% Socials
+%=========================
+\section{Socials}
+\begin{center}
+    \begin{tabular*}{\textwidth}{@{\extracolsep{\fill}} ccccc }
+      \null &
+      \textbf{LinkedIn} --- \href{https://linkedin.com/in/LTurnerJonathan}{LTurnerJonathan} &
+      \textbf{GitHub} --- \href{https://github.com/JonathanLTurner03}{JonathanLTurner03} &
+      \textbf{Website} --- \href{https://atlantissrv.com}{atlantissrv.com} & 
+      \null \\
+    \end{tabular*}
+  \end{center}
+
+\end{document}

@@ -1,0 +1,161 @@
+%-------------------------
+% Resume in Latex
+% Author : Based off Jake Gutierrez template
+%------------------------
+
+\documentclass[letterpaper,11pt]{article}
+
+\usepackage{latexsym}
+\usepackage[empty]{fullpage}
+\usepackage{titlesec}
+\usepackage{marvosym}
+\usepackage[usenames,dvipsnames]{color}
+\usepackage{verbatim}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+\usepackage{fancyhdr}
+\usepackage[english]{babel}
+\usepackage{tabularx}
+\input{glyphtounicode}
+
+\pagestyle{fancy}
+\fancyhf{}
+\fancyfoot{}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+
+\addtolength{\oddsidemargin}{-0.5in}
+\addtolength{\evensidemargin}{-0.5in}
+\addtolength{\textwidth}{1in}
+\addtolength{\topmargin}{-.5in}
+\addtolength{\textheight}{1.2in}
+
+\urlstyle{same}
+\raggedbottom
+\raggedright
+\setlength{\tabcolsep}{0in}
+
+\titleformat{\section}{
+  \vspace{-6pt}\scshape\raggedright\large
+}{}{0em}{}[\color{black}\titlerule \vspace{-7pt}]
+
+\pdfgentounicode=1
+
+\newcommand{\resumeItem}[1]{\item\small{{#1 \vspace{-2pt}}}}
+\newcommand{\resumeSubheading}[4]{
+  \vspace{-2pt}\item
+    \begin{tabular*}{0.97\textwidth}[t]{l@{\extracolsep{\fill}}r}
+      \textbf{#1} & #2 \\
+      \textit{\small#3} & \textit{\small #4} \\
+    \end{tabular*}\vspace{-7pt}
+}
+\newcommand{\resumeProjectHeading}[2]{
+    \item
+    \begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
+      \small#1 & #2 \\
+    \end{tabular*}\vspace{-7pt}
+}
+\newcommand{\resumeSubItem}[1]{\resumeItem{#1}\vspace{-4pt}}
+\renewcommand\labelitemii{$\vcenter{\hbox{\tiny$\bullet$}}$}
+\newcommand{\resumeSubHeadingListStart}{\begin{itemize}[leftmargin=0.15in, label={}]}
+\newcommand{\resumeSubHeadingListEnd}{\end{itemize}}
+\newcommand{\resumeItemListStart}{\begin{itemize}[itemsep=1pt, topsep=2pt]}
+\newcommand{\resumeItemListEnd}{\end{itemize}\vspace{-7pt}}
+
+% Real phone number lives in contact_info.local.tex (gitignored, not committed).
+% Falls back to a placeholder if that file is absent.
+\newcommand{\contactphone}{(XXX)-XXX-XXXX}
+\IfFileExists{contact_info.local.tex}{\input{contact_info.local.tex}}{}
+
+\begin{document}
+
+\begin{center}
+    \textbf{\Huge \scshape Ayush Sawnani} \\ \vspace{1pt}
+    \small \contactphone{} $|$ \href{mailto:[email redacted]}{\underline{[email redacted]}} $|$
+    \href{https://linkedin.com/in/ayushsawnani}{\underline{linkedin.com/in/ayushsawnani}} $|$
+    \href{https://github.com/ayushsawnani}{\underline{github.com/ayushsawnani}}
+\end{center}
+
+\section{Education}
+  \resumeSubHeadingListStart
+ \resumeSubheading
+      {Rutgers University}{New Brunswick, NJ}
+      {B.Sc. Computer Science; Minors: Music Technology, Mathematics; GPA: 3.738} {Expected January 2027}
+      \resumeItemListStart
+        \resumeItem{Relevant Coursework: Data Structures, Design and Analysis of Computer Algorithms, Introduction to Artificial Intelligence, Linear Algebra, Linear Optimization, Systems Programming, Software Methodology, Calculus I-IV}
+        \resumeItem{Activities: Phi Mu Delta Fraternity (Academic Chair), Music Technology Club (President), Verbal Mayhem, F.A.C.E. Modeling}
+      \resumeItemListEnd
+  \resumeSubHeadingListEnd
+
+\section{Experience}
+  \resumeSubHeadingListStart
+
+      \resumeSubheading
+      {Machine Learning Intern}{June 2026 - Present}
+      {Capgemini, AI Center of Excellence}{Nashville, TN}
+      \resumeItemListStart
+        \resumeItem{Designed and shipped an end-to-end MLOps pipeline in Python (scikit-learn), automating data ingestion from dual PostgreSQL servers through preprocessing, feature engineering, training, evaluation, and deployment.}
+        \resumeItem{Containerized the service with Docker and deployed it on an Azure VM, surfacing model outputs through a Power BI dashboard published to the Power BI service for stakeholders.}
+        \resumeItem{Trained and tuned a Gradient Boosted Decision Tree (GBDT) regression model achieving an RMSE of 190 and $R^2$ of 0.91; cleaned and processed 3 months of raw source data, cutting dashboard refresh time by over 50\%.}
+      \resumeItemListEnd
+
+    \resumeSubheading
+      {Data Engineer}{Nov. 2025 -- Feb. 2026}
+      {ReWriter Guitar}{Remote}
+      \resumeItemListStart
+        \resumeItem{Designed a PostgreSQL schema logging user sessions (100+ rows/day from 200+ users of a Flutter-based AI product) and built a daily Python ETL to load it, optimizing indexes to cut query runtime 25\% and power user-engagement analytics.}
+      \resumeItemListEnd
+
+    \resumeSubheading
+      {Data and Analytics Intern}{June 2025 -- Aug. 2025}
+      {New Jersey Resources}{Wall Township, NJ}
+      \resumeItemListStart
+        \resumeItem{Modified 3 ETL pipelines in Azure Synapse to ingest data from 5+ WFS locations across 4 source systems.}
+        \resumeItem{Created SQL stored procedures to create metadata for loaded tables, cutting manual configuration time by 60\%.}
+        \resumeItem{Automated daily updates for 6 datasets and 2 pipeline completions via Power Automate + Power BI API.}
+        \resumeItem{Contributed to 20+ reports across 3 departments using Power BI to visualize data according to departmental needs.}
+      \resumeItemListEnd
+
+    \resumeSubheading
+      {Software Engineering Intern}{May 2024 -- Sep. 2024}
+      {Hindu YUVA USA}{Remote}
+      \resumeItemListStart
+        \resumeItem{Developed 3 pages on the Hindu YUVA Application downloaded by 100+ users using React and Typescript.}
+        \resumeItem{Integrated 10+ frontend features with custom backend Hindu YUVA Rest API calls. Optimized API calls through pagination and asynchronous programming to reduce response time by 25\%.}
+      \resumeItemListEnd
+
+  \resumeSubHeadingListEnd
+
+\section{Projects}
+    \resumeSubHeadingListStart
+      \resumeProjectHeading
+          {\textbf{Sawman's IDOT} $|$ \emph{Python, Librosa, XGBoost, Streamlit}}{}
+          \resumeItemListStart
+            \resumeItem{Engineered an end-to-end app that preprocesses speech into PostgreSQL and trains an XGBoost model (93.5\% accuracy, 0.980 AUC, 0.945 F1-score) to detect speaker engagement, with a Streamlit app visualizing interest levels from .wav inputs.}
+          \resumeItemListEnd
+
+      \resumeProjectHeading
+          {\textbf{Music Genre Classification} $|$ \emph{Python, TensorFlow, Flask}}{}
+          \resumeItemListStart
+            \resumeItem{Built MLP, CNN, and RNN-LSTM models in TensorFlow to classify songs by genre from audio features (MFCCs), shipping the best model as a Flask web app for user uploads.}
+          \resumeItemListEnd
+
+    \resumeSubHeadingListEnd
+
+\section{Technical Skills}
+ \begin{itemize}[leftmargin=0.15in, label={}]
+    \small{\item{
+     \textbf{Languages}{: Java, C++, Python, R, SQL, TypeScript} \\
+     \textbf{ML/Frameworks}{: TensorFlow, PyTorch, PostgreSQL, Power BI, scikit-learn, XGBoost, SARIMAX, NumPy, Pandas} \\
+     \textbf{Tools/Platforms}{: Azure ML Studio, Azure Synapse Analytics, Power BI, Firebase, Git, React, Flask, Microsoft Office, SQL Server Management System, Claude Code}
+    }}
+ \end{itemize}
+
+\section{Certificates}
+ \begin{itemize}[leftmargin=0.15in, label={}]
+    \small{\item{
+     \textbf{DeepLearning.AI — Machine Learning Specialization} (Andrew Ng), 2025: Supervised Machine Learning: Regression and Classification; Advanced Learning Algorithms; Unsupervised Learning, Recommenders, Reinforcement Learning.
+    }}
+ \end{itemize}
+
+\end{document}

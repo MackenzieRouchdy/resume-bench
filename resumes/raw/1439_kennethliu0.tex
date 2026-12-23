@@ -1,0 +1,286 @@
+%-------------------------
+% Resume in Latex
+% Author : Jake Gutierrez
+% Based off of: https://github.com/sb2nov/resume
+% License : MIT
+%------------------------
+
+\documentclass[letterpaper,11pt]{article}
+
+\usepackage{latexsym}
+\usepackage[empty]{fullpage}
+\usepackage{titlesec}
+\usepackage{marvosym}
+\usepackage[usenames,dvipsnames]{color}
+\usepackage{verbatim}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+\usepackage{fancyhdr}
+\usepackage[english]{babel}
+\usepackage{tabularx}
+\usepackage{fontawesome}
+\input{glyphtounicode}
+
+
+%----------FONT OPTIONS----------
+% sans-serif
+% \usepackage[sfdefault]{FiraSans}
+% \usepackage[sfdefault]{roboto}
+% \usepackage[sfdefault]{noto-sans}
+% \usepackage[default]{sourcesanspro}
+
+% serif
+% \usepackage{CormorantGaramond}
+\usepackage{charter}
+
+\makeatletter
+\newcommand{\github}[1]{%
+   \href{#1}{\faGithub}%
+}
+\makeatother
+
+\pagestyle{fancy}
+\fancyhf{} % clear all header and footer fields
+\fancyfoot{}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+
+% Adjust margins
+\addtolength{\oddsidemargin}{-0.5in}
+\addtolength{\evensidemargin}{-0.5in}
+\addtolength{\textwidth}{1in}
+\addtolength{\topmargin}{-.5in}
+\addtolength{\textheight}{1.0in}
+
+\urlstyle{same}
+
+\raggedbottom
+\raggedright
+\setlength{\tabcolsep}{0in}
+
+% Sections formatting
+\usepackage{titlesec}
+\usepackage{xcolor}
+
+\titleformat{\section}
+  {\color{black}\large\scshape\raggedright}
+  {}{0em}{}[\vspace{-1pt}\titlerule\vspace{-4pt}]
+\titlespacing*{\section}{0pt}{10pt}{10pt}
+
+
+
+\urlstyle{same}
+
+
+
+
+% Ensure that generate pdf is machine readable/ATS parsable
+\pdfgentounicode=1
+
+%-------------------------
+% Custom commands
+\newcommand{\resumeItem}[1]{
+  \item\small{
+    {#1 \vspace{-2pt}}
+  }
+}
+
+\newcommand{\resumeSubheading}[4]{
+  \vspace{-2pt}\item
+    \begin{tabular*}{0.97\textwidth}[t]{l@{\extracolsep{\fill}}r}
+      \textbf{#1} & #2 \\
+      \textit{\small#3} & \textit{\small #4} \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeSubText}[1]{
+    \vspace{-5pt}\item
+  {\small #1}\vspace{-2pt}
+}
+
+
+\newcommand{\resumeSubSubheading}[2]{
+    \item
+    \begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
+      \textit{\small#1} & \textit{\small #2} \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeProjectHeading}[1]{
+    \item
+    \begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
+      \small#1 \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeSubItem}[1]{\resumeItem{#1}\vspace{-4pt}}
+
+\renewcommand\labelitemii{$\vcenter{\hbox{\tiny$\bullet$}}$}
+
+\newcommand{\resumeSubHeadingListStart}{\begin{itemize}[leftmargin=0.15in, label={}]}
+\newcommand{\resumeSubHeadingListEnd}{\end{itemize}}
+\newcommand{\resumeItemListStart}{\begin{itemize}}
+\newcommand{\resumeItemListEnd}{\end{itemize}\vspace{-5pt}}
+
+%-------------------------------------------
+%%%%%%  RESUME STARTS HERE  %%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+
+\begin{document}
+
+%----------HEADING----------
+% \begin{tabular*}{\textwidth}{l@{\extracolsep{\fill}}r}
+%   \textbf{\href{http://sourabhbajaj.com/}{\Large Sourabh Bajaj}} & Email : \href{mailto:[email redacted]}{[email redacted]}\\
+%   \href{http://sourabhbajaj.com/}{http://www.sourabhbajaj.com} & Mobile : [phone redacted] \\
+% \end{tabular*}
+
+\begin{center}
+    \textbf{\Huge  Kenneth Liu} \\ \vspace{1pt}
+    \small [phone redacted] $|$ 
+    {\hypersetup{
+    colorlinks=false,           % Must be false for underlines
+    pdfborderstyle={/S/U/W 1},  % /S/U = Style/Underline, /W 1 = Width 1pt
+    urlbordercolor=black,        % Color of the underline for URLs
+    linkbordercolor=blue,       % Color of the underline for internal links
+    }
+    \href{mailto:[email redacted]}{[email redacted]} $|$ 
+    \href{https://linkedin.com/in/kennethhliu}{linkedin.com/in/kennethhliu} $|$ 
+    \href{https://github.com/kennethliu0}{github.com/kennethliu0} $|$ 
+    \href{https://kennethliu.me}{kennethliu.me}}
+\end{center}
+
+
+%-----------EDUCATION-----------
+\section{Education}
+  \resumeSubHeadingListStart
+    \resumeSubheading
+      {Stanford University}{Stanford, CA}
+      {Bachelor of Science in Computer Science, GPA: 4.09/4.0
+      }
+      {Expected June 2028}
+      % {Anticipated Graduation: 06/29}
+      \resumeSubText{Relevant Coursework: Operating System Principles, Computer Organization and Systems, Programming Abstractions, Mathematical Foundations of Computing, Introduction to Probability Theory, Linear Algebra and Multivariable Calculus, Frontier Systems}
+    
+      
+  \resumeSubHeadingListEnd
+
+
+%-----------EXPERIENCE-----------
+\section{Work Experience}
+  \resumeSubHeadingListStart
+    \resumeSubheading
+      {Stripe}{Seattle, WA}
+      {Software Engineer Intern}{Jun. 2026 -- Sep. 2026}
+      \resumeItemListStart
+        \resumeItem{Built a \textbf{Ruby} code generation step to automate Radar fraud protection integration for new payment methods}
+        \resumeItem{Designed and implemented a Slack agent to triage and respond to run queries, \textbf{automatically addressing 25\% of questions}}
+        \resumeItem{Overhauled \textbf{programmatic merchant deactivation}, resolving remediation flows for \textbf{230k+} merchants}
+      \resumeItemListEnd
+      % \resumeSubheading
+      % {Stanford Artificial Intelligence Laboratory}{Stanford, CA}
+      % {Undergraduate Researcher}{Jan. 2026 -- Present}
+      % \resumeItemListStart
+      %   \resumeItem{Researching the applications of cost-efficient collaboration between on-device and cloud language models in agentic workflows}
+      % \resumeItemListEnd
+    \resumeSubheading
+      {Stanford Carta}{Stanford, CA}
+      {Backend Software Engineer}{Jan. 2026 -- Present}
+      \resumeItemListStart
+        \resumeItem{Patched \textbf{10 security issues} by migrating Carta, Stanford's course planning platform, from \textbf{ASP.NET 6} to \textbf{ASP.NET 8}}
+        \resumeItem{Reduced course search latency by \textbf{90\%} by implementing \textbf{client-side fuzzy search}, enabling real-time search previews}
+      \resumeItemListEnd
+     \resumeSubheading
+      {LastingLearn, Inc.}{Stanford, CA}
+      {Software Engineer Intern}{Oct. 2025 -- Jan. 2026}
+      \resumeItemListStart
+        \resumeItem{Architected an \textbf{AI-native} SAT prep platform using \textbf{React} and \textbf{Express.js}, integrating LLMs to generate personalized practice problems based on student performance history.}
+        \resumeItem{Engineered a high-performance leaderboard using \textbf{Redis} Sorted Sets, reducing query latency by \textbf{90\%} compared to standard SQL aggregations and handling \textbf{500+} concurrent updates.}
+      \resumeItemListEnd
+     % \resumeSubheading 
+     %  {Software Engineering Intern}{Houston, TX}
+     %  {InternNest, Inc.}{Aug. 2024 -- Mar. 2025}
+     %  \resumeItemListStart
+     %    \resumeItem{Collaborated to build a housing marketplace serving \textbf{100+} interns with \textbf{React}, \textbf{Express.js}, and \textbf{RESTful APIs}}
+     %    \resumeItem{Designed \textbf{MongoDB} schema for complex user relationships and preferences and built admin dashboard with property and user management features}
+     %    \resumeItem{Startup placed in the \textbf{top 3\%} ranking of \textbf{YCombinator}'s startup program}
+     %  \resumeItemListEnd
+     \resumeSubheading
+      {Baker Engineering and Risk Consultants, Inc.}{Houston, TX}
+      {Software Engineer Intern}{Jun. 2024 -- Aug. 2024}
+      \resumeItemListStart
+        \resumeItem{Developed event tree analysis software in \textbf{C\#/.NET WPF} with dynamic tree editing, reducing analysis time by \textbf{80\%}}
+      \resumeItemListEnd
+  \resumeSubHeadingListEnd
+
+
+  
+\section{Projects}
+    \resumeSubHeadingListStart
+
+
+      % \resumeProjectHeading
+      %   {\href{https://github.com/kennethliu0/vista}{\underline{\textbf{Vista}}}  $|$ \emph{Go, Bubble Tea}}
+      %   \resumeItemListStart
+      %       \resumeItem{Built a \textbf{Bubble Tea}-based TUI in \textbf{Go} to monitor multiple services simultaneously with per-service and interleaved log buffers}
+      %   \resumeItemListEnd
+
+        
+       \resumeProjectHeading
+        {\textbf{CiteSite} $|$ \emph{Python, FastAPI, LangGraph}}
+        \resumeItemListStart
+            \resumeItem{Won \textbf{\$500} at YHack 2026, Yale University's annual hackathon}
+            \resumeItem{Integrated academic research databases to verify the relevance of cited sources within academic research papers to stated claims}
+        \resumeItemListEnd
+
+        % hide for webdev positions
+       \resumeProjectHeading
+        {\href{https://github.com/kennethliu0/bobafinder}{\underline{\textbf{BobaFinder}}} $|$ \emph{Python, LangGraph, LangChain, MongoDB Atlas}}
+        \resumeItemListStart
+            \resumeItem{Built \textbf{multi-agent} market entry research system determining the best location for a boba chain restaurant}
+            \resumeItem{Used \textbf{LangGraph Swarm} to enable multi-agent collaboration}
+        \resumeItemListEnd
+        
+
+       \resumeProjectHeading
+        {\href{https://github.com/kennethliu0/decanter} {\underline{\textbf{Decanter}}} $|$ \emph{JavaScript, React, Typescript, Next.js, Node.js, Supabase, PostgreSQL}}
+        \resumeItemListStart
+            \resumeItem{Built volunteer management platform for Science Olympiad tournaments using \textbf{Next.js} and \textbf{Supabase}, implementing Google \textbf{OAuth} authentication, attracting \textbf{75+} users in the first month}
+            % \resumeItem{Implemented \textbf{responsive, type-safe} React forms using \textbf{React Hook Form} and \textbf{Zod}, improving client-side validation performance and reducing server-side validation calls and decreasing form latency by \textbf{65\%}}
+            \resumeItem{Used \textbf{Vitest} to automate unit testing on server functions with \textbf{97\%} code coverage, enhancing codebase resiliency}
+        \resumeItemListEnd  
+       
+        
+      % \resumeProjectHeading
+      %     {\textbf{OttoGrade} $|$ \emph{Python, Flask, SymPy}}
+      %     \resumeItemListStart
+      %       \resumeItem{Built a full-stack web application to accelerate assignment grading for teachers}
+      %       \resumeItem{Developed \textbf{Flask API} for automated math grading with \textbf{SymPy} integration, achieving \textbf{92\%} accuracy processing handwritten math with OCR}
+      %       \resumeItem{Demoed automated math grading technology to the \textbf{US Air Force Academy Preparatory School}, receiving adoption interest for integration into high school classrooms}
+      %     \resumeItemListEnd
+    \resumeSubHeadingListEnd
+
+
+
+%
+%-----------PROGRAMMING SKILLS-----------
+\section{Technical Skills}
+ \begin{itemize}[leftmargin=0.15in, label={}]
+    \small{\item{
+     \textbf{Languages}{: C, C\#, C++, CSS, HTML, Java, JavaScript/TypeScript, Python} \\  
+     \textbf{Tools}{: Azure DevOps, Docker, Git, Linux, VS Code, Visual Studio} \\
+     \textbf{Frameworks}{: Express.js, React, .NET, Next.js, Node.js} \\
+     \textbf{Databases}{: SQL, MongoDB, PostgreSQL}
+    }}
+ \end{itemize}
+
+
+\section{Honors}
+    \begin{itemize}[leftmargin=0.15in, label={}]
+    \small{\item{
+     3x American Invitational Mathematics Examination (AIME) qualifier \\ 
+    }}
+ \end{itemize}
+
+
+%-------------------------------------------
+\end{document}

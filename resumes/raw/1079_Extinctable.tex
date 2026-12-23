@@ -1,0 +1,158 @@
+\documentclass[10pt]{article}
+\usepackage[utf8]{inputenc}
+\usepackage[b4paper]{geometry}
+\geometry{margin=0.5in}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+\usepackage{fontawesome}
+\renewcommand{\familydefault}{\sfdefault}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{6pt}
+
+\begin{document}
+
+% Commands for my Contact Information
+\newcommand{\fullname}{Massimo Caruso}
+\newcommand{\phone}{[phone redacted]}
+\newcommand{\email}{[email redacted]}
+\newcommand{\linkedin}{linkedin.com/in/massimocaruso}
+\newcommand{\github}{github.com/Extinctable}
+
+% Name and Contact Information
+\begin{center}
+    {\Huge \textbf{\fullname}} \\
+    \vspace{1mm}
+    {\small 
+    \faPhone \hspace{0mm} \href{tel:[phone redacted]}{\phone} $\vert$ 
+    \faEnvelope \hspace{0mm} \href{mailto:[email redacted]}{\email} $\vert$ 
+    \faLinkedin \hspace{0mm} \href{https://linkedin.com/in/massimocaruso}{\linkedin} $\vert$ 
+    \faGithub \hspace{0mm} \href{https://github.com/Extinctable}{\github}
+    }
+\end{center}
+
+\vspace{-8mm}
+
+%----- Education Section -----
+\section*{Education}
+\vspace{-2mm}
+\hrule
+\vspace{0mm}
+
+% Bachelor's Degree
+\textbf{Concordia University} \hfill \textbf{Montreal, Quebec} \\
+\vspace{-2mm}
+\hspace{-2mm} \textit{Bachelor of Engineering in Software Engineering, Minor in Computer Science} \hfill \textit{January 2023 - May 2027 (Expected)} \\
+\vspace{-3mm}
+
+% Master's Degree
+\textbf{Concordia University} \hfill \textbf{Montreal, Quebec} \\
+\vspace{-2mm}
+\hspace{-2mm} \textit{Master of Applied Science in Computer Science} \hfill \textit{ Beginning Fall 2027 (Expected)} \\
+\vspace{-2mm}
+
+%----- Experience Section -----
+\vspace{-6mm} % Section separation
+\section*{Experience}
+\vspace{-2mm}
+\hrule
+\vspace{0mm}
+
+{\href{https://www.lockheedmartin.com}{\textbf{Lockheed Martin}}} \hfill \textbf{Montreal, Quebec} \\
+\textit{Software Developer (VISTA Team), Intern} \hfill \textit{January 2027 -- April 2027} \\
+\vspace{-5mm}
+% FUTURE: Use nosep for itemize to remove spacing between items
+\begin{itemize}[left=0.15in, nosep]
+    \item Expected to assist in the development of 2D/3D real-time simulation modules
+    \item Expected to perform extensive unit and acceptance testing 
+
+\end{itemize}
+
+\textit{Software Developer (CSC Team), Intern} \hfill \textit{May 2026 -- December 2026} \\
+\vspace{-5mm}
+% FUTURE: Use nosep for itemize to remove spacing between items
+\begin{itemize}[left=0.15in, nosep]
+    \item Automated data consolidation workflows using Python to pull, manipulate, and validate Excel datasets, establishing centralized error reporting to improve data quality.
+    \item Enforced database integrity by developing DXL error-flagging logic in DOORS, successfully mitigating human error across data structures and exports.
+    \item Managed and optimized database structures, using SQL to write complex queries, manage database objects including tables, views, and indexes, and ensure efficient data retrieval.
+    \item Refactored and optimized existing database queries to enhance performance, reduce execution time, and improve overall system responsiveness.
+    \item Designed and implemented a GUI allowing users to poll the system and format subsystem data from raw HTML to Excel, additionally integrating dynamic user-selection features.
+\end{itemize}
+
+{\href{https://www.payfacto.com}{\textbf{PayFacto - Payment Technology Solutions}}} \hfill \textbf{Montreal, Quebec} \\
+\textit{Software Tester, Intern} \hfill \textit{May 2025 -- August 2025} \\
+\vspace{-5mm}
+\begin{itemize}[left=0.15in, nosep]
+    \item Led and handled the data acquisition, cleaning, and preprocessing of raw data sets for over 1000 merchants, for the deployment of MEVWeb, a province-wide cloud-based SaaS platform mandated by Revenu Québec.
+    \item Tested MEVWeb software builds and deployment packages, reporting bugs and verifying stability before production rollout.
+    \item Participated in end-to-end deployment of MEVWeb software remotely and on-site, including planning, testing, and installation.
+\end{itemize}
+
+{\href{https://www.athackctf.com}{\textbf{AtHackCTF}}} \hfill \textbf{Montreal, Quebec} \\
+\textit{Challenge Designer and Developer, Permanent Part-time} \hfill \textit{Nov 2024 -- March 2025} \\
+\vspace{-5mm}
+\begin{itemize}[left=0.15in, nosep]
+    \item Designed a complex RFID-based Capture the Flag (CTF) challenge using a real ATM machine and MIFARE Classic cards for over 800 participants.
+    \item Developed three flags requiring participants to:
+    
+        \begin{itemize}[left=0.15in, nosep]
+            \item Extract the card’s PIN from memory by reverse-engineering the RFID data.
+            \item Manipulate the card's balance data, allowing the participant to alter the funds stored on the card.
+            \item Modify the card's UID to impersonate an admin and escalate privileges within the system.
+        \end{itemize}
+    
+    \item Implemented an interactive ATM interface, including buttons for navigation and a printer to issue flags upon successful completion of challenges.
+    \item Prepared over 600 MIFARE Classic cards by writing custom data to each card and ensuring proper labeling and formatting for participant use.
+\end{itemize}
+
+%----- Projects Section -----
+\vspace{-6mm} % Section separation
+\section*{Projects}
+\vspace{-2mm}
+\hrule
+\vspace{0mm}
+
+\href{https://github.com/LamdaDev/GitToCampus}{\textbf{GitToCampus - Mobile Campus Navigation App}} $|$ \emph{TypeScript, Android Studio, Expo Go, Jest, Maestro}
+\vspace{-3mm}
+\begin{itemize}[left=0.15in, itemsep=0pt]
+    \item Worked in an 11-person team to deliver the \#1 ranked project among 30 groups, engineering a comprehensive mobile solution that synchronized Google Calendar OAuth with real-time transit data to automate door-to-door directions to specific classrooms.
+    \item Developed a hybrid campus navigation system spanning Concordia’s SGW and Loyola campuses, combining walking, driving, public transit, and shuttle route planning in a single mobile experience.
+    \item Implemented room-level indoor navigation across 5 major campus buildings with multi-floor map overlays, pathfinding, and accessibility-aware routing that supports elevator-preferred travel.
+    \item Maintained 92.5\% code coverage across a 14,578-line codebase by implementing 46 Jest test suites and 27 Maestro mobile acceptance flows to validate complex routing logic and API integrations.
+\end{itemize}
+\vspace{-2mm}
+
+\href{https://github.com/Extinctable/COMP-433}{\textbf{Market Predictability Model}} $|$ \emph{Python, PyTorch , Pandas, NumPy, Matplotlib}
+\vspace{-3mm}
+\begin{itemize}[left=0.15in, itemsep=0pt]
+    \item Designed and implemented a PyTorch LSTM-based trading model to learn daily market leverage allocations on the Hull Tactical Market Prediction dataset, achieving an adjusted Sharpe score of {1.94}, indicating strong risk-adjusted performance with nearly twice as much return per unit of risk.
+    \item Led systematic hyperparameter optimization across sequence length, hidden dimensions, learning rate, and regularization, identifying an optimal configuration that produced a cumulative strategy return of {122.4\%} versus {116.7\%} for a market benchmark.
+    \item Developed evaluation and visualization pipelines to analyze equity curves, drawdowns, and rolling risk metrics, observing an average rolling Sharpe of approximately {1.14} with a maximum drawdown of {-25.2\%}.
+\end{itemize}
+\vspace{-2mm}
+
+\href{https://github.com/Extinctable/SOEN-422-Project}{\textbf{Embedded Wireless Access Control System}} $|$ \emph{C++, ESP32, PlatformIO, MakeFile}
+\vspace{-3mm}
+\begin{itemize}[left=0.15in, itemsep=1pt]
+    \item Designed a two-node embedded access control system using ESP32 with BLE and LoRa, implementing servo-based lock actuation, tamper detection via analog sensing, and a deterministic finite state machine (armed, alarm, 2FA, disarmed) in C++ using PlatformIO.
+    \item Implemented application-layer AES-128 encrypted alert messaging over LoRa and a BLE-based two-factor challenge--response protocol for local disarm, alongside an authenticated admin console with lockout policy and simulated biometric verification.
+    \item Integrated multi-sensor inputs (potentiometer door position, IR motion, touch-based biometric) with encrypted wireless alerts, real-time console monitoring, and modular firmware architecture supporting offline simulation and incremental security hardening.
+\end{itemize}
+\vspace{-2mm}
+
+%----- Skills Section -----
+\vspace{-6mm} % Section separation
+\section*{Technical Skills}
+\vspace{-2mm}
+\hrule
+\vspace{0mm}
+ \begin{itemize}[leftmargin=0.15in, label={}]
+    \small{\item{
+        \textbf{Languages}{: (Proficient): Python, C, C++, SQL, Java, JavaScript, TypeScript, LaTeX, HTML/CSS; (Familiar): Clojure, Erlang, DXL} \\
+        \textbf{Frameworks:}{: React, Node.js, Express.js, Flask, Psycopg, Pytest, Arduino, TensorFlow, JUnit, Jest} \\
+        \textbf{Developer Tools:}{: Git, Jira, Confluence, Docker, PostgreSQL, Postman, VS Code, Eclipse, Jupyter NB, PlatformIO, SonarQube} \\
+        \textbf{Libraries:}{: Pandas, NumPy, Matplotlib, Scikit-learn, PyTorch}
+    }}
+ \end{itemize}
+
+
+\end{document}

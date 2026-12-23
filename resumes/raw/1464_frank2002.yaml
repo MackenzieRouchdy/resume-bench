@@ -1,0 +1,269 @@
+cv:
+  name: Junyuan Wang
+  location: New York, NY, USA
+  email: [email redacted]
+  phone: "[redacted]"
+  website:
+  social_networks:
+    - network: LinkedIn
+      username: junyuanw
+    - network: GitHub
+      username: frank2002
+  sections:
+    # welcome_to_RenderCV!:
+    #   - '[RenderCV](https://rendercv.com) is a Typst-based CV framework designed for academics and engineers, with Markdown syntax support.'
+    #   - Each section title is arbitrary. Each section contains a list of entries, and there are 7 different entry types to choose from.
+    skills:
+      - label: Programming Languages
+        details: Python, C/C++, Java, SQL, R, Haskell, Prolog, Coq, LaTeX, Flask, Django, JavaScript
+      - label: ML/DL Frameworks & Libraries
+        details: Scikit-learn, PyTorch, TensorFlow, NumPy, Pandas
+      - label: Developer Tools & Platforms
+        details: Git, REST APIs, Docker, Cloud Computing
+      - label: Languages
+        details: 'English (Full Professional Proficiency, C2 Level), Chinese (Native), French (Intermediate, B2 Level)'
+    education:
+      - institution: New York University
+        area: Computer Science
+        degree: MS
+        date:
+        start_date: 2024-09
+        end_date: 2026-05
+        location: New York, NY
+        summary:
+        highlights:
+          - '**Coursework:** Data Structures & Algorithms II, Software Engineering, Computer Vision, Data Visualization, Cloud Computing, Principles of DB Systems, Operating Systems, Computer Networking, Penetration Testing.'
+          - '**GPA: 3.89/4.0.** **$4000 Scholarship/year**'      
+      - institution: École Polytechnique
+        area: Mathematics & Computer Science
+        degree: BS
+        date:
+        start_date: 2021-09
+        end_date: 2024-06
+        location: Paris, France
+        summary:
+        highlights:
+          - 'Top french mathematics and engineering grande école (specialized top-level educational institution in France).'
+          - '**Coursework:** Advanced Programming, Machine Learning, Compiler, Computer Architecture, Computer Graphics, Concurrent Programming, Numerical Linear Algebra, Real Analysis, Fourier Analysis, Convex Optimization, etc.'
+    experience:
+      - company: New York University - Tandon School of Engineering
+        position: Teaching Assistant, Operating Systems Course
+        location: New York, NY
+        start_date: 2024-09
+        end_date: present
+        summary: Teaching assistant and grader for Operating Systems course
+        highlights:
+          - Assistant in grading assignments and projects for the Operating System course.
+          - Held office hours to help students with course material and assignments.
+      - company: Maicro (Fangcun Zhiwei) - High-tech company providing computer vision solutions
+        position: Computer Vision Intern, Internship
+        location: Nanjing, China
+        start_date: 2025-08
+        end_date: 2025-09
+        summary: Vision Systems for Industrial Safety & Infrastructure
+        highlights:
+          # - '**Subject: Predictive Model for Phenotype-based Rare Disease Diagnosis**'
+          - Enhanced a YOLOv8-obb object detection model on Crane boom detection task, boosting the accuracy metric (mAP50-95) by 11% (from 0.703 to 0.781) for identifying crane components.
+          - Achieved a real-time inference speed of 11.7ms per image, validating the models efficiency for deployment in live cases.
+          - Improvement of a new deep learning detection model for identifying transmission lines on utility poles, applying the MMDetection framework with full pipeline to address challenges in detecting fine-grained thin objects.
+      - company: Fourier Fund Management - Quantitative Hedge Fund
+        position: Quantitative Analyst Intern, Internship
+        location: Shanghai, China
+        start_date: 2025-06
+        end_date: 2025-08
+        summary: Statistical Data Synthesis & NLP for Trading Model Development
+        highlights:
+          # - '**Subject: Predictive Model for Phenotype-based Rare Disease Diagnosis**'
+          - Applied statistical texture generation algorithms to synthesize price data for 40+ commodities, enhancing model training.
+          - Validated the synthetic data's quality by ensuring it preserved key statistical properties of historical prices, like autocorrelation and volatility characteristics.
+          - Developed an end-to-end proof-of-concept system to predict commodity prices by building a web crawler to gather over 300,000 news articles from 15+ financial sources.
+          - Applied a 14B-parameter LLM (Qwen2.5) to analyze research reports or news articles and extract predictive signals, achieving positive backtested returns using a baseline model.
+      - company: Institut Imagine - Leading European research center on genetic diseases, Data Science Department
+        position: Research Intern, Bachelor Thesis & Internship
+        location: Paris, France
+        start_date: 2024-01
+        end_date: 2024-03
+        summary: Predictive Model for Phenotype-based Rare Disease Diagnosis
+        highlights:
+          # - '**Subject: Predictive Model for Phenotype-based Rare Disease Diagnosis**'
+          - Built a machine learning pipeline in Python to predict rare diseases using structured EHR data.
+          - Utilized Human Phenotype Ontology graph structure and medical concept embedding to model feature dependencies.
+          - Integrated statistical and Bayesian signal detection methods with Scikit-learn to validate patient-disease associations across large-scale medical data.
+          # - Processed, clustered, and visualized in 3D for 1M patients using unsupervised machine learning and 11M medical records. 
+          # - Identified key discriminative phenotypes using decision trees for interpretability.
+          # - Built an interactive system using Plotly for clinician exploration; deployed internally in hospital.
+      - company: Inria Saclay (French National Institute for Research in Digital Science and Technology) & LIX
+        position: Software Engineer, Part-time Project
+        location: Paris, France
+        start_date: 2023-09
+        end_date: 2023-12
+        summary: Mapping and analyzing statistical sites
+        highlights:
+          # - '**Subject: Mapping and analyzing statistical sites**'
+          - Developed a modular web crawler in Python to scrape and analyze data from 20+ statistical websites.
+          - Implemented retry logic, custom headers, and proxy rotation to handle dynamic content and HTTP errors.
+          - Reduced crawl time by 30% via async I/O and optimized parsing routines.
+      - company: Institut Imagine - Leading European research center on genetic diseases, Data Science Department
+        position: Research Intern, Internship
+        location: Paris, France
+        start_date: 2023-07
+        end_date: 2023-08
+        summary: Clustering and Visualization of Patients in Necker Children's Hospital Data Warehouse
+        highlights:
+          # - '**Subject: Clustering and Visualization of Patients in the Necker Data Warehouse**'
+          - Constructed a clinical diagnostic support system using EHR data from the hospital data warehouse.
+          - Processed, clustered, and visualized in 3D for 1M patients using unsupervised machine learning and 11M medical records. 
+          - Identified key discriminative phenotypes using decision trees for interpretability.
+          - Built an interactive system using Plotly for clinician exploration; deployed internally in hospital.
+      - company: Flyinstinct - a startup focusing on obstacle detection in airport runway using CV
+        position: Software Engineer, Internship
+        location: Paris, France
+        start_date: 2022-07
+        end_date: 2022-08
+        summary: Optimization of the concept and control of a camera gimbal
+        highlights:
+          # - '**Subject: Optimization of the concept and control of a camera gimbal**'
+          - Created a simulator to calculate and visualize camera coverage on the runway, modeling gimbal movements.
+          - Developed a visual tool for camera coverage integrated with real maps.
+    # projects:
+    #   - name: '[Example Project](https://example.com)'
+    #     date:
+    #     start_date: 2024-05
+    #     end_date: present
+    #     location:
+    #     summary: A web application for writing essays
+    #     highlights:
+    #       - Launched an [iOS app](https://example.com) in 09/2024 that currently has 10k+ monthly active users
+    #       - The app is made open-source (3,000+ stars [on GitHub](https://github.com))
+    #   - name: '[Teaching on Udemy](https://example.com)'
+    #     date: Fall 2023
+    #     start_date:
+    #     end_date:
+    #     location:
+    #     summary:
+    #     highlights:
+    #       - Instructed the "Statics" course on Udemy (60,000+ students, 200,000+ hours watched)
+    
+
+    publications:
+      - title: An Integrated Pipeline for Phenotypic Characterization, Clustering and Visualization of Patient Cohorts in a Rare Disease-Oriented Clinical Data Warehouse
+        authors:
+          - Xiaoyi Chen
+          - '***Junyuan Wang***'
+          - Carole Faviez
+          - et al.
+        doi: 10.3233/SHTI240777
+        date: 2024 
+    # extracurricular_activities:
+    #   - bullet: 'There are 7 unique entry types in RenderCV: *BulletEntry*, *TextEntry*, *EducationEntry*, *ExperienceEntry*, *NormalEntry*, *PublicationEntry*, and *OneLineEntry*.'
+    #   - bullet: Each entry type has a different structure and layout. This document demonstrates all of them.
+    # numbered_entries:
+    #   - number: This is a numbered entry.
+    #   - number: This is another numbered entry.
+    #   - number: This is the third numbered entry.
+    # reversed_numbered_entries:
+    #   - reversed_number: This is a reversed numbered entry.
+    #   - reversed_number: This is another reversed numbered entry.
+    #   - reversed_number: This is the third reversed numbered entry.
+design:
+  theme: sb2nov
+  page:
+    size: us-letter
+    # top_margin: 1.0cm
+    # bottom_margin: 1.1cm
+    left_margin: 1.0cm
+    right_margin: 1.0cm
+    show_page_numbering: true
+    show_last_updated_date: true  
+  # colors:
+  #   text: rgb(0, 0, 0)
+  #   name: rgb(0, 0, 0)
+  #   connections: rgb(0, 0, 0)
+  #   section_titles: rgb(0, 0, 0)
+  #   links: rgb(0, 79, 144)
+  #   last_updated_date_and_page_numbering: rgb(128, 128, 128)
+  # text:
+  #   font_family: New Computer Modern
+  #   font_size: 10pt
+  #   leading: 0.5em
+  #   alignment: justified
+  #   date_and_location_column_alignment: right
+  # links:
+  #   underline: true
+  #   use_external_link_icon: false
+  # header:
+  #   name_font_family: New Computer Modern
+  #   name_font_size: 30pt
+  #   name_bold: true
+  #   photo_width: 3.5cm
+  #   vertical_space_between_name_and_connections: 0.7cm
+  #   vertical_space_between_connections_and_first_section: 0.7cm
+  #   horizontal_space_between_connections: 0.5cm
+  #   connections_font_family: New Computer Modern
+  #   separator_between_connections: ''
+  #   use_icons_for_connections: true
+  #   alignment: center
+  # section_titles:
+  #   type: with-full-line
+  #   font_family: New Computer Modern
+  #   font_size: 1.4em
+  #   bold: true
+  #   small_caps: false
+  #   line_thickness: 0.5pt
+  #   vertical_space_above: 0.3cm
+  #   vertical_space_below: 0.2cm
+  entries:
+  #   date_and_location_width: 4.15cm
+  #   left_and_right_margin: 0.1cm
+  #   horizontal_space_between_columns: 0.1cm
+    # vertical_space_between_entries: 1.2em
+    # allow_page_break_in_sections: false
+    allow_page_break_in_entries: false
+  #   short_second_row: false
+  #   show_time_spans_in: []
+  # highlights:
+  #   bullet: ◦
+  #   top_margin: 0.15cm
+  #   left_margin: 0.4cm
+  #   vertical_space_between_highlights: 0.2cm
+  #   horizontal_space_between_bullet_and_highlight: 0.5em
+  #   summary_left_margin: 0cm
+  # entry_types:
+  #   one_line_entry:
+  #     template: '**LABEL:** DETAILS'
+  #   education_entry:
+  #     main_column_first_row_template: |-
+  #       **INSTITUTION**
+  #       *DEGREE in AREA*
+  #     degree_column_template:
+  #     degree_column_width: 1cm
+  #     main_column_second_row_template: |-
+  #       SUMMARY
+  #       HIGHLIGHTS
+  #     date_and_location_column_template: |-
+  #       *LOCATION*
+  #       *DATE*
+  #   normal_entry:
+  #     main_column_first_row_template: '**NAME**'
+  #     main_column_second_row_template: |-
+  #       SUMMARY
+  #       HIGHLIGHTS
+  #     date_and_location_column_template: |-
+  #       *LOCATION*
+  #       *DATE*
+  #   experience_entry:
+  #     main_column_first_row_template: |-
+  #       **POSITION**
+  #       *COMPANY*
+  #     main_column_second_row_template: |-
+  #       SUMMARY
+  #       HIGHLIGHTS
+  #     date_and_location_column_template: |-
+  #       *LOCATION*
+  #       *DATE*
+  #   publication_entry:
+  #     main_column_first_row_template: '**TITLE**'
+  #     main_column_second_row_template: |-
+  #       AUTHORS
+  #       URL (JOURNAL)
+  #     main_column_second_row_w

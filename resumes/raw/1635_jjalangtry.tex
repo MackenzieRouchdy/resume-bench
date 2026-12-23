@@ -1,0 +1,197 @@
+\documentclass[10pt]{article}
+\usepackage[margin=0.40in]{geometry}
+\usepackage{enumitem}
+\usepackage{titlesec}
+\usepackage{xcolor}
+\usepackage{hyperref}
+\usepackage{fontawesome5}
+\usepackage{fontspec}
+\usepackage{microtype}
+\usepackage{needspace}
+
+% Fonts: Times New Roman for body, Young Serif for name
+\defaultfontfeatures{Ligatures=TeX}
+\IfFontExistsTF{Times New Roman}
+  {\setmainfont{Times New Roman}[Scale=0.98]}
+  {\setmainfont{TeX Gyre Termes}[Scale=1.0]}
+\newfontfamily\youngserif{YoungSerif-Regular.ttf}[
+  Path=./fonts/,
+  BoldFont=YoungSerif-Bold.ttf,
+  ItalicFont=YoungSerif-RegularItalic.ttf,
+  BoldItalicFont=YoungSerif-BoldItalic.ttf
+]
+\newfontfamily\youngseriflight{YoungSerif-Light.ttf}[
+  Path=./fonts/,
+  BoldFont=YoungSerif-Regular.ttf,
+  ItalicFont=YoungSerif-LightItalic.ttf,
+  BoldItalicFont=YoungSerif-RegularItalic.ttf
+]
+
+% Color palettes
+\definecolor{Accent}{HTML}{4A7C3F}
+\definecolor{Slate}{HTML}{4A5568}
+\definecolor{Body}{HTML}{111827}
+
+\hypersetup{
+  colorlinks=true,
+  urlcolor=Accent,
+  linkcolor=Accent,
+  pageanchor=false
+}
+
+% Global spacing
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{0pt}
+\raggedbottom
+\widowpenalty=10000
+\clubpenalty=10000
+\displaywidowpenalty=10000
+\color{Body}
+
+% Section formatting — Young Serif
+\titleformat{\section}
+  {\youngserif\bfseries\large\color{Accent}}
+  {}{0em}{}
+  [{\color{Accent}\titlerule}]
+\titlespacing{\section}{0pt}{3.5pt}{2.5pt}
+
+% Item spacing
+\setlist[itemize]{
+  leftmargin=*,
+  label=-,
+  itemsep=0pt,
+  topsep=0pt,
+  parsep=0pt,
+  partopsep=0pt
+}
+
+% No page numbers
+\pagenumbering{gobble}
+
+% Role headings: Young Serif bold
+\newcommand{\Role}[1]{{\youngserif\bfseries #1}}
+\newcommand{\EntryGap}{\vspace{1.5pt}}
+\newcommand{\ResumeSection}[1]{\Needspace{3\baselineskip}\section*{#1}}
+
+% Pipe + italic meta addendum: Young Serif italic
+\newcommand{\Meta}[1]{{\youngserif\textbar{}\ \itshape\color{Slate}#1}}
+\newcommand{\Date}[1]{{\youngserif\bfseries #1}}
+\newcommand{\Tech}[1]{{\itshape Technologies:} #1}
+\newcommand{\Action}[1]{{\color{Accent}#1}}
+\newcommand{\Narrative}[1]{{\color{Body}#1}}
+
+\begin{document}
+\fontsize{9.2}{10.3}\selectfont
+
+\begin{minipage}[b]{0.40\linewidth}
+{\youngserif\fontsize{38}{40}\selectfont\bfseries\color{Accent} Jakob Langtry}
+\end{minipage}%
+\hfill
+\begin{minipage}[b]{0.57\linewidth}
+\raggedleft
+{\youngseriflight\small\color{Body}
+{\color{Accent}\faEnvelope}\ \href{mailto:[email redacted]}{ [email redacted]} \,|\,
+{\color{Accent}\faPhone\ [phone redacted]} \\
+{\color{Accent}\faGithub}\ \href{https://github.com/jjalangtry}{github.com/jjalangtry} \,|\,
+{\color{Accent}\faLinkedinIn}\ \href{https://linkedin.com/in/jjalangtry}{linkedin/jjalangtry} \,|\,
+{\color{Accent}\faGlobe}\ \href{https://jjalangtry.com}{jjalangtry.com}}
+\end{minipage}
+{\color{Accent}\rule{\linewidth}{0.8pt}}
+
+\vspace{2pt}
+{\youngseriflight\small\color{Slate} Full-stack software engineer building web and embedded systems, from shipping product features to debugging networked devices, with leadership experience as President of the RIT Society of Software Engineers.}
+\vspace{-1pt}
+
+\ResumeSection{Education}
+{\youngserif\bfseries Rochester Institute of Technology} \Meta{B.S. Software Engineering} \hfill \Date{May 2026} \\
+{\youngserif\bfseries Corning Community College} \Meta{A.S. Computer Science} \hfill \Date{Dec 2021}
+
+\ResumeSection{Experience}
+{\Role{StatPearls \Meta{Software Engineer, Contract}}} \hfill \Date{Jun 2026 -- Present} \\
+\Tech{C\#, .NET Framework, Entity Framework, SQL Server, PubMed/NCBI API, HtmlAgilityPack}
+\begin{itemize}
+  \item Maintaining the \Action{PubMed publishing pipeline}; a C\#/.NET system syncing reference and CME content to \Action{PubMed/NCBI Bookshelf}.
+  \item Working across the \Action{.NET/SQL Server} content tooling; author and CME data management, content archiving, and \Action{PubMed API integration}.
+\end{itemize}
+\EntryGap
+
+{\Role{CardHunt \Meta{DevOps Engineer, Contract}}} \hfill \Date{Mar 2026 -- Present} \\
+\Tech{GitHub Actions, PM2, Nginx, AWS EC2, Docker, PostgreSQL, Redis, systemd, Bash, Node.js, TypeScript, Fastify}
+\begin{itemize}
+  \item Took ownership of deployment for a production sports-card aggregator (cardhunt.ai); built \Action{CI/CD} with GitHub Actions, PM2 cluster mode, and Nginx/Let's Encrypt on \Action{AWS EC2}.
+  \item Stood up a \Action{hardened staging environment}; Basic Auth, an isolated PM2 process, and symlink-based releases enabling \Action{instant rollback}.
+  \item Built production \Action{backup/recovery infrastructure}; automated Postgres and Redis backups with SHA256 verification and retention via systemd timers, plus restore scripts, health-check deploy gating, and a runbook.
+\end{itemize}
+\EntryGap
+
+{\Role{WeTheHobby \Meta{Software Engineering Co-op}}} \hfill \Date{Jun 2025 -- Mar 2026} \\
+\Tech{React, TypeScript, C\#, .NET, ASP.NET Core, MUI, AWS, SQL, Streaming Infrastructure, Cursor}
+\begin{itemize}
+  \item Architected an admin user-management UI and \Action{CQRS refactor}; \Action{eliminated manual database user creation} from internal operations.
+  \item Deployed I/O virtualization across the streaming stack; \Action{cut stream recovery from 5 minutes to \textasciitilde{}30 seconds} and removed single points of failure.
+  \item Implemented \Action{Markdown description editing} across the product; added editable and bulk-editable flows via a custom \texttt{IDescribable} interface.
+  \item Shipped across frontend, backend, and streaming systems; worked end-to-end in a fast-moving startup environment.
+\end{itemize}
+\EntryGap
+
+{\Role{Precision Optical Technologies (Purchased by Belden) \Meta{Software Engineering Co-op}}} \hfill \Date{Aug 2024 -- May 2025} \\
+\Tech{C, C++, Make, Unix, Netconf, RPC, SNMP, Optical Networking, YANG}
+\begin{itemize}
+  \item Enabled \Action{breakout mode for QSFP NNI ports}; migrated SNMP tables to 2.0 OID range.
+  \item Created a \Action{polling worker} monitoring admin state/transceiver presence; triggered alarms and LED state updates.
+  \item Replaced fan control code with synchronized bank selects; \Action{reduced fan noise and improved reliability}.
+\end{itemize}
+\EntryGap
+
+{\Role{Apple, Inc. \Meta{Product Specialist}}} \hfill \Date{Oct 2023 -- Feb 2024} \\
+{\Role{Hardinge, Inc. \Meta{IT/Computer Science Intern}}} \hfill \Date{Jun 2021 -- Aug 2021}
+
+\ResumeSection{Projects}
+{\Role{Albatross \Meta{Personal Project}}} \hfill \Date{May 2026 -- Present} \\
+\Tech{Next.js, React, TypeScript, Bun, Convex, Clerk, Nylas, Vercel AI SDK, Stripe, Tailwind CSS}
+\begin{itemize}
+  \item Built a \Action{hosted AI mail client} unifying Google, Microsoft, iCloud, and IMAP via Nylas; an agentic assistant drives \Action{150+ typed tools} — triage, summarization, compose, smart labels, task boards — over a Convex backend with Stripe billing.
+\end{itemize}
+\EntryGap
+
+{\Role{BeyondRGB \Meta{RIT Senior Project (Open Source)}}} \hfill \Date{Oct 2025 -- May 2026} \\
+\Tech{C++, Electron, React, TypeScript, CMake, vcpkg}
+\begin{itemize}
+  \item Debugged \Action{blob memory leaks and backend error propagation} in a spectral imaging desktop app for museum art archiving (\Action{43 stars}); also shipped drag-and-drop import, OS-synced theming, and a settings UI refactor.
+\end{itemize}
+\EntryGap
+
+{\Role{TheSSEquel \Meta{sse.rit.edu}}} \hfill \Date{Jan 2026 -- May 2026} \\
+\Tech{Next.js, TypeScript, Prisma, NextAuth, Tailwind CSS, PostgreSQL}
+\begin{itemize}
+  \item Contributed \Action{production features} for the RIT SSE website; \Action{role-based OAuth scopes}, invite flow, event management and attendance lists, mentoring schedule UX (incl.\ mobile fixes), and mass-email tooling.
+  \item \Action{Security hardening and RBAC refactor}; server-side authorization, stricter input validation, and expanded automated test coverage.
+\end{itemize}
+\EntryGap
+
+{\Role{Treecaching \Meta{Personal Project}}} \hfill \Date{May 2026 -- Present} \\
+\Tech{Swift, SwiftUI, MapKit, WeatherKit, CoreLocation, Convex, Clerk, APNs}
+\begin{itemize}
+  \item Built a \Action{real-time iOS geocaching app} with \Action{live Convex sync}; MapKit-based discovery, multi-stage cache progression, APNs push notifications, and role-based creator/player controls.
+\end{itemize}
+
+{\Role{Playlist Converter \Meta{music.lab86.io}}} \hfill \Date{Dec 2025 -- Present} \\
+\Tech{Next.js, React, TypeScript, PostgreSQL, Drizzle ORM, Spotify OAuth (PKCE), Apple MusicKit, Tailwind CSS}
+\begin{itemize}
+  \item Built a live \Action{Spotify/Apple Music converter} with \Action{ISRC + fuzzy track matching}, confidence scoring, a public API, iOS Shortcut, and share links.
+\end{itemize}
+
+\ResumeSection{Leadership}
+{\Role{President \Meta{RIT Society of Software Engineers}}} \hfill \Date{Aug 2025 -- May 2026}
+\begin{itemize}
+  \item Finished the \Action{rework of sse.rit.edu}; replacing CampusGroups and Google Drive for club management.
+  \item Bolstered alumni relations; got \Action{hundreds of alumni from 2005-2026} to put their contact information on the website.
+  \item Secured lab renovation; won approvals despite red tape for a \Action{\$40,000, five-year} project modernizing the member space.
+\end{itemize}
+
+\ResumeSection{Skills}
+{\youngserif\bfseries Languages:} TypeScript, C++, C, C\#, Swift, Python, SQL, JavaScript, Java \\
+{\youngserif\bfseries Frameworks \& Libraries:} React, Next.js, .NET, ASP.NET Core, Prisma, Drizzle ORM, Electron, SwiftUI, Tailwind CSS, Convex \\
+{\youngserif\bfseries Infrastructure \& Cloud:} PostgreSQL, Redis, AWS, Docker, Nginx, PM2, Terraform, CI/CD, Unix/Linux, Git \\
+{\youngserif\bfseries Systems \& Networking:} Netconf/YANG, SNMP, RPC, Optical Networking, Streaming Infrastructure
+\end{document}

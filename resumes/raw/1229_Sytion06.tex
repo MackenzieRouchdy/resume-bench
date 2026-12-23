@@ -1,0 +1,128 @@
+% =========================
+% Resume — Centered Header + Extra Section Spacing
+% =========================
+\RequirePackage{fix-cm}
+\documentclass[10pt]{article}
+
+\usepackage[hmargin=0.75in,vmargin=0.5in]{geometry}
+\usepackage[hidelinks]{hyperref}
+\usepackage{enumitem}
+\usepackage{tabularx}
+\usepackage{fontawesome5}
+\usepackage{titlesec}
+\usepackage{xcolor}
+\usepackage{setspace}
+
+% Reduce all used text sizes by 3% to keep the resume on one page.
+\renewcommand{\normalsize}{\fontsize{9.7pt}{11.64pt}\selectfont}
+\renewcommand{\large}{\fontsize{11.64pt}{13.58pt}\selectfont}
+\renewcommand{\LARGE}{\fontsize{16.76pt}{21.34pt}\selectfont}
+
+\pagenumbering{gobble}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{0pt}
+
+% Tight bullets
+\setlist[itemize]{leftmargin=*, nosep}
+
+% Section formatting + MORE SPACE
+\titleformat{\section}{\bfseries\large}{}{0pt}{}[\titlerule]
+\titlespacing*{\section}{0pt}{6pt}{2pt}
+
+% Helpers
+\newcommand{\contactsep}{\hspace{10pt}\textbar\hspace{10pt}}
+\newcommand{\projectline}[3]{\textbf{#1}\quad\textit{#2}\hfill\textbf{#3}}
+\newcommand{\roleline}[2]{\textbf{#1}\hfill \textbf{#2}}
+\newcommand{\experienceline}[2]{\textbf{#1}\hfill \textbf{#2}}
+\newcommand{\orgline}[2]{\textit{#1}\hfill \textit{#2}}
+
+\begin{document}
+
+% ===== Centered Header =====
+\begin{center}
+    {\LARGE \textbf{STEVEN YANG}} \\[6pt]
+    \faPhone\ [phone redacted]
+    \contactsep
+    \faEnvelope\ \href{mailto:[email redacted]}{[email redacted]}
+    \contactsep
+    \faGlobe\ \href{https://Sytion06.github.io}{Website}
+    \contactsep
+    \faLinkedin\ \href{https://www.linkedin.com/in/steven-yang-7760293a3/}{LinkedIn}
+\end{center}
+
+% ===== Education =====
+\section*{Education}
+\roleline{University of Toronto}{Sep. 2024 -- May 2028 (Expected)}
+\begin{itemize}
+  \item \textit{Honours Bachelor of Science}, Data Science Specialist, Computer Science Major
+  \item cGPA: 4.0/4.0
+  \item \textbf{Awards:} Dean’s List Scholar (2025, 2026) and Woodsworth College Scholarship Fund (2026)
+  \item Relevant coursework: Software Design, Software Tools and System Programming, Data Structures and Analysis, Data Science, Probability and Statistics, Linear Algebra, Multivariable Calculus
+\end{itemize}
+
+% ===== Research Experience =====
+\section*{Research}
+\experienceline{Agentic Languages Evaluations}{Sep. 2026 -- Present}\\[-1pt]
+\orgline{University of Toronto}{}
+\begin{itemize}
+  \item Designed \textbf{AgentLangBench} to test whether languages built for AI agents help them produce correct, \textbf{formally verified}, and faster code. Screened 42 languages and tools using smoke tests to select benchmark candidates.
+  \item Built an evaluation pipeline that runs coding agents in isolated \textbf{Docker} containers and automatically grades their submissions using hidden tests and language-specific verifiers.
+  \item Select tasks with scalable inputs and verifiable outputs from cross-language benchmark suites. Compare runtime against C and Python on identical inputs after checking output \textbf{correctness} and matching algorithmic complexity.
+\end{itemize}
+
+\vspace{4pt}
+\experienceline{Prediction for Open-Ended Visual Questions}{Sep. 2026 -- Present}\\[-1pt]
+\orgline{University of Toronto}{}
+\begin{itemize}
+  \item Investigate whether \textbf{TabPFN} can use labeled examples to predict numerical answers to open-ended questions about images faster than conventional regression methods.
+  \item Built a Python pipeline that applies \textbf{PCA} to frozen Qwen3.5 embeddings for image quality prediction. Tested TabPFN and ridge regression on identical synthetic training samples.
+\end{itemize}
+
+% ===== Experience =====
+\section*{Experience}
+
+\experienceline{Research and Development Intern}{May 2026 -- Aug. 2026}\\[-1pt]
+\orgline{NSFOCUS}{Beijing, China}
+\begin{itemize}
+  \item Built a Python pipeline using the \textbf{Tavily} and \textbf{FOFA} APIs to find suspicious domains and social media accounts, remove duplicates, and score each result by risk.
+  \item Prototyped a \textbf{DeepSeek} workflow to match threat events to client profiles, remove duplicates, and determine which events to deliver.
+  \item Wrote a research report analyzing the \textbf{architecture harness} and workflow of an AI coding agent.
+\end{itemize}
+
+% ===== Projects =====
+\section*{Projects}
+
+\projectline{NHANES Supplement Use Analysis}{Python, pandas, NumPy, matplotlib, scikit-learn}{2026}
+\begin{itemize}
+  \item Worked with a teammate to analyze how supplement use varied with diet and demographic characteristics in the 2021--2023 NHANES survey.
+  \item \textbf{Cleaned} and \textbf{preprocessed} linked survey datasets and \textbf{engineered features} for modeling.
+  \item Modeled supplement use with statistical and \textbf{machine learning} methods and visualized predictive factors and model performance.
+\end{itemize}
+
+\vspace{6pt}
+
+\projectline{Question Bank Platform}{Java, OpenAI API}{2026}
+\begin{itemize}
+  \item Built a full-stack Java application to extract and structure math exam questions from PDFs into a searchable digital database.
+  \item Combined \textbf{OCR} and OpenAI vision models to extract question text, diagrams, and metadata from page images.
+  \item Designed an asynchronous pipeline to segment PDFs, store results as JSON, and flag low-confidence extractions for review.
+\end{itemize}
+
+\vspace{6pt}
+
+\projectline{GroupFlow}{Java, Swing, MongoDB, JUnit}{2025}
+\begin{itemize}
+  \item Designed and implemented a collaborative task and group management application in a team of 6 developers using \textbf{Clean Architecture}, separating entities, use cases, and UI layers.
+  \item Built core features including group creation, role-based permissions, task assignment, and progress tracking.
+  \item Used interfaces to isolate components for unit testing with \textbf{JUnit}.
+\end{itemize}
+
+% ===== Technical Skills =====
+\section*{Technical Skills}
+\begin{itemize}
+  \item \textbf{Languages:} Python, Java, C, JavaScript, Rust, HTML/CSS, Verus, Dafny
+  \item \textbf{Developer Tools:} Codex, Claude Code, Git/GitHub, Linux, VS Code, IntelliJ, Jupyter, LaTeX, PostgreSQL, MySQL, ChromaDB, Docker
+  \item \textbf{Frameworks/Libraries:} NumPy, pandas, matplotlib, scikit-learn, SciPy, statsmodels, TensorFlow, PyTorch
+\end{itemize}
+
+\end{document}

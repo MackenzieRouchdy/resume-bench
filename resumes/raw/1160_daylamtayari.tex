@@ -1,0 +1,231 @@
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+%     Copyright (c) 2021 - 2025    %
+%          Daylam Tayari           %
+%                                  %
+%  Credit to Pascal-0x90 for the   %
+%     original LaTeX template.     %
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+
+\documentclass{article}
+\usepackage[cm]{fullpage}
+\usepackage[dvipsnames]{xcolor}
+\usepackage{hyperref}
+\usepackage{fontawesome5}
+\usepackage{xifthen}
+\usepackage{needspace}
+\usepackage{times}
+\hypersetup{breaklinks=true,%
+pagecolor=white,%
+colorlinks=true,%
+linkcolor=cyan,%
+urlcolor=MyDarkBlue}
+\definecolor{MyDarkBlue}{rgb}{0,0.0,0.45}
+
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%
+% Formatting parameters  %
+%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+\newlength{\tabin}
+\setlength{\tabin}{1em}
+\newlength{\secsep}
+\setlength{\secsep}{0.1cm}
+\setlength{\parindent}{0in}
+\setlength{\parskip}{0in}
+\setlength{\itemsep}{0in}
+\setlength{\topsep}{0in}
+\setlength{\tabcolsep}{0in}
+\definecolor{contactgray}{gray}{0.2}
+\pagestyle{empty}
+
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%
+%  Template Definitions  %
+%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+\newcommand{\lineunder}{\vspace*{-8pt} \\ \hspace*{-6pt} \hrulefill \\ \vspace*{-15pt}}
+\newcommand{\name}[1]{\begin{center}\textsc{\Large#1}\\\end{center}}
+\newcommand{\program}[1]{\begin{center}\textsc{#1}\end{center}}
+\newcommand{\contact}[1]{\begin{center}\color{contactgray}{\normalsize#1}\end{center}}
+
+\newenvironment{tabbedsection}[1]{
+  \begin{list}{}{
+      \setlength{\itemsep}{0pt}
+      \setlength{\labelsep}{0pt}
+      \setlength{\labelwidth}{0pt}
+      \setlength{\leftmargin}{0pt}
+      \setlength{\rightmargin}{\tabin}
+      \setlength{\listparindent}{0pt}
+      \setlength{\parsep}{0pt}
+      \setlength{\parskip}{0pt}
+      \setlength{\partopsep}{0pt}
+      \setlength{\topsep}{#1}
+    }
+  \item[]
+}{\end{list}}
+
+\newenvironment{nospacetabbing}{
+    \begin{tabbing}
+}{\end{tabbing}\vspace{-1.2em}}
+
+\newenvironment{resume_section}[1]{
+  \needspace{4\baselineskip}
+  \vspace{2\secsep}
+  \textsc{\color{blue}\large#1}
+  \lineunder
+  \begin{tabbedsection}{\secsep}
+}{\end{tabbedsection}}
+
+% Variable 1: Date; Variable 2: Subsection name.
+\newenvironment{resume_subsection}[2]{
+    \textbf{#2} \hfill {\normalsize \textbf{(#1)}} \hspace{-5em}
+  \begin{tabbedsection}{0.5\secsep}
+  \begin{subitems}
+}{\end{subitems}\end{tabbedsection}}
+
+\newenvironment{resume_certification}[2]{
+    \textbf{#2} \hfill {\normalsize #1} \hspace{-5em}
+  \begin{tabbedsection}{0.5\secsep}
+  \begin{subitems}
+}{\end{subitems}\end{tabbedsection}}
+
+\newenvironment{subitems}{
+  \renewcommand{\labelitemi}{-}
+  \begin{itemize}
+      \setlength{\labelsep}{1em}
+}{\end{itemize}}
+
+
+% If you only had a single role, put your role as the second value otherwise use the resume_position environment inside of this environment.
+% Variable 1: Company name; Variable 2: Role/title; Variable 3: Years worked.
+\newenvironment{resume_employer}[3]{
+  \vspace{\secsep}
+  \textbf{\color{BlueViolet}#1} \hfill {\normalsize \textbf{(#3)}} \hspace{-5em}
+  \begin{tabbedsection}{0pt}
+    \ifthenelse{\isempty{#2}}%
+        {}%
+        {\textbf{#2}}%
+}{\end{tabbedsection}}
+
+\newenvironment{resume_employer_black}[3]{
+  \vspace{\secsep}
+  \textbf{#1} \hfill {\normalsize \textbf{(#3)}} \hspace{-5em}
+  \begin{tabbedsection}{0pt}
+    \ifthenelse{\isempty{#2}}%
+        {}%
+        {\textbf{#2}}%
+}{\end{tabbedsection}}
+
+% Variable 1: Role/title; Variable 2: Years holding that role.
+\newenvironment{resume_position}[2]{
+    \vspace{\secsep}
+    \textbf{#1} \hfill {\normalsize (#2)} \hspace{-2.64em}
+    \begin{subitems}
+}{\end{subitems}}
+
+%%%%%%%%%%%%%%%%%%%%
+%     Document     %
+%%%%%%%%%%%%%%%%%%%%
+
+\begin{document}
+
+\name{Daylam Tayari}
+\contact {
+    \faEnvelope[solid] \, \href{mailto:[email redacted]}{[email redacted]}
+    \hspace{1cm} \faGlobe \, \href{https://tayari.gg}{tayari.gg}
+    \hspace{1cm} \faGithub \, \href{https://github.com/daylamtayari}{daylamtayari}
+    \hspace{1cm} \faLinkedin \, \href{https://www.linkedin.com/in/daylamtayari}{daylamtayari}
+}
+
+%\begin{resume_section}{Objective}
+%Highly driven student with experience working with a large variety of technologies and enterprise solutions seeking a security internship.
+%\end{resume_section}
+
+\begin{resume_section}{Skills}
+    \begin{nospacetabbing}
+    \textbf{Languages:} \hspace{6.5em} \=Go, Python, Java, C++, JavaScript, PHP, SQL, HCL, Bash, HTML, CSS\\*
+    \textbf{Cloud \& Virtualisation:} \>AWS, Terraform, Proxmox, Docker, Kubernetes\\*
+    \textbf{Technologies:} \>GraphQL, PostgreSQL, Active Directory, MySQL, NodeJS, VoIP, SiP\\*
+    \textbf{Tooling:} \>Burp Suite, Sliver, Nuclei, Metasploit, Ghidra, Nessus, Semgrep, Cobalt Strike, Wireshark\\*
+    \textbf{Foreign Languages:} \>Native proficiency in English and French\\*
+    \textbf{Work Authorization:} \>United States permanent resident\\*
+  \end{nospacetabbing}
+\end{resume_section}
+
+\vspace{0\secsep}
+
+\begin{resume_section}{Experience}
+    \begin{resume_employer}{Liftoff}{Security Engineer}{May 2026 -- Present}
+        \begin{subitems}
+        \end{subitems}
+    \end{resume_employer}
+    \begin{resume_employer}{Bishop Fox}{}{May 2022 -- May 2026}
+        \begin{resume_position}{Security Consultant III}{February 2024 -- Present}
+            \item \textbf{Technical engagement manager} for external network penetration tests, overseeing the technical work of consultants across projects, ensuring not only the proper completion of methodologies but also a holistic testing approach.
+            \item Performed and \textbf{lead application, cloud, and network penetration tests} for a multitude of industry leading clients finding vulnerabilities that would have resulted in significant business impact and reputational harm, and was \textbf{personally requested} by multiple clients for my quality of testing and understanding of client needs.
+            \item Conducted \textbf{secure code review} of applications in \textbf{Go, Python, Java, C++, and SQL}, identifying vulnerabilities and insecure code practices as well as providing detailed remediation and mitigation instructions. 
+            \item Developed multiple capabilities for consultants, primarily written in \textbf{Go and Python}, that increased the discovery of client assets as well as performed advanced scope deduplication to allow for the reduction of duplicate manual efforts.
+            \item Worked directly with \textbf{AWS teams and application security engineers} to identify vulnerabilities and security concerns in \textbf{numerous AWS services}, as well as provided guidance towards remediation and improving their security posture.
+            \item Established \textbf{mentorships} with other consultants, \textbf{mentoring} them on \textbf{network penetration testing and tool development}.
+        \end{resume_position}
+        \begin{resume_position}{Security Consultant II}{November 2022 -- January 2024}
+                \item Conducted network and application penetration testing helping identify numerous critical and high severity issues across multiple Fortune 100 clients, providing remediation guidance to help fix vulnerabilities and improve their security posture.
+                \item Performed source code review of Go, Python, Java, and SQL applications finding vulnerabilities such as authentication, authorization, and injection issues.
+                \item \textbf{Built a new network security service line}, working with leadership and multiple teams to provide an offering that consistently identified new vulnerabilities and provided a more comprehensive evaluation of clients' networks.
+                \item \textbf{Developed 12 tools and libraries, primarily in Go}, that optimized consultants capabilities and integrated internal solutions, resulting in more time-efficient testing.
+                \item Carried out cloud security tests in \textbf{AWS} identifying privilege escalation potentials and misconfigurations.
+        \end{resume_position}
+        \begin{resume_position}{Security Consultant I}{May 2022 -- November 2022}
+            \item Independently performed external network and application penetration tests across numerous industry-leading companies.
+            \item Created 6 tools and scripts in Go, Python, and Bash to automate various engagement processes.
+        \end{resume_position}
+    \end{resume_employer}
+\end{resume_section}
+
+
+\vspace{2\secsep}
+
+\begin{resume_section}{Certifications and Education}
+    \begin{nospacetabbing}
+        \textbf{Certifications:} \hspace{6.5em} \=\textbf{OffSec Certified Professional (OSCP)}, \textbf{AWS Certified Security} - Specialty (Exp. Dec 2028), \\*
+        %\>AWS Cloud Practicioner (Exp. Jan 2027)\\*
+        \textbf{Education:} \> Arizona State University (August 2020 -- July 2023)\\*
+        \>Completed credits towards a B.S. in Computer Science with a concentration in Cybersecurity.\\*
+    \end{nospacetabbing}
+\end{resume_section}
+
+\vspace{-2\secsep}
+
+\begin{resume_section}{Projects}
+    \begin{resume_subsection}{December 2025 -- Present}{Cierge -- \faGithub \hspace{0.01cm} {\hypersetup{urlcolor=black}\href{https://github.com/daylamtayari/Cierge}{github.com/daylamtayari/Cierge}}}
+        \item Built a \textbf{full-stack cloud-native platform} in \textbf{Go} that automatically books requested restaurant reservations for users as soon as they become available, allowing friends and family to obtain hard-to-get restaurant reservations.
+        \item Leveraged \textbf{AWS EventBridge} to schedule time-optimized \textbf{AWS Lambda functions} that execute reservation bookings.
+        \item Implemented \textbf{wide-event logging} and \textbf{wrote two libraries} to aggregate related logs and database queries throughout request flows, providing comprehensive logs that can be used idenpendently to troubleshoot and identify performance trends.
+        \item Reverse-engineered and wrote the most-feature complete API library of the Resy platform.
+    \end{resume_subsection}
+    \vspace{2\secsep}
+    \begin{resume_subsection}{February 2021 -- Present}{Microsoft To-Do Export -- \faGithub \hspace{0.01cm} {\hypersetup{urlcolor=black}\href{https://github.com/daylamtayari/Microsoft-To-Do-Export}{github.com/daylamtayari/Microsoft-To-Do-Export}}}
+        \item Frustrated by a lack of any export solutions, devised and built a \textbf{Go} tool that exports all lists and tasks from Microsoft To-Do into formats supported for import into other popular task management programs.
+        \item Implemented numerous user feature requests for additional export formats and handling of additional data types.
+    \end{resume_subsection}
+    \vspace{2\secsep}
+    \begin{resume_subsection}{December 2020 -- Present}{Twitch Recover -- \faGithub \hspace{0.01cm} {\hypersetup{urlcolor=black}\href{https://github.com/twitchrecover/twitchrecover}{github.com/TwitchRecover/TwitchRecover}}}
+        \item Following a copyright restriction crisis on a popular live streaming platform, developed a tool in Java utilizing REST and GraphQL APIs that has \textbf{over 600,000 downloads} to allow users to better manage and recover their video content.
+        \item Built in \textbf{Java} and utilizes \textbf{REST and GraphQL APIs} to retrieve and feed video content to end users.
+%        \item \textbf{Resolved hundreds of user tickets}, performing the relevant support and issue remediation.
+    \end{resume_subsection}
+\end{resume_section}
+
+\vspace{2\secsep}
+
+\begin{resume_section}{Volunteering}
+    \begin{resume_employer_black}{Red Team -- Western Regional Collegiate Cyber Defense Competition}{}{November 2023 -- Present}
+        \begin{subitems}
+            \item Attacked student-managed blue-teams to provide real-world threat experience, identifying and exploiting misconfigurations, implementing persistance, and exfiltrating designated trophy targets.
+            \item Devise a variety of automated persistence methods that must be resistent to the competition environment, from C2 frameworks such as \textbf{Cobalt Strike, Sliver, Mythic, and Realm}, to application backdoors, and compromised users.
+        \end{subitems}
+    \end{resume_employer_black}
+\end{resume_section}
+
+\end{document}

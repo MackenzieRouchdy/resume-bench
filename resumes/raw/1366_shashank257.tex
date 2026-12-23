@@ -1,0 +1,279 @@
+%------------------------
+
+\documentclass[letterpaper,11pt]{article}
+
+\usepackage{latexsym}
+\usepackage[empty]{fullpage}
+\usepackage{titlesec}
+\usepackage{marvosym}
+\usepackage[usenames,dvipsnames]{color}
+\usepackage{verbatim}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+\usepackage{fancyhdr}
+\usepackage[english]{babel}
+\usepackage{tabularx}
+\usepackage{graphicx}  
+\usepackage{hyperref}  
+\usepackage{tikz}
+\usepackage[margin=0.5in,headheight=0pt,headsep=0pt,footskip=0pt]{geometry}
+\input{glyphtounicode}
+
+
+%----------FONT OPTIONS----------
+% sans-serif
+% \usepackage[sfdefault]{FiraSans}
+% \usepackage[sfdefault]{roboto}
+% \usepackage[sfdefault]{noto-sans}
+% \usepackage[default]{sourcesanspro}
+
+% serif
+% \usepackage{CormorantGaramond}
+% \usepackage{charter}
+
+
+\pagestyle{fancy}
+\fancyhf{} % clear all header and footer fields
+\fancyfoot{}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+
+% Margins handled by geometry (see preamble): equal on all four sides
+
+
+\urlstyle{same}
+
+\raggedbottom
+\raggedright
+\setlength{\tabcolsep}{0in}
+\newlength{\aeleft}  % fixed width for the left column of the compact "additional experience" rows so the || pipes align
+
+% Sections formatting
+\titleformat{\section}{
+  \vspace{-7pt}\scshape\raggedright\large
+}{}{0em}{}[\color{black}\titlerule \vspace{-5pt}]
+
+% Ensure that generate pdf is machine readable/ATS parsable
+\pdfgentounicode=1
+
+%-------------------------
+% Custom commands
+\newcommand{\resumeItem}[1]{
+  \item\small{
+    {#1 \vspace{-2pt}}
+  }
+}
+
+\newcommand{\resumeSubheading}[4]{
+  \vspace{-2pt}\item
+    \begin{tabular*}{0.97\textwidth}[t]{l@{\extracolsep{\fill}}r}
+      #1 & #2
+      \small#3 & \textit{\small #4} \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeSubSubheading}[2]{
+    \item
+    \begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
+      \textit{\small#1} & \textit{\small #2} \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeExpHeading}[3]{
+  \item
+    \begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
+      \textbf{#1} —  \textbf{#2} & \small #3 \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeProjectHeading}[2]{
+    \item
+    \begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
+      \small#1 & \footnotesize#2 \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeSubItem}[1]{\resumeItem{#1}\vspace{-4pt}}
+
+\renewcommand\labelitemii{$\vcenter{\hbox{\tiny$\bullet$}}$}
+
+\newcommand{\resumeSubHeadingListStart}{\begin{itemize}[leftmargin=0.05in, label={}]}
+\newcommand{\resumeSubHeadingListEnd}{\end{itemize}}
+\newcommand{\resumeItemListStart}{\begin{itemize}[leftmargin=0.2in, rightmargin=-0.2in]}
+\newcommand{\resumeItemListEnd}{\end{itemize}\vspace{-5pt}}
+
+%-------------------------------------------
+%%%%%%  RESUME STARTS HERE  %%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+
+\begin{document}
+
+%----------HEADING----------
+% \begin{tabular*}{\textwidth}{l@{\extracolsep{\fill}}r}
+%   \textbf{\href{http://sourabhbajaj.com/}{\Large Sourabh Bajaj}} & Email : \href{mailto:[email redacted]}{[email redacted]}\\
+%   \href{http://sourabhbajaj.com/}{http://www.sourabhbajaj.com} & Mobile : [phone redacted] \\
+% \end{tabular*}
+
+\begin{center}
+    \textbf{\LARGE \scshape SHASHANK REDDYHALLI RAKESH} \\ \vspace{2pt}
+    \small San Diego, CA $|$ [phone redacted] $|$ \href{mailto:[email redacted]}{\underline{[email redacted]}} $|$
+    \href{https://www.linkedin.com/in/shashankrr}{\underline{LinkedIn}}
+    $|$
+    \href{https://shashankrr.com}{\underline{shashankrr.com}}
+       % QR code (top-right)
+       \begin{tikzpicture}[remember picture,overlay]
+       \node[anchor=north east, yshift=-9pt, xshift=-14pt]
+           at (current page.north east)
+           {\href{https://www.linkedin.com/in/shashankrr}{\includegraphics[width=1.85cm]{resume-qr.png}}};
+       \end{tikzpicture}
+\end{center}
+\vspace{-9pt}
+\begin{center}
+{\small \textbf{AI/ML Engineer}, published researcher, and \textbf{0$\to$1 founder} with \textbf{5+ yrs in tech}, turning \textbf{research into production ML}, leading communities \textbf{100,000+ strong}. \textbf{1st place \& 6th worldwide}, SmashHack (NSF HDR).}
+\end{center}
+\vspace{-13pt}
+
+%-----------EDUCATION-----------
+\section{Education}
+  \resumeSubHeadingListStart
+    \resumeSubheading
+      {\textbf{University of California San Diego}}{2025 -- Present\\}
+      {Master of Science in \textbf{Data Science} \ \ \textbf{ }}{}
+    \resumeSubheading
+      {\textbf{Visvesvaraya Technological University}}{2021 -- 2025\\}
+      {Bachelor of Engineering in \textbf{Computer Science} and Engineering \ \ \textbf{ }}{}
+    %\resumeSubheading
+    %  {{Certifications}: {\href{https://drive.google.com/file/d/1DZM34GGNThagkRlQf5H61YQbxlrS8yUi/view?usp=drive_link}{\underline{Data Science for Engineers}}} (NPTEL), {\href{https://drive.google.com/file/d/1CEkAYPxQ_XFq0iL3IR-7vZeY4677KVJa/view?usp=drive_link}{\underline{Python Course}}} (Google -Coursera), {\href{https://drive.google.com/file/d/1HjcgxQF2JOF_TPVZ7rZ4yRgcW2NTqbng/view?usp=drive_link}{\underline{AI/Machine Learning}}}}{\\}
+    %  {Basics (\_VOIS), {\href{https://drive.google.com/file/d/1UXnVFUUSW-eHyL6h2VPqOTOuzRnpxpc3/view?usp=drive_link}{\underline{Cyber Security}}} (IBM), {\href{https://drive.google.com/file/d/1UXnVFUUSW-eHyL6h2VPqOTOuzRnpxpc3/view?usp=drive_link}{\underline{Ethical Hacking}}} (zSecurity -Udemy)}{}
+  \resumeSubHeadingListEnd
+
+
+%-----------EXPERIENCE----------- 
+\section{Professional Experience {\normalfont\small (3+ years)}}
+  \resumeSubHeadingListStart
+
+    %\resumeSubheading
+    %  {Data Scientist Intern}{Feb 2025 -- Jun 2025}
+    %  {Conneqt Digital}{}
+    %  \resumeItemListStart
+    %    \resumeItem{Spearheaded end-to-end data processing including cleaning, EDA, \& feature engineering on large business datasets}
+    %    \resumeItem{Designed and deployed predictive models and time-series forecasting solutions tailored to business objectives}
+    %    \resumeItem{Worked among multiple teams to visualize, interpret \& optimize model outputs for data-driven decision-making}
+    %  \resumeItemListEnd
+      
+% -----------Multiple Positions Heading-----------
+%    \resumeSubSubheading
+%     {Software Engineer I}{Oct 2014 - Sep 2016}
+%     \resumeItemListStart
+%        \resumeItem{Apache Beam}
+%          {Apache Beam is a unified model for defining both batch and streaming data-parallel processing pipelines}
+%     \resumeItemListEnd
+%    \resumeSubHeadingListEnd
+%-------------------------------------------
+
+    \resumeExpHeading
+      {\href{https://ucsd.edu}{\underline{UC San Diego}}}{Student Assistant (Operations)}{Mar 2026 -- Present}
+      \resumeItemListStart
+        \resumeItem{\textbf{Automate} manual workflows into internal tools that save staff hours, beyond core administrative support.}
+      \resumeItemListEnd
+
+    \resumeExpHeading
+      {\href{https://www.digitide.com/}{\underline{Digitide}}}{Data Scientist Intern}{Feb 2025 -- Jun 2025}
+      \resumeItemListStart
+        \resumeItem{Powered business decisions by building \textbf{end-to-end ML pipelines} (EDA, features, \textbf{NLP}) over \textbf{100k+ records}.}
+        \resumeItem{Reached a \textbf{0.98 F1 score} in production by shipping tuned \textbf{predictive \& time-series} forecasting models.}
+      \resumeItemListEnd
+
+    \resumeExpHeading
+      {\href{https://krishik-abiuasd.org/}{\underline{UAS Dharwad}}}{Product Manager, AgriTech}{Mar 2025 -- Aug 2025}
+      \resumeItemListStart
+        \resumeItem{Owned product strategy \& built a university-backed \textbf{AgriTech marketplace} for startups to onboard \& sell.}
+      \resumeItemListEnd
+
+    \resumeExpHeading
+      {\href{https://www.blueed.com/}{\underline{Blueed}}}{Research \& Development Intern}{Jul 2024 -- Nov 2024}
+      \resumeItemListStart
+        \resumeItem{Powered product decisions for \textbf{2,000+ active users} by building WaitKyu's \textbf{data \& analytics backbone}.}
+        \resumeItem{Lifted UX by shipping \textbf{ML-powered insights} and rigorously tested, reliable features.}
+      \resumeItemListEnd
+
+    \resumeExpHeading
+      {\href{https://www.linkedin.com/company/orbitor-official}{\underline{Orbitor (Bharat Intern)}}}{Data Science \& ML Intern}{Jan 2024 -- Mar 2024}
+      \resumeItemListStart
+        \resumeItem{Developed \textbf{predictive ML models} for survival analysis \& classification, reaching $\sim$\textbf{92\%} accuracy.}
+      \resumeItemListEnd
+      \settowidth{\aeleft}{\textbf{{\underline{IBM}} -\small{Cyber Security Intern}} Oct-Nov'23\ }%
+      \makebox[\aeleft][l]{\textbf{{\href{https://www.voiscentre.com/}{\underline{VOIS}}} — \small{AI/ML Intern}} Oct-Nov'23}$||$\ \textbf{EdVedha — \small{Full Stack Web Developer Intern}} Nov'23-May'24\\
+      \makebox[\aeleft][l]{\textbf{{\href{https://www.ibm.com}{\underline{IBM}}} -\small{Cyber Security Intern}} Oct-Nov'23}$||$\ \textbf{{\href{https://www.linkedin.com/company/uniconvergetechnologies}{\underline{UniConverge Technologies}}}-\small{SDE Intern \& Mentor}} May-Aug'23\\
+
+  \resumeSubHeadingListEnd
+
+
+%-----------PROJECTS-----------
+\section{Projects \& Publications}
+    \resumeSubHeadingListStart
+      \resumeProjectHeading
+          {\href{https://doi.org/10.22214/ijraset.2025.66025}{\underline{\textbf{AudioVeritas}}} -- {Deepfake Audio Detection System}}{Sep 2024 -- Jan 2025}
+          \resumeItemListStart
+            \resumeItem{Engineered an \textbf{SVM} deepfake-audio detector on MFCC/spectral features, \textbf{95.7\%} accuracy.}
+            \resumeItem{\textbf{Published} and \textbf{secured funding} to advance the work in media forensics \& cybersecurity.}
+          \resumeItemListEnd
+      \resumeProjectHeading
+          {\href{https://doi.org/10.22214/ijraset.2024.63556}{\underline{\textbf{Colorectal Cancer Detection via Speech Biomarkers}}}}{Jan 2024 -- Jul 2024}
+          \resumeItemListStart
+            \resumeItem{Built a \textbf{CNN} for early colorectal cancer detection from \textbf{vocal biomarkers} (non-invasive, low-cost).}
+          \resumeItemListEnd
+      \resumeProjectHeading
+          {\href{https://doi.org/10.22214/ijraset.2024.58300}{\underline{\textbf{Hierarchical Deep Learning for Robust Intrusion Detection}}}}{Oct 2023 -- Feb 2024}
+          \resumeItemListStart
+            \resumeItem{Designed a hybrid \textbf{DL+ML} intrusion-detection system with an \textbf{adversarial-example detector}.}
+            \resumeItem{Achieved accuracy gains under adversarial conditions with optimized use of compute.}
+          \resumeItemListEnd
+      \resumeProjectHeading
+          {\href{https://doi.org/10.22214/ijraset.2023.57752}{\underline{\textbf{Security Issues and Defensive Approaches in Deep Learning Frameworks}}}}{Aug 2023 -- Dec 2023}
+          \resumeItemListStart
+            \resumeItem{Mapped attacks to defenses across deep-learning frameworks in a practical threat-model taxonomy.}
+            \resumeItem{Delivered a blueprint for \textbf{trustworthy, secure AI} in production deployments.}
+          \resumeItemListEnd
+      \resumeProjectHeading
+          {\href{https://medium.com/trustworthy-machine-learning/certifying-text-classifiers-against-levenshtein-attacks-reproducing-lipslev-iclr-2025-34aa564b93fc}{\underline{\textbf{Certifying Text Classifiers vs Levenshtein Attacks}}} -- Reproducing LipsLev (ICLR 2025)}{Apr 2026 -- Jun 2026}
+      \vspace{7pt}
+    \resumeSubHeadingListEnd
+
+
+
+%-----------PUBLICATIONS-----------
+%\section{Publications}
+% \begin{itemize}[leftmargin=0.05in, label={}]
+%    \small{\item{
+%     \textbf{AudioVeritas: A Machine Learning Model to Detect Deepfake Audio}\hfill{ \href{https://doi.org/10.22214/ijraset.2025.66025}{\underline{IJRASET66025}}} \\
+%     \textbf{Deep Learning Approach for Early Colorectal Cancer Detection using Speech Biomarkers}\hfill{ \href{https://doi.org/10.22214/ijraset.2024.63556}{\underline{IJRASET63556}}} \\
+%     \textbf{Hierarchical Deep Learning for Robust Intrusion Detection in Evolving Security Landscapes}\hfill{    \href{https://doi.org/10.22214/ijraset.2024.58300}{\underline{IJRASET58300}}} \\
+%     \textbf{Security Issues and Defensive Approaches in Deep Learning Frameworks}\hfill{ \href{https://doi.org/10.22214/ijraset.2023.57752}{\underline{IJRASET57752}}}
+%    }}
+ %\end{itemize}
+
+ %-----------Entreprenuerial EXPERIENCES AND RESPONSIBILITIES-----------
+\section{Community Leadership \& Entrepreneurship {\normalfont\small (reaching 100,000+ globally)}}
+ \begin{itemize}[leftmargin=0.05in, label={}]
+    \small{\item{
+     \textbf{\href{https://techforge.jnnce.ac.in/}{\underline{TechForge}}} - Founder \& President, national hackathon partnerships across \textbf{multiple universities} \hfill Oct 2023 -- Jul 2025\\
+     \textbf{\href{https://fossunited.org/}{\underline{FOSS United}}} - Chapter Lead \& Organizer, \textbf{20,000+ members}, national conferences \hfill Sep 2023 -- Aug 2025\\
+     \textbf{\href{https://parrotsec.org/}{\underline{ParrotSec (HTB)}}} - India Lead \& Global Moderator, \textbf{50M+ downloads}, \textbf{95.5K+ community} \hfill Mar 2020 -- Jun 2025\\
+     \textbf{\href{https://cybernity.org/}{\underline{Cybernity}}} - Co-Founder of a \textbf{10,000+ member} international cybersecurity community \hfill May 2020 -- May 2025
+     }}
+ \end{itemize}
+
+ 
+%-----------PROGRAMMING SKILLS-----------
+\section{Skills \& Achievements}
+ \begin{itemize}[leftmargin=0.05in, label={}]
+    \small{\item{
+     \textbf{Tech}{: Python, SQL, R; Machine Learning, Deep Learning, PyTorch, TensorFlow, Scikit-learn, XGBoost, Pandas, NumPy; Generative AI, LLMs, RAG, Prompt Engineering, Hugging Face, LangChain, LoRA/PEFT, Vector DBs (FAISS); AWS, Docker, Git, CI/CD, MLflow, Model Deployment, PostgreSQL; NLP, EDA, Statistical Modeling, A/B Testing} \\
+     \textbf{Awards}{: \textbf{1st place \& 6th globally}, \href{https://www.linkedin.com/posts/shashankrr_hackathon-machinelearning-climatetech-share-7422825761335779328-vGzB/}{\underline{SmashHack ML Hackathon}} (UC San Diego \& NSF HDR); {\href{https://www.linkedin.com/posts/shashankrr_its-an-honor-to-have-received-the-%F0%9D%90%8E%F0%9D%90%AE%F0%9D%90%AD-activity-7333911135571648512-0hvl}{\underline{\textit{Outstanding Achievement \& Contribution Award}}}} (JNNCE); {\href{https://www.linkedin.com/posts/shashankrr_im-incredibly-excited-to-announce-that-our-activity-7234227197241081856-bHR9}{\underline{\textit{Runner-up, Hack for Hire}}}} (Anvesana TBI)}
+     }}
+ \end{itemize}
+
+
+%-------------------------------------------
+\end{document}

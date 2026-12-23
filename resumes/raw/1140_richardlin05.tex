@@ -1,0 +1,146 @@
+% Richard Lin – Resume LaTeX Template
+% Compile with: lualatex richard_lin_resume.tex
+
+\documentclass[11pt, letterpaper]{article}
+
+% ── Packages ────────────────────────────────────────────────────────────────
+\usepackage[margin=0.5in, top=0.5in, bottom=0.35in]{geometry}
+\usepackage{enumitem}
+\usepackage{titlesec}
+\usepackage{hyperref}
+\usepackage[sfdefault]{carlito}
+\setsansfont[
+    Ligatures      = {NoCommon, NoRequired, NoContextual},
+    UprightFont    = *-Regular,
+    ItalicFont     = *-Italic,
+    BoldFont       = *-Bold,
+    BoldItalicFont = *-BoldItalic
+]{Carlito}
+\renewcommand{\familydefault}{\sfdefault}
+\usepackage{microtype}
+
+\hypersetup{
+    colorlinks=true,
+    urlcolor=black,
+    linkcolor=black
+}
+
+\titleformat{\section}
+    {\normalfont\fontsize{12}{14}\selectfont\bfseries\uppercase}
+    {}{0em}{}
+    [\titlerule]
+\titlespacing{\section}{0pt}{4pt}{2pt}
+
+\setlist[itemize]{leftmargin=1.5em, topsep=0pt, itemsep=0pt, parsep=0pt}
+
+\pagestyle{empty}
+
+\setlength{\parskip}{0pt}
+\setlength{\parsep}{0pt}
+
+\newcommand{\roleentry}[4]{%
+    \noindent\textbf{#1} \hfill \textit{#2} \\
+    \textit{#3} \hfill \textit{#4}%
+    \vspace{0pt}
+}
+
+\newcommand{\projectentry}[2]{%
+    \noindent\textbf{#1} \hfill \textit{#2}%
+    \vspace{0pt}
+}
+
+\begin{document}
+
+\noindent
+\hbox to \textwidth{\hfil{\fontsize{20}{22}\selectfont\textbf{Richard Lin}}\hfil\makebox[0pt][r]{U.S. Citizen}}\\[-2pt]
+{\centering
+    Huntingdon Valley, PA | [phone redacted] |
+    \href{mailto:[email redacted]}{[email redacted]} \\[-1pt]
+    \href{https://github.com/richardlin05}{github.com/richardlin05} |
+    \href{https://richardlin05.github.io}{richardlin05.github.io} |
+    \href{https://linkedin.com/in/richardlin05}{linkedin.com/in/richardlin05}
+    \par}
+
+\vspace{-2pt}
+
+\section{Education}
+
+\roleentry{Temple University}{Philadelphia, PA}%
+    {Bachelor of Science in Electrical and Computer Engineering}{Expected Graduation: May 2028} 
+
+\noindent Minor: Computer Science | Fundamentals of Physics Certificate | GPA: 3.88/4.00 | Dean's List: F24, S25, F25 \\
+\noindent \textbf{Courses:} Classical Control Systems, Signals \& Systems, Processor Systems, Engineering Computation IV (GPU Programming)
+\noindent \textbf{Honors \& Awards:} STEPS Scholarship (NSF-funded), Provost's Scholarship, IEEE SAC SumoBot, 3rd Place (2025)
+
+\vspace{2pt}
+
+\section{Professional Experience}
+
+\roleentry{Undergraduate Research Assistant}{Oct 2025 -- Present}%
+    {Temple University -- Computer Fusion Lab (CFL)}{Philadelphia, PA}
+
+\noindent \textit{Advisor: Dr. Li Bai}
+\begin{itemize}
+    \item Administered lab systems and website, handling upgrades, troubleshooting, security, and network reliability
+    \item Built a Python multi-agent system with TechOWL to help people with disabilities find the top 3 assistive devices from natural-language requests, using RAG and LLM reranking on a daily-synced catalog of 400+ devices scraped from NATADS
+    \item Trained an ACT model with LeRobot for assistive robotic-arm pickup and handover; implemented ROS-based C++ motion control and integrated STT/TTS for Mini Pupper and the ROBOTIS OP3 humanoid
+\end{itemize}
+
+\vspace{1pt}
+\roleentry{Undergraduate Teaching Assistant}{Aug 2025 -- Present}%
+    {Temple University}{Philadelphia, PA}
+\begin{itemize}
+    \item Assist faculty across three engineering courses with instruction, in class activities, and grading; hold office hours
+    \item \textbf{Intro to Engineering:} Guide students in embedded Python and circuit design for Micro:bit incubators; help debug code and wiring, test components (e.g., LEDs, relays, TMP36), and refine temperature control and accessible feedback
+    \item \textbf{Engineering Problem Solving:} Help students with Excel and Python (NumPy, Matplotlib) and a wind turbine installation project analyzing TMY weather data (8,760 hours) to compare energy output and breakeven across turbine heights
+    \item \textbf{Engineering Computation I:} Teach Linux/Bash, C/C++/Python, time complexity, data structures, and memory management
+\end{itemize}
+
+\vspace{1pt}
+\roleentry{STEPS Ambassador}{Sep 2024 -- Present}%
+    {Temple University -- Sustainable Temple Energy and Power Scholars (STEPS)}{Philadelphia, PA}
+\begin{itemize}
+    \item Mentored STEPS underclassmen, and led renewable-energy STEM demos during high school tours and open house
+\end{itemize}
+
+\vspace{2pt}
+
+\section{Projects}
+
+\projectentry{Musical Light Show -- ECE 2352: Circuits and Electronics II}{Apr 2026 -- May 2026}
+\begin{itemize}
+    \item Designed and built an analog audio processing system that combines left/right audio channels and separates high and low frequency signals to drive two audio-reactive LEDs
+    \item Implemented two op-amp stages for summing and volume/gain control (13--100\%) using a feedback potentiometer, 219 Hz high/low-pass RC filters, peak detectors, and BJT LED drivers current limited to 30 mA
+    \item Calculated component values using Ohm's Law and KVL; verified Multisim (SPICE) and hardware within 1\% of calculations
+\end{itemize}
+
+\vspace{1pt}
+\projectentry{Detective Conan AI Glasses (Childhood Dream Project) -- In Progress}{Aug 2026 -- Present}
+
+\vspace{2pt}
+
+\section{Clubs \& Leadership}
+
+\roleentry{President}{Sep 2024 -- Present}%
+    {Institute of Electrical and Electronics Engineers (IEEE) -- Temple University}{Philadelphia, PA}
+\begin{itemize}
+    \item Led 14-member IEEE executive board in planning outreach programs, technical workshops, and industry networking events, while coordinating with four affiliated chapters and societies (WIE, PES, EMBS, HKN)
+    \item Expanded IEEE to weekly workshops and major events, boosting turnout from 10 to 20–30+ and SAC participation by 50\%
+    \item Founded the first annual multi-university hardware hackathon with Drexel and UPenn IEEE branches
+\end{itemize}
+
+\vspace{1pt}
+\roleentry{Vice President}{Jun 2026 -- Present}%
+    {Eta Kappa Nu (IEEE-HKN), Iota Sigma Chapter -- Temple University}{Philadelphia, PA}
+
+\vspace{2pt}
+
+\section{Skills}
+
+\noindent
+\textbf{Programming:} Python, C, C++, Java, MATLAB, Bash, SystemVerilog, JavaScript, HTML/CSS, CUDA, AVR Assembly \\[1pt]
+\textbf{AI \& Robotics:} PyTorch, LLM Integration, RAG, Multi-agent Systems, LeRobot (ACT), OpenCV, ROS, STT/TTS Integration \\[1pt]
+\textbf{Hardware \& Tools:} Git/GitHub, Linux, Raspberry Pi, Arduino, FPGA, MultiSim, Soldering, Multimeter, Oscilloscope, Simulink\\[1pt]
+\textbf{Languages:} English, Mandarin Chinese, Fuzhounese, Spanish
+
+\end{document}

@@ -1,0 +1,227 @@
+%-------------------------
+% Resume in Latex
+% Author : Jake Gutierrez
+% Based off of: https://github.com/sb2nov/resume
+% License : MIT
+%------------------------
+
+\documentclass[letterpaper,11pt]{article}
+
+\usepackage{latexsym}
+\usepackage[empty]{fullpage}
+\usepackage{titlesec}
+\usepackage{marvosym}
+\usepackage[usenames,dvipsnames]{color}
+\usepackage{verbatim}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+\usepackage{fancyhdr}
+\usepackage[english]{babel}
+\usepackage{tabularx}
+\input{glyphtounicode}
+
+
+%----------FONT OPTIONS----------
+% sans-serif
+% \usepackage[sfdefault]{FiraSans}
+% \usepackage[sfdefault]{roboto}
+% \usepackage[sfdefault]{noto-sans}
+% \usepackage[default]{sourcesanspro}
+
+% serif
+% \usepackage{CormorantGaramond}
+% \usepackage{charter}
+
+
+\pagestyle{fancy}
+\fancyhf{} % clear all header and footer fields
+\fancyfoot{}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+
+% Adjust margins
+\addtolength{\oddsidemargin}{-0.5in}
+\addtolength{\evensidemargin}{-0.5in}
+\addtolength{\textwidth}{1in}
+\addtolength{\topmargin}{-.5in}
+\addtolength{\textheight}{1.0in}
+
+\urlstyle{same}
+
+\raggedbottom
+\raggedright
+\setlength{\tabcolsep}{0in}
+
+% Sections formatting
+\titleformat{\section}{
+  \vspace{-4pt}\scshape\raggedright\large
+}{}{0em}{}[\color{black}\titlerule \vspace{-5pt}]
+
+% Ensure that generate pdf is machine readable/ATS parsable
+\pdfgentounicode=1
+
+%-------------------------
+% Custom commands
+\newcommand{\resumeItem}[1]{
+  \item\small{
+    {#1 \vspace{-2pt}}
+  }
+}
+
+\newcommand{\resumeSubheading}[4]{
+  \vspace{-2pt}\item
+    \begin{tabular*}{0.97\textwidth}[t]{l@{\extracolsep{\fill}}r}
+      \textbf{#1} & #2 \\
+      \textit{\small#3} & \textit{\small #4} \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeSubSubheading}[2]{
+    \item
+    \begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
+      \textit{\small#1} & \textit{\small #2} \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeProjectHeading}[2]{
+    \item
+    \begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
+      \small#1 & #2 \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeSubItem}[1]{\resumeItem{#1}\vspace{-4pt}}
+
+\renewcommand\labelitemii{$\vcenter{\hbox{\tiny$\bullet$}}$}
+
+\newcommand{\resumeSubHeadingListStart}{\begin{itemize}[leftmargin=0.15in, label={}]}
+\newcommand{\resumeSubHeadingListEnd}{\end{itemize}}
+\newcommand{\resumeItemListStart}{\begin{itemize}}
+\newcommand{\resumeItemListEnd}{\end{itemize}\vspace{-5pt}}
+
+%-------------------------------------------
+%%%%%%  RESUME STARTS HERE  %%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+
+\begin{document}
+
+%----------HEADING----------
+% \begin{tabular*}{\textwidth}{l@{\extracolsep{\fill}}r}
+%   \textbf{\href{http://sourabhbajaj.com/}{\Large Sourabh Bajaj}} & Email : \href{mailto:[email redacted]}{[email redacted]}\\
+%   \href{http://sourabhbajaj.com/}{http://www.sourabhbajaj.com} & Mobile : [phone redacted] \\
+% \end{tabular*}
+
+\begin{center}
+    \textbf{\Huge \scshape Kayla Xu} \\ \vspace{1pt}
+    \small [phone redacted] $|$ \href{mailto:[email redacted]}{\underline{[email redacted]}} $|$ 
+    \href{https://www.linkedin.com/in/kayla-xu-nu2028/}{\underline{linkedin.com/in/kayla-xu-nu2028/}} $|$
+    \href{https://github.com/kxu07}{\underline{github.com/kxu07}}
+\end{center}
+
+
+%-----------EDUCATION-----------
+\section{Education}
+  \resumeSubHeadingListStart
+    \resumeSubheading
+      {Northwestern University}{Evanston, IL}
+      {Bachelor of Science in Computer Science}{June 2028}
+  \resumeSubHeadingListEnd
+
+
+%-----------EXPERIENCE-----------
+\section{Experience}
+  \resumeSubHeadingListStart
+
+    \resumeSubheading
+      {Cybersecurity and Critical Infrastructure Intern}{Summer 2026}
+      {Lawrence Livermore National Laboratory}{Livermore, CA}
+      \resumeItemListStart
+        \resumeItem{Red-teamed and stress-tested Skywing software: an open-source software platform for building decentralized, resilient algorithms for reliable performance in unreliable environments}
+        \resumeItem{Automated data injection attacks, packet loss, and device failure scenarios with Docker and Bash scripting on a 6-node Raspberry Pi testbed}
+        \resumeItem{Developed an agentic workflow to analyze and evaluate 50+ demo logs using OpenAI Agents SDK}
+      \resumeItemListEnd
+
+    \resumeSubheading 
+    {Embedded Operating Systems Researcher}{Sep. 2026 - Present}
+    {Northwestern University}{Evanston, IL}
+    \resumeItemListStart 
+        \resumeItem{Implementing interprocess communication through shared memory in Rust for embedded OS Tock}
+    \resumeItemListEnd
+      
+% -----------Multiple Positions Heading-----------
+%    \resumeSubSubheading
+%     {Software Engineer I}{Oct 2014 - Sep 2016}
+%     \resumeItemListStart
+%        \resumeItem{Apache Beam}
+%          {Apache Beam is a unified model for defining both batch and streaming data-parallel processing pipelines}
+%     \resumeItemListEnd
+%    \resumeSubHeadingListEnd
+%-------------------------------------------
+
+    \resumeSubheading
+      {LLM Researcher - JobBench}{Spring 2026}
+      {University of Washington}{Remote}
+      \resumeItemListStart
+        \resumeItem{Scored 21 LLMs on proficiency in executing 65 tasks that workers indicated as useful in WorkBench study}
+        \resumeItem{Cited by Meta’s Muse Spark 1.1 release as a benchmark for measuring professional agent workflows}
+        \resumeItem{Co-authored an arXiv paper and poster accepted to the NeurIPS Educational Track both entitled “JobBench: Aligning Agent Work with Human Will”}
+    \resumeItemListEnd
+
+    \resumeSubheading
+      {Student Researcher - Performance Audio Evaluator}{Summer 2025}
+      {AI for Musicians Lab at Purdue University}{West Lafayette, IN}
+      \resumeItemListStart
+        \resumeItem{Developed Python scripts to optimize parameters for music alignment (Dynamic Time Warping) and intonation evaluation (probabilistic YIN) algorithms, minimized error to ~0.05 seconds and ~0.02 semitones respectively}
+        \resumeItem{Utilized PyAudio, music21, prettymidi, and librosa Python libraries to filter and extract features from musical sample data}
+        \resumeItem{Presented research poster at Purdue Undergraduate Summer Symposium (2025)}
+      \resumeItemListEnd
+
+  \resumeSubHeadingListEnd
+
+
+%-----------PROJECTS-----------
+\section{Projects}
+    \resumeSubHeadingListStart
+      \resumeProjectHeading
+          {\textbf{Acoustic Audio Classifier} $|$ \emph{Python, sklearn, librosa, numpy}}{Oct. 2026}
+          \resumeItemListStart
+            \resumeItem{Implemented a machine learning pipeline to classify acoustic activities (clapping, laughing, etc) from mobile microphone recordings}
+            \resumeItem{Programmed enhanced feature extraction with noise reduction through spectral gating and filtering with librosa}
+            \resumeItem{Conducted programmatic hyperparameter tuning with GridSearchCV on a MLP Neural Network}
+          \resumeItemListEnd
+      \resumeProjectHeading
+          {\textbf{CW Scheduling Portal} $|$ \emph{JavaScript, React, Node.js, Firebase, AWS}}{Dec. 2025 - June 2026}
+          \resumeItemListStart
+            \resumeItem{Worked with C\&W Market Foundation to implement a volunteer scheduling portal}
+            \resumeItem{Developed a full-stack web application using React and Node.js for frontend and Firebase and AWS for backend}
+            \resumeItem{Collaborated within Agile framework across weekly sprint cycles}
+          \resumeItemListEnd
+      \resumeProjectHeading
+        {\textbf{RL and KNN} $|$ \emph{numpy, pandas, Gymnasium}}{May 2026}
+        \resumeItemListStart
+            \resumeItem{Implemented K-Nearest Neighbors algorithm and QLearning and MultiArmed Bandit reinforcement learning algorithms with numpy and tested with Gymnasium}
+        \resumeItemListEnd
+      \resumeProjectHeading
+        {\textbf{Stryd: Wildhacks Hackathon Project} $|$ \emph{React Native, OpenCV, Supabase}}{Apr. 2026}
+        \resumeItemListStart
+            \resumeItem{Developed a React Native mobile app that uses OpenCV and quantile regression to estimate wait times}
+        \resumeItemListEnd
+    \resumeSubHeadingListEnd
+
+
+
+%
+%-----------PROGRAMMING SKILLS-----------
+\section{Technical Skills}
+ \begin{itemize}[leftmargin=0.15in, label={}]
+    \small{\item{
+     \textbf{Languages}{: Java, Python, C/C++, SQL (Postgres), JavaScript/TypeScript, HTML/CSS} \\
+     \textbf{Frameworks}{: React, Node.js, PyTorch, React Native} \\
+     \textbf{Developer Tools}{: Git, Docker, Ansible, VS Code, Bash, Render, Mermaid, AI Coding Tools, Arduino IDE, PlatformIO} \\
+     \textbf{Libraries}{: pandas, NumPy, Matplotlib, sklearn, LangChain/LangGraph}
+    }}
+ \end{itemize}
+
+
+%-------------------------------------------
+\end{document}

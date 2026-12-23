@@ -1,0 +1,215 @@
+\documentclass[letterpaper,11pt]{article}
+
+\usepackage{latexsym}
+\usepackage[empty]{fullpage}
+\usepackage{titlesec}
+\usepackage{marvosym}
+\usepackage[usenames,dvipsnames]{color}
+\usepackage{verbatim}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+\usepackage{fancyhdr}
+\usepackage[english]{babel}
+\usepackage{tabularx}
+\input{glyphtounicode}
+
+
+%----------FONT OPTIONS----------
+% sans-serif
+% \usepackage[sfdefault]{FiraSans}
+% \usepackage[sfdefault]{roboto}
+% \usepackage[sfdefault]{noto-sans}
+% \usepackage[default]{sourcesanspro}
+
+% serif
+% \usepackage{CormorantGaramond}
+\usepackage{charter}
+
+
+\pagestyle{fancy}
+\fancyhf{} % clear all header and footer fields
+\fancyfoot{}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+
+% Adjust margins
+\addtolength{\oddsidemargin}{-0.5in}
+\addtolength{\evensidemargin}{-0.5in}
+\addtolength{\textwidth}{1in}
+\addtolength{\topmargin}{-.5in}
+\addtolength{\textheight}{1.0in}
+
+\urlstyle{same}
+
+\raggedbottom
+\raggedright
+\setlength{\tabcolsep}{0in}
+
+% Sections formatting
+\titleformat{\section}{
+  \vspace{-4pt}\scshape\raggedright\large
+}{}{0em}{}[\color{black}\titlerule \vspace{-5pt}]
+
+% Ensure that generate pdf is machine readable/ATS parsable
+\pdfgentounicode=1
+
+%-------------------------
+% Custom commands
+\newcommand{\resumeItem}[1]{
+  \item\small{
+    {#1 \vspace{-2pt}}
+  }
+}
+
+\newcommand{\resumeSubheading}[4]{
+  \vspace{-2pt}\item
+    \begin{tabular*}{0.97\textwidth}[t]{l@{\extracolsep{\fill}}r}
+      \textbf{#1} & #2 \\
+      \textit{\small#3} & \textit{\small #4} \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeSubSubheading}[2]{
+    \item
+    \begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
+      \textit{\small#1} & \textit{\small #2} \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeProjectHeading}[2]{
+    \item
+    \begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
+      \small#1 & #2 \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeSubItem}[1]{\resumeItem{#1}\vspace{-4pt}}
+
+\renewcommand\labelitemii{$\vcenter{\hbox{\tiny$\bullet$}}$}
+
+\newcommand{\resumeSubHeadingListStart}{\begin{itemize}[leftmargin=0.15in, label={}]}
+\newcommand{\resumeSubHeadingListEnd}{\end{itemize}}
+\newcommand{\resumeItemListStart}{\begin{itemize}}
+\newcommand{\resumeItemListEnd}{\end{itemize}\vspace{-5pt}}
+
+\newcommand{\link}[2]{\href{#1}{\underline{\smash{#2}}}}
+
+%-------------------------------------------
+%%%%%%  RESUME STARTS HERE  %%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+
+\begin{document}
+
+%----------HEADING----------
+% \begin{tabular*}{\textwidth}{l@{\extracolsep{\fill}}r}
+%   \textbf{\href{http://sourabhbajaj.com/}{\Large Sourabh Bajaj}} & Email : \href{mailto:[email redacted]}{[email redacted]}\\
+%   \href{http://sourabhbajaj.com/}{http://www.sourabhbajaj.com} & Mobile : [phone redacted] \\
+% \end{tabular*}
+
+\begin{center}
+    \textbf{\Huge \scshape Matt Dembiczak} \\ \vspace{1pt}
+    \small [phone redacted] $|$
+    \link{mailto:[email redacted]}{[email redacted]} $|$
+    \link{https://linkedin.com/in/mattdembiczak}{linkedin.com/in/mattdembiczak} $|$
+    \link{https://github.com/mojadem}{github.com/mojadem}
+\end{center}
+
+
+%-----------EDUCATION-----------
+\section{Education}
+  \resumeSubHeadingListStart
+    \resumeSubheading
+      {The Pennsylvania State University}{Aug 2020 -- May 2025}
+      {B.S. in Computer Science, B.D in Digital Arts \& Media Design}{University Park, PA}
+      \resumeItemListStart
+        \resumeItem{3.97 GPA}
+        \resumeItem{ACM DevPSU Learning Director, TA for DART 315: Game Studio, Engineering Career Envoy, DART Studio Manager}
+      \resumeItemListEnd
+  \resumeSubHeadingListEnd
+
+
+%-----------EXPERIENCE-----------
+\section{Experience}
+  \resumeSubHeadingListStart
+
+    \resumeSubheading
+      {Software Engineer Intern}{May 2024 -- Aug 2024}
+      {Khan Academy}{Remote}
+      \resumeItemListStart
+        \resumeItem{Led the development of a speech-to-text feature launch for Khanmigo, an AI-powered tutor, by implementing a custom React hook to manage microphone access and interface with a REST endpoint that transcribes audio data}
+        \resumeItem{Drove an architecture decision document discussing ways of ensuring datastore consistency, resulting in a decision affecting the entire engineering organization, by inclusively collaborating and leading discussions}
+        \resumeItem{Streamlined the process of enabling language support for Khanmigo by consolidating logic into the backend and adding a GraphQL endpoint for retrieving the list of supported languages}
+        \resumeItem{Collaborated on the generation and handling of over 20,000 image descriptions for images missing alt-text using computer vision by parsing the generated data and uploading it to a production datastore}
+        \resumeItem{{\bf Skills:} Go, GraphQL, React, Typescript}
+      \resumeItemListEnd
+
+% -----------Multiple Positions Heading-----------
+%    \resumeSubSubheading
+%     {Software Engineer I}{Oct 2014 - Sep 2016}
+%     \resumeItemListStart
+%        \resumeItem{Apache Beam}
+%          {Apache Beam is a unified model for defining both batch and streaming data-parallel processing pipelines}
+%     \resumeItemListEnd
+%    \resumeSubHeadingListEnd
+%-------------------------------------------
+
+    \resumeSubheading
+      {Systems Software Engineer Intern}{May 2023 -- Aug 2023}
+      {Hewlett Packard Enterprise}{Durham, NC}
+      \resumeItemListStart
+        \resumeItem{Overhauled block storage nightly integration testing by containerizing testing environments}
+        \resumeItem{Reduced nightly testing setup time by 90\%, saving 80+ hours per day of testing time across all systems, by implementing a Continuous Integration pipeline that automatically builds and distributes Docker images capable of running integration tests}
+        \resumeItem{Adapted a full stack web application responsible for running and managing integration tests by modifying both the frontend and backend infrastructure to add support for containerized testing}
+        \resumeItem{{\bf Skills:} Docker, Vue.js, Python, MongoDB, Continuous Integration}
+    \resumeItemListEnd
+
+    \resumeSubheading
+      {Research Assistant}{Apr 2023 -- May 2023}
+      {Pennsylvania State University}{State College, PA}
+      \resumeItemListStart
+        \resumeItem{Designed and implemented software interactions for Textural Threshold, an interactive exhibition on display at Venice Architecture Biennale 2023 in collaboration with professors at Penn State University}
+        \resumeItem{Automated the exhibition by interfacing a Python script with various hardware components and displaying exhibition results on a local web application using Flask}
+        \resumeItem{{\bf Skills:} Python, Flask, Arduino}
+    \resumeItemListEnd
+
+    \resumeSubheading
+      {Research Programmer}{May 2021 -- Aug 2022}
+      {University of Pittsburgh PHDL}{Remote}
+      \resumeItemListStart
+        \resumeItem{Collaborated on a Python project that creates synthetic populations by interacting with the US Census API to retrieve and manipulate population data for iterative proportional fitting}
+        \resumeItem{Contributed to a C++ project that simulates epidemiological dynamics by reducing log file size using a modular class-based logging system}
+        \resumeItem{{\bf Skills:} Python, C++, Object Oriented Programming, REST APIs}
+      \resumeItemListEnd
+
+  \resumeSubHeadingListEnd
+
+
+%-----------PROJECTS-----------
+\section{Projects}
+    \resumeSubHeadingListStart
+      \resumeProjectHeading
+          {\textbf{RGB} $|$ \emph{JavaScript, WebGL, Three.js} $|$
+          \link{https://github.com/mojadem/rgb}{GitHub} $|$
+          \link{https://rgb-mojadem.vercel.app}{Website}}
+          {2023-2024}
+          \resumeItemListStart
+            \resumeItem{Developed a creative web application that investigates how computers store and interpret images as data}
+            \resumeItem{Utilized Three.js and WebGL to filter a random image's color values and display them independently in a 3D UI}
+            \resumeItem{Displayed the project in the Golumbic Scholarship Exhibition as one of eleven students in the College of Arts and Architecture selected to create an installation}
+          \resumeItemListEnd
+    \resumeSubHeadingListEnd
+
+
+
+%
+%-----------PROGRAMMING SKILLS-----------
+% \section{Technical Skills}
+%  \begin{itemize}[leftmargin=0.15in, label={}]
+%     \small{\item{
+%      \textbf{Languages}{: TODO} \\
+%     }}
+%  \end{itemize}
+
+
+%-------------------------------------------
+\end{document}

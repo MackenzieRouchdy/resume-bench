@@ -1,0 +1,234 @@
+%-------------------------
+% Résumé of Yoshwan Pathipati
+% Template: Jake's Resume, by Jake Gutierrez (https://github.com/jakegut/resume)
+% Based on: https://github.com/sb2nov/resume
+% License: MIT
+%
+% Build:  pdflatex resume.tex   then copy resume.pdf to ../public/resume.pdf
+%
+% ATS notes: single column, no icons, nothing in headers or footers, standard
+% section names, real text (\pdfgentounicode) and ligatures disabled so words
+% like "certified" and "workflows" extract as plain letters for keyword matching.
+%-------------------------
+
+\documentclass[letterpaper,10pt]{article}
+
+\usepackage{latexsym}
+\usepackage[empty]{fullpage}
+\usepackage{titlesec}
+\usepackage{marvosym}
+\usepackage[usenames,dvipsnames]{color}
+\usepackage{verbatim}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+\usepackage{fancyhdr}
+\usepackage[english]{babel}
+\usepackage{tabularx}
+\usepackage{microtype}
+\DisableLigatures[f]{encoding = *, family = *}
+\input{glyphtounicode}
+
+\hypersetup{
+  pdftitle={Yoshwan Pathipati - Resume},
+  pdfauthor={Yoshwan Pathipati},
+  pdfsubject={Resume},
+  pdfkeywords={Software Engineer, AI, LLM, Machine Learning, Cloud Security, AWS, Python, Full-Stack}
+}
+
+\pagestyle{fancy}
+\fancyhf{} % clear all header and footer fields
+\fancyfoot{}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+
+% Adjust margins
+\addtolength{\oddsidemargin}{-0.5in}
+\addtolength{\evensidemargin}{-0.5in}
+\addtolength{\textwidth}{1in}
+\addtolength{\topmargin}{-.5in}
+\addtolength{\textheight}{1.0in}
+
+\urlstyle{same}
+
+\raggedbottom
+\raggedright
+\setlength{\tabcolsep}{0in}
+
+% Sections formatting
+\titleformat{\section}{
+  \vspace{-6pt}\scshape\raggedright\large
+}{}{0em}{}[\color{black}\titlerule \vspace{-6pt}]
+
+% Ensure that generated pdf is machine readable/ATS parsable
+\pdfgentounicode=1
+
+%-------------------------
+% Custom commands
+\newcommand{\resumeItem}[1]{
+  \item\small{
+    {#1 \vspace{-2pt}}
+  }
+}
+
+\newcommand{\resumeSubheading}[4]{
+  \vspace{-2pt}\item
+    \begin{tabular*}{0.97\textwidth}[t]{l@{\extracolsep{\fill}}r}
+      \textbf{#1} & #2 \\
+      \textit{\small#3} & \textit{\small #4} \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeSubSubheading}[2]{
+    \item
+    \begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
+      \textit{\small#1} & \textit{\small #2} \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeProjectHeading}[2]{
+    \item
+    \begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
+      \small#1 & #2 \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeSubItem}[1]{\resumeItem{#1}\vspace{-4pt}}
+
+\renewcommand\labelitemii{$\vcenter{\hbox{\tiny$\bullet$}}$}
+
+\newcommand{\resumeSubHeadingListStart}{\begin{itemize}[leftmargin=0.15in, label={}]}
+\newcommand{\resumeSubHeadingListEnd}{\end{itemize}}
+\newcommand{\resumeItemListStart}{\begin{itemize}[itemsep=1pt, topsep=2pt]}
+\newcommand{\resumeItemListEnd}{\end{itemize}\vspace{-5pt}}
+
+%-------------------------------------------
+%%%%%%  RESUME STARTS HERE  %%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+
+\begin{document}
+
+%----------HEADING----------
+\begin{center}
+    \textbf{\Huge \scshape Yoshwan Pathipati} \\ \vspace{1pt}
+    \small Blacksburg, VA $|$
+    \href{mailto:[email redacted]}{\underline{[email redacted]}} $|$
+    \href{https://yoshwanpathipati.com}{\underline{yoshwanpathipati.com}} \\
+    \href{https://www.linkedin.com/in/yoshwan-pathipati}{\underline{linkedin.com/in/yoshwan-pathipati}} $|$
+    \href{https://github.com/YoshwanPathipati}{\underline{github.com/YoshwanPathipati}}
+\end{center}
+
+
+%-----------EDUCATION-----------
+\section{Education}
+  \resumeSubHeadingListStart
+    \resumeSubheading
+      {Virginia Tech}{Blacksburg, VA}
+      {B.S. in Computer Science; Minors in Artificial Intelligence, Cybersecurity, and Mathematics}{Aug 2023 -- May 2027}
+      \resumeItemListStart
+        \resumeItem{\textbf{Honors:} Dean's List (top 20\% of class) \quad \textbf{Leadership:} Co-founder, Collaborative Coding Activities Club (80+ members)}
+        \resumeItem{\textbf{Coursework:} Machine Learning, Intro to AI, Data Structures \& Algorithms, Cloud Software Development, Cryptography}
+      \resumeItemListEnd
+  \resumeSubHeadingListEnd
+
+
+%-----------TECHNICAL SKILLS-----------
+\section{Technical Skills}
+ \begin{itemize}[leftmargin=0.15in, label={}]
+    \small{\item{
+     \textbf{Languages}{: Python, Java, C, JavaScript, TypeScript, SQL, Ruby, Bash, PowerShell, HTML/CSS} \\
+     \textbf{AI/ML}{: Large Language Models (LLMs), Ollama, Llama 3, Retrieval-Augmented Generation (RAG), JAX} \\
+     \textbf{Cloud \& DevOps}{: AWS (EC2, S3, IAM, VPC, Security Hub, GuardDuty), Azure, GCP, Terraform, Docker, CI/CD, Linux} \\
+     \textbf{Security}{: Vulnerability Assessment, Nessus, OpenVAS, Wireshark, nmap, tfsec, NIST SP 800-53, NIST RMF, CMMC} \\
+     \textbf{Web \& Databases}{: React, Node.js, Express, Flask, Django, Ruby on Rails, REST APIs, PostgreSQL, MySQL, MongoDB, Redis} \\
+     \textbf{Certifications}{: AWS Certified Solutions Architect -- Associate (Jul 2026); NIST Risk Management Framework (RMF)}
+    }}
+ \end{itemize}
+
+
+%-----------EXPERIENCE-----------
+\section{Experience}
+  \resumeSubHeadingListStart
+
+    \resumeSubheading
+      {AI Research Assistant, LLM Automation}{Sep 2026 -- Present}
+      {Virginia Tech, Dept. of Engineering Education}{Blacksburg, VA}
+      \resumeItemListStart
+        \resumeItem{Deliver automated CATME feedback to \textbf{100+ students} through Python preprocessing and faculty-reviewed Ollama prompts}
+        \resumeItem{Guide faculty to LLMs that meet classroom performance and cost goals by evaluating Llama, Qwen, and Kimi on VT compute}
+        \resumeItem{Standardize setup for a 100+ student cohort by containerizing the feedback pipeline with Docker alongside faculty}
+      \resumeItemListEnd
+
+    \resumeSubheading
+      {Cybersecurity Intern}{May 2026 -- Aug 2026}
+      {Triple Point Security}{Blacksburg, VA}
+      \resumeItemListStart
+        \resumeItem{Identified \textbf{20+ critical and 84 high-severity} issues by running authenticated and unauthenticated Nessus scans on 5 hosts}
+        \resumeItem{Drove updated detection rules with fewer false positives by comparing self-hosted Llama 3 with cloud LLMs on vulnerability reports, exposing severity errors, missed CVEs, and RAG reliability limits}
+        \resumeItem{Linked AWS and Azure via site-to-site VPN by fixing an IKE mismatch; provisioned AWS, Azure, and GCP in Terraform}
+        \resumeItem{Kept a stalled OpenVAS assessment on schedule by driving scans over GMP from the CLI in its Docker deployment}
+        \resumeItem{Set the control structure for Security Hub compliance mapping by resolving a NIST/CMMC mismatch across 4 publications}
+        \resumeItem{Trained 3 teammates to deploy workflows across AWS Regions after introducing EventBridge and SNS to the compliance team}
+      \resumeItemListEnd
+
+    \resumeSubheading
+      {Research Assistant, Full-Stack Development (SpaceNet Testbed)}{Sep 2025 -- Present}
+      {Hume Center, National Security Institute \& Dept. of Aerospace and Ocean Engineering}{Blacksburg, VA}
+      \resumeItemListStart
+        \resumeItem{Lead SpaceNet, a satellite-constellation simulation testbed, building Flask REST APIs that let 5 researchers run experiments}
+        \resumeItem{Moved 10+ team members from SSH config editing to a browser workflow by building 4 React telemetry dashboards}
+        \resumeItem{Cut deployment time from \textbf{45 to 8 minutes} by Dockerizing the platform and automating CI/CD with GitHub Actions}
+        \resumeItem{Presented SpaceNet as a research poster at the Virginia Tech Summer Research Conference (2026)}
+      \resumeItemListEnd
+
+    \resumeSubheading
+      {Research Assistant, Backend Development (OpenDSA)}{Jun 2025 -- Aug 2025}
+      {Virginia Tech, Dept. of Computer Science}{Blacksburg, VA}
+      \resumeItemListStart
+        \resumeItem{Cut database query time by \textbf{30\%} by refactoring 3 Rails controllers in OpenDSA's analytics modules to remove N+1 queries}
+        \resumeItem{Reduced manual grading in CS 3114 by building Rails features for automated grading and real-time student feedback}
+      \resumeItemListEnd
+
+    \resumeSubheading
+      {Python Developer Intern}{Jul 2024 -- Oct 2024}
+      {Avenues, IIT Bombay}{Remote}
+      \resumeItemListStart
+        \resumeItem{Shipped authentication, profile management, and data-validation features across three core modules with Django and MySQL}
+        \resumeItem{Found 6 critical auth-flow bugs through API testing with Postman and the DRF test client, all fixed within two sprints}
+      \resumeItemListEnd
+
+  \resumeSubHeadingListEnd
+
+
+%-----------PROJECTS-----------
+\section{Projects}
+    \resumeSubHeadingListStart
+
+      \resumeProjectHeading
+          {\textbf{Organic Farm E-Commerce Platform} $|$ \emph{React, Node.js, Express, MongoDB, Stripe}}{Oct 2025 -- Present}
+          \resumeItemListStart
+            \resumeItem{Building a full-stack storefront for my family's farm business with listings, inventory management, and order processing}
+            \resumeItem{Replacing spreadsheet order-taking for \textbf{100+ produce SKUs} with Stripe payments and real-time inventory tracking}
+            \resumeItem{Mobile-first for the roughly 70\% of customers who shop on phones, with a guest demo mode to try ordering without signing up}
+          \resumeItemListEnd
+
+      \resumeProjectHeading
+          {\textbf{CloudGuard: Cloud Security Posture Monitoring} $|$ \emph{Terraform, AWS, Security Hub, tfsec}}{Jan 2026 -- Apr 2026}
+          \resumeItemListStart
+            \resumeItem{Built continuous AWS threat detection by wiring GuardDuty, Inspector, and Security Hub into a Terraform-provisioned VPC}
+            \resumeItem{Mapped every Security Hub finding to its NIST SP 800-53 control on a live React dashboard}
+            \resumeItem{Blocked insecure infrastructure from merging by adding tfsec to a GitHub Actions pipeline that scans every push}
+          \resumeItemListEnd
+
+      \resumeProjectHeading
+          {\textbf{Multimodal Associative Memory} $|$ \emph{Python, JAX, Modern Hopfield Networks, Equilibrium Propagation}}{Feb 2026 -- Present}
+          \resumeItemListStart
+            \resumeItem{Designing an energy-based audiovisual associative memory that completes patterns from audio to vision and back}
+            \resumeItem{Implemented continuous-time dynamics in JAX with a Modern Hopfield core using a Log-Sum-Exp energy function}
+            \resumeItem{Trained with Equilibrium Propagation's local, biologically inspired weight updates instead of backpropagation}
+          \resumeItemListEnd
+
+    \resumeSubHeadingListEnd
+
+
+%-------------------------------------------
+\end{document}

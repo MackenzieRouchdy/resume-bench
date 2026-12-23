@@ -1,0 +1,180 @@
+%-------------------------
+% David Antwi resume (Jake Gutierrez template)
+% Build: tectonic Antwi_David_Resume.tex  (or paste into Overleaf)
+% Then copy the PDF to ../public/ and regenerate ../public/resume.png
+%-------------------------
+\documentclass[letterpaper,10pt]{article}
+
+\usepackage{latexsym}
+\usepackage[empty]{fullpage}
+\usepackage{titlesec}
+\usepackage{marvosym}
+\usepackage[usenames,dvipsnames]{color}
+\usepackage{verbatim}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+\usepackage{fancyhdr}
+\usepackage[english]{babel}
+\usepackage{tabularx}
+% Clean copy-paste and ATS text extraction: glyph mapping under pdfTeX (Overleaf),
+% OpenType Latin Modern under XeTeX (tectonic). Both render the same.
+\ifdefined\XeTeXversion
+  \usepackage{fontspec}
+\else
+  \input{glyphtounicode}
+\fi
+
+\pagestyle{fancy}
+\fancyhf{}
+\fancyfoot{}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+
+\addtolength{\oddsidemargin}{-0.5in}
+\addtolength{\evensidemargin}{-0.5in}
+\addtolength{\textwidth}{1in}
+\addtolength{\topmargin}{-.5in}
+\addtolength{\textheight}{1.0in}
+
+\urlstyle{same}
+\raggedbottom
+\raggedright
+\setlength{\tabcolsep}{0in}
+
+\titleformat{\section}{
+  \vspace{-4pt}\scshape\raggedright\large
+}{}{0em}{}[\color{black}\titlerule \vspace{-5pt}]
+
+\ifdefined\pdfgentounicode\pdfgentounicode=1\fi
+
+\newcommand{\resumeItem}[1]{\item\small{{#1 \vspace{-2pt}}}}
+
+\newcommand{\resumeSubheading}[4]{
+  \vspace{-2pt}\item
+    \begin{tabular*}{0.97\textwidth}[t]{l@{\extracolsep{\fill}}r}
+      \textbf{#1} & #2 \\
+      \textit{\small#3} & \textit{\small #4} \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeProjectHeading}[2]{
+    \item
+    \begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
+      \small#1 & #2 \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\renewcommand\labelitemii{$\vcenter{\hbox{\tiny$\bullet$}}$}
+\newcommand{\resumeSubHeadingListStart}{\begin{itemize}[leftmargin=0.15in, label={}]}
+\newcommand{\resumeSubHeadingListEnd}{\end{itemize}}
+\newcommand{\resumeItemListStart}{\begin{itemize}}
+\newcommand{\resumeItemListEnd}{\end{itemize}\vspace{-5pt}}
+
+\begin{document}
+
+\begin{center}
+    \textbf{\Huge \scshape David Antwi} \\ \vspace{1pt}
+    \small \href{mailto:[email redacted]}{\underline{[email redacted]}} $|$
+    \href{https://davidantwi.vercel.app/}{\underline{Personal Website}} $|$
+    \href{https://www.linkedin.com/in/david-antwi-b17727205/}{\underline{LinkedIn}} $|$
+    \href{https://github.com/Alienware2000}{\underline{github.com/Alienware2000}}
+\end{center}
+
+\section{Education}
+  \resumeSubHeadingListStart
+    \resumeSubheading
+      {Yale University}{New Haven, CT}
+      {B.S. Electrical Engineering and Computer Science}{Expected May 2028}
+      \resumeItemListStart
+        \resumeItem{\textbf{Coursework:} Data Structures, Systems Programming, Software Engineering, Intro to ML, Intro to AI, Linear Algebra}
+      \resumeItemListEnd
+  \resumeSubHeadingListEnd
+
+\section{Experience}
+  \resumeSubHeadingListStart
+
+    \resumeSubheading
+      {\href{https://www.thebeakr.com/}{Beakr, Inc.}}{May 2026 -- Aug 2026}
+      {Software Engineering Intern, AI memory platform for life sciences research}{New York, NY}
+      \resumeItemListStart
+        \resumeItem{Shipped Beakr Interviews, an AI system that identifies gaps in a lab's knowledge base, interviews scientists by voice or text and writes cited wiki entries (Python, Next.js, Postgres).}
+        \resumeItem{Added user approval and audit logs for writes to 19 external services and for launching local coding agents (Claude Code and Codex).}
+        \resumeItem{Rebuilt the desktop agent's file search in Rust (parallel indexing, frecency ranking, live file watching) for 80K+ files.}
+        \resumeItem{Fixed 35 release-blocking defects in the Windows desktop agent (Rust, Tauri) ahead of its client release.}
+      \resumeItemListEnd
+
+    \resumeSubheading
+      {\href{https://synovai.net/}{SynovAI}}{Oct 2025 -- May 2026}
+      {Software Engineering Intern, AI retrosynthesis startup}{New Haven, CT}
+      \resumeItemListStart
+        \resumeItem{Built vendor-aware stock filtering that shows chemists only routes with purchasable starting materials, across 5 vendor catalogs of 2.5M+ compounds.}
+        \resumeItem{Built a QLoRA fine-tuning pipeline (PyTorch, Hugging Face PEFT) that validates customer reaction data, trains per-customer adapters and evaluates them against the base model.}
+      \resumeItemListEnd
+
+  \resumeSubHeadingListEnd
+
+\section{Research and Leadership}
+  \resumeSubHeadingListStart
+
+    \resumeSubheading
+      {O'Hern Lab, Yale Mechanical Engineering}{Sep 2026 -- Present}
+      {Undergraduate Researcher, industry-sponsored autonomous drone swarm project}{New Haven, CT}
+      \resumeItemListStart
+        \resumeItem{Built simulators and trained navigation policies for Crazyflie drones using reinforcement learning (PPO) in JAX.}
+        \resumeItem{Compared my policy with a grid planner on 10,000 unseen simulated courses. With a known position, the policy reached the goal 94.9\% of the time vs. 87.2\% for the planner. With position drift, it reached 82.8\% vs. 73.4\%.}
+        \resumeItem{Added a lidar brake that cut crashes from 276 to 14 per 1,920 simulated flights. Arrivals rose from 74.4\% to 81.0\%.}
+      \resumeItemListEnd
+
+    \resumeSubheading
+      {Yale Undergraduate Robotics, Mars Rover Team}{Sep 2026 -- Present}
+      {Autonomy Lead, University Rover Challenge 2027}{New Haven, CT}
+      \resumeItemListStart
+        \resumeItem{Led development of the rover's ROS 2 navigation stack, including slope-aware A*, camera-based replanning, path following and visual servoing to targets.}
+        \resumeItem{Built a MuJoCo simulator from a survey of the competition site. The team's navigation stack reached the goal on 2,066 of 2,129 simulated routes across 225 terrain tiles.}
+        \resumeItem{Fixed a camera update bug that caused false obstacles, raising passes on a slow-speed course from 1 to 16 of 20.}
+      \resumeItemListEnd
+
+  \resumeSubHeadingListEnd
+
+\section{Projects}
+    % \kern0pt in "Office" stops the ff ligature, which some resume parsers misread
+    \resumeSubHeadingListStart
+      \resumeProjectHeading
+          {\textbf{Yale Model African Union Platform} $|$ \emph{Next.js, TypeScript, Supabase, Stripe}}{2026}
+          \resumeItemListStart
+            \resumeItem{Built registration and payments for Yale Model African Union. Over 6,000 delegates from 171 delegations signed up.}
+            \resumeItem{Built the board's review desk for applications and 1,300+ financial aid requests, with blind review.}
+          \resumeItemListEnd
+      \resumeProjectHeading
+          {\textbf{Better Of\kern0ptfice Hours} $|$ \emph{1st Place, YaleAI x SpaceXAI Cursor Build Challenge}}{2026}
+          \resumeItemListStart
+            \resumeItem{Co-built a tutor that reads a student's problem set, talks through the concepts and draws on a live whiteboard.}
+            \resumeItem{Built the voice loop with interruption-safe turn-taking and an SVG whiteboard synced to the tutor's speech.}
+          \resumeItemListEnd
+      \resumeProjectHeading
+          {\textbf{BENMP Partner Platform} $|$ \emph{Next.js, TypeScript, Supabase}}{2026}
+          \resumeItemListStart
+            \resumeItem{Co-built a platform for an international nonprofit that manages 17,000+ partner records across 30+ countries.}
+            \resumeItem{Built an AI assistant over partner data, mobile money reconciliation, and a zero-loss migration of 26,000+ records.}
+          \resumeItemListEnd
+    \resumeSubHeadingListEnd
+
+\section{Technical Skills}
+ \begin{itemize}[leftmargin=0.15in, label={}]
+    \small{\item{
+     \textbf{Languages}{: Python, TypeScript/JavaScript, Rust, C++, C, SQL} \\
+     \textbf{ML \& Robotics}{: PyTorch, JAX, Hugging Face (PEFT), ROS 2, Nav2, MuJoCo, Gazebo, EKF-SLAM} \\
+     \textbf{Web \& Infrastructure}{: Next.js, FastAPI, PostgreSQL, Supabase, Redis, Stripe, Tauri, Docker, Linux, GitHub Actions}
+    }}
+ \end{itemize}
+
+\section{Honors}
+ \begin{itemize}[leftmargin=0.15in, label={}]
+    \small{\item{
+     \textbf{YC Startup School 2026:} selected from 30,000+ applicants. \quad \textbf{y/CS x SpaceX Grokathon (2026):} Winner. \\
+     \textbf{Ramp Builders Cup (2026):} Best Use of Cursor. \quad \textbf{Google x Yale SOM Build with AI (2026):} 2nd place. \\
+     \textbf{Prometheus X Catapult Fellow:} \$5,000 grant. \quad \textbf{Yale Africa Innovation Symposium (2026):} Best Innovation Lab.
+    }}
+ \end{itemize}
+
+\end{document}

@@ -1,0 +1,142 @@
+\documentclass[10pt]{article}
+
+\usepackage[T1]{fontenc}
+\usepackage{inter}
+\renewcommand*\familydefault{\sfdefault}
+
+\usepackage{geometry}
+\geometry{
+    letter,
+    top=1.8cm,
+    bottom=1in,
+    left=2cm,
+    right=2cm
+}
+
+\setcounter{secnumdepth}{0}
+\pdfgentounicode=1
+
+\usepackage{enumitem}
+\setlist[itemize]{
+    noitemsep,
+    left=0pt..1.5em
+}
+\setlist[description]{itemsep=0pt}
+\setlist[enumerate]{align=left}
+
+\usepackage[dvipsnames]{xcolor}
+\colorlet{icnclr}{gray}
+
+\usepackage{titlesec}
+\titlespacing{\subsection}{0pt}{*0}{*0}
+\titlespacing{\subsubsection}{0pt}{*0}{*0}
+
+\titleformat{\section}{\color{Sepia}\large\fontseries{black}\selectfont\uppercase}{}{}{\ruleafter}[\global\RemVStrue]
+\titleformat{\subsection}{\medium\fontseries{semibold}\selectfont}{}{}{\rvs}
+\titleformat{\subsubsection}{\large\fontseries{medium}\selectfont}{}{}{}
+
+\usepackage{xhfill}
+\newcommand\ruleafter[1]{#1~\xrfill[.5ex]{1pt}[gray]}
+
+\newif\ifRemVS
+\newcommand{\rvs}{
+    \ifRemVS
+        \vspace{-1.5ex}
+    \fi
+    \global\RemVSfalse
+}
+
+\usepackage{fontawesome5}
+
+\usepackage[bookmarks=false]{hyperref}
+\hypersetup{
+    colorlinks=true,
+    urlcolor=Sepia,
+    pdftitle={Arunav Saha's Resume},
+}
+
+\usepackage[page]{totalcount}
+\usepackage{fancyhdr}
+\pagestyle{fancy}
+\renewcommand{\headrulewidth}{0pt}
+\fancyhf{}
+
+\begin{document}
+
+\begin{center}
+    {\fontsize{32}{32}\selectfont\interthin ARUNAV SAHA} \\ \bigskip
+    {\color{icnclr}\faEnvelope[regular]} \href{mailto:[email redacted]}{[email redacted]} $|$ 
+    {\color{icnclr}\faLinkedinIn} \href{https://www.linkedin.com/in/arunavsaha/}{arunavsaha} $|$
+    {\color{icnclr}\faGithub} \href{https://github.com/ARNAB814}{arnab814} $|$
+    {\color{icnclr}\faGlobe} \href{http://arunav.dev}{arunav.dev}
+\end{center}
+
+\section{Education}
+\subsection{Bachelor of Science (Hons.), Computer Science, Memorial University \hfill Sept 2021 -- Aug 2025}
+\begin{itemize}
+    \item Received a 100\% International Undergraduate Entrance Scholarship
+    \item Graduated with an 82\% average (GPA: 3.65)
+    \item Published Honours Thesis: \href{https://drive.google.com/file/d/1oszfhDJw5bdDRSy5_XFAuT1kl34LArov/view}{"Understanding Virtual to Real Content in Extended Reality"}
+\end{itemize}
+
+\section{Experiences}
+
+\subsection{Autonomous Vehicle Researcher — Memorial University \hfill May 2023 -- Dec 2023}
+\begin{itemize}
+    \item Built and tested simulations using CARLA, Unreal Engine, and TensorFlow
+    \item Processed and analyzed sensor data from GPS, accelerometers, and perception models
+    \item Researched IoT integration and Vehicle-to-Everything communication protocols
+\end{itemize}
+
+\subsection{Coding Instructor — Memorial Engineering Outreach \hfill May 2023 -- Aug 2025}
+\begin{itemize}
+    \item Taught Python, Java, and Arduino programming to students in grades 1–12
+    \item Led hands-on workshops on robotics, embedded systems, and problem-solving
+    \item Designed curriculum and troubleshot hardware/software issues in real-time
+\end{itemize}
+
+\subsection{PAL Leader (Peer-Assisted Learning) — Memorial University \hfill Jan 2025 -- Apr 2025}
+\begin{itemize}
+    \item Facilitated weekly group study sessions, helping students master challenging concepts
+    \item Adapted communication style to diverse learning needs and skill levels
+    \item Developed engaging session plans using active learning strategies and facilitation techniques
+\end{itemize}
+
+\section{Projects}
+
+\subsection{\href{https://arunav.dev/everything-science}{Everything Science — Orientation Platform (React, Node.js, Railway)} \hfill }
+\begin{itemize}
+    \item Built real-time web application with QR scanning and progress tracking for 500+ users
+    \item Deployed frontend on Netlify and backend on Railway with admin dashboard
+    \item Implemented gamification system with tiered rewards and automated eligibility tracking
+\end{itemize}
+
+\subsection{\href{https://drive.google.com/file/d/1oszfhDJw5bdDRSy5_XFAuT1kl34LArov/view}{Honours Thesis — VR Spatial Memory Research (Unity, C\#, Meta Quest 3)} \hfill }
+\begin{itemize}
+    \item Designed and built VR experiment with automated data logging capturing 2,016 trials
+    \item Integrated sensor data (GPS, accelerometers) for millisecond-precision spatial tracking
+    \item Implemented passthrough capabilities blending real and virtual environments
+\end{itemize}
+
+\subsection{\href{https://github.com/ARNAB814/connect2}{Connect 2 — Real-time Social Platform (React, TypeScript, PocketBase)} \hfill }
+\begin{itemize}
+    \item Developed backend APIs for real-time user interaction and live presence tracking
+    \item Built asynchronous data pipelines for multi-format content sharing
+    \item Won Best Design at Do It Hackathon 2024
+\end{itemize}
+
+\section{Tech Skills}
+\begin{description}
+    \item[Languages:] C\#, Python, JavaScript, TypeScript, Java
+    \item[VR/XR Development:] Unity, Meta Quest 3, Passthrough/Mixed Reality, Spatial Tracking
+    \item[Platforms \& Tools:] Git, HubSpot, Netlify, Railway, Linux
+    \item[Communication:] Technical Presentations, Product Demonstrations, Client-Facing Support
+\end{description}
+
+\section{Awards}
+\begin{itemize}
+    \item Best Design, Team Connect2, \href{https://ecumene.github.io/dontoverthinkit/}{Do It Hackathon (May 2024)}
+    \item 2nd Place, Team ArcticTales, \href{https://hackfrostnl.ca}{HackFrost 4.0 (February 2024)}
+\end{itemize}
+
+\end{document}

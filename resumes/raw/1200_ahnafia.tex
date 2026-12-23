@@ -1,0 +1,132 @@
+\documentclass[letterpaper,10pt]{article}
+
+\usepackage[empty]{fullpage}
+\usepackage{titlesec}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+\usepackage[english]{babel}
+\input{glyphtounicode}
+\pdfgentounicode=1   % ACTIVATES the unicode mapping -- keeps the PDF ATS-parseable
+
+% --- ATS fix: kill hyphenation so words never break/merge across lines ---
+\hyphenpenalty=10000
+\exhyphenpenalty=10000
+\emergencystretch=3em
+
+\linespread{1.0}
+\setlength{\parindent}{0pt}
+\pagestyle{empty}
+
+\addtolength{\oddsidemargin}{-0.6in}
+\addtolength{\evensidemargin}{-0.6in}
+\addtolength{\textwidth}{1.2in}
+\addtolength{\topmargin}{-0.6in}
+\addtolength{\textheight}{1.5in}
+
+% Section headings: small caps + full-width rule underneath
+\titleformat{\section}{
+  \vspace{7pt}\scshape\raggedright\large
+}{}{0em}{}[\vspace{-3pt}\titlerule\vspace{-2pt}]
+
+\setlist[itemize]{leftmargin=1.5em, itemsep=1pt, topsep=2pt, parsep=0pt, label=$\bullet$}
+
+% Two-line entry: org / dates on line 1, role / location on line 2
+\newcommand{\entry}[4]{%
+  \textbf{#1} \hfill \textbf{#2}\\
+  \textit{#3} \hfill \textit{#4}%
+}
+
+\begin{document}
+
+%----------HEADER----------
+\begin{center}
+  {\LARGE \scshape Ahnaf Iftikhar}\\[3pt]
+  {\footnotesize
+    Sunnyvale, CA \textbullet\
+    [phone redacted] \textbullet\
+    \href{mailto:[email redacted]}{[email redacted]} \textbullet\
+    \href{https://github.com/ahnafia}{github.com/ahnafia} \textbullet\
+    \href{https://www.linkedin.com/in/ahnaf-iftikhar-317175315/}{linkedin.com/in/ahnaf-iftikhar-317175315/} \textbullet\
+    \href{https://v0-ahnafiftikhar.vercel.app}{v0-ahnafiftikhar.vercel.app}
+  }
+\end{center}
+
+%-----------EDUCATION-----------
+\section{Education}
+
+\textbf{The Pennsylvania State University,} University Park, PA \hfill \textbf{Expected December 2027}\\
+\textit{B.S. in Computer Science} \hfill GPA 3.82/4.0, Dean's List (all semesters)
+\begin{itemize}
+  \item Systems coursework: Data Structures \& Algorithms, Operating Systems, Computer Architecture, Compilers.
+  \item Mathematics coursework: Probability \& Statistics, Linear Algebra, Discrete Mathematics.
+\end{itemize}
+
+%-----------EXPERIENCE-----------
+\section{Professional Experience}
+
+\entry{Amazon Web Services}{May 2026 -- August 2026}{Software Development Engineer Intern, DynamoDB}{Seattle, WA}
+\begin{itemize}
+\item \textbf{Optimized DynamoDB's cross-region data replication path}, designing a concurrent batching layer in \textbf{Java} within a \textbf{distributed system database infrastructure} serving \textbf{10T+ requests/day}.
+  \item Engineered a \textbf{multi-threaded scanning algorithm in Java} achieving \textbf{7.5x higher throughput} for data replication.
+  \item Validated performance under production-level stress by \textbf{engineering a C++ load simulator}.
+  \item Reduced \textbf{replication latency by 20\%} and projected to lower infrastructure costs by \textbf{about \$300K annually}.
+\end{itemize}
+
+\vspace{6pt}
+\entry{Nittany AI}{August 2025 -- December 2025}{Machine Learning Engineer Intern}{University Park, PA}
+\begin{itemize}
+  \item Built \textbf{AI agents} in \textbf{Python} to query climate datasets and return insights across \textbf{hundreds of documents and websites}.
+  \item Built a \textbf{self-critique pipeline} using \textbf{Vertex AI evals} to regenerate agent responses, improving output reliability.
+  \item Resolved a \textbf{context-poisoning defect} in the production agent loop on \textbf{GCP}, reducing research runtime from \textbf{2 hours to approximately 20 minutes} (\textbf{83\% reduction}).
+\end{itemize}
+
+\vspace{6pt}
+\entry{Nybsys}{June 2025 -- August 2025}{Software Engineer Intern}{San Jose, CA}
+\begin{itemize}
+  \item Developed \textbf{20+ RESTful APIs} in \textbf{Python}, cutting average latency from \textbf{around 200ms to 80ms} via query optimization.
+  \item Engineered a multithreaded \textbf{C++} data-ingestion pipeline, \textbf{boosting data throughput by 62\%}.
+  \item Containerized services with \textbf{Docker} and added an automated validation stage to \textbf{CI/CD} that \textbf{verified data integrity across 10k+ records per run}.
+\end{itemize}
+
+%-----------PROJECTS-----------
+\section{Projects}
+
+\textbf{MiniSpark (Apache Spark execution engine)} --- \textit{Rust, Distributed Systems} \hfill \href{https://github.com/ahnafia/miniSpark}{github.com/ahnafia/miniSpark}
+\begin{itemize}
+  \item Designed and built a reimplementation of \textbf{Apache Spark's distributed core execution engine} in \textbf{Rust}.
+  \item Implemented data partitioning, shuffle repartitioning, and concurrent task execution across executors.
+  \item Used \textbf{Kubernetes} and \textbf{gRPC} for distributed, fault-tolerant execution, verified by testing in a multi-process cluster.
+\end{itemize}
+
+\textbf{Distributed Trading Engine} --- \textit{Go, Distributed Systems} \hfill \href{https://github.com/ahnafia/TradeExecutionOperatingSystem}{github.com/ahnafia/TradeExecutionOperatingSystem}
+\begin{itemize}
+  \item Built a \textbf{stock exchange engine in Go} that matches buy and sell orders, tracks every account's cash and shares.
+  \item \textbf{Microservices} communicating over \textbf{Kafka}, committing each trade and messages to \textbf{PostgreSQL} in a single transaction.
+\end{itemize}
+
+\textbf{AI-Assisted Messaging Application} --- \textit{Java, Spring Boot, WebSockets, LLMs} \hfill \href{<YOUR_GITHUB_URL>}{github.com/ahnafia/...}
+
+\begin{itemize}
+
+\item Developed an LLM-powered reply generation system that drafts messages in each user's \textbf{individual writing style}, enabling faster responses while preserving their voice.
+
+\item Designed RESTful APIs and concurrent backend services in \textbf{Java}, integrating real-time messaging with LLM inference.
+
+\end{itemize}
+
+
+%-----------AWARDS-----------
+\section{Awards \& Competitions}
+
+\textbf{1st Place} -- Vercel Hackathon (100+ teams)\\
+\textbf{Silver Medal} -- British Physics Olympiad (top 10\% nationally)
+
+%-----------SKILLS-----------
+\section{Technical Skills}
+
+Languages: C++, Java, Rust, Python, Go, C\\
+Systems: Distributed Systems, Systems Programming, Networking, Linux, Operating Systems\\
+Technologies: AWS, GCP, Kubernetes, Docker, gRPC, REST, Spring Boot, Git\\
+AI: RAG, Prompt Engineering
+
+\end{document}

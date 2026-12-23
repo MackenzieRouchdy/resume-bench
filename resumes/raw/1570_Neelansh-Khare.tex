@@ -1,0 +1,186 @@
+%-------------------------
+% Resume in Latex
+% Author : Neelansh Khare
+% Based off of: https://github.com/sb2nov/resume
+% License : MIT
+%------------------------
+
+\documentclass[letterpaper,11pt]{article}
+
+\usepackage{latexsym}
+\usepackage[empty]{fullpage}
+\usepackage{titlesec}
+\usepackage{marvosym}
+\usepackage[usenames,dvipsnames]{color}
+\usepackage{verbatim}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+\usepackage{fancyhdr}
+\usepackage[english]{babel}
+\usepackage{tabularx}
+\input{glyphtounicode}
+
+\pagestyle{fancy}
+\fancyhf{} % clear all header and footer fields
+\fancyfoot{}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+
+% Adjust margins
+\addtolength{\oddsidemargin}{-0.5in}
+\addtolength{\evensidemargin}{-0.5in}
+\addtolength{\textwidth}{1in}
+\addtolength{\topmargin}{-.5in}
+\addtolength{\textheight}{1.0in}
+
+\urlstyle{same}
+
+\raggedbottom
+\raggedright
+\setlength{\tabcolsep}{0in}
+
+% Sections formatting
+\titleformat{\section}{
+  \vspace{-4pt}\scshape\raggedright\large
+}{}{0em}{}[\color{black}\titlerule \vspace{-5pt}]
+
+% Ensure that generate pdf is machine readable/ATS parsable
+\pdfgentounicode=1
+
+%-------------------------
+% Custom commands
+\newcommand{\resumeItem}[1]{
+  \item\small{
+    {#1 \vspace{-1pt}}
+  }
+}
+
+\newcommand{\resumeSubheading}[4]{
+  \vspace{-2pt}\item
+    \begin{tabular*}{0.97\textwidth}[t]{l@{\extracolsep{\fill}}r}
+      \textbf{#1} & #2 \\
+      \textit{\small#3} & \textit{\small #4} \\
+    \end{tabular*}\vspace{-5pt}
+}
+
+\newcommand{\resumeProjectHeading}[2]{
+    \item
+    \begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
+      \small#1 & #2 \\
+    \end{tabular*}\vspace{-5pt}
+}
+
+\newcommand{\resumeSubItem}[1]{\resumeItem{#1}\vspace{-4pt}}
+
+\renewcommand\labelitemii{$\vcenter{\hbox{\tiny$\bullet$}}$}
+
+\newcommand{\resumeSubHeadingListStart}{\begin{itemize}[leftmargin=0.15in, label={}]}
+\newcommand{\resumeSubHeadingListEnd}{\end{itemize}}
+\newcommand{\resumeItemListStart}{\begin{itemize}}
+\newcommand{\resumeItemListEnd}{\end{itemize}\vspace{-5pt}}
+
+%-------------------------------------------
+%%%%%%  RESUME STARTS HERE  %%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+\titlespacing*{\section}{0pt}{0.5\baselineskip}{0.5\baselineskip}
+\begin{document}
+
+\begin{center}  
+  \textbf{\Large \scshape Neelansh Khare} \\ \vspace{1pt}
+  \color{blue}
+  % Temporarily expand the line width for just this line
+  \begin{minipage}{1.05\textwidth}
+  \centering
+  \small \href{tel:[phone redacted]}{{[phone redacted]}}~$|$~\href{mailto:[email redacted]}{{[email redacted]}}~$|$~\href{https://linkedin.com/in/neelansh-khare}{{linkedin.com/in/neelansh-khare}}~$|$~\href{https://github.com/Neelansh-Khare}{{github.com/Neelansh-Khare}}~$|$~\href{https://neelansh-khare.github.io/portfolio/}{{neelansh-khare.github.io/portfolio}}
+  \end{minipage}
+\end{center}
+%-----------PROFESSIONAL SUMMARY-----------
+\section{Professional Summary}
+\begin{itemize}[leftmargin=0.15in, label={}, itemsep=0pt]
+\small{\item{
+  Results-driven Software Engineer with expertise in machine learning, data analysis, and full-stack development. Seeking to leverage strong technical skills and research experience to contribute to innovative software solutions in a challenging software engineering role.
+}}
+\end{itemize}
+
+%-----------TECHNICAL SKILLS-----------
+\section{Technical Skills}
+\begin{itemize}[leftmargin=0.15in, label={}, itemsep=0pt]
+\small{\item{
+ \textbf{Languages:} Python, Java, JavaScript, C++, C, Go, SQL, R
+}}
+\small{\item{
+ \textbf{Frameworks/Technologies:} React, AWS, TensorFlow, Docker, Git, REST APIs, OpenCV, JUnit, Playwright
+}}
+\end{itemize}
+
+%-----------EDUCATION-----------
+\section{Education}
+  \resumeSubHeadingListStart
+    \resumeSubheading
+      {University of California - Irvine}{Irvine, CA}
+      {B.S. Computer Science}{September 2021 - June 2025}
+      \begin{itemize}[leftmargin=0.15in, label={}, itemsep=0pt]
+        \small{\item{
+         \textbf{Relevant Coursework:} Machine Learning \& AI, Data Structures and Algorithms, System Design, Data Management, Compilers, Software Engineering and Testing
+        }}
+        \small{\item{
+         \textbf{Leadership:} Software Developer (ICSSC), President (Indian Subcontinental Club), Google Developer Student Club, Data and Analytics for Sigma Pi, Software Developer for Legacy Robotics, Volunteer for ENGin
+        }}
+      \end{itemize}
+  \resumeSubHeadingListEnd
+  
+%-----------EXPERIENCE-----------
+\section{Experience}
+  \resumeSubHeadingListStart
+    \resumeSubheading
+      {Software Engineer}{Irvine, CA}
+      {University of California, Irvine}{June 2022 -- June 2025}
+      \resumeItemListStart
+        \resumeItem{Developed a \textbf{Java} automation system for effort reporting, reducing processing time by \textbf{90\%}.}
+        \resumeItem{Architected a documentation generator using \textbf{Java and RESTful APIs}, improving onboarding efficiency.}
+        \resumeItem{Implemented \textbf{backend} features for a financial aid portal using \textbf{Java/JUnit}, improving data loading by \textbf{30\%}.}
+        \resumeItem{Created a frontend \textbf{testing framework} using \textbf{React and Playwright}, resolving UI inconsistencies.}
+        \resumeItem{Designed a database anonymization application using \textbf{Java/SQL} for FERPA compliance.}
+      \resumeItemListEnd
+    \resumeSubheading
+      {Undergraduate Researcher}{Irvine, CA}
+      {He Lab, University of California, Irvine}{January 2024 -- December 2024}
+      \resumeItemListStart
+        \resumeItem{Developed a \textbf{deep-learning model} for nano-particle motion prediction (pending paper publication).}
+        \resumeItem{Engineered a Python-based CNN for electron microscopy analysis, achieving \textbf{95\%} accuracy.}
+        \resumeItem{Created a synthetic \textbf{data generation} pipeline producing \textbf{10,000+} realistic microscopy images.}
+      \resumeItemListEnd
+  \resumeSubHeadingListEnd
+
+%-----------PROJECTS-----------
+\section{Projects}
+\resumeSubHeadingListStart
+\resumeProjectHeading
+    {\textbf{AI-Based Stock Trading} $|$ \emph{Python, REST APIs} $|$ \color{blue}\href{https://github.com/Neelansh-Khare/tradingScriptBardSchwab}{{github.com/Neelansh-Khare/tradingScriptBardSchwab}}}{}
+      \resumeItemListStart
+        \resumeItem{Engineered an automated trading system using AI for market analysis and Schwab APIs for execution.}
+        \resumeItem{Implemented risk management algorithms with stop-loss mechanisms, reducing potential losses by \textbf{15\%}.}
+        \resumeItem{Developed real-time market monitoring system with \textbf{sub-second latency}.}
+      \resumeItemListEnd
+\resumeProjectHeading
+    {\textbf{Object Recognition System} $|$ \emph{Python, OpenCV} $|$ \color{blue}\href{https://github.com/Neelansh-Khare/ComputerVisionProgram}{{github.com/Neelansh-Khare/ComputerVisionProgram}}}{}
+      \resumeItemListStart
+        \resumeItem{Built a real-time object detection system with \textbf{97\%} accuracy using custom-trained CNN models.}
+        \resumeItem{Designed a user-friendly GUI for visualization and result logging using Matplotlib.}
+      \resumeItemListEnd
+\resumeProjectHeading
+    {\textbf{AI File Organizer} $|$ \emph{Python, ML} $|$ \color{blue}\href{https://github.com/Neelansh-Khare/AI-File-Organizer}{{github.com/Neelansh-Khare/AI-File-Organizer}}}{}
+      \resumeItemListStart
+        \resumeItem{Engineered a file management system using K-Means clustering, reducing manual organization time by \textbf{75\%}.}
+        \resumeItem{Implemented cosine similarity algorithms for sorting files with \textbf{92\%} classification accuracy.}
+        \resumeItem{Developed text processing and embedding pipelines for 8 file types, handling \textbf{5,000+} test files.}
+      \resumeItemListEnd
+\resumeProjectHeading
+    {\textbf{Compiler and Interpreter} $|$ \emph{Python} $|$ \color{blue}\href{https://github.com/Neelansh-Khare/compiler-tiny}{{github.com/Neelansh-Khare/compiler-tiny}}}{}
+      \resumeItemListStart
+        \resumeItem{Built a fully-functional compiler/interpreter for the Tiny language with lexer, parser, and semantic analyzer.}
+        \resumeItem{Implemented support for user-defined functions and variables in the language processing pipeline.}
+      \resumeItemListEnd
+\resumeSubHeadingListEnd
+
+\end{document}

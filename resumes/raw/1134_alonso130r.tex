@@ -1,0 +1,169 @@
+%-------------------------
+% Resume in LaTeX
+% Template author: Jake Gutierrez
+%------------------------
+
+\documentclass[letterpaper,11pt]{article}
+
+\usepackage{latexsym}
+\usepackage[empty]{fullpage}
+\usepackage{titlesec}
+\usepackage{marvosym}
+\usepackage[usenames,dvipsnames]{color}
+\usepackage{verbatim}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+\usepackage{fancyhdr}
+\usepackage[english]{babel}
+\usepackage{tabularx}
+\input{glyphtounicode}
+
+\pagestyle{fancy}
+\fancyhf{}
+\fancyfoot{}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+
+\addtolength{\oddsidemargin}{-0.5in}
+\addtolength{\evensidemargin}{-0.5in}
+\addtolength{\textwidth}{1in}
+\addtolength{\topmargin}{-.5in}
+\addtolength{\textheight}{1.0in}
+
+\urlstyle{same}
+\raggedbottom
+\raggedright
+\setlength{\tabcolsep}{0in}
+
+\titleformat{\section}{
+  \vspace{-4pt}\scshape\raggedright\large
+}{}{0em}{}[\color{black}\titlerule \vspace{-5pt}]
+
+\pdfgentounicode=1
+\hypersetup{pdftitle={Vijay Goyal Resume},pdfauthor={Vijay Goyal}}
+
+\newcommand{\resumeItem}[1]{
+  \item\small{{#1 \vspace{-2pt}}}
+}
+
+\newcommand{\resumeSubheading}[4]{
+  \vspace{-2pt}\item
+    \begin{tabular*}{0.97\textwidth}[t]{l@{\extracolsep{\fill}}r}
+      \textbf{#1} & #2 \\
+      \textit{\small #3} & \textit{\small #4} \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeProjectHeading}[3]{
+  \item
+    \begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
+      \small #1 & #2 \\
+      \if\relax\detokenize{#3}\relax\else
+        \multicolumn{2}{l}{\textit{\footnotesize #3}} \\[-2pt]
+      \fi
+    \end{tabular*}\vspace{-7pt}
+}
+
+\renewcommand\labelitemii{$\vcenter{\hbox{\tiny$\bullet$}}$}
+\newcommand{\resumeSubHeadingListStart}{\begin{itemize}[leftmargin=0.15in,label={}]}
+\newcommand{\resumeSubHeadingListEnd}{\end{itemize}}
+\newcommand{\resumeItemListStart}{\begin{itemize}}
+\newcommand{\resumeItemListEnd}{\end{itemize}\vspace{-5pt}}
+
+\begin{document}
+
+\begin{center}
+  \textbf{\Huge \scshape Vijay Goyal} \\ \vspace{1pt}
+  \small \href{tel:[phone redacted]}{[phone redacted]} $|$
+  \href{mailto:[email redacted]}{\underline{[email redacted]}} $|$
+  \href{https://vijaygoyal.dev}{\underline{vijaygoyal.dev}} $|$
+  \href{www.linkedin.com/in/vijay-goyal7}{\underline{linkedin.com/in/vijay-goyal7}} $|$
+  \href{https://github.com/alonso130r}{\underline{github.com/alonso130r}}
+\end{center}
+
+\section{Education}
+\resumeSubHeadingListStart
+  \resumeSubheading
+    {University of Waterloo}{GPA: 3.9/4.0}
+    {Bachelor of Mathematics (Computer Science), AI specialization}{Sep. 2025 -- Apr. 2030}
+    \resumeItem{Relevant Coursework: Compilers, Modern C++, Formal Verification, Data Structures, Algorithms, Probability}
+\resumeSubHeadingListEnd
+
+\section{Experience}
+\resumeSubHeadingListStart
+  \resumeSubheading
+    {ML Research Engineering Intern}{May 2026 -- Aug. 2026}
+    {CIBC Global Asset Management \; | \; PyTorch, CUDA, JAX, NumPy, Pandas}{}
+    \resumeItemListStart
+      \resumeItem{Built a pipeline comparing classical ML models on performance, signal stability, and economic interpretability.}
+      \resumeItem{Enabled large-scale GAM fitting by streaming matrix tiles between CPU and GPU at constant peak memory.}
+      \resumeItem{Cut GAM fitting time by 60$\times$ versus PyGAM using preallocated pinned buffers and fused operations.}
+      \resumeItem{Reduced expected portfolio trading by 40\%, lowering transaction costs while preserving risk-adjusted performance.}
+    \resumeItemListEnd
+
+  \resumeSubheading
+    {Machine Learning Lead}{Apr. 2026 -- Present}
+    {WAT.ai (Design Team) \;|\; DreamerV4, Stable-Baselines3, Mujoco}{}
+    \resumeItemListStart
+      \resumeItem{Led an ML team building a world-model control stack for robotic bimanual cloth folding.}
+      \resumeItem{Raised fold success by 10\% on simple and 25\% on complex tasks using world-model RL control.}
+      \resumeItem{Cut recurrent state-space model inference latency by 15\% through latent-state caching and operation fusion.}
+    \resumeItemListEnd
+\resumeSubHeadingListEnd
+
+\section{Projects}
+\resumeSubHeadingListStart
+  \resumeProjectHeading{\textbf{LLM Serving Scheduler}}{\href{https://github.com/alonso130r/QuickServe}{\underline{GitHub}}}{C++, llama.cpp, Metal}
+  \resumeItemListStart
+    \resumeItem{Implemented a prefix KV-cache that reused 66.6\% of prompt tokens, achieving a 75.1\% cache hit rate.}
+    \resumeItem{Built a continuous FIFO batching scheduler that reduced mean TTFT by 50\% and end-to-end latency by 29\%.}
+    \resumeItem{Increased sustained request throughput by 10.7\% and reduced per-token latency by 19.8\% across three benchmark runs.}
+  \resumeItemListEnd
+
+  \resumeProjectHeading
+    {\textbf{Deep Learning Racecar (WAT.ai, Design Team)}}{\href{https://github.com/alonso130r/Racey-Car/tree/DreamerV3\%2BStableBaselines-policy}{\underline{GitHub}}}
+    {PyTorch, Stable-Baselines3, Arduino}
+    \resumeItemListStart
+      \resumeItem{Built a sim-to-real RL pipeline for autonomous driving using PyTorch, Stable-Baselines3, and Arduino.}
+      \resumeItem{Improved physical-track lap times by 25\% after evaluating 5+ RL algorithms and 20+ reward functions.}
+      \resumeItem{Increased completion across unseen physical-track conditions using domain randomization and reward shaping.}
+    \resumeItemListEnd
+
+  \resumeProjectHeading
+    {\textbf{Variational Monte-Carlo}}{\href{https://github.com/UWHPC/variational-monte-carlo/tree/vijay/bayesian-b-param}{\underline{GitHub}}}
+    {C++, CUDA, OpenMP}
+    \resumeItemListStart
+      \resumeItem{Reduced hyperparameter optimizer runtime by 90\% with a parallelized Gaussian-process Bayesian optimizer.}
+    \resumeItemListEnd
+
+  \resumeProjectHeading
+    {\textbf{CNN + Autodiff Engine}}{\href{https://github.com/alonso130r/12-finalproj-2}{\underline{GitHub}}}
+    {C++, OpenMP}
+    \resumeItemListStart
+      \resumeItem{Built a C++ CNN and reverse-mode autodiff engine supporting end-to-end training without ML libraries.}
+      \resumeItem{Reached 90\% CIFAR-10 accuracy and a 5$\times$ speedup over single-threaded execution through multithreading.}
+    \resumeItemListEnd
+\resumeSubHeadingListEnd
+
+\section{Publications}
+\resumeSubHeadingListStart
+  \resumeProjectHeading
+    {\textbf{Enhancing Knowledge Distillation for LLMs with Response-Priming Prompting}}{\href{https://arxiv.org/abs/2412.17846}{\underline{arXiv:2412.17846}}}
+    {}
+    \resumeItemListStart
+      \resumeItem{\textbf{Vijay Goyal}, Mustafa Khan, Aprameya Tirupati, Harveer Saini, Michael Lam, Kevin Zhu (2024)}
+      \resumeItem{Improved GSM8K accuracy by 55\% over fine-tuning by distilling LLaMA-3.1 8B from a 405B teacher with LoRA.}
+    \resumeItemListEnd
+\resumeSubHeadingListEnd
+
+\section{Technical Skills}
+\begin{itemize}[leftmargin=0.15in,label={}]
+  \small{\item{
+    \textbf{Languages}{: Python, C++, C, CUDA, SQL} \\
+    \textbf{ML \& Frameworks}{: PyTorch, JAX, NumPy, HuggingFace, llama.cpp} \\
+    \textbf{Parallel Computing}{: OpenMP, SIMD/Vectorization} \\
+    \textbf{Tools}{: Git, Bash, Linux, Docker, CMake}
+  }}
+\end{itemize}
+
+\end{document}
