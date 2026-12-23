@@ -17,6 +17,26 @@ npm run cli -- stats
 npm run cli -- run --cv path/to/your_cv.pdf --jd path/to/job.txt --level new_grad --track backend --pool 40 --top 5
 ```
 
+## Add Your CV
+
+Want your CV in the dataset? Open a pull request from your own GitHub account:
+
+1. Fork the repo and create a branch.
+2. Add two files, using the next free ID (for example `1001`) and your GitHub username:
+   - `resumes/raw/<id>_<username>.<ext>`: your original CV (`.pdf`, `.md`, `.tex`, `.json`, `.yaml`)
+   - `resumes/text/<id>_<username>.md`: the same content as clean Markdown
+3. Open a PR and include in the description:
+   - **Level**: `intern`, `new_grad`, `junior`, `mid`, `senior`, `staff_plus` or `manager`
+   - **Tracks** (one or more): `backend`, `frontend`, `fullstack`, `ml_ai`, `infra_devops`, `mobile`, `systems`, `data`, `security`
+   - **Years of experience** and your **top skills**
+   - A line confirming that this is your own CV and you agree to it being public in this dataset
+
+You don't need to edit `manifest.json`. A maintainer will add your entry, and may change the ID if someone else has taken it.
+
+Please submit only your own, real software engineering CV, limited to one per person.
+
+> **Before you submit:** a PR is public as soon as you open it, and copies can persist in forks and caches even if the CV is removed later. Remove your phone number, home address and anything else you don't want public from **both** files.
+
 ## Removal / Opt-Out
 
 All CVs in this repository were collected from publicly accessible GitHub repositories. If your CV is included and you would like it removed, you can use any of the following options:
