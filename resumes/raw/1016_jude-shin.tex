@@ -1,0 +1,219 @@
+%------------------------- % Resume in Latex
+% Author : Jake Gutierrez
+% Based off of: https://github.com/sb2nov/resume
+% License : MIT
+%------------------------
+
+\documentclass[letterpaper,11px]{article}
+
+\usepackage{latexsym}
+\usepackage[empty]{fullpage}
+\usepackage{titlesec}
+% \usepackage{marvosym}
+\usepackage[usenames,dvipsnames]{color}
+\usepackage{verbatim}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+\usepackage{fancyhdr}
+\usepackage[english]{babel}
+\usepackage{tabularx}
+\usepackage{fontawesome5}
+\usepackage{multicol}
+\setlength{\multicolsep}{-3.0pt}
+\setlength{\columnsep}{-1pt}
+\input{glyphtounicode}
+
+
+%----------FONT OPTIONS----------
+% sans-serif
+% \usepackage[sfdefault]{FiraSans}
+% \usepackage[sfdefault]{roboto}
+% \usepackage[sfdefault]{noto-sans}
+% \usepackage[default]{sourcesanspro}
+
+% serif
+% \usepackage{CormorantGaramond}
+% \usepackage{charter}
+
+
+\pagestyle{fancy}
+\fancyhf{} % clear all header and footer fields
+\fancyfoot{}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+
+% Adjust margins
+\addtolength{\oddsidemargin}{-0.3in}
+\addtolength{\evensidemargin}{-0.3in}
+\addtolength{\textwidth}{0.6in}
+
+\addtolength{\topmargin}{-.7in}
+\addtolength{\textheight}{1.4in}
+
+\urlstyle{same}
+
+\raggedbottom
+\raggedright
+\setlength{\tabcolsep}{0in}
+
+% Sections formatting
+\titleformat{\section}{
+  \vspace{-1pt}\scshape\raggedright\Large\bfseries
+}{}{0em}{}[\color{black}\titlerule \vspace{0pt}]
+
+% Ensure that generate pdf is machine readable/ATS parsable
+\pdfgentounicode=1
+
+%-------------------------
+% Custom commands
+\newcommand{\resumeItem}[1]{
+  \item\small{
+    {#1 \vspace{-2pt}}
+  }
+}
+
+\newcommand{\classesList}[4]{
+    \item\small{
+        {#1 #2 #3 #4 \vspace{-2pt}}
+  }
+}
+
+\newcommand{\resumeSubheading}[4]{
+  \vspace{4pt}\item
+    \begin{tabular*}{1.0\textwidth}[t]{l@{\extracolsep{\fill}}r}
+      \textbf{#1} & \textbf{\small #2} \\
+      \textit{\small#3} & \textit{\small #4} \\
+    \end{tabular*}\vspace{-4pt}
+}
+
+\newcommand{\resumeSubSubheading}[2]{
+    \item
+    \begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
+      \textit{\small#1} & \textit{\small #2} \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeProjectHeading}[2]{
+    \item
+    \begin{tabular*}{1.001\textwidth}{l@{\extracolsep{\fill}}r}
+      \small#1 & \textbf{\small #2}\\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeSubItem}[1]{\resumeItem{#1}\vspace{4pt}}
+
+\renewcommand\labelitemi{$\vcenter{\hbox{\tiny$\bullet$}}$}
+\renewcommand\labelitemii{$\vcenter{\hbox{\tiny$\bullet$}}$}
+
+\newcommand{\resumeSubHeadingListStart}{\begin{itemize}[leftmargin=0.0in, label={}]}
+\newcommand{\resumeSubHeadingListEnd}{\end{itemize}}
+\newcommand{\resumeItemListStart}{\begin{itemize}}
+\newcommand{\resumeItemListEnd}{\end{itemize}\vspace{6pt}}
+
+%-------------------------------------------
+%%%%%%  RESUME STARTS HERE  %%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+
+\begin{document}
+
+%----------HEADING----------
+% \begin{tabular*}{\textwidth}{l@{\extracolsep{\fill}}r}
+%   \textbf{\href{http://sourabhbajaj.com/}{\Large Sourabh Bajaj}} & Email : \href{mailto:[email redacted]}{[email redacted]}\\
+%   \href{http://sourabhbajaj.com/}{http://www.sourabhbajaj.com} & Mobile : [phone redacted] \\
+% \end{tabular*}
+
+% 
+
+\begin{center}
+    {\Huge \scshape Jude Shin} \\ \vspace{4pt}
+    San Luis Obispo, California \\ \vspace{3pt}
+		\small \href{tel:[phone redacted]}{\raisebox{-0.2\height}\faPhone\ \underline{[phone redacted]}} ~ 
+		\href{mailto:[email redacted]}{\raisebox{-0.2\height}\faEnvelope\  \underline{[email redacted]}} ~ 
+    \href{https://www.linkedin.com/in/jude-shin/}{\raisebox{-0.2\height}\faLinkedin\ \underline{linkedin.com/in/jude-shin/}}  ~
+    \href{https://github.com/jude-shin/}{\raisebox{-0.2\height}\faGithub\ \underline{github.com/jude-shin}}
+		\vspace{-4pt}
+\end{center}
+
+%-----------EDUCATION-----------
+\section{Education}
+  \resumeSubHeadingListStart
+    \resumeSubheading
+			{California Polytechnic State University}{September 2023 -- May 2027 (Expected)}
+			{Bachelor in Computer Science, GPA: 3.9}{San Luis Obispo, California}
+  \resumeSubHeadingListEnd
+\vspace{-4pt}
+
+%-----------EXPERIENCE-----------
+\section{Experience}
+  \resumeSubHeadingListStart
+			% Parsons Summer Internship
+    \resumeSubheading
+      {Software Engineering Intern}{June 2026 -- August 2026}
+      {Parsons Corporation}{Camarillo, California}
+      \resumeItemListStart
+			\resumeItem{Developed a mission-management system for Tactical Flight Officers conducting airborne ISR operations, including law enforcement, search and rescue, and wildfire management.}
+				\resumeItem{Migrated an Android application to Kotlin Multiplatform (KMP), enabling cross-platform development.}
+        \resumeItem{Accurately parsed geospatial data for efficient and reliable relational db querying with R*-Tree spatial indexing.}
+        \resumeItem{Implemented industry standard architecture patterns such as Model-View-ViewModel, Kotlin Flows, Kotlin Coroutines, and Dagger Hilt dependency injection.}
+        \resumeItem{Developed a bidirectional UDP communication layer in Kotlin to parse gimbal telemetry into application-ready functions and construct command payloads for real-time hardware control.}
+				\resumeItem{Authorized developer access to U.S. Government restricted TAK (Team Awareness Kit) source code.}
+      \resumeItemListEnd 
+
+			% Machine Learning Engineer 
+    \resumeSubheading
+      {Machine Learning Engineer}{June 2024 -- March 2026}
+      {Atlas Alpha, Inc.}{San Luis Obispo, California}
+      \resumeItemListStart
+				\resumeItem{Engineered CNN models for the classification and quality identification of high value trading cards over various product lines (1,000,000+ unique card classifications).}
+        \resumeItem{Efficiently balanced computational workloads across different hardware peripherals.}
+        \resumeItem{Leveraged TensorFlow in Python to construct custom CNNs.}
+        \resumeItem{Developed, executed, and monitored code remotely using CLI tools like tmux, ssh, scp, and git.}
+      \resumeItemListEnd  
+
+			% Coaching 
+    \resumeSubheading
+      {Competitive Rock Climbing Coach}{May 2023 -- Present}
+      {Private Practice}{San Luis Obispo, California}
+      \resumeItemListStart
+        \resumeItem{Applying science backed techniques to build a stronger mind to body connection in athletes.}
+        \resumeItem{Fostering an enjoyable learning environment for young athletes.}
+        \resumeItem{Traveling to competitions across California throughout the year to support these athletes.}
+        \resumeItem{Focusing on fine grained competition techniques.}
+        \resumeItem{Using previous experience from national level youth, collegiate and open competitions.}
+      \resumeItemListEnd 
+
+  \resumeSubHeadingListEnd
+\vspace{-4pt}
+
+%-----------RESEARCH-----------
+\section{Research}
+    \resumeSubHeadingListStart
+			% Research with Borislav
+    \resumeSubheading
+      {Deep Learning Genomics}{January 2026 -- Present}
+			{California Polytechnic State University}{San Luis Obispo, California}
+      \resumeItemListStart
+				\resumeItem{Training encoder/decoder pairs to extract hidden features of different cell embeddings.}
+        \resumeItem{Collaborating with researchers from other universities to brainstorm and develop highly involved training techniques.}
+        \resumeItem{Creating, training, and testing custom autoencoders using PyTorch.}
+				\resumeItem{Advised by Prof. Borislav Hristov, Department of Computer Science and Software Engineering}
+      \resumeItemListEnd  
+
+    \resumeSubHeadingListEnd
+\vspace{-4pt}
+
+%-----------PROGRAMMING SKILLS-----------
+\section{Technical Skills}
+\begin{itemize}[leftmargin=0.15in, label={}]
+  \item[]{
+    \textbf{Languages:} C, C++, Java, Kotlin, Python, RISC-V, JavaScript, Bash, SQL, HTML/CSS \\
+		\textbf{Frameworks \& Stacks:} Kotlin Multi-Platform, FastAPI, MERN \\
+    \textbf{Tools \& Platforms:} Docker, Git, GitHub, Unix/Linux, Vim, Tmux, SSH, SCP, RARS \\
+    \textbf{Databases:} SQLite, Room Database, MySQL, MongoDB \\
+    \textbf{Machine Learning:} TensorFlow, PyTorch, Keras, NumPy, OpenCV, CNN, Autoencoder
+  }
+\end{itemize}
+\vspace{-4pt}
+
+\end{document}
+

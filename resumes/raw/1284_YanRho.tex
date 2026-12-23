@@ -1,0 +1,118 @@
+\documentclass[a4paper,9.5pt]{article}
+\usepackage[margin=0.5in,top=0.45in,bottom=0.45in]{geometry}
+\usepackage{titlesec}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+\usepackage{fancyhdr}
+\usepackage{parskip}
+\usepackage{xcolor}
+
+%-----------------------------------------------------------
+% PAGE SETUP
+%-----------------------------------------------------------
+\pagestyle{fancy}
+\fancyhf{}
+\renewcommand{\headrulewidth}{0pt}
+
+% Ideal section spacing and title rule
+\titlespacing{\section}{0pt}{2pt}{2pt}
+\titleformat{\section}
+  {\bfseries\scshape\large}
+  {}
+  {0em}
+  {}
+  [\vspace{2pt}\titlerule\vspace{3pt}]
+
+% Compact bullet lists
+\setlist[itemize]{noitemsep, topsep=1pt, parsep=0pt, partopsep=0pt, leftmargin=0.15in}
+
+% Custom date formatting (no italics, consistent size)
+\newcommand{\dateright}[1]{\hfill {\small\textnormal{#1}}}
+
+%-----------------------------------------------------------
+\begin{document}
+\pagenumbering{gobble}
+
+%-----------------------------------------------------------
+% HEADER
+%-----------------------------------------------------------
+\begin{center}
+  {\LARGE \textbf{Bryan Rhoelle Bergenholtz}}\\[-1pt]
+  \href{mailto:[email redacted]}{[email redacted]} $|$
+  [phone redacted] $|$
+  \href{https://linkedin.com/in/bryanbergenholtz}{LinkedIn} $|$
+  \href{https://github.com/YanRho}{GitHub} $|$
+  \href{https://yanrho.vercel.app}{Portfolio}
+\end{center}
+
+%-----------------------------------------------------------
+\section*{Education}
+\textbf{California State University – Long Beach} \dateright{May 2025}\\
+B.S. in Computer Science
+
+%-----------------------------------------------------------
+\section*{Technical Skills}
+\textbf{Languages:} TypeScript, JavaScript, Python, C++, C\#, HTML, CSS \\
+\textbf{Frameworks \& Libraries:} Next.js, React, Vite, Node.js, FastAPI, Prisma, ASP.NET (MVC, Razor), TailwindCSS \\
+\textbf{Databases:} PostgreSQL (SQL), MongoDB (NoSQL), MySQL \\
+\textbf{AI Tools:} ChatGPT, Gemini, Claude, GitHub Copilot \\
+\textbf{Tools \& Practices:} Git, GitHub, Jira, Figma, RESTful APIs, Agile/Scrum \\
+\textbf{Cloud \& Systems:} AWS (S3, RDS), Google Cloud Platform (GCP), Vercel, Linux
+
+
+%-----------------------------------------------------------
+\section*{Experience}
+\textbf{Terravan Solar} \dateright{June 2023 – May 2024}\\
+\textit{Software Engineer Intern}
+\begin{itemize}
+  \item Developed embedded system features enabling real-time battery diagnostics by parsing JSON data between Arduino ESP32 and Android devices.
+  \item Integrated and optimized the C++ JdbBms library to establish reliable communication with JBD Battery Management Systems (UART) for live metric access.
+  \item Collaborated with engineers in Agile sprints to implement new firmware features, debug hardware issues, and improve long-term maintainability.
+\end{itemize}
+
+\textbf{Amazon Sortation Warehouse — Part-Time Associate} \dateright{Nov 2020 – Aug 2021}
+\begin{itemize}
+  \item Maintained workflow accuracy by interpreting digital sorting instructions and resolving scan errors.
+  \item Communicated with leads to resolve operational issues in a high-volume, fast-paced environment.
+  \item Followed safety and equipment procedures, supporting warehouse technology and device usage.
+\end{itemize}
+
+\textbf{ARCO AMPM — Part-Time Cashier} \dateright{Jul 2018 – Oct 2020}
+\begin{itemize}
+  \item Provided customer support and resolved issues related to transactions, devices, and store equipment.
+  \item Performed cash handling, register balancing, and incident reporting with accuracy.
+  \item Addressed and de-escalated customer concerns with clear communication and professionalism.
+\end{itemize}
+
+%-----------------------------------------------------------
+\section*{Projects}
+
+\textbf{QR8 – Customizable QR Code Generator} \dateright{Nov 2025 – Present}
+\begin{itemize}
+  \item Built a full-stack web app for generating dynamic QR codes supporting URL, WiFi, vCard, and text formats using React, TypeScript, and FastAPI.
+  \item Designed backend endpoints in FastAPI for generating, encoding, and customizing QR data with modular API routes and JSON-based responses.
+  \item Implemented advanced UI features such as gradient backgrounds, color themes, and embedded logos for fully personalized designs.
+\end{itemize}
+
+\textbf{Alky – Personal Finance Web App} \dateright{Aug 2025 – Present}
+\begin{itemize}
+  \item Designed and developed a personal finance tracker using Next.js, TypeScript, and PostgreSQL (Prisma) to manage accounts and track categorized spending.
+  \item Implemented secure authentication with NextAuth and created dashboards using Recharts and TailwindCSS for visual insights into income and expenses.
+  \item Focused on backend scalability and clean frontend architecture to ensure performance and maintainability across user sessions.
+\end{itemize}
+
+\textbf{SRB Construction and Engineering Services Website} \dateright{June 2024 – Jan 2025}
+\begin{itemize}
+  \item Developed a responsive company website using Next.js and TailwindCSS to strengthen the client’s digital presence and accessibility.
+  \item Conducted client meetings, built prototypes in Figma, and refined design iterations based on feedback.
+\end{itemize}
+
+\textbf{DROCSID – CSULB Senior Capstone Project} \dateright{Jan 2024 – Dec 2024}
+\begin{itemize}
+  \item Built a real-time chat application with file sharing, authentication, and REST APIs using Next.js and Node.js.
+  \item Integrated PostgreSQL via Prisma for persistent message storage and efficient metadata retrieval.
+  \item Collaborated in an Agile team using Jira and GitHub to plan sprints, review code, and ensure system reliability.
+\end{itemize}
+
+%-----------------------------------------------------------
+\end{document}

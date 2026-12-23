@@ -1,0 +1,155 @@
+%-------------------------------------------------------------------------------
+% Ethan Chang — Résumé
+% Compiles with pdflatex (Overleaf default). Uses only standard packages.
+%
+% This file is the source of truth for public/Chang_Ethan_Resume.pdf. Edit it, commit, and
+% push to main: GitHub Actions compiles it, commits the new PDF back to
+% public/Chang_Ethan_Resume.pdf, and redeploys the site.
+% Local preview (optional):  npm run resume   (needs tectonic or latexmk)
+%
+% HOW TO EDIT
+%   \entry{Organization}{Dates}{Role}{Location}   -> job / leadership header
+%   \project{Project Name}{Dates}                 -> project header
+%   \begin{highlights} \item ... \end{highlights} -> bullet list
+%   \cat{Category}{item, item, item}              -> one Technical Skills line
+%-------------------------------------------------------------------------------
+\documentclass[letterpaper,10pt]{article}
+
+\usepackage[top=0.35in, bottom=0.35in, left=0.5in, right=0.5in]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage{mathptmx}      % Times: classic, professional, very readable
+\usepackage{iftex}
+\ifPDFTeX  % font expansion is pdflatex-only; tectonic (XeTeX) gets protrusion alone
+  \usepackage[protrusion=true, expansion=true]{microtype}
+\else
+  \usepackage[protrusion=true]{microtype}
+\fi
+\usepackage{titlesec}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+
+\pagestyle{empty}
+\linespread{0.97}
+\setlength{\parindent}{0pt}
+\raggedright
+
+% ---------- Section headings: bold caps with a rule below ----------
+\titleformat{\section}{\bfseries\large\MakeUppercase}{}{0em}{}[\vspace{-9pt}\rule{\linewidth}{0.5pt}]
+\titlespacing*{\section}{0pt}{5pt}{4pt}
+
+% ---------- Custom commands ----------
+\newcommand{\entry}[4]{%
+  \textbf{#1} \hfill \textbf{#2}\\
+  \textit{#3} \hfill \textit{#4}\par}
+
+\newcommand{\project}[2]{%
+  \textbf{#1} \hfill \textbf{#2}\par}
+
+\newenvironment{highlights}
+  {\begin{itemize}[leftmargin=1.3em, label=\textbullet, itemsep=0pt,
+                   parsep=0pt, topsep=1pt, after=\vspace{2pt}]}
+  {\end{itemize}}
+
+% Single-column skill lines: ATS parsers read them in order, recruiters scan the bold label.
+\newcommand{\cat}[2]{\textbf{#1:} #2\par}
+
+%-------------------------------------------------------------------------------
+\begin{document}
+
+% ---------- Header ----------
+\begin{center}
+  {\fontsize{22}{26}\selectfont\bfseries Ethan Chang}\\[4pt]
+  Monmouth Junction, NJ \enspace|\enspace
+  [phone redacted] \enspace|\enspace
+  \href{mailto:[email redacted]}{[email redacted]} \enspace|\enspace
+  \href{https://www.linkedin.com/in/echang0970}{linkedin.com/in/echang0970}\\
+  \href{https://github.com/ch4ngs4n1ty}{github.com/ch4ngs4n1ty} \enspace|\enspace
+  \href{https://ch4ngs4n1ty.github.io/My-Personal-Portfolio}{ch4ngs4n1ty.github.io/My-Personal-Portfolio}
+\end{center}
+\vspace{-9pt}
+
+% ---------- Objective ----------
+\section{Objective}
+Computer Science B.S. student (May 2027) seeking full-time Software Engineering, Data Engineering, Data Science, or AI roles.
+
+% ---------- Education ----------
+\section{Education}
+\entry{Rochester Institute of Technology}{Expected May 2027}
+      {Bachelor of Science, Computer Science; Minor: AI in Society; GPA: 3.64/4.0}{Rochester, NY}
+Dean's List: Fall 2024, Spring 2025, Fall 2025, Spring 2026, Fall 2026
+
+% ---------- Technical Skills ----------
+\section{Technical Skills}
+\cat{Languages}{Python, Java, SQL, JavaScript, TypeScript, C, C\#, R, HTML/CSS}
+\cat{Frameworks \& Libraries}{React, Node.js, Express, Angular, Spring Boot, Pandas, NumPy, scikit-learn, XGBoost, Matplotlib, JUnit}
+\cat{AI \& LLMs}{Claude API, DeepSeek-R1, Prompt Engineering, Text Embeddings}
+\cat{Tools \& Platforms}{Git, GitHub Actions, Docker, PostgreSQL, Linux, Maven, Jupyter Notebook, DataGrip, Vercel, Render}
+
+% ---------- Experience ----------
+% Bullets follow Google's XYZ pattern: Accomplished [X], as measured by [Y], by doing [Z].
+\section{Experience}
+
+\entry{Sandia National Laboratories}{May 2026 -- Present}
+      {R\&D Intern (Year-Round)}{Remote; onsite in Albuquerque, NM May--Jul 2026}
+\begin{highlights}
+  \item Took over and extended a previous intern's training tool that simulates data from hypothetical radioactive material
+        releases, partnering with laboratory scientists to translate nuclear-science data into software features.
+  \item Took over development of a SQL database that lets a Sandia team track nuclear and radiological products more easily.
+  \item Supported additional short-term projects for other Sandia teams alongside the two core assignments.
+  \item Earned a \textbf{Thunderbird Award} (Purpose-Driven category) for contributions during the internship.
+\end{highlights}
+
+\entry{Artificial Intelligence and Biomedical Informatics and Data Science (AIBIDS) Program}{May 2025 -- Jul 2025}
+      {Data Science Intern}{Pittsburgh, PA (Hybrid)}
+\begin{highlights}
+  \item Surfaced risk patterns in \textbf{5,000+} de-identified patient records to inform a predictive model for unplanned surgery.
+  \item Extracted \textbf{464} pre-surgery clinical notes from a UPMC ACLR database (\textbf{2013--2021}) using SQL CTEs, joins, and embeddings.
+  \item Classified activity levels with an LLM (DeepSeek-R1 14B), reaching \textbf{0.89} F1 on elite athletes via \textbf{6} hand-annotated example batches.
+  \item Built scikit-learn logistic regression models predicting unplanned surgery from SDoH factors; presented a research poster.
+\end{highlights}
+
+\entry{NTID Learning Center}{Sep 2025 -- May 2026}
+      {Software Development Tutor}{Rochester, NY (Onsite)}
+\begin{highlights}
+  \item Built students' coding confidence by teaching debugging and computational thinking in 1:1 and group sessions.
+  \item Made Python, Java, and Excel accessible to Deaf and hard-of-hearing students through bilingual communication.
+\end{highlights}
+
+% ---------- Projects ----------
+\section{Projects}
+
+\project{\href{https://github.com/ch4ngs4n1ty/Sports-Data-Visualization}{PlayIQ: Sports Analytics Dashboard} \textnormal{\,|\, \textit{React, Node.js, Python, XGBoost, Claude API}}}{Mar 2026 -- Present}
+\begin{highlights}
+  \item Built a React dashboard for \textbf{6} leagues (MLB, NBA, WNBA, NFL, NHL, NCAAB) with per-game matchup, form, and roster tabs.
+  \item Engineered Log5, Poisson, and Binomial projection models; automated weekly XGBoost money-line retraining via GitHub Actions.
+  \item Served live ESPN and MLB data via a cached, dependency-free Node.js backend with Claude API game analysis.
+\end{highlights}
+
+\project{\href{https://github.com/elc6696/Secure-Distributed-Messenger}{Secure Distributed Messenger} \textnormal{\,|\, \textit{C\#, .NET, TCP/UDP Sockets, Cryptography}}}{Jan 2026 -- Apr 2026}
+\begin{highlights}
+  \item Built a peer-to-peer encrypted messenger with a team of \textbf{4}, using AES-256 keys exchanged via RSA-2048 and signed messages.
+  \item Owned peer discovery and fault tolerance: UDP broadcast discovery, \textbf{15}-second heartbeat timeouts, and backoff reconnection.
+\end{highlights}
+
+\project{\href{https://github.com/ch4ngs4n1ty/Chroma}{Chroma: U-Fund Crowdfunding Platform} \textnormal{\,|\, \textit{Angular, TypeScript, Java, Spring Boot}}}{Aug 2025 -- Dec 2025}
+\begin{highlights}
+  \item Built a full-stack charity crowdfunding platform with a team of \textbf{4}: \textbf{15} Angular components over a Spring Boot REST API.
+  \item Designed a layered controller/model/DAO architecture with swappable persistence, covered by \textbf{15} JUnit test classes.
+\end{highlights}
+
+\project{\href{https://github.com/ch4ngs4n1ty/Movie-Database-Project}{Movie Database Management System} \textnormal{\,|\, \textit{Python, PostgreSQL, SQL, SSH}}}{Jan 2025 -- May 2025}
+\begin{highlights}
+  \item Built an ETL pipeline with a team of \textbf{5} that cleans Kaggle datasets and loads them into a normalized PostgreSQL schema.
+\end{highlights}
+
+% ---------- Leadership ----------
+\section{Leadership \& Involvement}
+
+\entry{RIT/NTID Cross-Registered Student Advisory Board (XSAB)}{Sep 2025 -- May 2026}
+      {Golisano College of Computing and Information Sciences (GCCIS) Representative}{Rochester, NY}
+\begin{highlights}
+  \item Represented cross-registered students in the RIT/NTID community; shared XSAB updates on events and resources.
+  \item Selected by the NTID Co-op and Career Center as NTID Career Fair Ambassador in 2025 and 2026.
+\end{highlights}
+
+\end{document}

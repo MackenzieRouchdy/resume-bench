@@ -1,0 +1,199 @@
+% \vspace{-100pt}
+% name
+\vspace{-90pt}
+\centerline{\huge Townsend Southard Pantano}
+
+\vspace{-1pt}
+
+% contact information
+\centerline{\href{mailto:[email redacted]}{[email redacted]} | \href{tel:[phone redacted]}{[phone redacted]} | \href{https://github.com/TownsendSP}{github.com/TownsendSP}}
+% add my linked in
+
+\vspace{-20pt}
+% skills section
+\section*{Skills}
+\vspace{-16pt}\hfill \Cyber{Cybersecurity Engineer}\ML{Machine Learning Engineer}\SE{Software Engineer}\\
+\textbf{Programming:} C, C++, Java, SQL, Javascript, Python\SE{, Assembly, CMake, C\#, Qt, Gradle, OpenGL, Haskell, Racket}\ML{, PyTorch, R, Tensorflow, CUDA, vLLM, Hugging Face, MCP\\}\Cyber{, Assembly, IDA, Frida, LLVM, GDB/LLDB/x64dbg, Burp Suite}\LLM{, \input{skills}}
+
+%\textbf{Tools:} Microsoft Office, JetBrains IDEs
+%\Cyber{, Ghidra, Frida, Burp Suite, Binary Ninja, IDA}%
+%\SE{, Git, Unity, Visual Studio}%
+%\ML{, Tensorflow, PyTorch}\\
+
+\textbf{Proficiencies:} Full-Stack\Cyber{, Machine Learning, Reverse Engineering, Web and Binary Exploitation, Penetration Testing}\ML{, Large Language Models, Agentic AI, Neural Networks, RAG Systems, Model Optimization}\SE{, Machine Learning, Systems, Software Architecture, API Design, Compiler Design, LLMs}\LLM{, \input{proficiencies}}
+\vspace{-17pt}
+
+% education section
+\section*{Education}
+\textbf{Syracuse University, } {College of Engineering and Computer Science} -- Syracuse, NY \hfill GPA: 3.7 \\
+\hspace{2em}BS in Computer Science, \textit{magna cum laude} \hfill May 2025 \\
+\hspace{2em}MS in Computer Science \hfill Anticipated May 2026 \\
+\textbf{Relevant Coursework:} \input{courses}
+\vspace{-20pt}
+
+% experience section
+\section*{Professional Experience}
+\textbf{Engineering Intern, Agile Cyber Systems} {Assured Information Security} -- Rome, NY \hfill May 2025 -- Sep 2025 \\
+\vspace{-8pt}
+\begin{itemize}
+	% General contributions
+	\item Designed a provider-agnostic Python framework enabling rapid integration of LLMs into enterprise products, improving documentation search via RAG and optimizing inference on consumer GPUs.
+	\item Directed project strategy and key technical decisions to maximize performance, usability, and scalability.
+	%	\item Deployed and maintained GPU-backed LLM servers with CI/CD pipelines using GitLab Actions and Docker.	
+	% Variant-specific contributions
+	\Cyber{\item Applied secure system design practices to LLM deployment, emphasizing isolation, maintainability, and compliance in enterprise environments.}
+	\SE{\item Enhanced framework maintainability by modularizing components and migrating core services to llama.cpp.}
+	\ML{\item Integrated (at the time) state-of-the-art LLMs (GLM 4.5 AIR, Qwen-3) within days of release and optimized GPU memory allocation to support advanced models and better performance}
+	\ML{\item Developed secure agentic workflow in Docker enabling LLMs to perform programming and command-line tasks}
+	\ML{\item Authored LLM benchmarking suite, enabling key decisions regarding model performance and usability}
+\end{itemize}
+\vspace{-8pt}
+\textbf{Engineering Intern, Analysis \& Exploitation} {Assured Information Security} -- Rome, NY \hfill May 2024 -- May 2025 \\
+\vspace{-8pt}
+\begin{itemize}
+	\item{Performed penetration testing under a government contract against commercial targets to ensure compliance}
+	\Cyber{\item Reverse-engineered client binaries to recover Python source, exposing data-retention violations and delivering results over 2 weeks early.}
+	\SE{\item Recovered Python source from obfuscated binaries through automated and manual translation, finishing the engagement over two weeks early and exposing data-retention violations.}
+	\ML{\item Reverse-engineered obfuscated Python to expose improper data retention, accelerating completion by 2+ weeks.}	
+	\Cyber{\item Assessed iOS app compliance via static and dynamic analysis, finding exploitable flaws in model loading.}
+	\SE{\item Exposed NLP model-loading vulnerabilities in iOS apps by manipulating model integration and use}
+	\ML{\item Exposed NLP model-loading vulnerabilities in iOS apps by manipulating model integration and traffic flows.}
+	\Cyber{\item Modeled DNP3 traffic in Python to support penetration testing and analysis of DNP3 devices and software.}
+	\SE{\item Engineered Python tools to replicate DNP3 protocol activity for system testing and validation.}
+	\ML{\item Modeled DNP3 traffic in Python to support data-driven penetration testing and analysis of DNP3 traffic.}
+	\Cyber{\item Performed instrumentation with Frida on Flutter apps, demonstrating attack vectors compromising user safety.}
+	\SE{\item Implemented instrumentation on Flutter apps to validate functionality and uncover architectural weaknesses.}
+	\ML{\item Applied instrumentation to ML-enabled mobile apps, demonstrating risks affecting security and reliability.}
+\end{itemize}
+\vspace{-8pt}
+\textbf{Undergraduate Researcher,} {Syracuse University} -- Syracuse, NY \hfill May 2023 -- August 2023 \\
+\vspace{-8pt}
+\begin{itemize}
+	\item Co-authored paper accepted to NeurIPS 2024 (arxiv.org/abs/2405.03991)	
+	\Cyber{\item Contributed to faculty research developing a Windows PE binary corpus, supporting large-scale reverse engineering studies.}
+	\SE{\item Designed and implemented a corpus compilation system for Windows PE binaries, enabling reproducible software analysis research.}
+	\ML{\item Built PyTorch-based malware detection workflows on a Windows PE corpus, achieving 71\% accuracy.}
+	\Cyber{\item Recreated prior binary analysis experiments, adapting code to validate dataset viability.}
+	\SE{\item Replicated prior binary analysis studies, modernizing tooling for current disassemblers and pipelines.}
+	\ML{\item Validated dataset quality through replication of prior ML-driven binary analysis studies with updated tools.}
+\end{itemize}
+\vspace{-8pt}
+\textbf{ECS Peer Tutor,} {Syracuse University} -- Syracuse, NY \hfill Feb 2023 -- May 2023 \\
+\vspace{-8pt}
+\begin{itemize}
+	\item Tutored peers taking the Computer Organization and programming systems course
+	\Cyber{\item Guided students in x86 assembly, basic ROP and overflow exploits, and memory and cache behavior.}
+	\SE{\item Taught peers low-level topics: x86 assembly, stack frames, memory, debugging, and cache design.}
+	\ML{\item Explained core concepts such as x86 assembly, memory, debugging, caches as basis for advanced computing.}
+\end{itemize}
+
+\vspace{-25pt}
+
+
+% projects section
+\section*{Projects}
+\textbf{Custom Virtualization-Based Obfuscator}  \hfill \href{https://github.com/TownsendSP/rv32i-virtObf}{github.com/TownsendSP/rv32i-virtObf} \\
+\vspace{-9pt}
+\begin{itemize}
+	\item Implemented a full RISCV interpreter and VM in C++ to virtualize and obfuscate targeted functions.
+	\item Engineered complete obfuscation pipeline using LLVM, Clang, and Python
+	\item Developed  fully custom disassembler, interpreter, and virtual memory system
+	\Cyber{	\item Designed custom obfuscation pass to mangle the generated RISCV assembly}
+	
+	\SE{	\item Built robust testing framework to verify correctness with PyTest, Capstone and Unicorn }
+\end{itemize}
+\vspace{-7pt}
+\ML{
+\textbf{Secondhand Store Inventory System} \hfill \href{https://github.com/TownsendSP/SecondHandStoreInventorySystem}{github.com/TownsendSP/SecondHandStoreInventorySystem} \\
+\vspace{-9pt}
+\begin{itemize}
+	\item Developed a full-stack inventory application using Django, React, Python, and MariaDB
+	\item Integrated a multimodal AI model, achieving over $80\%$ accuracy in generating product descriptions and prices
+	\item Created a custom internal API for communicating with the AI model to reduce overhead
+	\SE{\item Self-hosted the AI models and web stack on a GPU-accelerated Linux server}
+	\SE{\item Implemented dynamic image optimization to enhance website performance, improving loading speed}
+\end{itemize}
+\vspace{-7pt}}
+\SE{
+\textbf{Qt License Verification Program} \hfill \href{https://github.com/TownsendSP/ISC_Crackme}{github.com/TownsendSP/ISC\_Crackme} \\
+\vspace{-9pt}
+\begin{itemize}
+	\item Built a cross-platform license verification program in C++ with Qt5 for MacOS, Linux, and Windows
+	\item Added internal integrity checks to detect and prevent license tampering
+	\item Led InfoSec club workshop on reverse engineering, binary patching, and license creation using Binary Ninja.
+\end{itemize}
+\vspace{-7pt}}
+
+\Cyber{
+	\textbf{Qt License Verification Program} \hfill \href{https://github.com/TownsendSP/ISC_Crackme}{github.com/TownsendSP/ISC\_Crackme} \\
+	\vspace{-9pt}
+	\begin{itemize}
+		\item Built a cross-platform license verification program in C++ with Qt5 for MacOS, Linux, and Windows
+		\item Added internal integrity checks to detect and prevent license tampering
+		\item Led InfoSec club workshop on reverse engineering, binary patching, and license creation using Binary Ninja.
+	\end{itemize}
+
+\vspace{-7pt}}
+
+\ML{
+	\textbf{Debiased BERT Model} \hfill \href{https://github.com/TownsendSP/gituhuburlgoeshere}{github.com/TownsendSP/Igituhuburlgoeshere} \\
+	\vspace{-9pt}
+	\begin{itemize}
+		\item Trained and finetuned a 128M parameter BERT model on web text and a dataset of biographies and professions
+		\item Implemented a debiasing pipeline via counterfactual data augmentation to finetune a second BERT model
+		\item Achieved  70\% base accuracy, a 76\% reduction in biased results with an 0.8\% reduction in accuracy.
+	\end{itemize}
+	
+	\vspace{-7pt}}
+
+\ML{
+	\textbf{Sentiment Analysis of Social Media Networks} \hfill \href{https://github.com/TownsendSP/Comparative_Sentiment_Analysis}{github.com/TownsendSP/Comparative\_Sentiment\_Analysis} \\
+	\vspace{-9pt}
+	\begin{itemize}
+		\item Analyzed 20M+ Tweets and Bluesky posts from public datasets using sentiment analysis
+		\item Optimized ML workloads via parallelization and scheduling to process over 1000 posts/sec on a consumer GPU
+		\item Discovered key insights, including more negative replies than top-level posts and 20\% more negativity on Twitter
+	\end{itemize}
+	\vspace{-25pt}
+}
+
+\SE{
+	\textbf{Sentiment Analysis of Social Media Networks} \hfill \href{https://github.com/TownsendSP/Comparative_Sentiment_Analysis}{github.com/TownsendSP/Comparative\_Sentiment\_Analysis} \\
+	\vspace{-9pt}
+	\begin{itemize}
+		\item Analyzed 20M+ Tweets and Bluesky posts from public datasets using sentiment analysis
+		\item Optimized ML workloads via parallelization and scheduling to process over 1000 posts/sec on a consumer GPU
+		\item Discovered key insights, including more negative replies than top-level posts and 20\% more negativity on Twitter
+	\end{itemize}
+	\vspace{-25pt}
+}
+
+\Cyber{
+	\textbf{Vulnerability Analysis of Automotive Head Unit Firmware} \hfill \\
+	\vspace{-9pt}
+	\begin{itemize}
+		\item Obtained and reconstructed the firmware of a Pioneer Linux-based head unit from update blobs
+		\item Analyzed the firmware statically and identified known vulnerabilities in the most up-to-date firmware version
+		\item Created exploit chain for wireless compromise, privelege escalation, and persistence; was unable to test due to lack of hardware and development time
+	\end{itemize}
+	\vspace{-25pt}
+}
+
+\section*{Extracurriculars:}
+\textbf{Syracuse Information Security Club} \hfill Sept 2022 – Current \\
+\vspace{-9pt}
+\begin{itemize}
+	%\item Qualified for NECCDC Regionals, managing Linux systems, Red Team response, and services.
+	\item \textbf{Treasurer} (May 2024 – May 2025): Managed \$12,000 budget to support club operations.  
+	\item \textbf{Competition Lead} (May 2025 - Current): Coordinated with hosts, managed logistics, and led teams at events
+	\Cyber{\item Led multiple workshops, including malware, reverse engineering, and network analysis}
+\end{itemize}
+
+\vspace{-7pt}
+
+\textbf{Syracuse Club Ski Racing Team} \hfill Sept 2022 - Current\\
+\vspace{-9pt}
+\begin{itemize}
+	\item Ski raced competitively in the USCSA collegiate league
+\end{itemize}
+\vspace{-18.5pt}

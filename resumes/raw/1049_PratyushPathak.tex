@@ -1,0 +1,151 @@
+% General software engineering resume for pratyushpathak.com
+\documentclass[letterpaper,11pt]{article}
+
+\usepackage[empty]{fullpage}
+\usepackage{titlesec}
+\usepackage[usenames,dvipsnames]{color}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+\usepackage{fancyhdr}
+\usepackage[english]{babel}
+\usepackage{tabularx}
+\input{glyphtounicode}
+
+\pagestyle{fancy}
+\fancyhf{}
+\fancyfoot{}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+\setlength{\footskip}{6pt}
+
+\addtolength{\oddsidemargin}{-0.55in}
+\addtolength{\evensidemargin}{-0.55in}
+\addtolength{\textwidth}{1.1in}
+\addtolength{\topmargin}{-0.25in}
+\addtolength{\textheight}{1.15in}
+
+\urlstyle{same}
+\raggedbottom
+\raggedright
+\setlength{\tabcolsep}{0in}
+
+\titleformat{\section}{
+  \vspace{-5pt}\scshape\raggedright\large
+}{}{0em}{}[\color{black}\titlerule \vspace{-6pt}]
+
+\pdfgentounicode=1
+
+\newcommand{\resumeItem}[1]{
+  \item\small{#1 \vspace{-2pt}}
+}
+
+\newcommand{\resumeSubheading}[4]{
+  \vspace{-2pt}\item
+    \begin{tabular*}{0.97\textwidth}[t]{l@{\extracolsep{\fill}}r}
+      \textbf{#1} & #2 \\
+      \textit{\small #3} & \textit{\small #4} \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeProjectHeading}[2]{
+  \item
+    \begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
+      \small #1 & \small #2 \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\renewcommand\labelitemii{$\vcenter{\hbox{\tiny$\bullet$}}$}
+\newcommand{\resumeSubHeadingListStart}{\begin{itemize}[leftmargin=0.15in,label={}]}
+\newcommand{\resumeSubHeadingListEnd}{\end{itemize}}
+\newcommand{\resumeItemListStart}{\begin{itemize}[leftmargin=0.2in]}
+\newcommand{\resumeItemListEnd}{\end{itemize}\vspace{-5pt}}
+
+\begin{document}
+
+\begin{center}
+  \textbf{\Huge \scshape Pratyush Pathak} \\ \vspace{2pt}
+  \small
+  \href{tel:[phone redacted]}{[phone redacted]} $|$
+  \href{mailto:[email redacted]}{[email redacted]} $|$
+  \href{https://www.linkedin.com/in/pratyushpthk}{linkedin.com/in/pratyushpthk} $|$
+  \href{https://pratyushpathak.com}{pratyushpathak.com}
+\end{center}
+
+\section{Education}
+\resumeSubHeadingListStart
+  \resumeSubheading
+    {Rutgers University--New Brunswick}{New Brunswick, NJ}
+    {B.S. in Computer Science, B.A. in Data Science}{September 2023--May 2027}
+  \resumeItemListStart
+    \resumeItem{Cumulative GPA: 3.899/4.0; Major GPA: 3.938/4.0}
+    \resumeItem{Honors: \textbf{Dean's List} (all semesters); SAS Excellence Scholarship}
+    \resumeItem{Relevant Coursework: \textbf{Software Engineering}, \textbf{Data Structures}, \textbf{Systems Programming}, Computer Architecture}
+  \resumeItemListEnd
+\resumeSubHeadingListEnd
+
+\section{Experience}
+\resumeSubHeadingListStart
+  \resumeSubheading
+    {Software Development Intern}{Ocean City, NJ}
+    {LegalSight}{June 2026--August 2026}
+  \resumeItemListStart
+    \resumeItem{Built \textbf{REST endpoints} and an \textbf{Angular} admin interface for API-key management, user provisioning, IP allowlisting, and webhook configuration.}
+    \resumeItem{Extended a \textbf{Java} backend with client-facing search capabilities and wrote \textbf{SQL} queries that enforced client-specific data access permissions.}
+    \resumeItem{Resolved bugs and delivered feature work across an existing full-stack application, using \textbf{Azure DevOps} for issue tracking.}
+  \resumeItemListEnd
+
+  \resumeSubheading
+    {Mathematics Learning Assistant}{New Brunswick, NJ}
+    {Rutgers University}{September 2025--Present}
+  \resumeItemListStart
+    \resumeItem{Lead weekly collaborative learning sessions for 20+ Precalculus students, emphasizing \textbf{algorithmic problem-solving} and logical reasoning.}
+    \resumeItem{Develop targeted review materials from student feedback and coordinate with faculty to improve engagement and conceptual understanding.}
+    \resumeItem{Explain complex mathematical concepts to diverse audiences and guide students through structured problem decomposition.}
+  \resumeItemListEnd
+\resumeSubHeadingListEnd
+
+\section{Projects}
+\resumeSubHeadingListStart
+  \resumeProjectHeading
+    {\textbf{Portfolio \& Blog Platform} $|$ \emph{React, Python, Flask, SQLite, Oracle Cloud}}{Nov. 2025--Jan. 2026}
+  \resumeItemListStart
+    \resumeItem{Designed and deployed a \textbf{full-stack web application} with an integrated blog content management system.}
+    \resumeItem{Built a secure \textbf{RESTful API} with Python and Flask for creating, editing, and deleting blog posts.}
+    \resumeItem{Developed a responsive, component-based React frontend with routed pages and Markdown rendering.}
+  \resumeItemListEnd
+
+  \resumeProjectHeading
+    {\textbf{Car Rental System} $|$ \emph{Java, JavaFX, MVC, JUnit, Git}}{Sep. 2025--Oct. 2025}
+  \resumeItemListStart
+    \resumeItem{Collaborated with a partner to build a fleet-management application supporting reservations, trip tracking, and cost reporting.}
+    \resumeItem{Applied the \textbf{Model-View-Controller} pattern and implemented custom data structures to separate the user interface from business logic.}
+    \resumeItem{Wrote \textbf{JUnit test suites} for date validation and cost calculations to verify functional reliability.}
+  \resumeItemListEnd
+
+  \resumeProjectHeading
+    {\textbf{CPU and Cache Simulator} $|$ \emph{C, Computer Architecture, GDB}}{Apr. 2025--May 2025}
+  \resumeItemListStart
+    \resumeItem{Simulated a \textbf{five-stage RISC-V execution pipeline} in C to run R-, I-, S-, and B-type instructions.}
+    \resumeItem{Implemented a \textbf{1 KiB direct-mapped data cache} with block fill, write-back, and inspection utilities.}
+    \resumeItem{Modeled the ALU, control unit, and register file, using GDB to trace execution and verify control-signal behavior.}
+  \resumeItemListEnd
+
+  \resumeProjectHeading
+    {\textbf{Handwritten Digit Classifier} $|$ \emph{Python, TensorFlow, Keras, NumPy}}{Jul. 2025--Aug. 2025}
+  \resumeItemListStart
+    \resumeItem{Built and trained a convolutional neural network that classified handwritten digits with \textbf{98\% test accuracy}.}
+    \resumeItem{Applied normalization and data augmentation and developed a GUI for real-time predictions with confidence scores.}
+  \resumeItemListEnd
+\resumeSubHeadingListEnd
+
+\section{Skills}
+\begin{itemize}[leftmargin=0.15in,label={}]
+  \small{\item{
+    \textbf{Languages:} \textbf{Java, Python, JavaScript, C/C++, SQL}, HTML/CSS \\
+    \textbf{Frameworks \& Testing:} \textbf{Angular, React, Flask, JUnit}, JavaFX, TensorFlow, Keras, Pandas, NumPy \\
+    \textbf{Databases \& APIs:} \textbf{PostgreSQL, MySQL, SQLite, REST, JSON} \\
+    \textbf{Developer Tools:} \textbf{Git, Docker, Linux, Oracle Cloud}, GDB, Azure DevOps, IntelliJ, VS Code
+  }}
+\end{itemize}
+
+\end{document}

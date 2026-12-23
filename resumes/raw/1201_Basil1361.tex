@@ -1,0 +1,140 @@
+\documentclass[11pt,letterpaper]{article}
+
+\usepackage[margin=0.45in]{geometry}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+\usepackage{titlesec}
+\usepackage{tabularx}
+\usepackage{iftex}
+
+\ifPDFTeX
+  \usepackage{newtxtext,newtxmath}
+\else
+  \usepackage{fontspec}
+  \setmainfont{Times New Roman}
+\fi
+
+\pagenumbering{gobble}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{0pt}
+
+\newcommand{\namefont}{\fontsize{22pt}{24pt}\selectfont}
+\newcommand{\contactfont}{\fontsize{11.5pt}{9.5pt}\selectfont}
+\newcommand{\sectionfont}{\fontsize{10.5pt}{11.5pt}\selectfont\bfseries}
+\newcommand{\bodyfont}{\fontsize{11pt}{12.0pt}\selectfont}
+\newcommand{\entryfont}{\fontsize{11pt}{12.5pt}\selectfont}
+\newcolumntype{L}{>{\raggedright\arraybackslash}X}
+\newcommand{\resumeRow}[2]{%
+  \noindent\makebox[0.63\textwidth][l]{#1}\makebox[0.36\textwidth][r]{#2}
+}
+\newcommand{\resumeEntry}[4]{%
+  \resumeRow{\textbf{#1}}{#2}\\
+  \resumeRow{\textit{#3}}{\textit{#4}}
+}
+
+\titleformat{\section}
+  {\sectionfont}
+  {}
+  {0em}
+  {}
+  [\titlerule]
+\titlespacing*{\section}{0pt}{6pt}{2pt}
+
+\setlist[itemize]{
+  leftmargin=10pt,
+  noitemsep,
+  topsep=1pt,
+  parsep=1.5pt,
+  partopsep=0pt,
+  itemsep=1pt
+}
+
+\begin{document}
+\bodyfont
+
+\begin{center}
+    {\namefont \textbf{Jia Jie Ng}} \\[2pt]
+    {\contactfont 
+    \href{tel:[phone redacted]}{[phone redacted]} $|$
+    West Lafayette $|$
+    \href{mailto:[email redacted]}{Gmail} $|$
+    \href{https://www.linkedin.com/in/jia-jie-ng-780105290/}{LinkedIn} $|$
+    \href{https://github.com/Basil1361}{GitHub}}
+\end{center}
+\vspace{-6pt}
+
+\section*{SUMMARY} 
+First-Year Data Science Student with internship experience in machine learning, 
+data analytics, technical research, and robotics. Skilled in Python, Pandas, 
+Scikit-learn, data visualization, regression/classification models, and 
+applying technical skills to real-world projects and competitions.
+
+\section*{EDUCATION}
+
+\entryfont
+\resumeRow{\textbf{Purdue University}}{Aug 2026 -- Jun 2030}\\
+\resumeRow{\textit{Bachelor of Science in Data Science}}{\textit{West Lafayette, Indiana}}\\[2pt]
+\resumeRow{\textbf{Kolej Yayasan UEM}}{Aug 2024 -- May 2026}\\
+\resumeRow{\textit{GCSE A-levels, Grades AAAA}}{\textit{Tanjung Malim, Perak}}\\[2pt]
+\resumeRow{\textbf{Relevant Coursework:} BYTES, MA, CS180, CS193}{}
+\bodyfont
+
+\section*{PAST EXPERIENCES}
+\resumeEntry{AI Avatar Developer Intern}{Jun 2026 -- Aug 2026}{National University of Malaysia, Informatics Department}{Remote}
+
+\begin{itemize}
+    \item Developed a real-time conversational AI avatar by integrating the SoulX model with an interactive chatbot pipeline.
+    \item Conducted literature study and deploy modern talking-head and lip-sync generation models for comparison.
+    \item Replaced the Gradio interface with an HTML, FastAPI, and Groq-based pipeline, using FastRTC for chunked streaming and lower-latency responses.
+    \item Identifying limitations of SoulX model: (Blurry Teeth, Limited Body Movement)
+\end{itemize}
+
+\resumeEntry{{Electrical Engineering Intern}}{Nov 2024 -- Dec 2024}{National University of Malaysia, Informatics Department}{Bangi, Selangor}
+
+\begin{itemize}
+    \item Researched Yahboom micro car improvements and presented recommendations on cost, stability, speed, and efficiency.
+    \item Programmed Yahboom sensors in MicroPython for object detection, color recognition, and person tracking using C2C communication and PWM.
+    \item Reprogrammed CoDrone EDU controller buttons using the CoDrone library for multidirectional movement and custom flight actions.
+\end{itemize}
+
+\resumeEntry{Data Analyst Intern}{Mar 2024 -- Aug 2024}{FAS Solutions}{Bangsar South, Kuala Lumpur}
+
+\begin{itemize}
+    \item Monitored staff KPI data for personal loan, credit card, AKPK, and refinance loan settlement performance.
+    \item Processed data with Python and Google Sheets to generate operational reports and summaries in Microsoft Word.
+\end{itemize}
+
+\section*{PROJECTS}
+
+\textbf{Capacitance Estimation from RC Discharge Data} \hfill \textit{Python, Matplotlib, Circuit Simulation}
+
+\begin{itemize}
+    \item Simulated RC discharge circuits, plotted voltage decay, linearized curves, and estimated capacitance values.
+    \item Added noise to model real-world measurement error and evaluate robustness of the estimation workflow.
+\end{itemize}
+
+\textbf{Web Scraping \& Automation Projects} \hfill \textit{Python, Pandas, Selenium}
+
+\begin{itemize}
+    \item Scraped house price listings from Brickz and organized the extracted data using Pandas for analysis.
+    \item Developed a Selenium-based form automation script to populate and submit online forms.
+\end{itemize}
+
+\section*{SKILLS}
+
+\begin{itemize}
+    \item \textbf{Programming \& Tools:} Python, SQL, Git, GitHub, LaTeX, Google Sheets/Docs
+    \item \textbf{Data \& Machine Learning:} Pandas, NumPy, Matplotlib, Seaborn, Scikit-learn, PyTorch, Selenium
+    \item \textbf{Professional:} Data Cleaning, Data Visualization, Technical Documentation, Research, KPI Reporting, Project Management
+\end{itemize}
+
+\section*{AWARDS, LEADERSHIP \& CERTIFICATIONS}
+
+\begin{itemize}
+    \item \textbf{Awards:} National Junior Cybersecurity Olympiad Bronze; Malaysian National Chemistry Competition Distinction.
+    \item \textbf{Competitions:} 25' International Computer Science Competition Finalist, 25' International Youth Math Competition Finalist
+    \item \textbf{Leadership:} Co-Founder/President of CIPTA Society: Organized data science workshops, cybersecurity Linux/CTF activities, and volunteering initiatives
+    \item \textbf{Ongoing Certifications:} Data Analysis with Python, Advanced Machine Learning 
+
+\end{itemize}
+\end{document}

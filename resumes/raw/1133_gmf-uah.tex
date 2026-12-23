@@ -1,0 +1,96 @@
+% Resume for Grant Fink
+% This file is intentionally simple for AI parsing
+
+\documentclass[letterpaper,11pt]{article}
+\usepackage[margin=0.5in]{geometry}
+\usepackage[colorlinks=true, linkcolor=black, urlcolor=black, citecolor=black]{hyperref}
+\usepackage{tikz}
+% Dotted underline macro
+\newcommand{\dotteduline}[1]{%
+    \tikz[baseline=(text.base)] {\node[inner sep=0,outer sep=0] (text) {#1};
+        \draw[black, dash pattern=on 0.4pt off 0.8pt, line width=0.4pt] 
+        ([yshift=-1.5pt]text.base west) -- ([yshift=-1.5pt]text.base east);}}
+\usepackage{enumitem}
+\setlist{nosep}
+\renewcommand{\familydefault}{\sfdefault}
+
+\pagestyle{empty}
+\begin{document}
+
+\begin{center}
+    {\LARGE \textbf{Grant Fink}} \\
+    \vspace{0.5em}
+    \textbf{Location:} Huntsville, Alabama \quad \textbf{Phone:} [phone redacted] \\
+    \textbf{Email:} [email redacted] \quad
+    \textbf{LinkedIn:} \href{https://www.linkedin.com/in/grant-m-fink/}{\dotteduline{grant-m-fink}} \quad
+    \textbf{GitHub:} \href{https://github.com/gmf-uah}{\dotteduline{gmf-uah}}
+\end{center}
+
+\section*{Education}
+\vspace*{-0.7em}
+\noindent
+\textbf{University of Alabama in Huntsville} \hfill \textbf{GPA: 3.964} \\
+Bachelor of Science in Computer Science, Minor in Mathematics \hfill \textbf{Class of 2026} \\
+Relevant Coursework: Linux Programming, Java, Computer Graphics, Cryptography
+
+\section*{Experience}
+\vspace*{-0.7em}
+\noindent\textbf{Handshake AI -- Project Escher} \hfill \textbf{May 2026}
+\begin{itemize}
+    \item Crafted adversarial prompts with chart images to elicit incorrect responses from AI agents
+    \item Contributed human-reviewed tasks to a pipeline for training AI on chart and graph comprehension
+\end{itemize}
+\vspace{0.3em}
+\noindent\textbf{The Poppy and Parliament} \hfill \textbf{Jun -- Oct 2025} \\
+Host, Cashier
+\begin{itemize}
+    \item Welcomed guests, coordinated seating, handled gourmet store transactions, and operated the butcher shop
+\end{itemize}
+
+\section*{Leadership}
+\vspace*{-0.7em}
+\noindent\textbf{ACM Events Chair} \hfill \textbf{Jun 2026 -- present}
+\begin{itemize}
+	\item Coordinated and oversaw events for the UAH chapter of the Association for Computing Machinery, such as the \href{https://docs.google.com/presentation/d/1kGuCVmZOSeTnqOKQcUfTpEXKBYPfAMGmSv2NkgtpcOw}{\dotteduline{Programming Challenge}}
+\end{itemize}
+\vspace{0.3em}
+\noindent\textbf{EVMapper} \hfill \textbf{Sep -- Dec 2025}
+\begin{itemize}
+    \item Led a four-student team developing a \href{https://github.com/gmf-uah/CS321-Semester-Project}{\dotteduline{geographic elevation mapper in Java}} that visualizes bathymetry and sea-level effects
+\end{itemize}
+
+\section*{Projects}
+\vspace*{-0.7em}
+\vspace{0.3em}
+\noindent\textbf{Charger Hack} \hfill \textbf{Aug 21--22, 2026}
+\begin{itemize}
+    \item Placed 1st on a three-person team by solving capture-the-flag challenges involving file analysis, OSINT, and directory discovery
+\end{itemize}
+\vspace{0.3em}
+\noindent\textbf{ACM Hackathon} \hfill \textbf{Mar 2026}
+\begin{itemize}
+    \item Collaborated with a team to create \href{https://www.linkedin.com/posts/activity-7441746349508710400-wyGv}{\dotteduline{PARK}}, a project to monitor parking availability across UAH
+    \item Awarded Most Valuable Player \& placed 3rd for project impact, execution and presentation
+\end{itemize}
+\vspace{0.3em}
+\noindent\textbf{LaTeX Guide} \hfill \textbf{Jul 2025}
+\begin{itemize}
+    \item Composed a detailed \href{https://github.com/gmf-uah/LaTeX-User-Help-Guide}{\dotteduline{LaTeX guide}} covering essential usage in Microsoft Word's Equation Editor
+\end{itemize}
+\vspace{0.3em}
+\noindent\textbf{Transform Window} \hfill \textbf{Jun 2025}
+\begin{itemize}
+    \item Developed an \href{https://github.com/gmf-uah/transform-window}{\dotteduline{AutoHotkey script}} to move and resize Windows panes with keyboard shortcuts; authored its technical guide
+\end{itemize}
+
+\section*{Skills}
+\vspace*{-0.7em}
+\noindent\textbf{Languages:} C, C++, Python, Lua, Java, JavaScript, HTML/CSS, LaTeX, SQL, Assembly (ARM, x86) \quad \\
+\textbf{Tools:} Linux (Ubuntu, Debian, NixOS, WSL), Bash, PowerShell, GDB, Git \& GitHub, Vim \& Neovim, VS Code \\
+\textbf{Additional:} Desmos, SymboLab, Paint.NET, GIMP, Audacity, DaVinci Resolve
+
+\section*{Interests}
+\vspace*{-0.7em}
+\noindent Singing, piano, fitness, rock climbing, language learning (Spanish and Russian), poker, geography (every country, for some reason)
+
+\end{document}

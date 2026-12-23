@@ -1,0 +1,232 @@
+
+%-------------------------
+% Resume in Latex
+% Author : Jake Gutierrez
+% Based off of: https://github.com/sb2nov/resume
+% License : MIT
+%------------------------
+
+\documentclass[letterpaper,11pt]{article}
+
+\usepackage{latexsym}
+\usepackage[empty]{fullpage}
+\usepackage{titlesec}
+\usepackage{marvosym}
+\usepackage[usenames,dvipsnames]{color}
+\usepackage{verbatim}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+\usepackage{fancyhdr}
+\usepackage[english]{babel}
+\usepackage{tabularx}
+\input{glyphtounicode}
+\definecolor{profteal}{RGB}{0,102,128}
+
+
+%----------FONT OPTIONS----------
+% sans-serif
+% \usepackage[sfdefault]{FiraSans}
+% \usepackage[sfdefault]{roboto}
+% \usepackage[sfdefault]{noto-sans}
+% \usepackage[default]{sourcesanspro}
+
+% serif
+% \usepackage{CormorantGaramond}
+% \usepackage{charter}
+
+% latin modern
+\usepackage{lmodern}
+\renewcommand*\familydefault{\sfdefault}
+\usepackage[T1]{fontenc}
+
+
+\pagestyle{fancy}
+\fancyhf{} % clear all header and footer fields
+\fancyfoot{}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+
+% Adjust margins
+\addtolength{\oddsidemargin}{-0.5in}
+\addtolength{\evensidemargin}{-0.5in}
+\addtolength{\textwidth}{1in}
+\addtolength{\topmargin}{-.5in}
+\addtolength{\textheight}{1.0in}
+
+\urlstyle{same}
+
+\raggedbottom
+\raggedright
+\setlength{\tabcolsep}{0in}
+
+% Sections formatting default
+% \titleformat{\section}{
+%   \vspace{-4pt}\scshape\raggedright\large
+% }{}{0em}{}[\color{black}\titlerule \vspace{-5pt}]
+
+% Sections formatting for lato font
+% \titleformat{\section}{
+%   \vspace{-4pt}\bfseries\raggedright\large
+% }{}{0em}{}[\color{black}\titlerule \vspace{-5pt}]
+
+% Sections formatting for lato font + colour
+\titleformat{\section}{
+  \vspace{-4pt}\bfseries\raggedright\large\color{profteal}
+}{}{0em}{}[\color{profteal}\titlerule \vspace{-5pt}]
+
+% Ensure that generate pdf is machine readable/ATS parsable
+\pdfgentounicode=1
+
+%-------------------------
+% Custom commands
+\newcommand{\resumeItem}[1]{
+  \item\small{
+    {#1 \vspace{0pt}}
+  }
+}
+
+\newcommand{\resumeSubheading}[4]{
+  % \vspace{0pt}
+  \item
+    \begin{tabular*}{0.97\textwidth}[t]{l@{\extracolsep{\fill}}r}
+      \textbf{#1} & #2 \\
+      % \textit{\small#3} & \textit{\small #4} \\
+      \small#3 & \small#4
+    \end{tabular*}\vspace{-5pt}
+}
+
+\newcommand{\resumeSubSubheading}[2]{
+    \item
+    \begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
+      \textit{\small#1} & \textit{\small #2} \\
+    \end{tabular*}\vspace{-5pt}
+}
+
+\newcommand{\resumeProjectHeading}[2]{
+    \item
+    \begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
+      \small#1 & #2 \\
+    \end{tabular*}\vspace{-5pt}
+}
+
+\newcommand{\resumeTeamOnly}[2]{
+\vspace{-6pt}
+  \item
+    \begin{tabular*}{0.97\textwidth}[t]{l@{\extracolsep{\fill}}r}
+      {\small #1} & #2 \\
+    \end{tabular*}\vspace{-5pt}
+}
+
+\newcommand{\resumeSubItem}[1]{\resumeItem{#1}\vspace{-4pt}}
+
+\renewcommand\labelitemii{$\vcenter{\hbox{\tiny$\bullet$}}$}
+
+\newcommand{\resumeSubHeadingListStart}{\begin{itemize}[leftmargin=0.15in, label={}]}
+\newcommand{\resumeSubHeadingListEnd}{\end{itemize}}
+\newcommand{\resumeItemListStart}{\begin{itemize}}
+\newcommand{\resumeItemListEnd}{\end{itemize}\vspace{-5pt}}
+
+%-------------------------------------------
+%%%%%%  RESUME STARTS HERE  %%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+
+\begin{document}
+
+%----------HEADING----------
+% \begin{tabular*}{\textwidth}{l@{\extracolsep{\fill}}r}
+%   \textbf{\href{http://sourabhbajaj.com/}{\Large Sourabh Bajaj}} & Email : \href{mailto:[email redacted]}{[email redacted]}\\
+%   \href{http://sourabhbajaj.com/}{http://www.sourabhbajaj.com} & Mobile : [phone redacted] \\
+% \end{tabular*}
+
+\begin{center}
+    \textbf{\Huge \scshape {Amir} {Agassi}} \\ \vspace{1pt}
+    \small [phone redacted] $|$ \href{mailto:[email redacted]}{\underline{[email redacted]}} $|$ 
+    \href{https://www.linkedin.com/in/amir-agassi/}{\underline{LinkedIn}} $|$
+    \href{https://github.com/amiragassi}{\underline{GitHub}} $|$
+    \href{https://amiragassi.com}{\underline{Portfolio}}
+\end{center}
+
+
+%-----------EDUCATION-----------
+\section{Education}
+  \resumeSubHeadingListStart
+    \resumeSubheading
+      {Wilfrid Laurier University}{2022 -- 2026}
+      {BSc Computer Science}{Waterloo, ON}
+    \resumeSubheading
+      {Western Governors University}{Sept. 2024 -- Feb. 2025}
+      {Accelerated BSc Cybersecurity \& Information Assurance}{Remote}
+  \resumeSubHeadingListEnd
+
+
+\section{Certifications}
+    \begin{itemize}[leftmargin=0.15in, label={}]
+        \small{\item{
+        \href{https://cp.certmetrics.com/amazon/en/public/verify/credential/2LC36B3CWM411J3K}{AWS Solutions Architect - Professional}, \href{https://www.credly.com/badges/c9811ec9-a04e-439f-a1bf-f4e18f11c6ee/public_url}{Google Cloud Professional Data Engineer}, \href{https://www.linkedin.com/in/amir-agassi/details/certifications/1736993044174/single-media-viewer/?profileId=ACoAAEZvsg8BHJ2SKQfF3qavwxRrYll5Acx8QSg}{ITIL 4 - IT Service Management,} \\
+        CompTIA (\href{https://www.credly.com/badges/f474c77c-bbcf-4327-aa37-3dd99da3ba62/public_url}{A+}, \href{https://www.credly.com/badges/438afda8-6dca-4ad4-94db-0d44baf82fd6/public_url}{Network+}, \href{https://www.credly.com/badges/ddb1f2a4-4e5d-4f97-bc55-ff52a9ade614/public_url}{Security+}, \href{https://www.credly.com/earner/earned/badge/bfaf1b1c-51b4-4b34-b708-aa649e51a294}{CySA+}, \href{https://www.credly.com/earner/earned/badge/d592ba39-9b53-43a3-b502-a357987484a4}{PenTest+}, \href{https://www.credly.com/badges/eb621d7d-a8c0-4233-b246-907323b95429/public_url}{Project+}), \href{https://cs.lpi.org/caf/Xamman/certification/verify/LPI000645485/j6l5zdd7sf}{Linux Essentials 010 (Perfect Score)}
+        }}
+    \end{itemize}
+
+%-----------EXPERIENCE-----------
+\section{Experience}
+  \resumeSubHeadingListStart
+    \resumeSubheading
+      {Boardy}{September 2025 -- Present}
+      {Software Engineer $|$ TypeScript, NestJS, React, PostgreSQL, Redis, OpenAI, Anthropic}{Remote}
+    \resumeItemListStart
+      \resumeItem{Built unified messaging infrastructure that migrated Boardy's AI agent from single-channel to \textbf{5 channels} (WhatsApp, SMS, LinkedIn, Slack, Email), scaling to \textbf{6M+ messages} across \textbf{120,000+ users}.}
+      \resumeItem{Developed DealTeam, a B2B deal flow product facilitating \textbf{53,000+ introductions} for \textbf{1,000+ VC clients}, surfacing \textbf{266,000+ candidate matches} from \textbf{37,000+ searches}.}
+      \resumeItem{Engineered AI-powered matching \& scoring system, generating \textbf{358,000+ matches} with a \textbf{67\% acceptance rate}.}
+    \resumeItemListEnd
+    \resumeSubheading
+      {Shopify}{January 2025 -- August 2025}
+      {Software Engineer Intern $|$ Kotlin, Python, Kafka, Airflow, Dataflow, dbt, ClickHouse, SQL}{Toronto, ON}
+     \resumeItemListStart
+          \resumeItem{Developed and deployed scalable data ingestion services using \textbf{Kafka} and \textbf{Dataflow}, implementing custom monitoring and alerting to maintain a \textbf{99.999\% uptime} guarantee for pipelines processing up to \textbf{967,000 events/sec}.}
+          \resumeItem{Engineered \textbf{98 dbt models} to transform raw event data into aggregated datasets for merchant analytics, optimizing \textbf{ClickHouse} query performance by over \textbf{40\%} through materialized views and schema redesign.}
+        \resumeItemListEnd
+    \resumeSubheading
+      {Konfer}{July 2024 -- August 2025}
+      {Software Engineer $|$ Go, React, TypeScript, AWS}{Waterloo, ON}
+        \resumeItemListStart
+          \resumeItem{Drove the startup's engineering vision and strategy, powering our \textbf{7+ high-impact events annually} and hosting up to \textbf{1100+ people} through our \textbf{white-label hackathons and tech mixers.}}
+          \resumeItem{Developed a reusable white-label hackathon dashboard, handling over \textbf{6,000+} applications across \textbf{5+ events} and reducing the deployment time for new client events \textbf{from weeks to days.}}
+        \resumeItemListEnd
+    \resumeItemListStart
+      \resumeItem{Collaborated with the Web Development Team to design, develop, and maintain web applications for small to mid-sized businesses, contributing to \textbf{3+ client projects} using \textbf{Figma, React, and Supabase}.}
+    \resumeItemListEnd
+  \resumeSubHeadingListEnd
+
+
+%-----------PROJECTS-----------
+\section{Projects}
+    \resumeSubHeadingListStart
+      \resumeProjectHeading
+          {\textbf{\href{https://github.com/KonferCA/SPUR-onboard/}{\underline{SPUR IC OnBoard}}} $|$ \emph{Go, React, Docker, PostgreSQL}}{}
+          \resumeItemListStart
+            \resumeItem{Developed a digital platform to manage the startup lifecycle from on-boarding to funding.}
+            \resumeItem{Scaled to \textbf{200--400} applicants and investments of \$\textbf{1M--5M} in startup funding processed annually.}
+            
+          \resumeItemListEnd
+    \resumeSubHeadingListEnd
+   \resumeSubHeadingListStart
+        \resumeProjectHeading
+          {\textbf{\href{https://github.com/AmirAgassi/Danghui-LVM}{\underline{Danghui-cLVM}}} $|$ \emph{C, C++}}{}
+          \resumeItemListStart
+            \resumeItem{Architected a custom Roblox Lua virtual machine, dynamically translating opcodes to execute arbitrary code.}
+            \resumeItem{Reverse-engineered the game client’s internal Lua functions to build a compatible execution engine, enabling arbitrary script execution for over \textbf{37.1 million} daily active users.}
+          \resumeItemListEnd
+    \resumeSubHeadingListEnd
+
+\section{Technical Skills}
+ \begin{itemize}[leftmargin=0.15in, label={}]
+    \small{\item{
+     \textbf{Languages}{: Python, Go, Kotlin, TypeScript, JavaScript, Ruby, Java, C++, C, SQL, Bash} \\
+     \textbf{Technologies}{: React, Kafka, Airflow, Dataflow, dbt, ClickHouse, AWS, GCP, Docker, Linux, Supabase, MySQL, PostgreSQL} \\
+     \textbf{Concepts}{: Backend Development, Data Engineering, Distributed Systems, Cloud Architecture, Scalability, Microservices, ETL Development, Data Modeling, Infrastructure, CI/CD, DevOps, Concurrency, Networking, Cybersecurity, Databases, REST API} \\
+    }}
+ \end{itemize}
+
+
+%-------------------------------------------
+\end{document}

@@ -1,0 +1,183 @@
+\documentclass[letterpaper,11pt]{article}
+
+\usepackage{latexsym}
+\usepackage[empty]{fullpage}
+\usepackage{titlesec}
+\usepackage{marvosym}
+\usepackage[usenames,dvipsnames]{color}
+\usepackage{verbatim}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+\usepackage{fancyhdr}
+\usepackage[english]{babel}
+\usepackage{tabularx}
+
+% glyphtounicode / pdfgentounicode are pdfTeX-only; guard for XeTeX/Tectonic.
+\ifdefined\pdfgentounicode
+  \input{glyphtounicode}
+  \pdfgentounicode=1
+\fi
+
+\pagestyle{fancy}
+\fancyhf{}
+\fancyfoot{}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+
+\addtolength{\oddsidemargin}{-0.5in}
+\addtolength{\evensidemargin}{-0.5in}
+\addtolength{\textwidth}{1in}
+\addtolength{\topmargin}{-.5in}
+\addtolength{\textheight}{1.0in}
+
+\urlstyle{same}
+\raggedbottom
+\raggedright
+\setlength{\tabcolsep}{0in}
+
+\titleformat{\section}{
+  \vspace{-4pt}\scshape\raggedright\large
+}{}{0em}{}[\color{black}\titlerule \vspace{-5pt}]
+
+%-------------------------
+% Custom commands
+\newcommand{\resumeItem}[1]{
+  \item\small{
+    {#1 \vspace{-2pt}}
+  }
+}
+
+\newcommand{\resumeSubheading}[4]{
+  \vspace{-2pt}\item
+    \begin{tabular*}{0.97\textwidth}[t]{l@{\extracolsep{\fill}}r}
+      \textbf{#1} & #2 \\
+      \textit{\small#3} & \textit{\small #4} \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeSubSubheading}[2]{
+    \item
+    \begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
+      \textit{\small#1} & \textit{\small #2} \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeProjectHeading}[2]{
+    \item
+    \begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
+      \small#1 & #2 \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeSubItem}[1]{\resumeItem{#1}\vspace{-4pt}}
+
+\renewcommand\labelitemii{$\vcenter{\hbox{\tiny$\bullet$}}$}
+
+\newcommand{\resumeSubHeadingListStart}{\begin{itemize}[leftmargin=0.15in, label={}]}
+\newcommand{\resumeSubHeadingListEnd}{\end{itemize}}
+\newcommand{\resumeItemListStart}{\begin{itemize}}
+\newcommand{\resumeItemListEnd}{\end{itemize}\vspace{-5pt}}
+
+%-------------------------------------------
+\begin{document}
+
+%----------HEADING----------
+\begin{center}
+    \textbf{\Huge \scshape Krish Patel} \\ \vspace{1pt}
+    \small
+    \href{mailto:[email redacted]}{[email redacted]} $|$
+    \href{https://github.com/krish-patel1003}{github.com/krish-patel1003} $|$
+    Long Beach, CA
+    % TODO: add phone / LinkedIn if desired.
+\end{center}
+
+%-----------EDUCATION-----------
+\section{Education}
+  \resumeSubHeadingListStart
+    \resumeSubheading
+      {California State University}{Long Beach, CA}
+      {Master of Science in Computer Science, GPA: 3.84/4.00}{Aug. 2025 -- May 2027}
+    \resumeSubheading
+      {Indian Institute of Information Technology, Vadodara}{Gujarat, IN}
+      {Bachelor's of Technology in Information Technology}{Dec. 2021 -- May 2025}
+  \resumeSubHeadingListEnd
+
+%-----------EXPERIENCE-----------
+\section{Experience}
+  \resumeSubHeadingListStart
+
+    \resumeSubheading
+      {AI Engineer}{Jun 2025 -- Present}
+      {Institute for Research \& Analysis (IRA), CSU Long Beach}{Long Beach, CA}
+      \resumeItemListStart
+        \resumeItem{Architected and shipped a full-stack generative-AI application converting a single prompt into an illustrated, AI-narrated, print-ready children's storybook, owning the product end-to-end.}
+        \resumeItem{Built a Next.js, React, TypeScript, and Tailwind CSS frontend on Vercel with a guided creation flow and onboarding tour that improved new-user activation.}
+        \resumeItem{Engineered Python backend services on Google Cloud Platform (Cloud Run, Cloud Build CI/CD) with PostgreSQL, versioned migrations, and RESTful APIs.}
+        \resumeItem{Integrated Anthropic Claude (text) and Google Gemini image models, building prompt pipelines and character-reference sheets for cross-page visual consistency.}
+        \resumeItem{Implemented AI voice narration and voice cloning via TTS APIs for synchronized multi-voice audio playback.}
+        \resumeItem{Developed an Amazon KDP print-ready PDF pipeline and admin cost/analytics dashboards tracking per-book LLM, image, and audio spend.}
+        \resumeItem{Optimized parallel image generation with async job orchestration, cutting full-book render time by \textasciitilde60\%.}
+      \resumeItemListEnd
+
+    \resumeSubheading
+      {Research Intern}{Jan 2025 -- May 2025}
+      {IIIT $|$ Vadodara, India}{}
+      \resumeItemListStart
+        \resumeItem{Developed a \textbf{conversational movie recommender} using LLMs, \textbf{BERT and BiLSTM} classifiers, and \textbf{LangGraph-based stateful workflows}, enabling multi-turn, context-aware dialogue.}
+        \resumeItem{Integrated \textbf{knowledge-graph reasoning with Hypergraph Neural Networks}, producing explainable recommendations that improved transparency and user confidence.}
+        \resumeItem{Optimized ranking with a \textbf{fine-tuned BERT re-ranker}, increasing the diversity and contextual accuracy of suggestions for end-users.}
+        \resumeItem{Performed literature review, benchmarking LLM models, and evaluation across metrics (Recall@k, nDCG, BLEU, DIST), ensuring research insights translated into practical backend improvements.}
+      \resumeItemListEnd
+
+  \resumeSubHeadingListEnd
+
+%-----------PROJECTS-----------
+\section{Projects}
+  \resumeSubHeadingListStart
+
+    \resumeProjectHeading
+      {\textbf{GenVid} $|$ \href{https://github.com/krish-patel1003/genvid}{GitHub} $|$ FastAPI, GCP, Pub/Sub, Cloud Run, PostgreSQL, GCS, Veo API}{}
+      \resumeItemListStart
+        \resumeItem{Architected a \textbf{distributed, event-driven AI video generation platform} leveraging Pub/Sub and Cloud Run Jobs to decouple API requests from compute-intensive workloads.}
+        \resumeItem{Designed asynchronous job orchestration with state transitions to ensure reliability and fault isolation.}
+        \resumeItem{Built an independent worker microservice integrating Google Veo API, handling secure uploads to private GCS with IAM-based signed URL generation.}
+        \resumeItem{Implemented real-time client updates using Server-Sent Events (SSE) and enforced cost-aware rate limiting.}
+      \resumeItemListEnd
+
+    \resumeProjectHeading
+      {\textbf{Code Review Agent} $|$ \href{https://github.com/krish-patel1003/code-review-agent}{GitHub} $|$ FastAPI, Celery, Redis, PostgreSQL, Docker, Gemini API}{}
+      \resumeItemListStart
+        \resumeItem{Engineered an AI-powered asynchronous code analysis system processing GitHub PRs using Celery and Redis-based task queues.}
+        \resumeItem{Designed fault-tolerant microservice architecture with parallel task execution and persistent job tracking.}
+        \resumeItem{Optimized throughput via incremental diff parsing, caching, and async I/O to reduce processing latency.}
+      \resumeItemListEnd
+
+    \resumeProjectHeading
+      {\textbf{Distributed Event Ticketing Backend} $|$ \href{https://github.com/krish-patel1003/EventTicketBackend.git}{GitHub} $|$ Spring Boot, Redis, RabbitMQ, PostgreSQL}{}
+      \resumeItemListStart
+        \resumeItem{Built a high-concurrency ticket booking system using Redis distributed locks and RabbitMQ messaging to prevent race conditions.}
+        \resumeItem{Implemented JWT-based authentication and RBAC to enforce secure multi-role access control.}
+      \resumeItemListEnd
+
+  \resumeSubHeadingListEnd
+
+%-----------TECHNICAL SKILLS-----------
+\section{Technical Skills}
+ \begin{itemize}[leftmargin=0.15in, label={}]
+    \small{\item{
+     \textbf{Languages}{: Python, TypeScript, JavaScript, Java, SQL} \\
+     \textbf{Frameworks \& Libraries}{: Next.js, React, FastAPI, Spring Boot, Tailwind CSS, LangGraph, Celery} \\
+     \textbf{AI \& ML}{: LLMs, Anthropic Claude, Google Gemini, BERT, BiLSTM, Hypergraph Neural Networks, TTS / voice cloning, prompt engineering} \\
+     \textbf{Cloud \& DevOps}{: Google Cloud Platform (Cloud Run, Cloud Build, Pub/Sub, GCS), AWS, Docker, CI/CD, Vercel} \\
+     \textbf{Data \& Infra}{: PostgreSQL, Redis, RabbitMQ, RESTful APIs, Server-Sent Events} \\
+    }}
+ \end{itemize}
+
+%-----------CERTIFICATIONS-----------
+\section{Certifications}
+  \resumeSubHeadingListStart
+    \resumeProjectHeading
+      {\textbf{AWS Certified Solutions Architect -- Associate} $|$ Amazon Web Services $|$ \href{https://www.credly.com/badges/06f1394a-8e30-405c-9367-811176fc5f72/}{Credly}}{Jul 2026 -- Jul 2029}
+  \resumeSubHeadingListEnd
+
+\end{document}

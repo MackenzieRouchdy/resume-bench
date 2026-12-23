@@ -1,0 +1,229 @@
+profile:
+  name: "W. Hayden Taylor"
+  emails:
+    - "[email redacted]"
+    - "[email redacted]"
+  linkedin: "william-hayden-taylor"
+  github: "wh-taylor"
+  website: "https://wh-taylor.github.io"
+
+education:
+  - institution: "University of Delaware"
+    location: "Newark, DE"
+    degree: "H.B.S. Mathematics, B.S. Computer Science, Physics Minor"
+    gpa: "3.941"
+    dates: "August 2024 - May 2028"
+    coursework:
+      graduate:
+        - { name: "Functional Analysis", code: "MATH 806" }
+        - { name: "Mathematical Techniques in Data Science", code: "MATH 637" }
+        - { name: "Algebra I", code: "MATH 650" }
+        - { name: "Measure, Integration and Complex Variables", code: "MATH 602" }
+        - { name: "Vector Spaces", code: "MATH 672" }
+        - { name: "Fundamentals of Real Analysis", code: "MATH 600" }
+        - { name: "Computational Methods for Equation Solving and Function Minimization", code: "MATH 612" }
+      undergraduate:
+        - { name: "Algebraic Geometry (Independent Study)", code: "MATH 466" }
+        - { name: "Introduction to Partial Differential Equations", code: "MATH 535" }
+        - { name: "Ordinary Differential Equations", code: "MATH 302" }
+        - { name: "Elementary Linear Algebra", code: "MATH 349" }
+        - { name: "Probability Theory and Simulation Methods", code: "MATH 350" }
+        - { name: "Analytic Geometry and Calculus C", code: "MATH 243" }
+        - { name: "Discrete Mathematics I", code: "MATH 210" }
+        - { name: "Logic in Programming", code: "CISC 304" }
+        - { name: "Automata Theory", code: "CISC 303" }
+        - { name: "Introduction to Algorithms", code: "CISC 320" }
+        - { name: "Introduction to Software Engineering", code: "CISC 275" }
+        - { name: "Data Structures", code: "CISC 220" }
+        - { name: "Introduction to Systems Programming", code: "CISC 210" }
+    research_interests:
+      - "Computational knot theory"
+      - "Functional analysis"
+      - "Numerical analysis"
+    activities:
+      - "Math club"
+      - "Topology seminar"
+      - "Putnam competition"
+    directed_reading:
+      - title: "Introduction to Topological Manifolds"
+        author: "John M. Lee"
+        term: "Spring 2026"
+      - title: "Basic Category Theory"
+        author: "Tom Leinster"
+        term: "Fall 2025"
+      - title: "Module Theory: An approach to linear algebra"
+        author: "T.S. Blyth"
+        term: "Spring 2025"
+      - title: "Graph Theory"
+        author: "J.A. Bondy and U.S.R. Murty"
+        term: "Fall 2024"
+
+skills:
+  languages:
+    - "Python"
+    - "C/C++"
+    - "Rust"
+    - "Haskell"
+    - "Java"
+    - "JavaScript"
+    - "LaTeX"
+    - "Wolfram Mathematica"
+    - "Typescript"
+    - "HTML/CSS"
+    - "MATLAB"
+  technologies:
+    - "pandas"
+    - "NumPy"
+    - "Git"
+    - "GitHub"
+    - "GitLab"
+    - "Windows"
+    - "macOS"
+    - "Linux"
+    - "Vim"
+    - "Visual Studio Code"
+
+awards:
+  - title: "Mathematical Sciences Undergraduate Research Award"
+    issuer: "University of Delaware"
+    description: "for *Applying Machine Learning to Knot Diagram Reduction*"
+    year: "2026"
+  - title: "Summer Scholars Award"
+    issuer: "University of Delaware"
+    description: "for *Applying Machine Learning to Knot Diagram Reduction* and *Extended Quantum Games*"
+    year: "2025, 2026"
+  - title: "Winter Fellows Award"
+    issuer: "University of Delaware"
+    description: "for *Graphon Signal Processing in Spatial and Directed Graphs*"
+    year: "2026"
+  - title: "Best Insight and Best Modeling"
+    issuer: "DE DataQuest"
+    description: "for analyzing educator salary and mobility data and modeling turnover rate"
+    year: "2026"
+    image: "dataquest.jpeg"
+    image_alt: "DE DataQuest Best Insight and Best Modeling award"
+  - title: "Dean's List"
+    issuer: "University of Delaware"
+    description: ""
+    year: "Fall 2024 - Spring 2026"
+
+research:
+  - institution: "University of Delaware"
+    location: "Newark, DE"
+    positions:
+      - title: "Extended Quantum Games"
+        context: "PI: Dr. Ivan Todorov"
+        dates: "June - August 2026"
+        image: "quantumposter.jpeg"
+        bullets:
+          - "Reviews literature and compiles a collection of detailed notes, including functional analysis and operator theory."
+      - title: "Fire Containment"
+        context: "Graduate Student Mathematical Modeling Camp"
+        dates: "June 2026"
+        image: "gsmmc.jpg"
+        image_alt: "A group of students gathered outdoors on campus"
+        bullets:
+          - "Worked with a group of graduate students to develop models for wildfire spread and containment."
+          - "Formulated a formula for comparison of fire containment areas with guidance from faculty."
+      - title: "Graph Signal Processing in Spatial and Directed Graphs"
+        context: "PI: Dr. Mahya Ghandehari"
+        dates: "January - February 2026"
+        bullets:
+          - "Reviewed literature on graph signal processing, designed and presented an educational poster on the subject."
+      - title: "Applying Machine Learning to Knot Diagram Reduction"
+        context: "PI: Dr. Deniz Kutluay"
+        dates: "February - August 2025"
+        link: "/work/knot-ml"
+        image: "knotml/knotml.png"
+        image_alt: "A group of students gathered outdoors on campus"
+        bullets:
+          - "**Received the 2026 Mathematical Sciences Undergraduate Research Award.**"
+          - "Developed a library in Python to compute the transformations of link diagrams via Reidemeister moves."
+          - "Analyzed methods in applying machine learning to reduce and identify knots from their knot diagrams."
+  - institution: "Drexel University"
+    location: "Philadelphia, PA"
+    positions:
+      - title: "Disease Degradation Models for Chronic Digestive Conditions"
+        context: "Mathematical Problems in Industry Workshop"
+        dates: "June 2026"
+        image: "mpi.jpeg"
+        bullets:
+          - "Selected as an undergraduate to join a team of graduate students, postdoctoral researchers, and faculty."
+          - "Studied the formulation of mechanistic models for gastrointestinal disease progression under medical treatment."
+
+experience:
+  - institution: "University of Delaware"
+    location: "Newark, DE"
+    positions:
+      - title: "MSLL (Mathematical Sciences Learning Laboratory) Classroom Assistant and Tutor"
+        dates: "August 2026 - Present"
+        bullets:
+          - "Assists professors in teaching MSLL courses by checking on students throughout the lesson and taking attendance."
+          - "Meets with students in MSLL courses during drop-in hours."
+          - "Proctors exams for MSLL courses."
+      - title: "ACT Tutor"
+        dates: "November 2025 - Present"
+        bullets:
+          - "Helps students in understanding their coursework from a variety of courses in mathematics and computer science."
+          - "Meets with students in one-on-one meetings and during drop-in hours."
+      - title: "Summer Math Modeling Program Teaching Assistant"
+        dates: "June 2026"
+        image: "smmp.jpeg"
+        bullets:
+          - "Prepared a series of educational activities for a group of 21 motivated Delaware high school students."
+          - "Guided students through exposure to higher mathematical topics over the course of one week."
+      - title: "Undergraduate Teaching Assistant"
+        dates: "February - May 2025"
+        bullets:
+          - "Helped students in CISC 181 (Intro to Computer Science II) through learning TypeScript."
+          - "Analyzed and graded student project and assignment submissions and provided valuable constructive feedback."
+  - institution: "Mathnasium"
+    location: "Middletown, DE"
+    positions:
+      - title: "K-12 Mathematics Instructor"
+        dates: "October 2021 - July 2025"
+        image: "mathnasium.jpeg"
+        bullets:
+          - "Taught mathematics to up to 4 students K-12 simultaneously using a provided curriculum."
+          - "Helped struggling students complete and learn from their schoolwork."
+
+projects:
+  - name: "Bourbaki (WIP)"
+    slug: "bourbaki"
+    link: "https://github.com/wh-taylor/bourbaki"
+    language: "Rust"
+    tagline: "Declarative proof checking language"
+    date: "December 2026"
+    bullets:
+      - "A declarative proof checking language optimized for ease-of-use by general mathematicians."
+      - "Facilitates the development and verification of proofs by reading as natural language proofs."
+      - "Currently in active development."
+  - name: "Unknotter"
+    slug: "unknotter"
+    link: "https://github.com/wh-taylor/unknotter"
+    language: "Python"
+    tagline: "Link diagram manipulation library"
+    date: "July 2025"
+    bullets:
+      - "A library designed to encode and manipulate link diagrams, most notably via the three Reidemeister moves."
+      - "Computes a number of link properties given a link diagram."
+      - "Created for the University of Delaware Summer Scholars 2025 program."
+  - name: "Personal website"
+    slug: "website"
+    link: "https://github.com/wh-taylor/wh-taylor.github.io"
+    language: "Typescript (React)"
+    tagline: "My custom portfolio website"
+    date: "April 2025"
+    bullets:
+      - "Built from the ground-up with no pre-existing template."
+      - "Includes a YAML parser and a custom markdown compiler to generate all content and pages."
+      - "Automatically generates a LaTeX-compiled downloadable CV from site content."
+  - name: "ProbleMatic"
+    slug: "problematic"
+    link: "https://github.com/wh-taylor/problematic"
+    language: "Typescript (React)"
+    tagline: "AI-powered LaTeX homework generator"
+    date: "March 2025"
+    bullets:
+      - "A full-stack TypeScript/React web application that dynamically generates and compiles custom LaTeX problem sets tailored to user-specified math topics."
+      - "Created for the University of Delaware HenHacks 2025 hackathon."

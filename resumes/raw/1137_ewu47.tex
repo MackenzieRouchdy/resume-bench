@@ -1,0 +1,169 @@
+\documentclass[letterpaper,10pt]{article}
+
+\usepackage{latexsym}
+\usepackage[empty]{fullpage}
+\usepackage{titlesec}
+\usepackage{marvosym}
+\usepackage[usenames,dvipsnames]{color}
+\usepackage{verbatim}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+\usepackage{fancyhdr}
+\usepackage[english]{babel}
+\usepackage{tabularx}
+\usepackage[T1]{fontenc}
+\usepackage{charter}
+\input{glyphtounicode}
+
+\pagestyle{fancy}
+\fancyhf{}
+\fancyfoot{}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+
+\addtolength{\oddsidemargin}{-0.5in}
+\addtolength{\evensidemargin}{-0.5in}
+\addtolength{\textwidth}{1in}
+\addtolength{\topmargin}{-.6in}
+\addtolength{\textheight}{1.2in}
+
+\urlstyle{same}
+\raggedbottom
+\raggedright
+\setlength{\tabcolsep}{0in}
+
+% ATS-friendly section headers: plain bold text, no small caps
+\titleformat{\section}{
+  \vspace{-5pt}\bfseries\raggedright\large
+}{}{0em}{}[\color{black}\titlerule \vspace{-5pt}]
+
+\pdfgentounicode=1
+
+\newcommand{\resumeItem}[1]{
+  \item\small{
+    {#1 \vspace{-2pt}}
+  }
+}
+
+\newcommand{\resumeSubheading}[4]{
+  \vspace{-1pt}\item
+    \begin{tabular*}{0.97\textwidth}[t]{l@{\extracolsep{\fill}}r}
+      \textbf{#1} & #2 \\
+      \textit{\small#3} & \textit{\small #4} \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeProjectHeading}[2]{
+    \item
+    \begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
+      \small#1 & #2 \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeSubHeadingListStart}{\begin{itemize}[leftmargin=0.15in, label={}]}
+\newcommand{\resumeSubHeadingListEnd}{\end{itemize}}
+\newcommand{\resumeItemListStart}{\begin{itemize}[itemsep=3pt, parsep=0pt, topsep=3pt]}
+\newcommand{\resumeItemListEnd}{\end{itemize}\vspace{-5pt}}
+
+\renewcommand{\labelitemi}{$\bullet$}
+\renewcommand{\labelitemii}{$\bullet$}
+
+\begin{document}
+
+%----------HEADING----------
+\begin{center}
+    \textbf{\Huge Eddie Wu} \\ \vspace{1pt}
+    \small \href{mailto:[email redacted]}{\underline{[email redacted]}} $|$
+    \href{https://www.linkedin.com/in/edward-minghao-wu/}{\underline{linkedin.com/in/edward-minghao-wu/}} $|$
+    \href{https://github.com/ewu47}{\underline{github.com/ewu47}} $|$
+    \href{https://eddiemwu.com}{\underline{eddiemwu.com}}
+\end{center}
+
+%-----------EDUCATION-----------
+\section{Education}
+  \resumeSubHeadingListStart
+    \resumeSubheading
+      {The University of Chicago}{Chicago, IL}
+      {B.S. Computer Science, B.A. Statistics $|$ GPA: 3.6/4.0}{Sep 2024 -- Jun 2028}
+      \resumeItemListStart
+        \resumeItem{\textbf{Financial Markets Program:} selective three-year quantitative finance program with workshops and Booth coursework.}
+        \resumeItem{\textbf{Involvement:} Maroon Capital (Analyst), Sports Analytics Group (Web Developer), Maroon Capital Ventures (Associate Partner), Algo Group, Kappa Theta Pi Tech Fraternity.}
+        \resumeItem{\textbf{Relevant Coursework:} Theory of Algorithms, Data Structures, Databases, Systems Programming, Discrete Mathematics, Applied Regression Analysis.}
+      \resumeItemListEnd
+  \resumeSubHeadingListEnd
+
+%-----------EXPERIENCE-----------
+\section{Professional Experience}
+  \resumeSubHeadingListStart
+
+    \resumeSubheading
+      {SAS}{Cary, NC}
+      {Software Engineer Intern --- Data Flows Team}{May 2026 -- Present}
+      \resumeItemListStart
+        \resumeItem{Collaborate with cross-functional engineering teams in an \textbf{Agile/Scrum} environment to engineer canvas grid and alignment features for SAS Data and AI Studio data flows, the browser-based development interface for SAS Viya, whose software is used by 90 of the world's 100 largest companies.}
+        \resumeItem{Implement gridline rendering, snap-to-grid, and real-time alignment guide logic using \textbf{React, TypeScript, and GoJS}, experimenting with \textbf{Storybook} to improve layout precision for large-scale enterprise data flows.}
+        \resumeItem{Author \textbf{40 Jest unit tests} and \textbf{Playwright} end-to-end integration/regression suites, securing 90\%+ code coverage within automated CI/CD pipelines.}
+      \resumeItemListEnd
+
+    \resumeSubheading
+      {North Carolina Football Club}{Cary, NC}
+      {Data Analyst (Part-Time)}{Jul 2025 -- Oct 2025}
+      \resumeItemListStart
+        \resumeItem{Designed a \textbf{PostgreSQL} database centralizing 40 metrics for USL Championship (US second division) 25+ professional athletes.}
+        \resumeItem{Ingested 30,000+ StatSports GPS entries across trainings in \textbf{Python}, surfacing load and recovery trends through automated weekly \textbf{Plotly}/\textbf{ggplot2} dashboards and individual player analysis that cut manual reporting time by 80\%.}
+      \resumeItemListEnd
+
+  \resumeSubHeadingListEnd
+
+%-----------PROJECTS-----------
+\section{Projects}
+    \resumeSubHeadingListStart
+    \resumeProjectHeading
+          {\textbf{Make 24: 1v1} $|$ \emph{React, TypeScript, Vite, Supabase, Tailwind CSS}}{\textit{Apr 2026 -- Present}}
+          \resumeItemListStart
+            \resumeItem{Built the first real-time multiplayer 24 Game, reaching 50+ users across blitz, timed, and 1v1 modes on make24.live.}
+            \resumeItem{Engineer a custom \textbf{TypeScript} engine including a recursive solver, puzzle generation, and game modes.}
+            \resumeItem{Design a real-time multiplayer state-sync layer over Supabase Realtime, handling concurrent move resolution, ELO-based matchmaking, and reconnection recovery to keep game state consistent across dropped or rejoining clients.}
+          \resumeItemListEnd
+      \resumeProjectHeading
+          {\textbf{Silo} $|$ \emph{Next.js, TypeScript, FastAPI, Python} $|$ \emph{3rd Place --- ALI Builds Hackathon}}{\textit{May 2026}}
+          \resumeItemListStart
+            \resumeItem{Built a commodity sale-optimization engine for grain farmers, computing expected value across sell-now, wait, and store+hedge scenarios from live CBOT futures, USDA, FRED, and NOAA API data.}
+            \resumeItem{Engineered a custom fair-price model (futures + regional basis + seasonality + weather adjustment) and a composite Market Pressure Index blending momentum, basis, export demand, and weather-risk signals.}
+            \resumeItem{Built a \textbf{Python/FastAPI} backend exposing RESTful endpoints for the optimization engine, integrating Gemini 2.5 to translate model outputs into plain-language interpretations and surface nearby co-op buyers.}
+            \resumeItem{Designed a \textbf{Next.js/TypeScript} dashboard visualizing sell/wait/store recommendations, and fair-price breakdowns.}
+          \resumeItemListEnd
+    \resumeProjectHeading
+          {\textbf{UChicago Trading Competition} $|$ \emph{Python} $|$ \emph{9th/48 teams}}{\textit{Apr 2026}}
+          \resumeItemListStart
+            \resumeItem{Built and used an algorithmic market-making bot trading equities, an ETF, European options, and Fed-rate prediction markets against a custom live market exchange, using fair-value models recalibrated from simulated live earnings and CPI prints.}
+            \resumeItem{Ran a low-latency signal-detection loop (1.5s cadence) across the options book for put-call parity and box-spread mispricings, using implied pricing to detect and trade ETF NAV dislocations against the underlying basket.}
+          \resumeItemListEnd
+    \resumeSubHeadingListEnd
+
+%-----------TECHNICAL SKILLS-----------
+\section{Technical Skills}
+ \begin{itemize}[leftmargin=0.15in, label={}]
+    \small{\item{
+     \textbf{Languages}{: Python, JavaScript, TypeScript, HTML/CSS, SQL, R, C} \\
+     \textbf{Frameworks \& Tools}{: React, Git, Jira, Confluence, FastAPI, REST APIs, Linux/CLI, Storybook, Next.js, Node.js, Docker, n8n} \\
+     \textbf{Databases}{: PostgreSQL, Supabase, Snowflake, MongoDB, AWS} \\
+     \textbf{AI/ML}{: PyTorch, scikit-learn, RAG, Claude/OpenAI/Gemini APIs} \\
+    }}
+ \end{itemize}
+
+%-----------LEADERSHIP-----------
+\section{Leadership \& Activities}
+  \resumeSubHeadingListStart
+    \resumeSubheading
+  {University of Chicago Varsity Men's Soccer}{Chicago, IL}
+  {NCAA DIII Student-Athlete $|$ All-American (4th Team), All-Region \& All-UAA (1st Team)}{Aug 2024 -- Present}
+  \resumeItemListStart
+    \resumeItem{One of $\sim$50 DIII players nationally to earn All-American honors while committing 25+ hrs/week to training and games.}
+    \resumeItem{Earned UAA Presidents Council Scholar-Athlete (2025--26), CSC Academic All-District, and Academic All-UAA for combined athletic and academic performance.}
+    \resumeItem{Serve on team leadership council, Order of the C representative; help coordinate student-athlete initiatives.}
+  \resumeItemListEnd
+
+  \resumeSubHeadingListEnd
+
+\end{document}

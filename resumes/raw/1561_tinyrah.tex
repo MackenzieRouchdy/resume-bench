@@ -1,0 +1,175 @@
+\documentclass[letterpaper,12pt]{article}
+
+\usepackage{latexsym}
+\usepackage[margin=.3in]{geometry}
+\usepackage{titlesec}
+\usepackage{marvosym}
+\usepackage[usenames,dvipsnames]{color}
+\usepackage{verbatim}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+\usepackage{fancyhdr}
+\usepackage[english]{babel}
+\usepackage{tabularx}
+\input{glyphtounicode}
+
+\pagestyle{fancy}
+\fancyhf{}
+\fancyfoot{}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+
+\urlstyle{same}
+
+\raggedbottom
+\raggedright
+\setlength{\tabcolsep}{0in}
+
+\titlespacing{\section}{0pt}{12pt}{8pt}
+\titleformat{\section}{
+  \vspace{-1pt}\scshape\raggedright\large
+}{}{0em}{}[\color{black}\titlerule \vspace{3pt}]
+
+\pdfgentounicode=1
+
+\newcommand{\resumeItem}[1]{
+  \item\small{
+    {#1 \vspace{-2pt}}
+  }
+}
+
+\newcommand{\resumeSubheading}[4]{
+  \item
+    \begin{tabular*}{0.97\textwidth}[t]{l@{\extracolsep{\fill}}r}
+      \textbf{#1} & \textbf{\small #2} \\
+      \textit{\small#3} & \textit{\small #4} \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeSubSubheading}[2]{
+    \item
+    \begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
+      \textit{\small#1} & \textit{\small #2} \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeProjectHeading}[2]{
+    \item
+    \begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
+      \small#1 & #2 \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeSubItem}[1]{\resumeItem{#1}\vspace{-4pt}}
+
+\renewcommand\labelitemii{$\vcenter{\hbox{\tiny$\bullet$}}$}
+
+\newcommand{\resumeSubHeadingListStart}{\begin{itemize}[leftmargin=0.15in, label={}]}
+\newcommand{\resumeSubHeadingListEnd}{\end{itemize}}
+\newcommand{\resumeItemListStart}{\begin{itemize}[leftmargin=0.15in, label={\tiny$\bullet$}]} 
+\newcommand{\resumeItemListEnd}{\end{itemize}\vspace{-5pt}}
+
+\begin{document}
+
+%==================== HEADER ====================
+
+\begin{center}
+    \textbf{\Huge \scshape Raul Hernandez} \\ \vspace{1pt}
+    \small [phone redacted] $|$ \href{mailto:[email redacted]}{\underline{[email redacted]}} $|$ 
+    Dallas, TX, USA $|$
+    \href{https://linkedin.com/in/raulahernandez}{\underline{linkedin.com/in/raulahernandez}}
+\end{center}
+
+%==================== EDUCATION ====================
+
+\section{Education}
+  \resumeSubHeadingListStart
+    \resumeSubheading
+      {University of Texas at Dallas}{Aug 2022 -- Dec 2025}
+      {Bachelor of Science in Computer Science}{Richardson, TX}
+  \resumeSubHeadingListEnd
+
+%==================== EXPERIENCE ====================
+
+\section{Experience}
+  \resumeSubHeadingListStart
+
+  \resumeSubheading
+    {JPMorgan Chase}{Jun 2025 -- Aug 2025}
+    {Incoming Software Engineer Intern}{Plano, TX}
+    \resumeItemListStart
+      \resumeItem{Joining the Consumer Card Technology team to support balance-transfer and credit-line microservices using \textbf{Java}, \textbf{Spring Boot}, and \textbf{AWS}}
+    \resumeItemListEnd
+
+
+    \resumeSubheading
+    {LearnFlow}{May 2024 -- Apr 2025} % Assuming Apr 2025 is correct - adjust if needed
+    {Software Engineer Intern}{Richardson, TX}
+    \resumeItemListStart
+    
+        % Bullet 1: Focus on Full-Stack Development & Feature Delivery
+        \resumeItem{Developed a full-stack web application using \textbf{React} and \textbf{Node.js/Express}, integrating custom AI models to deliver note, flashcard, and problem set generation features to over \textbf{1,200} users}
+        \resumeItem{Created a \textbf{Python} automation pipeline using parallel LLM API calls and validation logic to generate \textbf{3,000+} structured training examples, reducing data creation time from \textbf{50+ hours to under 1 hour}}
+        \resumeItem{Implemented backend services (\textbf{Node.js/Express}) enabling AI-powered content generation and a PDF processing pipeline (OCR, categorization)}
+    
+\resumeItemListEnd
+
+    \resumeSubheading
+      {Sweet Creations PE}{Jan 2024 -- Apr 2024}
+      {Software Engineer Intern}{Fort Worth, TX}
+      \resumeItemListStart
+        \resumeItem{Built a full-stack website with \textbf{React} and \textbf{Node.js/Express}, showcasing the client's party planning services and portfolio}
+        \resumeItem{Engineered a secure booking system integrated with \textbf{Google Calendar API}, enabling direct scheduling and increasing monthly bookings from 40 to 52 within three months (\textbf{30\% growth})}
+        \resumeItem{Developed a custom \textbf{CMS} using \textbf{MongoDB} for quick updates to the client's portfolio and service offerings}
+        \resumeItem{Set up \textbf{GitHub Actions CI/CD}, cutting deployment time from 30 min manual steps to 4 min automated}
+      \resumeItemListEnd
+
+  \resumeSubHeadingListEnd
+
+%==================== PROJECTS ====================
+
+\section{Projects}
+    \resumeSubHeadingListStart
+
+    \resumeProjectHeading
+        {\textbf{JPMorgan Chase Code for Good Hackathon} $|$ \emph{React, Python/Flask, Firebase}}{}
+        \resumeItemListStart
+          \resumeItem{Collaborated in a {\small 7}-member team to deliver a full-stack MVP for nonprofit STORM in {\small 24 h}, automating housing-resource requests for foster-care youth and demoed to three judges}
+          \resumeItem{Built a real-time chat module (\textbf{WebSockets}) and emergency SMS pipeline (\textbf{Infobip API}), load-tested to handle 150 concurrent users and dispatch alerts in $<$5 s}
+        \resumeItem{Integrated \textbf{Firebase} Authentication for user sign-in and securely stored user data}        
+        \resumeItemListEnd
+
+      % ---------- StudyAssist ----------
+\resumeProjectHeading
+  {\textbf{StudyAssist} $|$ \emph{Python, Node.js/Express, React, OpenAI, MongoDB}}{}
+  \resumeItemListStart
+        \resumeItem{Created a hotkey-driven tool that captures screenshots and pipelines them through a \textbf{Python} + \textbf{GPT-4} workflow (OCR, transcription, summarization), cutting weekly note-taking time by \textbf{60\%} for a 15-user pilot group}
+        \resumeItem{Exposed asynchronous \textbf{Node.js/Express} APIs linking the processing backend with a \textbf{React} frontend and persisting structured study notes in \textbf{MongoDB}, enabling instant search across \textbf{1,000+} stored entries}
+  \resumeItemListEnd
+
+
+
+        % \resumeProjectHeading
+        %   {\textbf{Pomodoro Study Tracker} $|$ \emph{React, Firebase, Tailwind CSS, JavaScript}}{}
+        %   \resumeItemListStart
+        %     \resumeItem{Developed a full-stack web app with \textbf{React}, \textbf{Firebase}, and \textbf{Tailwind CSS} for responsive study tracking}
+        %     \resumeItem{Engineered a \textbf{Pomodoro timer} and subject management system using \textbf{React hooks} and \textbf{Firebase Firestore} for efficient state management}
+        %     \resumeItem{Integrated \textbf{Chart.js} to visualize a dynamic leaderboard, displaying user progress and total study hours}
+        %   \resumeItemListEnd
+
+
+    \resumeSubHeadingListEnd
+
+%==================== SKILLS ====================
+
+\section{Skills}
+\begin{itemize}[leftmargin=0.15in, label={}]
+  \small{\item{
+    \textbf{Languages}{: Python, JavaScript, TypeScript, Java, SQL} \\[2pt]
+    \textbf{Frameworks}{: Spring Boot, React, Node.js/Express, Tailwind CSS} \\[2pt]
+    \textbf{Cloud \& DevOps}{: AWS (Lambda, ECS), Docker, Git, Linux/Unix, CI/CD, JUnit} \\[2pt]
+    \textbf{Databases}{: PostgreSQL, MongoDB, Firebase} \\[2pt]
+  }}
+\end{itemize}
+
+\end{document}

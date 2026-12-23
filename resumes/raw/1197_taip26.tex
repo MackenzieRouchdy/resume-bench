@@ -1,0 +1,240 @@
+%-------------------------
+% Resume in Latex
+% Author : Jake Gutierrez
+% Based off of: https://github.com/sb2nov/resume
+% License : MIT
+%------------------------
+
+\documentclass[letterpaper,11pt]{article}
+
+\usepackage{latexsym}
+\usepackage[empty]{fullpage}
+\usepackage{titlesec}
+\usepackage{marvosym}
+\usepackage[usenames,dvipsnames]{color}
+\usepackage{verbatim}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+\usepackage{fancyhdr}
+\usepackage[english]{babel}
+\usepackage{tabularx}
+\input{glyphtounicode}
+
+
+%----------FONT OPTIONS----------
+% sans-serif
+% \usepackage[sfdefault]{FiraSans}
+% \usepackage[sfdefault]{roboto}
+% \usepackage[sfdefault]{noto-sans}
+% \usepackage[default]{sourcesanspro}
+
+% serif
+% \usepackage{CormorantGaramond}
+% \usepackage{charter}
+
+
+\pagestyle{fancy}
+\fancyhf{} % clear all header and footer fields
+\fancyfoot{}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+
+% Adjust margins
+\addtolength{\oddsidemargin}{-0.5in}
+\addtolength{\evensidemargin}{-0.5in}
+\addtolength{\textwidth}{1in}
+\addtolength{\topmargin}{-.5in}
+\addtolength{\textheight}{1.0in}
+
+\urlstyle{same}
+
+\raggedbottom
+\raggedright
+\setlength{\tabcolsep}{0in}
+
+% Sections formatting
+\titleformat{\section}{
+  \vspace{-4pt}\scshape\raggedright\large
+}{}{0em}{}[\color{black}\titlerule \vspace{-5pt}]
+
+% Ensure that generate pdf is machine readable/ATS parsable
+\pdfgentounicode=1
+
+%-------------------------
+% Custom commands
+\newcommand{\resumeItem}[1]{
+  \item\small{
+    {#1 \vspace{-2pt}}
+  }
+}
+
+\newcommand{\resumeSubheading}[4]{
+  \vspace{-2pt}\item
+    \begin{tabular*}{0.97\textwidth}[t]{l@{\extracolsep{\fill}}r}
+      \textbf{#1} & #2 \\
+      \textit{\small#3} & \textit{\small #4} \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeSubSubheading}[2]{
+    \item
+    \begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
+      \textit{\small#1} & \textit{\small #2} \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeProjectHeading}[2]{
+    \item
+    \begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
+      \small#1 & #2 \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeSubItem}[1]{\resumeItem{#1}\vspace{-4pt}}
+
+\renewcommand\labelitemii{$\vcenter{\hbox{\tiny$\bullet$}}$}
+
+\newcommand{\resumeSubHeadingListStart}{\begin{itemize}[leftmargin=0.15in, label={}]}
+\newcommand{\resumeSubHeadingListEnd}{\end{itemize}}
+\newcommand{\resumeItemListStart}{\begin{itemize}}
+\newcommand{\resumeItemListEnd}{\end{itemize}\vspace{-5pt}}
+
+\newcommand{\resumeInstitution}[2]{
+  \vspace{-2pt}\item
+    \begin{tabular*}{0.97\textwidth}[t]{l@{\extracolsep{\fill}}r}
+      \textbf{#1} & #2 \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+%-------------------------------------------
+%%%%%%  RESUME STARTS HERE  %%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+
+\begin{document}
+
+%----------HEADING----------
+% \begin{tabular*}{\textwidth}{l@{\extracolsep{\fill}}r}
+%   \textbf{\href{http://sourabhbajaj.com/}{\Large Sourabh Bajaj}} & Email : \href{mailto:[email redacted]}{[email redacted]}\\
+%   \href{http://sourabhbajaj.com/}{http://www.sourabhbajaj.com} & Mobile : [phone redacted] \\
+% \end{tabular*}
+
+\begin{center}
+  \textbf{\Huge \scshape Tai Phan} \\ \vspace{1pt}
+  \small [phone redacted] $|$ \href{[email redacted]}{[email redacted]}
+  %$|$ \href{https://linkedin.com/in/tai-phan-a2ab1324b/}{\underline{https://www.linkedin.com/in/tai-phan-a2ab1324b/}} 
+  $|$
+  \href{https://github.com/taip26}{\underline{github.com/taip26}}
+\end{center}
+
+
+%-----------EDUCATION-----------
+\section{Education}
+\resumeSubHeadingListStart
+
+  \resumeInstitution % Use our new command here
+    {Virginia Polytechnic Institute and State University}{Blacksburg, VA}
+  
+  \resumeSubSubheading
+    {Master of Engineering in Computer Science}{Aug 2024 -- Expected May 2026}
+  
+  \resumeSubSubheading
+    {Bachelor of Science in Computer Science}{Aug 2022 -- May 2025}
+  
+  \resumeItemListStart
+    \resumeItem{\textbf{GPA}: 3.98}
+  \resumeItemListEnd
+
+\resumeSubHeadingListEnd
+
+
+%-----------EXPERIENCE-----------
+\section{Experience}
+\resumeSubHeadingListStart
+
+\resumeSubheading
+{Undergraduate Research Assistant}{Sep 2023 -- Dec 2023}
+{HEAP Lab - Virginia Tech}{Blacksburg, VA}
+\resumeItemListStart
+\resumeItem{Worked in a collaborative setting with undergraduate and graduate researchers to develop and optimize memory compression algorithms}
+\resumeItem{Employed empirical analysis of several compression algorithms written by other researchers}
+\resumeItem{Performed A/B testing on different implementations of the same algorithm to identify the strengths and weaknesses of each approach}
+\resumeItemListEnd
+\resumeSubHeadingListEnd
+
+% -----------Multiple Positions Heading-----------
+%    \resumeSubSubheading
+%     {Software Engineer I}{Oct 2014 - Sep 2016}
+%     \resumeItemListStart
+%        \resumeItem{Apache Beam}
+%          {Apache Beam is a unified model for defining both batch and streaming data-parallel processing pipelines}
+%     \resumeItemListEnd
+%    \resumeSubHeadingListEnd
+%-------------------------------------------
+
+
+%-----------PROJECTS-----------
+\section{Projects}
+\resumeSubHeadingListStart
+%Flashcard-----------------------------------
+\resumeProjectHeading
+{\textbf{Hairstylist Web Application} $|$ \emph{Vue, HTML, CSS, JavaScript, Python, AWS}}{Jan 2025 -- Jul 2025}
+\resumeItemListStart
+\resumeItem{Met directly with client to gather project specifications and website design details}
+\resumeItem{Consistently delivered working software in 2-4-week sprint cycles}
+\resumeItem{Deployed the application on AWS using Lambda, SES, S3, CloudFront, and Route 53 services}
+\resumeItem{Reduced monthly operational costs of website deployment by [98.6\%] through AWS migration}
+\resumeItemListEnd
+
+% Quantify lines of code in x times
+\resumeProjectHeading
+{\textbf{Short Answer Grading Web Application} $|$ \emph{FastAPI, Ollama, React, Postgres, Docker}}{Jan 2025 -- May 2025}
+\resumeItemListStart
+\resumeItem{Organized and led a team of 5 students to develop a web application for grading short answer questions using a custom-trained LLM model}
+\resumeItem{Met directly with the client to gather requirements and design the application architecture}
+\resumeItem{Operated on a two week sprint cycle, utilizing Agile methodologies to manage project progress and deliverables to deliver a functional product to the client}
+\resumeItem{Implemented a RESTful API using FastAPI to handle user requests and responses, including grading and feedback generation, storing user data in a Postgres database, and managing user authentication}
+\resumeItem{Tested several LLMs with different prompt templates to reach a RMSE of [0.93]}
+\resumeItemListEnd
+
+%BucketList-----------------------------------
+\resumeProjectHeading
+{\textbf{Bucketlist Android Application} $|$ \emph{Kotlin, SQLite, XML}}{Sep 2024 -- Oct 2024}
+\resumeItemListStart
+\resumeItem{Created an Android bucket list application that supports adding, removing, and editing goals items}
+\resumeItem{Utilized the Room framework to create a repository system for accessesing a local SQLite database through Kotlin Coroutines}
+\resumeItem{Designed a reactive, user-friendly interface for viewing and editing goal items with Kotlin StateFlow's}
+\resumeItem{Maintained Android best-practices such as enforcing separation of concerns through MVC}
+\resumeItemListEnd
+
+
+%Huffman-----------------------------------
+\resumeProjectHeading
+{\textbf{Huffman Multi-Byte Compression} $|$ \emph{C}}{Sep 2023 -- Dec 2023}
+\resumeItemListStart
+\resumeItem{Developed a memory compression algorithm consisting of Huffman coding trees using C,
+  which is able to reach a compression ratio of [1.91]}
+\resumeItem{Designed an algorithm which writes individual bit sequences to memory to aid in memory data encoding}
+\resumeItem{Optimized algorithm compression ratio through trunctation of the Huffman coding tree using an escape character for longer encoded character sequences}
+\resumeItem{Explored ways to optimize compression ratio using multi-byte sequences in Huffman coding trees}
+\resumeItemListEnd
+
+
+\resumeSubHeadingListEnd
+
+
+%
+%-----------PROGRAMMING SKILLS-----------
+\section{Technical Skills}
+\begin{itemize}[leftmargin=0.15in, label={}]
+  \small{\item{
+        \textbf{Languages}{: Java, Python, C, Bash, LaTeX, HTML, CSS, Javascript, SQL} \\
+        \textbf{Frameworks}{: Electron, Vue.js, Node.js, JUnit, SQLite, JavaFX, FastAPI} \\
+        \textbf{Developer Tools}{: Git, Docker, VS Code, Visual Studio, PyCharm, IntelliJ, Eclipse, Copilot} \\
+        \textbf{Libraries}{: pandas, NumPy, Matplotlib}}}
+\end{itemize}
+
+
+%-------------------------------------------
+
+
+\end{document}

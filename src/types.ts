@@ -40,6 +40,8 @@ export const ALL_TRACKS: Track[] = [
   "security",
 ];
 
+export type Region = "north_america" | "other" | "unknown";
+
 export interface CvEntry {
   id: string;
   owner: string;
@@ -57,6 +59,7 @@ export interface CvEntry {
   tracks: Track[];
   years_experience: number;
   skills: string[];
+  region: Region;
 }
 
 export interface Manifest {
@@ -64,6 +67,7 @@ export interface Manifest {
   counts_by_format: Record<string, number>;
   counts_by_level: Record<Level, number>;
   counts_by_track: Record<Track, number>;
+  counts_by_region: Partial<Record<Region, number>>;
   resumes: CvEntry[];
 }
 

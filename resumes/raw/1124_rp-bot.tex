@@ -1,0 +1,224 @@
+\documentclass[letterpaper,11pt]{article}
+
+\usepackage{latexsym}
+\usepackage[empty]{fullpage}
+\usepackage{titlesec}
+\usepackage{marvosym}
+\usepackage[usenames,dvipsnames]{color}
+\usepackage{verbatim}
+\usepackage{enumitem}
+\usepackage{hyperref}
+\usepackage{fancyhdr}
+\usepackage[english]{babel}
+\usepackage{tabularx}
+\usepackage{fontawesome}
+\usepackage{changepage}
+\usepackage[margin=0.2in]{geometry}
+\input{glyphtounicode}
+
+\definecolor{linkcolor}{RGB}{0, 70, 150}
+
+\hypersetup{colorlinks = true}
+
+\pagestyle{fancy}
+\fancyhf{} % clear all header and footer fields
+\fancyfoot{}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+\setlength{\footskip}{4.08003pt}
+
+\setlength{\tabcolsep}{0in}
+\urlstyle{same}
+
+\raggedbottom
+\raggedright
+\setlength{\tabcolsep}{0in}
+
+% Sections formatting
+\titleformat{\section}{
+  \vspace{-4pt}\scshape\raggedright\large
+}{}{0em}{}[\color{black}\titlerule \vspace{-3pt}]
+
+% Ensure that generate pdf is machine readable/ATS parsable
+\pdfgentounicode=1
+
+% Custom commands
+\newcommand{\resumeItem}[1]{
+  \item\small{
+    {#1 \vspace{-2pt}}
+  }
+}
+
+\newcommand{\resumeSubheading}[4]{
+  \item
+    \begin{tabular*}{0.97\textwidth}[t]{l@{\extracolsep{\fill}}r}
+      \normalsize \textbf{#1} & \scriptsize#2 \\
+      \small #3  \\
+    \end{tabular*}\vspace{-12pt}
+}
+
+\newcommand{\resumeEducationHeading}[4]{
+  \item
+    \begin{tabular*}{0.97\textwidth}[t]{l@{\extracolsep{\fill}}r}
+      \textbf{#1} & \scriptsize #2 \\
+      \small#3 & \\
+    \end{tabular*}
+    \vspace{-3pt}
+}
+
+\newcommand{\resumeProjectHeading}[2]{
+    \vspace{3pt}\item
+    \begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
+      \small#1 & #2 \\
+    \end{tabular*}\vspace{-9pt}
+}
+
+\renewcommand\labelitemii{$\vcenter{\hbox{\tiny$\bullet$}}$}
+
+\newcommand{\resumeSubHeadingListStart}{\begin{itemize}[leftmargin=0.15in, label={}]}
+\newcommand{\resumeSubHeadingListEnd}{\end{itemize}}
+
+\newcommand{\resumeItemListStart}{\begin{itemize}\vspace{-8pt}}
+\newcommand{\resumeItemListEnd}{\end{itemize}\vspace{-5pt}}
+
+\newcommand{\resumeSectionBody}[1]{
+  \vspace{0.7em}
+  \small #1
+  \vspace{-5pt}
+}
+
+\begin{document}
+
+%---------- HEADING ----------
+\hypersetup{urlcolor = black}
+
+\begin{center}
+    \textbf{\LARGE Pratham Vadhulas} \\ \vspace{3pt}
+    \small
+    \hspace{.5pt} {\underline{[email redacted]}}
+    $|$
+    \hspace{.5pt} {\underline{LinkedIn: pratham-vadhulas}}
+    $|$
+    \hspace{.5pt} {\underline{GitHub: rp-bot}}
+    $|$
+    \hspace{.5pt} {\underline{prathamvadhulas.com}}
+\end{center}
+\vspace{-18pt}
+
+\hypersetup{urlcolor = linkcolor}
+
+%---------- PROFESSIONAL SUMMARY ----------
+\section{Professional Summary}
+Technology innovator with expertise in \textbf{AI}, \textbf{full-stack development}, and music technology. Specialized in \textbf{data engineering} for large audio datasets, \textbf{machine learning} models, and audio processing solutions with demonstrated success in research and client-facing environments.
+
+%---------- TECHNICAL EXPERTISE ----------
+\section{Technical Expertise}
+\resumeSubHeadingListStart
+  \resumeItem{
+    \small{
+      \textbf{Programming Languages:} \textbf{Python}, \textbf{C/C++}, \textbf{Rust}, JavaScript, \textbf{TypeScript}, Java, SQL\\[3pt]
+      \textbf{AI/ML \& Data:} Machine Learning, \textbf{LLM}, \textbf{Fine-tuning}, \textbf{PyTorch}, \textbf{CUDA}, Audio AI/ML, Digital Signal Processing\\[3pt]
+      \textbf{Web Development:} \textbf{NextJS}, \textbf{React}, NodeJS, Vue.js, Three.js, \textbf{Supabase}, \textbf{Firebase}\\[3pt]
+      \textbf{Cloud \& Infrastructure:} \textbf{AWS}, \textbf{GCP}, \textbf{Terraform}, Git, CI/CD, Docker\\[3pt]
+      \textbf{Tools \& Hardware:} JUCE, Arduino, Raspberry Pi, Sensor Integration, Plugin Development\\[-2pt]
+    }
+  }
+\resumeSubHeadingListEnd
+\vspace{-2pt}
+
+%---------- PROFESSIONAL EXPERIENCE ----------
+\section{Professional Experience}
+\resumeSubHeadingListStart
+        
+  \resumeSubheading
+    {Music Informatics Lab, Georgia Tech}{Atlanta, GA $|$ Jan 2025 – Present}{}
+    
+    \resumeItemListStart
+      \resumeItem{Contributed to AI-driven research on music analysis and generation, focusing on Music Information Retrieval.}
+      \resumeItem{Establish research methodologies including literature reviews and baseline model development.}
+    \resumeItemListEnd
+
+  \resumeSubheading
+    {Freelance Full Stack Developer}{Atlanta, GA $|$ October 2023 – Present}{}
+    
+    \resumeItemListStart
+      \resumeItem{\textbf{Reduced} application latency and load times to achieve near-instantaneous user interaction.}
+      \resumeItem{Developed highly secure applications with permission-based and role-based access control, implementing secure authentication systems (Auth0, Supabase/Firebase) to protect user data and assets.}
+    \resumeItemListEnd
+
+  \resumeSubheading
+    {Center for Research and Learning (CRL)}{Indianapolis, IN $|$ May - Aug 2023}{}
+    
+    \resumeItemListStart
+      \resumeItem{\textbf{Engineered} neural network using PyTorch implementing \textbf{Transformer Architecture} for music generation.}
+      \resumeItem{\textbf{Optimized} model to generate chord progressions with 60\% more diverse velocity, enhancing human-like sound quality.}
+      \resumeItem{Presented research findings at CRL Symposium 2023, receiving academic scholarship for outstanding performance.}
+    \resumeItemListEnd
+
+\resumeSubHeadingListEnd
+\vspace{-8pt}
+
+%---------- PROJECTS ----------
+\section{Projects}
+\resumeSubHeadingListStart
+
+  \resumeProjectHeading
+    {{\textbf{\underline{MIDI Gen AI}}} $|$ \textit{Generative AI}}{}
+    
+    \resumeSectionBody{
+      Designed and \textbf{implemented} a \textbf{Large Language Model (LLM)} that predicts musical chords, trained on 20.9M MIDI tokens. Applied advanced music theory principles to enhance generation quality and musical coherence.
+    }
+
+  \resumeProjectHeading
+    {{\textbf{\underline{Eco-charge}}} $|$ \textit{Hackathon 3rd Place Winner}}{}
+    
+    \resumeSectionBody{
+      Developed a tool optimizing EV charging schedules to minimize \textbf{CO$_2$ emissions} during the vehicle use phase. Applied data analytics to predict optimal charging windows based on grid carbon intensity.
+    }
+
+  \resumeProjectHeading
+    {{\textbf{\underline{Employee/Project Management Platform}}} $|$ \textit{Freelance Project}}{}
+    
+    \resumeSectionBody{
+      Architected and engineered a comprehensive, cloud-native platform to automate complex workflows and streamline core operational processes for an enterprise client.
+    }
+
+  \resumeProjectHeading
+    {{\textbf{\underline{Home Security System}}} $|$ \textit{IoT Solution}}{}
+    
+    \resumeSectionBody{
+      Engineered \textbf{Arduino and ESP32 Wi-Fi} system for real-time security monitoring with sensor integration. Implemented custom \textbf{firmware} for reliable data streaming and alert mechanisms.
+    }
+
+  \resumeProjectHeading
+    {{\textbf{\underline{Vision Synth: Hand Gesture Music Interface}}} $|$ \textit{Music Interface}}{}
+    
+    \resumeSectionBody{
+      Created gesture-based music generation system using YOLO hand detection and neural network processing. Implemented real-time tracking via webcam with low-latency audio response for intuitive musical expression.
+    }
+
+  \resumeProjectHeading
+    {{\textbf{\underline{Teeth Drummer MIDI Controller}}} $|$ \textit{Music Technology}}{}
+    
+    \resumeSectionBody{
+      Engineered a MIDI controller to translate teeth drumming gestures into musical data using FSRs. Developed Arduino hardware, a cross-platform app for serial-to-MIDI conversion, and a DAW audio plugin.
+    }
+
+\resumeSubHeadingListEnd
+\vspace{-5pt}
+
+%---------- EDUCATION ----------
+\section{Education}
+\resumeSubHeadingListStart
+
+  \resumeEducationHeading
+    {Georgia Institute of Technology}{Atlanta, GA $|$ May 2026}
+    {Master of Science, Music Technology\footnotesize{}}
+  
+  \resumeEducationHeading
+    {Purdue University}{Indianapolis, IN $|$ May 2024}
+    {Bachelor of Science, Computer Science\footnotesize{}}{\textbf{Relevant Coursework:} AI Music Systems, Deep Learning, Computer Vision, Cyber Security, Data Structures, Linear Algebra, Computer Architecture}
+
+\resumeSubHeadingListEnd
+
+\end{document}

@@ -1,0 +1,254 @@
+\documentclass[letterpaper,10pt]{article}
+
+\usepackage{latexsym}
+\usepackage[empty]{fullpage}
+\usepackage{titlesec}
+\usepackage{marvosym}
+\usepackage[usenames,dvipsnames]{color}
+\usepackage{verbatim}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+\usepackage{fancyhdr}
+\usepackage[english]{babel}
+\usepackage{tabularx}
+\input{glyphtounicode}
+
+
+%----------FONT OPTIONS----------
+% sans-serif
+% \usepackage[sfdefault]{FiraSans}
+% \usepackage[sfdefault]{roboto}
+% \usepackage[sfdefault]{noto-sans}
+% \usepackage[default]{sourcesanspro}
+
+% serif
+% \usepackage{CormorantGaramond}
+% \usepackage{charter}
+
+
+\pagestyle{fancy}
+\fancyhf{} % clear all header and footer fields
+\fancyfoot{}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+
+% Adjust margins
+\addtolength{\oddsidemargin}{-0.6in}
+\addtolength{\evensidemargin}{-0.6in}
+\addtolength{\textwidth}{1.2in}
+\addtolength{\topmargin}{-.5in}
+\addtolength{\textheight}{1.0in}
+
+\urlstyle{same}
+
+\raggedbottom
+\raggedright
+\setlength{\tabcolsep}{0in}
+
+% Sections formatting
+\titleformat{\section}{
+  \vspace{-10pt}\scshape\raggedright\large
+}{}{0em}{}[\color{black}\titlerule \vspace{-5pt}]
+
+% Ensure that generate pdf is machine readable/ATS parsable
+\pdfgentounicode=1
+
+%-------------------------
+% Custom commands
+\newcommand{\resumeItem}[1]{
+
+  \item[$\circ$]\small{
+    {#1 \vspace{-2pt}}
+  }
+}
+
+\newcommand{\resumeItemB}[1]{
+  \item\small{
+    {#1 \vspace{-2pt}}
+  }
+}
+
+
+\newcommand{\resumeSubheading}[4]{
+  \vspace{-2pt}\item
+    \begin{tabular*}{0.97\textwidth}[t]{l@{\extracolsep{\fill}}r}
+      \textbf{#1} & #2 \\
+      \textit{\small#3} & \textit{\small #4} \\
+    \end{tabular*}\vspace{-7pt}
+}
+\newcommand{\resumeSingleSubheading}[4]{
+  \vspace{-2pt}\item
+    \begin{tabular*}{0.97\textwidth}[t]{l@{\extracolsep{\fill}}r}
+      \textbf{#1} & #2 \\
+      \textit{\small#3} & \textit{\small #4} \\
+    \end{tabular*}\vspace{-3pt}
+}
+
+\newcommand{\resumeSubSubheading}[2]{
+    \item
+    \begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
+      \textit{\small#1} & \textit{\small #2} \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeProjectHeading}[2]{
+    \item
+    \begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
+      \small#1 & #2 \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeSubItem}[1]{\resumeItem{#1}\vspace{-4pt}}
+
+\renewcommand\labelitemii{$\vcenter{\hbox{\tiny$\bullet$}}$}
+
+\newcommand{\resumeSubHeadingListStart}{\begin{itemize}[leftmargin=0.15in, label={}]}
+\newcommand{\resumeSubHeadingListEnd}{\end{itemize}}
+\newcommand{\resumeItemListStart}{\begin{itemize}[rightmargin=1.9cm]}
+\newcommand{\resumeItemListEnd}{\end{itemize}\vspace{-6pt}}
+\newcommand{\resumeItemListEndB}{\end{itemize}\vspace{-6pt}}
+
+%-------------------------------------------
+%%%%%%  RESUME STARTS HERE  %%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+
+\begin{document}
+
+%----------HEADING----------
+\begin{center}
+  \textbf{\Huge \scshape Owen Oertell} \\ \vspace{6pt}
+  \small \href{https://owenoertell.com}{\underline{owenoertell.com}} $|$ \href{mailto:[email redacted]}{\underline{[email redacted]}} $|$
+  \href{https://linkedin.com/in/owen-oertell}{\underline{linkedin.com/in/owen-oertell}} $|$
+  \href{https://github.com/owen-oertell}{\underline{github.com/owen-oertell}} $|$ \href{tel:[phone redacted]}{\underline{[phone redacted]}} $|$ US Citizen
+\end{center}
+
+%-----------EDUCATION-----------
+\section{Education}
+\resumeSubHeadingListStart
+\resumeSubheading
+{Cornell University}{Ithaca, NY}
+{Bachelor of Science in Computer Science; Minor in Mathematics. GPA: 4.1/4.0.}{May 2025}
+\resumeItemListStart
+\resumeItem{\textbf{Relevant Coursework}: Foundations of Reinforcement Learning$^*$, Advanced Programming Languages$^*$, Compilers, Introduction to Analysis of Algorithms, Object Oriented Programming \& Data Structures}
+\resumeItemListEndB
+\resumeSubheading
+{Georgia Institute of Technology}{Atlanta, GA}
+{Full Time High School Dual Enrollment. GPA: 4.0/4.0.}{Aug 2021 - May 2022}
+\resumeItemListStart
+\resumeItem{\textbf{Relevant Coursework}: Linear Algebra, Multivariable Calculus, Differential Equations, Discrete Mathematics, Computational Foundations of Machine Learning$^*$}
+\resumeItemListEnd
+\vspace*{0.05 cm}
+\small{$^*$\textit{denotes graduate level}}
+\resumeSubHeadingListEnd
+
+%-----------EXPERIENCE-----------
+\section{Experience}
+\resumeSubHeadingListStart
+
+
+\resumeSingleSubheading
+{Lab Researcher}{Ithaca, NY}
+{Sun Lab, Cornell University, Bowers CIS Undergraduate Research Experience}{May 2023 - Present}
+\resumeItemListStart
+\resumeItem{Researching reinforcement learning theory and algorithms with Prof. Wen Sun.}
+\resumeItem{Developing and implementing algorithms for reinforcement learning for diffusion models.}
+\resumeItemListEnd
+
+\resumeSingleSubheading
+{Teaching Assistant}{Ithaca, NY}
+{CS 4820: Introduction to Analysis of Algorithms}{January 2023 – May 2023}
+
+\resumeSubheading
+{Researcher}{Ithaca, NY}
+{Cornell University Artificial Intelligence, in Direct Collaboration with Meta AI}{September 2022 – Present}
+\resumeItemListStart
+\resumeItem{Developing novel techniques for active learning for taxonomy expansion via coarsened \\ shannon entropy with Prof. Emaad Manzoor.}
+\resumeItemListEnd
+
+\resumeSubheading
+{Lab Researcher}{Atlanta, GA}
+{Dickson Lab, Georgia Institute of Technology}{May 2020 – August 2022}
+\resumeItemListStart
+\resumeItem{Adapted C code from bacterial genome to the human genome for novel copy number variation detection algorithm.}
+\vspace{-10pt}
+\resumeItem{Reduced memory consumption by 300GB while maintaining speed via parallelization and low-level C programming.}
+\vspace{-10pt}
+\resumeItem{Assisted in development of efficient blood assay technique for bacterial infection identification.}
+\resumeItem{Increased data gathering speed by 4x by writing code to use multiple cameras in parallel with single camera port.}
+\vspace{-11pt}
+\resumeItem{Co-authored low budget blood assay technique paper; submission for publication in process.}
+\resumeItemListEnd
+
+\resumeSubheading
+{Head of Engineering \& Secretary on Board of Directors}{Boise, ID}
+{Y STEM and Chess Inc 501(c)(3)}{April 2020 – July 2022}
+\resumeItemListStart
+\resumeItem{Managed 30 undergraduate and professional software engineers.}
+\resumeItem{Led development of website: \href{https://ystemandchess.com}{\underline{YStemAndChess.com}} to provide free mentoring of underprivileged children from around the world and expand Y STEM and Chess to tutor more than 800 children.}
+%\resumeItem{Interviewed and hired interns and full time developers.}
+\resumeItem{Engineered and implemented scalable microservice architecture designs to minimize cost.}
+%\resumeItem{Developed real-time chess pairing and mentoring system.}
+\resumeItem{Implemented recording storage system allowing parents and students to review lessons.}
+\resumeItemListEnd
+
+\resumeSubHeadingListEnd
+
+%-----------PROJECTS-----------
+\section{Projects}
+
+\resumeSubHeadingListStart
+\resumeProjectHeading
+{\textbf{PrepByAI.com (Co-Founder)}}{}
+\resumeItemListStart
+\resumeItem{Led development of website: \href{https://PrepByAI.com}{\underline{PrepByAI.com}}, a free ACT preparation site.}
+\resumeItem{Built machine learning model to identify needs and suggest questions to improve performance using term frequency–inverse document frequency and k-means clustering.}
+\resumeItem{Over 500 regular users and 9,000+ questions answered to date.}
+
+\resumeItemListEnd
+
+%\resumeProjectHeading{\textbf{DataManager (Large Scale Image Anomaly Detection)}} {}
+%\resumeItemListStart
+%\resumeItem{Created efficient variational autoencoder to detect anomalies in large image datasets.}
+%\resumeItem{Added Electron.js frontend to create desktop application to apply, detect and confirm or remove anomalous images %before deep learning tasks.}
+%\resumeItem{\textbf{Utilities}: TensorFlow, React.js, Electron.js, JavaScript, Python}
+%\resumeItemListEnd
+
+\resumeSubHeadingListEnd
+
+% --------PUBLICATIONS------------
+\section{Publications}
+\begin{itemize}[leftmargin=0.15in, label={}]
+  \small{\item{
+          \textit{Overdetermined Eigenvector Approach to Passive Angles-Only
+          Relative Orbit Determination}
+          \\ \quad Jackson Kulik, \textbf{Owen Oertell}, and Dmitry Savransky. Journal of Guidance, Control, and Dynamics, 2023. Under Review.}}
+\end{itemize}
+\vspace*{-10pt}
+%----------AWARDS----------------------
+\section{Awards}
+\begin{itemize}[leftmargin=0.15in, label={}]
+  \item{
+              \resumeItemListStart
+              \resumeItem{Chamblee High School Magnet Salutatorian.}
+              \resumeItem{Technology Student Association National Competition (each category 500+ submissions): $2$nd in software development for DataManager project; Top $25$ for data science for pulsar star detection deep neural network.}
+              %\resumeItem{Georgia Science and Engineering Fair Award for \textit{Novel Application of Document Distance for CNV Detection}.}
+              \resumeItem{National Merit Scholarship Recipient.}
+              \resumeItem{Presidential Scholar Semi-finalist.}
+              \resumeItemListEnd
+
+        }
+  \vspace{6pt}
+
+\end{itemize}
+%-----------TECHNICAL SKILLS-----------
+\section{Technical Skills}
+\begin{itemize}[leftmargin=0.15in, label={}]
+  \small{\item{
+                \textbf{Languages}{: C (OpenACC, OpenMP), OCaml, Python, C++, Java, SQL, C\#, JavaScript, Ruby, HTML/CSS}\\
+                \textbf{Developer Tools}{: Jupyter Notebooks, Git, Docker, Kubernetes, VS Code, Amazon AWS, VIM, Makefiles} \\
+                \textbf{Libraries}{: TensorFlow, Valgrind, Numpy, Pandas, OpenCV, Pillow, Matplotlib}\\
+                \textbf{Frameworks}{: React.js, Angular.js, Electron.js, Node.js, Express.js, .NET core} \\
+                \textbf{Databases}{: PostgreSQL, MongoDB}}}
+\end{itemize}
+%-------------------------------------------
+\end{document}

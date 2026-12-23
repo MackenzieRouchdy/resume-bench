@@ -1,0 +1,175 @@
+%-------------------------
+% Resume in LaTeX
+% Paolo Nessim
+% Format: sb2nov/resume (MIT License)
+%------------------------
+
+\documentclass[letterpaper,11pt]{article}
+
+\usepackage[empty]{fullpage}
+\usepackage{titlesec}
+\usepackage[usenames,dvipsnames]{color}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+\usepackage{fancyhdr}
+\usepackage[english]{babel}
+\usepackage{tabularx}
+\input{glyphtounicode}
+
+\pagestyle{fancy}
+\fancyhf{} % Clear all header and footer fields
+\fancyfoot{}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+
+% Adjust margins
+\addtolength{\oddsidemargin}{-0.5in}
+\addtolength{\evensidemargin}{-0.5in}
+\addtolength{\textwidth}{1in}
+\addtolength{\topmargin}{-.5in}
+\addtolength{\textheight}{1.0in}
+
+\urlstyle{same}
+
+\raggedbottom
+\raggedright
+\setlength{\tabcolsep}{0in}
+
+% Sections formatting
+\titleformat{\section}{
+  \vspace{-4pt}\scshape\raggedright\large
+}{}{0em}{}[\color{black}\titlerule \vspace{-5pt}]
+
+% Ensure that generated PDF is machine readable/ATS parsable
+\pdfgentounicode=1
+
+%-------------------------
+% Custom commands
+\newcommand{\resumeItem}[2]{
+  \item\small{
+    \textbf{#1}{: #2 \vspace{-2pt}}
+  }
+}
+
+\newcommand{\resumeSubheading}[4]{
+  \vspace{-1pt}\item
+    \begin{tabular*}{0.97\textwidth}[t]{l@{\extracolsep{\fill}}r}
+      \textbf{#1} & #2 \\
+      \textit{\small #3} & \textit{\small #4} \\
+    \end{tabular*}\vspace{-5pt}
+}
+
+\newcommand{\resumeItemPlain}[1]{
+  \item\small{
+    {#1 \vspace{-2pt}}
+  }
+}
+
+\newcommand{\resumeSubItem}[2]{\resumeItem{#1}{#2}\vspace{-4pt}}
+
+\renewcommand{\labelitemii}{$\circ$}
+
+\newcommand{\resumeSubHeadingListStart}{\begin{itemize}[leftmargin=*]}
+\newcommand{\resumeSubHeadingListEnd}{\end{itemize}}
+\newcommand{\resumeItemListStart}{\begin{itemize}}
+\newcommand{\resumeItemListEnd}{\end{itemize}\vspace{-5pt}}
+
+%-------------------------------------------
+%%%%%%  RESUME STARTS HERE  %%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+
+\begin{document}
+
+%----------HEADING-----------------
+\begin{tabular*}{\textwidth}{l@{\extracolsep{\fill}}r}
+  \textbf{\href{https://paolonessim.com/}{\Large Paolo Nessim}} & Email: \href{mailto:[email redacted]}{[email redacted]}\\
+  \href{https://paolonessim.com/}{paolonessim.com} $|$ \href{https://github.com/PaoloJN}{github.com/PaoloJN} $|$ \href{https://linkedin.com/in/paolonessim}{linkedin.com/in/paolonessim} & Mobile: \href{tel:[phone redacted]}{[phone redacted]} $|$ U.S. Citizen \\
+\end{tabular*}
+
+
+%-----------EDUCATION-----------------
+\section{Education}
+  \resumeSubHeadingListStart
+    \resumeSubheading
+      {Montgomery College}{Germantown, MD}
+      {Associate of Arts in Computer Science; GPA: 3.58/4.0}{Expected May 2027}
+      \resumeItemListStart
+        \resumeItemPlain{Dean's List; Phi Theta Kappa Honor Society; Southern Management Leadership Program (SMLP) Scholar}
+        \resumeItemPlain{Planned transfer: Univ. of Maryland, B.S. Cyber-Physical Systems Engineering, Fall 2027 (expected May 2029)}
+      \resumeItemListEnd
+  \resumeSubHeadingListEnd
+
+
+%-----------EXPERIENCE-----------------
+\section{Experience}
+  \resumeSubHeadingListStart
+
+    \resumeSubheading
+      {University of Maryland, A. James Clark School of Engineering}{College Park, MD}
+      {Research Intern, Cyber-Physical Systems Engineering (CPSE)}{Aug 2025 -- Present}
+      \resumeItemListStart
+        \resumeItemPlain{Built a real-time computer-vision pipeline (Python, OpenCV) that detects and tracks physical chessboard state for the Magic Gambit v2 robotic chess system, driving robotic-arm motion planning from live piece movement.}
+        \resumeItemPlain{Designed the system's custom ESP32 (WROOM-32E) controller PCB: schematic capture with zero ERC errors, USB-C programming with CH340C auto-reset, ESD protection, and a TPS61022 boost power chain, sourced against the LCSC catalog for JLCPCB fabrication.}
+        \resumeItemPlain{Implemented an ESP-NOW wireless link to a RoArm-M2-S robotic arm and a real-time web interface for live board-state visualization and control.}
+      \resumeItemListEnd
+
+    \resumeSubheading
+      {University of Maryland, CPSE Summer Program}{College Park, MD}
+      {Hardware/Software Engineer}{Jun 2025 -- Aug 2025}
+      \resumeItemListStart
+        \resumeItemPlain{Developed ``ICantSee,'' an assistive prototype combining live computer vision with haptic feedback so visually impaired users can sense obstacles in real time; selected from the cohort to continue as a research intern.}
+      \resumeItemListEnd
+
+    \resumeSubheading
+      {NASA L'SPACE Mission Concept Academy}{Remote}
+      {Computer Engineering Participant}{Jan 2026 -- May 2026}
+      \resumeItemListStart
+        \resumeItemPlain{Designed a space mission concept through Preliminary Design Review (PDR) on a multidisciplinary team, producing NASA-standard engineering documentation across systems, science, and operations sub-teams.}
+      \resumeItemListEnd
+
+    \resumeSubheading
+      {Nessimworks, Web Development \& Software Services}{Germantown, MD}
+      {Full-Stack Developer \& UI Designer}{Jan 2023 -- Present}
+      \resumeItemListStart
+        \resumeItemPlain{Design, ship, and maintain production websites and web apps for small-business and nonprofit clients (React, Next.js), owning requirements, delivery, and deployment end to end.}
+      \resumeItemListEnd
+
+  \resumeSubHeadingListEnd
+
+
+%-----------PROJECTS-----------------
+\section{Projects}
+  \resumeSubHeadingListStart
+    \resumeSubItem{\href{https://snipprompt.com}{Snipprompt --- Chrome Extension SaaS}}
+      {Prompt-snippet manager on the Chrome Web Store with paying subscribers (\$9/mo Pro); Plasmo (MV3), Next.js, Better Auth, Stripe, Neon Postgres + Drizzle. Built and shipped solo.}
+    \resumeSubItem{\href{https://github.com/PaoloJN/beacon}{Beacon --- Self-Hosted Error Tracking Platform}}
+      {Lightweight Sentry alternative: Python ingestion core and REST API (49 tests), React dashboard, Python and Node.js client SDKs, Docker builds, alerting.}
+    \resumeSubItem{\href{https://github.com/PaoloJN/openchess}{OpenChess --- Smart Chessboard Hardware}}
+      {Custom ESP32 PCB (KiCad) with 64 hall-effect sensors for piece detection, WS2812 LED matrix, OLED, and BLE app; C++ firmware (PlatformIO); plays online via Lichess.}
+    \resumeSubItem{\href{https://satgaze.com}{Satgaze --- Real-Time 3D Satellite Tracker}}
+      {Live positions of 24,000+ satellites via SGP4/TLE orbital propagation in the browser (Next.js, TypeScript, Three.js/WebGL).}
+    \resumeSubItem{\href{https://github.com/PaoloJN/youtube-ai-extension}{YouTube AI Extension --- Open Source}}
+      {Chat-with-any-video Chrome extension (React, Plasmo, OpenAI API); 665 GitHub stars.}
+  \resumeSubHeadingListEnd
+
+
+%-----------LEADERSHIP-----------------
+\section{Leadership \& Activities}
+  \resumeSubHeadingListStart
+    \resumeItemPlain{Co-Lead, AI Project Team, Raptors Who Code (Montgomery College), Feb 2024 -- Present; MC AI Club member.}
+  \resumeSubHeadingListEnd
+
+
+%--------SKILLS------------
+\section{Skills}
+  \resumeSubHeadingListStart
+    \item\small{
+      \textbf{Languages}{: Python, C/C++ (embedded), TypeScript/JavaScript, Java, SQL} \\
+      \textbf{Hardware \& Embedded}{: KiCad schematic \& PCB design, ESP32 (ESP-IDF/PlatformIO), ESP-NOW, BLE, Arduino, sensor integration (hall-effect, haptic), oscilloscopes, circuit prototyping, Fusion 360} \\
+      \textbf{Software}{: OpenCV, ROS, React, Next.js, Node.js, Docker, PostgreSQL, Git, Linux}
+    }
+  \resumeSubHeadingListEnd
+
+
+%-------------------------------------------
+\end{document}

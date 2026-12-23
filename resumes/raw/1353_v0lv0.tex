@@ -1,0 +1,287 @@
+\documentclass[10pt, letterpaper]{article}
+
+% Packages:
+\usepackage[
+    ignoreheadfoot, % set margins without considering header and footer
+    top=1 cm, % seperation between body and page edge from the top
+    bottom=1 cm, % seperation between body and page edge from the bottom
+    left=1.5 cm, % seperation between body and page edge from the left
+    right=1.5 cm, % seperation between body and page edge from the right
+    footskip=1.0 cm, % seperation between body and footer
+    % showframe % for debugging 
+]{geometry} % for adjusting page geometry
+\usepackage{titlesec} % for customizing section titles
+\usepackage{tabularx} % for making tables with fixed width columns
+\usepackage{array} % tabularx requires this
+\usepackage[dvipsnames]{xcolor} % for coloring text
+\definecolor{primaryColor}{RGB}{0, 0, 0} % define primary color
+\usepackage{enumitem} % for customizing lists
+\usepackage{fontawesome5} % for using icons
+\usepackage{amsmath} % for math
+\usepackage[
+    pdftitle={Daniel Jin's CV},
+    pdfauthor={Daniel Jin},
+    pdfcreator={LaTeX with RenderCV},
+    colorlinks=true,
+    urlcolor=primaryColor
+]{hyperref} % for links, metadata and bookmarks
+\usepackage[pscoord]{eso-pic} % for floating text on the page
+\usepackage{calc} % for calculating lengths
+\usepackage{bookmark} % for bookmarks
+\usepackage{lastpage} % for getting the total number of pages
+\usepackage{changepage} % for one column entries (adjustwidth environment)
+\usepackage{paracol} % for two and three column entries
+\usepackage{ifthen} % for conditional statements
+\usepackage{needspace} % for avoiding page brake right after the section title
+\usepackage{iftex} % check if engine is pdflatex, xetex or luatex
+
+% Ensure that generate pdf is machine readable/ATS parsable:
+\ifPDFTeX
+    \input{glyphtounicode}
+    \pdfgentounicode=1
+    \usepackage[T1]{fontenc}
+    \usepackage[utf8]{inputenc}
+    \usepackage{lmodern}
+\fi
+
+\usepackage{charter}
+
+% Some settings:
+\raggedright
+\AtBeginEnvironment{adjustwidth}{\partopsep0pt} % remove space before adjustwidth environment
+\pagestyle{empty} % no header or footer
+\setcounter{secnumdepth}{0} % no section numbering
+\setlength{\parindent}{0pt} % no indentation
+\setlength{\topskip}{0pt} % no top skip
+\setlength{\columnsep}{0.15cm} % set column separation
+\pagenumbering{gobble} % no page numbering
+
+\titleformat{\section}{\needspace{4\baselineskip}\bfseries\large}{}{0pt}{}[\vspace{1pt}\titlerule]
+
+\titlespacing{\section}{
+    % left space:
+    -1pt
+}{
+    % top space:
+    0.2 cm
+}{
+    % bottom space:
+    0.15 cm
+} % section title spacing
+
+\renewcommand\labelitemi{$\vcenter{\hbox{\small$\bullet$}}$} % custom bullet points
+\newenvironment{highlights}{
+    \begin{itemize}[
+        topsep=0.05 cm,
+        parsep=0.05 cm,
+        partopsep=0pt,
+        itemsep=0pt,
+        leftmargin=0 cm + 10pt
+    ]
+}{
+    \end{itemize}
+} % new environment for highlights
+
+
+\newenvironment{highlightsforbulletentries}{
+    \begin{itemize}[
+        topsep=0.10 cm,
+        parsep=0.10 cm,
+        partopsep=0pt,
+        itemsep=0pt,
+        leftmargin=10pt
+    ]
+}{
+    \end{itemize}
+} % new environment for highlights for bullet entries
+
+\newenvironment{onecolentry}{
+    \begin{adjustwidth}{
+        0 cm + 0.00001 cm
+    }{
+        0 cm + 0.00001 cm
+    }
+}{
+    \end{adjustwidth}
+} % new environment for one column entries
+
+\newenvironment{twocolentry}[2][]{
+    \onecolentry
+    \def\secondColumn{#2}
+    \setcolumnwidth{\fill, 4.5 cm}
+    \begin{paracol}{2}
+}{
+    \switchcolumn \raggedleft \secondColumn
+    \end{paracol}
+    \endonecolentry
+} % new environment for two column entries
+
+\newenvironment{threecolentry}[3][]{
+    \onecolentry
+    \def\thirdColumn{#3}
+    \setcolumnwidth{, \fill, 4.5 cm}
+    \begin{paracol}{3}
+    {\raggedright #2} \switchcolumn
+}{
+    \switchcolumn \raggedleft \thirdColumn
+    \end{paracol}
+    \endonecolentry
+} % new environment for three column entries
+
+\newenvironment{header}{
+    \setlength{\topsep}{0pt}\par\kern\topsep\centering\linespread{1.5}
+}{
+    \par\kern\topsep
+} % new environment for the header
+
+
+% save the original href command in a new command:
+\let\hrefWithoutArrow\href
+
+% new command for external links:
+
+
+\begin{document}
+    \newcommand{\AND}{\unskip
+        \cleaders\copy\ANDbox\hskip\wd\ANDbox
+        \ignorespaces
+    }
+    \newsavebox\ANDbox
+    \sbox\ANDbox{$|$}
+
+    \begin{header}
+        \fontsize{25 pt}{25 pt}\selectfont Daniel Jin
+
+        \vspace{4 pt}
+
+        \small
+        \mbox{New York, NY}%
+        \kern 5.0 pt%
+        \AND%
+        \kern 5.0 pt%
+        \mbox{\hrefWithoutArrow{mailto:[email redacted]}{[email redacted]}}%
+        \kern 5.0 pt%
+        \AND%
+        \kern 5.0 pt%
+        \mbox{\hrefWithoutArrow{tel:[phone redacted]}{[phone redacted]}}%
+        \kern 5.0 pt%
+        \AND%
+        \kern 5.0 pt%
+        \mbox{\hrefWithoutArrow{https://v0lv0.github.io}{\color{blue}\underline{v0lv0.github.io}}}%
+        \kern 5.0 pt%
+        \AND%
+        \kern 5.0 pt%
+        \mbox{\hrefWithoutArrow{https://linkedin.com/in/daniel-h-jin}
+                {\color{blue}\underline{linkedin.com/in/daniel-h-jin}}}%
+        \kern 5.0 pt%
+        \AND%
+        \kern 5.0 pt%
+        \mbox{\hrefWithoutArrow{https://github.com/v0lv0}{\color{blue}\underline{github.com/v0lv0}}}%
+    \end{header}
+
+    \section{Summary}
+    \begin{onecolentry}
+        Full-stack software engineer (1.5+ years) building web, backend, and LLM infrastructure for an AI financial research platform; NYU M.S. in Computer Science.
+    \end{onecolentry}
+
+    \section{Experience}
+        \begin{twocolentry}
+            {May 2025 – Present}
+            \textbf{Full-Stack Software Engineer}, \hrefWithoutArrow{https://terminal-x.ai}{\color{blue}\underline{Terminal X}} -- AI research platform for financial institutions
+        \end{twocolentry}
+
+        \vspace{0.10 cm}
+        \begin{onecolentry}
+            \begin{highlights}
+                \item Led a 4-engineer rewrite of the company's web app (Next.js, React, gRPC) and moved every user onto it in one cutover with no rollback needed; it serves enterprise clients on their own branded, SSO-enabled sites
+                \item Built the offline installer, local-LLM routing, egress monitoring, and per-client manifests that enable air-gapped on-prem deployments of the platform
+                \item Replaced LangChain with native provider SDKs and a multi-provider fallback layer, and built per-call LLM cost tracking by model, deployment, and client; reported spend now matches provider bills within 1\%
+                \item Built the LLM evaluation platform behind \href{https://terminal-x.ai/blog/introducing-var}{\color{blue}\underline{VaR}}, the company's published finance LLM benchmark (22 models, 259 graded runs), replacing a spreadsheet process for picking which model runs each pipeline step
+                \item Led the cleanup that made the production MySQL database nearly 7x smaller, moving caches and rarely-read data to S3 and dropping unused legacy tables
+                \item Cut compute cost \textasciitilde{}85\% for background workloads (evals, cleanup jobs) by moving them off GCP to Hetzner workers deployed with Argo CD
+                \item Improved Temporal workflow reliability with a timeout hierarchy, cancellation that propagates to running activities, compression for oversized payloads, and queue-jam alerts
+                \item Built ingestion pipelines for 10+ financial data sources (SEC filings, earnings calls, market and real-estate data) with data-freshness monitoring across all of them
+            \end{highlights}
+        \end{onecolentry}
+        \vspace{0.2 cm}
+
+        \begin{twocolentry}{
+            Jun 2024 – Aug 2024
+        }
+            \textbf{Product Management Intern}, Baidu -- Beijing\end{twocolentry}
+
+        \vspace{0.10 cm}
+        \begin{onecolentry}
+            \begin{highlights}
+                \item Designed and monitored the production integration of an LLM-powered natural-language-to-SQL BI product with Baidu's AppBuilder LLM platform, coordinating API contracts and rollout with engineering and data teams
+            \end{highlights}
+        \end{onecolentry}
+
+    \section{Skills}
+
+        \begin{onecolentry}
+            \textbf{Programming Languages:}  Java, Python, C, C++, OCaml, JavaScript, TypeScript, Go, SQL, \LaTeX
+        \end{onecolentry}
+        \vspace{0.08 cm}
+        \begin{onecolentry}
+            \textbf{Tools:} React, Next.js, Node.js, gRPC, Prisma, Temporal, MySQL, AWS, GCP, Kubernetes, Terraform, Argo CD, vLLM, Grafana, PyTorch, Flask, JUnit
+        \end{onecolentry}
+        \vspace{0.08 cm}
+        \begin{onecolentry}
+            \textbf{Specialized Skills:} Distributed Systems, LLM Infrastructure \& Evaluation, Machine Learning, NLP, Compiler Design, Formal Methods (Coq, L$\exists\forall$N; coursework)
+        \end{onecolentry}
+    \section{Education}
+        \begin{twocolentry}{Sep 2023 – May 2025}
+            \textbf{New York University} -- M.S. in Computer Science, Courant Institute (GPA: 3.632/4.0)
+        \end{twocolentry}
+        \vspace{0.10 cm}
+        \begin{twocolentry}{Sep 2019 – May 2023}
+            \textbf{Rutgers University} -- B.S. in Computer Science \& Math, great distinction (GPA: 3.727/4.0)
+        \end{twocolentry}
+
+    \section{Projects}
+        \begin{onecolentry}
+            \textbf{Transit-Driven Retail} — AI model predicting NYC retail vacancies using transit and crime data \hfill \textit{2024}
+        \end{onecolentry}
+        \vspace{0.05 cm}
+        \begin{onecolentry}
+            \textbf{MiniOO} (\href{https://github.com/v0lv0/minioo.git}{\color{blue}{github}}) — object-oriented language interpreter in OCaml with a static type checker \hfill \textit{2023}
+        \end{onecolentry}
+        \vspace{0.05 cm}
+        \begin{onecolentry}
+            \textbf{BMRSs for Phonological Analysis} (\href{https://github.com/rucll/bmrs}{\color{blue}{github}}) — presented at AMP 2022, UCLA \hfill \textit{2021–2023}
+        \end{onecolentry}
+
+    \section{Teaching}
+        \begin{twocolentry}
+            {Sep 2023 – May 2025}
+            \textbf{Data Structures Course Assistant}, New York University -- New York City, NY
+        \end{twocolentry}
+
+        \vspace{0.10 cm}
+        \begin{onecolentry}
+            \begin{highlights}
+                \item Developed unit testing tools using JUnit in Java and shell, used to grade 800+ students' assignments per semester
+            \end{highlights}
+        \end{onecolentry}
+
+        \vspace{0.2 cm}
+
+        \begin{twocolentry}
+            {Sep 2020 – May 2023}
+            \textbf{Intro to CS Head TA}, Rutgers University -- New Brunswick, NJ
+        \end{twocolentry}
+
+        \vspace{0.10 cm}
+        \begin{onecolentry}
+            \begin{highlights}
+                \item Designed recitation materials for a 1000+ student Java intro CS course; managed 30+ section leaders per semester
+            \end{highlights}
+        \end{onecolentry}
+    
+        
+        
+
+
+
+\end{document}

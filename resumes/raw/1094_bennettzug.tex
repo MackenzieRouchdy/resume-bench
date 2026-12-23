@@ -1,0 +1,235 @@
+%-------------------------
+% Resume in Latex
+% Author : Jake Gutierrez
+% Based off of: https://github.com/sb2nov/resume
+% License : MIT
+%------------------------
+
+\documentclass[letterpaper,10pt]{article}
+
+\usepackage{latexsym}
+\usepackage[empty]{fullpage}
+\usepackage{titlesec}
+\usepackage{marvosym}
+\usepackage[usenames,dvipsnames]{color}
+\usepackage{verbatim}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+\usepackage{fancyhdr}
+\usepackage[english]{babel}
+\usepackage{tabularx}
+\input{glyphtounicode}
+
+
+%----------FONT OPTIONS----------
+% sans-serif
+%\usepackage[sfdefault]{FiraSans}
+%\usepackage[sfdefault]{roboto}
+% \usepackage[sfdefault]{noto-sans}
+% \usepackage[default]{sourcesanspro}
+\usepackage[sfdefault]{inter}
+
+
+% serif
+% \usepackage{CormorantGaramond}
+% \usepackage{charter}
+
+
+\pagestyle{fancy}
+\fancyhf{} % clear all header and footer fields
+\fancyfoot{}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+
+% Adjust margins
+\addtolength{\oddsidemargin}{-0.5in}
+\addtolength{\evensidemargin}{-0.5in}
+\addtolength{\textwidth}{1in}
+\addtolength{\topmargin}{-.5in}
+\addtolength{\textheight}{1.0in}
+
+\urlstyle{same}
+
+\raggedbottom
+\raggedright
+\setlength{\tabcolsep}{0in}
+
+% Sections formatting
+\titleformat{\section}{
+  \vspace{-4pt}\scshape\raggedright\large
+}{}{0em}{}[\color{black}\titlerule \vspace{-5pt}]
+
+% Ensure that generate pdf is machine readable/ATS parsable
+
+%-------------------------
+% Custom commands
+\newcommand{\resumeItem}[1]{
+  \item\small{
+    {#1 \vspace{-2pt}}
+  }
+}
+
+\newcommand{\resumeSubheading}[4]{
+  \vspace{-2pt}\item
+    \begin{tabular*}{0.97\textwidth}[t]{l@{\extracolsep{\fill}}r}
+      \textbf{#1} & #2 \\
+      \textit{\small#3} & \textit{\small #4} \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+
+\usepackage{calc} % added
+\newcommand{\resumeSubSubheadingLeft}[2]{% % added
+\begin{description}[leftmargin=!,labelwidth=\widthof{\small\bfseries #1}]
+    \item[\small #1]{\textit{\small  #2}}
+\end{description}
+}
+
+\newcommand{\resumeSubSubheading}[2]{
+    \item
+    \begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
+      \textit{\small#1} & \textit{\small #2} \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeProjectHeading}[2]{
+    \item
+    \begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
+      \small#1 & #2 \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeSubItem}[1]{\resumeItem{#1}\vspace{-4pt}}
+
+\renewcommand\labelitemii{$\vcenter{\hbox{\tiny$\bullet$}}$}
+
+\newcommand{\resumeSubHeadingListStart}{\begin{itemize}[leftmargin=0.15in, label={}]}
+\newcommand{\resumeSubHeadingListEnd}{\end{itemize}}
+\newcommand{\resumeItemListStart}{\begin{itemize}}
+\newcommand{\resumeItemListEnd}{\end{itemize}\vspace{-5pt}}
+
+%-------------------------------------------
+%%%%%%  RESUME STARTS HERE  %%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+
+\begin{document}
+
+%----------HEADING----------
+
+\begin{center}
+    \textbf{\Huge \scshape Bennett Zug} \\ \vspace{1pt}
+    \small [phone redacted] $|$ \href{mailto:[email redacted]}{\underline{[email redacted]}} $|$ 
+    \href{https://www.linkedin.com/in/bennettzug/}{\underline{https://www.linkedin.com/in/bennettzug/}} $|$
+    \href{https://github.com/bennettzug}{\underline{https://github.com/bennettzug}}
+\end{center}
+
+
+%------------SUMMARY------------
+
+%\section{Summary}
+
+%-----------EDUCATION-----------
+\section{Education}
+  \resumeSubHeadingListStart
+      \resumeSubheading
+      {North Carolina State University}{August 2024 -- May 2026}
+      {B.S in Computer Science, Minor in Mathematics $|$ 3.6 GPA $|$ Magna Cum Laude}{Raleigh, NC}
+      \resumeSubSubheadingLeft% added <<<<<<<<<<<<<<<
+    	{Relevant Coursework:}{Automated Learning and Data Analysis, Mathematics of Scientific Computing, Operating Systems, Natural Language Processing, Software Engineering and AI}
+    \resumeSubheading
+      {Appalachian State University}{August 2022 -- May 2024}
+      {Studied Computer Science, Minor in Mathematics $|$ 3.9 GPA}{Boone, NC}
+      \resumeSubSubheadingLeft% added <<<<<<<<<<<<<<<
+    	{Relevant Coursework:}{Data Structures, Introduction to Theoretical Computer Science, Discrete Math, Linear Algebra}
+      
+    
+  \resumeSubHeadingListEnd
+
+
+%-----------PROJECTS-----------
+\section{Projects}
+
+         \resumeSubHeadingListStart
+     \resumeProjectHeading
+          {\textbf{\href{https://www.class-search.com}{\underline{class-search.com}}} $|$ \emph{Python, Flask, PyTorch, PostgreSQL}}{}
+          \resumeItemListStart
+          		\resumeItem{Developed a web application to search and discover relevant university courses by computing vector embeddings for over 30,000 gathered course descriptions from multiple institutions using PyTorch and pre-trained language models.}
+          		\resumeItem{Built a Flask backend to efficiently match user queries against the corpus of course embeddings by leveraging PostgreSQL with the pgvector extension for fast approximate nearest neighbor search.}
+          		\resumeItem{Designed an interactive frontend with dynamic content updates to provide a seamless user experience.}
+          		\resumeItem{Deployed the Flask web server to production using Gunicorn and Nginx, ensuring high availability and sub-200ms search latency through optimized vector search without external API calls.}
+
+         \resumeItemListEnd
+    \resumeSubHeadingListEnd
+    \resumeSubHeadingListStart
+\resumeProjectHeading
+{\textbf{AI Redaction Service (Bandwidth)} $|$ \emph{React, Flask, Python, Microsoft Presidio, AWS Bedrock, Docker}}{}
+\resumeItemListStart
+\resumeItem{Built an MVP PII redaction pipeline for Bandwidth, a CPaaS company, to automatically scrub sensitive information from call transcripts before storage or downstream use.}
+\resumeItem{Designed a layered detection system combining Microsoft Presidio regex rules for structured PII and an AWS Bedrock LLM pass for context-dependent PII, replacing identified data with standardized \texttt{[REDACTED\_<PII>]} tokens.}
+\resumeItem{Architected the solution as Docker containerized microservices coordinated by a Flask API layer, deployed on AWS ECS, with a React frontend supporting text input, file upload, and per-category redaction configuration.}
+\resumeItem{Achieved 80\%+ redaction accuracy across 13 PII categories including phone numbers, SSNs, credit cards, and names, validated through unit, acceptance, and end-to-end integration testing.}
+\resumeItemListEnd
+\resumeSubHeadingListEnd
+
+    
+ \resumeSubHeadingListStart
+\resumeProjectHeading
+{\textbf{Automated GitHub Issue Labeling} $|$ \emph{Python, Transformers, LLM Prompting, DistilBERT, LoRA}}{}
+\resumeItemListStart
+\resumeItem{Designed and evaluated an NLP system to automatically label GitHub issues (bug, enhancement, question) using both fine-tuned transformer models and LLM-based prompt engineering.}
+\resumeItem{Led LLM prompting and evaluation, comparing prompt-based classification against fine-tuned DistilBERT models in terms of F1 score, stability, latency, and deployment cost.}
+\resumeItem{Demonstrated that a fine-tuned DistilBERT model outperformed LLM-based labeling while avoiding external API calls, achieving F1 $>$0.93 on manually labeled issues.}
+\resumeItem{Analyzed failure modes of LLM classifiers, including sensitivity to wording and inconsistent label assignments, motivating the use of smaller, locally deployable models.}
+\resumeItemListEnd
+\resumeSubHeadingListEnd
+
+	
+
+%-----------EXPERIENCE-----------
+\section{Experience}
+  \resumeSubHeadingListStart
+
+    \resumeSubheading
+      {Information Technology Assistant}{Summers, 2018--2023}
+      {St Timothy's School}{Raleigh, NC}
+      \resumeItemListStart
+        \resumeItem{Managed online accounts and prepared education hardware for over 550 students and 100 faculty members.}
+        \resumeItem{Demonstrated strong problem-solving abilities by independently troubleshooting and resolving technology issues reported by staff while providing clear guidance.}
+        \resumeItem{Grew into a leadership role over successive summers by proactively identifying process improvements to enhance overall technology support efficiency.}
+      \resumeItemListEnd
+      
+
+    \resumeSubheading
+      {Youth Coach and Event Belayer}{October 2021 -- January 2023}
+      {Triangle Rock Club}{Raleigh, NC}
+      \resumeItemListStart
+        \resumeItem{Effectively communicated safety instructions and climbing techniques to youth and adult climbers in a clear and engaging manner to ensure a secure and enjoyable experience.}
+        \resumeItem{Managed after-school youth programs by coordinating activities, delegating tasks to staff, and ensuring a structured yet fun experience for participants.}
+      \resumeItemListEnd
+
+  \resumeSubHeadingListEnd
+
+
+
+
+
+%-----------TECHNICAL SKILLS-----------
+
+
+\section{Technical Skills}
+\begin{itemize}[leftmargin=0.15in, label={}]
+\small{\item{
+\textbf{Languages}{: Python, Java, JavaScript, SQL, HTML/CSS, \LaTeX} \\
+
+\textbf{Frameworks / Libraries}{: React, Tailwind CSS, shadcn/ui, Spring Boot, Flask, PyTorch, NumPy, Pandas} \\
+
+\textbf{ML / NLP}{: Transformers, LLM Prompting \& Evaluation, DistilBERT, LoRA, t-SNE, Vector Embeddings} \\
+
+\textbf{Tools / Platforms}{: Git, GitHub, PostgreSQL (pgvector), Weights \& Biases, VS Code}
+}}
+\end{itemize}
+
+
+
+%-------------------------------------------
+\end{document}

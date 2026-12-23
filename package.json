@@ -3,7 +3,7 @@
   "version": "0.1.0",
   "private": true,
   "type": "module",
-  "description": "Benchmark your software engineering CV against 1,000 real public CVs using an agentic AI recruiter powered by OpenAI Codex SDK.",
+  "description": "Benchmark your software engineering CV against 1,704 real public CVs using an agentic AI recruiter powered by OpenAI Codex SDK.",
   "scripts": {
     "cli": "tsx src/cli.ts",
     "web": "tsx src/server.ts",

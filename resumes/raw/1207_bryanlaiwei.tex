@@ -1,0 +1,287 @@
+\documentclass[10pt, letterpaper]{article}
+
+% Packages:
+\usepackage[
+ignoreheadfoot,
+top=0.65 cm,
+bottom=0.75 cm,
+left=1.4 cm,
+right=1.4 cm,
+footskip=1.0 cm
+]{geometry}
+\usepackage{titlesec}
+\usepackage{tabularx}
+\usepackage{array}
+\usepackage[dvipsnames]{xcolor}
+\definecolor{primaryColor}{RGB}{0,0,0}
+\usepackage{enumitem}
+\usepackage{fontawesome5}
+\usepackage{amsmath}
+\usepackage[
+    pdftitle={Bryan Wei's Resume},
+    pdfauthor={Bryan Wei},
+    pdfcreator={LaTeX with RenderCV},
+    colorlinks=true,
+    urlcolor=primaryColor
+]{hyperref}
+\usepackage[pscoord]{eso-pic}
+\usepackage{calc}
+\usepackage{bookmark}
+\usepackage{lastpage}
+\usepackage{changepage}
+\usepackage{paracol}
+\usepackage{ifthen}
+\usepackage{needspace}
+\usepackage{iftex}
+
+% ATS-safe PDF
+\ifPDFTeX
+  \input{glyphtounicode}
+  \pdfgentounicode=1
+  \usepackage[T1]{fontenc}
+  \usepackage[utf8]{inputenc}
+  \usepackage{sourcesanspro}
+\else
+  % XeTeX/LuaTeX (e.g. Tectonic): load the same font via fontspec so the
+  % layout matches pdfLaTeX/Overleaf
+  \usepackage{sourcesanspro}
+  % ATS: turn off common ligatures (ff, fi, fl) in Latin Modern so text
+  % extraction reads "offices", not one ligature character. The format
+  % preloads Latin Modern, so drop the cached fonts to make them reload.
+  \def\UnicodeFontTeXLigatures{mapping=tex-text;-liga;}
+  \input{tulmr.fd}
+  \makeatletter
+  \@for\ser@:={m,b,bx}\do{\@for\shp@:={n,it,sl,sc}\do{%
+    \@for\siz@:={5,6,7,8,9,10,10.95,12,14.4,17.28,20.74,24.88,25}\do{%
+      \expandafter\let\csname TU/lmr/\ser@/\shp@/\siz@\endcsname\relax}}}
+  \makeatother
+\fi
+
+
+% Global layout
+\raggedright
+\AtBeginEnvironment{adjustwidth}{\partopsep0pt}
+\pagestyle{empty}
+\setcounter{secnumdepth}{0}
+\setlength{\parindent}{0pt}
+\setlength{\topskip}{0pt}
+\setlength{\columnsep}{0.15cm}
+\pagenumbering{gobble}
+
+\titleformat{\section}{\needspace{4\baselineskip}\bfseries\large}{}{0pt}{}[\vspace{1pt}\titlerule]
+\titlespacing{\section}{-1pt}{0.25 cm}{0.2 cm}
+
+\renewcommand\labelitemi{$\vcenter{\hbox{\small$\bullet$}}$}
+
+\newenvironment{highlights}{
+    \begin{itemize}[
+        topsep=0.10 cm,
+        parsep=0.10 cm,
+        partopsep=0pt,
+        itemsep=0pt,
+        leftmargin=10pt
+    ]
+}{
+    \end{itemize}
+}
+
+\newenvironment{onecolentry}{
+    \begin{adjustwidth}{0.00001cm}{0.00001cm}
+}{
+    \end{adjustwidth}
+}
+
+\newenvironment{twocolentry}[2][]{
+    \onecolentry
+    \def\secondColumn{#2}
+    \begin{tabular*}{\linewidth}{@{}l@{\extracolsep{\fill}}r@{}}
+}{
+    & \secondColumn
+    \end{tabular*}
+    \endonecolentry
+}
+
+% Experience entry (fixed layout)
+\newenvironment{experienceentry}[4]{
+    \begin{onecolentry}
+    \begin{tabularx}{\linewidth}{@{}X r@{}}
+        \textbf{#1} & #4 \\
+        \textit{#2} & \textit{#3} \\
+    \end{tabularx}
+    \end{onecolentry}
+}{}
+
+\newenvironment{header}{
+    \setlength{\topsep}{0pt}\centering\linespread{1.5}
+}{
+    \par
+}
+
+\begin{document}
+
+\newcommand{\AND}{\unskip\cleaders\copy\ANDbox\hskip\wd\ANDbox\ignorespaces}
+\newsavebox\ANDbox
+\sbox\ANDbox{$|$}
+
+% Optically center the page: less space above than below (2:3)
+\vspace*{\stretch{2}}
+
+{\centering
+{\fontsize{25 pt}{25 pt}\selectfont \textbf{Bryan Wei}}\par
+\vspace{0.20 cm}
+\href{tel:[phone redacted]}{[phone redacted]}\hspace{0.20cm}$|$\hspace{0.20cm}\href{mailto:[email redacted]}{[email redacted]}\hspace{0.20cm}$|$\hspace{0.20cm}\href{https://bryanwei.com/}{bryanwei.com}\hspace{0.20cm}$|$\hspace{0.20cm}\href{https://www.linkedin.com/in/bryanlaiwei/}{linkedin.com/in/bryanlaiwei}\hspace{0.20cm}$|$\hspace{0.20cm}\href{https://github.com/bryanlaiwei}{github.com/bryanlaiwei}\par
+}
+
+% ================= Education =================
+\section{Education}
+\vspace{0.10 cm}
+
+\begin{twocolentry}{\textit{Sep 2024 -- Apr 2029}}
+\textbf{University of Waterloo}, \textit{Bachelor of Computer Science, Honours Computer Science, Co-op}
+
+\end{twocolentry}
+
+% ================= Experience =================
+\section{Experience}
+\vspace{0.10 cm}
+
+\begin{experienceentry}
+{Full Stack Developer}
+{Workplace Safety and Insurance Board}
+{Waterloo, ON}
+{\textit{Sep 2026 -- Dec 2026}}
+\end{experienceentry}
+
+\vspace{0.10 cm}
+
+\begin{onecolentry}
+\begin{highlights}
+\item Developed a \textbf{multi-domain LLM platform} that turns claims policy documents into decision rules \textbf{3x faster}, with semantic rule-conflict detection and lost-edit prevention via \textbf{ETag-guarded optimistic concurrency} in \textbf{Cosmos DB}
+\item Designed an \textbf{LLM agent} on \textbf{Azure OpenAI} that adjudicates claims against version-pinned policy rules \textbf{within 3 points} of inter-reviewer agreement, with \textbf{hallucinated-citation guardrails}
+\item Built a \textbf{Next.js and FastAPI wayfinding app} guiding \textbf{3,500+ employees} across \textbf{8 offices} during return-to-office surges, with multi-floor \textbf{A* routing} between QR checkpoints and concurrency-safe, idempotent writes in \textbf{PostgreSQL}
+\item Engineered a \textbf{multithreaded TypeScript test-data engine} that writes schema-configurable synthetic datasets to SQL files and Microsoft Fabric tables, cutting 1-million-row generation time by \textbf{65\% (20s to 7s)}
+\end{highlights}
+\end{onecolentry}
+
+\vspace{0.15 cm}
+
+\begin{experienceentry}
+{Software Developer}
+{Waterloo Reality Labs}
+{Waterloo, ON}
+{\textit{Sep 2026 -- Present}}
+\end{experienceentry}
+
+\vspace{0.10 cm}
+
+\begin{onecolentry}
+\begin{highlights}
+\item Developed a \textbf{few-shot Siamese network} using \textbf{PyTorch triplet loss} that recognizes new hand gestures from only 1--3 reference clips at up to \textbf{98\% accuracy}, deployed via \textbf{ONNX} for in-engine inference in \textbf{Unity}
+\item Built a \textbf{real-time Python signal-processing pipeline} that rates hand-gesture effort on a normalized 0--1 scale from kinematic features (joint velocity, snap, movement time), achieving \textbf{93\% ranking accuracy} across effort levels
+\end{highlights}
+\end{onecolentry}
+
+\vspace{0.15 cm}
+
+\begin{experienceentry}
+{Software Developer}
+{Traces (acquired by Vercel)}
+{Toronto, ON}
+{\textit{May 2026 -- Aug 2026}}
+\end{experienceentry}
+
+\vspace{0.10 cm}
+
+\begin{onecolentry}
+\begin{highlights}
+\item Built core features for Traces, a \textbf{developer platform} used by \textbf{100+ organizations} to capture, share, and continue AI coding-agent sessions across tools and teams
+
+\item Implemented \textbf{TypeScript data ingestion adapters} for \textbf{14+ coding agents}, handling local session discovery, content parsing, and \textbf{schema normalization} across JSONL files, SQLite databases, and cloud-backed session stores
+
+\item Engineered a \textbf{subagent discovery pipeline} that links spawned subagents to parent sessions for \textbf{8+ agents} with \textbf{97\% accuracy}, preserving lineage across local indexing, API surfaces, remote sync, and \textbf{Convex} storage
+
+\item Developed \textbf{token usage tracking} for \textbf{8+ agents} at \textbf{99\% accuracy}, mapping agent-specific per-API-call and session-level usage into shared schemas, with CLI sync and persistence in \textbf{Convex} and \textbf{ClickHouse}
+
+\item Designed a \textbf{provider-neutral ingestion service} on Convex for cloud-agent session capture, spanning polling, webhook, and streaming interfaces, with \textbf{concurrent job processing} and \textbf{idempotent persistence}
+\end{highlights}
+\end{onecolentry}
+
+% ================= Awards =================
+\section{Projects}
+\vspace{0.10 cm}
+
+
+\begin{onecolentry}
+    \textbf{StickDrift}\hspace{0.15cm}\href{https://github.com/bryanlaiwei/StickDrift}{\faGithub}\hspace{0.15cm}\href{https://www.youtube.com/watch?v=d01z2tL992U}{\faYoutube}\hspace{0.20cm}$|$\hspace{0.20cm}\textit{Python, TypeScript, React, three.js, FastAPI, PostgreSQL, PyTorch}
+\end{onecolentry}
+
+\vspace{0.10 cm}
+
+\begin{onecolentry}
+\begin{highlights}
+\item Developed a \textbf{movement disorder monitoring platform} for seniors, where senior-oriented controller games capture joystick and accelerometer data to detect early signs of movement disorders with machine learning
+\item Trained a \textbf{PyTorch temporal convolutional network} on joystick and accelerometer time series to detect tremor, stroke, and Parkinson's movement patterns with \textbf{96\% accuracy}, feeding pattern scores into a caregiver dashboard
+\end{highlights}
+\end{onecolentry}
+
+\vspace{0.15 cm}
+
+\begin{onecolentry}
+    \textbf{Contour}\hspace{0.15cm}\href{https://github.com/bryanlaiwei/Contour}{\faGithub}\hspace{0.15cm}\href{https://contourmaps.vercel.app}{\faGlobe}\hspace{0.20cm}$|$\hspace{0.20cm}\textit{TypeScript, React, Node.js, PostgreSQL, SQLite, OpenAI API}
+\end{onecolentry}
+
+\vspace{0.10 cm}
+
+\begin{onecolentry}
+\begin{highlights}
+\item Built a \textbf{project visualization platform} that automatically transforms teammates' GitHub activity and coding-agent sessions into one interactive project map, piecing together work scattered across tools and devices
+\item Engineered \textbf{GitHub webhook} ingestion for PRs, reviews, and CI runs, plus a local collector that \textbf{incrementally syncs} coding-agent sessions via \textbf{SQLite} checkpoints, cutting re-uploads by \textbf{99\%} and making rescans \textbf{3.6x faster}
+\item Designed an \textbf{asynchronous event-processing pipeline} on \textbf{pg-boss} that serializes processing per project, merging concurrent webhook and local-collector events into the live map organized by the \textbf{OpenAI~API}, with \textbf{0\% duplicates}
+\end{highlights}
+\end{onecolentry}
+
+
+
+% ================= Skills =================
+\section{Skills}
+\vspace{0.10 cm}
+
+\begin{onecolentry}
+\textbf{Languages}\textbf{:} Python, TypeScript, JavaScript, Java, C\#, C++, C, SQL, Bash, PowerShell
+\end{onecolentry}
+
+\vspace{0.10 cm}
+
+\begin{onecolentry}
+\textbf{Frameworks:} React, Next.js, React Native, three.js, Node.js, Express, FastAPI, Spring Boot, PyTorch, REST APIs
+\end{onecolentry}
+
+\vspace{0.10 cm}
+
+\begin{onecolentry}
+\textbf{Tools \& DBs:} Git, Linux, AWS, Azure, Unity, Bun, PostgreSQL, MySQL, SQLite, MongoDB, ClickHouse, Convex
+\end{onecolentry}
+
+% \vspace{0.10 cm}
+
+% \begin{onecolentry}
+% \textbf{Tools \& Platforms:} Bun, Git, GitHub, Linux, Amazon Web Services, Postman, Axios
+% \end{onecolentry}
+
+% ================= Awards =================
+% \section{Certifications}
+% \vspace{0.10 cm}
+
+% \begin{twocolentry}{\textit{May 2025}}
+% \textbf{AWS Certified Cloud Practitioner}, Amazon Web Services (AWS)
+% \end{twocolentry}
+
+% \vspace{0.15 cm}
+
+% \begin{twocolentry}{\textit{May 2025}}
+% \textbf{SQL for Data Science}, University of California, Davis
+% \end{twocolentry}
+
+\vspace*{\stretch{3}}
+
+\end{document}

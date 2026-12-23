@@ -1,0 +1,194 @@
+
+\documentclass[letterpaper,11pt]{article}
+\usepackage{latexsym}
+\usepackage[empty]{fullpage}
+\usepackage{titlesec}
+\usepackage{marvosym}
+\usepackage[usenames,dvipsnames]{color}
+\usepackage{verbatim}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+\usepackage{fancyhdr}
+\usepackage[english]{babel}
+\usepackage{tabularx}
+\input{glyphtounicode}
+
+
+%----------FONT OPTIONS----------
+% \usepackage[sfdefault]{FiraSans}
+% \usepackage[sfdefault]{roboto}
+% \usepackage[sfdefault]{noto-sans}
+% \usepackage[default]{sourcesanspro}
+
+% serif
+ %\usepackage{CormorantGaramond}
+% \usepackage{charter}
+\pagestyle{fancy}
+\fancyhf{} % clear all header and footer fields
+\fancyfoot{}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+
+% Adjust margins
+\addtolength{\oddsidemargin}{-0.95in}
+\addtolength{\evensidemargin}{-0.95in}
+\addtolength{\textwidth}{1.9in}
+\addtolength{\topmargin}{-0.9in}
+\addtolength{\textheight}{12in}
+
+\urlstyle{same}
+
+\raggedbottom
+\raggedright
+\setlength{\tabcolsep}{0in}
+
+% Sections formatting
+\titleformat{\section}{
+  \vspace{-5pt}\scshape\raggedright\large
+}{}{0em}{}[\color{black}\titlerule \vspace{-5pt}]
+
+% Ensure that generate pdf is machine readable/ATS parsable
+\pdfgentounicode=1
+
+%-------------------------
+% Custom commands
+\newcommand{\resumeItem}[1]{
+  \item\small{
+    {#1 \vspace{-2pt}}
+  }
+}
+
+\newcommand{\resumeSubheading}[4]{
+  \vspace{-2pt}\item
+    \begin{tabular*}{0.97\textwidth}[t]{l@{\extracolsep{\fill}}r}
+      \textbf{#1} & #2 \\
+      \textit{\small#3} & \textit{\small #4} \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeSubSubheading}[2]{
+    \item
+    \begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
+      \textit{\small#1} & \textit{\small #2} \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeProjectHeading}[2]{
+    \item
+    \begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
+      \small#1 & #2 \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeSubItem}[1]{\resumeItem{#1}\vspace{-4pt}}
+
+\renewcommand\labelitemii{$\vcenter{\hbox{\tiny$\bullet$}}$}
+
+\newcommand{\resumeSubHeadingListStart}{\begin{itemize}[leftmargin=0.15in, label={}]}
+\newcommand{\resumeSubHeadingListEnd}{\end{itemize}}
+\newcommand{\resumeItemListStart}{\begin{itemize}}
+\newcommand{\resumeItemListEnd}{\end{itemize}\vspace{-5pt}}
+
+\newcommand{\resumeEducationSingleLine}[3]{
+  \item
+  \begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
+    \textbf{#1} — \small #2 & \textit{\small #3} \\
+  \end{tabular*}\vspace{-7pt}
+}
+
+%-------------------------------------------
+%%%%%%  RESUME STARTS HERE  %%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+
+\begin{document}
+
+\begin{center}
+    {\Huge \textbf{Saagar Racharla}} \\ \vspace{0.5pt}
+    \small [phone redacted] $|$ \href{mailto:[email redacted]}{\underline{[email redacted]}} $|$ 
+    \href{https://linkedin.com/in/saagarrac}{\underline{linkedin.com/in/saagarrac}} $|$
+    \href{https://github.com/saagarracharla}{\underline{github.com/saagarracharla}}
+\end{center}
+\vspace{-28pt}
+
+
+%-----------EDUCATION-----------
+\section{Education}
+\resumeSubHeadingListStart
+  \resumeSubheading
+    {McMaster University, B.A.Sc. Computer Science}{Apr 2026}
+    {}{}
+\resumeSubHeadingListEnd
+\vspace{-28pt}
+  
+%-----------PROGRAMMING SKILLS-----------
+\section{Technical Skills}
+ \begin{itemize}[leftmargin=0.15in, label={}]
+    \small{\item{
+     \textbf{Languages}{: Python, Java, C, SQL, JavaScript, R, Haskell, Bash} \\
+     \textbf{Frameworks}{: React, Next. js, Express, Node.js, Flask, JUnit,} \\
+     \textbf{Cloud \& Infrastructure}{: AWS, GCP, Azure, Docker} \\
+     \textbf{Data \& Analytics}{: Pandas, NumPy, MongoDB, Power BI, Adobe Analytics, Tableau, DAX} \\
+     \textbf{Developer Tools}{: Git, VS Code, MobaXterm, Postman} \\
+    }}
+ \end{itemize}
+ \vspace{-20pt}
+%-----------EXPERIENCE-----------
+\section{Experience}
+  \resumeSubHeadingListStart
+        \resumeSubheading
+            {Solution Architect Intern \,|\, \href{https://github.com/saagarracharla/aws-retail-clickstream-ai-personalization-chatbot}{\underline{AWS Retail Clickstream AI Personalization}}}
+            {May 2025 -- Aug 2025}
+            {Amazon Web Services}{Toronto, ON}
+        \resumeItemListStart
+            \resumeItem{Built a production-ready AWS pipeline ingesting real-time clickstream data to generate AI-driven customer personas.}
+            \resumeItem{Owned the solution end-to-end by conducting customer discovery, defining requirements, and designing system architecture diagrams prior to implementation, ensuring alignment with customer needs and internal stakeholders.}
+            \resumeItem{Optimized backend performance and infrastructure coststhrough serverless-first design and containerized frontend deployments on ECS Fargate, achieving sub-200ms API latency and 60\% cost reduction.}
+        \resumeItemListEnd
+    \resumeSubheading
+      {Data Engineering Intern}{Jul 2024 -- Dec 2024}
+      {Scotiabank}{Toronto, ON}
+      \resumeItemListStart
+        \resumeItem{Improved internal search accuracy and user engagement by 15\% by building Python-based monitoring scripts over MongoDB keyword search data.}
+        \resumeItem{Reduced query processing time by 30\% by optimizing data pipelines across GCP and on-prem databases using Apache, SQL, and Python via MobaXterm.}
+        \resumeItem{Increased reporting accuracy and insights by 20\% by developing a pipeline and Power BI to extract and analyze organic social media metrics using the Facebook/Instagram Graph API.}
+      \resumeItemListEnd
+      
+    \resumeSubheading
+      {Digital Product Manager Intern}{Jan 2024 -- Apr 2024}
+      {ScotiaDigital (Scotiabank)}{Toronto, ON}
+      \resumeItemListStart
+        \resumeItem{Spearheaded the optimization of deposit emails, resulting in a 7\% increase in new account sales, by creating new designs, CTAs, tracking metrics, and developing a confluence page for streamlined updates across the bank.}
+        \resumeItem{Enhanced Scotiabank’s app/website, leading to a 15\% growth in user engagement, by implementing new native direct deposit/void cheque screens, and improving CTA metrics tracking through screen render management.}
+        \resumeItem{Pioneered early-stage development of a solution for new account customers, enabling instant download of direct deposit information without waiting for a physical card activation.}
+        \resumeItem{Utilized Adobe Analytics, PowerBi, and Tableau to identify KPIs that indicated a loss of over 200,000 potential customer accounts.}
+    \resumeItemListEnd
+
+
+  \resumeSubHeadingListEnd
+
+%-----------PROJECTS-----------
+\section{Projects}
+    \resumeSubHeadingListStart  
+        \resumeProjectHeading
+            {\textbf{\href{https://github.com/saagarracharla/Vestia_The-Retail-Experience-Platform_RXM}{\underline{Vestia — Smart Retail Experience Platform}}} $|$ \emph{AWS, Lambda, API Gateway, DynamoDB, S3, Next.js, TypeScript}}{}
+            \resumeItemListStart
+                \resumeItem{Designed \& implemented a production-grade, event-sourced serverless architecture enabling smart fitting rooms to request sizes/colors and receive real-time staff fulfillment updates.}
+                \resumeItem{Built REST APIs with API Gateway and 8+ AWS Lambda functions to manage session state, request lifecycles, and AI-powered product recommendations.}
+                \resumeItem{Modeled DynamoDB using composite keys and dual-record patterns to support efficient kiosk and staff dashboard queries at scale.}\resumeItem{Implemented an ML-style recommendation engine leveraging compatibility scoring (article type, color, gender) with sub-second response times.}
+            \resumeItemListEnd
+        \resumeProjectHeading
+            {\textbf{\href{https://devpost.com/software/chainedsimple}{\underline{ChainedSimple — Blockchain KYC Platform}}} $|$ \emph{Flask, Blockchain, Python, Cohere AI}}{}
+            \resumeItemListStart
+                \resumeItem{Built a blockchain-backed document verification platform enabling tamper-proof financial document sharing for KYC compliance.}\resumeItem{Integrated Cohere AI to analyze uploaded financial documents and extract insights for verification workflows.}
+                \resumeItem{Minted NFTs via the Verbwire API to securely bind documents to wallet addresses, ensuring data integrity and auditability.}
+            \resumeItemListEnd
+        \resumeProjectHeading
+            {\textbf{\href{https://github.com/saagarracharla/DigitalVinyl-Lyrics}{\underline{Digital Vinyl — Spotify Karaoke Player}}} $|$ \emph{Python, Flask, JavaScript, Spotify API, LRCLib}}{}
+            \resumeItemListStart
+                \resumeItem{Developed a real-time Spotify player with millisecond-accurate, word-synced lyrics using Web Playback SDK and LRCLib.}
+                \resumeItem{Designed a circular, touch-optimized UI for vinyl-style displays with gesture-based seeking and live playback updates.}
+                \resumeItem{Implemented automatic playlist queueing, token management, and seamless playback transfer between devices.}
+            \resumeItemListEnd
+            \resumeSubHeadingListEnd
+%-------------------------------------------
+\end{document}

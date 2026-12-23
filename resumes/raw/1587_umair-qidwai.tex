@@ -1,0 +1,226 @@
+% !TeX root = resume.tex
+%-------------------------
+% Resume in Latex
+% Author : Umair Qidwai
+%------------------------
+
+\documentclass[letterpaper,11pt]{article}
+
+\usepackage{latexsym}
+\usepackage[empty]{fullpage}
+\usepackage{titlesec}
+\usepackage{marvosym}
+\usepackage[usenames,dvipsnames]{color}
+\usepackage{verbatim}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+\usepackage{fancyhdr}
+\usepackage[english]{babel}
+\usepackage{tabularx}
+\usepackage{iftex}
+\ifPDFTeX
+  \input{glyphtounicode}
+\fi
+
+
+%----------FONT OPTIONS----------
+% sans-serif
+% \usepackage[sfdefault]{FiraSans}
+% \usepackage[sfdefault]{roboto}
+% \usepackage[sfdefault]{noto-sans}
+% \usepackage[default]{sourcesanspro}
+
+% serif
+% \usepackage{CormorantGaramond}
+% \usepackage{charter}
+
+
+\pagestyle{fancy}
+\fancyhf{} % clear all header and footer fields
+\fancyfoot{}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+
+% Adjust margins
+\addtolength{\oddsidemargin}{-0.5in}
+\addtolength{\evensidemargin}{-0.5in}
+\addtolength{\textwidth}{1in}
+\addtolength{\topmargin}{-.5in}
+\addtolength{\textheight}{1.0in}
+
+\urlstyle{same}
+
+\raggedbottom
+\raggedright
+\setlength{\tabcolsep}{0in}
+
+% Sections formatting
+\titleformat{\section}{
+  \vspace{-4pt}\scshape\raggedright\large
+}{}{0em}{}[\color{black}\titlerule \vspace{-5pt}]
+
+% Ensure that generate pdf is machine readable/ATS parsable
+\ifPDFTeX
+  \pdfgentounicode=1
+\fi
+
+%-------------------------
+% Custom commands
+\newcommand{\resumeItem}[1]{
+  \item\small{
+    {#1 \vspace{-2pt}}
+  }
+}
+
+\newcommand{\resumeSubheading}[4]{
+  \vspace{-2pt}\item
+    \begin{tabular*}{0.97\textwidth}[t]{l@{\extracolsep{\fill}}r}
+      \textbf{#1} & #2 \\
+      \textit{\small#3} & \textit{\small #4} \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeSubSubheading}[2]{
+    \item
+    \begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
+      \textit{\small#1} & \textit{\small #2} \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeProjectHeading}[2]{
+    \item
+    \begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
+      \small#1 & #2 \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeSubItem}[1]{\resumeItem{#1}\vspace{-4pt}}
+
+\renewcommand\labelitemii{$\vcenter{\hbox{\tiny$\bullet$}}$}
+
+\newcommand{\resumeSubHeadingListStart}{\begin{itemize}[leftmargin=0.15in, label={}]}
+\newcommand{\resumeSubHeadingListEnd}{\end{itemize}}
+\newcommand{\resumeItemListStart}{\begin{itemize}}
+\newcommand{\resumeItemListEnd}{\end{itemize}\vspace{-5pt}}
+
+%-------------------------------------------
+%%%%%%  RESUME STARTS HERE  %%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+
+\begin{document}
+
+%----------HEADING----------
+% \begin{tabular*}{\textwidth}{l@{\extracolsep{\fill}}r}
+%   \textbf{\href{http://umairqidwai.com/}{\Large Umair Qidwai}} & Email : \href{mailto:[email redacted]}{[email redacted]}\\
+%   \href{http://umairqidwai.com/}{http://www.umairqidwai.com} & Mobile : [phone redacted] \\
+% \end{tabular*}
+
+\begin{center}
+    \textbf{\Huge \scshape Umair Qidwai} \\ \vspace{1pt}
+    \small \href{tel:[phone redacted]}{\underline{[phone redacted]}} $|$ \href{mailto:[email redacted]}{\underline{[email redacted]}} $|$ 
+    \href{https://linkedin.com/in/umair-qidwai}{\underline{linkedin.com/in/umair-qidwai}} $|$
+    \href{https://github.com/umair-qidwai}{\underline{github.com/umair-qidwai}} $|$
+    \href{https://umairqidwai.com/}{\underline{umairqidwai.com}}
+\end{center}
+
+
+%-----------EDUCATION-----------
+\section{Education}
+  \resumeSubHeadingListStart
+    \resumeSubheading
+      {The Ohio State University}{Columbus, OH}
+      {Bachelor of Science in Computer Science \& Engineering}{Expected Dec. 2027}
+      \resumeItemListStart
+        \resumeItem{Honors Engineering Program \textbar{}\ GPA: 3.9/4.0}
+        \resumeItem{\textbf{Relevant Coursework:} Data Structures \& Algorithms; Software Development \& Design (Java); Low-Level Programming (C/Assembly); Operating Systems and Database Systems (in progress)}
+      \resumeItemListEnd
+  \resumeSubHeadingListEnd
+
+
+%-----------EXPERIENCE-----------
+\section{Experience}
+  \resumeSubHeadingListStart
+
+% -----------Multiple Positions Heading-----------
+%    \resumeSubSubheading
+%     {Software Engineer I}{Oct 2014 - Sep 2016}
+%     \resumeItemListStart
+%        \resumeItem{Apache Beam}
+%          {Apache Beam is a unified model for defining both batch and streaming data-parallel processing pipelines}
+%     \resumeItemListEnd
+%    \resumeSubHeadingListEnd
+%-------------------------------------------
+
+    \resumeSubheading
+      {Software Engineering Intern}{Aug. 2026 -- Present}
+      {Wahed}{Remote}
+      \resumeItemListStart
+        \resumeItem{Built iWaqf, a full-stack platform that helps users create and fund charitable endowments, on a four-intern team}
+        \resumeItem{Implemented user validation, Stripe payments, endowment-creation workflows, and a legacy database migration; deployed a test release ahead of public launch}
+      \resumeItemListEnd
+
+    \resumeSubheading
+      {Software Engineering Co-op}{May 2026 -- Aug. 2026}
+      {American Honda Motor}{Raymond, OH} 
+      \resumeItemListStart
+        \resumeItem{Centralized two scheduled Python pipelines on a shared server with PostgreSQL, adding validation, retries, and logging; processed 100K+ license records for analysis in Power BI}
+        \resumeItem{Built a production AWS Bedrock analytics assistant that converted license and cost questions into SQL and charts, enforcing topic scope with parser-validated SELECT queries, table allowlists, a read-only PostgreSQL role, and query limits}
+        \resumeItem{Automated AWS Bedrock API-key provisioning and per-key usage tracking with least-privilege IAM and secure credential lifecycle controls, cutting setup time by 90\% and enabling cost attribution}
+      \resumeItemListEnd
+      
+    \resumeSubheading
+      {AI Software Engineering Intern} {May 2025 -- Jul. 2025}
+      {EZO Solution}{Austin, TX} 
+      \resumeItemListStart
+        \resumeItem{Developed and deployed a RAG chatbot using embeddings, vector search, and PaddleOCR for domain-specific Q\&A over documents and images}
+        \resumeItem{Optimized semantic retrieval and prompting, achieving 98\% response accuracy on a 50-question evaluation set}
+      \resumeItemListEnd
+
+    \resumeSubheading
+      {Full-Stack Developer}{Aug. 2024 -- May 2025}
+      {Cybersense}{Dublin, OH}
+      \resumeItemListStart
+        \resumeItem{Built cross-platform real-estate search and matching interfaces with React Native for Android and SwiftUI for iOS}
+        \resumeItem{Developed and documented FastAPI REST endpoints for authentication, user profiles, and property queries backed by Supabase PostgreSQL}
+      \resumeItemListEnd
+
+  \resumeSubHeadingListEnd
+
+
+%-----------PROJECTS-----------
+\section{Projects}
+    \resumeSubHeadingListStart
+
+      \resumeProjectHeading
+          {\textbf{Study Studio LMS} $|$ \emph{Next.js, TypeScript, Supabase, Anthropic, Capacitor}}{Jun. 2026 -- Present}
+          \resumeItemListStart
+            \resumeItem{Launched an LMS for instructors and students on web, iOS, and Android, with releases on the App Store and Google Play}
+            \resumeItem{Engineered real-time multiplayer quizzes with synchronized timers and handling for reconnects, late joins, and duplicate submissions across clients}
+            \resumeItem{Enforced teacher, student, and administrator permissions and class isolation using Supabase Row Level Security; scoped AI retrieval to authorized course content}
+            \resumeItem{Secured Stripe webhooks with signature verification and duplicate-event protection; added automated tests, GitHub Actions CI/CD, rate limiting, and error monitoring}
+          \resumeItemListEnd
+
+      \resumeProjectHeading
+          {\textbf{Smart Home Automation} $|$ \emph{Arduino, Python, MQTT, Home Assistant, Linux}}{Jun. 2022 -- Jul. 2024}
+          \resumeItemListStart
+            \resumeItem{Networked a legacy home security system, garage door, motorized blinds, and NFC-authenticated locks through Arduino, Home Assistant, and MQTT}
+            \resumeItem{Built a Linux-based smart speaker using Python and cron jobs to automate recurring audio reminders}
+          \resumeItemListEnd
+
+    \resumeSubHeadingListEnd
+
+
+
+%-----------PROGRAMMING SKILLS-----------
+\section{Technical Skills}
+ \begin{itemize}[leftmargin=0.15in, label={}]
+    \small{\item{
+     \textbf{Languages}{: Java, Python, C, C++, TypeScript/JavaScript, SQL, Swift} \\
+     \textbf{Frameworks}{: Next.js, React, React Native, Node.js, FastAPI, SwiftUI, Tailwind CSS} \\
+     \textbf{Technologies}{: PostgreSQL, Supabase, Cloudflare, AWS, Docker, Firebase, Stripe, Git/GitHub Actions, Linux}
+    }}
+ \end{itemize}
+
+
+%-------------------------------------------
+\end{document}

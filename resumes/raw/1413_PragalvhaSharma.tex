@@ -1,0 +1,209 @@
+% Resume in Latex
+% Author : Jake Gutierrez
+% Based off of: https://github.com/sb2nov/resume
+% License : MIT
+%------------------------
+
+\documentclass[letterpaper,10pt]{article}
+
+\usepackage{latexsym}
+\usepackage[empty]{fullpage}
+\usepackage{titlesec}
+\usepackage{marvosym}
+\usepackage[usenames,dvipsnames]{color}
+\usepackage{verbatim}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+\usepackage{fancyhdr}
+\usepackage[english]{babel}
+\usepackage{tabularx}
+\usepackage{iftex}
+\ifXeTeX
+  \usepackage{fontspec}
+  \defaultfontfeatures{Ligatures=NoCommon}
+\fi
+\usepackage{fontawesome}
+\ifPDFTeX
+  \input{glyphtounicode}
+  \pdfgentounicode=1
+\fi
+
+
+%----------FONT OPTIONS----------
+% sans-serif
+% \usepackage[sfdefault]{FiraSans}
+% \usepackage[sfdefault]{roboto}
+% \usepackage[sfdefault]{noto-sans}
+% \usepackage[default]{sourcesanspro}
+
+% serif
+% \usepackage{CormorantGaramond}
+% \usepackage{charter}
+
+
+\pagestyle{fancy}
+\fancyhf{} % clear all header and footer fields
+\fancyfoot{}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+
+% Adjust margins
+\addtolength{\oddsidemargin}{-0.5in}
+\addtolength{\evensidemargin}{-0.5in}
+\addtolength{\textwidth}{1in}
+\addtolength{\topmargin}{-.5in}
+\addtolength{\textheight}{1.2in}
+
+\urlstyle{same}
+
+\raggedbottom
+\raggedright
+\setlength{\tabcolsep}{0in}
+
+% Sections formatting
+\titleformat{\section}{
+  \vspace{-4pt}\scshape\raggedright\large
+}{}{0em}{}[\color{black}\titlerule \vspace{-5pt}]
+
+% XeTeX emits Unicode text directly; pdfTeX uses glyphtounicode above.
+
+%-------------------------
+% Custom commands
+\newcommand{\resumeItem}[1]{
+  \item\small{
+    {#1 \vspace{-2pt}}
+  }
+}
+
+\newcommand{\resumeSubheading}[4]{
+  \vspace{-2pt}\item
+    \begin{tabular*}{0.97\textwidth}[t]{l@{\extracolsep{\fill}}r}
+      \textbf{#1} & #2 \\
+      \textit{\small#3} & \textit{\small #4} \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeSubSubheading}[2]{
+    \item
+    \begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
+      \textit{\small#1} & \textit{\small #2} \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeProjectHeading}[2]{
+    \item
+    \begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
+      \small#1 & #2 \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeSubItem}[1]{\resumeItem{#1}\vspace{-4pt}}
+
+\renewcommand\labelitemii{$\vcenter{\hbox{\tiny$\bullet$}}$}
+
+\newcommand{\resumeSubHeadingListStart}{\begin{itemize}[leftmargin=0.15in, label={}]}
+\newcommand{\resumeSubHeadingListEnd}{\end{itemize}}
+\newcommand{\resumeItemListStart}{\begin{itemize}}
+\newcommand{\resumeItemListEnd}{\end{itemize}\vspace{-5pt}}
+
+%-------------------------------------------
+%%%%%%  RESUME STARTS HERE  %%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+
+\begin{document}
+
+%----------HEADING----------
+% \begin{tabular*}{\textwidth}{l@{\extracolsep{\fill}}r}
+%   \textbf{\href{http://sourabhbajaj.com/}{\Large Sourabh Bajaj}} & Email : \href{mailto:[email redacted]}{[email redacted]}\\
+%   \href{http://sourabhbajaj.com/}{http://www.sourabhbajaj.com} & Mobile : [phone redacted] \\
+% \end{tabular*}
+
+\begin{center}
+    \textbf{\Huge \scshape Pragalvha Sharma} \\ \vspace{1pt}
+    \small{
+    \href{tel:[phone redacted]}{[phone redacted]} $|$
+    \href{mailto:[email redacted]}{\underline{[email redacted]}} $|$
+    \href{https://www.pragalvha.com}{\underline{www.pragalvha.com}} $|$
+    \href{https://github.com/PragalvhaSharma}{\underline{github.com/PragalvhaSharma}}
+    }
+\end{center}
+
+
+%-----------EDUCATION-----------
+\section{Education}
+\resumeSubHeadingListStart
+  \resumeSubheading
+    {University of Western Ontario}{London, Ontario, Canada}
+    {Bachelor of Science in Computer Science}{September 2023 - April 2027}
+  \resumeSubheading
+    {Ivey Business School}{London, Ontario, Canada}
+    {Honours in Business Administration}{September 2025 - April 2027}
+\resumeSubHeadingListEnd
+
+%-----------EXPERIENCE-----------
+\section{Experience}
+\resumeSubHeadingListStart
+  \resumeSubheading
+    {Opendoor}{Toronto, Ontario}
+    {AI Operations Engineering Intern $|$ \textup{\texttt{Claude Code, Codex, Cursor, Next.js, Docker}}}{May 2026 -- Present}
+    \resumeItemListStart
+      \resumeItem{Hired as Opendoor's \textbf{first-ever intern} and \textbf{youngest hire}}
+      \resumeItem{Built \textbf{Paintbot}, an AI-driven system that processes \textbf{\$100K worth of paint orders every week} and fully automated \textbf{50\% of all paint orders} end-to-end, eliminating manual human review for those orders}
+      \resumeItem{Automated approximately \textbf{2{,}500 rental-scam tickets every month}, converting repetitive case handling into reliable workflows}
+    \resumeItemListEnd
+  \resumeSubheading
+    {Mely.ai}{London, Ontario}
+    {Full Stack Engineer Intern $|$ \textup{\texttt{Vue, Docker, PostgreSQL, LLMs, Python, C\#}}}{May 2025 -- September 2025}
+    \resumeItemListStart
+      \resumeItem{Redesigned embeddings data movement across tables, resulting in a \textbf{300\%} efficiency gain and cutting query latency from \textbf{12s to under 3s}}
+      \resumeItem{Developed a \textbf{``Create Auto Rule'' guardrail system} for extraction, reducing manual interventions by \textbf{60\%} and raising first-pass accuracy to \textbf{95\%+}}
+      \resumeItem{Triaged and resolved \textbf{50+ production issues} end-to-end across the release cycle, maintaining \textbf{99.5\%} platform uptime for enterprise clients}
+    \resumeItemListEnd
+  \resumeSubheading
+    {Western University}{London, Ontario}
+    {Research Assistant, Professor Joshua M. Pearce $|$ \textup{\texttt{Python, OrcaSlicer, LLMs}}}{May 2026 -- Present}
+    \resumeItemListStart
+      \resumeItem{Built an automated open-source pipeline that evaluated \textbf{9{,}000+} automotive-part designs on \textbf{Thingiverse}, the world's largest 3D printing directory, covering \textbf{78} car brands and \textbf{3.2M} downloads}
+      \resumeItem{Sliced each design for print cost and matched it to the cheapest real replacement, showing the median part costs \textbf{\$0.23} to print versus \textbf{\$13.53} to buy and quantifying \textbf{\$28.96M} in consumer savings}
+      \resumeItem{First author of the resulting paper, \href{https://doi.org/10.20944/preprints202612.0657.v1}{\underline{\textit{Empirical Evidence of Repair at Repository Scale}}} (Preprints.org, 2026), submitted for journal review; Thingiverse plans to share it with its community}
+    \resumeItemListEnd
+  \resumeSubheading
+    {Blanc AI}{London, Ontario}
+    {Cofounder $|$ \textup{\texttt{Next.js, FastAPI, LLMs}}}{October 2024 - April 2025}
+    \resumeItemListStart
+      \resumeItem{Built an \textbf{AI agent} to automatically calculate material quantities and generate contractor quotes, cutting time-to-quote from \textbf{2 hours to under 5 minutes}}
+      \resumeItem{Scaled to production adoption by general contractors, generating \textbf{10{,}000+} quotes and saving an estimated \textbf{3{,}000+ contractor hours}}
+      \resumeItem{Secured \textbf{\$12{,}000} in funding from the Western Accelerator (Morrissette Institute for Entrepreneurship)}
+      \resumeItem{Selected by Ripple Ventures for the \textbf{Ripple X Fellowship} (acceptance rate \textbf{$<$5\%}), accelerating go-to-market strategy and user acquisition}
+    \resumeItemListEnd
+\resumeSubHeadingListEnd
+
+%-----------PROJECTS-----------
+\section{Projects}
+\resumeSubHeadingListStart
+  \resumeProjectHeading
+      {\textbf{GrokHunt $|$ \textup{\texttt{Grok, Next.js, Flask}}}}{2025}
+      \resumeItemListStart
+        \resumeItem{Won the \textbf{xAI Hackathon} with an end-to-end Grok talent discovery, evaluation, and personalized outreach system}
+        \resumeItem{Featured by \textbf{SpaceXAI} on X, garnering nearly \textbf{300{,}000 views}}
+      \resumeItemListEnd
+  \resumeProjectHeading
+      {\textbf{NASA/NSS Gerard K.O'Neill Space Settlement Contest: Gaia's Hope}}{October 2022 - May 2023}
+      \resumeItemListStart
+        \resumeItem{Earned \textbf{1st place globally}, outperforming \textbf{26{,}725} students across \textbf{19} countries and surpassing \textbf{4{,}567} entries}
+        \resumeItem{Received worldwide recognition through NASA/NSS official page and featured in multiple local newspapers}
+      \resumeItemListEnd
+\resumeSubHeadingListEnd
+
+%-----------TECHNICAL SKILLS-----------
+\section{Technical Skills}
+\begin{itemize}[leftmargin=0.15in, label={}]
+   \small{\item{
+    \textbf{Languages:}{\ Python, JavaScript, Java, C, C\#} \\
+    \textbf{Technologies:}{\ React, Next.js, Django, FastAPI, Vector Databases, Large Language Models, Claude Code, Codex} \\
+    \textbf{Databases \& Tools:}{\ PostgreSQL, MongoDB, AWS, Git, Docker} \\
+    \textbf{Interests:}{\ Startups, Artificial Intelligence, Storytelling}
+    }}
+\end{itemize}
+
+\end{document}

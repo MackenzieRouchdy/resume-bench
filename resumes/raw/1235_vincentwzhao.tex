@@ -1,0 +1,155 @@
+%-------------------------
+% Resume in LaTeX
+% Based on the Jake Gutierrez resume format:
+% https://github.com/jakegut/resume
+%-------------------------
+
+\documentclass[letterpaper,11pt]{article}
+
+\usepackage[empty]{fullpage}
+\usepackage{titlesec}
+\usepackage[usenames,dvipsnames]{xcolor}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+\usepackage{fancyhdr}
+\usepackage[english]{babel}
+\usepackage{tabularx}
+\input{glyphtounicode}
+
+\pagestyle{fancy}
+\fancyhf{}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+
+% Adjust margins
+\addtolength{\oddsidemargin}{-0.5in}
+\addtolength{\evensidemargin}{-0.5in}
+\addtolength{\textwidth}{1in}
+\addtolength{\topmargin}{-0.5in}
+\addtolength{\textheight}{1.0in}
+
+\urlstyle{same}
+\raggedbottom
+\raggedright
+\setlength{\tabcolsep}{0in}
+
+% Section formatting
+\titleformat{\section}{
+  \vspace{-4pt}\scshape\raggedright\large
+}{}{0em}{}[\color{black}\titlerule \vspace{-5pt}]
+
+% Ensure the generated PDF is machine-readable and ATS parsable
+\pdfgentounicode=1
+
+% Custom commands
+\newcommand{\resumeItem}[1]{
+  \item\small{#1 \vspace{-2pt}}
+}
+
+\newcommand{\resumeSubheading}[4]{
+  \vspace{-2pt}\item
+    \begin{tabular*}{0.97\textwidth}[t]{l@{\extracolsep{\fill}}r}
+      \textbf{#1} & #2 \\
+      \textit{\small #3} & \textit{\small #4} \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeProjectHeading}[2]{
+  \item
+    \begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
+      \small #1 & #2 \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeCoursework}[1]{
+  \par\vspace{3pt}\noindent{\small\textbf{Relevant Coursework}: #1\par}\vspace{-5pt}
+}
+
+\newcommand{\resumeSubHeadingListStart}{\begin{itemize}[leftmargin=0.15in, label={}]}
+\newcommand{\resumeSubHeadingListEnd}{\end{itemize}}
+\newcommand{\resumeItemListStart}{\begin{itemize}[leftmargin=0.2in]}
+\newcommand{\resumeItemListEnd}{\end{itemize}\vspace{-5pt}}
+
+\begin{document}
+
+%----------HEADING----------
+\begin{center}
+    \textbf{\Huge \scshape Vincent Zhao} \\ \vspace{1pt}
+    \small Vancouver, BC $|$ [phone redacted] $|$ \href{mailto:[email redacted]}{\underline{[email redacted]}} $|$
+    \href{https://www.linkedin.com/in/vincent-zhao-3b53261a3/}{\underline{LinkedIn}} $|$
+    \href{https://github.com/vincentwzhao/}{\underline{GitHub}}
+\end{center}
+
+%-----------EDUCATION-----------
+\section{Education}
+  \resumeSubHeadingListStart
+    \resumeSubheading
+      {Simon Fraser University}{Burnaby, BC}
+      {Bachelor of Applied Science in Computer Science}{Expected May 2028}
+      \resumeCoursework{Applied Linear Algebra (MATH 232), Business Statistics (BUS 232), Calculus I (MATH 151), Calculus II (MATH 152), Data Structures \& Algorithms, Introduction to Computer Systems}
+  \resumeSubHeadingListEnd
+
+%-----------TECHNICAL SKILLS-----------
+\section{Technical Skills}
+  \begin{itemize}[leftmargin=0.15in, label={}]
+    \small{\item{
+      \textbf{Languages}{: HTML, CSS, JavaScript, Python, C++} \\
+      \textbf{Libraries}{: Pandas, Matplotlib, Plotly, NumPy, pytest, PyTorch} \\
+      \textbf{Tools and Frameworks}{: Node.js, React.js, Git, UI/UX, Vercel, Claude Code, Google Colab}
+    }}
+  \end{itemize}
+
+%-----------PROJECTS-----------
+\section{Projects and Hackathons}
+  \resumeSubHeadingListStart
+    \resumeProjectHeading
+      {\textbf{Critique $\rightarrow$ Reflect $\rightarrow$ Revise Agent} $|$ \emph{Personal Project}}{Aug. 2026}
+      \resumeItemListStart
+        \resumeItem{Built a tool that scores paragraph readability, critiques tone and clarity, reflects on the critique against a five-point rubric, and revises the paragraph.}
+        \resumeItem{Implemented an iterative loop that feeds each revision back into the process for another round of critique, reflection, and revision.}
+      \resumeItemListEnd
+
+    \resumeProjectHeading
+      {\textbf{Respite} $|$ \emph{Surge StormForge}}{May 2026}
+      \resumeItemListStart
+        \resumeItem{Co-developed an all-in-one wellness app that helps users build healthier phone habits through blocking, tracking, and mindful check-ins before opening distracting apps.}
+        \resumeItem{Designed engagement features including momentum streaks and recovery scores to motivate sustained behavior change.}
+        \resumeItem{Built intervention flows that redirect users from mindless scrolling toward intentional app usage and improve awareness of screen-time habits.}
+        \resumeItem{Created an intuitive, calming UI/UX that balances informativeness with simplicity for accessible wellness tracking.}
+      \resumeItemListEnd
+
+    \resumeProjectHeading
+      {\textbf{SFUber} $|$ \emph{Surge StormHacks}}{Oct. 2025}
+      \resumeItemListStart
+        \resumeItem{Partnered with a team of three to develop a fully functional website with a dynamic JavaScript interface.}
+        \resumeItem{Implemented real-time database retrieval using SQL to demonstrate database-management skills.}
+      \resumeItemListEnd
+  \resumeSubHeadingListEnd
+
+%-----------EXPERIENCE-----------
+\section{Work Experience}
+  \resumeSubHeadingListStart
+    \resumeSubheading
+      {Independent Elections Committee Commissioner}{Sept. 2025 -- Present}
+      {Simon Fraser Student Society}{}
+      \resumeItemListStart
+        \resumeItem{Operate Independent Elections Committee office hours, applying communication, time-management, and problem-solving skills.}
+        \resumeItem{Contribute to the oversight and implementation of elections policy.}
+        \resumeItem{Discuss policy implications and revise policies to address student needs.}
+      \resumeItemListEnd
+  \resumeSubHeadingListEnd
+
+%-----------LEADERSHIP-----------
+\section{Clubs and Experience}
+  \resumeSubHeadingListStart
+    \resumeSubheading
+      {Programmer}{Sept. 2025 -- Present}
+      {Competitive Programming Club}{}
+      \resumeItemListStart
+        \resumeItem{Practice advanced algorithms and data structures, including dynamic programming, graphs, and search algorithms.}
+        \resumeItem{Solve coding problems weekly on LeetCode and HackerRank, improving algorithmic efficiency and problem-solving speed.}
+        \resumeItem{Collaborate with peers in weekly coding sessions, sharing insights on optimal solutions and competitive-programming strategies.}
+      \resumeItemListEnd
+  \resumeSubHeadingListEnd
+
+\end{document}

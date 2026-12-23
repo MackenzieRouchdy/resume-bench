@@ -1,0 +1,87 @@
+\documentclass[10pt,letterpaper]{article}
+
+\usepackage[margin=0.42in]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage{enumitem}
+\usepackage{tabularx}
+\usepackage{xcolor}
+\usepackage[hidelinks]{hyperref}
+\usepackage{titlesec}
+\usepackage{microtype}
+
+\pagestyle{empty}
+\setlength{\parindent}{0pt}
+\setlength{\tabcolsep}{0pt}
+\definecolor{accent}{HTML}{17365D}
+\titleformat{\section}{\large\bfseries\color{accent}}{}{0pt}{}[\vspace{-3pt}\color{accent}\titlerule]
+\titlespacing*{\section}{0pt}{5pt}{3pt}
+\setlist[itemize]{leftmargin=13pt,itemsep=1pt,topsep=2pt,parsep=0pt,partopsep=0pt}
+\newcommand{\entry}[4]{%
+  \textbf{#1}\hfill #2\\
+  \textit{#3}\hfill \textit{#4}\vspace{-2pt}
+}
+
+\begin{document}
+
+\begin{center}
+  {\LARGE\bfseries Mason Wooldridge}\\[-1pt]
+  Lexington, KY \enspace $\vert$ \enspace [phone redacted] \enspace $\vert$ \enspace
+  \href{mailto:[email redacted]}{[email redacted]}\\[-1pt]
+  \href{https://linkedin.com/in/mason-wooldridge}{linkedin.com/in/mason-wooldridge} \enspace $\vert$ \enspace
+  \href{https://github.com/masonwooldridge}{github.com/masonwooldridge}
+\end{center}
+
+\section{Education}
+\textbf{University of Kentucky}, Lexington, KY \hfill Expected May 2027\\
+B.S. Computer Science, B.S. Artificial Intelligence, B.S. Mathematics, B.S. Mathematical Economics \hfill GPA: 3.80/4.00\\
+National Merit Finalist; Presidential Scholarship Recipient\\
+\textit{Coursework:} Artificial Intelligence, Machine Learning, Theory of Computation, Software Engineering, Database Systems
+
+\section{Software Engineering Experience}
+\entry{AI Engineering and Solutions Analyst (Intern)}{Nov 2026 -- Present}{SVN Stone}{Lexington, KY}
+\begin{itemize}
+  \item Identify repetitive business processes with employees and develop reusable Claude skills and AI-powered workflows for marketing, commercial real estate underwriting, and other operations.
+  \item Train employees on effective prompting and responsible handling of confidential information.
+\end{itemize}
+
+\entry{Software Development Co-Op}{May 2025 -- Aug 2026}{Valvoline Retail Services}{Lexington, KY}
+\begin{itemize}
+  \item Completed 150 story points across 25 Agile sprints while developing and maintaining enterprise applications.
+  \item Built and modernized features across Java, Spring Boot, Hibernate, REST APIs, Angular, and relational databases for a platform serving 2,000+ service centers.
+  \item Contributed reusable AI coding instructions and partnered with engineers and analysts on testing, debugging, and production support.
+\end{itemize}
+
+\entry{Teaching Assistant \& Academic Tutor}{Aug 2024 -- Present}{University of Kentucky}{Lexington, KY}
+\begin{itemize}
+  \item Teach Python labs, hold office hours, grade assignments, tutor undergraduate mathematics, and mentor first-year engineers.
+\end{itemize}
+
+\section{Technical Skills}
+\begin{tabularx}{\textwidth}{@{}>{\bfseries}l@{\hspace{8pt}}X@{}}
+AI \& Automation & Claude Skills, prompt engineering, RAG, embeddings, OpenAI API, PyTorch \\
+Programming \& APIs & Java, Python, C++, C, TypeScript, SQL, REST APIs, Spring Boot, FastAPI, React, Next.js, Angular \\
+Tools \& Platforms & Microsoft Azure, PostgreSQL, pgvector, Docker, Git, Linux, CI/CD \\
+\end{tabularx}
+
+\section{Projects}
+\textbf{StudyingMadeEasy} \hfill Next.js, FastAPI, PostgreSQL/pgvector
+\begin{itemize}
+  \item Built a full-stack AI study tool with PDF ingestion, semantic search, and cited answers using retrieval-augmented generation.
+\end{itemize}
+\textbf{StatSplice} \hfill React, JavaScript, Vite
+\begin{itemize}
+  \item Published a sports draft game with percentile-based scoring and shareable replays at \href{https://statsplice.com/}{statsplice.com}.
+\end{itemize}
+\textbf{Pyraminx Search Lab} \hfill C++20, WebAssembly
+\begin{itemize}
+  \item Compared BFS, A*, and IDA* with pattern-database heuristics; A* expanded 73 median nodes versus 26,764 for BFS across five depth-4 scrambles.
+\end{itemize}
+
+\section{Leadership \& Activities}
+\textbf{YoungLife Leader} \hfill Aug 2025 -- Present\\
+Mentor middle school students through weekly meetings, small groups, Bible studies, and one-on-one relationship building.\\[2pt]
+\textbf{Competitive Programming Club, University of Kentucky} \hfill Jan 2026 -- Present\\
+Practice contest-style algorithmic problem solving, data structures, and time-complexity analysis with peers.
+
+\end{document}

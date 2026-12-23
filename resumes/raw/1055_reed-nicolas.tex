@@ -1,0 +1,233 @@
+%-------------------------
+% Resume in Latex
+% Author : Nicolas Reed
+% Template: Jake's Resume, https://github.com/jakegut/resume
+%   (based off of https://github.com/sb2nov/resume)
+%
+% The template is used under the MIT License:
+%
+% Copyright (c) 2020 Jake Gutierrez
+% Copyright (c) 2015 Sourabh Bajaj
+%
+% Permission is hereby granted, free of charge, to any person obtaining a copy
+% of this software and associated documentation files (the "Software"), to deal
+% in the Software without restriction, including without limitation the rights
+% to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+% copies of the Software, and to permit persons to whom the Software is
+% furnished to do so, subject to the following conditions:
+%
+% The above copyright notice and this permission notice shall be included in
+% all copies or substantial portions of the Software.
+%
+% THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+% IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+% FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+% AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+% LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+% OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+% SOFTWARE.
+%------------------------
+
+\documentclass[letterpaper,11pt]{article}
+
+\usepackage{latexsym}
+\usepackage[empty]{fullpage}
+\usepackage{titlesec}
+\usepackage{marvosym}
+\usepackage[usenames,dvipsnames]{color}
+\usepackage{verbatim}
+\usepackage{enumitem}
+\usepackage{fancyhdr}
+\usepackage[english]{babel}
+\usepackage{tabularx}
+\usepackage[usenames,dvipsnames]{xcolor} % gives access to RoyalBlue
+\input{glyphtounicode}
+
+%----------FONT OPTIONS----------
+% Uncomment to change the font
+% \usepackage[sfdefault]{FiraSans}
+% \usepackage[default]{sourcesanspro}
+
+\pagestyle{fancy}
+\fancyhf{} % clear all header and footer fields
+\fancyfoot{}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+
+% Adjust margins
+\addtolength{\oddsidemargin}{-0.5in}
+\addtolength{\evensidemargin}{-0.5in}
+\addtolength{\textwidth}{1in}
+\addtolength{\topmargin}{-.5in}
+\addtolength{\textheight}{1.0in}
+
+\raggedbottom
+\raggedright
+\setlength{\tabcolsep}{0in}
+
+% Sections formatting
+\titleformat{\section}{
+  \vspace{-8pt}\scshape\raggedright\large
+}{}{0em}{}[\color{black}\titlerule \vspace{-5pt}]
+
+% Ensure that generated PDF is machine readable / ATS parsable
+\pdfgentounicode=1
+
+%-------------------------
+% Custom commands
+\newcommand{\resumeItem}[1]{
+  \item\small{
+    {#1 \vspace{-2pt}}
+  }
+}
+
+\newcommand{\resumeSubheading}[4]{
+  \item
+    \begin{tabular*}{0.97\textwidth}[t]{l@{\extracolsep{\fill}}r}
+      \textbf{#1} & #2 \\
+      \textit{\small#3} & \textit{\small #4} \\
+    \end{tabular*}\vspace{-8pt}
+}
+
+\newcommand{\resumeSubSubheading}[2]{
+  \item
+    \begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
+      \textit{\small#1} & \textit{\small #2} \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeProjectHeading}[2]{
+  \item
+    \begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
+      \small#1 & #2 \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeSubItem}[1]{\resumeItem{#1}\vspace{-4pt}}
+
+\renewcommand\labelitemii{$\vcenter{\hbox{\tiny$\bullet$}}$}
+
+\newcommand{\resumeSubHeadingListStart}{\begin{itemize}[leftmargin=0.15in, label={}]}
+\newcommand{\resumeSubHeadingListEnd}{\end{itemize}}
+\newcommand{\resumeItemListStart}{\begin{itemize}}
+\newcommand{\resumeItemListEnd}{\end{itemize}\vspace{-5.875pt}}
+
+%-------------------------------------------
+%%%%%%  RESUME STARTS HERE  %%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+\begin{document}
+
+%----------HEADING----------
+\begin{center}
+  {\Huge \scshape Nicolas Reed} \\ \vspace{1pt}
+  \small [phone redacted] $\vert$
+  [email redacted] $\vert$
+  linkedin.com/in/reednicolas
+  $\vert$
+  reed-nicolas.github.io
+\end{center}
+
+%-----------EDUCATION-----------
+\section{Education}
+  \resumeSubHeadingListStart
+    \resumeSubheading
+      {University of California, Berkeley}{GPA: 3.63/4.00}
+      {B.S.\ Electrical Engineering \& Computer Sciences (EECS)}{Expected May 2027}
+
+      \vspace{4pt}
+
+      {\small \textbf{Coursework:} Tapeout, Bringup, Digital Design and Integrated Circuits (with ASIC Lab), Computer Architecture, Operating Systems, Compilers, Signals and Circuits, Data Structures, Computer Networking, Data Science Foundations}
+  \resumeSubHeadingListEnd
+
+%-----------EXPERIENCE-----------
+\section{Experience}
+  \resumeSubHeadingListStart
+    \resumeSubheading
+      {Apple}{Cupertino, CA}
+      {SoC Design Verification Intern}{May 2026 -- August 2026}
+      \resumeItemListStart
+        \resumeItem{Optimized embedded C calibration firmware, cutting image size by over 25\% while preserving execution latency.}
+        \resumeItem{Engineered an agentic harness that orchestrates parallel LLM workers to explore firmware improvements.}
+        \resumeItem{Designed a UVM testbench with surrounding hardware models to verify a microcontroller and its firmware.}
+      \resumeItemListEnd
+
+    \resumeSubheading
+      {UC Berkeley Electrical Engineering \& Computer Sciences (EECS)}{Berkeley, CA}
+      {Head Teaching Assistant}{June 2024 -- May 2027}
+      \resumeItemListStart
+        \resumeItem{Managed a 50+ member course staff supporting 1,200+ students across C, RISC-V, and Python coursework.}
+        \resumeItem{Ranked 1st among staff in helpfulness and teaching effectiveness.}
+        \resumeItem{Authored weekly homework and lab assignments, and maintained course infrastructure using GitHub and Docker.}
+        \resumeItem{Led online forum engagement for the course, answering 1,500+ student questions per semester.}
+      \resumeItemListEnd
+
+    \resumeSubheading
+      {UC Berkeley SLICE Lab}{Berkeley, CA}
+      {Undergraduate Research Assistant}{May 2025 -- November 2026}
+      \resumeItemListStart
+        \resumeItem{Performed post-silicon validation, debugging host-core bugs, adding workarounds, and upstreaming RTL fixes.}
+        \resumeItem{Ported TVM compilation of ResNet50, TinyLlama, and SmolVLA to Gemmini as a baseline for compiler research.}
+        \resumeItem{Profiled RISC-V BOOM using Top-Down Microarchitecture Analysis counters to identify workload bottlenecks.}
+      \resumeItemListEnd
+
+    \resumeSubheading
+      {Sandisk}{Milpitas, CA}
+      {Software Development Intern}{May 2025 -- August 2025}
+      \resumeItemListStart
+        \resumeItem{Reconciled CMDB and inventory data for 40,000+ virtual machines with Pandas to plan a cloud migration.}
+        \resumeItem{Built a LlamaIndex AI assistant to streamline license and contract workflows across 10,000+ applications.}
+      \resumeItemListEnd
+
+    \resumeSubheading
+      {Micross Components - Silicon Turnkey Solutions}{Milpitas, CA}
+      {Engineering Intern}{July 2023 -- August 2023}
+      \resumeItemListStart
+        \resumeItem{Conducted mechanical and PCB testing on 1,000+ devices, root-causing compromised semiconductors.}
+      \resumeItemListEnd
+  \resumeSubHeadingListEnd
+
+%-----------PROJECTS-----------
+\section{Projects}
+  \resumeSubHeadingListStart
+    \resumeProjectHeading
+      {\textbf{Physical AI Bringup} - \textit{C++, MLIR, C, Python, Chipyard}}{August 2026 -- December 2026}
+      \resumeItemListStart
+        \resumeItem{Wrote MLIR compiler passes that lower, schedule, verify, and encode PyTorch models into custom NPU programs.}
+        \resumeItem{Packaged the toolchain into a driver that compiles LLM, VLA, diffusion, and CNN models into ELFs for silicon.}
+      \resumeItemListEnd
+
+    \resumeProjectHeading
+      {\textbf{Physical AI Tapeout} - \textit{Chisel, Chipyard}}{December 2025 -- May 2026}
+      \resumeItemListStart
+        \resumeItem{Owned RTL implementation of the matrix engine for an Apple-mentored TSMC 16nm SoC tapeout.}
+        \resumeItem{Coordinated block-level interfaces and system connectivity during integration of the NPU accelerator.}
+        \resumeItem{Developed bare-metal functional tests, stress kernels, and VLA workloads for full-chip verification.}
+        \resumeItem{Validated the design on VCU118 and Alveo U250 FPGAs, both directly and via FireSim simulation.}
+      \resumeItemListEnd
+
+    \resumeProjectHeading
+      {\textbf{5-Stage Pipelined RISC{-}V CPU with I/D Caches} - \textit{Verilog}}{October 2025 -- December 2025}
+      \resumeItemListStart
+        \resumeItem{Apple NSI (New Silicon Initiative) Design Contest Winner: delivered best ASIC performance and area.}
+        \resumeItem{Boosted throughput and frequency by refining hazard control and forwarding, reducing stall cycles.}
+        \resumeItem{Achieved single-cycle read hits and two-cycle write hits with efficient write-back logic.}
+      \resumeItemListEnd
+
+    \resumeProjectHeading
+      {\textbf{Pintos Operating System} - \textit{C}}{August 2025 -- December 2025}
+      \resumeItemListStart
+        \resumeItem{Extended core OS support for process control and system calls, handling invalid user memory safely.}
+        \resumeItem{Added multithreading and synchronization primitives, enforcing priority scheduling to prevent inversion.}
+        \resumeItem{Created UNIX-style file system features including caching, file growth, and subdirectories to improve I/O.}
+      \resumeItemListEnd
+
+  \resumeSubHeadingListEnd
+
+%-----------TECHNICAL SKILLS-----------
+\section{Technical Skills}
+  \begin{itemize}[leftmargin=0.15in, label={}]
+    \small{\item{\textbf{Languages}: Verilog, SystemVerilog, C, Python, RISC{-}V, Chisel, Scala, Java, x86, SQL, OCaml, MATLAB \\
+            \textbf{Tools}: Git, Cadence (Indago, Innovus), Synopsys (VCS, Verdi), UVM, GDB, Pandas, NumPy, Docker, LTSpice}}
+  \end{itemize}
+
+\end{document}

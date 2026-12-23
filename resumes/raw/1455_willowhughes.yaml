@@ -1,0 +1,245 @@
+cv:
+  name: Willow Hughes
+  headline:
+  email: [email redacted]
+  # website: https://willowhughes.github.io/
+  social_networks:
+    - network: LinkedIn
+      username: willow-hughes
+    - network: GitHub
+      username: willowhughes
+  custom_connections:
+  sections:
+    About Me:
+      - Data Scientist passionate about AI safety and interpretability.
+    education:
+      - institution: Western Washington University
+        area: 'Computer Science | 4.00 GPA'
+        degree: MS
+        date: Jan 2026 – Mar 2027
+        location: Bellingham, WA
+      - institution: Western Washington University
+        area: 'Computer Science, Pre-Masters and Honors Curriculum | 3.84 GPA'
+        degree: BS
+        date: Jan 2023 – Dec 2025
+        location: Bellingham, WA
+    experience:
+      - company: Pacific Northwest National Laboratory | National Security Directorate
+        position: Research Intern
+        date: Jun 2026 - Present
+        location: Seattle, WA
+        highlights:
+          - Current intern researching AI Assurance
+      - company: Hutchinson Machine Learning Research Group
+        position: Deep Learning Research Assistant
+        date: Dec 2025 – Present
+        location: Bellingham, WA
+        highlights:
+          - Participating in a weekly reading group on foundational LLM research
+          - Developing segmentation models in PyTorch for LiDAR-based Maya site detection, reaching 0.74 mIoU on structures, collaborating with archaeologists to address domain-specific challenges
+          - Re-engineered the data pipeline on a fragile shared NFS/HPC-cluster (~lossless 3TB to 70GB compression, staged caching, multiworker generation), cutting data generation from 24h to 3h and epoch time from 90m to 30m
+      - company: Western Washington University
+        position: Teaching Assistant, Object-Oriented Design
+        date: Mar 2026 – June 2026
+        location: Bellingham, WA
+      - company: Western Washington University
+        position: Undergraduate Research Assistant
+        date: Oct 2024 – Dec 2025
+        location: Bellingham, WA
+        highlights:
+          - First author on research paper investigating Test-Driven Development in CS education; accepted to SIGCSE 2026 conference
+      - company: Premera Blue Cross
+        position: Software Engineering Intern
+        date: Jun 2024 – Aug 2024
+        location: Seattle, WA
+        highlights:
+          - Led the cloud migration of a C#/SQL web application to Azure, coordinating with Microsoft engineers to assist with strategy
+          - Built CI/CD (YAML) pipelines and IaC (Bicep) templates for core services, reducing deployment time by >40%
+          - Implemented authentication and authorization with Azure Entra ID
+    projects:
+      - name: Reccurent-Depth Decision Model (PyTorch, LLM)
+        highlights:
+          - Adapted a 2.6B looped transformer into a single-pass decision model, raising unseen-task accuracy from 42% to 73%.
+          - Matched a top-2 sub-3B model on the Decision Index leaderboard on unseen tasks.
+      - name: Light-Seeking Crazyflie Drone (Python, PyTorch, C, Webots, ONNX, OpenCV)
+        highlights:
+          - Trained a ~6k-parameter DQN light-seeking policy in Webots and exported it to ONNX for GAP8
+          - Wrote GAP8 firmware (camera capture, CPX protocol); deployed the policy to seek a flashlight in a dark room
+      # - name: Conversational AI Spanish Tutor (Python, TypeScript, React, Flask, REST APIs)
+      #   highlights:
+      #     - Building a real-time voice AI system with a Python/Flask REST API backend and React frontend, integrating STT, LLM, and TTS services
+      #     - Optimizing the end-to-end inference pipeline to achieve sub-second voice response latency
+      # - name: Deep Neural Network from Scratch (Python, NumPy)
+        # highlights:
+          # - Implemented forward/backpropagation, gradient descent, and layer abstractions in NumPy to understand deep learning fundamentals
+      # - name: Deadwood Board Game (Java, Maven, JavaFX, FXML)
+      #   highlights:
+      #     - Built a digital board game featuring a JavaFX GUI with real-time updates, and XML-based game data parsing
+      # - name: Multithreaded Image Processing Application (C, POSIX Threads)
+      #   highlights:
+      #     - Developed a C program utilizing POSIX threads to implement a Laplacian edge detection algorithm on PPM images
+      #     - Engineered an efficient image filtering pipeline, achieving up to ~70% runtime reduction through optimized thread synchronization and workload distribution
+    skills:
+      - label: Languages
+        details: Python, Java, C, C#, SQL, TypeScript, JavaScript
+      - label: Tools & Frameworks
+        details: Git, PyTorch, HuggingFace, NumPy, Pandas, Docker, Linux/Unix, Bash/Shell, CI/CD, Azure, AWS, GCP, REST APIs
+    involvement:
+      - name: WWU's First Hackathon (Organizing Team)
+        date: 2026 – Present
+        highlights:
+          - Consulting with local nonprofits to source real-world projects for student teams to build during the event
+      - name: Orchestra & Band Involvement
+        date: 2013 – Present
+design:
+  theme: engineeringresumes
+  page:
+    size: us-letter
+    top_margin: 0.3in
+    bottom_margin: 0.3in
+    left_margin: 0.5in
+    right_margin: 0.5in
+    show_footer: false
+    show_top_note: false
+  colors:
+    # body: rgb(24, 24, 24)
+    body: rgb(0, 0, 0)
+  #   name: rgb(0, 79, 144)
+  #   headline: rgb(0, 79, 144)
+  #   connections: rgb(0, 79, 144)
+  #   section_titles: rgb(0, 79, 144)
+  #   links: rgb(0, 79, 144)
+  #   footer: rgb(128, 128, 128)
+  #   top_note: rgb(128, 128, 128)
+  typography:
+    line_spacing: 0.6em
+  #   alignment: justified
+  #   date_and_location_column_alignment: right
+  #   font_family:
+  #     body: Source Sans 3
+  #     name: Source Sans 3
+  #     headline: Source Sans 3
+  #     connections: Source Sans 3
+  #     section_titles: Source Sans 3
+    font_size:
+  #     body: 10pt
+      name: 20pt
+  #     headline: 10pt
+  #     connections: 10pt
+  #     section_titles: 1.4em
+  #   small_caps:
+  #     name: false
+  #     headline: false
+  #     connections: false
+  #     section_titles: false
+  #   bold:
+  #     name: true
+  #     headline: false
+  #     connections: false
+  #     section_titles: true
+  links:
+    underline: true
+  #   show_external_link_icon: false
+  header:
+  #   alignment: center
+  #   photo_width: 3.5cm
+  #   photo_position: left
+  #   photo_space_left: 0.4cm
+  #   photo_space_right: 0.4cm
+    space_below_name: 0.4cm
+    #   space_below_headline: 0.7cm
+    space_below_connections: 0.4cm
+  #   connections:
+  #     phone_number_format: national
+  #     hyperlink: true
+  #     show_icons: true
+  #     display_urls_instead_of_usernames: false
+  #     separator: ''
+  #     space_between_connections: 0.5cm
+  section_titles:
+  #   type: with_partial_line
+  #   line_thickness: 0.5pt
+    space_above: 0.4cm
+    space_below: 0.3cm
+  sections:
+  #   allow_page_break: true
+    space_between_regular_entries: 0.0em
+  #   space_between_text_based_entries: 0.3em
+  #   show_time_spans_in:
+  #     - experience
+  entries:
+  #   date_and_location_width: 4.15cm
+  #   side_space: 0.2cm
+  #   space_between_columns: 0.1cm
+  #   allow_page_break: false
+  #   short_second_row: true
+  #   summary:
+  #     space_above: 0cm
+  #     space_left: 0cm
+    highlights:
+  #     bullet: •
+  #     nested_bullet: •
+  #     space_left: 0.15cm
+  #     space_above: 0cm
+      space_between_items: 0em
+  #     space_between_bullet_and_text: 0.5em
+  templates:
+    footer: "*NAME* -- PAGE_NUMBER/TOTAL_PAGES"
+    top_note: "*LAST_UPDATED* CURRENT_DATE"
+    single_date: MONTH_ABBREVIATION YEAR
+    date_range: START_DATE – END_DATE
+    time_span: (HOW_MANY_YEARS YEARS HOW_MANY_MONTHS MONTHS)
+    one_line_entry:
+      main_column: "**LABEL:** DETAILS"
+    education_entry:
+      main_column: |-
+        **INSTITUTION**
+        *AREA*
+        SUMMARY
+        HIGHLIGHTS
+      degree_column: "*DEGREE*"
+      date_and_location_column: |-
+        *LOCATION*
+        *DATE*
+    normal_entry:
+      main_column: |-
+        **NAME**
+        SUMMARY
+        HIGHLIGHTS
+      date_and_location_column: |-
+        *LOCATION*
+        *DATE*
+    experience_entry:
+      main_column: |-
+        **POSITION**
+        *COMPANY*
+        SUMMARY
+        HIGHLIGHTS
+      date_and_location_column: |-
+        *LOCATION*
+        *DATE*
+    publication_entry:
+      main_column: |-
+        **TITLE**
+        SUMMARY
+        AUTHORS
+        [JOURNAL]
+      date_and_location_column: DATE
+locale:
+  language: english
+settings:
+  current_date: '2026-01-16'
+  render_command:
+    design:
+    locale:
+    typst_path: rendercv_output\NAME_IN_SNAKE_CASE_Resume.typ
+    pdf_path: rendercv_output\NAME_IN_SNAKE_CASE_Resume.pdf
+    markdown_path: rendercv_output\NAME_IN_SNAKE_CASE_CV.md
+    html_path: rendercv_output\NAME_IN_SNAKE_CASE_CV.html
+    png_path: rendercv_output\NAME_IN_SNAKE_CASE_CV.png
+    dont_generate_markdown: true
+    dont_generate_html: true
+    dont_generate_typst: false
+    dont_generate_pdf: false
+    dont_generate_png: true
+  bold_keywords: []

@@ -1,0 +1,155 @@
+%-------------------------
+% Nicolo DiFerdinando Resume
+%------------------------
+
+\documentclass[letterpaper,11pt]{article}
+
+\usepackage{latexsym}
+\usepackage[empty]{fullpage}
+\usepackage{titlesec}
+\usepackage{marvosym}
+\usepackage[usenames,dvipsnames]{color}
+\usepackage{verbatim}
+\usepackage{enumitem}
+\usepackage[pdftex]{hyperref}
+\usepackage{fancyhdr}
+
+
+\pagestyle{fancy}
+\fancyhf{}
+\fancyfoot{}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+\setlength{\footskip}{14pt}
+
+% Adjust margins
+\addtolength{\oddsidemargin}{-0.475in}
+\addtolength{\evensidemargin}{-0.475in}
+\addtolength{\textwidth}{1in}
+\addtolength{\topmargin}{-0.7in}
+\addtolength{\textheight}{1.6in}
+
+\urlstyle{same}
+\linespread{0.95}
+
+\raggedbottom
+\raggedright
+\setlength{\tabcolsep}{0in}
+
+% Sections formatting
+\titleformat{\section}{
+  \vspace{-10pt}\scshape\raggedright\large
+}{}{0em}{}[\color{black}\titlerule \vspace{-8pt}]
+
+%-------------------------------------------
+%%%%%%  CV STARTS HERE  %%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+
+\begin{document}
+
+%----------HEADING-----------------
+\begin{center}
+  \textbf{\Huge Nicolo DiFerdinando} \\ \vspace{2pt}
+  \href{mailto:[email redacted]}{[email redacted]} $|$
+  \small [phone redacted] $|$
+  \href{https://www.nicolod.org}{nicolod.org} $|$
+  \href{https://www.linkedin.com/in/nicolo-diferdinando/}{linkedin.com/in/nicolo-diferdinando} $|$
+  \href{https://github.com/nicodiferd}{github.com/nicodiferd}
+\end{center}
+\vspace{-5pt}
+
+%-----------ABOUT ME-----------------
+\section{About Me}
+\small{Industrial engineering graduate with experience in software engineering, data engineering, and cybersecurity automation. Focused on building internal tools that streamline workflows, designing data pipelines and database systems,  automating reporting and repetitive tasks, and building agents with Langchain and Python. }
+%-----------EDUCATION-----------------
+\section{Education}
+\begin{itemize}[leftmargin=0.15in, label={}, nosep]
+  \item
+    \begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
+      \textbf{Bachelor of Science in Industrial Engineering} & \textit{\small Sept 2021 -- June 2026} \\
+      \textit{California Polytechnic State University, San Luis Obispo} & \\
+    \end{tabular*}\vspace{-0pt}
+    {\small \textbf{Coursework:} Data Science, Computer Science, Data Analytics, Enterprise Analytics, Database Management \& System Design, Operations Research, Machine Learning, Statistics \& Design of Experiments, Simulation, Human Factors \& Ergonomics, Usability / HCI, Project Management, Internal Systems Management, RAG-assisted LLM systems.}
+\end{itemize}
+
+%-----------EXPERIENCE-----------------
+\section{Experience}
+\begin{itemize}[leftmargin=0.15in, label=\textbullet, itemsep=0pt, parsep=0pt]
+
+  % PeopleConnect - AI Analyst
+  \item
+    \begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
+      \textbf{AI-Driven Solutions Analyst (Full-time)} -- \textit{PeopleConnect} & \textit{\small Aug 2026 -- Present} \\
+    \end{tabular*}\vspace{-1pt}
+    \begin{itemize}[leftmargin=0.2in, label=$\circ$, itemsep=-2pt, topsep=1pt]
+      \item \small{\textbf{AI Automation \& Tooling:} Build and deploy LLM-powered tools and Python scripts using OpenAI, Claude, Zapier, and Airflow to automate high-impact workflows across Growth, BI, and Operations.}
+     \item \small{\textbf{Growth \& Analytics Enablement:} Partner with Marketing and Finance on creative generation and campaign optimization, applying ML and prompt-engineered systems to improve forecasting across Snowflake, dbt, and Sigma.}
+      \item \small{\textbf{Cross-Functional Impact:} Translate business problems into AI-driven solutions. Run structured experiments and measure outcomes on time savings, revenue lift, and cost efficiency to scale what works.}
+    \end{itemize}\vspace{-1pt}
+
+  % PeopleConnect - BI Intern
+  \item
+    \begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
+      \textbf{Business Intelligence Intern (Part-time)} -- \textit{PeopleConnect} & \textit{\small Oct 2025 -- June 2026} \\
+    \end{tabular*}\vspace{-1pt}
+    \begin{itemize}[leftmargin=0.2in, label=$\circ$, itemsep=-2pt, topsep=1pt]
+      \item \small{\textbf{Dashboard Development:} Build interactive dashboards using Sigma Computing, Tableau, and Snowflake serving 50+ stakeholders across Growth Operations, Executives and Finance through cross-functional collaboration.}
+      \item \small{\textbf{Data Pipeline Engineering:} Develop and monitor data pipelines using dbt core/fusion semantic layers with CI/CD workflows; manage ETL pipelines for incremental logic with code review processes across the data engineering team.}
+      \item \small{\textbf{Semantic Layer Service:} Built a service embedding company metrics, dimensions, and entities over the dbt semantic layer, exposing governed definitions to the interface of choice through MCP connectors (Claude, ChatGPT), a Slack bot, and more.}
+      \item \small{\textbf{Reporting Migration:} Assisted in migrating enterprise reporting from Tableau to Sigma Computing, streamlining dashboard delivery and reducing licensing overhead.}
+    \end{itemize}\vspace{-1pt}
+
+  % PeopleConnect - Cybersecurity Intern
+  \item
+    \begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
+      \textbf{Cybersecurity \& IT Intern (Full-time)} -- \textit{PeopleConnect} & \textit{\small June 2025 -- Sept 2025} \\
+    \end{tabular*}\vspace{-1pt}
+    \begin{itemize}[leftmargin=0.2in, label=$\circ$, itemsep=-2pt, topsep=1pt]
+      \item \small{\textbf{SOC 2 Compliance:} Developed bash scripts automating audit reporting workflows, completing SOC 2 audit in 4 weeks vs.\ projected 10; communicated findings to engineering and compliance stakeholders.}
+      \item \small{\textbf{Enterprise Security:} Deployed vulnerability scanning and testing solution for 200+ endpoints; created reusable automation scripts allowing further visibility into on prem devices, reducing risk surface.}
+    \end{itemize}\vspace{-1pt}
+
+  % SOC Analyst
+  \item
+    \begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
+      \textbf{Assistant Student SOC Analyst (Part-time)} -- \textit{Cal Poly ITS} & \textit{\small April 2024 -- June 2025} \\
+    \end{tabular*}\vspace{-1pt}
+    \begin{itemize}[leftmargin=0.2in, label=$\circ$, itemsep=-2pt, topsep=1pt]
+      \item \small{\textbf{Security Automation \& Incident Response:} Built a Python Slack app automating SOC workflows (email confirmation, user suppression, blocking) by integrating Splunk SOAR playbooks with Slack Bolt REST APIs for real-time incident response, and analyzed and responded to 50+ weekly security incidents (suspicious logins, phishing, anomalous network traffic) using Splunk Enterprise, collaborating with IT teams on remediation.}
+    \end{itemize}\vspace{-1pt}
+
+  % loanDepot
+  \item
+    \begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
+      \textbf{CyberSecurity Intern (Full-time)} -- \textit{loanDepot} & \textit{\small Summer 2022} \\
+    \end{tabular*}\vspace{-1pt}
+    \begin{itemize}[leftmargin=0.2in, label=$\circ$, itemsep=-2pt, topsep=1pt]
+      \item \small{Designed and deployed phishing simulation campaigns to educate employees on social engineering threats. Gained hands-on exposure to incident response procedures, compliance auditing, and security architecture.}
+    \end{itemize}\vspace{-1pt}
+    
+\end{itemize}
+
+%-----------PROJECTS-----------------
+\section{Projects}
+\begin{itemize}[leftmargin=0.15in, label=\textbullet, itemsep=0pt, parsep=0pt]
+  \item \small{\textbf{Flora -- Senior Capstone (Bloomfilter.ai):} Year-long senior group project working with Bloomfilter improving HCI design for AI agent integration in project management tools, focused on increasing user adoption in enterprise software.}
+  \item \small{\textbf{Zedi -- Personal Finance SaaS:} Built and deployed full-stack finance platform using Rust/Axum REST API, Next.js/TypeScript frontend, PostgreSQL with row-level multi-tenancy, Claude Vision receipt OCR, and Stripe billing, shipped on Railway. (\href{https://zedi.sneeks.ai}{zedi.sneeks.ai})}
+  \item \small{\textbf{HomeLab Infrastructure:} Self-hosted Proxmox cluster running 12+ services across pfSense networking, Docker, and ZFS mirrored storage, including ClickHouse, Grafana, n8n, Pi-hole, Tailscale, WireGuard, Bitwarden, Plex, and Cloudflare Tunnels, with fleet-wide SSH automation.}
+\end{itemize}
+
+%-----------LEADERSHIP-----------------
+\section{Leadership}
+\begin{itemize}[leftmargin=0.15in, label=\textbullet, itemsep=0pt, parsep=0pt]
+  \item \small{\textbf{Cal Poly Club Baseball} -- Co-President (June 2025 -- June 2026), Player (2023 -- June 2026)}
+  \item \small{\textbf{Kappa Sigma Fraternity} -- President (Dec 2022 -- Mar 2023), Risk Manager (Sept 2021 -- June 2025)}
+\end{itemize}
+
+%--------SKILLS------------
+\section{Skills}
+{\small
+\textbf{Languages:} Python, SQL, Rust, TypeScript, JavaScript, Swift/SwiftUI, Bash, YAML, HTML/CSS \\
+\textbf{Technologies:} Node.js, React, Next.js, Streamlit, PyTorch, LangChain, PostgreSQL, MongoDB (NoSQL), Firebase, Supabase, Docker, Proxmox, Terraform, Git, CI/CD, Linux, Splunk, Splunk SOAR, Snowflake, dbt, Tableau, Sigma Computing, ClickHouse, Grafana, GCP, Cloudflare, Railway, Stripe, MCP
+}
+
+%-------------------------------------------
+\end{document}

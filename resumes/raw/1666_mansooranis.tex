@@ -1,0 +1,197 @@
+%-------------------------
+% Resume in Latex
+% Author : Jake Gutierrez
+% Based off of: https://github.com/sb2nov/resume
+% License : MIT
+%------------------------
+
+\documentclass[letterpaper,11pt]{article}
+
+\usepackage{latexsym}
+\usepackage[empty]{fullpage}
+\usepackage{titlesec}
+\usepackage{marvosym}
+\usepackage[usenames,dvipsnames]{color}
+\usepackage{verbatim}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+\usepackage{fancyhdr}
+\usepackage[english]{babel}
+\usepackage{tabularx}
+\input{glyphtounicode}
+
+
+%----------FONT OPTIONS----------
+% sans-serif
+% \usepackage[sfdefault]{FiraSans}
+% \usepackage[sfdefault]{roboto}
+% \usepackage[sfdefault]{noto-sans}
+% \usepackage[default]{sourcesanspro}
+
+% serif
+% \usepackage{CormorantGaramond}
+% \usepackage{charter}
+
+
+\pagestyle{fancy}
+\fancyhf{} % clear all header and footer fields
+\fancyfoot{}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+
+% Adjust margins
+\addtolength{\oddsidemargin}{-0.5in}
+\addtolength{\evensidemargin}{-0.5in}
+\addtolength{\textwidth}{1in}
+\addtolength{\topmargin}{-.5in}
+\addtolength{\textheight}{1.0in}
+
+\urlstyle{same}
+
+\raggedbottom
+\raggedright
+\setlength{\tabcolsep}{0in}
+
+% Sections formatting
+\titleformat{\section}{
+  \vspace{-4pt}\scshape\raggedright\large
+}{}{0em}{}[\color{black}\titlerule \vspace{-5pt}]
+
+% Ensure that generate pdf is machine readable/ATS parsable
+\pdfgentounicode=1
+
+%-------------------------
+% Custom commands
+\newcommand{\resumeItem}[1]{
+  \item\small{
+    {#1 \vspace{-2pt}}
+  }
+}
+
+\newcommand{\resumeSubheading}[4]{
+  \vspace{-2pt}\item
+    \begin{tabular*}{0.97\textwidth}[t]{l@{\extracolsep{\fill}}r}
+      \textbf{#1} & #2 \\
+      \textit{\small#3} & \textit{\small #4} \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeSubSubheading}[2]{
+    \item
+    \begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
+      \textit{\small#1} & \textit{\small #2} \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeProjectHeading}[2]{
+    \item
+    \begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
+      \small#1 & #2 \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeSubItem}[1]{\resumeItem{#1}\vspace{-4pt}}
+
+\renewcommand\labelitemii{$\vcenter{\hbox{\tiny$\bullet$}}$}
+
+\newcommand{\resumeSubHeadingListStart}{\begin{itemize}[leftmargin=0.15in, label={}]}
+\newcommand{\resumeSubHeadingListEnd}{\end{itemize}}
+\newcommand{\resumeItemListStart}{\begin{itemize}}
+\newcommand{\resumeItemListEnd}{\end{itemize}\vspace{-5pt}}
+
+%-------------------------------------------
+%%%%%%  RESUME STARTS HERE  %%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+
+\begin{document}
+
+\begin{center}
+    \textbf{\Huge \scshape Mansoor Anis} \\ \vspace{1pt}
+    \small [phone redacted] $|$ \href{mailto:[email redacted]}{\underline{[email redacted]}} $|$ 
+    \href{https://linkedin.com/in/mansooranis}{\underline{linkedin.com/in/mansooranis}} $|$
+    \href{https://github.com/mansooranis}{\underline{github.com/mansooranis}}
+\end{center}
+
+
+%-----------EDUCATION-----------
+\section{Education}
+  \resumeSubHeadingListStart
+    \resumeSubheading
+      {University of Alberta}{Edmonton, AB}
+      {Bachelor of Science in Computer Science, Honors}{Sept 2021 - April 2025}
+      \resumeItemListStart
+        \resumeItem{Dean's Honor Roll, Undergraduate Scholarship Recipient}
+      \resumeItemListEnd
+  \resumeSubHeadingListEnd
+
+
+%-----------EXPERIENCE-----------
+\section{Experience}
+  \resumeSubHeadingListStart
+
+    \resumeSubheading
+      {Software Developer Intern}{May 2023 -- August 2023}
+      {Exo Imaging}{Edmonton, AB}
+      \resumeItemListStart
+        \resumeItem{Developed a user-friendly annotation web app for the AI team, achieving a \textbf{25\% increase in model accuracy}, utilizing \textbf{React.js, TypeScript, SCSS, Redux,} and leveraging \textbf{Webpack} for seamless and visually appealing user experiences.}
+        \resumeItem{Constructed an \textbf{AI engine} to seamlessly interact with image services and machine learning models, handling over \textbf{90 million} images daily, using \textbf{TypeScript, Node.js, Express.js, and MongoDB.}}
+        \resumeItem{Implemented comprehensive \textbf{unit tests} for image services using \textbf{Jest, Chai,} and \textbf{Mocha}, ensuring exceptional code quality and reliability.}
+        \resumeItem{Successfully \textbf{deployed} image services and react webapp on \textbf{AWS staging} and \textbf{production }servers using \textbf{Docker} and \textbf{Jenkins}, ensuring \textbf{efficient} and \textbf{scalable} application delivery.}
+    \resumeItemListEnd
+  \resumeSubHeadingListEnd
+
+
+%-----------PROJECTS-----------
+\section{Projects}
+    \resumeSubHeadingListStart
+      \resumeProjectHeading
+      {\textbf{QR Hunter} $|$ \href{https://github.com/CMPUT301W23T32/lordofthewings}{\underline{\emph{Link}}} $|$ \emph{Java, Android, XML, Firebase, CI/CD}}{}
+      \resumeItemListStart
+        \resumeItem{Developed a mobile application in an agile environment that allows users to scan QR codes and earn points, utilizing the MVC architecture and Firebase for real-time data storage.}
+        \resumeItem{Achieved 98\% code coverage by implementing unit tests and integration tests using JUnit and Espresso.}
+        \resumeItem{Reduced bugs by 50\% by implementing Continuous Integration and Continuous Deployment using GitHub Actions}
+      \resumeItemListEnd
+      \resumeProjectHeading
+      {\textbf{Health Analyzer} $|$  \href{https://github.com/mansooranis/ram-hackedbeta}{\underline{\emph{Link}}} $|$ \emph{TypeScript, Python, React, Flask}}{}
+      \resumeItemListStart
+        \resumeItem{Developed a full-stack web application that improved mental well-being using self-analysis (NLP Model)}
+        \resumeItem{Achieved 90\% accuracy using sentiment analysis to provide AI-generated questions to the user}
+      \resumeItemListEnd
+      \resumeProjectHeading
+      {\textbf{AI Data Visualizer} $|$ \href{https://github.com/mansooranis/AI-Visualizer}{\underline{\emph{Link}}} $|$ \emph{React, Redux, Chart.js, Flask, Python, scikit-learn, Git}}{}
+      \resumeItemListStart
+        \resumeItem{Achieved consistent accuracy of 95\% for regression models by developing a full-stack web application that allows users to input a data file, generate graphs, and build linear regression models visually.}
+      \resumeItemListEnd
+      \resumeProjectHeading
+          {\textbf{Workit} $|$ \href{https://play.google.com/store/apps/details?id=com.mansooranis.oceanfocused}{\underline{\emph{Link}}} $|$ \emph{IOS, Android, Mobile, AWS}}{}
+          \resumeItemListStart
+            \resumeItem{Attained 1000+ installs and a 4.7 average rating on both App Store and Play Store by creating a cross-platform mobile application, empowering users to stay focused on their tasks.}
+          \resumeItemListEnd
+    \resumeSubHeadingListEnd
+
+\section{Leadership}
+    \resumeSubHeadingListStart
+      \resumeSubheading
+        {DSC Lead}{Sept 2022 -- August 2023}
+        {Google}{Edmonton, AB}
+        \resumeItemListStart
+          \resumeItem{Actively contributed to the growth and engagement of the Google Developer Students Community, fostering a vibrant and inclusive environment for over 500 members.}
+          \resumeItem{Collaborated with industry professionals and Google experts to host guest lectures and tech talks, delivering insights on cutting-edge technologies and industry trends.}
+        \resumeItemListEnd
+      \resumeSubheading
+        {VP Internal, VP Finance}{May 2022 -- present}
+        {Undergraduate Association of Computer Science}{Edmonton, AB}
+    \resumeSubHeadingListEnd
+%
+%-----------PROGRAMMING SKILLS-----------
+\section{Technical Skills}
+ \begin{itemize}[leftmargin=0.15in, label={}]
+    \small{\item{
+     \textbf{Languages}{: JavaScript, TypeScript, Java, Python, C/C++, SQL, HTML/CSS, SCSS} \\
+     \textbf{Frameworks}{: React, Node.js, Express, Webpack, Mocha, Jest, Flask, JUnit, Flutter, Android} \\
+     \textbf{Developer Tools}{: Git, Docker, Jenkins, AWS, GCP} \\
+    }}
+ \end{itemize}
+
+%-------------------------------------------
+\end{document}

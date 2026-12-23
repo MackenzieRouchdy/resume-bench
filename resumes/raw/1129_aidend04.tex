@@ -1,0 +1,115 @@
+% Revised from the supplied Jake's Resume adaptation.
+\documentclass[letterpaper,11pt]{article}
+\usepackage[margin=0.55in]{geometry}
+\usepackage{titlesec}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+\usepackage{tabularx}
+\usepackage[T1]{fontenc}
+\ifdefined\pdfgentounicode
+  \input{glyphtounicode}
+  \pdfgentounicode=1
+\fi
+
+\pagestyle{empty}
+\urlstyle{same}
+\raggedright
+\raggedbottom
+\setlength{\parindent}{0pt}
+\setlength{\tabcolsep}{0pt}
+\titleformat{\section}{\large\scshape\raggedright}{}{0em}{}[\titlerule]
+\titlespacing*{\section}{0pt}{8pt}{4pt}
+\setlist[itemize]{leftmargin=0.16in,label=\textbullet,topsep=2pt,itemsep=1.5pt,parsep=0pt,partopsep=0pt}
+
+% Distribute spare page height across section and entry breaks.
+% These gaps add no fixed height and collapse when space is tight.
+\newcommand{\resumeFill}{\par\vspace{0pt plus 1fill}}
+
+\newcommand{\resumeHeading}[2]{%
+  \begin{tabularx}{\textwidth}{@{}Xr@{}}\textbf{#1} & #2\end{tabularx}\par
+}
+\newcommand{\resumeRole}[2]{%
+  \begin{tabularx}{\textwidth}{@{}Xr@{}}\textit{#1} & \textit{#2}\end{tabularx}\par
+}
+\newcommand{\resumeProject}[3]{%
+  \begin{tabularx}{\textwidth}{@{}Xr@{}}\textbf{#1} $|$ \textit{#2} & #3\end{tabularx}\par
+}
+\hypersetup{pdftitle={Aiden D'Souza Resume},pdfauthor={Aiden D'Souza}}
+
+\begin{document}
+\begin{center}
+  {\Huge\bfseries Aiden D'Souza}\\[3pt]
+  \small [phone redacted] $|$
+  \href{mailto:[email redacted]}{[email redacted]} $|$
+  \href{https://www.linkedin.com/in/aidend04}{linkedin.com/in/aidend04} $|$
+  \href{https://github.com/aidend04}{github.com/aidend04}
+\end{center}
+\vspace{-9pt}
+\small
+
+\section{Education}
+\resumeHeading{Carleton University}{Expected August 2027}
+\resumeRole{Bachelor of Computer Science, Machine Learning and AI, Co-op}{Ottawa, ON}
+GPA: 10.48/12 (A-) $|$ A.D. Dunton Scholarship
+
+\resumeFill
+\section{Experience}
+\resumeHeading{Ford Motor Company}{May 2025 -- Aug 2026}
+\resumeRole{Test Automation Developer Intern}{May 2026 -- Aug 2026}
+\begin{itemize}
+  \item Ported legacy networking tests to new hardware architectures, increasing automated test-case coverage from \textbf{under 60\% to over 95\%}.
+  \item Fixed SCPI communication issues with power supplies, \textbf{eliminating false passes} in networking test suites.
+  \item Developed \textbf{15+ Python test cases} using Slash to automate verification of Cellular Data Services.
+  \item Replaced legacy CLI calls with Protocol Buffers serialization in core Python test libraries.
+\end{itemize}
+\vspace{3pt}
+\resumeFill
+\resumeRole{Test Automation Intern -- Tooling and Infrastructure}{May 2025 -- Apr 2026}
+\begin{itemize}
+  \item Reduced job runtimes from \textbf{over 60 to under 15 minutes} by implementing buffered log chunking.
+  \item Built log-parsing tools to extract errors, group failures by feature, and inspect compressed ZIP and tar artifacts.
+  \item Developed a bulk Jenkins node label management utility to isolate faulty runners without interrupting primary build pipelines.
+  \item Diagnosed and repaired wiring, power, and board-level issues in automation lab hardware.
+\end{itemize}
+\vspace{5pt}
+\resumeFill
+\resumeHeading{Carleton University -- Teaching Assistant}{Ottawa, ON}
+\resumeRole{Fundamentals of Web Applications}{Sep 2026 -- Present}
+\begin{itemize}
+  \item Guide students through full-stack web architecture, REST APIs, and client-server synchronization in office hours and course forums.
+\end{itemize}
+\vspace{3pt}
+\resumeFill
+\resumeRole{Intro to Systems Programming}{Sep 2024 -- Apr 2025}
+\begin{itemize}
+  \item Led weekly C programming labs covering pointers, dynamic memory allocation, and bitwise operations.
+\end{itemize}
+
+\resumeFill
+\section{Projects}
+\resumeProject{\href{https://tallyhaven.com}{\underline{Tally Haven}}}{React, TypeScript, IndexedDB, Supabase}{Aug 2026 -- Present}
+\begin{itemize}
+  \item Defined requirements and phased development goals for an envelope-budgeting application with transaction reconciliation, browser storage, and cloud sync.
+  \item Selected the architecture, directed AI coding agents, and reviewed pull requests as requirements evolved.
+\end{itemize}
+\vspace{3pt}
+\resumeFill
+\resumeProject{ECSpeRT Scheduling Tool}{Node.js, MongoDB, Oracle Cloud VMs}{Aug 2024 -- Sep 2024}
+\begin{itemize}
+  \item Built a scheduling platform for the UTM Emergency Medical Response Team, reducing manual scheduling effort by \textbf{90\%}.
+\end{itemize}
+\vspace{3pt}
+\resumeFill
+\resumeProject{Handwritten Digit Classifier}{Python, PyTorch, NumPy, Matplotlib}{Nov 2024 -- Dec 2024}
+\begin{itemize}
+  \item Designed and trained a PyTorch CNN for handwritten digit classification, achieving 98\%+ test accuracy.
+\end{itemize}
+
+\resumeFill
+\section{Technical Skills}
+\textbf{Languages:} Python, C, C++, JavaScript, TypeScript, HTML/CSS, SQL\\
+\textbf{Frameworks \& Libraries:} PyTorch, Scikit-learn, React, Node.js, Express, Slash\\
+\textbf{Tools \& Infrastructure:} Jenkins, Git, Docker, Linux, Oracle Cloud VMs, Protocol Buffers\\
+\textbf{Databases \& Storage:} MongoDB, Supabase, IndexedDB
+
+\end{document}

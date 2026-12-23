@@ -1,0 +1,175 @@
+cv:
+  name: Zachary Brandt
+  # location: Berkeley, CA
+  email: [email redacted]
+  website: https://zbrandt.github.io/
+  social_networks:
+    - network: LinkedIn
+      username: zachpbrandt
+    - network: GitHub
+      username: zbrandt
+  sections:
+    education:
+      - institution: University of California, Berkeley
+        area: Economics, Computer Science
+        degree: B.A.
+        start_date: 2023-08
+        end_date:  2028-05
+        location: Berkeley, CA
+        highlights:
+          - 'GPA: 3.93/4.0'
+          - "Activities: Alpha Gamma Omega (Vice President), Berkeley Economic
+            Review"
+          - "Awards: Dean's Honors List -- College of Computing, Data Science,
+            and Society"
+          - 'Coursework: Machine Learning, Artificial Intelligence, 
+            Optimization Models, Efficient Algorithms, Probability & Random 
+            Processes, Graduate Macroeconomics, Econometrics'
+    experience:
+      - company: Berkeley Economics, Prof. Stefano DellaVigna
+        position: Research Assistant
+        location: Berkeley, CA
+        start_date: 2026-09
+        end_date: present
+        highlights:
+          - Research the financial impact of decision-making frictions by
+            income level
+          - Collect and clean data on household financial decisions for
+            lifecycle wealth simulations
+      - company: Technical University of Munich, Dr. Rawad Bitar
+        position: Research Intern
+        location: Munich, Germany
+        start_date: 2026-06
+        end_date: 2026-08
+        highlights:
+          - Investigated privacy and robustness in federated machine learning
+          - Built a benchmark to reproduce LoRA fine-tuning methods under 
+            differential privacy
+      - company: Blockchain at Berkeley
+        position: Project Manager
+        location: Berkeley, CA
+        start_date: 2023-09
+        end_date: 2025-12
+        highlights:
+          - Led teams building a JavaScript smart contract VM and FIFA ticket
+            marketplace
+          - Oversaw project management, deliverables, and client communication
+      - company: Worksheets AI
+        position: Summer Intern
+        location: Palo Alto, CA
+        start_date: 2024-06
+        end_date: 2024-08
+        highlights:
+          - Deployed core frontend in SolidJS and implemented
+            backend APIs with Node.js
+      - company: Berkeley Economics, Prof. Nano Barahona
+        position: Research Assistant
+        location: Berkeley, CA
+        start_date: 2024-02
+        end_date: 2024-08
+        highlights:
+          - Conducted econometric analysis and research on cross-sector firm
+            market power
+          - Led data wrangling, EDA, and visualization on national employment
+            datasets
+      # - company: ΑΓΩ, Beta Chapter
+      #   position: Vice President
+      #   location: Berkeley, CA
+      #   start_date: 2024-08
+      #   end_date: present
+      #   highlights:
+      #     - Resurrected chapter from just two active members to 18 living
+      #       in-house
+      #     - Budgeted, managed over $70,000 in expenses, deposits, and savings
+      #       each semester
+      # - company: FRC 8, Paly Robotics
+      #   position: Subteam Captain
+      #   location: Palo Alto, CA
+      #   start_date: 2019-09
+      #   end_date: 2023-06
+      #   highlights:
+      #     - Created mobile & web apps to collect competition data for 
+      #       creating match strategies
+
+    projects:
+      # - name: LLM Fine-Tuning
+      #   date: 2026-05
+      #   summary: Fine-tuned an instruction-tuned LLM for multiple-choice exam
+      #     performance
+      #   highlights:
+      #     - Fine-tuned Qwen/Qwen2.5-0.5B-Instruct on MMLU-style
+      #       multiple-choice tasks
+      #     - Built training, evaluation, and parsing pipelines for boxed
+      #       answer outputs
+      - name: Multimodal Deep Learning Architectures
+        date: 2026-04
+        highlights:
+          - Built BERT-style attention, positional encodings, and decoder-only
+            transformer for audio classification
+          - Implemented CNN and ResNet-18 architectures in PyTorch for
+            Mini-ImageNet
+          - Fine-tuned ConvNeXt on spectrograms and DNABERT on DNA sequences
+      - name: NumPy Autodiff Engine and Optimizers
+        date: 2026-03
+        highlights:
+          - Built a tensor computation graph with reverse-mode autodiff for
+            scalar and tensor ops
+          - Implemented SGD, momentum, and Adam with topological
+            backpropagation
+      - name: Neural Networks in RISC-V Assembly for Digit Classification
+        date: 2025-11
+        highlights:
+          - Implemented non-linear activation functions and matrix
+            multiplication in assembly
+          - Optimized convolutional networks via SIMD and multi-threaded 
+            parallelization in C
+      # - name: Computer Architecture
+      #   date: 2025-11
+      #   summary: Built a pipelined CPU that supports RISC-V instructions
+      #   highlights:
+      #     - Designed ALU, RegFile, and Immediates in Logisim for executing
+      #       instructions
+      #     - Pipelined datapath into multiple stages while handling control
+      #       and data hazards
+      # - name: Reinforcement Learning
+      #   date: 2025-10
+      #   summary: Implemented value iteration and Q-learning agents with robot
+      #     controller
+      #   highlights:
+      #     - Created an MDP and feature extractor for testing agents in
+      #       learning environments
+      # - name: Spam/Ham Classification
+      #   date: 2025-04
+      #   summary: Built a logistic regression spam filter with engineered text
+      #     features
+      # - name: Cook County Housing Price Prediction
+      #   date: 2025-03
+      #   summary: Built a linear regression model to predict home sale prices
+      #     from CCAO housing data
+
+    skills:
+      - label: Programming
+        details: C/C++, Java, JavaScript, Linux, MATLAB, Python, R, RISC-V,
+          Scheme, Solidity, SQL
+      - label: Mathematics
+        details: Differential Equations, Discrete Math, Linear Algebra,
+          Multivariable Calculus, Optimization, Probability, Statistics
+      - label: Languages
+        details: 'English, German (C2 proficiency certified), Ancient Greek'
+
+settings:
+  current_date: today
+  render_command:
+    design: ./design.yaml
+    locale: ./locale.yaml
+    typst_path: rendercv_output/NAME_IN_SNAKE_CASE_CV.typ 
+    pdf_path: ./NAME_IN_SNAKE_CASE_CV.pdf
+    markdown_path: rendercv_output/NAME_IN_SNAKE_CASE_CV.md
+    html_path: rendercv_output/NAME_IN_SNAKE_CASE_CV.html
+    png_path: rendercv_output/NAME_IN_SNAKE_CASE_CV.png
+    dont_generate_markdown: true
+    dont_generate_html: true
+    dont_generate_typst: false
+    dont_generate_pdf: false
+    dont_generate_png: true
+  bold_keywords: []

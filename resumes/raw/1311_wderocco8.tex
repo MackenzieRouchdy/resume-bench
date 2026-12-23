@@ -1,0 +1,249 @@
+%-------------------------
+% Resume in Latex
+% Author : Gabriel Sison
+% Based off of: https://github.com/sb2nov/resume
+% License : MIT
+%------------------------
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%  Random Stuff %%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\documentclass[letterpaper,11pt]{article}
+\usepackage{latexsym}
+\usepackage[empty]{fullpage}
+\usepackage{titlesec}
+\usepackage{marvosym}
+\usepackage[usenames,dvipsnames]{color}
+\usepackage{verbatim}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+\usepackage{fancyhdr}
+\usepackage[english]{babel}
+\usepackage{tabularx}
+\usepackage{fontawesome5}
+\usepackage{multicol}
+\usepackage[default]{cantarell} %% Use option "defaultsans" to use cantarell as sans serif only
+\usepackage[T1]{fontenc}
+\usepackage{amssymb}
+\setlength{\multicolsep}{-3.0pt}
+\setlength{\columnsep}{-1pt}
+\input{glyphtounicode}
+\pagestyle{fancy}
+\fancyhf{} % clear all header and footer fields
+\fancyfoot{}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+% Adjust margins
+\addtolength{\oddsidemargin}{-0.6in}
+\addtolength{\evensidemargin}{-0.5in}
+\addtolength{\textwidth}{1.19in}
+\addtolength{\topmargin}{-.7in}
+\addtolength{\textheight}{1.4in}
+\urlstyle{same}
+\raggedbottom
+\raggedright
+\setlength{\tabcolsep}{0in}
+% Sections formatting
+\titleformat{\section}{
+  \vspace{-12pt}\scshape\raggedright\large\bfseries
+}{}{0em}{}[\color{black}\titlerule \vspace{0pt}]
+% Ensure that generate pdf is machine readable/ATS parsable
+\pdfgentounicode=1
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%  Commands  %%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\newcommand{\resumeItem}[1]{
+  \item\small{
+    {#1 \vspace{-3pt}}
+  }
+}
+\newcommand{\resumeSubheading}[4]{
+  \vspace{-3pt}\item
+    \begin{tabular*}{1.0\textwidth}[t]{l@{\extracolsep{\fill}}r}
+      \textbf{#1} & \textbf{\small #2} \\
+      \textit{\small#3} & \textit{\small #4} \\
+    \end{tabular*}\vspace{-7pt}
+}
+\newcommand{\resumeSubheadingContinue}[2]{
+  \vspace{-3pt}
+    \begin{tabular*}{1.0\textwidth}[t]{l@{\extracolsep{\fill}}r}
+      \textit{\small#1} & \textit{\small #2} \\
+    \end{tabular*}\vspace{-7pt}
+}
+\newcommand{\resumeProjectHeading}[2]{
+  \vspace{-3pt}\item
+    \begin{tabular*}{1.0\textwidth}[t]{l@{\extracolsep{\fill}}r}
+      \textbf{#1} & \textbf{\small #2} \\
+    \end{tabular*}\vspace{-7pt}
+}
+\newcommand{\resumeSubItem}[1]{\resumeItem{#1}\vspace{0pt}}
+\renewcommand\labelitemi{$\vcenter{\hbox{\tiny$\bullet$}}$}
+\renewcommand\labelitemii{$\vcenter{\hbox{\tiny$\bullet$}}$}
+\newcommand{\resumeSubHeadingListStart}{\begin{itemize}[leftmargin=0.0in, label={}]}
+\newcommand{\resumeSubHeadingListEnd}{\end{itemize}}
+\newcommand{\resumeItemListStart}{\begin{itemize}}
+\newcommand{\resumeItemListEnd}
+{\end{itemize}\vspace{0pt}}
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%  Heading  %%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\begin{document}
+% \sffamily
+    \begin{center}
+        % NAME
+        {\huge \scshape \textbf{\href{https://william-derocco.netlify.app/}{William De Rocco }}}
+        
+        \small
+         % PHONE
+        \raisebox{-0.2\height}\faPhone\  \underline{[phone redacted]} ~ 
+        % EMAIL
+        \href{mailto:[email redacted]}{\raisebox{-0.2\height}\faEnvelope\  \underline{[email redacted]}} ~ 
+        % LINKEDIN
+        \href{https://www.linkedin.com/in/william-derocco/}{\raisebox{-0.2\height}\faLinkedin\ \underline{linkedin.com/in/william-derocco}}  ~
+        % GITHUB
+        \href{https://www.github.com/wderocco8}{\raisebox{-0.2\height}\faGithub\ \underline{github.com/wderocco8}}
+        % LOCATION
+        \raisebox{-0.2\height}\faMapPin \ \underline{Boston, MA}
+    \end{center}
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%  Education  %%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\section{EDUCATION}
+  \resumeSubHeadingListStart
+  
+    % MAIN INFORMATION
+    \resumeSubheading
+    {Boston University}{Boston, MA}
+    {B.A.  in Computer Science (CS), Minor in Economics, GPA 3.85/4.00}{Expected May 2025}
+        % BULLET POINTS
+        \resumeItemListStart
+            \resumeItem{\textbf{Selected Coursework:} Data Structures \& Algorithms (Java), Empirical Economics (STATA), Intro to Machine Learning \& Artificial Intelligence (Python, Tensorflow), Computer Systems (Unix, Bash, Assembly, C), Software Engineering}
+        \resumeItemListEnd
+        
+  \resumeSubHeadingListEnd
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%  Technical Skills  %%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\section{SKILLS}
+
+    \vspace{-7pt}
+    \begin{itemize}
+    [leftmargin=0.15in, label={}]\small{\item{
+        % LANGUAGES
+        \textbf{Languages}{: Python, JavaScript, TypeScript, YAML, Bash/Unix, Java, Kotlin, HTML, CSS, Go, SQL, C\#, Assembly, STATA} \\
+        % TOOLS
+        \textbf{Tools}{: Git, Figma, Docker, Postman, AWS, Google Cloud Platform, Heroku, Netlify, Supabase, Google Suite, Android} \\
+        % TECHNOLOGIES
+        \textbf{Other}{: React.js, Node.js, PostgreSQL, Next.js, Dotnet, Spring, Pandas, TensorFlow, NumPy, MongoDB, Firebase, Django} \\}}
+    \end{itemize}
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%  Experience  %%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\section{WORK EXPERIENCE}
+    \resumeSubHeadingListStart
+
+        % COMPANY 1
+        \resumeSubheading
+        {John Hancock}{Boston, MA}
+            % POSITION 1
+            {Associate Full Stack Software Engineer}{June 2025 -- Present}
+            \resumeItemListStart
+              \resumeItem{Architecting a greenfield full-stack solution to enable Business Systems Analysts to automatically convert product specification documents into contextual Jira user stories, with an expected reduction in manual effort of \textbf{80-90\%}.}
+
+              \resumeItem{Implementing core backend services in \textbf{.NET} and \textbf{SQL} including repository-pattern APIs, document processing pipelines, and \textbf{Azure OpenAI} prompting logic, resulting in accurate, production-ready user story generation.}
+
+              \resumeItem{Collaborating cross-functionally with the \textbf{AKS} platform team to debug and resolve Kubernetes deployment issues, gaining direct log access and independently fixing pod-level errors to ensure system reliability.}
+          \resumeItemListEnd
+
+        % COMPANY 2
+        \resumeSubheading
+        {Boston University -- Department of Computer Science}{Boston, MA}
+            % POSITION 1
+            {Undergraduate Teaching Assistant}{Jan 2022 -- May 2025}
+            \resumeItemListStart
+                \resumeItem{Tutored 450+ students on algorithms, data analytics, and web development using \textbf{Python}, \textbf{HTML}, \textbf{Pandas}, and \textbf{Django}.}
+
+                \resumeItem{Configured \textbf{Gradescope unittest} software to efficiently review, test, and grade \textbf{1200+} code samples per semester, contributing to \textbf{>30\%} of instructor feedback and directly enhancing students' coding skills and practices.}
+            \resumeItemListEnd
+
+        % COMPANY 3
+        \resumeSubheading
+        {Rhapsody Health}{Boston, MA}
+            % POSITION 1
+            {Full Stack Software Engineering Intern}{May 2024 -- Aug 2024}
+            \resumeItemListStart
+                % soft skills here (teamwork across timezones, peer programming, learned best practices*, code reviews*...)
+                % keywords: cross-functional, stakeholders,
+                \resumeItem{Collaborated with an internationally distributed team using \textbf{Jira} and \textbf{FigJam} for \textbf{project planning} and \textbf{design} sprints.}
+
+                % IN PROGRESS
+                % \resumeItem{Worked with cross-functional leaders in product, engineering, and strategy to better understand the challenges of health-IT, particularly data duplication and identity management. Gained insights into how Rhapsody addresses these issues by leveraging machine learning algorithms and robust databases of nicknames and cell numbers to standardize EMPI (Enterprise Master Patient Index) data.}
+
+                % better pipeline (no circular deps), improved logging utility from containerization, easier to develop
+                \resumeItem{Established a \textbf{Docker} container-driven workflow, standardizing local development, simplifying \textbf{Bitbucket} CI/CD pipeline, and improving usability of existing \textbf{Kubernetes} logging.}
+
+                \resumeItem{Developed a debounced keyword-based graph search, improving UX by reducing input lag during component filtering.}
+            \resumeItemListEnd
+            
+    \resumeSubHeadingListEnd
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%  PROJECTS  %%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\section{PROJECTS} 
+    \resumeSubHeadingListStart
+        
+        % Project 1
+        \resumeProjectHeading
+        {\href{https://codehive.buzz/}{CodeHive \faExternalLink* \normalfont{| \textit{Innovator, Technical Teammate}} }}
+        % Date
+        {December 2024}
+        \resumeItemListStart
+        
+          \resumeItem{Implemented core functionality including markdown/contextual questions, in-app notifications, and authentication.}
+
+          \resumeItem{Led DevOps implementation by configuring \textbf{GitHub} branch protection, validating pull requests using Docker build workflow, and implementing \textbf{CI/CD} with \textbf{GitHub Actions} and Google Cloud Platform \textbf{Cloud Run} and \textbf{Artifact Registry}.}
+
+          \resumeItem{Established \textbf{Django} and \textbf{Supabase ORM} infrastructure for both local development and production environments.}
+          
+          \resumeItem{Championed the use of \textbf{Shadcn} component library to ensure consistent UI and accelerate development across the team.}
+
+        \resumeItemListEnd
+
+        % Project 2
+        \resumeProjectHeading
+        {\href{https://devpost.com/software/bu-calsync-exporting-studentlink-to-google-calendar}{BU GCal Sync \faExternalLink* \normalfont{| \textit{Finalist - Best Use of Google Cloud, BostonHacks}} }}
+        % Date
+        {Nov 2023}
+        \resumeItemListStart
+            \resumeItem{Programmed chrome extension using \textbf{JavaScript}, \textbf{HTML}, \textbf{CSS}, and \textbf{Google API}s enabling users to seamlessly authenticate with \textbf{OAuth 2.0} and export their class schedule to \textbf{Google Calendar} with the click of a button.}
+            
+            \resumeItem{Streamlined user productivity and security by directing them to log in via \textbf{\href{https://www.bu.edu/online/student-resources/student-link/}{BU StudentLink}} to directly parse their courses.}
+
+        \resumeItemListEnd
+        
+    \resumeSubHeadingListEnd
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%  LEADERSHIP  %%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\section{LEADERSHIP}
+    \resumeSubHeadingListStart
+    
+    % ORGANIZATION 1
+    \resumeSubheading
+    {Phi Chi Theta - Professional Business Fraternity}{Boston, MA}
+        % Position 1
+        {VP of Technology \normalfont{|} \href{https://github.com/whyphi}{WhyPhi \faExternalLink*}}
+        {Jan 2024 -- May 2024}
+        \resumeItemListStart
+            \resumeItem{Managed team of \textbf{12} members to plan and execute a \textbf{40+} person community-wide \textbf{HackerRank} coding competition.}
+
+            %%%%%%%%%%%%% Cost calculation %%%%%%%%%%%%%
+            % leetcode + heroku + chatfuel = 15 + 5 + 18 = 38
+            % reduction = (5 + 18) / 38 * 100 = 60.53%
+            \resumeItem{Developed an application and attendance system (WhyPhi) serving \textbf{200+} users, and cutting costs by \textbf{60.53\%} per year.}
+            
+            \resumeItem{Leveraged \textbf{AWS Chalice}'s layered architecture to fetch, parse, and analyze data, supporting diversity promotion.}
+        \resumeItemListEnd
+    
+        % POSITION 2
+        \resumeSubheadingContinue
+        {VP of Fundraising}{Jan 2023 -- May 2023}
+        \resumeItemListStart
+            \resumeItem{Led a team of \textbf{10} members across three sub-teams (Digital Fundraising, In-person Fundraising, and Philanthropy) to successfully coordinate and execute \textbf{seven} events, raising over \textbf{\$1.2k} for the fraternity.}
+            \resumeItem{Demonstrated and enhanced strong organizational leadership skills by effectively managing each initiative, collaborating with various teams of PCT and \textbf{external} organizations, and hosted weekly sprints to achieve our semesterly goals.}
+        \resumeItemListEnd
+    
+    \resumeSubHeadingListEnd
+ 
+\end{document}

@@ -1,0 +1,308 @@
+%-------------------------
+% Resume in Latex
+% Author : Jake Gutierrez
+% Based off of: https://github.com/sb2nov/resume
+% License : MIT
+%------------------------
+
+\documentclass[letterpaper,11pt]{article}
+
+\usepackage{amsmath} 
+\usepackage{latexsym}
+\usepackage[empty]{fullpage}
+\usepackage{titlesec}
+\usepackage{marvosym}
+\usepackage[usenames,dvipsnames]{color}
+\usepackage{verbatim}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+\usepackage{fancyhdr}
+\usepackage[english]{babel}
+\usepackage{tabularx}
+\input{glyphtounicode}
+\usepackage[margin=0.25in]{geometry}
+
+
+%----------FONT OPTIONS----------
+% sans-serif
+% \usepackage[sfdefault]{FiraSans}
+% \usepackage[sfdefault]{roboto}
+% \usepackage[sfdefault]{noto-sans}
+% \usepackage[default]{sourcesanspro}
+
+% serif
+% \usepackage{CormorantGaramond}
+% \usepackage{charter}
+
+
+\pagestyle{fancy}
+\fancyhf{} % clear all header and footer fields
+\fancyfoot{}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+
+% Adjust margins
+%\addtolength{\oddsidemargin}{-0.25in}
+%\addtolength{\evensidemargin}{-0.25in}
+%\addtolength{\textwidth}{1in}
+%\addtolength{\topmargin}{-.5in}
+%\addtolength{\textheight}{1.0in}
+
+\urlstyle{same}
+
+\raggedbottom
+\raggedright
+\setlength{\tabcolsep}{0in}
+
+% Sections formatting
+\titleformat{\section}{
+  \vspace{-4pt}\scshape\raggedright\large
+}{}{0em}{}[\color{black}\titlerule \vspace{-8pt}]
+
+% Ensure that generate pdf is machine readable/ATS parsable
+\pdfgentounicode=1
+
+%-------------------------
+% Custom commands
+\newcommand{\resumeItem}[1]{
+  \item\small{
+    {#1 \vspace{-2pt}}
+  }
+}
+
+\newcommand{\resumeSubheading}[4]{
+  \vspace{-2pt}\item
+    \begin{tabular*}{0.97\textwidth}[t]{l@{\extracolsep{\fill}}r}
+      \text{#1} & #2 \\
+      \textbf{\small#3} & \textbf{\small #4} \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeExperienceheading}[2]{ % Only takes two arguments
+  \item
+  \text{#1} \hfill #2
+}
+
+\newcommand{\resumeSubSubheading}[2]{
+    \item
+    \begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
+      \textit{\small#1} & \textit{\small #2} \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeProjectHeading}[2]{
+    \item
+    \begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
+      \small#1 & #2 \\
+    \end{tabular*}\vspace{-8pt}
+}
+
+\newcommand{\resumeSubItem}[1]{\resumeItem{#1}\vspace{-4pt}}
+
+\renewcommand\labelitemii{$\vcenter{\hbox{\tiny$\bullet$}}$}
+
+\newcommand{\resumeSubHeadingListStart}{\begin{itemize}[leftmargin=0.05in, label={}]}
+\newcommand{\resumeSubHeadingListEnd}{\end{itemize}}
+\newcommand{\resumeItemListStart}{\begin{itemize}}
+\newcommand{\resumeItemListEnd}{\end{itemize}\vspace{-6pt}}
+
+%-------------------------------------------
+%%%%%%  RESUME STARTS HERE  %%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+
+\begin{document}
+
+%----------HEADING----------
+% \begin{tabular*}{\textwidth}{l@{\extracolsep{\fill}}r}
+%   \textbf{\href{http://sourabhbajaj.com/}{\Large Sourabh Bajaj}} & Email : \href{mailto:[email redacted]}{[email redacted]}\\
+%   \href{http://sourabhbajaj.com/}{http://www.sourabhbajaj.com} & Mobile : [phone redacted] \\
+% \end{tabular*}
+
+\begin{center}
+  \textbf{\Huge \scshape Franklin Muoghalu} \\ \vspace{1pt}
+  \small [phone redacted] $|$ \href{mailto:[email redacted]}{\underline{[email redacted]}} $|$
+  \href{https://www.linkedin.com/in/onyekachukwu-muoghalu-a059aa217/}{\underline{linkedin.com/in/-franklin}} $|$
+  \href{https://github.com/MFO246810}{\underline{github.com/MFO2468}} $|$
+  % \href{https://www.frmu.org/}{\underline{www.frmu.org}}
+\end{center}
+
+
+%-----------EDUCATION-----------
+\section{Education}
+\resumeSubHeadingListStart
+\resumeSubheading
+{University of Houston}{May 2026}
+{Bachelor's in Computer Science}{}
+\resumeItemListStart
+\resumeItem{GPA of \textbf{3.57/4.0}; Dean's list student}
+\resumeItemListEnd
+\resumeSubHeadingListEnd \vspace{-18pt}
+
+%-----------EXPERIENCE-----------
+\section{Work Experience}
+
+\resumeSubHeadingListStart
+\resumeExperienceheading
+{{\bfseries Software Engineer}, Foxconn}{May 2026-- Present} \vspace{-9pt}
+\resumeItemListStart
+\resumeItem{Architected an asynchronous PostgreSQL database configuration listener utilizing Python's arq worker and database triggers, enabling real-time background updates to system cron schedules}
+\resumeItem{Designed and deployed multi-tier architectures and microservices by embedding independent Nginx server configurations directly inside individual Docker container layers, ensuring strict network isolation and secure public routing}
+\resumeItem{Worked to maintian and improve legacy python systems by refactoring and implementing new features to improve overall system performance and reliability}
+\resumeItem{Developed and maintained multiple backend routing configurations and database schemas across different teams using FastAPI, Flask, and ASP.NET Core}
+\resumeItemListEnd
+\resumeSubHeadingListEnd
+
+\resumeSubHeadingListStart
+\resumeExperienceheading
+{{\bfseries System Engineer}, Foxconn}{May 2025 -- May 2026} \vspace{-9pt}
+\resumeItemListStart
+\resumeItem{Designed and deployed internal testing software using Python and C\#, automating manual processes to increase overall testing efficiency by \textbf{30\%}}
+\resumeItem{Engineered a suite of \textbf{5} custom full-stack applications with React to resolve critical operational bottlenecks across different departments}
+\resumeItem{Authored comprehensive technical documentation and system guidelines, accelerating technician workflows and reducing new-hire onboarding time by \textbf{20\%}}
+\resumeItemListEnd
+\resumeSubHeadingListEnd
+
+%  \resumeSubHeadingListStart    
+%    \resumeExperienceheading
+%      {{\bfseries Director of Tutoring}, CougarCS}{August 2025 -- January 2025} \vspace{-9pt}
+%      \resumeItemListStart
+%        \resumeItem{Developed a Discord-based tutoring coordination bot that streamlined student support and contributed to a 20\% increase in overall student performance}
+%        \resumeItem{Led and managed a team of 15+ tutors, ensuring consistent delivery of high-quality academic assistance across multiple subjects}
+%        \resumeItem{Designed customized study plans for students, resulting in measurable grade improvements of up to 25\%}
+%      \resumeItemListEnd
+%  \resumeSubHeadingListEnd
+
+%  \resumeSubHeadingListStart
+%   \resumeExperienceheading
+%    {{\bfseries Tutor}, Scholars Enrichment Programs, University of Houston}{January 2024 -- May 2025} \vspace{-6pt}
+%   \resumeItemListStart
+%    \resumeItem{Provided 1:1 detailed instructions to 4+ students weekly on calculus, and data structures}
+%   \resumeItem{Developed customized study plans resulting in a 25\% increase in grade improvement}
+%  \resumeItemListEnd \vspace{-7pt}
+%  \resumeSubHeadingListEnd
+
+% -----------Multiple Positions Heading-----------
+%    \resumeSubSubheading
+%     {Software Engineer I}{Oct 2014 - Sep 2016}
+%     \resumeItemListStart
+%        \resumeItem{Apache Beam}
+%          {Apache Beam is a unified model for defining both batch and streaming data-parallel processing pipelines}
+%     \resumeItemListEnd
+%    \resumeSubHeadingListEnd
+%-------------------------------------------
+
+%-----------PROJECTS-----------
+\section{Project Experience }
+\resumeSubHeadingListStart
+
+\resumeProjectHeading
+{\textbf{Self-Hosted Server Infrastructure \& Deployment}}{October 2024 -- Present}
+\resumeItemListStart
+\resumeItem{\text{Technologies Used:} \textbf{Nginx, Docker, Cloudflare, Cloudflare Tunnels, Linux, Oracle Cloud, Wireguard}}
+\resumeItem{Built and maintained a multi-platform server infrastructure spanning a Raspberry Pi 5, a home Linux server, and an Oracle Cloud instance}
+\resumeItem{Hosted and managed \textbf{8} applications including personal web apps, LLM tools, and a multiplayer game server, ensuring high availability and secure access}
+\resumeItem{Configured a full Nginx-based reverse proxy with Cloudflare SSL/TLS, DNS, and firewall protections across all environments}
+\resumeItem{Deployed database services on Oracle Cloud, supporting API backends and real-time application features through optimized connection management}
+\resumeItem{Implemented automated updates, containerized services, and monitoring tools to streamline maintenance and system reliability}
+\resumeItemListEnd \vspace{-7pt}
+
+\resumeProjectHeading
+{\textbf{Bone Pile Management System \& Documentation System}}{March 2026 -- May 2026}
+\resumeItemListStart
+\resumeItem{\text{Technologies Used:} \textbf{Python, FastAPI, Express.js, React, Docker, PostgreSQL, LLM, RAG}}
+\resumeItem{Designed and built an AI-driven management platform that automatically logs, categorizes, and tracks hardware errors and board data within the bone pile}
+\resumeItem{Implemented a hybrid backend architecture utilizing FastAPI and Express.js to handle efficient CRUD operations, database routing, and file processing}
+\resumeItem{Integrated a locally running RAG model with LLM and NLP components to provide engineers with real-time contextual suggestions, error explanations, and automated documentation generation}
+\resumeItem{Boosted overall efficiency of the failure analysis department by 25\% through centralized issue tracking and AI-assisted debugging workflows}
+\resumeItemListEnd \vspace{-5pt}
+
+% \resumeItemListStart
+% \resumeItem{\text{Technologies Used:} \textbf{Python, FastAPI, Express.js, React, Docker, PostgreSQL, LLM, RAG}}
+% \resumeItem{Built a tool for the management and organization of board data within the bone pile}
+% \resumeItem{Implemented a backend API using FastAPI to handle CRUD operations for bone pile data, ensuring efficient data management and retrieval}
+% \resumeItem{Implemented a RAG model to provide engineers with relevant data as needed}
+% \resumeItem{Boosted overall efficiency of the failure analysis department by \textbf{25\%}}
+% \resumeItemListEnd \vspace{-5pt}
+
+% \resumeProjectHeading
+% {\textbf{Text to Website} $|$ {Python, Httpx, Flask, React, LLM, MCP}}{September 2025}
+% \resumeItemListStart
+% \resumeItem{Developed a custom MCP server–client system that automatically generates frontend design skeletons to accelerate UI development}
+% \resumeItem{Increased overall web development efficiency by 40\% through automated component generation and streamlined workflows}
+% \resumeItem{Integrated LLM-driven prompts and template generation to produce consistent, responsive layouts with minimal effort}
+% \resumeItemListEnd \vspace{-5pt}
+
+\resumeProjectHeading
+{\textbf{O.M.N.I}}{November 2024 - May 2025}
+\resumeItemListStart
+\resumeItem{\text{Technologies Used:} \textbf{Python, LLMs, Embeddings, NLP, RAG, OpenAI, Docker, Cloudflare}}
+\resumeItem{Won the \textbf{Grand Prize} at the Johnson Space Center Hackathon for applying O.M.N.I to NASA mission manuals, enabling astronauts to rapidly retrieve emergency procedures using natural-language queries}
+\resumeItem{Built an intelligent AI agent with a Python backend and Tkinter UI, designed to allow users to query and navigate complex technical information in real time}
+\resumeItem{Developed a publicly accessible API capable of ingesting documents from any source, generating embeddings, and storing them in a vector database for high-accuracy retrieval}
+\resumeItem{Containerized and deployed the system using Docker and Cloudflare Tunnels for secure, remote accessibility and testing}
+\resumeItemListEnd \vspace{-5pt}
+
+% \resumeProjectHeading
+% {\textbf{Simulating Clocktimes} $|$ {C++}}{September 2024}
+% \resumeItemListStart
+% \resumeItem{Simulated CPU and user process scheduling using a priority queue, differentiating between high and low priority events.}
+% \resumeItem{Implemented time-sharing logic to ensure equitable CPU allocation among processes, improving system responsiveness by 20\%.}
+% \resumeItem{Utilized C++ to build the simulation, incorporating process management, queues, and event handling.}
+% \resumeItem{Tested and validated the simulation with various input scenarios to ensure accurate and reliable performance.}
+% \resumeItemListEnd \vspace{-5pt}
+
+% \resumeProjectHeading
+% {\textbf{Documentation Tool} $|$ {Python, Flask, Express.js, React, JavaScript, LLM, NLP, RAG}}{September 2025 -- January 2026}
+% \resumeItemListStart
+% \resumeItem{Designed and built a documentation platform that automatically logs, categorizes, and tracks errors encountered during development}
+% \resumeItem{Implemented a hybrid backend architecture using Express.js for database routing and a Flask service for image uploads, file processing, and communication with a locally running RAG model}
+% \resumeItem{Integrated LLM and NLP components to provide contextual suggestions, error explanations, and automated documentation generation}
+% \resumeItem{Projected to increase overall development productivity by 30\% through centralized issue tracking and AI-assisted debugging}
+% \resumeItemListEnd \vspace{-5pt}
+
+\resumeSubHeadingListEnd
+%    \resumeProjectHeading
+%          {\textbf{F.I.N.D} $|$ {Python, LLM, Embedding Models, NLP, AWS polly, ChromaDB}}{January 2025}
+%          \resumeItemListStart
+%            \resumeItem{Received an Honorable mention at the Texas A\&M Hackathon (TAMUHACK) for co developing the Fast Information Navigation through Documents i.e F.I.N.D}
+%           \resumeItem{Developed as an AI agent that uses documents given by the user to answer queries from the user.}
+%            \resumeItem{Uses amazon web services to allow communication between the user and the agent}
+%            \resumeItem{Used the Arize software to boost efficiency of the agent by 50\% }
+%          \resumeItemListEnd \vspace{-7pt}
+
+%    \resumeProjectHeading
+%     {\textbf{Dani-Foods E-Commerce store} $|$ {React, Typescript, Express, MYSQL, Github Actions, Nginx}}{August 2025 - Present}
+%    \resumeItemListStart
+%        \resumeItem{Developed and maintained an e-commerce platform for selling Nigerian food products, including secure checkout and inventory tracking features}
+%        \resumeItem{Automated operational workflows such as pricing updates, low-stock alerts, and order notifications}
+%        \resumeItem{Implemented SEO and analytics strategies that increased traffic and repeat customer purchases}
+%    \resumeItemListEnd \vspace{-5pt}
+
+\section{Technical Skills}
+\begin{itemize}[leftmargin=0.10in, label={}]
+  \small{\item{
+        \textbf{Programming Languages:} Python, JavaScript, Java, HTML/CSS, C++, C\# \\
+        \textbf{Frameworks \& Libraries:} FastAPI, React.js, Node.js, ASP.NET\\
+        \textbf{Tools \& Platforms:} Git, GitHub, GitHub Actions, Docker, Oracle Cloud, Mysql, Postgres\\
+        \textbf{Server \& DevOps:} Nginx, Reverse Proxy Configuration, SSL/TLS, Cloudflare DNS \\
+        % \textbf{AI \& ML:} RAG, NLP, Model Fine-Tuning, Neural Networks, Logistic Regression
+        }}
+\end{itemize}
+\vspace{-20pt}
+
+
+%\section{Leadership Experience}
+%\resumeSubHeadingListStart
+%    \resumeExperienceheading
+%      {{\bfseries Director of Tutoring}, Cougar CS, University of Houston}{January 2025 -- Present}
+%      \vspace{-7pt}
+%    \resumeExperienceheading
+%     {{\bfseries Events Coordinator}, Cougar AI, University of Houston}{January 2025 -- Present}
+%  \resumeSubHeadingListEnd
+%
+%-----------PROGRAMMING SKILLS-----------
+
+
+
+%-------------------------------------------
+\end{document}

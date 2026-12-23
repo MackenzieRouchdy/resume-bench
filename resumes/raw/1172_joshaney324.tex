@@ -1,0 +1,270 @@
+\documentclass[letterpaper,11pt]{article}
+
+\usepackage{latexsym}
+\usepackage[empty]{fullpage}
+\usepackage{titlesec}
+\usepackage{marvosym}
+\usepackage[usenames,dvipsnames]{color}
+\usepackage{verbatim}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+\usepackage{fancyhdr}
+\usepackage[english]{babel}
+\usepackage{tabularx}
+%\input{glyphtounicode}
+
+\pagestyle{fancy}
+\fancyhf{}
+\fancyfoot{}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+
+% Adjust margins
+\addtolength{\oddsidemargin}{-0.5in}
+\addtolength{\evensidemargin}{-0.5in}
+\addtolength{\textwidth}{1in}
+\addtolength{\topmargin}{-.5in}
+\addtolength{\textheight}{1.0in}
+
+\urlstyle{same}
+\raggedbottom
+\raggedright
+\setlength{\tabcolsep}{0in}
+
+% Section formatting
+\titleformat{\section}{
+    \vspace{-4pt}\scshape\raggedright\large
+}{}{0em}{}[\color{black}\titlerule \vspace{-5pt}]
+
+\pdfgentounicode=1
+
+%-------------------------
+% Custom commands
+
+\newcommand{\resumeItem}[1]{
+    \item\small{#1 \vspace{-2pt}}
+}
+
+\newcommand{\resumeSubheading}[4]{
+    \vspace{3pt}\item
+    \begin{tabular*}{0.97\textwidth}[t]{l@{\extracolsep{\fill}}r}
+    \textbf{#1} & \small#2 \\
+    \textit{\small#3} & \textit{\small #4} \\
+    \end{tabular*}\vspace{-5pt}
+}
+
+\newcommand{\resumeProjectHeading}[2]{
+    \item
+    \begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
+    \small#1 & #2 \\
+    \end{tabular*}\vspace{-5pt}
+}
+
+\newcommand{\resumeSubItem}[1]{\resumeItem{#1}\vspace{-4pt}}
+
+\renewcommand\labelitemii{$\vcenter{\hbox{\tiny$\bullet$}}$}
+
+\newcommand{\resumeSubHeadingListStart}{\begin{itemize}[leftmargin=0.15in, label={}]}
+\newcommand{\resumeSubHeadingListEnd}{\end{itemize}}
+\newcommand{\resumeItemListStart}{\begin{itemize}}
+\newcommand{\resumeItemListEnd}{\end{itemize}\vspace{-5pt}}
+
+%-------------------------------------------
+%%%%%%  CV STARTS HERE  %%%%%%%%%%%%%%%%%%%%
+
+\begin{document}
+
+%----------HEADING----------
+    \begin{center}
+        \textbf{\Huge \scshape Joshua Aney} \\ \vspace{1pt}
+        \small Rochester, MN $|$
+        \href{mailto:[email redacted]}{[email redacted]} $|$
+        \href{https://github.com/joshaney324}{github.com/joshaney324} $|$
+        \href{https://joshaney324.github.io}{joshaney324.github.io}
+    \end{center}
+
+%-----------EDUCATION-----------
+
+
+    \section{Education}
+    \resumeSubHeadingListStart
+
+    \resumeSubheading
+    {Montana State University}{Bozeman, MT}
+    {Bachelor of Science, Computer Science, GPA: 3.96}{May 2026}
+    \resumeItemListStart
+        \resumeItem{\textbf{President's List:} Spring 2023; Fall 2023; Spring 2024; Spring 2025; Fall 2025; Spring 2026}
+        \resumeItem{\textbf{Dean's List:} Fall 2022; Fall 2024}
+    \resumeItemListEnd
+
+    \resumeSubHeadingListEnd
+
+%-----------RESEARCH EXPERIENCE-----------
+
+
+    \section{Research Experience}
+    \resumeSubHeadingListStart
+
+    \resumeSubheading
+    {Research Technologist}{June 2026 -- Present}
+    {CaMP Lab (Cybernetics and Motor Physiology), Mayo Clinic}{Rochester, MN}
+    \resumeItemListStart
+    \resumeItem{Developed a novel method for dynamic brain network identification using the relative timing of event-related potentials.}
+    \resumeItem{Performed motor and language mapping with patients recieving surgery for drug-resistant epilepsy using computational techniques to identify anatomical locations with activity during tasks.}
+    \resumeItem{Recorded stereo-electroencephalography (SEEG) data during experiments in the Epilepsy Monitoring Unit (EMU) and processed raw BCI2000 recordings for analysis.}
+    \resumeItem{Recorded experimental data from four canines to support characterization of a new implantable brain--computer interface (BCI) device.}
+    \resumeItemListEnd
+
+    \resumeSubheading
+    {Undergraduate Research Assistant}{January 2026 -- June 2026}
+    {HACR Lab (Harnessing Automation in Cybersecurity Reasoning), Montana State University}{Bozeman, MT}
+    \resumeItemListStart
+    \resumeItem{Built pipelines to produce control flow graphs from compiled binary packages for code embedding generation.}
+    \resumeItem{Designed Graph Neural Network architectures using PyTorch.}
+    \resumeItem{Ran machine learning workloads on Tempest, Montana State University's high performance computing system.}
+    \resumeItemListEnd
+
+    \resumeSubheading
+    {Summer Research Intern}{Summers 2024, 2025}
+    {CaMP Lab (Cybernetics and Motor Physiology), Mayo Clinic}{Rochester, MN}
+    \resumeItemListStart
+    \resumeItem{Conducted algorithmic analysis on human SEEG data.}
+    \resumeItem{Implemented signal processing pipelines including noise reduction, baseline correction, and artifact rejection.}
+    \resumeItemListEnd
+
+    \resumeSubHeadingListEnd
+
+    %-----------PUBLICATIONS & PRESENTATIONS-----------
+
+
+    \section{Publications \& Presentations}
+    \resumeSubHeadingListStart
+
+    \resumeItem{\textbf{Papers in Progress}}
+    \resumeItemListStart
+    \resumeItem{\textbf{Aney, J.}, et al. \textit{Parameterized evoked potential coordination analysis (PEPCA) reveals altered network coordination during processing of novelty.} Paper in progress.}
+    % \resumeItem{\textbf{Aney, J.}, et al. \textit{A Reference and Preprocessing Guide for SEEG Data.} Paper in progress.}
+    \resumeItemListEnd
+
+    \resumeItem{\textbf{Poster Presentations}}
+    \resumeItemListStart
+    \resumeItem{\textbf{Aney, J.}, Jensen, M., Kerezoudis, P., Canales-Johnson, A., Hermes, D., Baker, M., Miller, K. \textit{Parameterization of intracranial auditory evoked responses reveals cortical novelty effects.} BRAIN Initiative Conference, Rockville, MD, 2026.}
+    \resumeItem{\textbf{Aney, J.}, Jensen, M., Kerezoudis, P., Canales-Johnson, A., Hermes, D., Baker, M., Miller, K. \textit{Parameterization of intracranial auditory evoked responses reveals cortical novelty effects.} BIONIC Symposium, Rochester, MN, 2026.}
+
+    \resumeItemListEnd
+
+    \resumeItem{\textbf{Talks}}
+    \resumeItemListStart
+    \resumeItem{\textbf{Aney, J.}, J., Jensen, M., Kerezoudis, P., Canales-Johnson, A., Hermes, D., Baker, M., Miller, K. \textit{Parameterization of intracranial auditory evoked responses reveals cortical novelty effects.} Gattle Neurosurgery Symposium, Rochester, MN, Mayo Clinic, 2026.}
+    \resumeItemListEnd
+
+    \resumeSubHeadingListEnd
+
+%-----------TEACHING & CURRICULUM DEVELOPMENT-----------
+
+
+    \section{Teaching \& Curriculum Development}
+    \resumeSubHeadingListStart
+
+    \resumeSubheading
+    {Teaching Assistant -- CSCI 132 (Data Structures and Algorithms)}{Spring 2026}
+    {Montana State University}{Bozeman, MT}
+    \resumeItemListStart
+    \resumeItem{Assisted students in learning core data structures and algorithms, including linked lists, trees, graphs, and sorting algorithms.}
+    \resumeItem{Assisted students in navigating their integrated development environments (IDEs).}
+    \resumeItem{Taught students how to use their debugger to troubleshoot issues.}
+    \resumeItemListEnd
+
+    \resumeSubheading
+    {Independent Study -- CSCI 491-7 Hypermedia Systems}{Fall 2025}
+    {Montana State University}{Bozeman, MT}
+    \resumeItemListStart
+    \resumeItem{Collaborated with a professor and a team of three students to design and develop a semester-long project template for an advanced web development course.}
+    \resumeItem{Implemented core website functionality, including the MVC controller layer, authentication and authorization systems, and multi-step business workflows, for a veterinary clinic management system using Java, HTMX, SQLite, HTML, and CSS.}
+    \resumeItem{Structured a progressive assignment sequence so students could implement new controllers by following established patterns in the codebase.}
+    \resumeItemListEnd
+
+    \resumeSubHeadingListEnd
+
+
+
+
+%-----------TECHNICAL PROJECTS-----------
+
+
+    \section{Technical Projects}
+
+    \resumeSubHeadingListStart
+
+    \resumeProjectHeading
+    {\textbf{Machine Learning and AI Models from Scratch}}{2024-2025}
+    \resumeItemListStart
+    \resumeItem{Implemented the following machine learning algorithms from scratch without pre-built machine learning libraries in Python: Naïve Bayes, K-Nearest Neighbors, K-Means, DBSCAN, Multi-Layer-Perceptron, Q-Learning, SARSA, and Value Iteration.}
+    \resumeItem{Implemented a First-Order-Logic engine to perform inference on a knowledge base using resolution.}
+    \resumeItem{Implemented the following optimization algorithms from scratch: Backpropagation, Genetic Algorithm, Differential Evolution, Particle Swarm Optimization, and Simulated Annealing.}
+    \resumeItemListEnd
+
+    \resumeProjectHeading
+    {\textbf{Prize-Collecting TSP Solver}}{2026}
+    \resumeItemListStart
+    \resumeItem{Formulated the Prize-Collecting Traveling Salesman Problem as a mixed-integer linear program and solved it exactly using IBM CPLEX.}
+    \resumeItem{Implemented a genetic algorithm as an alternative heuristic solver and compared solution quality and runtime against the exact CPLEX formulation.}
+    \resumeItemListEnd
+
+    \resumeProjectHeading
+    {\textbf{Bozeman Bike Trails Application}}{2024}
+    \resumeItemListStart
+    \resumeItem{Developed a web application to track user-ridden bike trail GPS data using .NET Razor Pages.}
+    \resumeItem{Implemented user registration and authentication.}
+    \resumeItemListEnd
+
+    \resumeProjectHeading
+    {\textbf{Hand Tracking / ASL Alphabet Detection}}{2024}
+    \resumeItemListStart
+    \resumeItem{Created a pipeline to collect data, train a dense neural network, and provide real--time predictions for video inputs using PyTorch and MediaPipe.}
+    \resumeItemListEnd
+    \resumeSubHeadingListEnd
+
+%-----------HONORS & AWARDS-----------
+
+
+    % \section{Honors \& Awards}
+    % \begin{itemize}[leftmargin=0.15in, label={}]
+    % \small{\item{
+    %     \textbf{President's List:} Spring 2023; Fall 2023; Spring 2024; Spring 2025; Fall 2025; Spring 2026 \\
+    %     \textbf{Dean's List:} Fall 2022; Fall 2024
+    % }}
+    % \end{itemize}
+
+%-----------OTHER ACTIVITIES-----------
+
+
+    \section{Leadership}
+    \resumeSubHeadingListStart
+
+    \resumeSubheading
+    {President}{August 2023 -- May 2026}
+    {Montana State University Tennis Club}{Bozeman, MT}
+    \resumeItemListStart
+        \resumeItem{Led tennis practices for groups of 45+ participants.}
+        \resumeItem{Coordinated club leadership meetings and worked with tennis center staff to secure court time for practices.}
+    \resumeItemListEnd
+
+    \resumeSubheading
+    {Section Leader}{April 2025 -- January 2026}
+    {Montana State University Drumline}{Bozeman, MT}
+    \resumeItemListStart
+        \resumeItem{Led sectional rehearsals for 9 snare drummers and 3 auxiliary percussionists.}
+        \resumeItem{Coordinated performance schedules and communicated call times for gigs and games.}
+    \resumeItemListEnd
+
+    \resumeSubheading{Tennis Coach}{Rochester, MN / Bozeman, MT}{Rochester Tennis Connection, Bobcat Anderson Tennis Center}{2022--2026}
+    \resumeItemListStart
+        \resumeItem{Led junior tennis lessons for groups of 10--15 students between the ages of 6 and 16.}
+        \resumeItem{Planned practice sessions and coached students to evaluate their progress.}
+    \resumeItemListEnd
+
+    \resumeSubHeadingListEnd
+
+%-------------------------------------------
+\end{document}

@@ -1,0 +1,111 @@
+\documentclass{resume} % Use the custom resume.cls style
+\usepackage[left=0.4 in,top=0.2in,right=0.4 in,bottom=0.2in]{geometry} % Document margins
+\newcommand{\tab}[1]{\hspace{.1667\textwidth}\rlap{#1}}
+\newcommand{\itab}[1]{\hspace{0em}\rlap{#1}}
+
+\name{Lawrence Lim}
+\address{[phone redacted] \\ \href{mailto:[email redacted]}{[email redacted]} \\ New York, NY}
+\address{
+	Homepage: \href{https://lawrencelim.xyz/}{lawrencelim.xyz} \\
+	Github: \href{https://github.com/larry-lime}{larry-lime} \\
+	LinkedIn: \href{https://www.linkedin.com/in/lawrence-rx-lim/}{lawrence-rx-lim}
+}
+\begin{document}
+
+%----------------------------------------------------------------------------------------
+% Education Section
+%----------------------------------------------------------------------------------------
+
+\begin{rSection}{Education}
+
+	\textbf{New York University} \hfill Expected Completion: May 2025\\
+	Bachelor's Degree, Computer Science Major \hfill \textit{New York, NY}
+	\begin{itemize}
+		\item Cumulative GPA - 3.8/4.0; Major GPA - 3.9/4.0
+		\item Coursework: Cryptocurrencies \& Decentralized Ledgers (Graduate), DevOps \& Agile Methodologies (Graduate),
+		      Algorithms, Databases, Computer Architecture, Data Structures, Discrete Math,
+		      Linear Algebra, Calculus III
+		\item Honors \& Awards: Leadership in Action Award (2023), Student Organization Trailblazer Award (2023), Recognition Award (2022), Dean's Undergraduate Research Fund Recipient (2022), Dean's Honor List (2021 - 2023)
+	\end{itemize}
+
+\end{rSection}
+
+%----------------------------------------------------------------------------------------
+% Work Experience Section
+%----------------------------------------------------------------------------------------
+
+\begin{rSection}{WORK EXPERIENCE}
+
+	\textbf{Software Engineer Intern} \hfill May 2023 - Aug 2023\\
+	Knn3 Network – User-centric data provider for decentralized apps and smart contracts  \hfill \textit{Singapore}
+	\begin{itemize}
+		\item Developed LLM chat API with features such as interactive web search, web scraping, and document retrieval
+		\item Built FastAPI backend with MySQL database, SQLAlchemy ORM, and Pinecone for document similarity search
+		\item Implemented web scraping with BeautifulSoup and Selenium, and chat message history caching with Redis
+		\item Wrote unit tests with Pytest achieving 95\% code coverage, and documented API with Swagger and mkdocs
+		\item Containerized microservice with Docker, automated building and deployment to Amazon EKS with Jenkins CI/CD
+	\end{itemize}
+
+	\textbf{Data Engineer Intern} \hfill Feb 2023 - May 2023\\
+	Jika.io – Social community platform built for investors \hfill \textit{Tel Aviv, Israel}
+	\begin{itemize}
+		\item Tripled data analyst work efficiency by constructing MongoDB to Google BigQuery data pipeline with BI frontend
+		\item Architected relational database, employing third normal form for optimal schema design and query efficiency.
+		\item Analyzed NoSQL database schema and wrote SQL scripts to clean, transform, and insert data into relational tables
+	\end{itemize}
+
+\end{rSection}
+
+%----------------------------------------------------------------------------------------
+%	Personal Projects
+%----------------------------------------------------------------------------------------
+
+\begin{rSection}{Projects}
+
+	\textbf{NYU Blockchain \& Fintech Poker – Secure Trustless Online Poker \href{https://github.com/nyublockchainfintech/poker_dapp_backend}{View Project}}
+	\begin{itemize}
+		\item Developed game initiation (buy-in, blinds) and action (check/bet/fold) verification on EVM smart contracts
+		\item Implemented Mental Poker cryptography protocol to enable trustless and provably secure shuffling and dealing
+		\item Utilized state channels to minimize on-chain transactions and gas fees, while maintaining game integrity
+		\item Employed Python web socket server and test client to facilitate state channel communication between players
+		\item Leveraged crypto primitives such as RSA signatures, verifiable randomness, and commutative encryption
+	\end{itemize}
+
+	\textbf{HealthFirstAI Prototype – AI-Powered Health and Fitness Coach \href{https://github.com/healthfirstai/prototype-backend}{View Project}}
+	\begin{itemize}
+		\item Built personal coach chatbot that provides health and fitness advice to users based on their goals and profile
+		\item Developed user profile and goal tracking system with PostgreSQL, and chatbot with LangChain, and FastAPI
+		\item Designed personalized food recommendation algorithm comparing nutrition vector cosine similarity and distance
+		      % \item Researched and tested ReAct, Plan-and-Execute, and Tree-of-Thoughts patterns for optimal LLM agent design
+	\end{itemize}
+
+\end{rSection}
+
+%----------------------------------------------------------------------------------------
+% Leadership Positions
+%----------------------------------------------------------------------------------------
+
+\begin{rSection}{Leadership \& Organizations}
+	\begin{itemize}
+		\item \textbf{Development Team}{, NYU Blockchain and Fintech} \hfill Oct 2023 - Present
+		\item \textbf{CEO \& Founder}{, HealthFirstAI - AI-Powered Personal Coaching} \hfill Jul 2023 - Present
+		\item \textbf{President}{, Undergraduate Business Association @ NYU Shanghai} \hfill Sep 2022 - June 2023
+		\item \textbf{Co-Director of Tech Consulting}{, TAMID (Tech Track) @ NYU Shanghai} \hfill Feb 2023 - May 2023
+		      % \item \textbf{Member}{, Microsoft for Startups Founders Hub} \hfill Aug 2023 - Present
+		      % \item \textbf{Co-Captain}{, Men's Varsity Soccer @ NYU Shanghai} \hfill Mar 2022 - May 2023
+	\end{itemize}
+\end{rSection}
+
+%----------------------------------------------------------------------------------------
+%	Technical Skills and Interests
+%----------------------------------------------------------------------------------------
+
+\begin{rSection}{Technical Skills and Interests}
+	\textbf{Programming Languages}{: Python, SQL, C, HTML/CSS, JavaScript, Solidity, Java, Shell, Lua, Microsoft Office} \\
+	\textbf{Libraries/Frameworks}{: FastAPI, Flask, SQLAlchemy, Pandas, NumPy, LangChain, Bootstrap, Node.js, Hardhat} \\
+	\textbf{Cloud/Databases}{: PostgreSQL, MySQL, Redis, Pinecone, Google Cloud BigQuery, Amazon EKS, MongoDB} \\
+	\textbf{Developer Tools}{: Git, GitHub, Docker, Linux, Kubernetes, Jenkins, Terraform, VMware, Zenhub, GitHub Actions} \\
+	\textbf{Areas of Interest}{: Blockchain, Cryptography, Artificial Intelligence, Backend Web Development}
+\end{rSection}
+
+\end{document}

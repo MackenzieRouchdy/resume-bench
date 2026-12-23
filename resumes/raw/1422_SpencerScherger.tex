@@ -1,0 +1,179 @@
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+% Spencer Scherger's public resume
+% Generated from the private generic resume source.
+% Street address and phone number are intentionally omitted.
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\documentclass[letterpaper,11pt]{article}
+\usepackage{latexsym}
+\usepackage[empty]{fullpage}
+\usepackage{titlesec}
+\usepackage{marvosym}
+\usepackage[usenames,dvipsnames]{color}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+\usepackage{fancyhdr}
+\usepackage[english]{babel}
+\usepackage{tabularx}
+\usepackage{fontawesome5}
+\usepackage{multicol}
+\input{glyphtounicode}
+
+\setlength{\multicolsep}{-3.0pt}
+\setlength{\columnsep}{-1pt}
+\pagestyle{fancy}
+\fancyhf{}
+\fancyfoot{}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+
+\addtolength{\oddsidemargin}{-0.6in}
+\addtolength{\evensidemargin}{-0.5in}
+\addtolength{\textwidth}{1.19in}
+\addtolength{\topmargin}{-.7in}
+\addtolength{\textheight}{1.4in}
+
+\urlstyle{same}
+\raggedbottom
+\raggedright
+\setlength{\tabcolsep}{0in}
+
+\titleformat{\section}{
+  \vspace{-4pt}\scshape\raggedright\large\bfseries
+}{}{0em}{}[\color{black}\titlerule \vspace{-5pt}]
+
+\pdfgentounicode=1
+
+\newcommand{\resumeItem}[1]{
+  \item\small{{#1 \vspace{-2pt}}}
+}
+
+\newcommand{\resumeSubheading}[4]{
+  \vspace{-2pt}\item
+    \begin{tabular*}{1.0\textwidth}[t]{l@{\extracolsep{\fill}}r}
+      \textbf{#1} & \textbf{\small #2} \\
+      \textit{\small #3} & \textit{\small #4} \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeProjectHeading}[2]{
+  \item
+    \begin{tabular*}{1.0\textwidth}{l@{\extracolsep{\fill}}r}
+      \small #1 & \textbf{\small #2}\\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\renewcommand\labelitemi{$\vcenter{\hbox{\tiny$\bullet$}}$}
+\renewcommand\labelitemii{$\vcenter{\hbox{\tiny$\bullet$}}$}
+\newcommand{\resumeSubHeadingListStart}{\begin{itemize}[leftmargin=0.0in,label={}]}
+\newcommand{\resumeSubHeadingListEnd}{\end{itemize}}
+\newcommand{\resumeItemListStart}{\begin{itemize}}
+\newcommand{\resumeItemListEnd}{\end{itemize}\vspace{-5pt}}
+
+\begin{document}
+
+\begin{center}
+  {\Huge \scshape Spencer Scherger} \\ \vspace{1pt}
+  \small Fort Worth, TX ~
+  \href{mailto:[email redacted]}{\raisebox{-0.2\height}\faEnvelope\ \underline{[email redacted]}} ~
+  \href{https://www.linkedin.com/in/spencer-scherger-488450231}{\raisebox{-0.2\height}\faLinkedin\ \underline{linkedin.com/in/spencer-scherger}} ~
+  \href{https://github.com/SpencerScherger}{\raisebox{-0.2\height}\faGithub\ \underline{github.com/SpencerScherger}}
+  \vspace{-8pt}
+\end{center}
+
+\section{Education}
+\resumeSubHeadingListStart
+\resumeSubheading
+  {Texas Christian University}{Fort Worth, TX}
+  {\begin{tabular}{@{}l@{}}
+    \textnormal{Bachelor of Science, Mathematics} \\
+    \textnormal{Bachelor of Science, Computer Science} \\
+    \textbf{Major GPA: 4.0} \quad Cumulative GPA: 3.98
+  \end{tabular}}
+  {\begin{tabular}{@{}l@{}}May 2027\end{tabular}}
+\resumeSubHeadingListEnd
+
+\section{Technical Skills \& Technologies}
+\textbf{Languages:} Python, C/C++, Java, SQL, Bash, JavaScript
+
+\textbf{AI / Machine Learning:} PyTorch, Transformers, Hugging Face, TensorRT-LLM, LLM Compressor, Scikit-Learn
+
+\textbf{Cloud \& Infrastructure:} AWS (EC2, EKS), Docker, Terraform, Linux
+
+\textbf{Data Engineering:} Pandas, NumPy, Databricks, SQL
+
+\textbf{Development Tools:} Git, CI/CD, Pytest, Agile, SDLC
+
+\section{Experience}
+\resumeSubHeadingListStart
+  \resumeSubheading
+    {Data Science Analyst Intern}{June 2026 -- August 2026}
+    {JPMorgan Chase}{Plano, Texas}
+    \resumeItemListStart
+      \resumeItem{Developed an automated model optimization platform that reduced LLM memory usage by 73\% and improved inference throughput by 2.49$\times$ through quantization and hardware-aware optimization.}
+      \resumeItem{Implemented and benchmarked AWQ, GPTQ, and vLLM workflows across multiple open-weight language models, evaluating latency, throughput, memory consumption, and perplexity.}
+      \resumeItem{Built a Quantization-as-a-Service pipeline in PyTorch and Hugging Face Transformers that selected, fine-tuned, compressed, and validated models against user-defined deployment constraints.}
+      \resumeItem{Containerized and deployed optimization services using Docker, AWS, Terraform, Git, and CI/CD pipelines, enabling scalable and reproducible ML deployment workflows.}
+    \resumeItemListEnd
+
+  \resumeSubheading
+    {Teaching Assistant - Analysis of Algorithms}{September 2025 -- December 2025}
+    {Texas Christian University}{Fort Worth, Texas}
+    \resumeItemListStart
+      \resumeItem{Graded 70 students' Java and Python implementations for correctness and algorithmic complexity.}
+      \resumeItem{Performed structured code reviews, identifying edge cases and performance bottlenecks before providing feedback.}
+      \resumeItem{Collaborated with faculty to standardize rubrics, solutions, and grading policies.}
+    \resumeItemListEnd
+\resumeSubHeadingListEnd
+\vspace{-16pt}
+
+\section{Projects}
+\vspace{-5pt}
+\resumeSubHeadingListStart
+  \resumeProjectHeading
+    {\textbf{GPU-Accelerated Emotion Classification} $|$ \emph{Python, CUDA, CuPy, OpenCV, Streamlit}}{May 2026}
+    \resumeItemListStart
+      \resumeItem{Designed a convolutional neural network for live three-class facial-expression classification using 36,039 labeled images.}
+      \resumeItem{Implemented custom CUDA kernels through CuPy RawKernel for convolution, ReLU, pooling, softmax, and cross-entropy operations.}
+      \resumeItem{Achieved a 9.07$\times$ training speedup over a matched CPU implementation and improved reported test accuracy from 64.8\% to 69.4\%.}
+      \resumeItem{Built an interactive Streamlit application with OpenCV face detection and CPU inference for live video.}
+    \resumeItemListEnd
+    \vspace{2pt}
+
+  \resumeProjectHeading
+    {\textbf{Information-Theoretic Wordle Solver} $|$ \emph{Python, Flask, JavaScript, HTML}}{August 2025}
+    \resumeItemListStart
+      \resumeItem{Implemented an entropy-based solver that selects guesses to maximize expected information gain over a 12,972-word search space.}
+      \resumeItem{Modeled positional, letter-count, and duplicate-letter constraints for candidate filtering and feedback generation.}
+      \resumeItem{Evaluated the checked-in implementation over 1,000 simulations, solving 80.2\% within six guesses and averaging 4.78 guesses among successful trials.}
+      \resumeItem{Built a Flask application with Chart.js visualizations for interactive solving and randomized simulations.}
+    \resumeItemListEnd
+\resumeSubHeadingListEnd
+\vspace{-15pt}
+
+\section{Relevant Coursework}
+\begin{multicols}{4}
+  \begin{itemize}[itemsep=-5pt,parsep=3pt]
+    \item\small GPU Computing
+    \item Performance Engineering
+    \item Database Systems
+    \item Analysis of Algorithms
+    \item Linear Algebra II
+    \item Real Analysis II
+    \item Statistics
+    \item Machine Learning
+  \end{itemize}
+\end{multicols}
+\vspace*{2.0\multicolsep}
+
+\section{Leadership / Extracurricular}
+\resumeSubHeadingListStart
+  \resumeSubheading
+    {Computer Science Society}{March 2025 -- Present}
+    {President}{Texas Christian University}
+    \resumeItemListStart
+      \resumeItem{Worked with two professors to organize undergraduate-led recitation blocks for upper-division courses.}
+      \resumeItem{Hosted biweekly seminars covering research in agentic AI, parallel computing, and data compression.}
+    \resumeItemListEnd
+\resumeSubHeadingListEnd
+
+\end{document}

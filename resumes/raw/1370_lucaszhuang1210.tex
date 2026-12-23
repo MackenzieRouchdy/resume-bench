@@ -1,0 +1,213 @@
+%-------------------------
+% Resume in Latex
+% Author : Jake Gutierrez
+% Based off of: https://github.com/sb2nov/resume
+% License : MIT
+%------------------------
+
+\documentclass[letterpaper,11pt]{article}
+
+\usepackage{latexsym}
+\usepackage[empty]{fullpage}
+\usepackage{titlesec}
+\usepackage{marvosym}
+\usepackage[usenames,dvipsnames]{color}
+\usepackage{verbatim}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+\usepackage{fancyhdr}
+\usepackage[english]{babel}
+\usepackage{tabularx}
+\ifdefined\pdfglyphtounicode
+  \input{glyphtounicode}
+\fi
+
+
+%----------FONT OPTIONS----------
+% sans-serif
+% \usepackage[sfdefault]{FiraSans}
+% \usepackage[sfdefault]{roboto}
+% \usepackage[sfdefault]{noto-sans}
+% \usepackage[default]{sourcesanspro}
+
+% serif
+% \usepackage{CormorantGaramond}
+% \usepackage{charter}
+
+
+\pagestyle{fancy}
+\fancyhf{} % clear all header and footer fields
+\fancyfoot{}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+
+% Adjust margins
+\addtolength{\oddsidemargin}{-0.5in}
+\addtolength{\evensidemargin}{-0.5in}
+\addtolength{\textwidth}{1in}
+\addtolength{\topmargin}{-.5in}
+\addtolength{\textheight}{1.0in}
+
+\urlstyle{same}
+
+\raggedbottom
+\raggedright
+\setlength{\tabcolsep}{0in}
+
+% Sections formatting
+\titleformat{\section}{
+  \vspace{-4pt}\scshape\raggedright\large
+}{}{0em}{}[\color{black}\titlerule \vspace{-5pt}]
+
+% Ensure that generate pdf is machine readable/ATS parsable
+\ifdefined\pdfgentounicode
+  \pdfgentounicode=1
+\fi
+
+%-------------------------
+% Custom commands
+\newcommand{\resumeItem}[1]{
+  \item\small{
+    {#1 \vspace{-2pt}}
+  }
+}
+
+\newcommand{\resumeSubheading}[4]{
+  \vspace{-2pt}\item
+    \begin{tabular*}{0.97\textwidth}[t]{l@{\extracolsep{\fill}}r}
+      \textbf{#1} & #2 \\
+      \textit{\small#3} & \textit{\small #4} \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeSubSubheading}[2]{
+    \item
+    \begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
+      \textit{\small#1} & \textit{\small #2} \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeProjectHeading}[2]{
+    \item
+    \begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
+      \small#1 & #2 \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeSubItem}[1]{\resumeItem{#1}\vspace{-4pt}}
+
+\renewcommand\labelitemii{$\vcenter{\hbox{\tiny$\bullet$}}$}
+
+\newcommand{\resumeSubHeadingListStart}{\begin{itemize}[leftmargin=0.15in, label={}]}
+\newcommand{\resumeSubHeadingListEnd}{\end{itemize}}
+\newcommand{\resumeItemListStart}{\begin{itemize}[itemsep=0pt, parsep=0pt]}
+\newcommand{\resumeItemListEnd}{\end{itemize}\vspace{-5pt}}
+
+%-------------------------------------------
+%%%%%%  RESUME STARTS HERE  %%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+
+\begin{document}
+
+%----------HEADING----------
+% \begin{tabular*}{\textwidth}{l@{\extracolsep{\fill}}r}
+%   \textbf{\href{http://sourabhbajaj.com/}{\Large Sourabh Bajaj}} & Email : \href{mailto:[email redacted]}{[email redacted]}\\
+%   \href{http://sourabhbajaj.com/}{http://www.sourabhbajaj.com} & Mobile : [phone redacted] \\
+% \end{tabular*}
+
+\begin{center}
+    \textbf{\Huge \scshape Kaixiang (Lucas) Zhuang} \\ \vspace{1pt}
+    \small [phone redacted] $|$
+    \href{mailto:[email redacted]}{\underline{[email redacted]}} $|$
+    \href{https://linkedin.com/in/lucaszhuang1210}{\underline{linkedin.com/in/lucaszhuang1210}} $|$
+    \href{https://github.com/lucaszhuang1210}{\underline{github.com/lucaszhuang1210}}
+\end{center}
+
+
+%-----------EDUCATION-----------
+\section{Education}
+  \resumeSubHeadingListStart
+    \resumeSubheading
+      {Carnegie Mellon University}{Aug. 2026 -- Present}
+      {M.S. in Software Engineering $|$ Part-Time Program for Working Professionals}
+      {}
+    \resumeSubheading
+      {University of California, Irvine}{June 2026}
+      {B.S. in Computer Science; B.S. in Business Information Management}
+      {{Intelligent Systems (AI)} $|$ GPA: \textbf{3.92}}
+  \resumeSubHeadingListEnd
+
+
+%-----------EXPERIENCE-----------
+\section{Experience}
+  \resumeSubHeadingListStart
+
+    \resumeSubheading
+    {Founder \& Software Engineer}{Apr. 2026 -- Present}
+    {Blux Inc. (AI4Science)}{Irvine, CA}
+    \resumeItemListStart
+        \resumeItem{Founded Blux to reduce the manual coordination involved in biological research, building an AI platform that helps scientists organize research files, delegate tasks to agents, and oversee their execution.}
+        \resumeItem{Worked with biological researchers to understand their day-to-day workflows, identify tasks suitable for automation, and turn their feedback into product requirements and development priorities.}
+        \resumeItem{Architected and built the complete agent workflow, from file access and task execution to persistent memory and human approval; defined permissions and credential handling across the system.}
+        \resumeItem{Unblocked deployment by fixing installation and integration issues in \href{https://github.com/zeroclaw-labs/zeroclaw/pull/10936}{\underline{ZeroClaw}} and \href{https://github.com/NixOS/nixpkgs/pull/563820}{\underline{Nixpkgs}}; iterated with maintainers through code review until both contributions were approved and merged upstream.}
+    \resumeItemListEnd
+
+    \resumeSubheading
+    {Software Engineer Intern}{Jun. 2025 -- Sep. 2025}
+    {Yahoo Finance}{Mountain View, CA}
+    \resumeItemListStart
+        \resumeItem{Built an AI financial-analysis service using AWS Bedrock and FastAPI, enabling retail investors to perform professional-style stock valuations and earnings analysis through natural-language questions.}
+        \resumeItem{Designed PostgreSQL/JSONB storage and retrieval for 6,500+ public companies; reduced third-party API usage by 40\% and request latency by 200 ms through Redis caching and bulk ingestion.}
+        \resumeItem{Built asynchronous analysis workflows with AWS Lambda and SQS and implemented fallback paths for failed MCP calls, allowing multi-step valuations to continue when external data tools failed.}
+        \resumeItem{Evaluated the service against professional analyst forecasts across the 30 largest public companies by market capitalization, achieving 68\% agreement and assessing its ability to reproduce professional valuation judgments.}
+        \resumeItem{Collaborated with frontend, backend, and DevOps teams to integrate and deploy the service, working with CI/CD workflows and infrastructure including Docker, Kubernetes (EKS), and Terraform.}
+    \resumeItemListEnd
+
+    \resumeSubheading
+    {Software Engineer Intern}{Jan. 2024 -- Mar. 2024}
+    {University of California, Irvine}{Irvine, CA}
+    \resumeItemListStart
+        \resumeItem{Led a team of three in building a distributed search system spanning web crawling, indexing, ranking, storage, and low-latency query serving.}
+        \resumeItem{Architected an N-gram inverted index containing 1.88M MongoDB records, achieving sub-second search retrieval.}
+        \resumeItem{Built a trap-aware crawler that indexed 370,000+ URLs across 55,000+ websites.}
+    \resumeItemListEnd
+
+  \resumeSubHeadingListEnd
+
+
+%-----------PROJECTS-----------
+\section{Projects and Research}
+  \resumeSubHeadingListStart
+
+    \resumeSubheading
+    {Undergraduate Researcher}{Sep. 2024 -- Jun. 2026}
+    {University of California, Irvine}{Irvine, CA}
+    \resumeItemListStart
+        \resumeItem{Built and benchmarked C++/Python multi-agent planners using Conflict-Based Search and imitation learning, reducing total planning time complexity from exponential to linear across thousands of agents.}
+    \resumeItemListEnd
+
+    \resumeProjectHeading
+      {\textbf{Fabflix.Life (Distributed E-Commerce Platform)} \href{https://youtu.be/H_bPcKQV8mA?t=289}{\underline{[Demo]}} $|$ \emph{Node.js, Express.js, AWS, Kubernetes, MySQL}}{}
+    \resumeItemListStart
+        \resumeItem{Built a distributed e-commerce platform with Node.js, Express.js, and MySQL, implementing REST APIs and secure transactional workflows.}
+        \resumeItem{Increased throughput by 44\% to 11,137 requests per minute in Apache JMeter load tests by deploying with Kubernetes (EKS), Elastic Load Balancing, and Auto Scaling.}
+    \resumeItemListEnd
+
+  \resumeSubHeadingListEnd
+
+
+%
+%-----------PROGRAMMING SKILLS-----------
+\section{Technical Skills}
+ \begin{itemize}[leftmargin=0.15in, label={}]
+    \small{\item{
+     \textbf{Languages}{: Python, Java, JavaScript, C++, C, SQL, Shell/Bash} \\
+     \textbf{AI \& Agents}{: LLM Agents, LLM/Agent Evaluation, Error Analysis, RAG, MCP, LangChain, AWS Bedrock} \\
+     \textbf{Backend \& Data}{: FastAPI, Node.js, Express.js, REST APIs, PostgreSQL, MySQL, MongoDB, Redis} \\
+     \textbf{Cloud \& Platform}{: AWS Lambda, SQS, EKS, Docker, Kubernetes, Terraform, Nix/NixOS, systemd} \\
+    }}
+ \end{itemize}
+
+
+%-------------------------------------------
+\end{document}

@@ -1,0 +1,170 @@
+\documentclass[11pt]{article}
+
+\usepackage[margin=0.6in]{geometry}
+\usepackage{parskip}
+\usepackage[hidelinks]{hyperref}
+\usepackage{fontawesome5}
+\usepackage{enumitem}
+\usepackage{titlesec}
+\usepackage{fancyhdr}
+
+% Font
+\usepackage[T1]{fontenc}
+
+\pagestyle{empty}
+
+% Section formatting
+\titleformat{\section}{\large\bfseries\uppercase}{}{0em}{}[\vspace{-0.6em}\rule{\textwidth}{0.5pt}]
+\titlespacing{\section}{0pt}{0.5em}{0.2em}
+
+% Subsection formatting
+\titleformat{\subsection}{\bfseries}{}{0em}{}
+\titlespacing{\subsection}{0pt}{0.3em}{0em}
+
+\newcommand{\experience}[4]{
+  \subsection{\texorpdfstring{\makebox[\linewidth][s]{#1\hfill\normalfont #4}}{#1 --- #4}}
+  \textit{#2}\hfill\textit{#3}\par
+  \vspace{0.1em}
+}
+
+\newenvironment{bullets}{
+  \begin{itemize}[leftmargin=*,nosep,topsep=0.08em,itemsep=0.02em]
+}{
+  \end{itemize}
+}
+
+\begin{document}
+
+% Name
+\begin{center}
+  {\LARGE\textbf{Yiyuan (Steve) Wufeng}}\\[0.2em]
+  \href{tel:[phone redacted]}{{\small [phone redacted]}} $\cdot$
+  \href{mailto:[email redacted]}{{\small [email redacted]}} $\cdot$
+  \href{https://linkedin.com/in/yiyuan-wufeng/}{{\small linkedin.com/in/yiyuan-wufeng}} $\cdot$
+  \href{https://stevewufeng.github.io}{{\small stevewufeng.github.io}}\\[0.05em]
+  {\small Computer Science Graduate \& AI-Assisted Development \& Data Analyst \& U.S. Citizen}\\[0.05em]
+  {\small \textbf{Languages:} Chinese (Fluent) $\cdot$ English (Fluent) $\cdot$ Japanese (Intermediate)}\\[0.05em]
+\end{center}
+
+% EDUCATION
+\section{Education}
+\subsection{\texorpdfstring{\makebox[\linewidth][s]{Rochester Institute of Technology\hfill\normalfont Rochester, NY}}{Rochester Institute of Technology}}
+\textit{Bachelor of Science in Computer Science, Minor: Mathematics}\hfill\textit{May 2026}\par
+\vspace{-1.0em}
+\textbf{Cumulative GPA: 3.85/4.00}\par
+
+% SKILLS
+\section{Technical Skills}
+\begin{tabular}{@{}p{4.5cm}@{}p{\dimexpr\textwidth-4.5cm\relax}@{}}
+\textbf{Languages:}           & Python, C\#, C, TypeScript, Java, HTML/CSS, Flutter \\
+\textbf{Cloud \& DevOps:}     & GitHub, Linux, PostgreSQL, CI/CD, Docker, Cloudflare R2, Spring Boot, Agile \\
+\textbf{AI Dev \& Tools:}     & OpenCode, GitHub Copilot \\
+\textbf{Core Competencies:}   & RESTful API Design, IoT \\
+\end{tabular}
+
+% EXPERIENCE
+\section{Professional Experience}
+
+\experience{Freelance Software Engineer}{Buho}{Remote}{Jan 2026 - Jul 2026}
+\begin{bullets}
+  \item Deployed e-commerce platform on Railway with TypeScript and PostgreSQL, supporting cloud-native architecture and microservices.
+  \item Directed multi-agent AI development with OpenCode, guiding LLM agents to develop features.
+  \item Wrote CI/CD workflow on GitHub to ensure Docker containers built successfully before deploying to Railway.
+  \item Built data analysis dashboard for order summaries, revenue tracking, and inventory and demand overview.
+\end{bullets}
+\textit{Key Skills:} TypeScript, PostgreSQL, Docker, Cloudflare R2, OpenCode, CI/CD\par
+
+\experience{Embedded Software Engineer}{Waygate Technologies (Baker Hughes)}{Skaneateles, NY}{Jul 2025 - Dec 2025}
+\begin{bullets}
+  \item Ran manual smoke tests and wrote automated test cases to ensure high-quality releases.
+  \item Processed and analyzed image/video quality data for product quality control.
+  \item Conducted code reviews and received feedback from team members in an agile development environment.
+  \item Collaborated with cross-functional teams to identify, document, and resolve software issues.
+\end{bullets}
+\textit{Key Skills:} C\#, Automation Testing, GitHub Copilot, Agile, DevOps, Spring Boot\par
+
+\experience{Jr. Software Engineer Intern}{Tive Technology}{Remote}{Jun 2024 - Sep 2024}
+\begin{bullets}
+  \item Designed and built UI for a social media mobile app using Flutter for the deaf community.
+  \item Worked with distributed systems using Google Cloud Platform and Firebase Database.
+  \item Implemented role-based access using Firestore Security Rules to enforce data isolation.
+\end{bullets}
+\textit{Key Skills:} Flutter, GitHub Copilot, Google Cloud Platform, Firebase Database\par
+
+\experience{Research Assistant}{RIT CAIR Lab (Computational Accessibility \& Inclusion Research)}{Rochester, NY}{Sep 2023 - May 2024}
+\begin{bullets}
+  \item Built HTML/CSS web app for visualizing emotion in text.
+  \item Researched real-time emotion detection in speech using Wav2Vec2 and Whisper models.
+  \item Deployed Wav2Vec2 on Google Cloud Platform for real-time affective captioning.
+  \item Collected eye-tracking data for accessibility analysis study.
+\end{bullets}
+\textit{Key Skills:} Python, HTML, CSS, GitHub\par
+
+\experience{Research Assistant}{RIT Global Cybersecurity Institute}{Rochester, NY}{Sep 2022 - Jul 2023}
+\begin{bullets}
+  \item Performed statistical analysis and processing on MITRE threat alerts to identify security patterns
+  \item Set up space cyber-physical simulations with NS-3 for satellite communication and motion modeling
+  \item Analyzed real-time satellite motion and communication systems using MATLAB and C++
+\end{bullets}
+\textit{Key Skills:} MATLAB, Python, C++, NS-3, Satellite Communications, Cybersecurity\par
+
+\experience{Research Intern}{Tufts University}{Medford, MA}{May 2022 - Jul 2022}
+\begin{bullets}
+  \item Optimized properties of novel polymers using gradient descent algorithms in MATLAB and C++
+  \item Applied object-oriented class structure and documentation practices to the Morpho-Lang compiler project
+  \item Solved compiler and modular design problems for Morpho-Lang, an open-source scientific computing language
+  \item Assembled a research poster presented to material science experts
+\end{bullets}
+\textit{Key Skills:} MATLAB, C++, Machine Learning, Compiler Design\par
+
+% PROJECTS
+\section{Projects}
+
+\experience{NeuralCube --- Autonomous Robot}{Collaborator, owner: Chanel Cheng-\href{https://chanelfcheng.github.io/NeuralCube-Docs/}{\textit{Project Website}}}{Spokane, WA}{Sep 2025 - Present}
+\begin{bullets}
+  \item Helped with ESP32 firmware and wiring for motor control.
+  \item Helped design and 3D-print a custom robot chassis.
+  \item Helped set up Raspberry Pi server and configured secure remote connection.
+\end{bullets}
+\textit{Key Skills:} C, Arduino, ESP32, 3D Printing, OnShape, GitHub\par
+
+\experience{4G LTE Unlimited Distance Drone}{Collaborator, owner: Chanel Cheng-\href{https://github.com/chanelfcheng/LTE-Drone}{\textit{Github Repo}}}{Rochester, NY}{Aug 2023 - Dec 2024}
+\begin{bullets}
+  \item Helped build a 4G LTE remote drone for long-distance control.
+  \item Helped configure reverse SSH and port forwarding for secure access to the remote drone.
+\end{bullets}
+\textit{Key Skills:} Python, Raspberry Pi, Sixfab 4G LTE, IoT, Reverse SSH Tunneling, GitHub\par
+
+% VOLUNTEER
+\section{Volunteer}
+\experience{Visiting AI Research Associate (Volunteer)}{Institute for Informatics and Applied Technology (IIAT), Gonzaga University}{Spokane, WA}{Aug 2026 - Present}
+\begin{bullets}
+  \item Helping research node-based AI tools for building and adjusting AI pipelines.
+  \item Testing ComfyUI for visual prototyping and LangGraph for step-by-step agent workflows.
+\end{bullets}
+\textit{Key Skills:} Python, ComfyUI, LangGraph\par
+
+% LEADERSHIP
+\section{Leadership \& Community}
+\subsection{Computer Science House (CSH) --- RIT}
+\textit{Active Member}\hfill\textit{Aug 2021 - Present}\par
+\begin{bullets}
+  \item Active member of RIT's computer science living-learning community
+  \item Hosted 5 technical seminars and workshops on DevOps, Linux administration, and software development to mentor peers
+\end{bullets}
+
+\subsection{RIT Artificial Intelligence Club}
+\textit{Member}\hfill\textit{Aug 2022 - Present}\par
+\begin{bullets}
+  \item Explored active AI/ML research areas including large language models, computer vision, and autonomous systems
+  \item Collaborated on group projects within an AI enthusiast community
+\end{bullets}
+
+\section{Early Projects \& Interests}
+\begin{bullets}
+  \item 3D printing seminar and blog covering the full FDM pipeline, slicing to Gcode, and first-print guidance (2021)
+  \item Persistence of Vision (POV) display with custom 3D-printed armature, iterated through multiple prototypes (2021)
+  \item DIY ergonomic laptop stand designed and 3D-printed to improve daily comfort (2021)
+\end{bullets}
+
+\end{document}

@@ -1,0 +1,318 @@
+\documentclass[11=pt]{article}       % set main text size
+\usepackage[letterpaper,                % set paper size to letterpaper. change to a4paper for resumes outside of North America
+top=0.3in,                          % specify top page margin, default 0.5in
+bottom=0.3in,                       % specify bottom page margin, default 0.5in
+left=0.5in,                         % specify left page margin
+right=0.5in]{geometry}              % specify right page margin
+                       
+\usepackage{XCharter}               % set font
+\usepackage[T1]{fontenc}            % output encoding
+\usepackage[utf8]{inputenc}         % input encoding
+\usepackage{enumitem}               % enable lists for bullet points: itemize and \item
+\usepackage[hidelinks]{hyperref}    % format hyperlinks
+\usepackage{titlesec}               % enable section title customization
+\raggedright                        % disable text justification
+\pagestyle{empty}                   % disable page numbering
+% ensure PDF output will be all-Unicode and machine-readable
+\input{glyphtounicode}
+\pdfgentounicode=1
+
+% format section headings: bolding, size, white space above and below
+\titleformat{\section}{\bfseries\large}{}{0pt}{}[\vspace{1pt}\titlerule\vspace{-6.5pt}]
+
+% format bullet points: size, white space above and below, white space between bullets
+\renewcommand\labelitemi{$\vcenter{\hbox{\small$\bullet$}}$}
+\setlist[itemize]{itemsep=-2pt, leftmargin=12pt, topsep=7pt} %%% Test various topsep values to fix vertical spacing errors
+
+% resume starts here
+\begin{document}
+
+% name
+\centerline{\Huge Faycal Kilali}
+
+\vspace{5pt}
+
+% contact information
+% ORIGINAL %\centerline{\href{mailto:[email redacted]}{[email redacted]} | \href{https://mitcommlab.mit.edu/meche/commkit/portfolio/}{portfolio.com} | \href{https://old.reddit.com/r/EngineeringResumes/wiki/index\#wiki_portfolios}{github.com/name}}
+\centerline{\href{mailto:[email redacted]}{[email redacted]} | \href{tel:[phone redacted]}{[phone redacted]} | \href{https://github.com/faycalki}{github.com/faycalki} | \href{https://www.linkedin.com/in/faycalkilali/}{linkedin.com/in/faycalkilali} | \href{https://www.faycalkilali.com/}{faycalkilali.com}}
+
+\vspace{-10pt}
+
+% education section
+\section*{Education}
+\textbf{Université de Montréal} -- M.Sc. Computer Science -- Montreal, QC \hfill 2026 -- 2028 \\
+\vspace{-7pt}
+
+\begin{itemize}
+  %\item Ranked \textbf{\#3} for AI in Canada \& \textbf{\#9} worldwide (2025 Shanghai Ranking); 
+  %home to \textbf{MILA}---one of the world's largest academic AI research centres, 
+  %co-founded by Turing laureate \textbf{Yoshua Bengio}.
+  \item Focus: Artificial Intelligence (Machine Learning) -- \textbf{Mila (Quebec AI Institute)}-affiliated coursework.
+  %\item Concentrating in AI/ML through \textbf{MILA (Quebec AI Institute)}-affiliated coursework at UdeM.
+\item \textbf{Graduate Tuition Scholarship:} \$22,008 CAD (2026--2028)
+\vspace{-5pt}
+\end{itemize}
+
+
+
+\textbf{Mount Allison University} -- B.Sc. (Hons) Computer Science and Mathematics -- Sackville, NB \hfill 2022 -- 2026 \\
+\vspace{-7pt}
+\begin{itemize}
+%  \item Honours degree in CS \& Mathematics; capstone in enterprise database systems 
+%  (content-aware document search engine, PostgreSQL, MVC, CI/CD).
+\item \textbf{Founder \& President}, AI \& Robotics Society \hfill 2023--2026
+\begin{itemize}
+  \vspace{-9pt}
+  \item Grew to \textbf{62 members}; recruited \textbf{3 faculty advisors} and 
+  secured hardware resources \& funding for projects
+  \item Organized project plans and coordinated members around hands-on 
+  AI \& robotics initiatives.
+\end{itemize}
+\vspace{-7pt}
+
+  \item \textbf{Co-Founder \& VP}, Mature Students Club --- led recruitment at club fairs, 
+  engaging \textbf{50+} prospective members; organized peer tutoring sessions in 
+  CS \& mathematics. \hfill 2023--2025
+\end{itemize}
+
+  %\item GPA:  
+  %\item Thesis:
+%\item \textbf{Advanced Mathematical Conduct} -- Self-Study in Pure Mathematics \vspace{-3pt}
+%\begin{itemize}[itemsep=0pt, parsep=0pt, topsep=0pt]
+%  \item \textbf{Theoretical Mastery:} Successfully proved over 600 mathematical propositions through rigorous logical analysis
+%  \item \textbf{Independent Studies:} Conducted self-directed study in advanced mathematical concepts prior to university
+%  \item \textbf{Documentation:} Maintained detailed proof documentation demonstrating thorough understanding
+%\end{itemize}
+\vspace{-5pt}
+\textbf{Certifications:} \emph{Machine Learning with Python} (IBM), \emph{Object-Oriented Design} (UAlberta), \emph{Microsoft Learn AI Skills} (Microsoft) \\
+\vspace{-15pt}
+%\section*{Professional Development}
+%\textbf{French Language Training} -- Quebec Government Francisation Program (MIFI) -- Montreal, QC \hfill 2025 \\
+%\emph{Completed intensive French language coursework at Université du Québec à Montréal}
+%\vspace{-13pt}
+
+%\vspace{-24pt}
+
+%\section*{Certifications}
+%\emph{Machine Learning with Python} -- IBM, Coursera \hfill 2024 \\
+%\emph{Object-Oriented Design} -- University of Alberta, Coursera \hfill 2024 \\
+%\emph{Microsoft Learn AI Skills Challenge}, Microsoft Corporation \hfill 2023\\
+%\vspace{-9.5pt}
+%\vspace{-6.5pt}
+
+% experience section
+\section*{Experience}
+
+\textbf{Teaching Assistant,} Université de Montréal -- Montreal, QC \hfill Sep 2026 -- Present \\
+\vspace{-7pt}
+\begin{itemize}
+  \item Run weekly \textbf{Mathematica/Wolfram Language} labs for undergraduate students, teaching functional \& symbolic programming: expressions, lists, functions, recursion, iteration, differentiation, integration, and 2D/3D graphics
+  \item Present and solve lab problems live and hold dedicated office hours, reinforcing computational thinking
+\end{itemize}
+\vspace{-5pt}
+
+
+\textbf{Founder \& Full-Stack Developer,} AI Object Detection Framework and Educational Tool \hfill May 2024 -- Sep 2024 \\
+\textit{Grant-funded entrepreneurial venture supported by Mount Allison University} -- Sackville, NB | \href{https://github.com/faycalki/object-detection-educator}{GitHub} \\
+
+\vspace{-7pt}
+\begin{itemize}
+    \item Secured \$5,000 for an AI-powered educational tool: \$4,000 TD Ignite Grant and \$1,000 third-place pitch award
+    \item Implemented YOLOv10 object detection with a Flask backend, Streamlit web app, and Tkinter GUI in 243 languages
+    \item Built image/video detection workflows and a multilingual educational game using translated object names; integrated REST APIs, multi-platform deployment, and technical documentation.
+\end{itemize}
+\vspace{-5pt}
+
+\textbf{Mathematics and Computer Science Peer Tutor,} Mount Allison University -- Sackville, NB \hfill Mar 2023 -- Sep 2024 \\
+\vspace{-7pt}
+\begin{itemize}
+  \item Tutored 50+ students, with positive feedback; authorized tutor for Applied Calculus, Calculus 2, Discrete Structures, and Programming Techniques \& Algorithms
+\end{itemize}
+\vspace{-5pt}
+
+\textbf{Technical Lead,} Greater Dorchester Moving Forward -- Dorchester, NB \hfill Jan 2023 -- August 2023 \\
+\vspace{-7pt}
+\begin{itemize}
+  \item Spearheaded technology operations for a nonprofit, leading data collection, mapping, and software development
+  \item Collaborated with other departments within the organization to integrate technical solutions relevant to the seated board
+  %\item Coordinated a team of volunteers and staff members for data collection, fostering a productive work environment
+\end{itemize}
+
+\vspace{-20pt}
+
+% Projects Section
+
+\section*{Selected Projects}
+
+\textbf{NHL Expected-Goals Prediction \& Model Serving} (team of 4) | Python, scikit-learn, Flask, W\&B, pandas | \href{https://github.com/faycalki/IFT-6758}{GitHub} \hfill 2026
+\vspace{-7pt}
+\begin{itemize}
+  \item Engineered distance, angle, and empty-net features from \textbf{519,000+ NHL shots} and trained logistic regression baselines, tracked and registered in \textbf{Weights \& Biases}, reaching \textbf{0.71 ROC AUC} on a held-out season (team's best model: 0.77)
+  \item Created \textbf{19 figures} on shot patterns and model quality (ROC, calibration), showing a 90\%-accurate baseline never predicted a goal; fixed game-ID ranges in the NHL API extraction and removed playoff games from training data
+  \item Built the \textbf{model-as-a-service}: a Flask inference API and Python client with live model swapping from the W\&B registry, used by the Streamlit app my team containerized with Docker and deployed to \textbf{Google Cloud Run}
+  \item Reviewed teammates' pull requests and enforced the branching workflow, keeping raw datasets out of version control
+\end{itemize}
+\vspace{-5pt}
+
+\textbf{Machine Learning Kaggle Competitions} (solo, graduate course) | Python, scikit-learn, pandas, Seaborn, PyTorch \hfill 2026
+\vspace{-7pt}
+\begin{itemize}
+  \item \textbf{LLM Refusal Prediction:} Predicted whether a language model refuses a request from 9 numeric features; explored interactions with correlation heatmaps and pair plots, then compared single-feature, feature-pair, polynomial, and MLP classifiers under stratified 5-fold cross-validation, raising macro F1 from 0.61 to \textbf{0.80}
+  % to drop the ranking, delete the last parenthesis of the next item
+  \item \textbf{Gravitational Lens Mass Estimation:} Directed AI tools to build a two-stage PyTorch U-Net/ResNet pipeline; ran GPU training and chose approaches, reaching 0.019 MAE vs.\ 0.129 mean baseline (\textbf{ranked 2nd on the public leaderboard})
+\end{itemize}
+\vspace{-5pt}
+
+\textbf{Graduate ML \& Data Science Coursework} | Python, PyTorch, Gymnasium/MuJoCo, NumPy, SciPy, NLTK, LIME \hfill 2026
+\vspace{-7pt}
+\begin{itemize}
+  \item \textbf{Reinforcement Learning:} Implemented REINFORCE, PPO's clipped objective, and a learned value baseline in a course framework; PPO reached a return of 1,420 on HalfCheetah where vanilla policy gradient failed to learn
+  \item \textbf{NLP:} Wrote preprocessing and LIME explanations for a naive Bayes sentiment classifier on 50,000 reviews (87\% accuracy)
+  \item \textbf{ML Foundations \& Statistics:} Implemented k-NN, Gaussian Bayes, logistic regression, perceptrons, decision trees, and random forests in NumPy from starter code; \textbf{hand-coded single-layer backpropagation} without autograd and derived it by hand for multilayer networks, reusing shared gradient terms; ran t-tests and permutation tests
+\end{itemize}
+\vspace{-5pt}
+
+\newpage % keeps this heading with its bullets
+\textbf{Content-Aware Enterprise Document Search \& Management System} | Java, PostgreSQL, JDBC, Scrum | \href{https://github.com/faycalki/Document-Search-and-Management-System}{GitHub} \hfill 2025
+\vspace{-7pt}
+\begin{itemize}
+\item \textbf{Architected} a decoupled \textbf{MVC} system using \textbf{Dependency Injection} to reduce front-end/back-end coupling
+\item \textbf{Designed} a hybrid search: PostgreSQL \texttt{tsvector} metadata lookup ($O(\log n)$) plus a custom Java regex engine for PDFs
+%\item \textbf{Engineered} a content-aware search engine using \textbf{Apache PDFBox} to index binary PDF data (\texttt{BYTEA}), and optimized data removal logic to eliminate redundant SQL queries, ensuring efficient $O(1)$ (constant) removal performance.
+%\item \textbf{Enforced} rigorous software engineering standards across the development lifecycle, mandating strict \textbf{Git} branching strategies (feature/release workflows), atomic commits, and comprehensive \textbf{JavaDoc} documentation to ensure repository health and code maintainability.
+%\item \textbf{Orchestrated} the team's \textbf{Agile/Scrum} workflow by managing sprint backlogs and user stories, while establishing \textbf{DevOps} best practices for version control (branching strategies, CI/CD pipelines) to ensure stable releases.
+%\item \textbf{Established} Scrum best practices by authoring comprehensive technical documentation including UML architectural diagrams and API specifications
+%\item \textbf{Orchestrated} the team's \textbf{Agile/Scrum} workflow by managing Sprint backlogs and User Stories, while serving as Technical Lead to resolve merge conflicts and enforce atomic commit standards.
+\item \textbf{Orchestrated} the team's \textbf{Agile/Scrum} workflow as \textbf{Technical Lead}, mentoring peers on Git and managing technical debt
+\item \textbf{Established} \textbf{DevOps} and documentation standards, authoring UML diagrams and configuring \textbf{CI/CD} pipelines (Gradle)
+\end{itemize}
+\vspace{-5pt}
+
+\textbf{Room Scanner \& Voice Guidance System} | Python, YOLOv10, Raspberry Pi, Bash, Computer Vision | \href{https://github.com/faycalki/room-scanner-rpi}{GitHub} \hfill 2024
+\vspace{-7pt}
+\begin{itemize}
+  \item Integrated computer vision with custom circuits (GPIO, LEDs, push-buttons) using hardware and software debouncing
+  \item Developed real-time voice feedback on detected objects and their location to guide blind individuals
+  \item Documented hardware schematics and software, with automated installation scripts for reproducible deployment
+\end{itemize}
+\vspace{-5pt}
+
+\textbf{Multi-Paradigm Wordle Puzzle Solver AI Agent} | Python, Streamlit, Information Theory, AI | \href{https://github.com/faycalki/ai-vs-words}{GitHub} \hfill 2024
+\vspace{-7pt}
+\begin{itemize}
+  \item Built an agent combining four AI paradigms, using entropy and information gain to solve puzzles in 3--5 guesses 
+  \item Architected Streamlit visualization dashboard displaying real-time AI decision-making, with $O(W^2L)$ time complexity
+\end{itemize}
+\vspace{-5pt}
+
+\textbf{Multivariate Regression Framework} | Python, PyTorch, NumPy, Machine Learning, AI | \href{https://github.com/faycalki/MultivariateRegression}{GitHub} \hfill 2024
+\vspace{-7pt}
+\begin{itemize}
+  \item Implemented gradient descent, L2 regularization (Ridge), and closed-form solutions in PyTorch and NumPy
+  \item Ran and visualized five experiments on noise sensitivity, training set size, parameter complexity, and regularization
+\end{itemize}
+\vspace{-5pt}
+
+\textbf{Bayesian Network Inference (Variable Elimination)} | Python, NumPy, Probabilistic Graphical Models | \href{https://github.com/faycalki/VariableEliminationAlgorithm}{GitHub} \hfill 2024
+\vspace{-7pt}
+\begin{itemize}
+  \item Implemented exact inference for discrete Bayesian networks: evidence restriction, factor products, and marginalization
+\end{itemize}
+\vspace{-5pt}
+
+%\vspace{-2pt}
+
+\textbf{Dreamy Pastures (Multiplayer Board Game Engine)} | Java, UML, OOP, Multiplayer | \href{https://github.com/faycalki/Dreamy-Pastures}{GitHub} \hfill 2024
+\vspace{-7pt}
+\begin{itemize}
+  \item Co-developed a turn-based game for up to 4 local players using OOP design patterns and UML documentation
+\end{itemize}
+
+%\textbf{Design Patterns Library} | Java, UML | \href{https://github.com/faycalki/OOP-Design-Patterns}{GitHub} \hfill 2024
+%\vspace{-7pt}
+%\begin{itemize}
+%  \item Created detailed library of OOP design patterns with UML diagrams and implementations, aligning with best practices.
+%\end{itemize}
+
+%\vspace{-5pt}
+
+
+%\textbf{RSA Encryption \& Decryption System} | Python, RSA, Security | \href{https://github.com/faycalki/RSA_Encryption_and_decryption}{GitHub} \hfill 2021
+%\vspace{-7pt}
+%\begin{itemize}
+%  \item Implemented RSA file and string encryption from scratch: prime generation, modular exponentiation, extended GCD
+%  \item Developed modular encryption system supporting both file and string encryption/decryption with Unicode numeral representation, integrating multiple in-house implementations of the algorithms (prime generation, modular arithmetic, extended GCD) into a cohesive cryptographic framework
+  %\item Built RSA encryption from mathematical foundations using self-developed modules for prime generation, modular arithmetic, modular exponentiation, Euler's totient function, and extended GCD, without cryptographic libraries.
+%\end{itemize}
+
+%\textbf{Centralized Master Server} | Python, PHP, Online | \href{https://github.com/faycalki/master-server-warband}{GitHub} \hfill 2019
+%\vspace{-7pt}
+%\begin{itemize}
+%  \item Architected first-of-its-kind centralized master server for the game, enabling real-time notifications to players without requiring client-side code updates
+%\end{itemize}
+
+\vspace{-5pt}
+
+%\textbf{Expanded Avatar Hand Interactions (EAHI)} | Unity, VR, Haptics, Interaction Design | \href{https://github.com/faycalki/EAHI}{GitHub}
+%\vspace{-7pt}
+%\begin{itemize}
+%  \item Founded and developed an open-source framework for virtual-reality avatar hand interactions, with configurable haptic feedback, audio, and visual effects
+%  \item Packaged reusable Unity components and documented avatar integration to support customizable hand interactions
+%\end{itemize}
+
+%\vspace{-5pt}
+
+
+\textbf{Open Source Video Games} | MBScript, Python, PHP | \href{https://steamcommunity.com/sharedfiles/filedetails/?id=582428582}{Floris Evolved} | \href{https://steamcommunity.com/sharedfiles/filedetails/?id=1302156823}{Tainted Paths} | \href{https://steamcommunity.com/sharedfiles/filedetails/?id=770266833}{Medieval Conquests} \hfill 2015-2019
+\vspace{-7pt}
+\begin{itemize}
+  \item Founded and led development of three major game modifications with \textbf{314,000+ active subscribers} and \textbf{1.3+ million unique visitors} across platforms, achieving \textbf{90-95\% positive ratings}
+  \item Architected \& developed approximately 100,000 lines of MBScript \& Python code for game logic and modular systems
+  \item Managed distributed volunteer teams over multiple years across translation, art, testing, and design
+\end{itemize}
+
+\vspace{-20pt}
+
+% skills section
+\section*{Skills}
+\small
+
+\textbf{Programming Languages:} Python, Java, C, C++, Bash/Shell, MBScript, Assembly (MIPS, RISC-V), LaTeX, SQL, Wolfram Language \\
+\textbf{Frameworks \& Libraries:} PyTorch, TensorFlow, Keras, scikit-learn, XGBoost, NumPy, SciPy, pandas, Matplotlib, Seaborn, OpenCV, NLTK, LIME, Gymnasium/MuJoCo, YOLOv10, Flask, Streamlit, REST API, JDBC, PDFBox \\
+\textbf{Tools \& Platforms:} Git, GitHub, Weights \& Biases, Docker, Jupyter, Conda, uv, Hydra, CUDA, PostgreSQL, AWS, Azure, Linux/Unix, Windows, Raspberry Pi, Arduino, Mathematica, Gradle, Figma, Unity, UML \\
+\textbf{Machine Learning Methods:} Classification \& regression (linear, ridge, lasso \& logistic regression, perceptron, k-nearest neighbors, naive \& Gaussian Bayes, support vector machines (SVMs), decision trees), kernel methods (kernel trick, Parzen windows), ensemble methods (bagging, random forests, AdaBoost, gradient boosting), clustering (k-means, hierarchical), density estimation, probabilistic graphical models (Bayesian networks), dimensionality reduction (PCA, SVD, t-SNE, UMAP, autoencoders), maximum likelihood \& Bayesian inference \\
+\textbf{Deep Learning \& Computer Vision:} Multilayer perceptrons (MLPs), backpropagation, convolutional neural networks (CNNs, ResNet), batch normalization, dropout, learning-rate schedules, data augmentation, transfer \& self-supervised learning, image filtering, edge detection \& segmentation, vision transformers (ViT), vision-language models (VLMs) \\
+\textbf{NLP, LLMs \& Reinforcement Learning:} Text preprocessing, tokenization, TF-IDF, word embeddings, sentiment classification, attention \& transformers (GPT-style decoders), LoRA, retrieval-augmented generation (RAG), LLM agents \& tool calling, policy gradients (REINFORCE), proximal policy optimization (PPO), Q-learning \\
+\textbf{ML Workflow, Optimization \& Evaluation:} Problem formulation \& success metrics, train/validation/test splitting, data leakage prevention, cross-validation (K-fold, stratified), hyperparameter tuning (grid \& randomized search), stochastic gradient descent (SGD), Adam, L1/L2 regularization, early stopping, bias--variance decomposition, learning-curve diagnosis, model evaluation (macro F1, precision/recall, ROC AUC, calibration), error analysis, model interpretability, experiment tracking \\
+\textbf{Data Science \& Statistics:} API data collection, data quality assessment \& cleaning, exploratory data analysis (EDA), data visualization, feature engineering \& selection (filter, wrapper, embedded), missing-value imputation, outlier detection, feature scaling, categorical \& target encoding, class imbalance (resampling, SMOTE), hypothesis testing (t-tests, ANOVA, Tukey HSD, Mann--Whitney U, chi-square), permutation tests, bootstrap confidence intervals, time-series forecasting (autoregression, ARIMA), graph learning (node embeddings) \\
+\textbf{ML Systems \& Deployment:} Model serving \& inference APIs, model registries, virtualization \& containerization, data- \& model-parallel distributed training, GPU computing, cloud \& serverless computing, performance monitoring, data drift detection, model retraining \\
+\textbf{AI Foundations \& Applications:} Information theory, AI agents (information-theoretic, model-based, goal-based, utility-based, logic-based), algorithmic bias \& fairness metrics, AI applications in science \& robotics \\
+\textbf{Data Science \& AI Coursework:} Fundamentals of Machine Learning, Data Science, Artificial Intelligence, Intro Data Science \\
+\textbf{Mathematics:} Vector \& Multivariable Calculus, Advanced Linear Algebra, Mathematical Modeling \& Optimization, Probability \& Statistics, Discrete Structures, Number Theory, Combinatorics, Mathematical Proofs, Real Analysis, Modern Algebra, Differential Equations, Physics \\
+\textbf{Computer Science:} Software Design, Operating Systems, Advanced Data Structures \& Algorithms, Database Systems, Computer Networks, Algorithm Analysis, Systems Programming, Digital Electronics \& Signal Processing, Simulation \& Modeling, Computer Architecture \\
+\textbf{Software Engineering:} Object-Oriented Programming \& Design (OOP), MVC Architecture, System Design, Parallel Processing, Procedural Programming, Logic Programming, Database Programming \\
+\textbf{Algorithmic Paradigms:} Divide and Conquer, Greedy Algorithms, Dynamic Programming, Decrease and Conquer \\
+\textbf{Domain Expertise:} Low-level programming, Game Engines, Security/Cryptography, Servers, GIS, Graphics, Haptics, VR/AR, GPU, CPU \\
+\textbf{Embedded Systems \& Hardware:} Hardware Design, Schematics, Debouncing, Automation \quad \textbf{Methodologies:} Agile, Scrum, DevOps \\
+\textbf{Languages:} English (Native), French, Standard Arabic (Professional), Saudi Arabic (Professional), Darija (Native)\\
+
+
+
+\vspace{-12.5pt}
+
+%\section*{Transferable Skills}
+
+%\emph{Leadership}: Led diverse teams to deliver high-quality results, demonstrating strategic vision and inspiration\\
+%\emph{Communication}: Mentored 50+ students, simplified concepts, and secured funding through compelling pitches\\
+%\emph{Project Management}: Directed large-scale projects with 314,000+ users, ensuring timely delivery and satisfaction\\
+%\emph{Problem Solving}: Proved 600+ mathematical propositions, showcasing advanced analytical and logical skills\\
+
+%\vspace{-9.5pt}
+
+
+
+
+
+
+
+\end{document}

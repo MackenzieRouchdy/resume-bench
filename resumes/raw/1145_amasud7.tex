@@ -1,0 +1,300 @@
+%-------------------------
+% Resume in Latex
+% Author : Jake Gutierrez
+% Based off of: https://github.com/sb2nov/resume
+% License : MIT
+%------------------------
+
+\documentclass[letterpaper,10pt]{article}
+
+\usepackage{latexsym}
+\usepackage[empty]{fullpage}
+\usepackage{titlesec}
+\usepackage{marvosym}
+\usepackage[usenames,dvipsnames]{color}
+\usepackage{verbatim}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+\usepackage{fancyhdr}
+\usepackage[english]{babel}
+\usepackage{tabularx}
+\input{glyphtounicode}
+
+
+%----------FONT OPTIONS----------
+% sans-serif
+% \usepackage[sfdefault]{FiraSans}
+% \usepackage[sfdefault]{roboto}
+% \usepackage[sfdefault]{noto-sans}
+% \usepackage[default]{sourcesanspro}
+
+% serif
+% \usepackage{CormorantGaramond}
+% \usepackage{charter}
+
+
+\pagestyle{fancy}
+\fancyhf{} % clear all header and footer fields
+\fancyfoot{}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+
+% Adjust margins
+\addtolength{\oddsidemargin}{-0.75in}
+\addtolength{\evensidemargin}{-0.75in}
+\addtolength{\textwidth}{1.5in}
+\addtolength{\topmargin}{-.75in}
+\addtolength{\textheight}{1.5in}
+
+\urlstyle{same}
+
+\raggedbottom
+\raggedright
+\setlength{\tabcolsep}{0in}
+
+% Sections formatting
+\titleformat{\section}{
+  \vspace{-2.5pt}\scshape\raggedright\large
+}{}{0em}{}[\color{black}\titlerule \vspace{-4pt}]
+
+% Ensure that generate pdf is machine readable/ATS parsable
+\pdfgentounicode=1
+
+%-------------------------
+% Custom commands
+\newcommand{\resumeItem}[1]{
+  \item\small{
+    {#1 \vspace{-1.5pt}}
+  }
+}
+
+\newcommand{\resumeSubheading}[4]{
+  \vspace{-0.5pt}\item
+    \begin{tabular*}{0.97\textwidth}[t]{l@{\extracolsep{\fill}}r}
+      \textbf{#1} & #2 \\
+      \textit{\small#3} & \textit{\small #4} \\
+    \end{tabular*}\vspace{-6pt}
+}
+
+\newcommand{\resumeSubSubheading}[2]{
+    \item
+    \begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
+      \textit{\small#1} & \textit{\small #2} \\
+    \end{tabular*}\vspace{-6pt}
+}
+
+\newcommand{\resumeProjectHeading}[2]{
+    \item
+    \begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
+      \small#1 & #2 \\
+    \end{tabular*}\vspace{-6pt}
+}
+
+\newcommand{\resumeSubItem}[1]{\resumeItem{#1}\vspace{-4pt}}
+
+\renewcommand\labelitemii{$\vcenter{\hbox{\tiny$\bullet$}}$}
+
+\newcommand{\resumeSubHeadingListStart}{\begin{itemize}[leftmargin=0.15in, label={}, itemsep=0pt]}
+\newcommand{\resumeSubHeadingListEnd}{\end{itemize}}
+\newcommand{\resumeItemListStart}{\begin{itemize}[itemsep=0pt]}
+\newcommand{\resumeItemListEnd}{\end{itemize}\vspace{-4pt}}
+
+%-------------------------------------------
+%%%%%%  RESUME STARTS HERE  %%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+
+\begin{document}
+
+%----------HEADING----------
+% \begin{tabular*}{\textwidth}{l@{\extracolsep{\fill}}r}
+%   \textbf{\href{http://sourabhbajaj.com/}{\Large Sourabh Bajaj}} & Email : \href{mailto:[email redacted]}{[email redacted]}\\
+%   \href{http://sourabhbajaj.com/}{http://www.sourabhbajaj.com} & Mobile : [phone redacted] \\
+% \end{tabular*}
+
+\begin{center}
+    \textbf{\Huge \scshape Ayad Masud} \\ \vspace{1pt}
+    \small [phone redacted] $|$ \href{mailto:[email redacted]}{\underline{[email redacted]}} $|$ 
+    \href{https://linkedin.com/in/amasud7}{\underline{linkedin.com/in/amasud7/}} $|$
+    \href{https://github.com/amasud7}{\underline{github.com/amasud7}}
+\end{center}
+
+
+%-----------EDUCATION-----------
+\section{Education}
+  \resumeSubHeadingListStart
+    \resumeSubheading
+      {Texas A\&M University}{College Station, TX}
+      {Bachelor of Science in Computer Science, Minor in Statistics: GPA: 3.77}{Aug. 2023 -- Present (Grad: Dec 2026)}
+  \resumeSubHeadingListEnd
+
+
+  %-----------PROGRAMMING SKILLS-----------
+\section{Technical Skills}
+\begin{itemize}[leftmargin=0.15in, label={}]
+   \small{\item{
+    \textbf{Languages}{: Python, C++, Java, JavaScript, TypeScript, Swift, SQL, R, HTML/CSS} \\
+    \textbf{Frameworks/Libraries}{: React, Flask, Node.js, OpenCV, NumPy, pandas, Selenium, BeautifulSoup, Matplotlib} \\
+    \textbf{Developer Tools}{: Git, Docker, MongoDB, Azure, REST APIs, CI/CD, TDD, Agile/Kanban} \\
+    \textbf{Courses}{: Data Structures and Algorithms, Database Systems, Artificial Intelligence, Machine Learning}
+   }}
+\end{itemize}
+
+%-----------EXPERIENCE-----------
+\section{Experience}
+  \resumeSubHeadingListStart
+
+  \resumeSubheading
+      {Microsoft}{May 2026 - Aug. 2026}
+      {Software Engineering Intern}{Redmond, WA}
+      \resumeItemListStart
+        \resumeItem{Designed and prototyped a self-serve CI/CD schema deployment system for Microsoft Graph, replacing a biweekly shared rollout with per-workload, independently gated pipelines and cutting deployment wait from \textbf{up to ~4 days to on-demand for ~200 workload teams}.}
+        \resumeItem{Automated cross-workload aggregation gating and dependency-aware rollback handling, enabling continuous conflict-safe schema deployment while preserving merge correctness and rollout ordering.}
+        \resumeItem{Removed the onboarding team as a deployment bottleneck by decoupling workload teams onto independent ring pipelines, eliminating an estimated \textbf{900+ days of cumulative deployment waiting per year} across workload teams.}
+      \resumeItemListEnd
+
+  \resumeSubheading
+      {Microsoft}{May 2025 - Aug. 2025}
+      {Software Engineering + Product Management Intern}{Redmond, WA}
+      \resumeItemListStart
+        \resumeItem{Developed a customer-facing \textbf{Least Privilege Recommender} in the Microsoft Entra portal that analyzes usage patterns and suggests minimal access, reducing identity attack surface and administrative overhead for enterprise IT teams.}
+        \resumeItem{Implemented \textbf{test-driven development (TDD)} with unit and integration tests to ensure recommender accuracy and prevent privilege escalation bugs before production.}
+        \resumeItem{Integrated \textbf{Azure OpenAI} and \textbf{Semantic Kernel} to automate privilege analysis, cutting manual audit time from hours to minutes for security administrators.}
+        \resumeItem{Delivered an end-to-end \textbf{POC} approved for production roadmap, projected to reduce over-privileged access across thousands of enterprise tenants.}
+      \resumeItemListEnd
+
+  \resumeSubheading
+      {TAMU RoboMasters Computer Vision Team}{Sept. 2024 - Feb. 2025}
+      {Team Member}{College Station, TX}
+      \resumeItemListStart
+        \resumeItem{Developed computer vision algorithms to detect enemy armor plates with \textbf{90\%} accuracy and classify frames in \textbf{30ms}, enabling real-time auto-aim and battlefield localization for the competition robot.}
+        \resumeItem{Collaborated using \textbf{Git} and \textbf{CI/CD} pipelines to build, test, and deploy vision capabilities, ensuring reliable performance during high-stakes matches.}
+      \resumeItemListEnd
+
+    % \resumeSubheading
+    %   {Headstarter AI}{July 2024 -- Sept. 2024}
+    %   {Fellow}{Plano, TX}
+    %   \resumeItemListStart
+    %     \resumeItem{Over the course of 7 weeks worked on \textbf{5 AI related} projects in a team of 4 developers.}
+    %     \resumeItem{Participated in Hiring Hackathon and placed \textbf{top 20} among 500 teams.}
+    %     \resumeItem{Used Flask, OpenAI, Stripe, Firebase, Clerk, and other technologies to develop full stack web projects.}
+    %     \resumeItem{Received feedback from software engineers, improving code quality, project management, and communication skills}
+    %   \resumeItemListEnd
+
+
+      % \resumeSubheading
+      % {Aggie Research Scholar Program}{Aug 2024 -- Sept. 2024}
+      % {Researcher}{College Station, TX}
+      % \resumeItemListStart
+      %   \resumeItem{Under the guidance of PHD students, worked on insole gait analysis and fall prediction using sensor data.}
+      %   \resumeItem{Cleaned and prepared data for analysis and fed to pose estimation models.}
+      %   \resumeItem{Performed analysis along other team members to detect falls and analyze gait patterns of construction workers.}
+      % \resumeItemListEnd
+
+      % \resumeSubheading
+      % {CareNow Pharmacy}{May 2024 -- Sept. 2024}
+      % {Pharmacy Technician}{Plano, TX}
+      % \resumeItemListStart
+      %   \resumeItem{Utilized pharmacy software systems for data entry tasks, inventory management, and prescription entry}
+      %   \resumeItem{Collaborated with healthcare providers to clarify prescription orders and ensure optimal patient care.}
+      %   \resumeItem{Provided exceptional customer service, addressing patient inquiries regarding prescriptions, dosage instructions, and insurance coverage}
+      % \resumeItemListEnd
+      
+% -----------Multiple Positions Heading-----------
+%    \resumeSubSubheading
+%     {Software Engineer I}{Oct 2014 - Sep 2016}
+%     \resumeItemListStart
+%        \resumeItem{Apache Beam}
+%          {Apache Beam is a unified model for defining both batch and streaming data-parallel processing pipelines}
+%     \resumeItemListEnd
+%    \resumeSubHeadingListEnd
+%-------------------------------------------
+
+  \resumeSubHeadingListEnd
+
+
+%-----------PROJECTS-----------
+\section{Projects}
+    \resumeSubHeadingListStart
+
+    \resumeProjectHeading
+          {\textbf{Pupil - Agentic AI Shadowing Framework} $|$ \emph{Python, Claude API, Playwright, ChromaDB}}{Feb. 2026}
+          \resumeItemListStart
+            \resumeItem{Building an AI agent framework that shadows engineers during live workflows and autonomously executes repetitive tasks, reducing operational toil and onboarding time for engineering teams.}
+            \resumeItem{Architected a cost-aware, multi-agent learning pipeline with structured context modeling to enable scalable, human-in-the-loop automation.}
+          \resumeItemListEnd
+
+    \resumeProjectHeading
+          {\textbf{CORTEX - Complete Travel Ecosystem} $|$ \emph{Swift, OpenCV, MongoDB, ARkit, CoreML}}{January 2026}
+          \resumeItemListStart
+            \resumeItem{Built a smart travel assistant using \textbf{Computer Vision} and \textbf{AR} to help travelers track personal items and navigate airports via a 3D terminal view, reducing recovery time and travel stress.}
+            \resumeItem{Developed a \textbf{sub-2s} latency voice agent integrated with airline \textbf{REST APIs} to deliver instant gate and flight updates, improving real-time communication for passengers.}
+          \resumeItemListEnd
+
+    \resumeProjectHeading
+          {\textbf{LLM Rate My Professor} $|$ \emph{Google Gemini/PaLm API, Python, Selenium, Flask, HTML, CSS}}{Dec. 2023}
+          \resumeItemListStart
+            \resumeItem{Built a \textbf{full-stack} web app that scrapes and summarizes professor reviews using \textbf{Google's Gemini LLM}, saving students hours of manual research during course registration.}
+          \resumeItemListEnd
+
+    \resumeProjectHeading
+    {\textbf{Ember - Fire Damage Visualizer} $|$ \emph{Python, Flask, React, Plotly, OpenAI API, REST-API}}{Jan. 2025}
+    \resumeItemListStart
+      \resumeItem{Built a \textbf{full-stack} app (\textbf{Flask} back-end, \textbf{React} front-end) consuming government \textbf{REST APIs} and \textbf{OpenAI API} to visualize LA fire damage on an interactive dashboard, helping residents and insurers assess property impact and expedite recovery decisions.}
+    \resumeItemListEnd
+
+
+    
+
+      % \resumeProjectHeading
+      %     {\textbf{H.AI.R} $|$ \emph{Python, Flask, Hugging Face, HTML, CSS, Vercel}}{July 2024}
+      %     \resumeItemListStart
+      %       \resumeItem{Developed a full-stack web app to recommend hair care products to users based on their hair type.}
+      %       \resumeItem{Utilized Hugging Face vision AI models to classify hair types.}
+      %       \resumeItem{Placed \textbf{top 20} in Headstarter Hiring Hackathon.}
+      %     \resumeItemListEnd
+
+          
+          
+      % \resumeProjectHeading
+      %     {\textbf{Color Detector} $|$ \emph{OpenCV, Python, Numpy, PIL (Python Imaging Library)}}{May 2024}
+      %     \resumeItemListStart
+      %       \resumeItem{Utilized OpenCV and PIL to develop a Python script to live detect colors in a video feed.}
+      %       \resumeItem{Used Numpy to simultaneously store and manipulate pixel data before detection.}
+      %       \resumeItem{Leveraged PIL's built in bounding box detection to outline regions of colors that are detected.}
+      %       \resumeItem{OpenCV functions were used to perform dilations and masking to easily detect colors.}
+      %     \resumeItemListEnd
+    \resumeSubHeadingListEnd
+
+%
+
+%-----------Extra-Curricular Activities-----------
+%
+% \section{Extracurricular}
+%  \begin{itemize}[leftmargin=0.15in, label={}]
+%     \small{\item{
+%      \textbf{Aggie Coding Club}{: Took part in weekly meetings, workshops, projects, and social activities} \\
+%      \textbf{TAMU Hack}{: Attended several of their hackathons} \\
+%      \textbf{Headstarter Hiring Hackathon}{: Participated in weekend hackathons for internship positions.} \\
+%     }}
+%   \end{itemize}
+
+%-------------------------------------------
+% \section{Extracurricular}
+%  \begin{itemize}[leftmargin=0.15in, label={}]
+%     \small{\item{
+%      \textbf{Aggie Coding Club}{: Took part in weekly meetings, workshops, projects, and social activities} \\
+%      \textbf{TAMU Hack}{: Attended several of their hackathons} \\
+%      \textbf{Headstarter Hiring Hackathon}{: Participated in weekend hackathons for internship positions.} \\
+%     }}
+%   \end{itemize}
+
+\section{Achievements}
+\begin{itemize}[leftmargin=0.15in, label={}]
+   \small{\item{
+    \textbf{1st Place}{: TAMUHack 2026 Hackathon (650+ competitors.)} \\
+    \textbf{1st Place}{: Notion-API Texas A\&M Computing Society Build4Good 2025 Hackathon} \\
+    \textbf{2nd Place}{: ARM challenge TAMUHack 2025 Hackathon} \\
+    \textbf{Top 20}{: Among 500 teams Headstarter Hiring Hackathon 2025} \\
+   }}
+ \end{itemize}
+\end{document}

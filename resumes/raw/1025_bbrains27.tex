@@ -1,0 +1,177 @@
+%-------------------------
+% Resume in LaTeX
+% Based on Jake's Resume by Jake Gutierrez
+% https://www.overleaf.com/latex/templates/jakes-resume/syzfjbzwjncs
+%------------------------
+
+\documentclass[letterpaper,11pt]{article}
+
+\usepackage{latexsym}
+\usepackage[empty]{fullpage}
+\usepackage{titlesec}
+\usepackage{marvosym}
+\usepackage[usenames,dvipsnames]{color}
+\usepackage{verbatim}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+\usepackage{fancyhdr}
+\usepackage[english]{babel}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage{tabularx}
+\input{glyphtounicode}
+
+\pagestyle{fancy}
+\fancyhf{}
+\fancyfoot{}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+\setlength{\footskip}{4.1pt}
+
+% Page geometry -- close to Jake's Resume.
+\addtolength{\oddsidemargin}{-0.5in}
+\addtolength{\evensidemargin}{-0.5in}
+\addtolength{\textwidth}{1in}
+\addtolength{\topmargin}{-0.55in}
+\addtolength{\textheight}{1.1in}
+
+\urlstyle{same}
+\raggedbottom
+\raggedright
+\setlength{\tabcolsep}{0in}
+
+% Section formatting
+\titleformat{\section}{
+  \vspace{-5pt}\scshape\raggedright\large
+}{}{0em}{}[\color{black}\titlerule \vspace{-5pt}]
+
+% Machine-readable / ATS-friendly PDF text.
+\pdfgentounicode=1
+
+%-------------------------
+% Custom commands
+\newcommand{\resumebody}{\fontsize{10.5pt}{11.6pt}\selectfont}
+\newcommand{\resumeItem}[1]{
+  \item\resumebody{#1 \vspace{-2pt}}
+}
+
+\newcommand{\resumeEducationHeading}[4]{
+  \vspace{-2pt}\item
+  \begin{tabular*}{0.97\textwidth}[t]{l@{\extracolsep{\fill}}r}
+    \textbf{#1} & \textbf{#2} \\
+    \resumebody #3 & \resumebody #4 \\
+  \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeExperienceHeading}[4]{
+  \vspace{-2pt}\item
+  \begin{tabular*}{0.97\textwidth}[t]{l@{\extracolsep{\fill}}r}
+    \resumebody \textbf{#1} $|$ \textit{#2} -- #3 & \resumebody \textbf{#4} \\
+  \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeProjectHeading}[2]{
+  \vspace{-2pt}\item
+  \resumebody \textbf{\underline{#1}} -- #2\vspace{-7pt}
+}
+
+\renewcommand\labelitemii{$\vcenter{\hbox{\tiny$\bullet$}}$}
+
+\newcommand{\resumeSubHeadingListStart}{\begin{itemize}[leftmargin=0in, label={}]}
+\newcommand{\resumeSubHeadingListEnd}{\end{itemize}}
+\newcommand{\resumeItemListStart}{\begin{itemize}[leftmargin=0.28in]}
+\newcommand{\resumeItemListEnd}{\end{itemize}\vspace{-5pt}}
+
+%-------------------------------------------
+%%%%%%  RESUME STARTS HERE  %%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+\begin{document}
+
+%----------HEADING----------
+\begin{center}
+    \textbf{\Huge \scshape Broderick Rains} \\ \vspace{1pt}
+    \small
+    \href{mailto:[email redacted]}{\underline{[email redacted]}} $|$
+    [phone redacted] $|$
+    Saline, MI $|$
+    \href{https://www.linkedin.com/in/broderick-rains-5a289528a}{\underline{LinkedIn}} $|$
+    \href{https://bbrains27.github.io/}{\underline{https://bbrains27.github.io/}}
+\end{center}
+
+%-----------EDUCATION-----------
+\section{Education}
+\resumeSubHeadingListStart
+  \resumeEducationHeading
+    {University of Michigan -- Ann Arbor, MI}{Aug 2023 -- May 2027}
+    {Bachelor of Science, Computer Science}{GPA: 3.8 / 4.0}
+  \resumeItemListStart
+    \resumeItem{Relevant Coursework: Data Structures and Algorithms, Distributed Systems, Operating Systems, Web Systems, Database Management Systems, Networking, Computer Organization, Theory of Computation}
+  \resumeItemListEnd
+\resumeSubHeadingListEnd
+
+%-----------EXPERIENCE-----------
+\section{Experience}
+\resumeSubHeadingListStart
+
+  \resumeExperienceHeading
+    {Amazon}{Junior Software Development Engineer}{Detroit, MI}{Jun 2025 -- Present}
+  \resumeItemListStart
+    \resumeItem{Develop the control plane and Apache Flink engine for \textasciitilde{}20,000 streaming ETL pipelines, processing billions of records daily from S3, SQS, and Kinesis into internal data lakes, enabling near-real-time analysis.}
+    \resumeItem{Rearchitected failed record notifications into an event-driven flow using S3, SQS, Lambda, and DynamoDB, eliminating 100\% of metric inflation from Flink replays while capturing metadata to drive operational insights.}
+    \resumeItem{Consolidated all pipeline-specific destinations into regional, CDK-managed S3 buckets through a publisher worker Lambda and SQS architecture, reducing operational complexity and simplifying policy management.}
+    \resumeItem{Improved failed-record debugging and recovery with S3 Object Lambda Access Points for on-demand decoding, optimized S3 pagination, and redrive scripts across source types; integrated tooling into an agentic workflow using context, API skills, and SOPs to automate triage and redrive, cutting recovery time by 50\%.}
+    \resumeItem{Restored and optimized the Flink engine CI/CD pipeline by adding integration tests, versioning sources and sinks, refining CloudWatch alarms, and cutting beta-to-prod deployment time by 60\%.}
+  \resumeItemListEnd
+
+  \resumeExperienceHeading
+    {BASF}{Software Engineering Intern}{Wyandotte, MI}{May 2024 -- Jun 2025}
+  \resumeItemListStart
+    \resumeItem{Built and deployed 3 Python Dash applications using Redis caching and Docker containers, enabling hundreds of engineers and sales representatives to analyze molding and rheology data and simulate material modifications.}
+    \resumeItem{Developed a FastAPI-based RESTful service that proxied technical data sheet queries to Dataverse, supporting programmatic access to thousands of polyurethane system records.}
+    \resumeItem{Built a Power Apps interface to manage polyurethane system records and technical data sheets.}
+  \resumeItemListEnd
+
+  \resumeExperienceHeading
+    {University of Michigan UROP}{Research Assistant}{Ann Arbor, MI}{Aug 2023 -- Apr 2024}
+  \resumeItemListStart
+    \resumeItem{Assessed functional diversity database reliability in R by cleaning biodiversity data, optimizing Gower dissimilarity matrices, performing Mantel tests, and mapping IUCN data to EPM grids.}
+    \resumeItem{Presented research at the U-M UROP Spring Symposium, earning a Blue Ribbon for research and presentation.}
+  \resumeItemListEnd
+
+\resumeSubHeadingListEnd
+
+%-----------PROJECTS-----------
+\section{Projects}
+\resumeSubHeadingListStart
+  \resumeProjectHeading{\href{https://bbrains27.github.io/projects/distributed-key-value-store.html}{Distributed Key-Value Store}}{Go}
+  \resumeItemListStart
+    \resumeItem{Built a fault-tolerant distributed key-value store in Go using replicated state machines and concurrent Paxos consensus instances, sharding and replicating data across groups while implementing shard reconfiguration, log garbage collection, and shard transfer protocols to preserve linearizability during failures.}
+  \resumeItemListEnd
+
+  \resumeProjectHeading{\href{https://bbrains27.github.io/projects/pipelined-processor.html}{Pipelined Processor}}{C}
+  \resumeItemListStart
+    \resumeItem{Built a 5-stage pipelined processor simulator for the University of Michigan's LC2K ISA, handling data and control hazards, register forwarding, and branch prediction for assembly instructions.}
+  \resumeItemListEnd
+
+  \resumeProjectHeading{Multiprocessor Thread Library}{C++}
+  \resumeItemListStart
+    \resumeItem{Implemented a multiprocessor user-level threading library in C++ with preemptive scheduling, context switching, FIFO scheduling, mutexes, and condition variables.}
+    \resumeItem{Coordinated concurrent execution using atomic spinlocks, timer interrupts, and inter-processor interrupts; managed thread stacks and lifetimes with safe resource cleanup.}
+  \resumeItemListEnd
+  \resumeProjectHeading{\href{https://bbrains27.github.io/projects/search-engine.html}{Search Engine}}{Python, Bash, HTML/CSS}
+  \resumeItemListStart
+    \resumeItem{Engineered a scalable search engine by implementing an inverted index of 30,000+ Wikipedia pages using a pipeline of MapReduce programs, a RESTful API, and a UI to return the top 10 search results for a query.}
+  \resumeItemListEnd
+\resumeSubHeadingListEnd
+
+%-----------TECHNICAL SKILLS-----------
+\section{Technical Skills}
+\begin{itemize}[leftmargin=0in, label={}]
+  \resumebody{\item{
+    \textbf{Languages}{: C/C++, Python, Java, Go, JavaScript/TypeScript, HTML/CSS, SQL, R, Bash} \\
+    \textbf{Technologies}{: AWS CDK, Apache Flink, Flask, Dash, React, Redis, Docker, JUnit, Cypress, SQLite, Oracle} \\
+    \textbf{Developer Tools}{: Git, AWS, CI/CD, Kiro IDE/CLI, Claude}
+  }}
+\end{itemize}
+
+\end{document}

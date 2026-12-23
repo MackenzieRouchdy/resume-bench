@@ -1,0 +1,242 @@
+\documentclass[letterpaper,11pt]{article}
+
+\usepackage{latexsym}
+\usepackage[empty]{fullpage}
+\usepackage{titlesec}
+\usepackage{marvosym}
+\usepackage[usenames,dvipsnames]{color}
+\usepackage{verbatim}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+\usepackage{fancyhdr}
+\usepackage[english]{babel}
+\usepackage{tabularx}
+\input{glyphtounicode}
+\usepackage{fontawesome}
+
+%----------FONT OPTIONS----------
+% sans-serif
+% \usepackage[sfdefault]{FiraSans}
+% \usepackage[sfdefault]{roboto}
+% \usepackage[sfdefault]{noto-sans}
+% \usepackage[default]{sourcesanspro}
+
+% serif
+% \usepackage{CormorantGaramond}
+% \usepackage{charter}
+
+
+\pagestyle{fancy}
+\fancyhf{} % clear all header and footer fields
+\fancyfoot{}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+
+% Adjust margins
+\addtolength{\oddsidemargin}{-0.5in}
+\addtolength{\evensidemargin}{-0.5in}
+\addtolength{\textwidth}{1in}
+\addtolength{\topmargin}{-.5in}
+\addtolength{\textheight}{1.0in}
+
+\urlstyle{same}
+
+\raggedbottom
+\raggedright
+\setlength{\tabcolsep}{0in}
+
+% Sections formatting
+\titleformat{\section}{
+  \vspace{-4pt}\scshape\raggedright\large
+}{}{0em}{}[\color{black}\titlerule \vspace{-5pt}]
+
+% Ensure that generate pdf is machine readable/ATS parsable
+\pdfgentounicode=1
+
+%-------------------------
+% Custom commands
+\newcommand{\resumeItem}[1]{
+  \item\small{
+    {#1 \vspace{-2pt}}
+  }
+}
+
+
+\newcommand{\resumeSubheading}[4]{
+  \vspace{-2pt}\item
+    \begin{tabular*}{1\textwidth}[t]{l@{\extracolsep{\fill}}r}
+      \textbf{#1} & #2 \\
+      {\small#3} & {\small #4} \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeSubSubheading}[2]{
+    \item
+    \begin{tabular*}{1\textwidth}{l@{\extracolsep{\fill}}r}
+      \textit{\small#1} & \textit{\small #2} \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+
+\newcommand{\resumeProjectHeading}[2]{
+    \item
+    \begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
+      \small#1 & #2 \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeTSubheading}[4]{
+  \vspace{-2pt}\item
+    \begin{tabular*}{0.97\textwidth}[t]{l@{\extracolsep{\fill}}r}
+      #1 & #2 \\
+      \textit{\small#3} & \textit{\small #4} \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\renewcommand\labelitemii{$\vcenter{\hbox{\tiny$\bullet$}}$}
+
+%\newcommand{\resumeSubHeadingListStart}{\begin{itemize}[leftmargin=0.15in, label={}]}
+\newcommand{\resumeSubHeadingListStart}{\begin{itemize}[leftmargin=0in, label={}]}
+
+\newcommand{\resumeSubHeadingListEnd}{\end{itemize}}
+
+\newcommand{\resumeItemListStart}{\begin{itemize}[leftmargin=.25in,label={\tiny$\bullet$}]}
+\newcommand{\resumeItemListEnd}{\end{itemize}\vspace{-5pt}}
+
+%-------------------------------------------
+%%%%%%  RESUME STARTS HERE  %%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+\begin{document}
+
+%----------HEADING----------
+
+
+\begin{center}
+    {\Huge \scshape Teo Mesrkhani} \\
+    \vspace{5px}
+    % {\large Los Angeles, CA} \\
+    {\large U.S.A. Resident \& Canadian Citizen} \\
+    \vspace{5px}
+    [phone redacted] 
+    \hspace{2px} 
+    \href{mailto:[email redacted]}{\underline{[email redacted]}}
+    \hspace{2px} 
+    \href{https://www.teomesrkhani.com}{\underline{teomesrkhani.com}}
+    \hspace{2px} 
+    \href{https://www.linkedin.com/in/teomesrkhani/}{\underline{LinkedIn}}
+    \hspace{2px} 
+    \href{https://github.com/teomesrkhani}{\underline{Github}}
+    \vspace{10pt}
+    %{U.S.A. Resident \& Canadian Citizen} \\
+    \vspace{-10pt}
+\vspace{-10pt}
+\end{center}
+
+ %\begin{center}\vspace{-2pt}
+ %Canadian Citizen -- USA Resident
+ %\vspace{-20pt}\end{center}
+%-----------EDUCATION-----------
+\section{\textbf{Education}}
+  \resumeSubHeadingListStart
+    \resumeSubheading
+      {Toronto Metropolitan University}{\textbf{Toronto, ON}}
+      {Bachelor of Science in Computer Science}{Expected Graduation: May 2026}
+      % \resumeItemListStart
+      %   \resumeItem{Recipient of 2023 Undergraduate Research Opportunities Award}
+      % \resumeItemListEnd      
+    %\\ {\textbf{Leadership}: TMU Algorithms Coding Club Events Executive}
+  \resumeSubHeadingListEnd
+
+
+
+%-----------EXPERIENCE-----------
+\section{\textbf{Experience}}
+  
+  \resumeSubHeadingListStart
+    \resumeSubheading
+      {Software Engineering Intern}{\textbf{May 2025 - December 2025}}
+      {IBM}{Toronto, ON} 
+      \resumeItemListStart        
+        \resumeItem{Reduced manual time needed to complete business process flows from \textbf{111 minutes to 5 minutes} by developing an agentic workflow using the Browser Use library for web agents and Chainlit for a chatbot interface to query tasks.}
+        % \resumeItem{Ingested business document data using \textbf{AWS Bedrock} Knowledge Base and S3 to consolidate tasks with a task agent, structured and validated output with Pydantic for consistent agent behavior.}
+
+        \resumeItem{Reduced LLM latency from \textbf{800ms to 100ms} by deploying a pruned Mistral model on a private cloud server for a client-facing project and fine-tuning it on outputs from the previous GPT-4o implementation.}
+        \resumeItem{Automated \textbf{100+ ERP use cases} and eliminated the need for custom integrations by building a scalable AI workflow platform that leveraged agents to retrieve instructions from AWS Bedrock Knowledge Base and S3.}
+        \resumeItem{Built and demoed to clients an agentic workflow to automate Oracle use cases, deployed on AWS AppRunner for production and packaged into a standalone app using PyInstaller and Electron.js for internal distribution.}
+      \resumeItemListEnd
+
+
+    \resumeSubheading
+      {Research Assistant Intern}{\textbf{January 2024 - April 2025}}
+      {Laboratory For Translational Medicine, Toronto Metropolitan University}{Toronto, ON}
+      \resumeItemListStart
+          \resumeItem{Developed a novel attention-based convolutional auto-encoder to detect needle insertions in 3D prostate ultrasound images, achieving \textbf{97\% detection accuracy} using a dataset of over \textbf{10,000 real-patient images}.}                    
+                    
+          \resumeItem{Optimized post-processing with DBSCAN clustering, improving needle recovery from \textbf{85\% to 99\%}, and collaborated with clinicians to ensure model reliability and maintain data confidentiality.}
+
+        \resumeItem{Created a machine learning pipeline and implemented patient data preprocessing techniques by applying U-Net-based segmentation methods from medical imaging research, streamlining data processing and automating needle detection.}
+
+      \resumeItemListEnd
+
+    \resumeSubheading{Software Engineering Intern}{\textbf{May 2023 - December 2023}}{Laboratory For Translational Medicine, Toronto Metropolitan University}{Toronto, ON}
+      \resumeItemListStart
+      \resumeItem{Implemented and published an \textbf{open-source} extension on the 3D Slicer medical image analysis platform to visualize the motion tracking of a region of interest across a sequence of medical images.}
+      \resumeItem{Refactored VTK data sequence node handling, reducing image loading times from \textbf{30 seconds to 8 seconds}, and removing unused background data nodes after input data removal to maintain optimal application performance.}
+      % \resumeItem{Built a computer vision pipeline using YOLOv5 to automate the encapsulation of C. elegans worms, achieving 95\% detection precision and reducing manual screening time by $\sim$2 hours per experiment}
+      % \resumeItem{Automated the encapsulation of C. elegans worms with a computer vision pipeline using YOLOv5, achieving 95\% detection precision and reducing manual screening time by $\sim$2 hours per experiment}
+      % \resumeItem{Minimized manual effort by $\sim$2 hours and achieved 95\% detection precision by creating an automated C. elegans encapsulation pipeline by training an object detection YOLOv5 algorithm on a custom labeled dataset.}
+      % \resumeItem{Minimized manual effort by $\sim$2 hours per experiment and achieved \textbf{95\%} precision by creating an automated encapsulation pipeline using a YOLOv5 model trained on a custom labeled dataset.}
+      \resumeItem{Minimized manual effort by $\sim$2 hours per experiment and achieved 95\% precision by engineering an automated encapsulation pipeline using a YOLOv5 model trained on a custom labeled dataset.}
+      % \resumeItem{Built a core interface feature enabling researchers to manage and display correct slice orientations in image stacks.}
+
+
+
+        
+        \resumeItemListEnd
+    \resumeSubHeadingListEnd
+ 
+%-----------PROJECTS-----------
+
+\section{\textbf{Projects}}
+\resumeSubHeadingListStart
+
+    \resumeProjectHeading
+        {\textbf{Road Quality Dashboard} $|$ \emph{Python, TypeScript, React, FastAPI, PostGIS, YOLOv8}}{}
+        \resumeItemListStart
+            \resumeItem{Developed a production-grade geospatial platform to automate road condition scoring (PCI) using \textbf{YOLOv8} for distress detection and \textbf{PostGIS} for spatial data management across large-scale road networks.}
+            \resumeItem{Architected a high-performance vector tile rendering pipeline using \textbf{Tippecanoe} and \textbf{PMTiles}, enabling lag-free visualization of road segments on an interactive \textbf{MapLibre} frontend.}
+            \resumeItem{Engineered an event-driven processing pipeline using \textbf{Celery} and \textbf{Redis} to orchestrate asynchronous object detection tasks, allowing users to track analysis progress in real-time.}
+        \resumeItemListEnd
+
+
+    \resumeProjectHeading
+        {\textbf{Full-Stack Painting Recommender Platform} $|$ React.js, Express, Node.js, MongoDB, Redis, ChromaDB}{}
+        \resumeItemListStart
+
+
+            \resumeItem{Developed and deployed a web app where users view paintings one at a time, like or skip them, receive recommendations based on liked paintings, and generate AI-created versions using Google's Imagen model.}
+
+            \resumeItem{Implemented a recommender system using ChromaDB to personalize suggestions per user session, storing liked paintings in Redis and enforcing session-specific rate limits for API calls.}
+            
+            
+        \resumeItemListEnd
+
+
+
+\resumeSubHeadingListEnd
+ %-----------PROGRAMMING SKILLS-----------
+\section{\textbf{Skills}}
+ \begin{itemize}[leftmargin=0.01in, label={}]
+    \small{\item{
+        
+        
+        \textbf{Languages}: Python, JavaScript, Java, C, SQL, Bash \\
+        
+        \textbf{Frameworks \& Libraries}: Flask, Node.js, Transformers, AutoGen, Express.js, React.js, Spring, Electron.js, YOLOv5 \\
+        
+        \textbf{Technologies \& Tools}: Claude Code, Cursor, Git, AWS, Unix/Linux, Docker, Redis, Postman, Maven}}
+
+ \end{itemize}
+
+
+\end{document}
