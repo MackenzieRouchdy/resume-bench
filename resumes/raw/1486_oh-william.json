@@ -1,0 +1,97 @@
+{
+  "Info": {
+    "name": "William Oh",
+    "label": "Undergraduate Student",
+    "image": "",
+    "email": "[email redacted]",
+    "phone": "[redacted]",
+    "summary": "Junior at Princeton University studying Applied Mathematics & Computer Science",
+    "location": {
+      "city": "Princeton",
+      "countryCode": "US",
+      "region": "New Jersey"
+    },
+    "profiles": [
+      {
+        "network": "LinkedIn",
+        "username": "williamhoh",
+        "url": "https://linkedin.com/in/williamhoh"
+      }
+    ]
+  },
+    "education": [
+    {
+      "institution": "Princeton University",
+      "location": "Princeton, NJ",
+      "url": "https://orfe.princeton.edu/",
+      "area": "Operations Research and Financial Engineering",
+      "minors": ["Computer Science", "Mathematics"],
+      "studyType": "Bachelor of Science in Engineering",
+      "startDate": "2023-09",
+      "endDate": "2027-05",
+      "GPA": "3.984/4"
+    }
+  ],
+    "awards": [
+    {
+      "title": "Shapiro Prize for Academic Excellence",
+      "date": "2024",
+      "awarder": "Princeton University ",
+      "summary": "Top 3% of academic performance in class"
+    }
+  ],
+  "industry_experience": [
+    {
+      "name": "JPMorganChase",
+      "position": "Data & Analytics Research Intern",
+      "url": "https://www.jpmorganchase.com/",
+      "startDate": "2025-06",
+      "endDate": "2025-08",
+      "summary": "Building data infrastructure for ML Ops"
+    }
+  ],
+  "research_experience": [
+    {
+      "name": "Niehaus Center for Globalization and Governance",
+      "position": "Undergraduate Researcher",
+      "url": "https://niehaus.princeton.edu/",
+      "startDate": "2024-09",
+      "endDate": "2025-05",
+      "summary": "Built more efficient querying tools for economic research"
+    },
+    {
+      "name": "Ludwig Cancer Institute",
+      "position": "Research Intern",
+      "url": "https://ludwigcancer.princeton.edu/news/2024/ludwig-princeton-summer-internship-kicks",
+      "startDate": "2024-06",
+      "endDate": "2024-08",
+      "summary": "Uncovered links between diet and cancer metastasis @ the Tissue Morphodynamics Lab"
+    },
+    {
+      "name": "FOXG1 Center for Research @ University at Buffalo",
+      "position": "Research Intern",
+      "url": "https://foxg1center.org/",
+      "startDate": "2023-06",
+      "endDate": "2023-08",
+      "summary": "Investigated the role of FOXG1 in neurodevelopmental disorders"
+    },
+    {
+      "name": "Photodynamic Therapy Center @ Roswell Park Cancer Institute",
+      "position": "Research Intern",
+      "url": "https://www.roswellpark.org/cancer-care/treatments/photodynamic-therapy",
+      "startDate": "2022-06",
+      "endDate": "2022-08",
+      "summary": "Studied the effects of photodynamic therapy on cancer cells"
+    }
+  ],
+  "volunteer": [
+    {
+      "organization": "Princeton Medical Center",
+      "location": "Princeton, NJ",
+      "position": "Emergency Room Care Ambassador",
+      "startDate": "2024-01",
+      "endDate": "2024-09",
+      "summary": "Volunteer in the Princeton Medical Center Emergency Department"
+    }
+  ]
+}

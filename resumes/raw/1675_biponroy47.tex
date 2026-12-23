@@ -1,0 +1,192 @@
+\documentclass[a4paper,11pt]{article}
+\usepackage{latexsym}
+\usepackage[empty]{fullpage}
+\usepackage{titlesec}
+\usepackage[usenames,dvipsnames]{color}
+\usepackage{verbatim}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+\usepackage{fancyhdr}
+\usepackage[english]{babel}
+\usepackage{tabularx}
+\usepackage{multicol}
+\setlength{\multicolsep}{-3.0pt}
+\setlength{\columnsep}{-1pt}
+\input{glyphtounicode}
+
+%----------FONT OPTIONS----------
+\usepackage[sfdefault]{roboto}
+% \usepackage{mathptmx}
+% \usepackage{tgpagella}
+% \usepackage{tgpagella,eulervm}
+% \usepackage{libertine}
+% \usepackage{notomath}
+
+% \usepackage{lmodern}
+% \renewcommand{\familydefault}{\sfdefault}  % Set to sans-serif (lmss)
+
+% \usepackage{helvet}
+% \renewcommand{\familydefault}{\sfdefault}  % Set to sans-serif (phv)
+
+% \usepackage{tgheros}  % Load TeX Gyre Heros font package
+% \renewcommand{\familydefault}{\sfdefault}  % Set to sans-serif (qhv)
+
+\pagestyle{fancy}
+\fancyhf{} % clear all header and footer fields
+\fancyfoot{}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+
+% Adjust margins
+\addtolength{\oddsidemargin}{-0.6in}
+\addtolength{\evensidemargin}{-0.5in}
+\addtolength{\textwidth}{1.20in}
+\addtolength{\topmargin}{-.5in}
+\addtolength{\textheight}{1.5in}
+
+\urlstyle{same}
+
+\raggedbottom
+\raggedright
+\setlength{\tabcolsep}{0in}
+
+% Sections formatting
+\titleformat{\section}{
+  \vspace{-4pt}\raggedright\Large\bfseries
+}{}{0em}{}[\color{black}\titlerule \vspace{-6pt}]
+
+% Ensure that generated PDF is machine readable/ATS parsable
+\pdfgentounicode=1
+
+% Custom commands
+\newcommand{\resumeItem}[1]{
+  \item\small{
+    {#1 \vspace{-1.5pt}}
+  }
+}
+
+\newcommand{\resumeSubheading}[4]{
+  \vspace{-0pt}\item
+    \begin{tabular*}{1.0\textwidth}[t]{l@{\extracolsep{\fill}}r}
+      {\large{#1}} & {\small #2} \\
+      {#3} & {\small #4} \\
+    \end{tabular*}\vspace{-8pt}
+}
+
+\newcommand{\resumeSubSubheading}[2]{
+    \item
+    \begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
+      \textit{\small#1} & \textit{\small #2} \\
+    \end{tabular*}\vspace{-6pt}
+}
+
+\newcommand{\resumeProjectHeading}[2]{
+    \item
+    \begin{tabular*}{1.001\textwidth}{l@{\extracolsep{\fill}}r}
+      \small#1 & \textbf{\small #2}\\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeSubItem}[1]{\resumeItem{#1}\vspace{-4pt}}
+
+\renewcommand\labelitemi{$\vcenter{\hbox{\tiny$\bullet$}}$}
+\renewcommand\labelitemii{$\vcenter{\hbox{\tiny$\bullet$}}$}
+
+\newcommand{\resumeSubHeadingListStart}{\begin{itemize}[leftmargin=0.0in, label={}]}
+\newcommand{\resumeSubHeadingListEnd}{\end{itemize}\vspace{-10pt}}
+\newcommand{\resumeItemListStart}{\begin{itemize}}
+\newcommand{\resumeItemListEnd}{\end{itemize}\vspace{-5pt}}
+
+%-------------------------------------------
+%%%%%%  RESUME STARTS HERE  %%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+\begin{document}
+
+%----------HEADING----------
+
+\begin{center}
+  {\textcolor{NavyBlue}{\textbf{\fontsize{28}{32}\selectfont Bipon Roy}}}\\[8pt]
+  [email redacted] \enspace\textbullet\enspace [phone redacted] \enspace\textbullet\enspace Toronto, Ontario\\[0pt]
+  github.com/biponroy47 \enspace\textbullet\enspace linkedin.com/in/biponroy \enspace\textbullet\enspace biponroy.com
+\end{center}
+
+   %-----------EXPERIENCE-----------
+\section{Experience}
+  \resumeSubHeadingListStart
+  \resumeSubheading
+  {\textbf{Ontario Power Generation}}{May. 2025 -- Current}
+  {\textit{Software Engineer Intern (Computing Enhancements)}}{Pickering, Ontario}
+  \resumeItemListStart
+    \resumeItem{Developed a custom \textbf{Python} automation tool with a \textbf{Tkinter}-based GUI to parse and consolidate invoices from multiple sources into a single dynamic summary file, eliminating manual cross-referencing and saved project leaders several hours each week in project cost tracking.}
+    \resumeItem{Engineered a \textbf{Python} automation script to extract and filter project-specific purchase order data directly using \textbf{ODBC API} for \textbf{SQL Server}, streamlining multi-source data aggregation and improving financial reporting accuracy.}
+    \resumeItem{Authored a diagnostic \textbf{Python} utility to identify and flag corrupted files causing Windows network drive execution errors, reducing more than \textbf{10+} hours of manual QA testing and improving system reliability.}
+    \resumeItem{Oversaw the financial approval workflow for more than \textbf{\$20M} in invoices across major project installations, ensuring cost accuracy, vendor compliance, and timely reconciliation between purchase orders, invoices, and forecasts.}
+    \resumeItem{Led the initiation and planning phases for the replacement of a mission-critical Gamma Detection System, including drafting the Project Charter, Business Case, and executive pitch that secured \textbf{\$2.5M} in funding.}
+    \resumeItemListEnd
+
+    \resumeSubheading
+      {\textbf{Jennifer Kominek Interior Design}}{May 2023 -- Sept. 2023}
+      {\textit{Front-End Developer Intern}}{Toronto, Ontario}
+    \resumeItemListStart
+      \resumeItem{Spearheaded the development of the company website from concept to launch using \textbf{React.js}, resulting in a \textbf{90\%} increase in site viewership and a \textbf{2-minute} extension in audience retention}
+      \resumeItem{Leveraged advanced \textbf{Google SEO} practices alongside \textbf{JavaScript} frameworks including \textbf{PhotoSwipe}, \textbf{Isotope}, and \textbf{Bootstrap} to enhance photo handling and layout specifications}
+      \resumeItem{Optimized images with editing tools and implemented lazy loading with compression techniques, reducing data retrieval times by \textbf{50-200ms} while maintaining high resolution and clarity}
+    \resumeItemListEnd
+  \resumeSubHeadingListEnd
+  
+   %-----------SKILLS-----------
+\section{Skills}
+ \vspace{0pt}
+ \begin{itemize}[leftmargin=0.5cm, label={}]
+    \small{\item
+     {\textbf{Coding Languages}}{: Java, JavaScript, HTML/CSS, PHP, SQL, Python, C/C++} \\
+     {\textbf{Libraries \& Frameworks}}{: React.js, React Native Node.js, Express.js, TensorFlow, OpenCV, JQuery, Axios, REST API, Mongoose, Docker, Bootstrap, Isotope.js, Three.js \\
+     {\textbf{Developer Tools}}{: Visual Studio Code, Git, Xcode, BASH/ZSH, Powershell, NPM, MongoDB, MySQL, Supabase, ESLint, Nodemon, Postman, SDK, SWT, QT, Vim} \\
+    }}
+ \end{itemize}
+
+%-----------EDUCATION-----------
+\section{Education}
+  \resumeSubHeadingListStart
+    \resumeSubheading
+      {\textbf{Western University}}{Sept. 2020 -- Dec. 2026}
+      {\textit{Bachelor of Science, Computer Science}}{}
+    \begin{itemize}[leftmargin=0.5cm, label={}]
+    \vspace{-7pt}
+    \item{\resumeItem{{\textbf{Notable Courses: }}Data Structures \& Algorithms, Operating Systems, Databases, Artificial Intelligence, Compilers}}
+    \end{itemize}
+  \resumeSubHeadingListEnd
+
+%-----------PROJECTS-----------
+\section{Projects}
+  \resumeSubHeadingListStart
+  
+    \resumeSubheading
+      {\textbf{Machine Learning Golf Swing Visualizer}}{}{}{}
+      \vspace{-17pt}
+    \resumeItemListStart
+      \resumeItem{Configured \textbf{TensorFlow} \textbf{MoveNet}, \textbf{PoseNet}, and \textbf{BlazePose} models using \textbf{MediaPipe} for  video tracking, predictions, and for side-by-side machine learning model comparison}
+      \resumeItem{Built and rigged a custom 3D human model using Blender and animated predicted movements using \textbf{Three.js}}
+      \resumeItem{Implemented \textbf{WebGL} optimizations and reduced input frame resolution for increased prediction speeds}
+    \resumeItemListEnd
+
+    \resumeSubheading
+      {\textbf{Emergency Alerts Monitor}}{}{}{}
+      \vspace{-17pt}
+    \resumeItemListStart
+    \resumeItem{Developed an Android safety app using \textbf{Kotlin} and \textbf{Android Studio} to track and display real-time public emergencies, health hazards, and dangerous activities in local regions}
+      \resumeItem{Configured BeautifulSoup, a \textbf{Python} web scraper to extract information from live feeds and used the Android Development Kit to simulate pre-deployment testing for different hardware and operating systems}
+    \resumeItemListEnd
+
+    \resumeSubheading
+      {\textbf{Arduino Mars Rover}}{}{}{}
+      \vspace{-17pt}
+    \resumeItemListStart
+      \resumeItem{Soldered a custom \textbf{PCB} using \textbf{Arduino Nano} and 2x \textbf{L293D} motor driver chips to manage power and logic }
+      \resumeItem{Modified custom IR remote codes to implement motor drive logic and halt function to bypass built in repeat signal}
+    \resumeItemListEnd
+
+    
+  \resumeSubHeadingListEnd
+
+\end{document}

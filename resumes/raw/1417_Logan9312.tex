@@ -1,0 +1,233 @@
+%-------------------------
+% Resume in Latex
+% Author : Jake Gutierrez
+% License : MIT
+%------------------------
+
+\documentclass[letterpaper,11pt]{article}
+
+\usepackage[T1]{fontenc}
+\usepackage{tgpagella} % or any other font family that supports the shape
+\usepackage{microtype}
+\usepackage{latexsym}
+\usepackage[empty]{fullpage}
+\usepackage{titlesec}
+\usepackage{marvosym}
+\usepackage[usenames,dvipsnames]{color}
+\usepackage{verbatim}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+\usepackage{fancyhdr}
+\usepackage[english]{babel}
+\usepackage{tabularx}
+\usepackage{fontawesome}
+\usepackage{svg}
+
+% NEW: Needed for inserting images (SVG, PNG, PDF)
+\usepackage{graphicx}
+
+%----------FONT OPTIONS----------
+% (Comment out what you aren't using)
+\usepackage[sfdefault]{FiraSans}
+% \usepackage[sfdefault]{roboto}
+% \usepackage[sfdefault]{noto-sans}
+% \usepackage[default]{sourcesanspro}
+
+% \usepackage{CormorantGaramond}
+% \usepackage{charter}
+
+\hypersetup{
+  colorlinks=true,
+  linkcolor=blue, % color of internal links
+  urlcolor=blue   % color of external links
+}
+
+\pagestyle{fancy}
+\fancyhf{} % clear all header and footer fields
+\fancyfoot{}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+
+% Adjust margins
+\setlength{\footskip}{4.08003pt}
+\addtolength{\oddsidemargin}{-0.5in}
+\addtolength{\evensidemargin}{-0.5in}
+\addtolength{\textwidth}{1in}
+\addtolength{\topmargin}{-.5in}
+\addtolength{\textheight}{1.0in}
+
+\urlstyle{same}
+
+\raggedbottom
+\raggedright
+\setlength{\tabcolsep}{0in}
+
+% Sections formatting
+\titleformat{\section}{
+  \vspace{-4pt}\scshape\raggedright\large
+}{}{0em}{}[\color{black}\titlerule \vspace{-5pt}]
+
+% Ensure pdfLaTeX output is machine readable; XeTeX provides Unicode maps natively.
+\ifdefined\pdfgentounicode
+  \input{glyphtounicode}
+  \pdfgentounicode=1
+\fi
+
+%-------------------------
+% Custom commands
+\newcommand{\resumeItem}[1]{
+\item\small{
+    {#1 \vspace{-2pt}}
+  }
+}
+
+\newcommand{\resumeSubheading}[4]{
+  \vspace{-2pt}
+\item
+  \begin{tabular*}{0.97\textwidth}[t]{l@{\extracolsep{\fill}}r}
+    \textbf{#1} & #2 \\
+    \textit{\small#3} & \textit{\small #4} \\
+  \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeSubheadingWithNote}[5]{
+  \vspace{-2pt}
+\item
+  \begin{tabular*}{0.97\textwidth}[t]{l@{\extracolsep{\fill}}r}
+    \textbf{#1} & #2 \\
+    \textit{\small#3} & \textit{\small #4} \\
+    \multicolumn{2}{l}{\small #5} \\
+  \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeSubSubheading}[2]{
+\item
+  \begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
+    \textit{\small#1} & \textit{\small #2} \\
+  \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeProjectHeading}[2]{
+\item
+  \begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
+    \small#1 & #2 \\
+  \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeSubItem}[1]{\resumeItem{#1}\vspace{-4pt}}
+
+\renewcommand\labelitemii{$\vcenter{\hbox{\tiny$\bullet$}}$}
+
+\newcommand{\resumeSubHeadingListStart}{
+\begin{itemize}[leftmargin=0.15in, label={}]}
+    \newcommand{\resumeSubHeadingListEnd}{
+\end{itemize}}
+\newcommand{\resumeItemListStart}{
+\begin{itemize}}
+    \newcommand{\resumeItemListEnd}{
+\end{itemize}\vspace{-5pt}}
+
+%-------------------------------------------
+%%%%%%  RESUME STARTS HERE  %%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+\begin{document}
+
+%----------HEADING----------
+\begin{center}
+  \textbf{\Huge \scshape Logan Travis} \\ \vspace{1pt}
+  \small
+  \href{mailto:[email redacted]}{\underline{[email redacted]}} $|$
+  \href{https://www.linkedin.com/in/logantravis/}{\underline{LinkedIn}} $|$
+  \href{https://github.com/Logan9312}{\underline{GitHub}} $|$
+  \href{https://ltravis.ca/}{\underline{Portfolio}}
+\end{center}
+
+%-----------EXPERIENCE-----------
+\section{Experience}
+\resumeSubHeadingListStart
+
+\resumeSubheading
+{Software Engineer}{May 2026 -- Present}
+{Jobber}{Edmonton, AB}
+\resumeItemListStart
+\resumeItem{Designed multi-supplier support across the backend and frontend. Isolated catalog search indexes and imports, and migrated supplier and catalog identifiers.}
+\resumeItem{Built data models and GraphQL APIs for a reusable catalog of materials, labour, and services, with supplier synchronization, saved component pricing, and access controls for internal costs.}
+\resumeItem{Added account-specific supplier prices to search, quotes, and product details, with shared pricing logic across Rails and React.}
+\resumeItemListEnd
+
+\resumeSubheading
+{Software Engineer Intern}{May 2025 -- May 2026}
+{Jobber}{Edmonton, AB}
+\resumeItemListStart
+\resumeItem{Built catalog search and quoting features in Rails, React, TypeScript, and GraphQL for The Home Depot integration, covering \textbf{4M+ products} across \textbf{2,000+ stores}.}
+\resumeItem{Helped cut catalog reindexing from \textbf{6+ hours to 45 minutes} with parallel Sidekiq jobs.}
+\resumeItem{Built the Home Depot pricing service with batched GraphQL queries and Apollo caching for asynchronous price loading.}
+\resumeItem{Migrated React islands embedded in Rails views to a React single-page application.}
+\resumeItem{Coordinated and implemented cross-team refactors across quoting and scheduling in Jobber's monolith.}
+\resumeItemListEnd
+
+\resumeSubheading
+{Software Developer Intern}{May 2024 -- May 2025}
+{Activision}{Vancouver, BC}
+\resumeItemListStart
+\resumeItem{Owned the \textbf{Top 250 Leaderboards} and \textbf{CoD League Hub} for ranked play in Call of Duty: Black Ops 6.}
+\resumeItem{Built React leaderboard and combat-record UI in a stripped-down PS5/Xbox browser, using memoization, lazy loading, and CDN caching within shared game memory.}
+\resumeItem{Designed, built, and shipped a Java/Discord4J player-stats bot for a \textbf{650k+ user} community, with rate limiting and shard scaling.}
+\resumeItemListEnd
+
+\resumeSubheading
+{Full-Stack Developer}{May 2023 -- May 2024}
+{Freelance}{Remote}
+\resumeItemListStart
+\resumeItem{Built Vanquished's \href{https://shop.vanquished.gg}{store} for \textbf{10,000+ community members} with SvelteKit, Go, and PostgreSQL.}
+\resumeItem{Built Go/PostgreSQL applications for multiple clients, including Stripe payments, Discord OAuth login, and virtual currency purchase tracking.}
+\resumeItemListEnd
+
+\resumeSubheading
+{Chamber Platform Coordinator}{October 2021 -- May 2024}
+{Alberta Chambers of Commerce}{Edmonton, AB}
+\resumeItemListStart
+\resumeItem{Supported Alberta businesses and local chambers with CRM and marketplace onboarding and troubleshooting.}
+\resumeItemListEnd
+\resumeSubHeadingListEnd
+
+%-----------PROJECTS-----------
+\section{Projects}
+\resumeSubHeadingListStart
+
+\resumeProjectHeading
+{\textbf{Prize Bot} $|$ \emph{Go, PostgreSQL, AWS, Stripe, SvelteKit} $|$ \href{https://www.prizebot.dev/}{Website}} {}
+\resumeItemListStart
+\resumeItem{Built and scaled a Go Discord bot for auctions and giveaways, deployed in \textbf{1,500+ servers} with a combined membership of \textbf{500,000}.}
+\resumeItem{Built a SvelteKit dashboard for bot settings and added Stripe subscription billing.}
+\resumeItemListEnd
+
+\resumeProjectHeading
+{\textbf{Gazprea Compiler} $|$ \emph{C++, LLVM, MLIR, ANTLR4} $|$ \href{https://cmput415.github.io/415-docs/gazprea/}{Specs}}{}
+\resumeItemListStart
+\resumeItem{Built a C++ compiler from scratch with ANTLR4 and LLVM/MLIR, supporting type inference and 2D arrays.}
+\resumeItem{Built a second compiler targeting x86, ARM, and RISC-V assembly.}
+\resumeItemListEnd
+
+\resumeSubHeadingListEnd
+
+%-----------PROGRAMMING SKILLS-----------
+\section{Technical Skills}
+\begin{itemize}[leftmargin=0.15in, label={}]
+    \small{
+    \item{
+        \textbf{Languages}{: Ruby, TypeScript, Go, Rust, C/C++, Python, Java, JavaScript, SQL} \\
+        \textbf{Frameworks}{: Rails, React, GraphQL, Apollo, SvelteKit, Next.js, Node.js, LLVM/MLIR, ANTLR4} \\
+        \textbf{Data \& Tools}{: PostgreSQL, OpenSearch, Sidekiq, GitHub Actions, Jenkins, AWS}
+    }}
+\end{itemize}
+
+%-----------EDUCATION-----------
+\section{Education}
+\resumeSubHeadingListStart
+\resumeSubheading
+{University of Alberta}{Edmonton, Alberta}
+{Bachelor of Science in Computer Science with Specialization}{September 2020 -- December 2025}
+\resumeSubHeadingListEnd
+
+\end{document}

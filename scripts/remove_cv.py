@@ -66,6 +66,11 @@ def main() -> int:
         for tr in entry.get("tracks") or []:
             track_counts[tr] = track_counts.get(tr, 0) + 1
 
+    region_counts = {}
+    for entry in kept:
+        if entry.get("region"):
+            region_counts[entry["region"]] = region_counts.get(entry["region"], 0) + 1
+
     manifest["total"] = len(kept)
     manifest["counts_by_format"] = counts
     if level_counts:
@@ -75,6 +80,8 @@ def main() -> int:
         }
     if track_counts:
         manifest["counts_by_track"] = dict(sorted(track_counts.items(), key=lambda kv: -kv[1]))
+    if region_counts:
+        manifest["counts_by_region"] = region_counts
     manifest["resumes"] = kept
     MANIFEST_PATH.write_text(json.dumps(manifest, indent=2) + "\n", encoding="utf-8")
 

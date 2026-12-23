@@ -1,0 +1,266 @@
+% !TEX program = xelatex
+
+\documentclass{chicv}
+
+% optionally suppress printing the page number
+\pagenumbering{gobble}
+
+\begin{document}
+
+%% basic personal info
+\name{Faye Nie}
+\begin{basicinfo}
+  \info{\email{[redacted]}}
+  % \info{\email{[redacted]}}
+  % \info{\homepage{fannie.github.io}[https://fannie1208.github.io/]}
+  \info{\github{fannie1208}[https://github.com/fannie1208]}
+  \info{\linkedinsquare{fan-nie}[https://www.linkedin.com/in/fan-nie-677b4b268/]}
+  %\info{\phone{[redacted]}}
+\end{basicinfo}
+
+\section{Professional Summary}
+Graduate student at Stanford with a specialization in \textbf{AI/ML}, 
+% focusing on building production-ready machine learning models and data pipelines. Passionate about applying ML solutions to enhance global e-commerce platforms, improve user experiences, and drive innovation. Skilled in implementing scalable solutions using Python, PyTorch, SQL, and big data technologies. 
+% with a strong focus on \textbf{Generative AI}, \textbf{Large Language Models} and \textbf{Data-centric AI}. 
+with a strong focus on \textbf{Generative AI}, \textbf{Large Language Models} and \textbf{Reinforcement Learning}.
+Skilled in designing, implementing, and optimizing AI models using \textbf{Python} and \textbf{PyTorch}. 
+% Passionate about applying technical skills to develop trading algorithms and financial solutions.
+% Experienced with solving real-world problems with \textbf{large-scale data} and ML algorithms. 
+% Experienced with Transformers, model quantizations and large model inference and training.
+% Passionate about contributing to scalable and production-ready models.
+Experienced with foundation models finetuning and inference.
+% Passionate about contributing to applied research in foundation models and next-generation self-driving systems.
+% Strong background in \textbf{NLP} and \textbf{Reinforcement Learning}.
+% Developed algorithms for \textbf{self-driving cars} and published to conferences.
+% Experienced with multiple programming languages and contributing research communities.
+% Experiences with \textbf{deep learning models}, \textbf{distributed training} and \textbf{Linux system programming}.
+% Eager to contribute to building the next generation of intelligent systems through exploratory and impactful research projects.
+% Passionate about cutting-edge research in Google and leading to a publication.
+
+\section{Education}
+\cventry{Stanford University}
+{Sep 2024 -- May 2026 (Expected)}
+[Master in Electrical Engineering (AI Track)]
+[Palo Alto, USA]
+\begin{itemize}
+	\item Relevant Coursework: CS221 (Artificial Intelligence), CS224W (Machine Learning with Graphs)
+\end{itemize}
+
+\cventry{Shanghai Jiao Tong University}
+{Sep 2020 -- Jun 2024}
+[B.Eng in Computer Science and Technology (IEEE Honor Class)]
+[Shanghai, China]
+\begin{itemize}
+	\item GPA 92.79/100, Rank 2/122
+	\item A+ Courses: Linear Algebra, Statistics, Natural Language Processing, Computer Vision, Artificial Intelligence, Computer Architecture, Computer Networks, Operating Systems and 18 others
+	%\item Awards: Excellent Graduate (Top 5\%), Undergraduate Excellence Scholarship (Top 1\%), Science and Technology Innovation Scholarship (Top 1\%), Outstanding Student Leader
+\end{itemize}
+
+\cventry{École Polytechnique Fédérale de Lausanne (EPFL)}
+  {Feb 2023 -- Jul 2023}
+  [Exchange Student of Computer Science]
+  [Lausanne, Switzerland]
+  \begin{itemize}
+  	\item Courses: Database System (6.0/6.0), Machine Learning (6.0/6.0), Data Visualization (6.0/6.0)
+  \end{itemize}
+
+\section{Publication}
+
+
+\begin{compactlist}
+	\item (* means equal contribution)
+	\item 1. \textbf{F. Nie}, X. Hou, S. Lin, J. Zou, H. Yao, L. Zhang. \textbf{FactTest: Factuality Testing in Large Language Models with Finite-Sample and Distribution-Free Guarantees.} \textit{arXiv preprint arXiv:2411.02603, 2024.}
+	
+	\item 2. Z. Li, \textbf{F. Nie}, Q. Sun, F. Da, H. Zhao. \textbf{Uncertainty-Aware Decision Transformer for Stochastic Driving Environments.} \textit{arXiv preprint arXiv:2309.16397, 2023.}
+	 \textbf{(CoRL  2024 Oral)}.
+	
+	\item 3. Z. Li*, \textbf{F. Nie*}, Q. Sun, F. Da, H. Zhao. \textbf{Boosting Offline Reinforcement Learning for Autonomous Driving with Hierarchical Latent Skills}. \textit{arXiv preprint arXiv:2309.13614}. \textbf{(ICRA  2024 Oral)}.
+	
+	\item 4. Q. Wu, \textbf{F. Nie}, C. Yang, J. Yan. \textbf{Learning Divergence Feilds for Generalization with Data Geometries}. \textbf{(ICML 2024)}.
+	
+	\item 5.  Q. Wu, \textbf{F. Nie}, C. Yang, T. Bao, J. Yan. \textbf{Graph Out-of-Distribution Generalization via Causal Intervention}. \textit{The ACM Web Conference} \textbf{(WWW  2024 Oral)}.
+	
+	%\item 5. Q. Wu, C. Yang, K. Zeng, \textbf{F. Nie}, M. Bronstein, J. Yan. \textbf{Advective diffusion transformers for topological generalization in graph learning}. \textit{arXiv preprint arXiv:2310.06417. (Submitted to ICML’24)}
+	
+	\item 6. Q. Wu, W. Zhao, C. Yang, H. Zhang, \textbf{F. Nie}, H. Jiang, Y. Bian, J. Yan. \textbf{Simplifying and Empowering Transformers for Large-graph Representations}.  \textbf{(NeurIPS  2023)}.
+	
+	\item 7. Z. Li, Q. Wu, \textbf{F. Nie}, J. Yan. \textbf{Graphde: A Generative Framework for Debiased Learning and Out-of-distribution Detection on Graphs}. \textit{In Advances in Neural Information Processing Systems} \textbf{(NeurIPS  2022)}.
+\end{compactlist}
+
+
+\section{Research Experience}
+
+\cventry{Factuality Testing in Large Language Models}
+{May 2024 -- Oct 2024}
+[Submitted to ICLR2025; the First Author]
+[Rutgers]
+
+\begin{itemize}
+	\item Proposed a statistical framework via hypothesis testing to evaluate whether an LLM can confidently provide correct answers to given questions with high-probability correctness guarantees.
+	\item Designed a hypothesis test using Neyman-Pearson classification and leverage uncertainty quantification to control Type I errors, allowing the model to refrain from answering questions when uncertainty is high, improving generation accuracy by over 40\% in QA and multiple-choice benchmarks.
+\end{itemize}
+
+\cventry{Whitening-based Data Attribution and Data Selection}
+{July 2024 -- Present}
+[In Submission to CVPR2025; the Co-First Author]
+[VITA, EPFL]
+
+\begin{itemize}
+	\item Proposed a gradient-based data attribution algorithm with whitening matrix and cosine similarity.
+	\item Designed and implement an importance-weighted data selection algorithm leveraging attribution scores to select a subset of data that closely matches the target domain’s distribution from large-scale datasets.
+	\item Evaluated our proposed method on motion prediction, instruction-tuning and image classification datasets and had SOTA performance. Outperformed models trained on all data with only 5\% or 20\% data used.
+	%\item Proposed the use of importance weights to emphasize the most significant selected data samples, leading to enhanced performance in downstream trajectory prediction.
+	\item Accelerated training using PyTorch Lightning for distributed training and faster prototyping.
+\end{itemize}
+
+
+\cventry{Uncertainty-Aware Decision Transformer for Driving Environments}
+{Mar 2023 -- Nov 2023}
+[Full paper accepted by CoRL'24; the Second Author]
+[MARSLab, THU]
+
+\begin{itemize}
+	\item Presented an uncertainty-aware decision transformer (DT) for a stochastic driving environment; estimated state uncertainties by the conditional mutual information and learned to perform aggressively or cautiously based on uncertainty levels.
+	\item Designed, developed, and experimented with the GPT-based models and training pipelines; conducted 15+ experiments (e.g. planning performance, uncertainty calibration) and visualized robust and exceptional performance of UNREST across diverse driving scenarios; drafted the paper.
+	\item Outperformed state-of-the-art baseline (SPLT) significantly by 11.5\% in terms of driving score.
+\end{itemize}
+
+\cventry{Skill-Based Offline Motion Planning}
+{Dec 2022 -- Sep 2023}
+[Full paper accepted by ICRA'24; the Co-First Author]
+[MARSLab, THU]
+
+\begin{itemize}
+	\item Introduced a novel skill-based framework enhancing offline Reinforcement Learning to overcome the challenge of long-horizon planning in driving environments.
+	\item Employed a two-branch VAE to extract driving skills and visualized them by T-SNE to prove the effectiveness; Conducted motion planning in the CARLA simulator; Drafted the paper and created the demo video to showcase the key ideas and model performance.
+	\item Outperformed state-of-the-art baseline (OPAL) considerably by 11.4\% in terms of driving score.
+\end{itemize}
+
+\cventry{Training Shift-Robust GNNs via Causal Intervention}
+{Oct 2022 -- May 2023}
+[Full paper accepted by WWW'24; the Second Author]
+[Thinklab, SJTU]
+
+\begin{itemize}
+	\item Proposed a novel approach with an environment estimator and a mixture-of-expert GNN predictor to train robust Graph Neural Networks under node-level distribution shifts.
+	\item Designed and built GNN-based models and training pipelines; conducted 90+ experiments on six datasets to prove the efficacy of our model for OOD generalization.
+	\item Outperformed state-of-the-art models by 12.9\%, showing strong capabilities to generalize results on challenging tasks with significant dataset shift (e.g. node property prediction tasks).
+\end{itemize}
+
+
+%\cventry{Simplifying Transformers for Large-Graph Representations}
+%{July 2022 -- Apr 2023}
+%[Full paper accepted by NeurIPS'23; the Fifth Author]
+%[Thinklab, SJTU]
+
+%\begin{itemize}
+%	\item IntrodK yudaouced Simplified Graph Transformers (SGFormer) as a powerful and scalable encoder for large graphs; reduced the complexity of Graph Transformer to linear; innovative combined feature propagation and global attention in design.
+%	\item Built graph transformer baselines and conducted extensive experiments and visualizations to show the model performance over the SOTA model.
+%	\item Outperformed SOTA Transformers up to 25.9\% with great efficiency improvement (141x inference acceleration).
+%\end{itemize}
+
+\cventry{Debiased Learning and Out-of-Distribution Detection on Graph Data.}
+{Mar 2022 -- Sep 2022}
+[Full paper accepted by NeurIPS'22; the Third Author]
+[Thinklab, SJTU]
+
+\begin{itemize}
+	\item Addressed out-of-distribution challenges on graph data by integrating a unified probabilistic model. Automated outlier identifications during training, and concurrently induced a detector for out-of-distribution detection during testing.
+	\item Preprocessed the datasets and employed different methods to introduce OOD samples. Conducted 15+ experiments and visualized results to show the performance (debiasing and OOD detection) and robustness against baselines.
+	\item Outperformed SOTA results with a great edge. E.g. outperforms by 9.31\% on MNIST-75sp in the OOD detection task.
+\end{itemize}
+
+\section{Internship Experience}
+%\cventry{Zou's Lab, Stanford University}
+%{Oct 2024 -- Present}
+%[Research Intern, Supervised by Prof. James Zou]
+%[Palo Alto, United States]
+
+%\begin{itemize}
+%	\item Researched on designing and optimizing Generative AI agents and make them more capable and reliable.
+%\end{itemize}
+
+\cventry{VITA Lab, EPFL}
+{June 2024 -- Present}
+[Summer Research Intern, Supervised by Prof. Alexandre Alahi]
+[Lausanne, Switzerland]
+
+\begin{itemize}
+	\item Researched on data attribution and data selection methods; Conducted experiments and drafted paper.
+	\item Proposed and implement data selection algorithms on motion prediction datasets to improve domain-specific evaluation performance and accelerate the training process.
+\end{itemize}
+
+\cventry{Shanghai Qizhi Institute.}
+{July 2023 -- Dec 2023}
+[Research Intern, Supervised by Prof. Hang Zhao]
+[Shanghai, China]
+
+\begin{itemize}
+	\item Led advanced research on autonomous driving prediction and planning tasks. Designed model optimization strategies and adjustments and implemented codebase on CARLA simulator and nuPlan dataset.
+%	\item Explored the reasoning ability of VLMs/LLMs to guide multi-agent interaction prediction in autonomous driving. Designed prompts and combined vectorized and rasterized inputs with texts for better encoding.
+\end{itemize}
+
+\cventry{Biomap, Inc.}
+{July 2022 -- Dec 2022}
+[Algorithm R\&D Intern]
+[Beijing, China]
+
+\begin{itemize}
+	\item Contributed to the development of pretraining models on large-scale cell datasets to predict changes in gene expression after drug interference and implementing attention-free models for scalability. 
+	\item Collaborated with both technical and biomedical teams to analyze the performance of models on large-scale biological datasets.
+	\item Conducted extensive preprocessing of raw biological data, including cleaning and normalizing.
+	\item Implemented discretization techniques such as equal frequency binning and custom binning to minimize data loss. Tuned hyperparameters, optimizing model performance and improving F1 Score by 6.2\%.
+\end{itemize}
+
+%\section{Project Experience}
+%\cventry{Coffee Kingdom Visualization.}
+%  {Apr 2023 -- June 2023}
+%  [Course Project for Data Visualization]
+%  [\iconlink[\faGithub][fannie1208/project-2023-kingdom\_of\_kaffa]{https://github.com/fannie1208/project-2023-kingdom\_of\_kaffa}]
+%\begin{itemize}
+%	\item Designed and implemented an interactive visualization website to assist those coffee lovers in finding the perfect package of freshly roasted coffee. (Got full marks for this course)
+%\end{itemize}
+
+%\cventry{Graph Neural Networks for Scalable Combinatorial Optimization.}
+%{Mar 2023 -- June 2023}
+%[Research Project in LIONS, EPFL]
+%[]
+
+%\begin{itemize}
+	%\item Speeded up the decoding process of solving CO problems with a GNN by directly sampling from the learned probabilities and employed a STE to guide the network in making accurate discrete decisions.
+%\end{itemize}
+
+%\cventry{PLI-Python-based-Lambda-Interpreter}
+%  {Dec 2022 -- Jan 2023}
+%  [Course Project for Programming Language]
+%  [\iconlink[\faGithub][FKCSP/PLI-Python-based-Lambda-Interpreter]{https://github.com/FKCSP/PLI-Python-based-Lambda-Interpreter}]
+%  \begin{itemize}
+%    \item Designed and implemented a lambda interpreter based on Python that supports arithmetic operations, size comparisons, conditional branches, and recursive functions. (Got full marks for this course)
+%  \end{itemize}
+
+% \section{Extracurricular Activities}
+% \cventry{Youth Volunteer Team}
+% [Minister of Planning]
+% [SJTU, Shanghai]
+% 
+% \begin{itemize}
+% 	\item Planned and organized various volunteer activities such as Shanghai Marathon volunteers, etc.; Wrote planning cases and coordinated with different departments.
+% 	\item Interviewed over 50+ volunteer applicants; instructed volunteers and allocated tasks to teammates.
+% \end{itemize}
+\section{Skills}
+
+\begin{compactlist}
+	\item \textbf{Programming Languages}: Python, C++, JavaScript, HTML, CSS, React, Bash/Shell Script, SQL
+	%\item \textbf{Tech Skills}: PyTorch, Linux, DeepSpeed, MySQL, Data Visualization, Web Development, Web Crawler
+	\item \textbf{Tech Skills}: PyTorch, Linux, CUDA, GPU, DeepSpeed, Docker,  scikit-learn, Pandas, NumPy, Git, Hugging Face Transformers, ensemble methods, model optimization, post-training methods, data structures
+	%exploratory data analysis (EDA), 
+	\item \textbf{Cloud Platforms:} AWS, GCP, Kubernetes
+\end{compactlist}
+
+\section{Professional Service}
+
+\begin{compactlist}
+	\item \textbf{Conference Reviewer}: ICRA 2024-2025, NeurIPS 2025, ICLR 2025, AISTATS 2025
+\end{compactlist}
+
+\end{document}

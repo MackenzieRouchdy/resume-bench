@@ -1,0 +1,206 @@
+% Zikun Fu — one-page industry resume.
+% ATS notes: contact line uses FontAwesome icons for display only -- each icon
+% glyph is remapped to a space via \pdfglyphtounicode, so the extracted text
+% stays plain (labels intact, no glyph names, no private-use codepoints).
+% Single column body, \pdfgentounicode=1 for a clean copy/extract layer.
+% The two-page research variant lives in main_research.tex.
+\documentclass[10pt, letterpaper]{article}
+
+% Packages:
+\usepackage[
+    ignoreheadfoot,
+    top=1.0 cm,
+    bottom=0.75 cm,
+    left=1.4 cm,
+    right=1.4 cm,
+    footskip=0.6 cm,
+]{geometry}
+\usepackage{titlesec}
+\usepackage{tabularx}
+\usepackage{array}
+\usepackage[dvipsnames]{xcolor}
+\definecolor{primaryColor}{RGB}{0, 79, 144}
+\usepackage{enumitem}
+\usepackage{fontawesome5} % contact-line icons
+\usepackage{amsmath}
+\usepackage[
+    pdftitle={Zikun Fu - Resume},
+    pdfauthor={Zikun Fu},
+    pdfsubject={Applied AI / ML Engineer},
+    colorlinks=true,
+    urlcolor=primaryColor
+]{hyperref}
+\usepackage{calc}
+\usepackage{bookmark}
+\usepackage{changepage}
+\usepackage{ifthen}
+\usepackage{needspace}
+\usepackage{iftex}
+
+% Ensure the generated pdf is machine readable / ATS parsable:
+\ifPDFTeX
+    \input{glyphtounicode}
+    \pdfgentounicode=1
+    \usepackage[utf8]{inputenc}
+    \usepackage{lmodern}
+\fi
+
+% Icon glyphs are drawn but mapped to a space in the PDF text layer, so the
+% contact line renders with icons yet still extracts as plain words for ATS
+% parsers (no glyph names, no private-use codepoints).
+\ifPDFTeX
+    \pdfglyphtounicode{map-marker-alt}{0020}
+    \pdfglyphtounicode{phone-alt}{0020}
+    \pdfglyphtounicode{envelope}{0020}
+    \pdfglyphtounicode{globe}{0020}
+    \pdfglyphtounicode{linkedin}{0020}
+    \pdfglyphtounicode{github}{0020}
+    \pdfglyphtounicode{database}{0020}
+    \pdfglyphtounicode{file-alt}{0020}
+    \pdfglyphtounicode{graduation-cap}{0020}
+\fi
+
+
+% Some settings:
+\AtBeginEnvironment{adjustwidth}{\partopsep0pt}
+\pagestyle{empty}          % no footer: a one-pager needs no "page 1 of 1"
+\setcounter{secnumdepth}{0}
+\setlength{\parindent}{0pt}
+\setlength{\topskip}{0pt}
+
+\titleformat{\section}{\needspace{2\baselineskip}\bfseries\normalsize}{}{0pt}{}[\vspace{1pt}\titlerule]
+
+\titlespacing{\section}{-1pt}{0.18 cm}{0.10 cm}
+
+\renewcommand\labelitemi{$\circ$}
+\newenvironment{highlights}{
+    \begin{itemize}[
+        topsep=0.04 cm,
+        parsep=0.04 cm,
+        partopsep=0pt,
+        itemsep=0pt,
+        leftmargin=0.4 cm + 10pt
+    ]
+}{
+    \end{itemize}
+}
+
+\newenvironment{onecolentry}{
+    \begin{adjustwidth}{0.2 cm + 0.00001 cm}{0.2 cm + 0.00001 cm}
+}{
+    \end{adjustwidth}
+}
+
+\newenvironment{header}{
+    \setlength{\topsep}{0pt}\par\kern\topsep\centering\linespread{1.25}
+}{
+    \par\kern\topsep
+}
+
+% Plain links: no trailing icon glyph, so extracted text stays clean.
+\let\hrefWithoutArrow\href
+
+\begin{document}
+\linespread{0.99}\selectfont
+
+\begin{header}
+    \textbf{\fontsize{21 pt}{21 pt}\selectfont Zikun Fu}
+
+    \vspace{0.10 cm}
+
+    {\large Applied AI / ML Engineer}
+
+    \vspace{0.16 cm}
+
+    \normalsize
+    \faMapMarker*\hspace*{0.13cm}Oshawa, ON, Canada \,\textbar\,
+    \faPhone*\hspace*{0.13cm}[phone redacted] \,\textbar\,
+    \faEnvelope\hspace*{0.13cm}\hrefWithoutArrow{mailto:[email redacted]}{[email redacted]} \,\textbar\,
+    \faGlobe\hspace*{0.13cm}\hrefWithoutArrow{https://zikunfu.github.io/}{zikunfu.github.io} \,\textbar\,
+    \faLinkedin\hspace*{0.13cm}\hrefWithoutArrow{https://www.linkedin.com/in/zikun-fu}{linkedin.com/in/zikun-fu} \,\textbar\,
+    \faGithub\hspace*{0.13cm}\hrefWithoutArrow{https://github.com/ZikunFu/}{github.com/ZikunFu}
+\end{header}
+
+\section{Summary}
+\begin{onecolentry}
+MSc Computer Science graduate who builds language model systems over structured data. My NLP research is published with a public benchmark dataset. I have also shipped a SQL analytics assistant with measured grounding and abstention behaviour, and run a production data migration for a university faculty.
+\end{onecolentry}
+
+\section{Skills}
+\begin{onecolentry}
+\textbf{Core:} Python, SQL, PyTorch, Hugging Face Transformers, scikit-learn, pandas, NumPy, DuckDB, pytest, Git\\
+\textbf{Applied AI / NLP:} token classification, NER, embeddings, LM fine-tuning (T5, BERT, MiniLM), schema linking and grounding, dataset curation and annotation design, model evaluation and failure analysis, structured LLM outputs, guardrails and abstention\\
+\textbf{Data / Backend:} REST API integration, ETL, data migration and validation, schema mapping, SQL AST validation (sqlglot), least-privilege data access, MySQL, SQLite, Docker Compose, Linux, DigitalOcean, Apache, automated TLS\\
+\textbf{Also:} PHP, JavaScript/Chart.js, Kotlin, Bash, Claude and OpenAI-compatible APIs, prompt caching
+\end{onecolentry}
+
+\section{Experience}
+\begin{onecolentry}
+\textbf{Research Assistant}, \textit{Ontario Tech University} \hfill \textit{May 2026 -- Present}
+\end{onecolentry}
+\vspace{0.06 cm}
+\begin{onecolentry}
+    \begin{highlights}
+        \item Sole developer of an analytics assistant over structured business data. Queries run through DuckDB behind a sqlglot SQL allowlist, every answer carries the SQL that produced it, and charts come from the query results rather than model output.
+        \item Tested the assistant against a held-out answer key: every question it answered matched the database exactly, and for questions the data could not support it declined to answer instead of inventing figures.
+        \item Built an automated client reporting pipeline aggregating six third-party data sources. Paid API calls need cost approval first, and regulated health claims go to a human reviewer.
+    \end{highlights}
+\end{onecolentry}
+
+\vspace{0.10 cm}
+\begin{onecolentry}
+\textbf{GREx Redevelopment Project Manager} \hfill \textit{Dec 2024 -- Apr 2025}\\
+\textit{Frazer Faculty of Education, Ontario Tech University}
+\end{onecolentry}
+\vspace{0.06 cm}
+\begin{onecolentry}
+    \begin{highlights}
+      \item Led the production migration of a research platform off a legacy Symfony/Laravel stack onto Dockerized LimeSurvey 6.x with MySQL. I owned the migration plan, data layer, and cutover.
+      \item Wrote Python ETL against the LimeSurvey REST API to import 3,400+ multilingual records across 60+ research groups, with field-mapping and validation passes.
+      \item Built PHP plugin modules and Chart.js dashboards; deployed on DigitalOcean behind an Apache reverse proxy with automated TLS.
+    \end{highlights}
+\end{onecolentry}
+
+\vspace{0.10 cm}
+\begin{onecolentry}
+\textbf{Teaching Assistant}, \textit{Ontario Tech University} \hfill \textit{Jan 2024 -- Apr 2026}
+\end{onecolentry}
+\vspace{0.06 cm}
+\begin{onecolentry}
+    \begin{highlights}
+        \item TA every term from the start of my MSc through graduation, across compilers (Kotlin), scientific data analysis, programming workshops, and introductory CS and programming courses: lab support, grading, and consultation.
+        \item Built an LLM assisted marking pipeline for handwritten assignments. It graded each question image against the model solution, flagged low confidence and poor legibility, and kept an audit trail; the human marker rescored flagged items. Prompt caching held model cost to about \$0.15 per student.
+    \end{highlights}
+\end{onecolentry}
+
+\section{Projects}
+\begin{onecolentry}
+\textbf{DB-ER: Database Entity Recognition} \,\textbar\, \faGithub\hspace*{0.13cm}\hrefWithoutArrow{https://github.com/ZikunFu/DBER}{ZikunFu/DBER} \,\textbar\, \faDatabase\hspace*{0.13cm}\hrefWithoutArrow{https://huggingface.co/datasets/Voice49/dber}{Voice49/dber} \hfill \textit{2024 -- 2026}
+\end{onecolentry}
+\vspace{0.06 cm}
+\begin{onecolentry}
+  \begin{highlights}
+    \item Formalized database entity recognition as token classification, grounding questions to tables, columns, and values. Co-created a 1,000 human benchmark and a 15,026 synthetic annotation pipeline using SQL AST parsing and integer linear programming.
+    \item Trained a T5-Large tagger (80.8\% F\textsubscript{1}); a MiniLM verifier with database access raised this to 93.2\% F\textsubscript{1}. Released 16,126 rows under CC BY 4.0; published at IEEE IRI 2025.
+  \end{highlights}
+\end{onecolentry}
+
+\vspace{0.10 cm}
+\begin{onecolentry}
+\textbf{Hermes Clinic Analytics} \,\textbar\, \faGithub\hspace*{0.13cm}\hrefWithoutArrow{https://github.com/ZikunFu/hermes-clinic-analytics}{ZikunFu/hermes-clinic-analytics} \hfill \textit{2026}
+\end{onecolentry}
+\vspace{0.06 cm}
+\begin{onecolentry}
+  \begin{highlights}
+    \item Python/DuckDB analytics assistant for simulated clinic data. A sqlglot allowlist and a presentation database kept physically separate from the hidden oracle tables constrain the model's data path; charts come from query results and each answer reports its SQL. Offline and bypass safety tests check those boundaries hold.
+  \end{highlights}
+\end{onecolentry}
+
+\section{Education \& Publications}
+\begin{onecolentry}
+\textbf{MSc, Computer Science}, Ontario Tech University \hfill \textit{Jan 2024 -- Apr 2026} \,\textbar\, GPA: 4.24/4.3\\
+\textbf{BSc (Hons), Computer Science} (Data Science), Ontario Tech University \hfill \textit{2019 -- 2023} \,\textbar\, GPA: 3.86/4.3\\[0.10 cm]
+\textbf{Z. Fu}, C. Yang, K. Davoudi, K. Q. Pu. ``Database Entity Recognition with Data Augmentation and Deep Learning.'' \textit{IEEE IRI 2025}. \faFile*\hspace*{0.13cm}\hrefWithoutArrow{https://doi.org/10.1109/IRI66576.2025.00071}{DOI 10.1109/IRI66576.2025.00071} \,\textbar\, \faGraduationCap\hspace*{0.13cm}\hrefWithoutArrow{https://hdl.handle.net/10155/2082}{MSc thesis}
+\end{onecolentry}
+
+\end{document}

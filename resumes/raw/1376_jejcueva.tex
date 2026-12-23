@@ -1,0 +1,77 @@
+\input{jakegut_resume_setup}
+
+\begin{document}
+\resumeHeading
+
+\section{Education}
+  \resumeSubHeadingListStart
+    \resumeSubheading
+      {University of California, Santa Cruz}{Santa Cruz, CA}
+      {Bachelor of Arts in Computer Science}{Sep. 2024 -- June 2026}
+    \resumeSubheading
+      {Crafton Hills College}{Yucaipa, CA}
+      {Associate of Science in Mathematics and Computer Science}{Aug. 2021 -- June 2024}
+  \resumeSubHeadingListEnd
+
+\section{Experience}
+  \resumeSubHeadingListStart
+    \resumeSubheading
+      {Undergraduate Research Auditor}{Oct. 2025 -- Jan. 2026}
+      {AIEA Research Lab}{Santa Cruz, CA (Remote)}
+      \resumeItemListStart
+        \resumeItem{Ran reinforcement learning benchmarks in CARLA and documented Python/Kubernetes workflows for local and cloud simulation}
+        \resumeItem{Compared baseline RL algorithms and supported reproducible setup for headless and cloud deployment}
+      \resumeItemListEnd
+    \resumeSubheading
+      {Certified Trainer}{Mar. 2021 -- Present}
+      {Chipotle}{Redlands, CA}
+      \resumeItemListStart
+        \resumeItem{Trained new crew members and covered multiple stations during high-volume and short-staffed shifts}
+        \resumeItem{Worked 30+ hours per week while in school, earning certified trainer role through reliability, speed, and cross-station ownership}
+      \resumeItemListEnd
+  \resumeSubHeadingListEnd
+
+\section{Projects}
+  \resumeSubHeadingListStart
+    \resumeProjectHeading
+      {\textbf{PokeData} $|$ \emph{Python, DuckDB, FastAPI, Next.js}}{}
+      \resumeItemListStart
+        \resumeItem{Developed a full-stack analytics app (FastAPI + Next.js) that serves Pokemon warehouse data to five dashboard pages}
+        \resumeItem{Added a \texttt{/stats/explore} endpoint so histograms count the full filter set, not just the current page of results}
+        \resumeItem{Implemented Overview, Type Lab, Stat Explorer, Detail, and Pipeline from frozen HTML mockups, including empty and API-down states}
+        \resumeItem{Set up GitHub Actions to run an offline fixture pipeline, 20 pytest tests ($\sim$87\% coverage), and 7 Vitest cases with no live API calls}
+      \resumeItemListEnd
+    \resumeProjectHeading
+      {\textbf{Nibbly} $|$ \emph{React Native, Expo, Supabase}}{\href{https://www.youtube.com/shorts/4p3PEtmcwAQ?feature=share}{Video}}
+      \resumeItemListStart
+        \resumeItem{Developing an Expo/React Native marketplace where food vendors list and sell meals while customers discover local places to eat}
+        \resumeItem{Built customer, seller, and admin flows with Supabase auth, orders, maps, and food drops}
+        \resumeItem{Added 130+ Jest tests with Zod validation and RLS for marketplace-critical paths}
+      \resumeItemListEnd
+    \resumeProjectHeading
+      {\textbf{CuteCookbook} $|$ \emph{Next.js, Supabase, Gemini Flash}}{\href{https://cutecookbook.com}{cutecookbook.com}}
+      \resumeItemListStart
+        \resumeItem{Developed a full-stack web app that saves recipes and includes an AI-powered cooking assistant using Gemini Flash}
+        \resumeItem{Shipped recipe CRUD, signed-cookie auth, and mobile-first navigation on Next.js and Supabase}
+        \resumeItem{Built URL-import fallbacks and Gemini Flash cooking chat with saved recipe context}
+      \resumeItemListEnd
+    \resumeProjectHeading
+      {\textbf{MVPilot} $|$ \emph{Python, FastAPI, LangGraph, NVIDIA Nemotron}}{\href{https://github.com/jejcueva/MVPilot}{GitHub}}
+      \resumeItemListStart
+        \resumeItem{Built a hackathon MVP agent that scopes ideas, plans repositories, and generates project files}
+        \resumeItem{Owned the Nemotron orchestration layer on a 4-person team}
+        \resumeItem{Integrated GitHub OAuth, repository context, and project-policy checks}
+      \resumeItemListEnd
+  \resumeSubHeadingListEnd
+
+\section{Technical Skills}
+  \begin{itemize}[leftmargin=0.15in, label={}]
+    \small{\item{
+      \textbf{Languages}{: TypeScript, JavaScript, Python, SQL, Kotlin} \\
+      \textbf{Frontend}{: React, Next.js, React Native, Expo, Tailwind CSS} \\
+      \textbf{Backend}{: FastAPI, DuckDB, Supabase, PostgreSQL, Firebase, REST APIs, Auth, Storage} \\
+      \textbf{Quality/Tools}{: Jest, Vitest, pytest, Playwright, Zod, GitHub Actions, Vercel, Docker}
+    }}
+  \end{itemize}
+
+\end{document}

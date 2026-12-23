@@ -1,0 +1,330 @@
+
+\documentclass[letterpaper,11pt]{article}
+
+\usepackage{lmodern}
+\usepackage{latexsym}
+\usepackage[empty]{fullpage}
+\usepackage{titlesec}
+\usepackage{marvosym}
+\usepackage[usenames,dvipsnames]{color}
+\usepackage{verbatim}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+\usepackage{fancyhdr}
+\usepackage[english]{babel}
+\usepackage{tabularx}
+\usepackage{fontawesome5}
+\usepackage{xcolor}
+\usepackage{setspace}
+
+\usepackage[normalem]{ulem}
+
+\input{glyphtounicode}
+
+%----------FONT OPTIONS----------
+% sans-serif
+% \usepackage[sfdefault]{FiraSans}
+% \usepackage[sfdefault]{roboto}
+% \usepackage[sfdefault]{noto-sans}
+% \usepackage[default]{sourcesanspro}
+
+% serif
+% \usepackage{CormorantGaramond}
+% \usepackage{charter}
+
+
+\pagestyle{fancy}
+\fancyhf{} % clear all header and footer fields
+\fancyfoot{}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+
+% Adjust margins
+\addtolength{\oddsidemargin}{-0.5in}
+\addtolength{\evensidemargin}{-0.5in}
+\addtolength{\textwidth}{1in}
+\addtolength{\topmargin}{-.5in}
+\addtolength{\textheight}{1.0in}
+
+\urlstyle{same}
+
+\raggedbottom
+\raggedright
+\setlength{\tabcolsep}{0in}
+
+% Sections formatting
+\titleformat{\section}{
+  \vspace{-4pt}\scshape\raggedright\large
+}{}{0em}{}[\color{black}\titlerule \vspace{-5pt}]
+
+% Ensure that generate pdf is machine readable/ATS parsable
+\pdfgentounicode=1
+
+%-------------------------
+% Custom commands
+\newcommand{\resumeItem}[1]{
+  \item\small{
+    {#1 \vspace{-2pt}}
+  }
+}
+
+\newcommand{\resumeSubheading}[4]{
+  \vspace{-2pt}\item
+    \begin{tabular*}{0.97\textwidth}[t]{l@{\extracolsep{\fill}}r}
+      \textbf{#1} & #2 \\
+      \textit{\small#3} & \textit{\small #4} \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeSubSubheading}[2]{
+    \item
+    \begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
+      \textit{\small#1} & \textit{\small #2} \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeTwoParamHeading}[2]{
+  \vspace{-2pt}\item
+    \begin{tabular*}{0.97\textwidth}[t]{l@{\extracolsep{\fill}}r}
+      \textit{\small#1} & \textit{\small #2} \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeProjectHeading}[2]{
+    \item
+    \begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
+      \small#1 & #2 \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeSubItem}[1]{\resumeItem{#1}\vspace{-4pt}}
+
+\renewcommand\labelitemii{$\vcenter{\hbox{\tiny$\bullet$}}$}
+
+\newcommand{\resumeSubHeadingListStart}{\begin{itemize}[leftmargin=0.15in, label={}]}
+\newcommand{\resumeSubHeadingListEnd}{\end{itemize}}
+\newcommand{\resumeItemListStart}{\begin{itemize}}
+\newcommand{\resumeItemListEnd}{\end{itemize}\vspace{-5pt}}
+\newcommand{\plus}{{\raisebox{0.25ex}{+}}}
+
+
+%-------------------------------------------
+%%%%%%  RESUME STARTS HERE  %%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+\begin{document}
+
+\begin{center}
+    \textbf{\Huge \scshape Raidel Almeida} \\ \vspace{2pt}
+    \small [phone redacted] $|$ 
+    \href{mailto:[email redacted]}
+    {\uline{[email redacted]}} $|$  
+    \href{https://linkedin.com/in/raidel-almeida}{\uline{linkedin.com/in/raidel-almeida}} $|$
+    \href{https://github.com/raidel-a}{\uline{github.com/raidel-a}} $|$
+    \href{https://raidel.dev/}
+    {\uline{raidel.dev}}
+\end{center}
+
+%-----------EDUCATION-----------
+
+\section{Education}
+  \resumeSubHeadingListStart
+    \resumeSubheading
+      {Florida International University}{Miami, FL}
+      {Bachelor of Science in Computer Science}{Dec 2026}
+      \vspace{0pt}
+     % \resumeItem{\emph{\textbf{Relevant Courses}}: Discrete Structures \& Algorithms, Mobile-App Development, Software Engineering I, Human-Computer Interaction, Computer Architecture, Database Management (SQL), Systems Programming}
+     % \vspace{-3pt}
+     % \resumeItem{\emph{\textbf{Languages}}: Java, Python, C\plus\plus, Javascript, HTML, CSS, SQL, SQLite, PostgreSQL, Swift, Go}
+     % \vspace{-3pt}
+     % \resumeItem{\emph{\textbf{Technologies}}: React, Next.js, Tailwind, Node, WebGL, Zustand, Howler.js, Three.js, Git, Astro, Bun, EC2, S3}
+  \resumeSubHeadingListEnd
+
+  %-----------PROGRAMMING SKILLS-----------
+  
+% \section{Technical Skills}
+%  \begin{itemize}[leftmargin=0.15in, label={}]
+%     \small{\item{
+%      \textbf{Languages}{: Swift, Javascript, Java, Python, C\plus\plus, SQL, SQLite, HTML/CSS, Go } \\
+%      \textbf{Technologies}{: React, Next.js, Tailwind, Node, WebGL, Zustand, Howler.js, Three.js, Git, Astro, Bun, AWS, EC2, S3} \\
+%     }}
+%  \end{itemize}
+
+
+%-----------EXPERIENCE-----------
+
+\section{Experience}
+  \resumeSubHeadingListStart
+
+    % \resumeSubheading
+    %   {Miami Heat / 601 Analytics}{Miami, FL}
+    %   {Data Analytics/Machine Learning Intern}{May -- July 2025}
+    %   \resumeItemListStart
+    %     \resumeItem{Developed a \textbf{personalized shopping recommendation system} to improve Miami Heat's online retail conversion rate from \textbf{4.7\% to 60.2\%} using advanced machine learning techniques}
+        
+    %     \resumeItem{Implemented \textbf{two distinct ML models}: Apriori-Rule Based Mining (ARM) achieving \textbf{36.5\% F1 score} and a hybrid Content-Based/Collaborative Filtering model with \textbf{60.2\% accuracy}}
+        
+    %     \resumeItem{Processed and analyzed \textbf{5 datasets containing 600,000\plus rows} spanning \textbf{8 years} of customer data using \textbf{Python}, \textbf{Pandas}, and \textbf{Dask} for efficient data manipulation and feature engineering}
+        
+    %     \resumeItem{Built customer segmentation using \textbf{RFM analysis} (Recency, Frequency, Monetary) and location clustering, optimized through \textbf{elbow method} and \textbf{Within Cluster Sum of Squares (WSS)}}
+        
+    %     \resumeItem{Engineered hybrid recommendation system combining \textbf{TF-IDF}, \textbf{cosine similarity} for content analysis, and \textbf{Light-Weight Collaborative neural network} optimized with \textbf{Adam optimizer} using \textbf{PyTorch}}
+        
+    %     \resumeItem{Created comprehensive data visualizations using \textbf{Plotly Express}, \textbf{Matplotlib}, and \textbf{Seaborn} to communicate insights to stakeholders}
+    %   \resumeItemListEnd
+
+      %   \resumeSubheading
+      % {Miami Heat / 601 Analytics}{Miami, FL}
+      % {Data Analytics/Machine Learning Intern}{May -- July 2025}
+      % \resumeItemListStart
+      %   \resumeItem{Developed a \textbf{personalized shopping recommendation system} to improve Miami Heat's online retail conversion rate  using advanced machine learning techniques}
+        
+      %   \resumeItem{Implemented \textbf{two distinct ML models}: Apriori-Rule Based Mining (ARM) achieving \textbf{36.5\% F1 score} and a hybrid Content-Based/Collaborative Filtering model with \textbf{60.2\% accuracy}}
+        
+      %   \resumeItem{Processed and analyzed \textbf{5 datasets containing 600,000\plus rows} spanning \textbf{8 years} of customer data using \textbf{Python}, \textbf{Pandas}, and \textbf{Dask} for efficient data manipulation and feature engineering}
+        
+      %   \resumeItem{Engineered hybrid recommendation system combining \textbf{TF-IDF}, \textbf{cosine similarity}, and \textbf{PyTorch neural networks} with \textbf{RFM customer segmentation} and comprehensive data visualizations using \textbf{Plotly Express} and \textbf{Seaborn}}
+      % \resumeItemListEnd
+
+
+    \resumeSubheading
+      {Miami Heat / 601 Analytics}{Miami, FL}
+      {Software Engineering Intern}{Sep 2025 -- Jan 2026}
+      \resumeItemListStart
+        \resumeItem{Developed an internal \textbf{data deletion request portal} to automate \textbf{CCPA compliance workflows} using \textbf{Angular}, \textbf{TypeScript}, \textbf{C\#}, and \textbf{.NET}, reducing request processing friction and improving turnaround time}
+        
+        \resumeItem{Integrated tool into existing analytics and management platform, collaborating with engineers to ensure compatibility with production systems and data pipelines}
+        
+        \resumeItem{Partnered cross-functionally with \textbf{PMs, legal counsel, and Director of Business} to define project scope, compliance requirements, and edge case handling}
+      \resumeItemListEnd
+
+    \resumeSubSubheading
+      {Data Analytics/Machine Learning Intern}{May -- July 2025}
+      \resumeItemListStart
+        \resumeItem{Developed a \textbf{personalized shopping recommendation system} using \textbf{two ML models} --- Apriori-Rule Based Mining (ARM) at \textbf{36.5\% F1} and a hybrid Content-Based/Collaborative Filtering model at \textbf{60.2\% accuracy} --- to improve online retail conversion rate}
+        
+        \resumeItem{Processed \textbf{5 datasets totaling 600,000\plus rows} across \textbf{8 years} of customer data using \textbf{Python}, \textbf{Pandas}, and \textbf{Dask} for feature engineering and \textbf{RFM-based customer segmentation}}
+        
+        \resumeItem{Engineered hybrid system combining \textbf{TF-IDF}, \textbf{cosine similarity}, and \textbf{PyTorch neural networks}; built stakeholder visualizations using \textbf{Plotly Express} and \textbf{Seaborn}}
+      \resumeItemListEnd
+
+  \resumeSubHeadingListEnd
+
+%-----------Leadership-----------
+
+\section{Leadership}
+  \resumeSubHeadingListStart
+
+  \resumeSubheading
+  {INIT FIU Executive Board}{}
+  {Director of Technology / Technical Project Manager}{Jan 2025 -- Dec 2026}
+  \resumeItemListStart
+  \resumeItem{Spearheaded development of \textbf{ShellHacks web application} to handle \textbf{2,000 \plus applications} and \textbf{1,300\plus participants} for Florida's largest hackathon, implementing \textbf{robust architecture} to ensure \textbf{zero downtime} during peak usage}
+  
+  \resumeItem{Implement comprehensive system featuring \textbf{specialized dashboards} for hackers, administrators, and volunteers, along with integrated \textbf{bulk email service} and \textbf{QR code scanning} functionality for event check-ins}
+  
+  
+  \resumeItem{Complete migration from Next.js to Astro, Preact, TursoDB (SQL/SQLite) and Go tech stack to enhance application performance, maintainability, and simplify future development cycles}
+  
+  % \resumeItem{Collaborating with \textbf{35\plus industry partners} including Microsoft, Google, and Meta to integrate sponsorship requirements into platform while creating \textbf{detailed documentation} to facilitate developer on-boarding}
+  \resumeItemListEnd
+   
+\resumeTwoParamHeading
+  {Explore Hardware Technical Lead}{Jan -- Dec 2024}
+\resumeItemListStart
+
+  \resumeItem{Designed and delivered \textbf{12\plus\ hands-on hardware workshops} (robotics, Arduino, 3D modeling) for \textbf{500\plus\ students}, producing reusable documentation and materials for future leads}
+  \resumeItem{Co-organized \textbf{ShellHacks}, Florida's largest hackathon, coordinating logistics across \textbf{1,400\plus\ participants} and \textbf{30\plus\ industry sponsors}}
+
+\resumeItemListEnd
+
+      
+% \resumeSubheading
+%   {\href{https://gadget-galaxy-r.vercel.app/}{\faLink}
+%   {INIT Build Intro Web Development Co-Lead}}{Sep 2023 -- Nov 2023}
+%   {INIT FIU}{Miami, FL}
+%   \resumeItemListStart
+%     \resumeItem{Led a team of \textbf{10\plus members} to develop \textbf{Gadget Galaxy}, a tech product referral platform featuring interactive \textbf{3D product showcases} using \textbf{React}, \textbf{Three.js}, and \textbf{WebGL}}
+%     \resumeItem{Established \textbf{Agile development practices} and conducted bi-weekly code reviews, managing Git workflows and documentation for \textbf{4,000\plus lines of code} across multiple features}
+%     \resumeItem{Architected responsive product catalog implementing \textbf{dynamic filtering}, \textbf{search functionality}, and \textbf{shopping cart system}, achieving \textbf{sub-second load times} through optimization}
+%     \resumeItem{Mentored team members in modern web development practices, including \textbf{React}, \textbf{Three.js}, and \textbf{Git}}
+%   \resumeItemListEnd
+
+  \resumeSubHeadingListEnd
+
+%-----------PROJECTS-----------
+
+\section{Projects}
+\resumeSubHeadingListStart
+
+% \resumeProjectHeading
+% {{\href{init-build-iot-garden.github.io/iot_garden/}{\faLink}}
+% \textbf{\textbf{butterfl-IOT Garden}} $|$ \emph{C++, React, ESP32, Raspberry Pi, InfluxDB, Three.js}} {Aug -- Dec 2024}
+% \resumeItemListStart
+%   \resumeItem{\textbf{Led a team of 10\plus members} to develop a cost-effective IoT system monitoring environmental data soil moisture, temperature, and more) for FIU’s GCI Garden, providing the public and gardeners with \textbf{real-time analytics}}
+%   \resumeItem{Designed a \textbf{distributed sensor network} using \textbf{ESP32 nodes} paired with a \textbf{Raspberry Pi hub} running \textbf{Mosquitto MQTT}, \textbf{Node-RED workflows}, and \textbf{InfluxDB} for time-series data storage}
+%   \resumeItem{Engineered a \textbf{public visualization portal} with \textbf{React} and \textbf{Three.js}, featuring interactive charts (\textbf{ReCharts}), while maintaining \textbf{internal dashboards via Grafana} for analytics}
+%   \resumeItem{Implemented \textbf{Dockerized infrastructure} on Raspberry Pi for seamless deployment of \textbf{MQTT broker}, \textbf{database}, and \textbf{visualization services}, ensuring \textbf{scalable data processing} for 50\plus concurrent sensor streams}
+% \
+\resumeProjectHeading
+{{\href{init-build-iot-garden.github.io/iot_garden/}{\faLink}}
+\textbf{\textbf{butterfl-IOT Garden}} $|$ \emph{C++, React, ESP32, Raspberry Pi, InfluxDB, Three.js}} {Aug -- Dec 2024}
+\resumeItemListStart
+  \resumeItem{Led \textbf{10\plus\ member team} to build a cost-effective IoT system for FIU's GCI Garden, designing a distributed sensor network using \textbf{ESP32 nodes}, \textbf{Raspberry Pi}, \textbf{Mosquitto MQTT}, \textbf{Node-RED}, and \textbf{InfluxDB} for real-time environmental monitoring}
+  \resumeItem{Engineered a \textbf{public visualization portal} with \textbf{React} and \textbf{Three.js} alongside \textbf{Dockerized infrastructure} on Raspberry Pi, supporting \textbf{50\plus\ concurrent sensor streams} and internal analytics via \textbf{Grafana}}
+\resumeItemListEnd
+
+
+% \resumeProjectHeading
+% {{\href{https://devpost.com/software/mimir-lwui28}{\faLink}}
+% \textbf{Mimir} $|$ \emph{Go, Next.js, React, TypeScript, Python, WeaviateDB}} {Knighthacks 2024}
+% \resumeItemListStart
+%   \resumeItem{Won ServiceNow Challenge (\textbf{1st place} at UCF's Hackathon) by developing an AI-powered documentation platform that streamlines technical knowledge management}
+%   \resumeItem{Implemented a scalable backend in \textbf{Go} with \textbf{WeaviateDB} vector database, implementing \textbf{real-time clustering} for intelligent document categorization}
+%   \resumeItem{Architected responsive frontend using \textbf{Next.js} and \textbf{TypeScript}, featuring dynamic search, chat interface, and automated documentation suggestions}
+%   \resumeItem{Integrated \textbf{OpenAI's GPT-4} for intelligent ticket clustering and automated documentation generation}
+% \resumeItemListEnd
+\resumeProjectHeading
+{{\href{https://devpost.com/software/mimir-lwui28}{\faLink}}
+\textbf{Mimir} $|$ \emph{Go, Next.js, React, TypeScript, Python, WeaviateDB}} {Knighthacks 2024}
+\resumeItemListStart
+  \resumeItem{Won \textbf{ServiceNow Challenge (1st place)} at UCF's KnightHacks by building an AI-powered documentation platform, architecting a \textbf{Go} backend with \textbf{WeaviateDB} vector database for real-time document clustering and categorization}
+  \resumeItem{Engineered responsive frontend in \textbf{Next.js} and \textbf{TypeScript} with dynamic search and chat interface, integrating \textbf{OpenAI GPT-4} for automated documentation generation and intelligent ticket clustering}
+\resumeItemListEnd
+
+
+
+% \resumeProjectHeading
+% {{\href{https://raidel.dev}{\faLink}}
+% \textbf{Portfolio Website} $|$ \emph{Next.js 14, TypeScript, MDX, Tailwind, Prisma}} {Jan 2024 -- Feb 2024}
+% \resumeItemListStart
+%   \resumeItem{Engineered a \textbf{dynamic portfolio and blog platform} using \textbf{Next.js 14} with server-side rendering and \textbf{TypeScript} for type safety}
+%   \resumeItem{Built \textbf{content management system} using \textbf{MDX} and \textbf{Contentlayer}, featuring syntax highlighting, automated table of contents, and responsive image optimization}
+%   \resumeItem{Added custom analytics system with \textbf{Prisma ORM} and \textbf{PostgreSQL} to track post engagement metrics.}
+% \resumeItemListEnd
+
+
+
+% \resumeProjectHeading
+% {{\href{gadget-galaxy-r.vercel.app}{\faLink}}
+% \textbf{Gadget Galaxy} $|$ \emph{React, HTML, CSS, Three.js, Javascript, supabase, PosgreSQL}} {Oct -- Dec 2023}
+%   \resumeItemListStart
+%     \resumeItem{Guided a team of \textbf{10\plus members} to develop \textbf{Gadget Galaxy}, a tech product referral platform featuring interactive \textbf{3D product showcases} using \textbf{React}, \textbf{Three.js}, and \textbf{WebGL}}
+%     \resumeItem{Established \textbf{Agile development practices} and conducted bi-weekly code reviews, managing Git workflows and documentation for \textbf{4,000\plus lines of code} across multiple features}
+%     \resumeItem{Architected responsive product catalog implementing \textbf{dynamic filtering}, \textbf{search functionality}, and \textbf{shopping cart system}, achieving \textbf{sub-second load times} through optimization}
+%     % \resumeItem{Mentored team members in modern web development practices, including \textbf{React}, \textbf{Three.js}, and \textbf{Git}}
+%   \resumeItemListEnd
+
+% \resumeProjectHeading
+% {{\href{gadget-galaxy-r.vercel.app}{\faLink}}
+% \textbf{Gadget Galaxy} $|$ \emph{React, HTML, CSS, Three.js, Javascript, Supabase, PostgreSQL}} {Oct -- Dec 2023}
+% \resumeItemListStart
+%   \resumeItem{Led a team of \textbf{10\plus} to build an interactive tech product referral platform featuring immersive \textbf{3D product showcases} using \textbf{React}, \textbf{Three.js}, and \textbf{WebGL}.}
+%   \resumeItem{Designed and implemented a robust backend with \textbf{Supabase} and \textbf{PostgreSQL}, leveraging efficient \textbf{SQL queries} to manage user accounts, product data, and search operations.}
+%   \resumeItem{Established \textbf{Agile development practices}, conducted bi-weekly code reviews, and optimized the product catalog for \textbf{sub-second load times} with dynamic filtering, search, and shopping cart functionality.}
+% \resumeItemListEnd
+
+
+\resumeSubHeadingListEnd
+
+%-------------------------------------------
+\end{document}

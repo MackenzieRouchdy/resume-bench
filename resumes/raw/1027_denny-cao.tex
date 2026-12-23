@@ -1,0 +1,234 @@
+%-------------------------
+% Resume in LaTeX
+% Author : Denny Cao
+% Based off of: https://github.com/jakegut/resume
+% License : MIT
+%------------------------
+
+\documentclass[letterpaper,11pt]{article}
+
+\usepackage{latexsym}
+\usepackage[empty]{fullpage}
+\usepackage{titlesec}
+\usepackage{marvosym}
+\usepackage[usenames,dvipsnames]{color}
+\usepackage{verbatim}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+\usepackage{fancyhdr}
+\usepackage[english]{babel}
+\usepackage{tabularx}
+\input{glyphtounicode}
+
+
+%----------FONT OPTIONS----------
+% sans-serif
+% \usepackage[sfdefault]{FiraSans}
+% \usepackage[sfdefault]{roboto}
+% \usepackage[sfdefault]{noto-sans}
+% \usepackage[default]{sourcesanspro}
+
+% serif
+% \usepackage{CormorantGaramond}
+% \usepackage{charter}
+% \usepackage{ebgaramond}
+% Georgia
+% \usepackage[T1]{fontenc}
+% \fontfamily{georgia}\selectfont
+
+\pagestyle{fancy}
+\fancyhf{} % clear all header and footer fields
+\fancyfoot{}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+
+% Adjust margins
+\addtolength{\oddsidemargin}{-0.5in}
+\addtolength{\evensidemargin}{-0.5in}
+\addtolength{\textwidth}{1in}
+\addtolength{\topmargin}{-.5in}
+\addtolength{\textheight}{1.0in}
+
+\urlstyle{same}
+
+\raggedbottom
+\raggedright
+\setlength{\tabcolsep}{0in}
+
+% Sections formatting
+\titleformat{\section}{
+  \vspace{-4pt}\scshape\raggedright\large
+}{}{0em}{}[\color{black}\titlerule \vspace{-5pt}]
+
+% Ensure that generate pdf is machine readable/ATS parsable
+\pdfgentounicode=1
+
+%-------------------------
+% Custom commands
+\newcommand{\resumeItem}[1]{
+  \item\small{
+    {#1 \vspace{-2pt}}
+  }
+}
+
+\newcommand{\resumeSubheading}[4]{
+  \vspace{-2pt}\item
+    \begin{tabular*}{0.97\textwidth}[t]{l@{\extracolsep{\fill}}r}
+      \textbf{#1} & #2 \\
+      \small#3 & \small #4   \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeSubSubheading}[2]{
+    \item
+    \begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
+      \textit{\small#1} & \textit{\small #2} \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeProjectHeading}[2]{
+    \item
+    \begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
+      \small#1 & #2 \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeSubItem}[1]{\resumeItem{#1}\vspace{-4pt}}
+
+\renewcommand\labelitemii{$\vcenter{\hbox{\tiny$\bullet$}}$}
+
+\newcommand{\resumeSubHeadingListStart}{\begin{itemize}[leftmargin=0.15in, label={}]}
+\newcommand{\resumeSubHeadingListEnd}{\end{itemize}}
+\newcommand{\resumeItemListStart}{\begin{itemize}}
+\newcommand{\resumeItemListEnd}{\end{itemize}\vspace{-5pt}}
+
+%-------------------------------------------
+%%%%%%  RESUME STARTS HERE  %%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\begin{document}
+%----------HEADING----------
+% \begin{tabular*}{\textwidth}{l@{\extracolsep{\fill}}r}
+%   \textbf{\href{http://sourabhbajaj.com/}{\Large Sourabh Bajaj}} & Email : \href{mailto:[email redacted]}{[email redacted]}\\
+%   \href{http://sourabhbajaj.com/}{http://www.sourabhbajaj.com} & Mobile : [phone redacted] \\
+% \end{tabular*}
+
+\begin{center}
+  \textbf{\Huge \scshape Denny Cao} \\ \vspace{1pt}
+  \small \href{tel:[phone redacted]}{[phone redacted]} $|$ \href{mailto:[email redacted]}{[email redacted]} 
+$|$ \href{https://www.linkedin.com/in/denny-cao/}{linkedin.com/in/denny-cao} $|$     \href{https://github.com/denny-cao}{github.com/denny-cao}
+\end{center}
+
+
+%-----------EDUCATION-----------
+\section{Education}
+  \resumeSubHeadingListStart
+    \resumeSubheading
+      {Harvard University}{Anticipated May 2027}
+      {\textit{Bachelor of Arts in Computer Science and Statistics with Quantitative Finance Track}}{\textit{Cambridge, MA}}
+    \resumeSubheading
+      {Julia R. Masterman High School}{June 2023}
+      {\textit{High School Diploma -- GPA: 3.9/4.0}}{\textit{Philadelphia, PA}}
+      \resumeItemListStart
+        \resumeItem{Relevant Coursework: MATH 163 and 263: Discrete Mathematics 1 and 2 at Community College of Philadelphia, MATH 1410: Multivariable Calculus at University of Pennsylvania, AP CS A, AP Calculus BC, AP Physics C}
+      \resumeItemListEnd
+  \resumeSubHeadingListEnd
+
+
+
+%-----------TECHNICAL SKILLS-----------
+\section{Skills}
+% Right align bolded text
+% \begin{tabular*}{\linewidth}{p{0.15in} r l }
+%   & \small{\textbf{Programming:}} & \small{\ Python, Java, C/C++, SQL, JavaScript, HTML/CSS, \LaTeX} \\
+%   & \small{\textbf{Software Tools:}} & \small{\ OnShape, Fusion360, KiCad, Git, Linux, Adobe Suite} \\
+%   & \small{\textbf{Libraries:}} & \small{\ TensorFlow, OpenCV, pandas, NumPy, Matplotlib, PIL} \\
+%   & \small{\textbf{Languages:}} & \small{\ English (Native), Fuzhounese (Native), French (Conversational), Mandarin Chinese (Beginner)}
+% \end{tabular*}
+
+\begin{itemize}[leftmargin=0.15in, label={}]
+  \small{\item{
+   \textbf{Programming}{: Python $\cdot$ Java $\cdot$ C/C++ $\cdot$ ROS $\cdot$ SQL $\cdot$ JavaScript $\cdot$ HTML/CSS $\cdot$ \LaTeX} \\
+   \textbf{Tools}{: Git $\cdot$ Linux $\cdot$ Jira $\cdot$ Vim $\cdot$ OnShape $\cdot$ Fusion360 $\cdot$ KiCad $\cdot$ Adobe Suite} $\cdot$ MS Office \\ 
+   \textbf{Libraries}{: TensorFlow $\cdot$ OpenCV $\cdot$ pandas $\cdot$ NumPy $\cdot$ Matplotlib $\cdot$ PIL}
+  }} \\
+  \textbf{Languages}{: English (Native) $\cdot$ Fuzhounese (Native) $\cdot$ French (Conversational) $\cdot$ Mandarin Chinese (Beginner)}
+\end{itemize}
+
+%-----------EXPERIENCE-----------
+\section{Experience}
+  \resumeSubHeadingListStart
+
+    \resumeSubheading
+      {Programming Lead/Marketing \& Fundraising Manager}{Sept. 2019 --- June 2023}
+      {\textit{SLAM Robotics Team}}{\textit{Philadelphia, PA}}
+      \resumeItemListStart
+        \resumeItem{Developed comprehensive documentation for team's codebase using GitBook to streamline the onboarding process for new team members}
+        \resumeItem{Utilized Java and OpenCV to program robot's autonomous and teleop code, incorporating AprilTag detection}
+        \resumeItem{Oversaw team of 5 in rebranding, designing a new website, and creating a new logo to better convey team's values}
+        \resumeItem{Reached FTC Pennsylvania Championship in 2023}
+    \resumeItemListEnd
+      
+% -----------Multiple Positions Heading-----------
+%    \resumeSubSubheading
+%     {Software Engineer I}{Oct 2014 - Sep 2016}
+%     \resumeItemListStart
+%        \resumeItem{Apache Beam}
+%          {Apache Beam is a unified model for defining both batch and streaming data-parallel processing pipelines}
+%     \resumeItemListEnd
+%    \resumeSubHeadingListEnd
+%-------------------------------------------
+
+    % -----------Philadelphia Trail Club-----------
+    % \resumeSubheading
+    %   {Web Developer}{May 2022 --- Jan. 2023}
+    %   {Philadelphia Trail Club}{Philadelphia, PA}
+    %   \resumeItemListStart
+    %     \resumeItem{Revamped the website to improve accessibility for over 150 senior citizen members}
+    %     \resumeItem{Implemented Salesforce to manage membership and event registration, reducing workload of the club's treasurer}
+    % \resumeItemListEnd
+    %-------------------------------------------
+
+    \resumeSubheading
+      {Robotics Research Assistant}{June 2022 --- Aug. 2022}
+      {\textit{GRASP Lab at University of Pennsylvania}}{\textit{Philadelphia, PA}}
+      \resumeItemListStart
+        \resumeItem{Researched extrinsic contact estimation for robotic manipulation to advance the field of general-purpose
+      robotics}
+        \resumeItem{Developed a Python script to generate heightmaps for environments in Gazebo simulator, enabling creation
+      of diverse training data}
+        \resumeItem{Programmatically generated URDFs of objects on a desk using procedural generation techniques, allowing for
+      practical scenarios and real-world testing}
+        \resumeItem{Provided visualization tools in RViz that facilitated understanding of Franka Panda current and target positions, aiding in error analysis and fine-tuning of robotic movements}
+      \resumeItemListEnd  
+    \resumeSubHeadingListEnd
+
+  %-----------PROJECTS-----------
+\section{Projects}
+\resumeSubHeadingListStart
+\resumeProjectHeading
+{\textbf{Trash Collector} $|$ {\textit{Java $\cdot$ Python $\cdot$ TensorFlow $\cdot$ pandas $\cdot$ CAD $\cdot$ Git}}}{May 2023}
+\resumeItemListStart
+  \resumeItem{Developed a robot that can autonomously collect trash and sort it into recyclables and non-recyclables}
+  \resumeItem{Utilized TensorFlow to train an object detection model to detect trash and recyclables}
+  \resumeItem{Implemented a PID controller to control robot's movements}
+  \resumeItem{Worked with a team of 7 using Git for version control, enabling efficient and organized collaboration}
+\resumeItemListEnd
+  \resumeProjectHeading
+      {\textbf{RoboDog} $|$ {\textit{C $\cdot$ Java $\cdot$ Arduino $\cdot$ CAD $\cdot$ KiCad}}}{June 2022 --- Dec. 2022}
+      \resumeItemListStart
+        \resumeItem{Built a robot guide dog to assist visually impaired for MIT Online Science, Technology, and Engineering Community (MOSTEC) 2022 Capstone Project}
+        \resumeItem{Implemented a communication system using Bluetooth to establish a connection between robot and an Android phone, allowing for real-time exchange of GPS coordinates and goal information}
+        \resumeItem{CADed using OnShape to design robot's chassis}
+        \resumeItem{Employed KiCad to map out schematics and for Arduino-based control systems}
+      \resumeItemListEnd
+\resumeSubHeadingListEnd
+
+%-----------ACHIEVEMENTS-----------
+\section{Awards and Honors}
+    \begin{itemize}[leftmargin=0.15in, label={}]
+        \small{
+            \item{\textbf{2023 Wharton Global High School Investment Competition Semifinalist}{: Selected as one of 55 teams out of roughly 1,400 competing from 53 countries for creating a unique investment strategy and portfolio for a fictitious client}}
+            \item{\textbf{2023 MathWorks Math Modeling Challenge Second Round Qualifier}{: Top 25\% of submissions, implementing a Vector Autoreggresion (VAR) model to predict future sales of e-bikes}}
+        }
+ \end{itemize}
+%-------------------------------------------
+\end{document}

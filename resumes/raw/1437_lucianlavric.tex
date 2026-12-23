@@ -1,0 +1,232 @@
+
+ %-------------------------
+% Resume in Latex
+% Author : Jake Gutierrez
+% Based off of: https://github.com/sb2nov/resume
+% License : MIT
+%------------------------
+
+\documentclass[letterpaper,11pt]{article}
+
+\ifx\pdfglyphtounicode\undefined
+  \def\pdfglyphtounicode#1#2{}
+\fi
+
+\usepackage{latexsym}
+\usepackage[empty]{fullpage}
+\usepackage{titlesec}
+\usepackage{marvosym}
+\usepackage[usenames,dvipsnames]{color}
+\usepackage{verbatim}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+\usepackage{fancyhdr}
+\usepackage[english]{babel}
+\usepackage{tabularx}
+\input{glyphtounicode}
+
+
+%----------FONT OPTIONS----------
+% sans-serif
+% \usepackage[sfdefault]{FiraSans}
+% \usepackage[sfdefault]{roboto}
+% \usepackage[sfdefault]{noto-sans}
+% \usepackage[default]{sourcesanspro}
+
+% serif
+% \usepackage{CormorantGaramond}
+% \usepackage{charter}
+
+
+\pagestyle{fancy}
+\fancyhf{} % clear all header and footer fields
+\fancyfoot{}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+
+% Adjust margins
+\addtolength{\oddsidemargin}{-0.5in}
+\addtolength{\evensidemargin}{-0.5in}
+\addtolength{\textwidth}{1in}
+\addtolength{\topmargin}{-.5in}
+\addtolength{\textheight}{1.0in}
+
+\urlstyle{same}
+
+\raggedbottom
+\raggedright
+\setlength{\tabcolsep}{0in}
+
+% Sections formatting
+\titleformat{\section}{
+  \vspace{-4pt}\scshape\raggedright\large
+}{}{0em}{}[\color{black}\titlerule \vspace{-5pt}]
+
+% Ensure that generate pdf is machine readable/ATS parsable
+\pdfgentounicode=1
+
+%-------------------------
+% Custom commands
+\newcommand{\resumeItem}[1]{
+  \item\small{
+    {#1 \vspace{-2pt}}
+  }
+}
+
+\newcommand{\resumeSubheading}[4]{
+  \vspace{-2pt}\item
+    \begin{tabular*}{0.97\textwidth}[t]{l@{\extracolsep{\fill}}r}
+      \textbf{#1} & #2 \\
+      \textit{\small#3} & \textit{\small #4} \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeSubSubheading}[2]{
+    \item
+    \begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
+      \textit{\small#1} & \textit{\small #2} \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeProjectHeading}[2]{
+    \item
+    \begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
+      \small#1 & #2 \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeSubItem}[1]{\resumeItem{#1}\vspace{-4pt}}
+
+\renewcommand\labelitemii{$\vcenter{\hbox{\tiny$\bullet$}}$}
+
+\newcommand{\resumeSubHeadingListStart}{\begin{itemize}[leftmargin=0.15in, label={}]}
+\newcommand{\resumeSubHeadingListEnd}{\end{itemize}}
+\newcommand{\resumeItemListStart}{\begin{itemize}}
+\newcommand{\resumeItemListEnd}{\end{itemize}\vspace{-5pt}}
+
+%-------------------------------------------
+%%%%%%  RESUME STARTS HERE  %%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+
+\begin{document}
+
+%----------HEADING----------
+% \begin{tabular*}{\textwidth}{l@{\extracolsep{\fill}}r}
+%   \textbf{\href{http://sourabhbajaj.com/}{\Large Sourabh Bajaj}} & Email : \href{mailto:[email redacted]}{[email redacted]}\\
+%   \href{http://sourabhbajaj.com/}{http://www.sourabhbajaj.com} & Mobile : [phone redacted] \\
+% \end{tabular*}
+
+\begin{center}
+    \textbf{\Huge \scshape Lucian Lavric} \\ \vspace{1pt}
+    \small [phone redacted] $|$ \href{mailto:[email redacted]}{\underline{[email redacted]}} $|$ 
+    \href{https://linkedin.com/in/lucianlavric}{\underline{linkedin.com/in/lucianlavric}} $|$
+    \href{https://github.com/lucianlavric}{\underline{github.com/lucianlavric}}
+\end{center}
+
+
+%-----------EDUCATION-----------
+\section{Education}
+  \resumeSubHeadingListStart
+    \resumeSubheading
+      {Western University}{London, ON, Canada}
+      {Bachelor of Science, Honors Specialization in Computer Science}{Expected April 2028}
+    \resumeItemListStart
+       \resumeItem{Awards: \textbf{First Place – S:hacks (Scotiabank Hackathon, 2025)}, 
+Foresters Financial Scholarship (2024-2026), 
+FIBA U18 European Basketball Championship (Bronze Medalist)}
+\resumeItem{ Relevant Coursework: Data Structures \& Algorithms, Software Tools \& Systems Programming, Computer Science Fundamentals I \& II, Linear Algebra I}
+      \resumeItemListEnd
+  \resumeSubHeadingListEnd
+
+
+%-----------EXPERIENCE-----------
+\section{Experience}
+  \resumeSubHeadingListStart
+
+    \resumeSubheading
+     {Dejero}{March 2025 - April 2025}
+     {Tech Ops \& Automation Intern (Election Broadcasts) $|$ Twilio, GitHub Actions}{Canada}
+      \resumeItemListStart
+        \resumeItem{Engineered \textbf{35+} live streams during federal election coverage to audiences of \textbf{2,000–15,000+} with 99.9\% uptime across \textbf{500K+} total viewers}
+        \resumeItem{Debugged \textbf{100+} critical network failures via Dejero Control, sustaining \textbf{$<$1.6s} latency in live broadcasts}
+        \resumeItem{Optimized adaptive bitrate \textbf{(1–5 Mbps)} by refining cellular  blending algorithms under dynamic venue and crowd conditions}
+        \resumeItem{Coordinated AV \& uplink setups across \textbf{40+} venues, delivering fast, reliable deployment under tight deadlines}
+      \resumeItemListEnd
+    \resumeSubheading
+      {\href{https://www.hackwestern.com/} {\textbf{Hack Western}}}{January 2025 - Present}
+      {Software Developer $|$ Next.js, tRPC, TypeScript, PostgreSQL, Drizzle ORM, Vitest}{London, ON}
+      \resumeItemListStart
+        \resumeItem{Built secure backend authentication and unit-tested flows for \textbf{600+ preregistered users} and \textbf{2,000+ applicants}.}
+        \resumeItem{Developed complex user sessions and email delivery, improving backend stability for \textbf{500 hackers annually}.}
+        \resumeItem{Created dynamic frontend components for application portal and promo site, supporting \textbf{2000+ applicants}.}
+      \resumeItemListEnd
+    \resumeSubheading
+      {\href{https://www.hackwestern.com/} 
+      {\textbf{Childcan}}}{September 2025 - Present}
+      {Project Lead \& Software Developer $|$ React, Next.js}{London, ON}
+      \resumeItemListStart
+        \resumeItem{Leading a team of 4 developers to migrate Childcan’s platform from Wix/Squarespace to React/Next.js}
+        \resumeItem{Designing the architecture for frontend, backend, and database integrations to support \textbf{\$1M+ annual donations}}
+      \resumeItemListEnd
+    \resumeSubheading
+      {\href{https://github.com/UWO-TSI/FundhomecareGrantAggregator} 
+      {\textbf{Tech For Social Impact}}}{January 2025 - August 2025}
+      {Software Developer $|$ React, Vite, Supabase, GitHub Actions, JavaScript}{London, ON}
+      \resumeItemListStart
+        \resumeItem{Built a full-stack React/Vite app with a Supabase backend to aggregate palliative care grant data for nonprofits.}
+        \resumeItem{Automated Supabase DB refreshes and CI/CD pipelines using GitHub Actions, reducing manual work.}
+      \resumeItemListEnd
+      \resumeSubHeadingListEnd
+      
+% -----------Multiple Positions Heading-----------
+%    \resumeSubSubheading
+%     {Software Engineer I}{Oct 2014 - Sep 2016}
+%     \resumeItemListStart
+%        \resumeItem{Apache Beam}
+%          {Apache Beam is a unified model for defining both batch and streaming data-parallel processing pipelines}
+%     \resumeItemListEnd
+%    \resumeSubHeadingListEnd
+%-------------------------------------------
+
+    
+
+%-----------PROJECTS-----------
+\section{Technical Projects}
+    \resumeSubHeadingListStart
+    \resumeProjectHeading
+          {\href{https://www.3dwestern.ca/} {\textbf{3D Western}}\ $|$ \emph{React, Next.js, Typescript}}{}
+          \resumeItemListStart
+            \resumeItem{Building a Next.js + TypeScript + Tailwind dashboard for members to log in, upload, and track 3D prints, supporting \textbf{\$100K+} in additive manufacturing equipment and \textbf{\$50K+} in fundraising initiatives.}
+            \resumeItem{Integrating \textbf{\$16.8K }in new printers into the club’s workflow and improving accessibility for 200+ student users across engineering and design programs.}
+          \resumeItemListEnd
+      \resumeProjectHeading
+          {\href{https://github.com/lucianlavric/Gaslytics} {\textbf{GASLYTICS}}\ $|$ \emph{TwelveLabs SDK, React, Supabase, Tailwind CSS, Framer Motion, Railway, Vercel}}{}
+          \resumeItemListStart
+            \resumeItem{Developed a full-stack video analysis platform detecting 6 manipulation tactics (e.g., gaslighting, emotional blackmail) using multimodal AI via TwelveLabs Marengo 2.7 with structured, confidence-scored outputs.}
+            \resumeItem{Integrated Supabase services for user auth, video storage, and persistent chat history, using the Context API for seamless state management across sessions.}
+          \resumeItemListEnd
+    \resumeProjectHeading
+        {\href{https://github.com/lucianlavric/CanadaTechInternships-Summer2026} {\textbf{Canada Tech Internships List}}\ $|$ \emph{GitHub}}{}
+        \resumeItemListStart
+          \resumeItem{Created and maintain a repository of \textbf{500+ Canadian tech internships}, attracting \textbf{10K+ visitors} and \textbf{100+ stars} on GitHub.}
+        \resumeItemListEnd
+      
+    \resumeSubHeadingListEnd
+
+
+
+%
+%-----------PROGRAMMING SKILLS-----------
+\section{Technical Skills}
+ \begin{itemize}[leftmargin=0.15in, label={}]
+    \small{\item{
+     \textbf{Languages}{: Javascript, Typescript, Java, Python, C, SQL, HTML, CSS, JSON, Bash, YML} \\
+     \textbf{Libraries \& Frameworks}{: React, Next.js, Framer Motion, Supabase, Selenium, Drizzle ORM, Vitest, tRPC} \\
+     \textbf{Tools \& Technologies}{: Linux, Neovim, Intellij, Vscode, Node.js, PostgreSQL, Docker, Dejero} 
+    }}
+ \end{itemize}
+
+
+%-------------------------------------------
+\end{document}
+

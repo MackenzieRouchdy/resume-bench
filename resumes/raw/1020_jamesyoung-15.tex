@@ -1,0 +1,220 @@
+\documentclass[letterpaper,11pt]{article}
+
+\usepackage{latexsym}
+\usepackage[empty]{fullpage}
+\usepackage{titlesec}
+\usepackage{marvosym}
+\usepackage[usenames,dvipsnames]{color}
+\usepackage{verbatim}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+\usepackage{fancyhdr}
+\usepackage[english]{babel}
+\usepackage{tabularx}
+\usepackage{fontawesome5}
+\input{glyphtounicode}
+\usepackage{tikz}
+\usepackage{multicol}
+
+\newcommand{\ExternalLink}{%
+    \tikz[x=1.2ex, y=1.2ex, baseline=-0.05ex]{% 
+        \begin{scope}[x=1ex, y=1ex]
+            \clip (-0.1,-0.1) 
+                --++ (-0, 1.2) 
+                --++ (0.6, 0) 
+                --++ (0, -0.6) 
+                --++ (0.6, 0) 
+                --++ (0, -1);
+            \path[draw, 
+                line width = 0.5, 
+                rounded corners=0.5] 
+                (0,0) rectangle (1,1);
+        \end{scope}
+        \path[draw, line width = 0.5] (0.5, 0.5) 
+            -- (1, 1);
+        \path[draw, line width = 0.5] (0.6, 1) 
+            -- (1, 1) -- (1, 0.6);
+        }
+}
+
+
+%----------FONT OPTIONS----------
+% sans-serif
+% \usepackage[sfdefault]{FiraSans}
+% \usepackage[sfdefault]{roboto}
+% \usepackage[sfdefault]{noto-sans}
+% \usepackage[default]{sourcesanspro}
+
+% serif
+% \usepackage{CormorantGaramond}
+% \usepackage{charter}
+
+
+\pagestyle{fancy}
+\fancyhf{} % clear all header and footer fields
+\fancyfoot{}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+
+% Adjust margins
+\addtolength{\oddsidemargin}{-0.5in}
+\addtolength{\evensidemargin}{-0.5in}
+\addtolength{\textwidth}{1in}
+\addtolength{\topmargin}{-.5in}
+\addtolength{\textheight}{1.0in}
+
+\urlstyle{same}
+
+\raggedbottom
+\raggedright
+\setlength{\tabcolsep}{0in}
+
+% Sections formatting
+\titleformat{\section}{
+  \scshape\raggedright\large
+}{}{0em}{}[\color{black}\titlerule]
+\titlespacing*{\section}{0pt}{10pt}{5pt}
+
+% Ensure that generate pdf is machine readable/ATS parsable
+\pdfgentounicode=1
+
+%-------------------------
+% Custom commands
+\newcommand{\resumeItem}[1]{
+  \item\small{#1}
+}
+
+\newcommand{\resumeSubheading}[4]{
+  \item
+    \begin{tabular*}{\linewidth}[t]{l@{\extracolsep{\fill}}r}
+      \textbf{#1} & #2 \\
+      \textit{\small#3} & \textit{\small #4} \\
+    \end{tabular*}
+}
+
+\newcommand{\resumeSubSubheading}[2]{
+    \item
+    \begin{tabular*}{\linewidth}{l@{\extracolsep{\fill}}r}
+      \textit{\small#1} & \textit{\small #2} \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeProjectHeading}[2]{
+    \item
+    \begin{tabular*}{\linewidth}{l@{\extracolsep{\fill}}r}
+      \small#1 & #2 \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeSubItem}[1]{\resumeItem{#1}\vspace{-4pt}}
+
+\newcommand{\resumeBullet}{$\vcenter{\hbox{\tiny$\bullet$}}$}
+
+\newcommand{\resumeSubHeadingListStart}{\begin{itemize}[leftmargin=0.08in, label={}, topsep=0pt, partopsep=0pt, parsep=0pt, itemsep=5pt]}
+\newcommand{\resumeSubHeadingListEnd}{\end{itemize}}
+\newcommand{\resumeItemListStart}{\begin{itemize}[leftmargin=0.22in, label=\resumeBullet, topsep=2pt, partopsep=0pt, parsep=0pt, itemsep=1pt]}
+\newcommand{\resumeItemListEnd}{\end{itemize}}
+
+%-------------------------------------------
+%%%%%%  RESUME STARTS HERE  %%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+
+\begin{document}
+
+
+\begin{center}
+    \textbf{\Huge \scshape James Young} \\ \vspace{1pt}
+    \small 
+    \href{mailto:[email redacted]}{\faEnvelope { [email redacted]}} $|$ 
+    \href{https://github.com/jamesyoung-15} {\faGithub\ {github.com/jamesyoung-15}} $|$
+    \href{https://linkedin.com/in/jamesyyoung}{\faLinkedin { linkedin.com/in/jamesyyoung}}
+\end{center}
+
+%-----------Summary-----------
+% \section{Summary}
+% \begin{itemize}[leftmargin=0.22in]
+%     \item \small{Infrastructure Engineer with hands-on experience in Linux systems, automation, and cloud infrastructure. Strong background in configuration management, infrastructure as code, and platform services.}
+% \end{itemize}
+
+%-----------EXPERIENCE-----------
+\section{Experience}
+  \resumeSubHeadingListStart
+
+  \resumeSubheading
+    {Platform Engineer}{January 2026 -- Present}
+    {American Family Insurance}{United States}
+    \resumeItemListStart
+      \resumeItem{Automated provisioning of multi-node database clusters (SQL Server Always On, Oracle RAC) on VMware vSphere with Ansible and Python in Ansible Automation Platform (AAP), replacing manual DNS and IP requests, Active Directory setup, and shared disk configuration to cut cluster delivery from several days to the same day}
+      \resumeItem{Converted AAP job, workflow, and input form definitions that were previously hand-edited in the web UI into configuration as code in Git, with drift detection against the live platform and automated syncing of form options from ServiceNow APIs}
+      \resumeItem{Built scheduled end-to-end test builds of the server provisioning pipeline across different domains, operating systems, and networks to catch regressions before users do}
+      \resumeItem{Developed a Python audit tool that reconciles DNS and IP data across two Infoblox grids and vSphere, flagging over 50 unreserved IP addresses at risk of conflicts}
+    \resumeItemListEnd
+
+  \resumeSubheading
+    {Software Engineering Intern}{June 2025 -- December 2025}
+    {Granite Telecommunications}{United States}
+    \resumeItemListStart
+      \resumeItem{Built testing infrastructure that automates flashing images to Linux edge devices, orchestrate health checks, and run verification scripts to streamline device QA}
+      \resumeItem{Added FastAPI endpoints for developers to access devices, run tests, and retrieve results remotely}
+      \resumeItem{Worked on building an automated invoice processing pipeline using OCR and Gemini to extract, classify, and structure data from unstructured invoices from multiple vendors}
+    \resumeItemListEnd
+
+    \resumeSubheading
+      {Software Developer Intern}{December 2023 -- February 2024}
+      {Intelligent Design Technology Limited}{Hong Kong}
+      \resumeItemListStart
+        \resumeItem{Developed a prototype for human fall detection for a Raspberry PI based robot in Python using OpenCV and TensorFlow}
+      \resumeItemListEnd
+
+  \resumeSubHeadingListEnd
+
+%-----------SKILLS-----------
+\section{Skills}
+ \begin{itemize}[leftmargin=0.08in, label={}, topsep=0pt, partopsep=0pt, parsep=0pt, itemsep=1pt]
+    \small
+    \item \textbf{Languages}: Python, Go, Bash, SQL
+    \item \textbf{Tools}: Git, Ansible, Terraform, Docker
+    % \item \textbf{Platforms}: Linux (RHEL, Debian, Ubuntu), Windows Server (2019, 2022), Proxmox
+    \item \textbf{Cloud}: AWS (EC2, S3, IAM, VPC, Lambda)
+    \item \textbf{Certifications}: AWS Certified Solutions Architect (SAA-C03), Red Hat Certified System Administrator (RHCSA)
+    % \item \textbf{Certifications}: AWS Certified Solutions Architect (SAA-C03), Red Hat Certified Engineer (RHCE, RHCSA)
+ \end{itemize}
+
+
+%-----------PROJECTS-----------
+\section{Personal Projects}
+    \resumeSubHeadingListStart
+        % Project 1
+        \resumeSubheading
+            {\textbf{\href{https://github.com/jamesyoung-15/homelab}{Homelab}}}{\emph{\href{https://jyyhomelab.com}{jyyhomelab.com}}}
+            {Linux, Docker, Ansible, Terraform}{}
+            \resumeItemListStart
+            \resumeItem{Built and managed a setup of servers and network equipment for experimenting and self-hosting services}
+            \resumeItem{Utilized Proxmox for virtualization, OPNsense for network management, and Terraform and Ansible for infrastructure as code and configuration management}
+            \resumeItemListEnd
+        
+        % Project 2
+        \resumeSubheading
+            {\textbf{\href{https://faceblur.jyylab.com}{Serverless Face Blurrer}}}{\emph{\href{}{}}}
+            {React, Python, Lambda, DynamoDB, S3, Rekognition, Terraform}{}
+            \resumeItemListStart
+                \resumeItem{Developed a full-stack application that automatically blurs faces in images uploaded to an S3 bucket with job queues stored in DynamoDB}
+                \resumeItem{Frontend built with React and backend built with Python using AWS Lambda and Rekognition, SQS for job queuing}
+                \resumeItem{Deployed the application using Terraform with CI/CD implemented with Github Actions}
+            \resumeItemListEnd
+
+    \resumeSubHeadingListEnd
+
+%-----------EDUCATION-----------
+\section{Education}
+  \resumeSubHeadingListStart
+    \resumeSubheading
+        {Boston University}{September 2024 -- May 2027}
+        {Master of Science in Computer Science (Part-time)}{United States}
+    \resumeSubheading
+        {Hong Kong University of Science and Technology}{September 2020 -- June 2024}
+        {Bachelor of Engineering in Electronic Engineering}{Hong Kong}
+  \resumeSubHeadingListEnd
+
+%-------------------------------------------
+\end{document}

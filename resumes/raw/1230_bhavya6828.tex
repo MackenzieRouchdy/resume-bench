@@ -1,0 +1,166 @@
+\documentclass[letterpaper,11pt]{article}
+
+\usepackage{latexsym}
+\usepackage[empty]{fullpage}
+\usepackage{titlesec}
+\usepackage[usenames,dvipsnames]{color}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+\usepackage{fancyhdr}
+\usepackage[english]{babel}
+\usepackage{tabularx}
+\input{glyphtounicode}
+
+\pagestyle{fancy}
+\fancyhf{}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+
+\addtolength{\oddsidemargin}{-0.5in}
+\addtolength{\textwidth}{1in}
+\addtolength{\topmargin}{-.5in}
+\addtolength{\textheight}{1.0in}
+
+\urlstyle{same}
+\raggedbottom
+\raggedright
+\setlength{\tabcolsep}{0in}
+
+\titleformat{\section}{
+  \vspace{-4pt}\scshape\raggedright\large
+}{}{0em}{}[\color{black}\titlerule \vspace{-5pt}]
+
+\pdfgentounicode=1
+
+\newcommand{\resumeItem}[1]{
+  \item\small{#1 \vspace{-2pt}}
+}
+
+\newcommand{\resumeSubheading}[4]{
+  \vspace{-2pt}\item
+  \begin{tabular*}{0.97\textwidth}[t]{l@{\extracolsep{\fill}}r}
+    \textbf{#1} & #2 \\
+    \textit{\small#3} & \textit{\small #4} \\
+  \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeProjectHeading}[2]{
+  \item
+  \begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
+    \small#1 & #2 \\
+  \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeSubHeadingListStart}{\begin{itemize}[leftmargin=0.15in, label={}]}
+\newcommand{\resumeSubHeadingListEnd}{\end{itemize}}
+\newcommand{\resumeItemListStart}{\begin{itemize}}
+\newcommand{\resumeItemListEnd}{\end{itemize}\vspace{-5pt}}
+
+\begin{document}
+
+%----------HEADING----------
+\begin{center}
+  \textbf{\Huge \scshape Bhavya Wadhwa} \\ \vspace{1pt}
+  \small
+  [phone redacted] $|$
+  \href{mailto:[email redacted]}{[email redacted]} $|$
+  \href{https://linkedin.com/in/bwadhwa}{linkedin.com/in/bwadhwa} $|$
+  \href{https://github.com/bhavya6828}{github.com/bhavya6828} $|$
+  \href{https://bhavyawadhwa.vercel.app}{bhavyawadhwa.vercel.app}
+\end{center}
+
+%-----------EDUCATION-----------
+\section{Education}
+\resumeSubHeadingListStart
+  \resumeSubheading
+    {University of Massachusetts Amherst}{Amherst, MA}
+    {B.S. in Computer Science (Honors), Minor in Business \textbf{GPA: 3.96}}{Aug 2024 -- May 2028}
+  \resumeItemListStart
+    \resumeItem{Relevant Coursework: Data Structures, Object-Oriented Programming, Calculus III, Probability \& Statistics}
+    \resumeItem{Focus Areas: Object-Oriented Design, Software Development, Problem Solving}
+  \resumeItemListEnd
+\resumeSubHeadingListEnd
+
+%-----------EXPERIENCE-----------
+\section{Experience}
+\resumeSubHeadingListStart
+
+  \resumeSubheading
+    {Data Analyst Intern}{Jun 2025 -- Sep 2025}
+    {Global Origin, LLC}{Remote}
+  \resumeItemListStart
+    \resumeItem{Analyzed user engagement metrics (DAU, MAU, ARPU, churn) to support data-driven business decisions.}
+    \resumeItem{Conducted A/B testing and behavioral analysis to improve feature adoption and user experience.}
+    \resumeItem{Communicated insights through dashboards and reports to developers, designers, and marketing stakeholders.}
+  \resumeItemListEnd
+
+  \resumeSubheading
+    {Undergraduate Research Assistant}{May 2025 -- Sep 2025}
+    {Wireless and Sensor Systems Lab}{Amherst, MA}
+  \resumeItemListStart
+    \resumeItem{Designed reusable Python pipelines to preprocess and analyze large-scale physiological sensor datasets, improving data reliability and reproducibility.}
+    \resumeItem{Built and evaluated machine learning models (SVM, KNN, CNN), achieving 92.9\% validation accuracy.}
+    \resumeItem{Developed visualizations and performance reports to compare experimental outcomes across conditions.}
+  \resumeItemListEnd
+
+  \resumeSubheading
+    {Peer Research Consultant}{Sep 2025 -- Present}
+    {UMass Amherst}{Amherst, MA}
+  \resumeItemListStart
+    \resumeItem{Provided technical and methodological guidance on research projects, resolving 10+ support requests per shift.}
+    \resumeItem{Collaborated with peers on short-term and semester-long projects, emphasizing clear communication and accountability.}
+  \resumeItemListEnd
+
+  \resumeSubheading
+    {Data Management Intern}{May 2024 -- Aug 2024}
+    {Delta Healthcare}{Remote}
+  \resumeItemListStart
+    \resumeItem{Cleaned, organized, and processed large datasets using Python (Pandas, NumPy), reducing manual effort by 20\%.}
+    \resumeItem{Automated data workflows including merging, filtering, and deduplication to improve operational efficiency.}
+  \resumeItemListEnd
+
+\resumeSubHeadingListEnd
+
+%-----------PROJECTS-----------
+\section{Projects}
+\resumeSubHeadingListStart
+
+  \resumeProjectHeading
+    {\textbf{NORTHSTAR} $|$ \emph{Ongoing} $|$ React, Node.js, PostgreSQL}{}
+  \resumeItemListStart
+    \resumeItem{Building a career development platform that delivers industry insights, resume feedback, and interview practice tools for students and early professionals.}
+    \resumeItem{Developed full-stack features to manage user profiles, resumes, and personalized insights using a modular and scalable architecture.}
+    \resumeItem{Applied object-oriented design principles and RESTful APIs to support maintainability, extensibility, and future integrations.}
+  \resumeItemListEnd
+
+  \resumeProjectHeading
+    {\textbf{Campus Connect} $|$ CalHacks 12.0 $|$ React, Node.js, PostgreSQL}{}
+  \resumeItemListStart
+    \resumeItem{Built a full-stack campus networking platform enabling users to discover events and connections based on interests.}
+    \resumeItem{Integrated third-party APIs (Claude AI, Google Places, Google Calendar) to deliver personalized recommendations and scheduling.}
+    \resumeItem{Designed scalable backend logic and database schemas to support user growth and feature expansion.}
+  \resumeItemListEnd
+
+  \resumeProjectHeading
+    {\textbf{Portfolio Website} $|$ Next.js, Tailwind CSS, Framer Motion}{}
+  \resumeItemListStart
+    \resumeItem{Designed and developed a responsive personal portfolio with a focus on accessibility, performance, and UI design.}
+    \resumeItem{Deployed a fast-loading, mobile-friendly site using best practices in frontend development.}
+  \resumeItemListEnd
+
+\resumeSubHeadingListEnd
+
+%-----------TECHNICAL SKILLS-----------
+\section{Technical Skills}
+\begin{itemize}[leftmargin=0.15in, label={}]
+\small{
+  \item{
+    \textbf{Languages}: Java, Python, JavaScript, HTML/CSS \\
+    \textbf{Frameworks}: React.js, Next.js, Node.js, Tailwind CSS, JUnit \\
+    \textbf{Libraries}: Pandas, NumPy, scikit-learn, Matplotlib, TensorFlow, Keras \\
+    \textbf{Version Control}: Git, GitHub
+  }
+}
+\end{itemize}
+
+\end{document}

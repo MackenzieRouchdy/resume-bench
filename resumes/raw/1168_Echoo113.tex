@@ -1,0 +1,128 @@
+\documentclass[a4paper,10pt]{article}
+\usepackage{latexsym}
+\usepackage[empty]{fullpage}
+\usepackage{titlesec}
+\usepackage{marvosym}
+\usepackage{enumitem}
+\usepackage{xcolor}
+\usepackage[pdftex]{hyperref}
+\definecolor{linkteal}{RGB}{0,128,128}
+\definecolor{pubtitle}{RGB}{0,70,140}
+\hypersetup{colorlinks=true, linkcolor=linkteal, urlcolor=linkteal, citecolor=linkteal}
+\usepackage{fancyhdr}
+\usepackage{fontawesome}
+\usepackage{setspace}   % 控制行距
+
+
+% ---- 页面格式 ----
+\pagestyle{fancy}
+\fancyhf{}
+\fancyfoot{}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+
+% ---- 边距 ----
+\addtolength{\oddsidemargin}{-0.5in}
+\addtolength{\evensidemargin}{-0.5in}
+\addtolength{\textwidth}{1in}
+\addtolength{\topmargin}{-.7in}
+\addtolength{\textheight}{1.4in}
+
+% ---- Section 样式 ----
+\titleformat{\section}{
+  \vspace{2pt}\bfseries\large\uppercase % 全大写 + 加粗
+}{}{0em}{}[\titlerule \vspace{4pt}]
+
+% ---- item 列表样式 ----
+\renewcommand{\labelitemii}{$\circ$}
+\setlist[itemize]{topsep=4pt, itemsep=2pt, leftmargin=12pt}
+
+% ---- 简历开始 ----
+\begin{document}
+\setstretch{1.1}   % 全文行距更大，适合CV
+
+% ---------- Header ----------
+\begin{center}
+    {\Large \scshape Yanan He} \\[4pt]   % 名字缩小
+    \faMapMarker\ New Haven, CT \quad \faEnvelope\ \href{mailto:[email redacted]}{[email redacted]} \quad \faGlobe\ \href{https://echoo113.github.io}{echoo113.github.io}
+\end{center}
+
+\begin{center}
+\textit{I study why AI \textbf{works} when it works, why it \textbf{fails} when it doesn't, and how understanding those differences can help us \textbf{build better models}.}
+\end{center}
+\vspace{2pt}
+
+% ---------- Education ----------
+\section{Education}
+\vspace{-2mm}
+\textbf{Yale University}, New Haven, CT \hfill Aug 2026 -- May 2028 \\
+M.S. in Computer Science \hfill \textbf{\textit{Fully Funded}} \\[4pt]
+\textbf{Purdue University}, West Lafayette, IN \hfill Aug 2023 -- May 2026 \\
+B.S. in Computer Science \& Mathematics-Statistics \hfill GPA: 3.96/4.0 $\mid$ \textbf{\textit{Graduated with Distinction}}
+
+% ---------- Research Experience ----------
+\section{Research Experience}
+\vspace{-3mm}
+\setlength{\parindent}{0pt}
+
+\textbf{NLP Lab, Yale University} \hfill \textit{New Haven, CT} \\
+\textit{Research Assistant} $\mid$ Advisor: Arman Cohan \hfill Apr 2026 -- Present
+\begin{itemize}
+  \item \textbf{LLM Efficiency \& Post-Training} -- adapting LLMs in the \textbf{activation space}, using \textbf{70--150$\times$} fewer trainable parameters than LoRA across SFT and RL.
+  \item \textbf{Model Behavior \& Mechanistic Interpretability} -- investigating what \textbf{steering vectors} encode about model behavior and how they can enable \textbf{selective behavioral control}.
+  \item \textbf{LLM-as-a-Judge for Deep Research Agents} -- developed REFLECT, a fine-grained benchmark for evaluating \textbf{judge reliability} across agent reasoning, tool use, and final reports \hyperlink{pub:reflect}{[3]}.
+\end{itemize}
+
+\vspace{4pt}
+\textbf{Graph Lab, Stony Brook University} \hfill \textit{Stony Brook, NY} \\
+\textit{Research Assistant} $\mid$ Advisor: Tengfei Ma \hfill May 2025 -- Apr 2026
+\begin{itemize}
+  \item \textbf{Time-Series Modeling} -- \textbf{prevented latent collapse in JEPA}-based anomaly prediction with structured codebooks \hyperlink{pub:scjepa}{[1]}; detected multivariate anomalies as \textbf{causal residual shifts} via multi-scale structural consistency \hyperlink{pub:caad}{[4]}.
+  \item \textbf{LLM Reasoning in Geometric Space} -- to avoid the inference cost of tree search, guided reasoning with directions learned in \textbf{hyperbolic space}, solving math and code in a \textbf{single decoding pass} \hyperlink{pub:hyperguide}{[2]}.
+\end{itemize}
+
+\section{Selected Publications}
+\vspace{-10pt}
+\begin{enumerate}[leftmargin=1.8em, itemsep=6pt, parsep=0pt]
+
+\item \hypertarget{pub:scjepa}{}SC-JEPA: Stabilizing Latent Predictive Learning for Time-Series Anomaly Prediction \\
+\textbf{Yanan He}, Yunshi Wen, Xin Wang, Tengfei Ma \\
+\textit{SDM 2026; ICML 2026 @ Forecast.}
+
+\item \hypertarget{pub:hyperguide}{}HyperGuide: Hyperbolic Guidance for Efficient Multi-Step Reasoning in Large Language Models \\
+Yuyu Liu, Haotian Xu, \textbf{Yanan He}, Sarang Rajendra Patil, Mengjia Xu, Tengfei Ma \\
+\textit{ICLR 2027.}
+
+\item \hypertarget{pub:reflect}{}Time to REFLECT: Can We Trust LLM Judges for Evidence-based Research Agents? \hfill {\scriptsize \textsuperscript{*} Equal contribution.} \\
+Leyao Wang\textsuperscript{*}, \textbf{Yanan He}\textsuperscript{*}, Peng Chen, Asaf Yehudai, Yixin Liu, Rex Ying, Michal Shmueli-Scheuer, Arman Cohan \\
+\textit{arXiv:2605.19196.}
+
+\item \hypertarget{pub:caad}{}CAAD: Causality-Aware Multivariate Time Series Anomaly Detection via Multi-Scale Alignment and Structural Causal Consistency \\
+Xin Wang, Yunshi Wen, \textbf{Yanan He}, Haotian Xu, Youlan Zhao, Michel Ferreira Cardia Haddad, Tengfei Ma \\
+\textit{SIGKDD 2026 Research Track.}
+
+\end{enumerate}
+
+% ---------- Teaching & Service ----------
+\section{Teaching \& Service}
+\vspace{-2mm}
+\textbf{Teaching Fellow}, Yale University \hfill Fall 2026 -- Spring 2027 \\
+CPSC 4880/5880: Advances in Frontier AI Models (Fall 2026); CPSC 4770/5770: Large Language Models (Spring 2027) \\[2pt]
+\textbf{Reviewer}: COLM 2026; KDD 2027; NAACL 2027; ACL 2027
+
+% ---------- Skills ----------
+\section{Skills}
+\vspace{-2mm}
+\textbf{Programming Languages:} Python, Java, C/C++, Assembly, R, SQL, MATLAB, JavaScript, HTML/CSS \\
+\textbf{Frameworks \& Tools:} PyTorch, Hugging Face, NumPy, Pandas, scikit-learn \\
+\textbf{Languages:} English (Professional), Chinese (Native)
+
+
+
+
+
+
+
+
+
+\end{document}

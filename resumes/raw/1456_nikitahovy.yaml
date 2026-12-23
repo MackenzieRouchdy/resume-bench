@@ -1,0 +1,77 @@
+name: "Nikita Hovyadinov"
+email: "[email redacted]"
+phone: "[redacted]"
+location: "West Lafayette, IN"
+links:
+  GitHub: "https://github.com/nikitahovy"
+  LinkedIn: "https://linkedin.com/in/nikitahovyadinov"
+  Portfolio: "https://nikita-hovyadinov.vercel.app"
+
+education:
+  - school: "Purdue University"
+    degree: "B.S. Computer Science (Machine Intelligence concentration), Mathematics minor"
+    dates: "Expected May 2028"
+    extra: "Relevant Coursework: Data Structures & Algorithms, Systems Programming, Database Systems, Computer Architecture, Object-Oriented Programming (Java), Discrete Math, Linear Algebra, Coding in C. Leadership: Purdue Swim Club Officer."
+
+experience:
+  - company: "Barnes & Thornburg LLP"
+    title: "Artificial Intelligence Intern"
+    location: "Indianapolis, IN"
+    dates: "Summer 2026"
+    bullets:
+      - text: "Built multi-step AI workflows on Harvey and similar platforms to automate legal document-review tasks across a corpus of millions of litigation and transactional documents."
+        tags: ["ml", "llm", "ai"]
+      - "Developed a document-comparison workflow that flagged discrepancies between letter-of-intent (LOI) base forms and executed final versions, surfacing mismatched terms for attorney review."
+      - text: "Built an embeddings-based evaluation comparing two document-processing approaches to determine which produced more accurate retrieval, informing the firm's AI tooling decisions."
+        tags: ["ml", "llm"]
+      - "Authored AI best-practices documentation cataloging 30+ enterprise applications by AI-integration suitability, establishing adoption criteria to guide rollout across departments."
+  - company: "LegalText AI"
+    title: "Data Analytics Intern"
+    location: "Remote"
+    dates: "Summer 2025"
+    bullets:
+      - text: "Developed and fine-tuned LLM pipelines for semantic search, retrieval-augmented generation (RAG), and question-answering over a litigation support knowledge base of millions of legal documents."
+        tags: ["ml", "llm", "rag"]
+      - "Engineered the database architecture to efficiently store and query legal cases for the LLM pipelines, improving data retrieval speed and supporting integration with analytical applications."
+      - "Built a high-performance RESTful Flask API as the primary backend interface, optimizing data flow and reducing critical query response time for end users by an estimated 30%."
+  - company: "Purdue University"
+    title: "Computer Science Bridge Program TA"
+    location: "West Lafayette, IN"
+    dates: "Summer 2025"
+    bullets:
+      - "Mentored 60+ incoming students through an intensive two-week introductory computer science curriculum."
+      - "Led daily lab sessions and one-on-one support on object-oriented programming and problem-solving fundamentals."
+
+projects:
+  - name: "PolyFollow"
+    stack: "Python (FastAPI), Next.js, React, TypeScript, Anthropic Claude, REST APIs"
+    link: "https://github.com/nikitahovy"
+    bullets:
+      - "Built a full-stack, real-time trading system that tracks top Polymarket traders, polling activity concurrently every 8 seconds to flag consensus signals when 3+ profitable traders take the same side within a 30-minute window."
+      - text: "Validated each signal through a hybrid LLM pipeline (Perplexity for research, Claude for a structured verdict), mapped it to the equivalent Kalshi market, and paper-traded it with mark-to-market P&L."
+        tags: ["llm", "ai"]
+      - "Shipped a RESTful FastAPI backend behind a live React/Next.js dashboard and a full CLI, with cross-platform one-command launch across Windows, macOS, and Linux."
+  - name: "NeuralStat"
+    stack: "Python, Flask, REST APIs, Google Gemini, XGBoost, PostgreSQL"
+    link: "https://github.com/nikitahovy"
+    bullets:
+      - text: "Engineered an AI-powered NFL sports analytics platform delivering predictive insights for games and players over a dataset of 2.3 million records."
+        tags: ["ml", "ai"]
+      - text: "Built an ML prediction engine using XGBoost and logistic regression, achieving up to 80% accuracy on game-outcome prediction."
+        tags: ["ml"]
+      - "Designed an end-to-end natural language query system using Gemini to translate user questions into executable SQL and return precise, analytical results."
+  - name: "2D/3D Game Engine"
+    stack: "C++17 (SDL2, OpenGL 3.3), Rust (Bevy, bevy_rapier3d)"
+    link: "https://github.com/nikitahovy"
+    bullets:
+      - "Built a 2D game engine from scratch in C++17, implementing a fixed-timestep loop, AABB physics, tilemap rendering, animation, and procedural audio."
+      - "Extended it with a Rust/Bevy 3D destructible voxel sandbox featuring greedy meshing, raymarched voxel carving, and flood-fill debris disconnection."
+      - "Simulated rigid-body physics across a ~1,460-chunk destructible environment with a 48-material palette."
+
+skills:
+  Languages: ["Python", "Java", "C++", "C", "TypeScript", "JavaScript", "SQL", "Rust", "R"]
+  "Web & APIs": ["REST API", "WebSockets", "FastAPI", "Flask", "React", "Next.js", "HTML/CSS", "microservices", "async/concurrency"]
+  "AI & ML": ["LLM pipelines", "RAG", "Anthropic Claude", "Google Gemini", "scikit-learn", "XGBoost", "Computer Vision", "Pydantic", "embeddings"]
+  "Cloud & Tooling": ["AWS", "Docker", "CI/CD", "GitHub Actions", "Linux", "Bash", "Git", "pytest"]
+  "Databases & Data": ["PostgreSQL", "MongoDB", "SQLite", "Supabase"]
+  Certifications: ["Data Scientist: Analytics Career Path (Codecademy)", "Intermediate Machine Learning (Codecademy)", "Generative AI on AWS"]

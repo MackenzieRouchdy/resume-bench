@@ -1,0 +1,202 @@
+\documentclass[letterpaper,11pt]{article}
+
+\usepackage{latexsym}
+\usepackage[empty]{fullpage}
+\usepackage{titlesec}
+\usepackage{marvosym}
+\usepackage[usenames,dvipsnames]{color}
+\usepackage{verbatim}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+\usepackage{fancyhdr}
+\usepackage[english]{babel}
+\usepackage{tabularx}
+\usepackage{xcolor}
+\usepackage{fontawesome5}
+
+\input{glyphtounicode}
+
+% -------------------- FONT --------------------
+\pagestyle{fancy}
+\fancyhf{} % Clear all header and footer fields
+\fancyfoot{}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+\renewcommand{\familydefault}{\sfdefault}
+
+% Adjust margins
+\addtolength{\oddsidemargin}{-0.5in}
+\addtolength{\evensidemargin}{-0.5in}
+\addtolength{\textwidth}{1in}
+\addtolength{\topmargin}{-0.5in}
+\addtolength{\textheight}{1.0in}
+
+\urlstyle{same}
+
+\raggedbottom
+\raggedright
+\setlength{\tabcolsep}{0in}
+
+% Section Formatting
+\titleformat{\section}{
+  \vspace{-5pt}\sffamily\raggedright\large\bfseries
+}{}{0em}{}[\color{black}\titlerule \vspace{-5pt}]
+
+% Subsection Formatting
+\titleformat{\subsection}{
+  \vspace{-4pt}\scshape\raggedright\large
+}{\hspace{-.15in}}{0em}{}[\color{black}\vspace{-8pt}]
+
+% Ensure the generated PDF is machine readable/ATS parsable
+\pdfgentounicode=1
+
+% -------------------- CUSTOM COMMANDS --------------------
+\newcommand{\resumeItem}[1]{
+  \item\small{
+    {#1 \vspace{-2pt}}
+  }
+}
+
+\newcommand{\resumeProjectHeading}[2]{
+  \item
+  \begin{tabular*}{1\textwidth}{l@{\extracolsep{\fill}}r}
+    \small#1 & #2 \\
+  \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeSubheading}[4]{
+  \vspace{-2pt}\item
+  \begin{tabular*}{1\textwidth}[t]{l@{\extracolsep{\fill}}r}
+    \textbf{#1} & #2 \\
+    \textit{\small#3} & \textit{\small #4} \\
+  \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeSubItem}[1]{\resumeItem{#1}\vspace{-4pt}}
+\newcommand{\resumeSubHeadingListStart}{\begin{itemize}[leftmargin=0in, label={}]}
+\newcommand{\resumeSubHeadingListEnd}{\end{itemize}}
+\newcommand{\resumeItemListStart}{\begin{itemize}[leftmargin=0.25in]}
+\newcommand{\resumeItemListEnd}{\end{itemize}\vspace{-5pt}}
+
+\renewcommand\labelitemii{$\vcenter{\hbox{\tiny$\bullet$}}$}
+
+\setlength{\footskip}{4.08003pt}
+
+\begin{document}
+
+% -------------------- HEADING--------------------
+\vspace{-7pt}
+
+\begin{center}
+  \textbf{\Huge \scshape Tomas Oh} \\ \vspace{4pt}
+  \small
+  \faIcon{envelope}
+  \href{mailto:[email redacted]}
+  {\underline{[email redacted]}}
+  \faIcon{linkedin}
+  \href{https://www.linkedin.com/in/tomaasoh/}{\underline{www.linkedin.com/in/tomaasoh/}}
+  \faIcon{github}
+  \href{https://github.com/tomasohCHOM}{\underline{github.com/tomasohCHOM}}
+  \faIcon{home}
+  {Orange County, CA}
+\end{center}
+
+% EDUCATION
+\section{Education}
+\resumeSubHeadingListStart
+\resumeSubheading
+{California State University, Fullerton}{Aug 2022 -- Dec 2025}
+{B.S. Computer Science, Minor in Mathematics}{GPA: 3.96/4.0}
+\resumeSubHeadingListEnd
+
+% EXPERIENCE
+\section{Experience}
+\resumeSubHeadingListStart
+
+\resumeProjectHeading
+{\textbf{Software Development Engineer Intern} $|$
+  \footnotesize\emph{Amazon Web Services}}{May 2025 -- Aug 2025}
+\resumeItemListStart
+\resumeItem{Designed and implemented a new \textbf{AWS Marketplace Catalog API} feature end-to-end using \textbf{Java}, \textbf{AWS} Lambda, Step Functions, CDK, S3, and \textbf{React/TypeScript}, enabling vendors to manage reseller agreements with less operational friction.}
+\resumeItem{Collaborated with PMs, UX designers, and cross-service teams to define customer requirements for \textbf{$\sim$3,500} Marketplace ISVs and ensure alignment with business and compliance needs.}
+\resumeItem{Created a \textbf{Python CLI} tool to simplify execution of asynchronous API workflows, increasing testing efficiency time by \textbf{35\%}.}
+\resumeItem{Developed a \textbf{React} page in the Marketplace website that provides customers visibility into their Catalog API request history.}
+\resumeItemListEnd
+
+\resumeProjectHeading
+{\textbf{Supplemental Instruction Leader} $|$
+  \footnotesize\emph{California State University, Fullerton}}{Jan 2024 -- Dec 2025}
+\resumeItemListStart
+\resumeItem{Conducted weekly sessions to reinforce \textbf{multivariable} and \textbf{vector calculus} concepts through practical examples.}
+\resumeItem{Designed collaborative group challenges to enhance students' conceptual understanding of complex mathematical topics.}
+\resumeItem{Facilitated active engagement and peer-led discussions among \textbf{50+} students, leading to \textbf{13-18\%} higher class performance.}
+\resumeItemListEnd
+
+\resumeProjectHeading
+{\textbf{Data Science and AI/Robotics Research Intern} $|$
+  \footnotesize\emph{Project ACCESS at CSUF}}{June 2024 -- Aug 2024}
+\resumeItemListStart
+\resumeItem{Spearheaded two project initiatives, collaborating with 5 researchers in building solutions to address social justice issues.}
+\resumeItem{Built an ML model with \textbf{Python} and \textbf{scikit-learn} to predict salaries in the tech industry based on demographic data.}
+\resumeItem{Integrated fall-detection and alert system for a \textbf{Raspberry PI 5} Robot Car with Python and YOLO v8 model detection.}
+\resumeItemListEnd
+
+\resumeSubHeadingListEnd
+
+% PROJECTS
+\section{Projects}
+\resumeSubHeadingListStart
+\resumeProjectHeading
+{\textbf{vimaroo} $|$ \emph{SvelteKit, TypeScript, TailwindCSS, PostgreSQL, Monaco, Vim}}{\footnotesize\faIcon{github} \href{https://github.com/tomasohCHOM/vimaroo}{tomasohCHOM/vimaroo}}
+\resumeItemListStart
+\resumeItem{Created a web application that allows users to practice \textbf{Vim} keybindings, featuring interactive, motion-focused tests.}
+\resumeItem{Designed a minimal and customizable testing experience, allowing users to target specific Vim motions and skills.}
+\resumeItem{Seamlessly integrated authentication and real-time user statistics, attracting \textbf{100+} users and earning \textbf{35+} GitHub stars.}
+\resumeItemListEnd
+
+\resumeProjectHeading
+{\textbf{aoc-dailies} $|$ \emph{Deno, TypeScript, Discord REST, Advent Of Code}}{\footnotesize\faIcon{github} \href{https://github.com/tomasohCHOM/aoc-dailies}{tomasohCHOM/aoc-dailies}}
+\resumeItemListStart
+\resumeItem{Implemented a Discord webhook to send Advent Of Code daily challenge notifications to a server with \textbf{2000+} members.}
+\resumeItem{Automated daily challenge updates with \textbf{cron jobs} and \textbf{web scraping}, delivering them via Discord embeds.}
+\resumeItemListEnd
+
+\resumeSubHeadingListEnd
+
+% SKILLS
+\section{Skills}
+\begin{itemize}[leftmargin=0.1in, label={}]
+  \small{\item{
+    \textbf{Languages}{: C, C++, Python, TypeScript, JavaScript, Go, Java, Rust, HTML/CSS, SQL, Swift, MATLAB} \\
+    \textbf{Web Development}{: Node.js, Express, Next.js, ReactJS, Svelte, Flask, FastAPI, TailwindCSS, Playwright} \\
+    \textbf{Databases \& Cloud}{: PostgreSQL, SQLite, MongoDB, AWS, Firebase, Docker, Redis, MinIO} \\
+    \textbf{Tools}{: Git, Bash, Linux, Vim, REST APIs, CI/CD, Jupyter Notebook, Postman, MS Office}
+ }}
+\end{itemize}
+
+% LEADERSHIP
+\section{Leadership}
+\resumeSubHeadingListStart
+
+\resumeProjectHeading
+{\textbf{Open Source Software Team Lead} $|$
+  \footnotesize\emph{Association for Computing Machinery (ACM)}}{Aug 2024 -- May 2025}
+\resumeItemListStart
+\resumeItem{Led an \textbf{open-source software} initiative within CSUF's largest computer science club, consisting of \textbf{100+} contributors.}
+\resumeItem{Organized weekly workshops focused on open-source development, incorporating interactive sessions and guest talks by open-source maintainers, resulting in a \textbf{50\%} increase in attendees compared to previous years.}
+\resumeItem{Collaborated with fellow team members to develop \textbf{20+} open-source projects (full-stack, front-end, and infrastructure).}
+\resumeItemListEnd
+
+\resumeProjectHeading
+{\textbf{Full-Stack Development Lead} $|$
+  \footnotesize\emph{FullyHacks 2025}}{Aug 2024 -- May 2025}
+\resumeItemListStart
+\resumeItem{Led a team of 7 developers to launch the official website for FullyHacks, CSUF's largest 24-hour hackathon.}
+\resumeItem{Designed a responsive web application with \textbf{React}, and \textbf{TypeScript}, while storing application submissions in \textbf{MongoDB}.}
+\resumeItem{Attracted \textbf{400+} applicants and secured \textbf{10} sponsors by creating a polished user experience across the website.}
+\resumeItemListEnd
+
+\resumeSubHeadingListEnd
+
+\end{document}
+

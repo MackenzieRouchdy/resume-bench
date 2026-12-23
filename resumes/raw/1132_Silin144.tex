@@ -1,0 +1,368 @@
+%-------------------------
+% Resume in Latex
+% Author : Silin144
+%-------------------------
+
+\documentclass[letterpaper,11pt]{article}
+
+\usepackage{latexsym}
+\usepackage[empty]{fullpage}
+\usepackage{titlesec}
+\usepackage{marvosym}
+\usepackage[usenames,dvipsnames]{color}
+\usepackage{xcolor}
+\usepackage{verbatim}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+\usepackage{fancyhdr}
+\usepackage[english]{babel}
+\usepackage{tabularx}
+\usepackage[T1]{fontenc}
+\usepackage[default]{sourcesanspro}
+\usepackage{microtype}
+\usepackage{fontawesome5}
+\input{glyphtounicode}
+
+%----------COLORS----------
+\definecolor{accent}{HTML}{000080}
+\definecolor{rule}{HTML}{000080}
+
+\pagestyle{fancy}
+\fancyhf{}
+\fancyfoot{}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+
+%----------MARGINS----------
+\addtolength{\oddsidemargin}{-0.8in}
+\addtolength{\evensidemargin}{-0.8in}
+\addtolength{\textwidth}{1.6in}
+\addtolength{\topmargin}{-.5in}
+\addtolength{\textheight}{1.15in}
+
+\urlstyle{same}
+
+\raggedbottom
+\raggedright
+\setlength{\tabcolsep}{0in}
+\linespread{0.88}
+
+%----------SECTION FORMATTING----------
+\titleformat{\section}{
+  \vspace{-5.32pt}\raggedright\large\color{accent}
+}{}{0em}{}[\color{rule}\titlerule \vspace{-6.66pt}]
+
+% Ensure PDF is ATS-readable
+\pdfgentounicode=1
+
+%-------------------------
+% CUSTOM COMMANDS
+%-------------------------
+
+\newcommand{\resumeItem}[1]{
+  \item\normalsize{
+    {#1 \vspace{-1pt}}
+  }
+}
+
+\newcommand{\link}[2]{
+  \href{#1}{\underline{\textcolor{accent}{#2}}}
+}
+
+\newcommand{\headlink}[3]{
+  \textcolor{accent}{#1}\,
+  \href{#2}{\underline{\textcolor{accent}{#3}}}
+}
+
+\newcommand{\resumeSubheading}[4]{
+  \vspace{-3pt}\item
+    \begin{tabular*}{0.97\textwidth}[t]{l@{\extracolsep{\fill}}r}
+      \textbf{#1} & #2 \\
+      \textit{\normalsize #3} & \textit{\normalsize #4} \\
+    \end{tabular*}\vspace{-9pt}
+}
+
+\newcommand{\resumeSubSubheading}[2]{
+  \item
+    \begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
+      \textit{\normalsize #1} & \textit{\normalsize #2} \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeProjectHeading}[2]{
+  \item
+    \begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
+      \normalsize #1 & #2 \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeSubItem}[1]{
+  \resumeItem{#1}\vspace{-4pt}
+}
+
+\renewcommand\labelitemii{$\vcenter{\hbox{\tiny$\bullet$}}$}
+
+\newcommand{\resumeSubHeadingListStart}{
+  \begin{itemize}[leftmargin=0.15in, label={}]
+}
+
+\newcommand{\resumeSubHeadingListEnd}{
+  \end{itemize}
+}
+
+% Consistent spacing for experience and project bullets
+\newcommand{\resumeItemListStart}{
+  \begin{itemize}[
+    itemsep=2pt,
+    parsep=0pt,
+    topsep=2pt,
+    rightmargin=0.04\textwidth
+  ]
+}
+
+\newcommand{\resumeItemListEnd}{
+  \end{itemize}\vspace{-7pt}
+}
+
+\newcommand{\resumeProjectItemListStart}{
+  \begin{itemize}[
+    itemsep=2pt,
+    parsep=0pt,
+    topsep=2pt,
+    rightmargin=0.04\textwidth
+  ]
+}
+
+\newcommand{\resumeProjectItemListEnd}{
+  \end{itemize}\vspace{-7pt}
+}
+
+%-------------------------------------------
+% RESUME STARTS HERE
+%-------------------------------------------
+
+\begin{document}
+
+%----------HEADING----------
+\begin{center}
+    {\fontsize{30}{34}\selectfont
+    \color{accent}
+    \bfseries
+    \scshape
+    \textls[40]{Silin Raj Gupta}} \\ \vspace{4pt}
+
+    \small
+    \headlink{\faPhone}{tel:[phone redacted]}{[phone redacted]} $|$
+    \headlink{\faEnvelope}{mailto:[email redacted]}{[email redacted]} $|$
+    \headlink{\faLinkedin}{https://www.linkedin.com/in/silin-gupta}{linkedin.com/in/silin-gupta} $|$
+    \headlink{\faGithub}{https://github.com/Silin144}{github.com/Silin144} $|$
+    \headlink{\faGlobe}{https://silin.ca}{silin.ca}
+\end{center}
+
+%-----------EDUCATION-----------
+\section{Education}
+
+\resumeSubHeadingListStart
+
+  \resumeSubheading
+    {University of Waterloo}{Waterloo, ON}
+    {Bachelor of Computer Science, Honours, Co-op}
+    {Sep 2024 -- Apr 2029 (Expected)}
+
+\resumeSubHeadingListEnd
+
+
+%-----------PROFESSIONAL EXPERIENCE-----------
+\section{Professional Experience}
+
+\resumeSubHeadingListStart
+
+  %----------SHOPIFY----------
+  \resumeSubheading
+    {Applied ML Engineer Intern}{May 2026 -- Aug 2026}
+    {Shopify --- Search Product \& Tooling}{Toronto, ON}
+
+    \resumeItemListStart
+
+      \resumeItem{
+        Built the evaluation system for Shopify's autonomous ML experimentation
+        agent, using \textbf{75 test cases and 10 scoring rubrics} to catch
+        regressions and compare changes before they were merged.
+      }
+
+      \resumeItem{
+        Moved Shopify's Python ML-pipeline tooling into the public
+        \href{https://github.com/TangleML/tangle-cli}{TangleML/tangle-cli}
+        repository, preserving identical behavior while removing
+        \textbf{5k+ lines of duplicated internal code}.
+      }
+
+      \resumeItem{
+        Fixed a security issue where an AI agent could expose API tokens in
+        generated pipelines, adding safe secret handling and pre-submission
+        checks, validated across
+        \textbf{3 end-to-end runs with zero secret-access attempts}.
+      }
+
+      \resumeItem{
+        Benchmarked Shopify's agent against four alternative approaches across
+        110 experiments and 22 ML competitions; it earned
+        \textbf{17/22 medals and 12 golds}, the highest gold-medal count.
+      }
+
+    \resumeItemListEnd
+
+
+  %----------E3 GROUP----------
+  \resumeSubheading
+    {Member of Technical Staff}{Jan 2026 -- Apr 2026}
+    {E3 Group}{San Francisco, CA}
+
+    \resumeItemListStart
+
+      \resumeItem{
+        Rebuilt a production AI system that turns freight invoices into
+        structured billing data, improving extraction accuracy from
+        \textbf{70\% to 98\%+} through better prompting, validation,
+        and customer-specific processing.
+      }
+
+      \resumeItem{
+        Took ownership of production issues across the invoice platform,
+        diagnosing live failures and duplicate billing and adding automated
+        validation, recovery, and delivery safeguards to prevent recurring issues.
+      }
+
+      \resumeItem{
+        Created a \textbf{shared React component library} for E3's frontends
+        and used it to build and redesign products for document analysis,
+        invoice operations, email workflows, and negotiations.
+      }
+
+      \resumeItem{
+        Ran \textbf{daily 1:1 client meetings} to investigate production issues,
+        understand new requirements, prioritize fixes, and turn customer
+        feedback directly into product changes.
+      }
+
+    \resumeItemListEnd
+
+
+  %----------MERAZINE----------
+  \resumeSubheading
+    {iOS Developer}{Oct 2025 -- Dec 2025}
+    {Merazine}{Los Angeles, CA}
+
+    \resumeItemListStart
+
+      \resumeItem{
+        Developed a full-stack AI companion app with
+        \textbf{real-time voice conversations and persistent memory},
+        along with ESP32-S3 companion hardware supporting Bluetooth/Wi-Fi
+        setup and live two-way audio streaming.
+      }
+
+    \resumeItemListEnd
+
+
+  %----------POLICYADVISOR----------
+  \resumeSubheading
+    {Software Engineer}{May 2025 -- Aug 2025}
+    {PolicyAdvisor}{Toronto, ON}
+
+    \resumeItemListStart
+
+      \resumeItem{
+        Automated insurance proposal generation with AI, cutting processing
+        time from 5--6 hours to 2--5 minutes at 99\%+ accuracy across
+        10+ carriers and saving \textbf{\textasciitilde\$100K/year}.
+      }
+
+      \resumeItem{
+        Launched
+        \textbf{vIQ}\,\href{https://visitorinsurancequotes.ca}{\faGlobe},
+        a visitor-insurance platform providing real-time quotes from 10+ carriers,
+        coordinating a cross-functional team to ship the product in 2 weeks.
+      }
+
+      \resumeItem{
+        Deployed a 24/7 AI phone assistant that answered client calls and
+        automatically scheduled callbacks, reducing
+        \textbf{missed leads by 40\%}.
+      }
+
+    \resumeItemListEnd
+
+\resumeSubHeadingListEnd
+
+
+%-----------PROJECTS-----------
+\section{Projects}
+
+\resumeSubHeadingListStart
+
+  %----------SPEAKSUMMARIZE----------
+  \resumeProjectHeading
+    {
+      \href{https://github.com/Silin144/SpeakSummarize}{\faGithub}\,
+      \textbf{SpeakSummarize --- Record. Recall}\,
+      \href{https://www.speaksummarize.com/}{\faGlobe}\,
+      \href{https://apps.apple.com/us/app/speaksummarize/id6755344657}{\faApple}
+      $|$
+      \emph{1K+ Downloads, \$1K MRR}
+    }{}
+
+    \resumeProjectItemListStart
+
+      \resumeItem{
+        Created and launched an AI iOS app that turns recordings into
+        structured notes using transcription, summaries, speaker separation,
+        and personalized memory; reached
+        \textbf{1,000+ downloads and \$1K MRR within days of launch}.
+      }
+
+      \resumeItem{
+        Grew the product through Reddit and user feedback,
+        with Android and watchOS versions in development.
+      }
+
+    \resumeProjectItemListEnd
+
+
+  %----------MUSE SKETCH STUDIO----------
+  \resumeProjectHeading
+    {
+      \href{https://github.com/Silin144/muse-sketch-studio}{\faGithub}\,
+      \textbf{Muse Sketch Studio}\,
+      \href{https://muse-sketch-studio.vercel.app/}{\faGlobe}
+      $|$
+      \emph{Replicate AI Hackathon Winner}
+    }{}
+
+    \resumeProjectItemListStart
+
+      \resumeItem{
+        Created an AI fashion-design tool that transforms a sketch and text
+        prompt into colored concepts, model images, 3D assets, and runway
+        videos; \textbf{won the Replicate AI Hackathon}.
+      }
+
+    \resumeProjectItemListEnd
+
+\resumeSubHeadingListEnd
+
+
+%-----------SKILLS-----------
+\section{Skills}
+
+\begin{itemize}[leftmargin=0.15in, label={}]
+  \normalsize{\item{
+    \textbf{Languages}{: Python, C/C++, TypeScript/JavaScript, Swift, SQL} \\
+    \textbf{Frameworks}{: React, React Native, Next.js, FastAPI, GraphQL} \\
+    \textbf{AI / ML}{: LLMs, RAG, AI agent evaluation, computer vision, STT/TTS} \\
+    \textbf{Cloud \& Tools}{: GCP, AWS, Docker, Git, CI/CD, PostgreSQL}
+  }}
+\end{itemize}
+
+%-------------------------------------------
+\end{document}

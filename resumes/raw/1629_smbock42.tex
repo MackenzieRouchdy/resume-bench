@@ -1,0 +1,87 @@
+% Sam Bock resume
+\documentclass[letterpaper,11pt]{article}
+\usepackage[letterpaper,left=0.6in,right=0.6in,top=0.5in,bottom=0.5in]{geometry}
+\usepackage{titlesec}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+\pagestyle{empty}
+\urlstyle{same}
+\raggedright
+\setlength{\parindent}{0pt}
+\setlength{\tabcolsep}{0pt}
+\titleformat{\section}{\large\scshape}{}{0pt}{}[\titlerule]
+\titlespacing*{\section}{0pt}{7pt}{4pt}
+% Employers and roles: level 0; named projects: level 1; their bullets: level 2.
+\newcommand{\resumedate}[1]{{\normalsize\normalfont #1}}
+\newcommand{\position}[3][]{\noindent{\small #2\if\relax\detokenize{#1}\relax\else\enspace|\enspace#1\fi}\hfill\resumedate{#3}\par}
+\newcommand{\role}[4][]{\noindent\textbf{#2}\par\position[#1]{#3}{#4}}
+\newcommand{\project}[1]{\par\vspace{3pt}\noindent\hspace*{14pt}{\small\textbf{#1}}\par}
+\newenvironment{points}[2][14pt]{\begin{itemize}[leftmargin=#1,label=#2,labelsep=5pt,itemsep=2pt,topsep=2pt,parsep=0pt]\fontsize{10}{11}\selectfont}{\end{itemize}}
+\begin{document}
+\begin{center}
+{\LARGE\bfseries Sam Bock}\\[4pt]
+{\small\href{mailto:[email redacted]}{[email redacted]} $|$ [phone redacted] $|$ \href{https://sambock.dev}{sambock.dev} $|$ \href{https://www.linkedin.com/in/smbock42}{linkedin.com/in/smbock42} $|$ \href{https://github.com/smbock42}{github.com/smbock42}}
+\end{center}
+\vspace{-7pt}
+
+\section{Experience}
+\role[IS\&T, ETS Emerging Tech]{Apple}{Software Engineer}{Jun 2025 -- Present}
+\project{Enterprise API Platform}
+\begin{points}[28pt]{$\circ$}
+\item Built a pre-production multi-tenant service mesh with a Go control plane and dynamic Envoy sidecars. Delivered approval-driven cross-cluster routing over gRPC, token revocation, and a live topology and tracing UI.
+\item Owned configurable build-once/promote-many CI/CD targeting EKS and other cloud instances. Gated deployment on matching immutable images and charts, with per-component versions, promotion, and rollback.
+\item Automated full-stack regression environments with snapshot-restored databases and resource cleanup; a verified provision, API/UI regression, and teardown run completed in approximately 17 minutes.
+\item Reduced a 2,543-test backend suite from 170 seconds to 16.5 seconds by isolating JVM-dependent tests and reusing forks, preserving test count and line coverage.
+\item Implemented server-side API specification validation, constrained proxy routing, and per-environment machine-to-machine gateway authentication within a shared backend codebase.
+\end{points}
+\project{Production Reliability \& Maintenance}
+\begin{points}[28pt]{$\circ$}
+\item Maintain a system that automatically removes personal information from diagnostic reports. Collaborate with partner engineering teams on production fixes and migration to a managed cluster.
+\end{points}
+
+\project{Observability}
+\begin{points}[28pt]{$\circ$}
+\item Built OpenTelemetry instrumentation and telemetry query APIs with enforced attribute redaction, bounded-cardinality metrics, and end-to-end validation.
+\end{points}
+
+\vspace{2pt}
+\role{Lockheed Martin Space}{Software Engineering Intern}{Jun 2024 -- Jun 2025}
+\begin{points}{\textbullet}
+\item Built an expert search and review-assignment application to replace spreadsheet coordination, owning architecture, UI, backend APIs, server provisioning, security reviews, and deployment.
+\item Integrated data sources with Next.js, TypeScript, Prisma, and Supabase; deployed on Linux behind Nginx.
+\end{points}
+
+\vspace{2pt}
+\position{AI/ML Research Intern}{Jun 2023 -- Oct 2023}
+\begin{points}{\textbullet}
+\item Researched low-light object detection with TensorFlow, Keras, and OpenCV; developed a custom data loader and evaluated data augmentation and hyperparameter tuning.
+\end{points}
+
+\vspace{2pt}
+\role{HaptX}{IT Engineering Intern}{Mar 2023 -- Jun 2023}
+\begin{points}{\textbullet}
+\item Implemented geographic access restrictions and authentication policies; built login-activity and policy-enforcement analytics with Microsoft Azure and Intune.
+\end{points}
+
+\vspace{2pt}
+\role{Cal Poly ITS}{Junior Security Operations Center Analyst}{Jun 2022 -- Feb 2023}
+\begin{points}{\textbullet}
+\item Built a Python Slack bot integrated with Splunk SOAR to automate phishing, suspicious-login, and account workflows, reducing analyst processing time from several minutes to under one minute.
+\end{points}
+
+\section{Education}
+\textbf{California Polytechnic State University, San Luis Obispo}\hfill\resumedate{2025}\\
+{\small Bachelor of Science in Computer Science | Cum Laude}
+
+\section{Projects}
+\begin{points}{$\circ$}
+\item \textbf{Homelab:} Operate a Proxmox homelab hosting self-managed applications and agents.
+\end{points}
+
+\section{Technical Skills}
+{\small
+\textbf{Languages:} Go, Python, TypeScript, SQL, Java, C, C++\\
+\textbf{Systems \& Web:} Kubernetes, EKS, Docker, Envoy, Spinnaker, OpenTelemetry, Jaeger, Linux, React, Next.js, Node.js\\
+\textbf{AI/ML:} TensorFlow, Keras, OpenCV, Jupyter
+}
+\end{document}

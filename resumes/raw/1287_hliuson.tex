@@ -1,0 +1,99 @@
+\documentclass[letterpaper,10pt]{article}
+
+\usepackage[margin=0.85in]{geometry}
+\usepackage{enumitem}
+\usepackage{titlesec}
+\usepackage[hidelinks]{hyperref}
+\usepackage[T1]{fontenc}
+
+\titleformat{\section}{\large\bfseries}{}{0pt}{}[\vspace{2pt}\titlerule]
+\titlespacing*{\section}{0pt}{7pt}{3pt}
+
+\pagestyle{empty}
+\setlength{\parindent}{0pt}
+\setlist[itemize]{leftmargin=1.5em, noitemsep, topsep=2pt}
+
+\begin{document}
+
+%---------- HEADING ----------
+\begin{center}
+  {\LARGE\bfseries Harry Liuson} \\[4pt]
+  \small
+  \href{https://hliuson.github.io}{hliuson.github.io}
+\end{center}
+
+%---------- EDUCATION ----------
+\section*{Education}
+
+\textbf{University of Michigan} \hfill Ann Arbor, MI \\
+MS in Computer Science \hfill August 2025 -- Present
+
+\vspace{4pt}
+
+\textbf{University of Rochester} \hfill Rochester, NY \\
+BS in Computer Science, BA in History \hfill August 2021 -- May 2025
+
+%---------- RESEARCH EXPERIENCE ----------
+\section*{Research Experience}
+
+\textbf{University of Michigan} \hfill Ann Arbor, MI \\
+\textit{Graduate Researcher} \hfill Oct 2025 -- Present
+\begin{itemize}
+  \item Conducted reinforcement learning research with Professor Silviu Pitis, investigating improvements to the offline goal-conditioned RL algorithm TRL on OGBench. Studied alternative goal representations, off-trajectory negative regularization, and flow-based counterfactual state sampling. Observed improved performance on some OGBench tasks via inclusion of negatives into the training data.
+  \item Researching diversity-aware RL objectives for LLM post-training, using diversity-aware objectives to equalize learning signal across distinct outcomes. Demonstrated broad gains against baselines on pass@k and best@k scaling. First author manuscript in preparation.
+\end{itemize}
+
+\vspace{4pt}
+
+\textbf{Microsoft Corporation} \hfill Beijing, China \\
+\textit{Research Intern} \hfill May 2024 -- August 2024
+\begin{itemize}
+  \item Investigated ultra-low-parameter soft-prompt learning for behavioral adaptation in large language models. Demonstrated competitive or superior performance over LoRA and soft-prompting baselines, as well as benefits in terms of adaptability and computational efficiency.
+  \item Received Stars of Tomorrow award, given to the top 10\% of interns, for performance at Microsoft.
+\end{itemize}
+
+\vspace{4pt}
+
+\textbf{University of Rochester} \hfill Rochester, NY \\
+\textit{Undergraduate Researcher} \hfill September 2023 -- May 2025
+\begin{itemize}
+  \item REU on Computational Social Choice under Professor Lane Hemaspaandra and Michael C. Chavrimootoo. Research on complexity of election manipulations problems under voting rule uncertainty. Authored two critiques of papers claiming to resolve the P vs NP problem.
+\end{itemize}
+
+\vspace{4pt}
+
+\textbf{University of Rochester} \hfill Rochester, NY \\
+\textit{Undergraduate Researcher} \hfill December 2022 -- August 2023
+\begin{itemize}
+  \item Research on alternatives to backpropagation under Professor Chris Kanan and Jhair Gallardo. Investigated theoretical properties of Kickback algorithm and empirical performance on image classification and regression tasks.
+\end{itemize}
+
+%---------- PUBLICATIONS AND PREPRINTS ----------
+%\section*{Publications and Preprints}
+%\begin{itemize}
+%  \item \textbf{Harry Liuson}, Jianxun Lian, Yuxuan Lei, and Xing Xie, ``Low-Parameter Soft-Prompt Learning for Behavioral Adaptation in LLMs,'' \textit{Unpublished}, 2024.
+%  \item Michael C. Chavrimootoo, Yumeng He, Matan Kotler-Berkowitz, \textbf{Harry Liuson}, and Z. Nie, ``Evaluating the Claims of `SAT Requires Exhaustive Search','' \textit{arXiv preprint arXiv:2312.02071}, December 2023.$^*$
+%  \item Michael C. Chavrimootoo, Yumeng He, Matan Kotler-Berkowitz, \textbf{Harry Liuson}, and Z. Nie, ``A Critique of Du’s `A Polynomial-Time Algorithm for 3-SAT','' \textit{arXiv preprint arXiv:2404.04395}, April 2024.$^*$
+%  \item \textbf{Harry Liuson}, Jhair Gallardo, and Chris Kanan, ``Revisiting Kickback: A Biologically Plausible Alternative to Backpropagation,'' \textit{Unpublished}, 2023.
+%\end{itemize}
+%{\footnotesize $^*$Authors listed alphabetically, all authors contributed equally.}
+
+%---------- OTHER EXPERIENCE ----------
+\section*{Other Experience}
+
+\textbf{University of Rochester} \hfill Rochester, NY \\
+\textit{Teaching Assistant} \hfill September 2022 -- December 2024
+\begin{itemize}
+  \item Teaching Assistant for CSC 246 Machine Learning (Fall 2022), CSC 282 Design and Analysis of Efficient Algorithms (Spring 2023), CSC 245 Deep Learning (Fall 2023), CSC 280 Theory of Computation (Fall 2024). Responsible (variously) for grading, holding office hours, hosting recitations, and proctoring exams.
+\end{itemize}
+
+\vspace{4pt}
+
+\textbf{Pulumi Corporation} \hfill Seattle, WA \\
+\textit{Software Intern} \hfill Summer 2022
+\begin{itemize}
+  \item Collaborated on first place winning hack week project which served as the prototype for a major improvement of the provider authoring experience.
+  \item Modified the Pulumi plugin loading logic to simplify the workflow for developing new Pulumi plugins
+\end{itemize}
+
+\end{document}

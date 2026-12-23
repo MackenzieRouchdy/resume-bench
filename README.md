@@ -1,6 +1,6 @@
 # Software Engineering CV Dataset & Recruiter Bench (`resume-bench`)
 
-A collection of **1,000 publicly available software engineering CVs/resumes** plus a **CLI and local Web UI** powered by `@openai/codex-sdk` that shuffles your CV blindly into a peer cohort and simulates an AI recruiter screening the folder for a job description.
+A collection of **1,704 publicly available software engineering CVs/resumes** plus a **CLI and local Web UI** powered by `@openai/codex-sdk` that shuffles your CV blindly into a peer cohort and simulates an AI recruiter screening the folder for a job description.
 
 ## Quickstart
 
@@ -22,7 +22,7 @@ npm run cli -- run --cv path/to/your_cv.pdf --jd path/to/job.txt --level new_gra
 Want your CV in the dataset? Open a pull request from your own GitHub account:
 
 1. Fork the repo and create a branch.
-2. Add two files, using the next free ID (for example `1001`) and your GitHub username:
+2. Add two files, using the next free ID (for example `1705`) and your GitHub username:
    - `resumes/raw/<id>_<username>.<ext>`: your original CV (`.pdf`, `.md`, `.tex`, `.json`, `.yaml`)
    - `resumes/text/<id>_<username>.md`: the same content as clean Markdown
 3. Open a PR and include in the description:
@@ -48,9 +48,9 @@ Upon request, your files will be deleted from the repository and purged from git
 
 ## Structure
 
-- `resumes/raw/` — Exact original source files as published by each engineer (`001`–`1000`)
-- `resumes/text/` — Clean GitHub Flavored Markdown (`.md`) versions of all 1,000 CVs (`001`–`1000`), formatted to render properly in any Markdown viewer while preserving all content
-- `manifest.json` — Structured index mapping each CV ID to its source repository, public URL, raw file, Markdown file, character count, SHA-256 hash, seniority `level`, engineering `tracks`, estimated `years_experience`, top `skills`, and `detected_roles`
+- `resumes/raw/` — Original source files as published by each engineer. `001`–`1000` are exact copies; from `1001` on, email addresses, phone numbers and street addresses are redacted
+- `resumes/text/` — Clean GitHub Flavored Markdown (`.md`) versions of all 1,704 CVs, formatted to render properly in any Markdown viewer while preserving all content
+- `manifest.json` — Structured index mapping each CV ID to its source repository, public URL, raw file, Markdown file, character count, SHA-256 hash, seniority `level`, engineering `tracks`, estimated `years_experience`, top `skills`, `detected_roles`, and `region` (`north_america`, `other` or `unknown`)
 
 ## Dataset Breakdown
 
@@ -58,43 +58,59 @@ Upon request, your files will be deleted from the repository and purged from git
 
 | Level | Count |
 | --- | ---: |
-| `intern` | 61 |
-| `new_grad` | 111 |
+| `intern` | 437 |
+| `new_grad` | 439 |
 | `junior` | 104 |
 | `mid` | 133 |
 | `senior` | 348 |
 | `staff_plus` | 200 |
 | `manager` | 43 |
-| **Total** | **1,000** |
+| **Total** | **1,704** |
+
+### By Region
+
+Estimated from the places named in each CV.
+
+| Region | Count |
+| --- | ---: |
+| `north_america` | 1,044 |
+| `other` | 479 |
+| `unknown` | 181 |
 
 ### By Engineering Track (multi-label)
 
 | Track | Count |
 | --- | ---: |
-| `backend` | 613 |
-| `fullstack` | 590 |
-| `infra_devops` | 360 |
-| `ml_ai` | 300 |
-| `frontend` | 214 |
-| `systems` | 175 |
-| `data` | 157 |
-| `mobile` | 92 |
-| `security` | 84 |
+| `backend` | 1,111 |
+| `fullstack` | 908 |
+| `infra_devops` | 495 |
+| `ml_ai` | 772 |
+| `frontend` | 346 |
+| `systems` | 370 |
+| `data` | 286 |
+| `mobile` | 140 |
+| `security` | 108 |
 
 ### By Source Format
 
 | Format | Count | Notes |
 | --- | ---: | --- |
-| Markdown (`.md`) | 469 | Original `.md` in `raw/`, cleaned GFM Markdown in `text/` |
-| JSON Resume (`.json`) | 335 | Original `.json` in `raw/`, rendered to clean Markdown in `text/` |
-| YAML / RenderCV (`.yaml` / `.yml`) | 126 | Original YAML in `raw/`, rendered to clean Markdown in `text/` |
+| Markdown (`.md`) | 550 | Original `.md` in `raw/`, cleaned GFM Markdown in `text/` |
+| JSON Resume (`.json`) | 375 | Original `.json` in `raw/`, rendered to clean Markdown in `text/` |
+| YAML / RenderCV (`.yaml` / `.yml`) | 146 | Original YAML in `raw/`, rendered to clean Markdown in `text/` |
 | PDF (`.pdf`) | 37 | Original `.pdf` in `raw/`, extracted & formatted as clean Markdown in `text/` |
-| LaTeX (`.tex`) | 32 | Original `.tex` in `raw/`, converted to clean Markdown in `text/` |
+| LaTeX (`.tex`) | 575 | Original `.tex` in `raw/`, converted to clean Markdown in `text/` |
+| Typst (`.typ`) | 20 | Original `.typ` in `raw/`, converted to clean Markdown in `text/` |
 | Textile (`.textile`) | 1 | Original `.textile` in `raw/`, converted to clean Markdown in `text/` |
-| **Total** | **1,000** | **1,000 unique authors, 1,000 unique content hashes** |
+| **Total** | **1,704** | **1,704 unique authors, 1,704 unique content hashes** |
 
 ## Collection & Filtering Criteria
 
 - **Publicly accessible only**: Every file was downloaded via an unauthenticated `GET` to its public `raw.githubusercontent.com` URL from a non-private repository.
 - **Software engineering relevance**: Verified to contain software engineering roles (e.g., Software Engineer, Backend/Frontend/Full-Stack Engineer, Staff/Principal Engineer, SRE/DevOps, Systems/Platform/ML/Mobile Engineer), standard resume sections, and software engineering technologies.
 - **Authenticity & deduplication**: Filtered out templates, theme demos, placeholder/sample resumes, and duplicate content; capped at 1 CV per GitHub owner.
+- **Early-career expansion (`1001`–`1704`)**: Bachelor's and master's students and 2025–2026 graduates in software fields at US and Canadian schools. High school and PhD students are excluded, as are CVs containing instructions aimed at AI reviewers. Selection and tagging are automatic, so expect a small share of mistakes.
+
+### Collecting More
+
+`scripts/collect_early_career.py` searches GitHub and writes redacted candidates to `candidates/` (git-ignored) for review. `scripts/import_candidates.py` then converts, checks and tags them, and adds them to the dataset. Both explain their options at the top of the file.

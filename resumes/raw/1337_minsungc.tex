@@ -1,0 +1,164 @@
+\documentclass[11pt]{article} % Default font size
+\pagenumbering{gobble}
+\usepackage[skip=4pt plus1pt]{parskip}
+
+\usepackage[sorting=ydnt,maxbibnames=99]{biblatex}
+\newcommand{\myname}{\underline{Minsung Cho}}
+
+\nocite{*}
+\addbibresource{pubs.bib}
+
+\usepackage[hmargin=20mm, top=14mm, bottom=12mm]{geometry} % US letter; set margins
+
+\usepackage[hidelinks]{hyperref}
+
+\usepackage{titlesec}
+\titlespacing*{\section}{0pt}{*1.0}{*1.3}
+
+\setcounter{secnumdepth}{0} % Suppress section numbering
+
+%----------------------------------------------------------------------------------------
+
+\begin{document}
+
+%----------------------------------------------------------------------------------------
+%	NAME AND CONTACT INFORMATION
+%----------------------------------------------------------------------------------------
+
+\parbox{0.5\textwidth}{ % First block
+\huge{\textbf{Minsung Cho}}
+}
+\hfill % Horizontal space between the two blocks
+\parbox{0.5\textwidth}{ % Second block
+\begin{tabbing} % Enables tabbing
+\hspace{3cm} \= \hspace{4cm} \= \kill % Spacing within the block
+\href{mailto:[email redacted]}{\texttt{[email redacted]}} \\
+\href{https://minsungc.github.io}{\texttt{minsungc.github.io}} \\
+\href{https://linkedin.com/in/minsung-c}{\texttt{linkedin.com/in/minsung-c}}
+\end{tabbing}}
+
+\vspace{2pt}
+% \noindent Software engineer working on compilers and database systems.
+
+\vspace{3pt}
+\hrule
+
+%----------------------------------------------------------------------------------------
+%	EMPLOYMENT HISTORY SECTION
+%----------------------------------------------------------------------------------------
+
+\newcommand{\job}[7]{%
+{\setlength{\parskip}{0.2pt}%
+\par\noindent\textbf{\textit{#6}}\hfill\textbf{#1 #2}\par
+\noindent\href{#5}{#3}\hfill\textit{#4}\par}
+\nopagebreak
+\vspace{-3pt}
+\begin{itemize}\setlength{\itemsep}{0.2pt}\setlength{\parskip}{0pt}\setlength{\topsep}{0pt}\setlength{\parsep}{0pt}
+    #7
+\end{itemize}
+\vspace{0.5em}
+}
+
+\section{Employment}
+
+\job
+{May 2025 --}{Present}
+{RelationalAI, Logic Engine team}{Remote}
+{http://relational.ai}
+{Software Engineer, Compiler}
+{
+    \item Design and implement the procedural extension to RelationalAI's query language
+    \begin{itemize}
+        \item Scale adoption from internal algorithms to several enterprise workloads (15k queries/day)
+        \item Unlock previously inexpressible customer algorithms, which now run in under an hour
+    \end{itemize}
+    \item Lead migration of legacy customer code ($>$300k LoC) to our Python library
+    \begin{itemize}
+        \item Build a compiler toolchain to incrementally transpile legacy code
+        \item Accelerate benchmark workloads up to 30\% by eliminating costly legacy compiler passes
+    \end{itemize}
+    \item Deliver GQL-style graph pattern matching as sole compiler engineer with the Symbolic AI team
+    \item Maintain the database engine's Protocol Buffer-based entry point (100k+ queries/day)
+}
+
+\job
+{Sep 2022 --}{Apr 2025}
+{Northeastern University, Programming Research Lab}{Boston, USA}
+{http://prl.khoury.northeastern.edu}
+{Graduate Researcher}
+{
+    \item Designed a language to express optimization problems under uncertainty~\cite{cho2025}
+    \begin{itemize}
+        \item Implemented a novel binary decision diagram algorithm to compute optimal values
+        \item Outperformed a state-of-the-art probabilistic programming language by up to 10x
+    \end{itemize}
+    \item Co-led the first empirical study of online proof assistant communities~\cite{lincroft2024}
+}
+
+\job
+{May 2024 --}{Dec 2024}
+{RelationalAI, Logic Engine team}{Remote}
+{http://relational.ai}
+{R\&D Intern}
+{
+    \item Shipped a decompiler that lifts optimized Datalog back to the source query
+    \item Integrated it into the production query profiler to automatically flag performance bottlenecks
+}
+
+%----------------------------------------------------------------------------------------
+%	EDUCATION SECTION
+%----------------------------------------------------------------------------------------
+
+\newcommand{\education}[6]{%
+{\setlength{\parskip}{0pt}%
+\par\noindent\textbf{\textit{#6}}\hfill\textbf{#1 #2}\par
+\noindent\href{#5}{#3}\hfill\textit{#4}\par}
+\nopagebreak
+\vspace{0.3em}
+}
+
+\section{Education}
+
+\education
+{Sep 2022 --}{May 2025}
+{Northeastern University}{Boston, USA}
+{http://www.northeastern.edu}
+{Master of Science, Computer Science}
+
+\education
+{Aug 2018 --}{May 2022}
+{Carnegie Mellon University}{Pittsburgh, USA}
+{http://www.cmu.edu}
+{Bachelor of Science, Mathematics and Philosophy}
+
+%----------------------------------------------------------------------------------------
+%	Skills Section
+%----------------------------------------------------------------------------------------
+
+\section{Skills}
+
+\begin{description}\setlength{\itemsep}{2pt}\setlength{\parskip}{0pt}\setlength{\topsep}{0pt}
+    \item[Programming languages:] Julia, Python, Datalog, OCaml, Rust, Go, Prolog, C/C++, Haskell
+    \item[Tools:] Unix, Git, Docker, Datadog, Observe, Snowflake, DuckDB, Souffle, LLVM/MLIR
+\end{description}
+
+%----------------------------------------------------------------------------------------
+%	Awards Section
+%----------------------------------------------------------------------------------------
+
+\section{Awards and Recognition}
+
+\noindent First Place, ACM Student Research Competition at PLDI (top PL conference)\hfill\textbf{2023}\par
+\noindent Scholarship Recipient, Programming Languages Mentoring Workshop (PLMW) at PLDI\hfill\textbf{2023}\par
+\noindent University and College Honors, Carnegie Mellon University\hfill\textbf{2022}\par
+
+%----------------------------------------------------------------------------------------
+%	Publication Section
+%----------------------------------------------------------------------------------------
+\section{Publications}
+
+{\small
+\setlength{\bibitemsep}{1pt}
+\printbibliography[heading=none]}
+
+\end{document}

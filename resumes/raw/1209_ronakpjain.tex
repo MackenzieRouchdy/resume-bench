@@ -1,0 +1,237 @@
+%------------------------
+% Resume in Latex
+% Author : Jake Gutierrez
+% Based off of: https://github.com/sb2nov/resume
+% License : MIT
+%------------------------
+
+\documentclass[letterpaper,11pt]{article}
+
+\usepackage{latexsym}
+\usepackage[empty]{fullpage}
+\usepackage{titlesec}
+\usepackage{marvosym}
+\usepackage[usenames,dvipsnames]{color}
+\usepackage{verbatim}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+\usepackage{fancyhdr}
+\usepackage[english]{babel}
+\usepackage{tabularx}
+\input{glyphtounicode}
+\usepackage{calc}
+\usepackage[normalem]{ulem} 
+
+%----------FONT OPTIONS----------
+% sans-serif
+% \usepackage[sfdefault]{FiraSans}
+% \usepackage[sfdefault]{roboto}
+% \usepackage[sfdefault]{noto-sans}
+% \usepackage[default]{sourcesanspro}
+
+% serif
+% \usepackage{CormorantGaramond}
+% \usepackage{charter}
+
+
+\pagestyle{fancy}
+\fancyhf{} % clear all header and footer fields
+\fancyfoot{}
+\setlength{\footskip}{4.08003pt}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+
+% Adjust margins
+\addtolength{\oddsidemargin}{-0.6in}
+\addtolength{\evensidemargin}{-0.6in}
+\addtolength{\textwidth}{1.2in}
+\addtolength{\topmargin}{-.73in}
+\addtolength{\textheight}{1.46in}
+
+\urlstyle{same}
+
+\raggedbottom
+\raggedright
+\setlength{\tabcolsep}{0in}
+
+% Sections formatting
+\titleformat{\section}{
+  \scshape\raggedright\large
+}{}{0em}{}[\color{black}\titlerule]
+\titlespacing*{\section}{0pt}{6pt}{3pt}
+
+% Ensure that generate pdf is machine readable/ATS parsable
+\pdfgentounicode=1
+
+%-------------------------
+% Custom commands
+\newcommand{\resumeItem}[1]{
+  \item #1
+}
+
+\newcommand{\resumeSubheading}[4]{
+  \item
+    \begin{tabular*}{0.97\textwidth}[t]{l@{\extracolsep{\fill}}r}
+      \textbf{#1} & #2 \\
+      \textit{\small#3} & \textit{\small #4} \\
+    \end{tabular*}
+}
+
+\newcommand{\resumeSubSubheading}[2]{
+    \item
+    \begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
+      \textit{\small#1} & \textit{\small #2} \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+
+\newcommand{\resumeSubSubheadingLeft}[2]{
+    \par\small\vspace{-4pt}
+    \begin{description}[nosep,leftmargin=!,labelwidth=\widthof{\small\bfseries #1}]
+        \item[\small #1]{\textit{\small  #2}}
+    \end{description}
+}
+
+\newcommand{\resumeProjectHeading}[2]{
+    \item
+        \begin{tabular*}{0.97\textwidth}[t]{l@{\extracolsep{\fill}}r}
+            \textbf{#1} & #2 \\
+    \end{tabular*}
+}
+
+\newcommand{\resumeSubItem}[1]{\resumeItem{#1}\vspace{-4pt}}
+
+\renewcommand\labelitemii{$\vcenter{\hbox{\tiny$\bullet$}}$}
+
+\newcommand{\resumeSubHeadingListStart}{\begin{itemize}[leftmargin=0.15in, label={}, nosep, itemsep=5pt]}
+\newcommand{\resumeSubHeadingListEnd}{\end{itemize}}
+\newcommand{\resumeItemListStart}{\par\vspace{2pt}\begingroup\small
+  \begin{itemize}[leftmargin=0.28in, rightmargin=0.10in, nosep, itemsep=1pt]}
+\newcommand{\resumeItemListEnd}{\end{itemize}\endgroup}
+
+%-------------------------------------------
+%%%%%%  RESUME STARTS HERE  %%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+\begin{document}
+
+%----------HEADING----------
+{\centering
+	\textbf{\Huge \scshape Ronak Jain} \\ \vspace{1pt}
+	\small U.S. Citizen $|$ [phone redacted] $|$ \href{mailto:[email redacted]}{\uline{ronak}} @ \href{https://ronakpjain.com}{\uline{ronakpjain.com}} $|$
+	\href{https://github.com/ronakpjain}{\uline{github.com/ronakpjain}} $|$
+	\href{https://www.linkedin.com/in/ronakpjain}{\uline{linkedin.com/in/ronakpjain}}
+\par}
+
+%-----------EDUCATION-----------
+\section{Education}
+\resumeSubHeadingListStart
+\resumeSubheading
+{Purdue University}{May 2028}
+{B.S. in Electrical Engineering, GPA: 3.45/4.0}{West Lafayette, IN}
+\resumeSubSubheadingLeft
+{Relevant Coursework:}{Computer Design and Prototyping, Compilers and Translator Writing Systems, \\ ASIC Design Lab, Operating Systems, Microprocessor Systems and Interfacing}
+\resumeSubHeadingListEnd
+
+%-----------EXPERIENCE-----------
+\section{Experience}
+\resumeSubHeadingListStart
+
+\resumeSubheading
+{Software Engineering Intern}{May 2026 -- August 2026}
+{Tesla}{Palo Alto, CA}
+\resumeItemListStart
+\resumeItem{Designed and integrated PowerShare firmware for Tesla charging products, targeting Arm Cortex-A55 application cores running Buildroot-based embedded Linux and Arm Cortex-M33 microcontroller cores running FreeRTOS.}
+\resumeItem{Defined firmware component interfaces with Protocol Buffers and integrated gRPC services and CAN communication, connecting components across embedded Linux and FreeRTOS in the charging system's shared firmware codebase.}
+\resumeItem{Developed asynchronous Rust components with Tokio to coordinate concurrent charging operations, integrating those components with firmware services in the shared codebase used to support multiple charging hardware platforms.}
+\resumeItem{Automated firmware builds and test execution in CI/CD across multiple charging products, so changes to shared firmware could be built and tested consistently across hardware targets through the same monorepo workflow.}
+\resumeItem{Wrote unit tests and processor-in-the-loop tests for charging firmware, validating behavior on the target processor ahead of hardware deployment and cutting firmware validation setup time by 30\% versus the prior workflow.}
+\resumeItemListEnd
+
+% \resumeSubheading
+% {Mentor}{December 2022 -- August 2024}
+% {Einstein's Workshop}{Burlington, MA}
+% \resumeItemListStart
+% \resumeItem{Instructed and mentored students in computer science and engineering subjects, including programming and CAD, fostering hands-on learning and creativity.}
+% \resumeItem{Organized summer camps with over 20 students each week, delivering sessions on Minecraft modding and 3D printing, cultivating critical thinking and technical skills in an engaging environment.}
+% \resumeItem{Coordinated and managed up to 3 birthday parties per weekend, overseeing projects, event logistics, and ensuring a fun and welcoming environment for attendees.}
+% \resumeItemListEnd
+
+\resumeSubHeadingListEnd
+
+%-----------PROJECTS-----------
+\section{Projects}
+\resumeSubHeadingListStart
+
+\resumeProjectHeading
+{\href{https://github.com/PurdueElectricRacing/monorepo}{\uline{Purdue Electric Racing}}}{September 2024 -- Present}
+\resumeItemListStart
+\resumeItem{Built a CAN bootloader and DaqApp updater for six STM32G474 nodes. The bootloader checks image CRCs, vector tables, and metadata before booting and stays in recovery after interrupted updates or failed checks.}
+\resumeItem{Implemented STM32G4 flash, ADC, SPI, USB, and EXTI drivers with DMA transfers and on-target hardware tests.}
+\resumeItem{Extended CANpiler to generate STM32G4 FDCAN routing and acceptance filters for 11-bit and 29-bit CAN IDs.}
+\resumeItem{Integrated FIL into the firmware build to replay named CAN test scenarios across simulated STM32G474 nodes.}
+\resumeItem{Parallelized CMake builds and ran GoogleTest via CTest with sanitizers and coverage in GitHub Actions.}
+\resumeItem{Built a Yocto Linux 6.12 image for the Raspberry Pi CM5 with PREEMPT\_RT, 1\,kHz timers, GPIO pulse-per-second input, and SPI-to-CAN kernel drivers. Configured a QEMU target with virtual CAN to test SocketCAN offline.}
+\resumeItemListEnd
+
+% \resumeProjectHeading
+% {\href{https://github.com/PurdueRM/Embedded-Control}{\uline{Purdue Robomasters}} -- Controls Subteam Lead}{August 2024 -- January 2026}
+% \resumeItemListStart
+% \resumeItem{Led the controls subteam in developing high-performance firmware for STM32 microcontrollers using C, overseeing the complete software development lifecycle for robotic systems.}
+% \resumeItem{Carried out a refactor of the legacy codebase, establishing a modular interface to streamline the integration of a new, more powerful STM32H7 series microcontroller.}
+% \resumeItem{Architected and implemented advanced control algorithms, including PID and odometry, for omni-wheel and swerve-drive robots to achieve precise and fluid battlefield maneuverability.}
+% \resumeItem{Implemented and debugged firmware on-site during the annual Robomaster competition, adapting control logic in a high-pressure environment to meet changing strategic needs.}
+% \resumeItemListEnd
+
+\resumeProjectHeading
+{\href{https://github.com/ronakpjain/fil}{\uline{FIL}}}{July 2026 -- Present}
+\resumeItemListStart
+\resumeItem{Built a C++20 Cortex-M4F emulator that executes unmodified STM32G474 ELF firmware, decoding Thumb-16/32 instructions and modeling exception entry and return, NVIC priorities, SysTick, DMA, timers, and FDCAN.}
+\resumeItem{Implemented exact and bounded-skew scheduling for virtual CAN and CAN FD. JSONL traces record simulated timestamps and monotonic sequence numbers to reproduce frame ordering across boards.}
+\resumeItem{Implemented AArch64 and x86-64 JIT backends with optional profile-guided optimization and a checked execution path for unsupported instructions, preserving firmware behavior when switching between JIT and interpreter.}
+\resumeItem{Implemented the GDB remote serial protocol with breakpoints, watchpoints, flash programming, and semihosting.}
+\resumeItem{Built a raylib console that inspects GPIO and ADC state, decodes CAN frames with DBC files, and plots live signals.}
+\resumeItem{Validated emulator behavior with differential tests, sanitizers, and STM32G4 hardware tests over ST-Link.}
+\resumeItemListEnd
+
+\resumeProjectHeading
+{\href{https://github.com/ronakpjain/roco}{\uline{Roco}}}{November 2026 -- Present}
+\resumeItemListStart
+\resumeItem{Designed a dual-hart RV32IMA SoC in SystemVerilog for the Lattice ECP5 with five-stage pipelines, 2\,KiB I-caches, coherent 4\,KiB write-back D-caches, and a nine-master AXI4 crossbar with per-slave round-robin arbitration.}
+\resumeItem{Bridged both 48\,MHz cores to a 96\,MHz SDRAM controller with per-channel AXI handshakes and burst buffering.}
+\resumeItem{Implemented SPI flash boot with CRC-32 validation and automatic UART fallback for missing or corrupt images.}
+\resumeItem{Implemented Sv32 translation with hardware page-table walkers, TLBs, M/S/U privilege levels, and trap delegation.}
+\resumeItem{Wrote a C compiler, assembler, and linker in C++20 with counted-loop auto-vectorization for the Zve32x subset.}
+\resumeItem{Built a dual-hart supervisor kernel with Sv32 user isolation, a 2\,MiB RAM filesystem, and an interactive shell. Added an in-guest C compiler and kernel linker to rebuild and warm-boot the kernel without an external toolchain.}
+\resumeItem{Developed a C11 model of both harts, SDRAM, and APB4 peripherals for differential testing against Verilator RTL.}
+\resumeItemListEnd
+
+% \resumeProjectHeading
+% {\href{https://github.com/ronakpjain/ronfire}{\uline{Ronfire}}}{May 2025 -- Present}
+% \resumeItemListStart
+% \resumeItem{Built a C++20 HTTP server with Unix socket and TCP listeners, HTTP/2 multiplexing, and TLS certificate selection by hostname.}
+% \resumeItem{Implemented fixed upstream routes with caching and a host/path reverse proxy with bounded bodies and HTTPS verification.}
+% \resumeItemListEnd
+
+% \resumeProjectHeading
+% {\href{https://github.com/ronakpjain/dots}{\uline{Dots}}}{September 2024 -- Present}
+% \resumeItemListStart
+% \resumeItem{Built a highly customized MacOS and Linux setup enhancing developer productivity with integrated debugging (DAPs), comprehensive language server support (LSPs), and streamlined workflows}
+% \resumeItemListEnd
+
+\resumeSubHeadingListEnd
+
+
+
+%-----------PROGRAMMING SKILLS-----------
+\section{Technical Skills}
+\vspace{2.5pt}
+\begin{itemize}[leftmargin=0.15in, label={}, nosep]
+\small\item{
+\textbf{Languages:} C, C++, Rust, Python, SystemVerilog \\
+\textbf{Hardware:} RISC-V, Arm Cortex-M, STM32, FPGA design, CAN FD, SPI, USB \\
+\textbf{Systems \& Verification:} Embedded Linux, FreeRTOS, Yocto, Verilator, Yosys, GDB, GoogleTest
+}
+\end{itemize}
+
+%-------------------------------------------
+\end{document}

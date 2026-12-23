@@ -1,0 +1,218 @@
+%-------------------------
+% Resume in Latex
+% Author : Jake Gutierrez
+% Based off of: https://github.com/sb2nov/resume
+% License : MIT
+%------------------------
+
+\documentclass[letterpaper,11pt]{article}
+
+\usepackage{latexsym}
+\usepackage[empty]{fullpage}
+\usepackage{titlesec}
+\usepackage{marvosym}
+\usepackage[usenames,dvipsnames]{color}
+\usepackage{verbatim}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+\usepackage{fancyhdr}
+\usepackage[english]{babel}
+\usepackage{tabularx}
+\input{glyphtounicode}
+\usepackage[dvipsnames]{xcolor}
+
+%----------FONT OPTIONS----------
+% sans-serif
+% \usepackage[sfdefault]{FiraSans}
+% \usepackage[sfdefault]{roboto}
+% \usepackage[sfdefault]{noto-sans}
+% \usepackage[default]{sourcesanspro}
+
+% serif
+% \usepackage{CormorantGaramond}
+% \usepackage{charter}
+
+
+\pagestyle{fancy}
+\fancyhf{} % clear all header and footer fields
+\fancyfoot{}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+
+% Adjust margins
+\addtolength{\oddsidemargin}{-0.5in}
+\addtolength{\evensidemargin}{-0.5in}
+\addtolength{\textwidth}{1in}
+\addtolength{\topmargin}{-.5in}
+\addtolength{\textheight}{1.0in}
+
+\urlstyle{same}
+
+\raggedbottom
+\raggedright
+\setlength{\tabcolsep}{0in}
+
+% Sections formatting
+\titleformat{\section}{
+  \vspace{-4pt}\scshape\raggedright\large
+}{}{0em}{}[\color{black}\titlerule \vspace{-5pt}]
+
+% Ensure that generate pdf is machine readable/ATS parsable
+\pdfgentounicode=1
+
+%-------------------------
+% Custom commands
+\newcommand{\resumeItem}[1]{
+  \item\small{
+    {#1 \vspace{-2pt}}
+  }
+}
+
+\newcommand{\resumeSubheading}[4]{
+  \vspace{-2pt}\item
+    \begin{tabular*}{0.97\textwidth}[t]{l@{\extracolsep{\fill}}r}
+      \textbf{#1} & #2 \\
+      \textit{\small#3} & \textit{\small #4} \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeSubSubheading}[2]{
+    \item
+    \begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
+      \textit{\small#1} & \textit{\small #2} \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeProjectHeading}[2]{
+    \item
+    \begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
+      \small#1 & #2 \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeSubItem}[1]{\resumeItem{#1}\vspace{-4pt}}
+
+\renewcommand\labelitemii{$\vcenter{\hbox{\tiny$\bullet$}}$}
+
+\newcommand{\resumeSubHeadingListStart}{\begin{itemize}[leftmargin=0.15in, label={}]}
+\newcommand{\resumeSubHeadingListEnd}{\end{itemize}}
+\newcommand{\resumeItemListStart}{\begin{itemize}}
+\newcommand{\resumeItemListEnd}{\end{itemize}\vspace{-5pt}}
+
+%-------------------------------------------
+%%%%%%  RESUME STARTS HERE  %%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+
+\begin{document}
+
+%----------HEADING----------
+% \begin{tabular*}{\textwidth}{l@{\extracolsep{\fill}}r}
+%   \textbf{\href{http://sourabhbajaj.com/}{\Large Sourabh Bajaj}} & Email : \href{mailto:[email redacted]}{[email redacted]}\\
+%   \href{http://sourabhbajaj.com/}{http://www.sourabhbajaj.com} & Mobile : [phone redacted] \\
+% \end{tabular*}
+
+\begin{center}
+    \textbf{\Huge \scshape Zach Legesse} \\ \vspace{1pt}
+    \small [phone redacted] $|$ \href{mailto:[email redacted]}{\underline{[email redacted]}} $|$ 
+    \href{https://linkedin.com/in/zach-legesse}{\underline{linkedin.com/in/zach-legesse}} $|$ 
+    \href{https://github.com/zachale}{\underline{github.com/zachale}} $|$
+    \href{https://zachlegesse.ca}{\underline{zachlegesse.ca}}
+\end{center}
+
+
+%-----------EDUCATION-----------
+\section{Education}
+  \resumeSubHeadingListStart
+    \resumeSubheading
+      {University Of Guelph}{April 2027}
+      {Bachelor of Computing in Computer Science (Co-op), Minor in Mathematics}{Guelph, ON, Canada}
+        \resumeItemListStart
+        \resumeItem{\textbf{Relevant Courses}: Data Structures, Algorithms, Object-Oriented Programming, Operating Systems, Reinforcement Learning, Cryptography, Statistics, Linear Algebra, Mobile Computing}
+        \resumeItem{\textbf{Overall GPA}: 3.8/4.0 – Dean's Honors List Member}
+        \resumeItemListEnd
+  \resumeSubHeadingListEnd
+%-----------EXPERIENCE-----------
+\section{Experience}
+  \resumeSubHeadingListStart
+
+    \resumeSubheading
+      {ApplyBoard}{May 2025 -- Sept 2025}
+      {\textbf{Software Engineer Intern} $|$ Typescript, AWS (CDK, VPC, X-Ray)}{Waterloo, ON, Canada}
+      \resumeItemListStart
+        \resumeItem{Developed backend infrastructure and DevOps solutions as part of ApplyBoard's Integration team}
+       \resumeItem{Led the development of a serverless CSV export system using TypeScript, AWS S3,  Lambda, and DynamoDB to replace a complex legacy system, \textbf{reducing AWS costs by~\$20,000+ annually}}
+       \resumeItem{Implemented AWS X-Ray tracing across 2,500+ AWS Lambda Functions and 50+ API gateways, improving observability and reducing service dependency investigations from \textbf{3+ hours to \url{~}15 minutes}}
+      \resumeItemListEnd
+  
+
+    \resumeSubheading
+      {Ten Thousand Coffees}{May 2024 -- Dec 2024}
+      {\textbf{Software Engineer Intern} $|$ Typescript, Angular, Express, MongoDB, GCP }{Toronto, ON, Canada}
+      \resumeItemListStart
+        \resumeItem{Built and took ownership of 20+ full-stack product features and fixes as a part of a cross-functional team}
+         \resumeItem{Championed the implementation of MongoDB transactions to resolve a race condition in an on-demand translation process, reducing peak monthly translation costs from \textbf{\$2000 to \$20}}
+         \resumeItem{ Developed a GitHub Actions workflow to delete outdated Google App Engine versions, resolving a recurring team blocking pipeline failure and cutting manual intervention time by 45\%}
+      \resumeItemListEnd    
+      \resumeSubheading
+      {Twitch}{May 2020 -- Jan 2023}
+      {\textbf{Content Creator }}{Remote}
+      \resumeItemListStart
+        \resumeItem{Achieved \textbf{1,500,000+ views} and \$5000+ revenue in the gaming space by implementing a data-driven strategy}
+        \resumeItem{ Reached the \textbf{top \url{~}1.67\% of creators} (out of \url{~}8 Million) by optimizing content performance through cross-platform data analysis and A/B testing }
+      \resumeItemListEnd
+    \resumeSubHeadingListEnd
+      
+% -----------Multiple Positions Heading-----------
+%    \resumeSubSubheading
+%     {Software Engineer I}{Oct 2014 - Sep 2016}
+%     \resumeItemListStart
+%        \resumeItem{Apache Beam}
+%          {Apache Beam is a unified model for defining both batch and streaming data-parallel processing pipelines}
+%     \resumeItemListEnd
+%    \resumeSubHeadingListEnd
+%-------------------------------------------
+
+%-----------PROJECTS-----------
+\section{Projects}
+    \resumeSubHeadingListStart
+    
+    \resumeSubheading
+      {Imaginate - AI Literacy App }{}
+      { Python, Docker, MongoDB, Google Cloud, Flask, Typescript, React }{\href{https://github.com/imaginate-ai}{\color{NavyBlue}\itshape{Repository} $|$ \href{https://playimaginate.com?source=zach}{\color{NavyBlue}\itshape{Demo}}}}
+          \resumeItemListStart
+            \resumeItem{Led a team of 3 to build a daily game using React and Flask, teaching users how to identify AI vs. real images}
+            \resumeItem{Engineered a CI/CD pipeline using GitHub Actions and Docker to automatically build and deploy a
+containerized API to Google Cloud Run, \textbf{reducing feature deployment time by 60\%}}
+            \resumeItem{Optimized an image generation pipeline by implementing a ComfyUI Web-Socket, \textbf{cutting image generation
+times from 20 minutes to 20 seconds}}
+          \resumeItemListEnd
+          \resumeSubheading
+      {IOT Solar Tracker}{}
+      {C++, Google Cloud, JavaScript, Express}{\href{https://github.com/zachale/generative-visual-programming-demo}{\color{NavyBlue}\itshape{Repository}} $|$ \href{https://github.com/zachale/generative-visual-programming-demo/blob/main/README.md}{\color{NavyBlue}\itshape{Demo}}}
+ \resumeItemListStart
+          \resumeItem{Engineered a wifi-connected solar tracker for a client, increasing average solar panel energy output by \textbf{25\%} }
+            \resumeItem{Developed and deployed a scalable remote update system on Google Cloud, using a containerized Express API to
+reliably deliver C++ binaries and automate remote device updates}
+          \resumeItemListEnd
+          \resumeSubheading
+      {EleetDojo - AI for CS Education }{}
+      {Dart, Flutter, SupaBase, Gemini, DeepSeek}{\href{https://github.com/zachale/EleetDojo} {\color{NavyBlue}\itshape{Repository}}}
+          \resumeItemListStart
+            \resumeItem{Led a team of 4 to build an AI-powered tutoring app for students to learn data structures \& algorithms}
+            \resumeItem{Built a content generation system using Supabase Edge functions, Gemini Flash 2.0 and DeepSeek R1 that dynamically develops courses and assessments at run time, reducing content authoring times by \textbf{96\%} } 
+          \resumeItemListEnd
+    \resumeSubHeadingListEnd
+%-------------------------------------------
+%-----------ACCOMPLISHMENTS-----------
+
+%-------------------------------------------
+
+%-----------PROGRAMMING SKILLS-----------
+\section{Technical Skills}
+ \begin{itemize}[leftmargin=0.15in, label={}]
+    \small{\item{
+     \textbf{Languages}{: Python, TypeScript, C/C++, JavaScript, HTML/CSS, Java, SQL, Ruby, C\#} \\
+     \textbf{Technologies}{: Infrastructure as Code (IAC), CDK, Docker, Git, CI/CD, Amazon Web Services (AWS),  Google Cloud (GCP), Node.js, Mongoose, JUnit, Jest, Deno, Cursor, GitHub Copilot} \\
+    }}
+ \end{itemize}
+\end{document}

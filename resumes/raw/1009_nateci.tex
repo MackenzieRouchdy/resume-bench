@@ -1,0 +1,176 @@
+%-------------------------
+% Resume in Latex
+% Author : Jake Gutierrez
+% Based off of: https://github.com/sb2nov/resume
+% License : MIT
+%------------------------
+
+\documentclass[letterpaper,11pt]{article}
+
+\usepackage{latexsym}
+\usepackage[empty]{fullpage}
+\usepackage{titlesec}
+\usepackage{marvosym}
+\usepackage[usenames,dvipsnames]{color}
+\usepackage{verbatim}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+\usepackage{fancyhdr}
+\usepackage[english]{babel}
+\usepackage{tabularx}
+\input{glyphtounicode}
+
+\pagestyle{fancy}
+\fancyhf{}
+\fancyfoot{}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+
+\addtolength{\oddsidemargin}{-0.5in}
+\addtolength{\evensidemargin}{-0.5in}
+\addtolength{\textwidth}{1in}
+\addtolength{\topmargin}{-.7in}
+\addtolength{\textheight}{1.4in}
+
+\urlstyle{same}
+
+\raggedbottom
+\raggedright
+\setlength{\tabcolsep}{0in}
+
+\titleformat{\section}{
+  \vspace{-10pt}\scshape\raggedright\large
+}{}{0em}{}[\color{black}\titlerule \vspace{-6pt}]
+
+\pdfgentounicode=1
+
+\newcommand{\resumeItem}[1]{
+  \item\small{
+    {#1 \vspace{-2pt}}
+  }
+}
+
+\newcommand{\resumeSubheading}[4]{
+  \vspace{-2pt}\item
+    \begin{tabular*}{0.97\textwidth}[t]{l@{\extracolsep{\fill}}r}
+      \textbf{#1} & #2 \\
+      \textit{\small#3} & \textit{\small #4} \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeSubSubheading}[2]{
+    \item
+    \begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
+      \textit{\small#1} & \textit{\small #2} \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeProjectHeading}[2]{
+    \item
+    \begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
+      \small#1 & #2 \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeSubItem}[1]{\resumeItem{#1}\vspace{-4pt}}
+
+\renewcommand\labelitemii{$\vcenter{\hbox{\tiny$\bullet$}}$}
+
+\newcommand{\resumeSubHeadingListStart}{\begin{itemize}[leftmargin=0.15in, label={}]}
+\newcommand{\resumeSubHeadingListEnd}{\end{itemize}}
+\newcommand{\resumeItemListStart}{\begin{itemize}}
+\newcommand{\resumeItemListEnd}{\end{itemize}\vspace{-5pt}}
+
+\begin{document}
+
+%----------HEADING----------
+\begin{center}
+  \textbf{\Huge \scshape Nate Cirino} \\
+  \small [phone redacted]\, $|$ \,\href{mailto:[email redacted]}
+  {\underline{[email redacted]}}\, $|$ \,\href{https://natecirino.com}{\underline{portfolio}}  $|$ \,\href{https://linkedin.com/in/nate-cirino}{\underline{linkedin.com/in/nate-cirino}}\, $|$ \,\href{https://github.com/nateci}{\underline{github.com/nateci}} \\ [0.3em]
+  \small Available May 2027
+\end{center}
+
+%-----------EDUCATION-----------
+\section{Education}
+\resumeSubHeadingListStart
+  \resumeSubheading
+    {Northeastern University}{May 2027 $|$ GPA: 3.6/4.0}
+    {B.S. in Computer Science, Systems Concentration}{Boston, MA}
+  \resumeSubItem{\textbf{Coursework:} Computer Systems, Computer Networks, Computer Architecture, Algorithms \& Data Structures, Object-Oriented Design, Foundations of Software Engineering, Systems Security, Cybersecurity, Data Science}
+  \resumeSubItem{\textbf{Honors:} Dean's List (all semesters), Tech Lead at Northeastern Electronic Racing, PawHacks, json-io OSS Contributor}
+\resumeSubHeadingListEnd
+\vspace{-9pt}
+
+%-----------EXPERIENCE-----------
+\section{Experience}
+\resumeSubHeadingListStart
+
+  \resumeSubheading
+    {Wayfair}{Jul 2026 -- Present}
+    {Software Engineering Co-op}{Boston, MA}
+  \resumeItemListStart
+    \resumeItem{Built and presented Harbor, an internal tool routing tasks to the best-fit, lowest-cost LLM/agent (Codex, Claude Code, Devin, Cursor) and orchestrating up to 10 concurrent agent sessions across coding, testing, and review}
+    \resumeItem{Building a supplier-agnostic REST API unifying 3 e-label vendors (Vusion, Pricer, Solum) behind one interface, enabling dynamic price updates across 50,000+ shelf labels and streamlining new outlet launches}
+  \resumeItemListEnd
+
+
+  \resumeSubheading
+    {Wolters Kluwer}{Jul 2025 -- Jun 2026}
+    {Software Engineer}{Boston, MA}
+  \resumeItemListStart
+    \resumeItem{Drove a json-io upgrade across 20+ microservices; root-caused the failures to upstream bugs and contributed 2 major fixes to the OSS project, cutting payload size 35\% and inter-service latency 28\%}
+    \resumeItem{Implemented OIDC authentication across 20 enterprise health systems via Azure Front Door and Entra ID, securing access for 10K+ clinicians while standardizing security posture across environments}
+    \resumeItem{Sustained 99.8\% uptime on the Expert AI inference pipeline serving 250K+ daily active clinicians}
+  \resumeItemListEnd
+
+  \resumeSubheading
+    {SculptAI}{Jan 2025 -- Aug 2026}
+    {Founding Engineer}{New York, NY}
+  \resumeItemListStart
+    \resumeItem{Shipped Sentinel, an AI SRE agent in production, cutting MTTR on P0/P1 incidents from 45 to 12 minutes by correlating Prometheus, Tempo, and Loki telemetry via tool-use and surfacing likely root causes to on-call}
+    \resumeItem{Engineered the full-stack application (Flask, Redux, React Native/Expo, Redis) serving 1,000+ users}
+    \resumeItem{Built an agentic recommendation pipeline with Google ADK, orchestrating seven linked agents (Decoder, Planner, Validator, Memory, and others) to generate and validate tens of thousands of personalized workout plans}
+  \resumeItemListEnd
+
+  \resumeSubheading
+    {Chevron New Energies}{May 2024 -- Aug 2024}
+    {Software Engineer Intern}{Houston, TX}
+  \resumeItemListStart
+    \resumeItem{Orchestrated 200+ Azure Data Factory pipelines moving operational and sensor data from oil rigs to corporate analytics at a 99.95\% success rate, holding retry-induced latency overhead under 1\% via exponential backoff}
+    \resumeItem{Reduced change failure rate from 15\% to 2\% with multi-stage Azure DevOps pipelines running automated unit, integration, and performance tests in staging to catch regressions before production}
+  \resumeItemListEnd
+
+\resumeSubHeadingListEnd
+\vspace{-9pt}
+
+%-----------PROJECTS-----------
+\section{Projects}
+\resumeSubHeadingListStart
+
+  \resumeProjectHeading
+    {\textbf{Kepler} $|$ \emph{Rust, Raft, LSM-tree, MVCC, Tokio}}{Mar. 2026 -- Present}
+  \resumeItemListStart
+    \resumeItem{Built a distributed, linearizable key-value store in Rust with from-scratch Raft consensus (leader election, log replication, membership changes) and an LSM-tree engine (memtable, WAL, leveled SSTables)}
+    \resumeItem{Added an MVCC layer for snapshot isolation and linearizable reads; deployed in SculptAI's infrastructure to replace managed etcd, cutting infra cost \$2,500/month while raising TPS headroom 30\%}
+  \resumeItemListEnd
+
+  \resumeProjectHeading
+    {\textbf{NOAA AUV Sonar Detection} $|$ \emph{Python, PyTorch, AWS Neuron SDK, SageMaker}}{Apr. 2025 -- Jul. 2025}
+  \resumeItemListStart
+    \resumeItem{Optimized CNN inference to sub-50ms p99 latency on a single AWS Inferentia2 core for real-time onboard AUVs}
+    \resumeItem{Trained CNNs from an unoptimized baseline on noisy thermal sensor spectrograms to detect novel aquatic signatures, reaching 94.7\% precision and 91.2\% recall on a 10,000+ event test set}
+  \resumeItemListEnd
+\resumeSubHeadingListEnd
+\vspace{-9pt}
+
+%-----------SKILLS-----------
+\section{Skills \& Interests}
+\resumeSubHeadingListStart
+  \resumeSubItem{\textbf{Languages \& Tools:} Rust, Go, Python, C++, C, Java, TypeScript, JavaScript, Kotlin, Swift, Bash, SQL, PostgreSQL, MySQL, MongoDB, gRPC, GraphQL, Linux, Docker, Kubernetes, Terraform, Buildkite, AWS, Azure, GCP}
+  \resumeSubItem{\textbf{Frameworks \& Libraries:} React, React Native, Next.js, Node.js, Flask, FastAPI, Spring Boot, Redux, PyTorch}
+  \resumeSubItem{\textbf{AI / Agentic Tooling:} Google ADK, Devin, Cursor, Claude Code, Claude Cowork, GitHub Copilot, CodeRabbit}
+  \resumeSubItem{\textbf{Interests:} Avid Cleveland Browns fan, Weightlifting, Rock Climbing, BJJ, Running}
+\resumeSubHeadingListEnd
+
+\end{document}

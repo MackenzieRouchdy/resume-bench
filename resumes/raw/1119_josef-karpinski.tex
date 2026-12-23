@@ -1,0 +1,244 @@
+%-------------------------
+% Resume in Latex
+% Author : Jake Gutierrez
+% Based off of: https://github.com/sb2nov/resume
+% License : MIT
+%------------------------
+
+\documentclass[letterpaper,11pt]{article}
+
+\usepackage{latexsym}
+\usepackage[empty]{fullpage}
+\usepackage{titlesec}
+\usepackage{marvosym}
+\usepackage[usenames,dvipsnames]{color}
+\usepackage{verbatim}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+\usepackage{fancyhdr}
+\usepackage[english]{babel}
+\usepackage{tabularx}
+\usepackage{fancyhdr}
+\input{glyphtounicode}
+
+
+%----------FONT OPTIONS----------
+% sans-serif
+% \usepackage[sfdefault]{FiraSans}
+% \usepackage[sfdefault]{roboto}
+% \usepackage[sfdefault]{noto-sans}
+% \usepackage[default]{sourcesanspro}
+
+% serif
+% \usepackage{CormorantGaramond}
+% \usepackage{charter}
+
+
+\pagestyle{fancy}
+\fancyhf{} % clear all header and footer fields
+\fancyfoot{}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+
+% Adjust margins
+\addtolength{\oddsidemargin}{-0.5in}
+\addtolength{\evensidemargin}{-0.5in}
+\addtolength{\textwidth}{1in}
+\addtolength{\topmargin}{-.5in}
+\addtolength{\textheight}{1.0in}
+
+\urlstyle{same}
+
+\raggedbottom
+\raggedright
+\setlength{\tabcolsep}{0in}
+
+% Sections formatting
+\titleformat{\section}{
+  \vspace{-4pt}\scshape\raggedright\large
+}{}{0em}{}[\color{black}\titlerule \vspace{-5pt}]
+
+% Ensure that generate pdf is machine readable/ATS parsable
+\pdfgentounicode=1
+
+%-------------------------
+% Custom commands
+\newcommand{\resumeItem}[1]{
+  \item\small{
+    {#1 \vspace{-2pt}}
+  }
+}
+
+\newcommand{\resumeSubheading}[4]{
+  \vspace{-2pt}\item
+    \begin{tabular*}{0.97\textwidth}[t]{l@{\extracolsep{\fill}}r}
+      \textbf{#1} & #2 \\
+      \textit{\small#3} & \textit{\small #4} \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeSubSubheading}[2]{
+    \item
+    \begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
+      \textit{\small#1} & \textit{\small #2} \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeProjectHeading}[2]{
+    \item
+    \begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
+      \small#1 & #2 \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeEduSubheading}[6]{
+  \vspace{-2pt}\item
+    \begin{tabular*}{0.97\textwidth}[t]{l@{\extracolsep{\fill}}r}
+      \textbf{#1} & #2 \\
+      \textit{\small#3} & \textit{\small #4} \\
+      \textit{\small#5} & \textit{\small #6} \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeSubItem}[1]{\resumeItem{#1}\vspace{-4pt}}
+
+\renewcommand\labelitemii{$\vcenter{\hbox{\tiny$\bullet$}}$}
+
+\newcommand{\resumeSubHeadingListStart}{\begin{itemize}[leftmargin=0.15in, label={}]}
+\newcommand{\resumeSubHeadingListEnd}{\end{itemize}}
+\newcommand{\resumeItemListStart}{\begin{itemize}}
+\newcommand{\resumeItemListEnd}{\end{itemize}\vspace{-5pt}}
+
+%-------------------------------------------
+%%%%%%  RESUME STARTS HERE  %%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+
+\begin{document}
+
+%----------HEADING----------
+% \begin{tabular*}{\textwidth}{l@{\extracolsep{\fill}}r}
+%   \textbf{\href{http://sourabhbajaj.com/}{\Large Sourabh Bajaj}} & Email : \href{mailto:[email redacted]}{[email redacted]}\\
+%   \href{http://sourabhbajaj.com/}{http://www.sourabhbajaj.com} & Mobile : [phone redacted] \\
+% \end{tabular*}
+
+\begin{center}
+    \textbf{\Huge \scshape Josef Karpinski} \\ \vspace{1pt}
+    \small Middletown, CT $|$ [phone redacted] $|$ \href{mailto:[email redacted]}{\underline{[email redacted]}}  \\ \vspace{1pt}
+    \href{https://linkedin.com/in/josefkarpinski}{\underline{linkedin.com/in/josefkarpinski}} $|$
+    \href{https://github.com/josef-karpinski}{\underline{github.com/josef-karpinski}}
+\end{center}
+
+
+%-----------EDUCATION-----------
+\section{Education}
+  \resumeSubHeadingListStart
+    \resumeEduSubheading
+      {University of Connecticut}{Storrs, CT}
+      {Bachelor of Science in Computer Science}{Grad: May 2026}
+      {Bachelor of Arts in Applied Mathematics}{GPA: 4.0 / 4.0}
+      \resumeItemListStart
+        \resumeItem{Awards: 2023 Babbidge Scholar, 4x College of Engineering Dean's List}
+        \resumeItem{Relevant Coursework: Data Structures, Discrete Systems, Systems Programming, Algorithms \& Complexity, Cybersecurity Lab,  Computer Architecture, Artificial Intelligence, Big Data Analytics, Principles of Databases}
+      \resumeItemListEnd
+
+
+  \resumeSubHeadingListEnd
+
+%------------Experience-----------
+\section{Experience}
+    \resumeSubHeadingListStart
+        \resumeSubheading
+        {Software Engineering Intern}{May 2024 -- Present}
+        {Pratt \& Whitney}{East Hartford, CT}
+            \resumeItemListStart
+                % \resumeItem{Refactored frontend code using VueJS, enhancing maintainability and reusability, drastically reducing the time needed to develop new AWS Lambda scripts }
+                % \resumeItem{Developed and deployed 3 Python/pandas report generation tools to AWS Lambda, all whilst collecting feedback from stakeholders and continously improving the tools}
+                % \resumeItem{Practiced Git, GitHub, and Scrum Agile methodologies to streamline team workflows and improve efficiency}
+                % \resumeItem{Acquired in-depth knowledge of the team's AWS cloud production architecture and completed AWS Cloud Essentials training}
+
+                \resumeItem{ Developed and deployed an app directory used by 100+ employees in my organization, utilizing VueJS and AWS}
+                \resumeItem{ Developed 3 report generation tools estimated to save the organization over \$20000/year in engineering labor, using Python, pandas, NumPy, AWS Lambda, and AWS CloudFormation}
+                \resumeItem{ Gained continuous experience with Git, GitHub, and Scrum Agile Methodologies for project workflows and efficiency }
+                \resumeItem{ Gained in-depth knowledge of AWS best practices in security and app development}
+            \resumeItemListEnd
+    \resumeSubHeadingListEnd
+        
+%------------Projects-----------
+\section{Projects}
+    \resumeSubHeadingListStart
+        \resumeProjectHeading
+          {\textbf{Circlegame} $|$ \emph{Full-Stack + Game Design}}{May 2022 -- Present}
+          \resumeItemListStart
+            \resumeItem{Developed a minimalistic aim trainer  using the MERN development stack (MongoDB, Express,  React, Node)}
+            \resumeItem{Led a team of developers and leveraged Git and Agile methodologies to improve workflows and overall production}
+            \resumeItem{Built an interactive and aesthetic frontend UI using React and p5.js}
+            \resumeItem{Implemented a backend server using Node.js, Express, and MongoDB to manage user authentication, handle user scores, and maintain a dynamic leaderboard system}
+          \resumeItemListEnd
+      \resumeProjectHeading
+          {\textbf{QuizCards} $|$ \emph{Web Development + Chrome API}}{April 2024 -- June 2024}
+          \resumeItemListStart
+            \resumeItem{Developed a Google Chrome Extension where users can turn online Quizlet flashcard sets into physical flashcards}
+            \resumeItem{Implemented customizable PDF creation functionality using JavaScript and the Chrome Developer API}
+          \resumeItemListEnd
+      \resumeProjectHeading
+          {\textbf{ValoScout} $|$ \emph{Data Analytics + REST API}}{June 2023 -- November 2023}
+          \resumeItemListStart
+            \resumeItem{Developed a comprehensive program to scout and analyze semi-professional VALORANT teams, providing valuable competitive insights for high-level tournament play}
+            \resumeItem{Implemented a Python program for web-scraping, aggregating, and structuring data from multiple sources}
+            \resumeItem{Created interactive dashboards for visualizing team performance metrics and trends}
+          \resumeItemListEnd
+    \resumeSubHeadingListEnd
+
+%-----------Certifications-----------
+
+\section{Certifications}
+    \resumeSubHeadingListStart
+      \resumeProjectHeading
+          {\textbf{IBM Full Stack Software Development} $|$ \emph{Coursera}}{August 2023}
+          \resumeItemListStart
+            \resumeItem{Completed 12 courses on the fundamentals of Cloud Computing and Full Stack Software Development}
+            \resumeItem{Developed full stack applications using frameworks such as React, NodeJS, and Django}
+            \resumeItem{Learned how to utilize essential developer tools such as Git, Docker, and Kubernetes}
+            \resumeItem{Enhanced knowledge on programming languages such as HTML, CSS, JavaScript, Python, and SQL}
+          \resumeItemListEnd
+      \resumeProjectHeading
+          {\textbf{Google Data Analytics} $|$ \emph{Coursera}}{August 2023}
+          \resumeItemListStart
+            \resumeItem{Learned key analytical skills such as data cleaning, analysis, and visualization}
+            \resumeItem{Learned how to use essential analytic tools such as spreadsheets, SQL, R Programming, and Tableau}
+          \resumeItemListEnd
+    \resumeSubHeadingListEnd
+
+
+%-----------Leadership & Activities-----------
+
+% \section{Leadership \& Activities}
+%     \resumeSubHeadingListStart
+%       \resumeProjectHeading
+%           {\textbf{UConn Competitive Valorant} $|$ \emph{Team Captain}}{August 2022 -- Current}
+%           \resumeItemListStart
+%             \resumeItem{Organize and communicate important details to team members regarding scheduled practices and matches}
+%             \resumeItem{Travel New England whilst competing in numerous collegiate leagues and tournaments}
+%           \resumeItemListEnd
+%       \resumeProjectHeading
+%           {\textbf{UConn Data Science Club} $|$ \emph{Member}}{September 2022 -- Current}
+
+%         \resumeProjectHeading
+%           {\textbf{UConn AI Club} $|$ \emph{Member}}{September 2023 -- Current}
+
+
+%     \resumeSubHeadingListEnd
+
+%-----------PROGRAMMING SKILLS-----------
+\section{Technical Skills}
+ \begin{itemize}[leftmargin=0.15in, label={}]
+    \small{\item{
+     \textbf{Languages}{: Python, Java, C, R, SQL, HTML, CSS, JavaScript} \\
+     \textbf{Frameworks}{: React, Node.js, Express.js, Django, Flask, WordPress, Vue.js} \\
+     \textbf{Developer Tools}{: Git, GitHub, Docker, Kubernetes, Agile, Scrum, AWS S3, AWS Lambda, AWS Cloudformation} \\
+     \textbf{Libraries}{: PyTorch, NumPy, pandas, Matplotlib, PDF-LIB.js, p5.js, Processing}
+    }}
+ \end{itemize}
+
+%-------------------------------------------
+\end{document}

@@ -1,0 +1,279 @@
+\documentclass[letterpaper,11pt]{article}
+
+\usepackage{latexsym}
+\usepackage[empty]{fullpage}
+\usepackage{titlesec}
+\usepackage{marvosym}
+\usepackage[usenames,dvipsnames]{color}
+\usepackage{verbatim}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+\usepackage{fancyhdr}
+\usepackage[english]{babel}
+\usepackage{tabularx}
+\usepackage{hyphenat}
+\usepackage{fontawesome}
+\input{glyphtounicode}
+
+%---------- FONT OPTIONS ----------
+% sans-serif
+% \usepackage[sfdefault]{FiraSans}
+% \usepackage[sfdefault]{roboto}
+% \usepackage[sfdefault]{noto-sans}
+% \usepackage[default]{sourcesanspro}
+
+% serif
+% \usepackage{CormorantGaramond}
+% \usepackage{charter}
+
+\pagestyle{fancy}
+\fancyhf{} % clear all header and footer fields
+\fancyfoot{}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+
+% Adjust margins
+\addtolength{\oddsidemargin}{-0.5in}
+\addtolength{\evensidemargin}{-0.5in}
+\addtolength{\textwidth}{1in}
+\addtolength{\topmargin}{-.5in}
+\addtolength{\textheight}{1.0in}
+
+\urlstyle{same}
+
+\raggedbottom
+\raggedright
+\setlength{\tabcolsep}{0in}
+
+% Sections formatting
+\titleformat{\section}{
+\vspace{-4pt}\scshape\raggedright\large
+}{}{0em}{}[\color{black}\titlerule \vspace{-5pt}]
+
+% Ensure that generate pdf is machine readable/ATS parsable
+\pdfgentounicode=1
+
+%-------------------------
+% Custom commands
+
+\newcommand{\resumeItem}[1]{
+\item\small{
+{#1 \vspace{-2pt}}
+}
+}
+
+\newcommand{\resumeSubheading}[4]{
+\vspace{-2pt}\item
+\begin{tabular*}{0.97\textwidth}[t]{l@{\extracolsep{\fill}}r}
+\textbf{#1} & #2 \\
+\textit{\small#3} & \textit{\small #4} \\
+\end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeSubSubheading}[2]{
+\vspace{-2pt}\item
+\begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
+\textit{\small#1} & \textit{\small #2} \\
+\end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeEducationHeading}[5]{
+\vspace{-2pt}\item
+\begin{tabular*}{0.97\textwidth}[t]{p{0.7\textwidth}@{\extracolsep{\fill}}r}
+\textbf{#1} & #2 \\
+\textit{\small#3} & \textit{\small #4} \\
+\end{tabular*}\vspace{-5pt}
+\item \small{#5}
+}
+
+\newcommand{\resumeProjectHeading}[2]{
+\vspace{-2pt}\item
+\begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
+\small#1 & \textit{\small#2} \\
+\end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeOrganizationHeading}[4]{
+\vspace{-2pt}\item
+\begin{tabular*}{0.97\textwidth}[t]{l@{\extracolsep{\fill}}r}
+\textbf{#1} & \textit{\small #2} \\
+\textit{\small#3}
+\end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeSubItem}[1]{\resumeItem{#1}\vspace{-4pt}}
+
+\renewcommand\labelitemii{$\vcenter{\hbox{\tiny$\bullet$}}$}
+
+\newcommand{\resumeSubHeadingListStart}{\begin{itemize}[leftmargin=0.15in, label={}]}
+\newcommand{\resumeSubHeadingListEnd}{\end{itemize}}
+\newcommand{\resumeItemListStart}{\begin{itemize}}
+\newcommand{\resumeItemListEnd}{\end{itemize}\vspace{-5pt}}
+
+%-------------------------------------------
+%%%%%% RESUME STARTS HERE %%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+\begin{document}
+
+%---------- HEADING ----------
+
+\begin{center}
+  \textbf{\Huge \scshape Sanjay Gupta} \\ \vspace{0pt}
+  \small
+  \faMobile \hspace{.5pt} \href{tel:[phone redacted]}{[phone redacted]}
+  $|$
+  \faAt \hspace{.5pt} \href{mailto:[email redacted]}{[email redacted]}
+  $|$
+  \faLinkedinSquare \hspace{.5pt} \href{https://www.linkedin.com/in/sanjay-gupta-96b186211/}{LinkedIn}
+  $|$
+  \faGithub \hspace{.5pt} \href{https://github.com/sanjay-gupta-uw}{GitHub}
+  $|$
+  \faGlobe \hspace{.5pt} \href{https://sanjay-gupta-web-portfolio.netlify.app/}{Portfolio}
+\end{center}
+
+%----------- EDUCATION -----------
+
+\section{Education}
+\vspace{3pt}
+\resumeSubHeadingListStart
+
+\resumeEducationHeading
+{University of Waterloo
+}{Waterloo, Canada}
+{Bachelor of Computer Science, Specialization in Artificial Intelligence;   \textbf{GPA: 3.9}}{Sep 2020 \textbf{--} Aug 2025}
+{\textbf{Relevant Coursework}: AI, ML, Reinforcement Learning, Computer Graphics, Real Time Operating System (RTOS)}
+
+\resumeSubHeadingListEnd
+
+%----------- SKILLS -----------
+
+\section{Skills}
+\vspace{2pt}
+\resumeSubHeadingListStart
+\small{\item{
+% • DevOps and Cloud Technologies:
+% • Development Tools and Platforms: Git, Linux, Gradle, Jira, IntelliJ IDEA
+\textbf{Languages:}{  Python, C, C++, C\#, HLSL, Java, JavaScript, TypeScript, Kotlin, SQL, Assembly (ARM), R, Bash} \\ \vspace{3pt}
+\textbf{Technologies:}{ Docker, Kubernetes, Redis, Git/GitHub Workflows, Flask, Node.js, React.js, MySQL} \\ \vspace{3pt}
+\textbf{Programming Libraries and Frameworks}: { Unity, OpenGL, PyTorch, Numpy, HighwayEnv, REST, Matplotlib } \\ \vspace{3pt}
+}}
+\resumeSubHeadingListEnd
+
+%----------- EXPERIENCE -----------
+\section{Experience}
+\vspace{3pt}
+\resumeSubHeadingListStart
+
+\resumeSubheading
+{Software Engineer}{Newmarket, Canada}
+{Canadian Vascular Labs}{May 2025 \textbf{--} Present, Full-time}
+\resumeItemListStart
+\resumeItem{Automated referral list generation by developing an asynchronous Python scraper that queries physicians across regions near company sites; stored results in a cloud-hosted database with a Django interface for staff to access.}
+\resumeItem{Creating a large-scale dataset by mapping requisition images (features) to finalized appointment types (labels), enabling future ML models to automate ultrasound and X-ray scheduling.}
+\resumeItemListEnd
+
+\resumeSubheading
+{Software Engineer}{Toronto, Canada}
+{Minebright Inc}{Sep 2023 \textbf{--} Dec 2023, Full-time}
+\resumeItemListStart
+\resumeItem{Optimized a real-time mining algorithm, reducing runtime from \textbf{35 min} to \textbf{10 sec} by applying vectorized Numpy operations; transitioned production workloads from Docker to AKS, achieving automated scaling and high availability in cloud-native environments.}
+\resumeItemListEnd
+
+\resumeSubheading
+{Full Stack Engineer}{Vancouver, Canada}
+{CANImmunize}{May 2022 \textbf{--} Dec 2022, Full-time}
+\resumeItemListStart
+\resumeItem{Built a mobile app (React Native + AWS Lambda) to extend Clinic Flow accessibility, increasing user reach.}
+\resumeItem{Developed React + Redis-powered booking system that dynamically surfaced available slots, enhancing patient scheduling.}
+% \resumeItem{Fixed front and back-end bugs in an agile development environment.}
+\resumeItemListEnd
+
+%\resumeSubheading
+%{Quality Assurance}{Toronto, Canada}
+%{Royal Bank of Canada}{Sep 2021 \textbf{--} Dec 2021, Full-time}
+%\resumeItemListStart
+%\resumeItem{Created Python scripts to manipulate and display data in Excel using Pandas and Openpyxl.}
+%\resumeItem{Developed test cases in Robot Framework using the Selenium library to simulate browser interactions.}
+%\resumeItemListEnd
+
+\resumeSubHeadingListEnd
+
+%----------- PROJECTS -----------
+
+\section{Projects}
+\vspace{3pt}
+\resumeSubHeadingListStart
+\resumeProjectHeading
+% replace with unity projects
+{\textbf{Ocean Rendering}}{Jun 2024 -- Present}% $|$ \emph{\href{https://github.com/arasgungore/filters-and-fractals}{\color{blue}GitHub}}}{}
+\resumeItemListStart
+\resumeItem{Simulated realistic ocean surfaces in OpenGL with JONSWAP + IFFT, incorporating toon-shading, fog, and particle effects; later migrated to Unity with compute-shader textures for real-time scalability, informed by research on state-of-the-art techniques.}
+
+\resumeItemListEnd
+
+%\color{blue}
+%\resumeProjectHeading
+%{\textbf{SHIELD}}{July 2025} % $|$ \emph{\href{https://github.com/arasgungore/train-microkernel}{\color{blue}GitHub}}{}
+%\resumeItemListStart
+%\resumeItem{}
+%\resumeItemListEnd{
+    
+\resumeProjectHeading
+{\textbf{RL HighwayEnv}}{July 2025 -- Aug 2025} % $|$ \emph{\href{https://github.com/arasgungore/train-microkernel}{\color{blue}GitHub}}{}
+\resumeItemListStart
+\resumeItem{Implemented and evaluated RL agents (DQN, PPO, SAC, TRPO) across highway, intersection, and racetrack environments, analyzing strengths and weaknesses of discrete vs. continuous action spaces.}
+\resumeItem{Automated hyperparameter optimization with Optuna (coarse-to-fine tuning + early stopping), improving sample efficiency and model stability. }
+\resumeItemListEnd
+
+\resumeProjectHeading
+{\textbf{Train Microkernel}}{Jan 2025 -- Apr 2025} % $|$ \emph{\href{https://github.com/arasgungore/train-microkernel}{\color{blue}GitHub}}{}
+\resumeItemListStart
+\resumeItem{Implemented a user-level shell for real-time control of Marklin trains, enabling speed adjustment, solenoid-switch control, and real-time feedback through UART I/O streams; 
+developed a concurrent track reservation system that dynamically routed trains to destinations while preventing collisions; optimized I/O performance by leveraging UART interrupts to eliminate spin-waiting, improving efficiency in command and sensor handling.}
+\resumeItemListEnd
+
+%\resumeProjectHeading
+%{\textbf{Plant Functional Trait Predictor}}{July 2024 -- August 2024} % $|$ \emph{\href{https://github.com/arasgungore/CMPE250-projects}{\color{blue}GitHub}}}{}
+%\resumeItemListStart
+%\resumeItem{Leveraged image recognition capabilities of CNNs to predict plant traits using iNaturalist images + TRY database; improved generalization by applying augmentation (noise, random flips) and K-fold cross-validation.}
+%\resumeItemListEnd
+
+\resumeProjectHeading
+{\textbf{Self Supervised Monocular Depth Estimation (SSMDE)}}{September 2024 -- December 2024} % $|$ \emph{\href{https://github.com/arasgungore/CMPE250-projects}{\color{blue}GitHub}}{}
+\resumeItemListStart
+\resumeItem{
+Designed and implemented a CNN for SSMDE using stereo image pairs from the KITTI dataset, applying standard techniques such as random cropping, horizontal flipping, and color jittering for data augmentation to enhance model robustness and mitigate overfitting;
+achieved consistent decreases in training/validation loss and generated disparity maps demonstrating accurate depth estimation for real-world driving scenes.
+}
+\resumeItemListEnd
+
+
+\resumeSubHeadingListEnd
+
+%----------- ORGANIZATIONS -----------
+
+% \section{Organizations}
+% \resumeSubHeadingListStart
+
+% \resumeOrganizationHeading
+% {Institute of Electrical and Electronics Engineers (IEEE)}{Feb 2022 -- Present}{Student Member}
+
+% \resumeSubHeadingListEnd
+
+%----------- HOBBIES -----------
+%
+%\section{Hobbies}
+%\resumeSubHeadingListStart
+%\small{\item{CGI/Visual Effects, Animation}, Soccer (Intramural Champions 2020), Hiking (Mt. Kilimanjaro), Tenor Saxphone (invited to perform at Carnegie Hall)}
+%\resumeSubHeadingListEnd
+
+%----------- REFERENCES -----------
+
+% \section{References}
+% \vspace{2pt}
+% \resumeSubHeadingListStart
+% \item{References available upon request.}
+% \resumeSubHeadingListEnd
+
+%-------------------------------------------
+\end{document}

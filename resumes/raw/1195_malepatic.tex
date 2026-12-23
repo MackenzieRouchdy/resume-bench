@@ -1,0 +1,193 @@
+\documentclass[letterpaper,11pt]{article}
+
+\usepackage{latexsym}
+\usepackage[empty]{fullpage}
+\usepackage{titlesec}
+\usepackage{marvosym}
+\usepackage[usenames,dvipsnames]{color}
+\usepackage{verbatim}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+\usepackage{fancyhdr}
+\usepackage[english]{babel}
+\usepackage{tabularx}
+\usepackage{fontawesome5}
+\usepackage{multicol}
+\setlength{\multicolsep}{-3.0pt}
+\setlength{\columnsep}{-1pt}
+\input{glyphtounicode}
+\usepackage[margin=1.4cm]{geometry}
+
+
+\pagestyle{fancy}
+\fancyhf{} % clear all header and footer fields
+\fancyfoot{}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+
+% Adjust margins
+\addtolength{\oddsidemargin}{-0.15in}
+\addtolength{\textwidth}{0.3in}
+
+\urlstyle{same}
+
+\raggedbottom
+\raggedright
+\setlength{\tabcolsep}{0in}
+
+% Sections formatting
+\titleformat{\section}{
+  \vspace{-4pt}\scshape\raggedright\large\bfseries
+}{}{0em}{}[\color{black}\titlerule \vspace{-5pt}]
+
+% Ensure that generate pdf is machine readable/ATS parsable
+\pdfgentounicode=1
+
+%-------------------------
+% Custom commands
+\newcommand{\resumeItem}[1]{
+  \item\small{
+    {#1 \vspace{0pt}}
+  }
+}
+
+\newcommand{\classesList}[4]{
+    \item\small{
+        {#1 #2 #3 #4 \vspace{-2pt}}
+  }
+}
+
+\newcommand{\resumeSubheading}[4]{
+  \vspace{-2pt}\item
+    \begin{tabular*}{1.0\textwidth}[t]{l@{\extracolsep{\fill}}r}
+      \textbf{#1} & \textbf{\small #2} \\
+      \textit{\small#3} & \textit{\small #4} \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeSubSubheading}[2]{
+    \item
+    \begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
+      \textit{\small#1} & \textit{\small #2} \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeProjectHeading}[2]{
+    \item
+    \begin{tabular*}{1.001\textwidth}{l@{\extracolsep{\fill}}r}
+      \small#1 & \textbf{\small #2}\\
+    \end{tabular*}\vspace{-10pt}
+}
+
+\newcommand{\resumeSubItem}[1]{\resumeItem{#1}\vspace{-4pt}}
+
+\renewcommand\labelitemi{$\vcenter{\hbox{\tiny$\bullet$}}$}
+\renewcommand\labelitemii{$\vcenter{\hbox{\tiny$\bullet$}}$}
+
+\newcommand{\resumeSubHeadingListStart}{\begin{itemize}[leftmargin=0.0in, label={}]}
+\newcommand{\resumeSubHeadingListEnd}{\end{itemize}}\vspace{0pt}
+\newcommand{\resumeItemListStart}{\begin{itemize}}
+\newcommand{\resumeItemListEnd}{\end{itemize}\vspace{-10pt}}
+
+
+
+\begin{document}
+
+%----------HEADING----------
+\begin{center}
+    {\Large \scshape Chaitanya Malepati} \\[2mm]
+    \footnotesize \raisebox{-0.1\height}
+    \faPhone\ \underline{[phone redacted]} ~ 
+    {\faEnvelope\  \underline{[email redacted]}} ~ 
+    {\faLinkedin\ \underline{\href{https://www.linkedin.com/in/chaitanya-malepati/}{linkedin.com/in/chaitanya-malepati}}}  ~
+    {\faGithub\ \underline{\href{https://github.com/malepatic}{github.com/malepatic}}}
+    \vspace{-8pt}
+\end{center}
+
+%-----------EDUCATION-----------
+\section{Education}
+  \resumeSubHeadingListStart
+    \resumeSubheading
+      {Northeastern University, Boston, MA}{Expected May 2026}
+      {Master's in Computer Software Engineering}{}
+    \resumeSubheading
+      {Sri Venkateswara Engineering College, Tirupati, India}{Dec 2020 -- May 2024}
+      {Bachelor of Technology in Computer Science and Engineering}{}
+  \resumeSubHeadingListEnd
+    \vspace{-12pt}
+
+%-----------CERTIFICATIONS-----------
+\section{Certifications}
+\resumeItemListStart
+    \resumeItem{\textbf{AWS Certified Cloud Practitioner}}
+\resumeItemListEnd
+\vspace{-5pt}
+
+%-----------EXPERIENCE-----------
+\section{Work Experience}
+    \resumeSubHeadingListStart
+        \resumeSubheading{Kodnest}{Jan 2024 -- Apr 2024}{Software Engineer Intern}{India} 
+            \resumeItemListStart
+                \resumeItem{Developed full-stack applications using \textbf{React}, \textbf{Node.js}, and \textbf{Spring Boot}, improving performance by \textbf{40\%}}
+                \resumeItem{Implemented responsive UI components with \textbf{React} and \textbf{Bootstrap}, enhancing user experience and reducing bounce rates by \textbf{25\%}}
+                \resumeItem{Designed RESTful APIs that improved client-server communication efficiency by \textbf{35\%}}
+                \resumeItem{Optimized \textbf{MySQL} database queries and schema design, resulting in \textbf{35\%} faster data retrieval for high-traffic applications}
+            \resumeItemListEnd
+            
+        \resumeSubheading{SmartBridge \& SmartInternz}{Aug 2022 -- Oct 2022}{Salesforce Developer Intern}{Virtual Internship} 
+            \resumeItemListStart
+                \resumeItem{Built custom Salesforce applications using \textbf{Apex}, \textbf{Visualforce}, and \textbf{Lightning Web Components}}
+                \resumeItem{Developed automated approval workflows that reduced manual processing time by \textbf{60\%}}
+                \resumeItem{Created comprehensive test classes for Apex code, achieving \textbf{85\%+} code coverage}
+            \resumeItemListEnd
+    \resumeSubHeadingListEnd
+    \vspace{-12pt}
+
+%-----------PROJECTS-----------
+\section{Technical Projects} 
+    \vspace{-5pt}
+    \resumeSubHeadingListStart
+        \resumeProjectHeading
+            {\textbf{Hotel Booking System}}{React -- Node.js -- ChatGPT API -- MongoDB}
+            \vspace{-5pt}
+            \resumeItemListStart
+                \resumeItem{Developed a full-stack booking platform with \textbf{React} frontend and \textbf{Node.js} backend, providing seamless user experience}
+                \resumeItem{Integrated \textbf{ChatGPT API} for an intelligent chatbot that handled \textbf{80\%} of customer inquiries automatically}
+                \resumeItem{Implemented secure payment processing and user authentication, resulting in \textbf{35\%} increased bookings}
+            \resumeItemListEnd
+        \vspace{-15pt}    
+        \resumeProjectHeading
+            {\textbf{Speech Recognition with Neural Networks}}{Python -- PyTorch -- TensorFlow -- NLP}
+            \vspace{-5pt}
+            \resumeItemListStart
+                \resumeItem{Developed an AI-powered speech recognition solution designed to improve accessibility for individuals}
+                \resumeItem{Volunteered weekly at a community center to help individuals with speech differences test and provide feedback}
+                \resumeItem{Enhanced an existing PyTorch-based speech recognition model, achieving a \textbf{62\%} improvement in recognition accuracy}
+                \resumeItem{Developed custom data augmentation techniques to improve recognition of underrepresented speech patterns}
+            \resumeItemListEnd
+        \vspace{-15pt}
+           \resumeProjectHeading
+            {\textbf{Cloud Native Application}}{AWS -- Jenkins -- GitHub Actions -- Terraform}
+            \vspace{-5pt}
+            \resumeItemListStart
+                \resumeItem{Automated \textbf{CI/CD pipelines} using \textbf{Jenkins} and \textbf{GitHub Actions} to test code, build \textbf{AMI} images and deployment}
+                \resumeItem{Configured DNS routing with \textbf{Route 53}, SSL termination via \textbf{ACM}, and domain management for end-to-end HTTPS}
+                \resumeItem{Orchestrated dynamic scaling using \textbf{Auto Scaling Groups} and \textbf{Elastic Load Balancer} that maintained \textbf{99.9\%} uptime}
+                \resumeItem{Secured sensitive data using \textbf{AWS KMS}, encrypted EBS volumes/S3 buckets, and managed secrets via \textbf{AWS Secrets}}
+
+            \resumeItemListEnd
+    \resumeSubHeadingListEnd
+    \vspace{-5pt 
+
+%-----------TECHNICAL SKILLS-----------
+\section{Technical Skills}
+ \begin{itemize}[leftmargin=0.15in, label={}]
+    \small{\item{   
+     \textbf{Languages \& Frameworks}: JavaScript, Python, Java, React, Node.js, Spring Boot, Express.js \\[1mm]
+     \textbf{Database \& Cloud}: PostgreSQL, MongoDB, MySQL, AWS (S3, EC2, Lambda, CloudFront) \\[1mm]
+     \textbf{Tools \& Others}: Git, RESTful APIs, Docker, CI/CD, Agile, Unit Testing, UI/UX Design
+    }}
+ \end{itemize}
+ \vspace{-16pt}
+
+\end{document}

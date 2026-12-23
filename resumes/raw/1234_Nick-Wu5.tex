@@ -1,0 +1,218 @@
+%-------------------------
+% Resume in Latex
+% Author : Jake Gutierrez
+% Based off of: https://github.com/sb2nov/resume
+% License : MIT
+%------------------------
+
+\documentclass[letterpaper,11pt]{article}
+
+\usepackage{latexsym}
+\usepackage[empty]{fullpage}
+\usepackage{titlesec}
+\usepackage{marvosym}
+\usepackage[usenames,dvipsnames]{color}
+\usepackage{verbatim}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+\usepackage{fancyhdr}
+\usepackage[english]{babel}
+\usepackage{tabularx}
+\usepackage{fontawesome5}
+\input{glyphtounicode}
+
+
+%----------FONT OPTIONS----------
+% sans-serif
+% \usepackage[sfdefault]{FiraSans}
+% \usepackage[sfdefault]{roboto}
+% \usepackage[sfdefault]{noto-sans}
+% \usepackage[default]{sourcesanspro}
+
+% serif
+% \usepackage{CormorantGaramond}
+% \usepackage{charter}
+
+
+\pagestyle{fancy}
+\fancyhf{} % clear all header and footer fields
+\fancyfoot{}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+
+% Adjust margins
+\addtolength{\oddsidemargin}{-0.5in}
+\addtolength{\evensidemargin}{-0.5in}
+\addtolength{\textwidth}{1in}
+\addtolength{\topmargin}{-.5in}
+\addtolength{\textheight}{1.0in}
+\setlength{\footskip}{4.08003pt}
+
+\urlstyle{same}
+
+\raggedbottom
+\raggedright
+\setlength{\tabcolsep}{0in}
+
+% Sections formatting
+\titleformat{\section}{
+  \vspace{-4pt}\scshape\raggedright\large
+}{}{0em}{}[\color{black}\titlerule \vspace{-5pt}]
+
+% Ensure that generate pdf is machine readable/ATS parsable
+\pdfgentounicode=1
+
+%-------------------------
+% Custom commands
+\newcommand{\resumeItem}[1]{
+  \item\small{
+    {#1 \vspace{-2pt}}
+  }
+}
+
+\newcommand{\resumeSubheading}[4]{
+  \vspace{-2pt}\item
+    \begin{tabular*}{0.97\textwidth}[t]{l@{\extracolsep{\fill}}r}
+      \textbf{#1} & #2 \\
+      \textit{\small#3} & \textit{\small #4} \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeSubSubheading}[2]{
+    \item
+    \begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
+      \textit{\small#1} & \textit{\small #2} \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeProjectHeading}[2]{
+    \item
+    \begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
+      \small#1 & #2 \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeSubItem}[1]{\resumeItem{#1}\vspace{-4pt}}
+\newcommand{\resumeSectionSpacing}{\vspace{-7pt}}
+
+\renewcommand\labelitemii{$\vcenter{\hbox{\tiny$\bullet$}}$}
+
+\newcommand{\resumeSubHeadingListStart}{\begin{itemize}[leftmargin=0.15in, label={}]}
+\newcommand{\resumeSubHeadingListEnd}{\end{itemize}}
+\newcommand{\resumeItemListStart}{\begin{itemize}}
+\newcommand{\resumeItemListEnd}{\end{itemize}\vspace{-5pt}}
+
+%-------------------------------------------
+%%%%%%  RESUME STARTS HERE  %%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+
+\begin{document}
+
+%----------HEADING----------
+% \begin{tabular*}{\textwidth}{l@{\extracolsep{\fill}}r}
+%   \textbf{\href{http://sourabhbajaj.com/}{\Large Sourabh Bajaj}} & Email : \href{mailto:[email redacted]}{[email redacted]}\\
+%   \href{http://sourabhbajaj.com/}{http://www.sourabhbajaj.com} & Mobile : [phone redacted] \\
+% \end{tabular*}
+
+\begin{center}
+  \textbf{\LARGE Nicholas Wu} \\ \vspace{1pt}
+    \small [phone redacted] $|$ \href{mailto:[email redacted]}{\underline{[email redacted]\vphantom{p}}} $|$
+    \href{https://www.nickwu.dev/}{\underline{www.nickwu.dev\vphantom{p}}} $|$
+    \href{https://www.linkedin.com/in/nick-wu5/}{\underline{linkedin.com/in/nick-wu5\vphantom{p}}} $|$
+    \href{https://github.com/Nick-Wu5}{\underline{github.com/Nick-Wu5}}
+\end{center}
+
+%-----------EDUCATION-----------
+\section{Education}
+  \resumeSubHeadingListStart
+    \resumeSubheading
+      {Purdue University, College of Science}{West Lafayette, IN}
+      {B.S. in Computer Science (Visual Computing); Certificate in Entrepreneurship \& Innovation}{May 2028}
+      \resumeItemListStart
+        \resumeItem{GPA: 3.58/4.0}
+\resumeItem{Relevant Coursework: Data Structures \& Algorithms, Computer Architecture, Systems Programming, Fundamentals of Computer Graphics, Introduction to Artificial Intelligence, Human-Computer Interaction}      \resumeItemListEnd
+  \resumeSubHeadingListEnd
+
+% -----------Multiple Positions Heading-----------
+%    \resumeSubSubheading
+%     {Software Engineer I}{Oct 2014 - Sep 2016}
+%     \resumeItemListStart
+%        \resumeItem{Apache Beam}
+%          {Apache Beam is a unified model for defining both batch and streaming data-parallel processing pipelines}
+%     \resumeItemListEnd
+%    \resumeSubHeadingListEnd
+%-------------------------------------------
+
+%-----------EXPERIENCE-----------
+\section{Experience}
+  \resumeSubHeadingListStart
+
+   \resumeSubheading
+     {Software Engineering Intern}{Westfield, IN}
+     {SEP}{May 2026 -- August 2026}
+      \resumeItemListStart
+        \resumeItem{Shipped full-stack features (React, NestJS, PostgreSQL) for a Fortune 500 pharma client, moving \$100M+ in cargo through U.S. Foreign Trade Zones with U.S. Customs and Border Protection.}
+        \resumeItem{Accelerated customs workflows and cut manual entry by up to 50\% through dynamic wizard flows and consolidating fields into a searchable dropdown.}        
+        \resumeItem{Improved API maintainability and frontend routing consistency by refactoring a monolithic NestJS filing feature into modular controllers and services, replacing conditional branching with shipment-specific REST endpoints.}
+      \resumeItemListEnd
+
+    \resumeSubheading
+      {Software Engineer}{Remote}
+      {Only Local Tickets \href{https://github.com/Nick-Wu5/HistoricalTicketData}{\raisebox{-0.5pt}{\faGithub}}}{January 2026 -- May 2026}
+      \resumeItemListStart
+        \resumeItem{Boosted pricing transparency across all 104 World Cup match pages on OnlySoccerTickets.com by building a live ticket price tracker, deployed as a React widget embeddable on any site with a single script tag.}
+        \resumeItem{Scaled pricing coverage to 2,000+ events by building an automated TypeScript and Supabase pipeline that ingests hourly listings, filters out invalid listings, and rolls up prices daily to keep queries fast and storage lean.}
+      \resumeItemListEnd
+
+    \resumeSubheading
+      {Data Engineering Intern}{Indianapolis, IN}
+      {Corteva Agriscience (via Insight Global)}{May 2025 -- August 2025}
+      \resumeItemListStart
+        \resumeItem{Reduced monthly ticket-analytics reporting prep by 50\% across global seed and biologicals operations by implementing a Power Automate workflow on the ServiceNow API.}
+        \resumeItem{Deployed data-quality monitoring that saved volume planners 2--3 days per planning cycle, modeling 3 SAP tables (100K+ records) into a live Power BI dashboard with alerts on missing inputs.}
+      \resumeItemListEnd
+
+  \resumeSubHeadingListEnd
+
+%-----------PROJECTS-----------
+\section{Projects}
+    \resumeSubHeadingListStart
+      \resumeProjectHeading
+          {\textbf{SandSlope} \href{https://github.com/Nick-Wu5/SandSlope}{\raisebox{-0.5pt}{\faGithub}} $|$ \emph{C++, OpenGL, GLSL, CMake, Kinect}}{November 2026 -- December 2026}
+          \resumeItemListStart
+            \resumeItem{Built an interactive AR sandbox exhibit that turns sculpted sand into a live ski resort, detecting when visitors finish reshaping the terrain and regenerating runs and skier paths, used by 50+ visitors at a public showcase.}
+            \resumeItem{Wrote a C++/OpenGL pipeline that filters Kinect depth per pixel, places base lodges via watershed analysis, routes runs with slope-weighted Dijkstra, and renders it all with custom GLSL shaders.}
+          \resumeItemListEnd
+      \resumeProjectHeading
+          {\textbf{Price Is Right} \href{https://github.com/Zekepeke/Price-is-right}{\raisebox{-0.5pt}{\faGithub}} $|$ \emph{Swift, Meta Wearables SDK, Apple Speech, FastAPI}}{StarkHacks Purdue, April 2026}
+          \resumeItemListStart
+            \resumeItem{Built a hands-free price checker for Ray-Ban Meta glasses on a team of four that identifies items with Gemini Vision and prices them from eBay listings, so resellers can value thrift finds by voice.}
+            \resumeItem{Extended Meta's Wearables SDK iOS app with an on-device voice trigger that hears a phrase through the glasses' mic, snaps a photo, and relays the price back through the glasses' speakers.}
+          \resumeItemListEnd        
+    \resumeSubHeadingListEnd
+
+%
+%-----------LEADERSHIP-----------
+\section{Leadership}
+  \resumeSubHeadingListStart
+    \resumeProjectHeading
+      {\textbf{Purdue LaunchPad Co-President}{}}{January 2026 -- December 2026}
+      \resumeItemListStart
+        \resumeItem{Directed Purdue's largest CS/DS/AI mentorship program (110+ students), pairing first-semester freshmen with upperclassmen to ship their first technical project and build relationships that shape their next four years.}
+      \resumeItemListEnd
+    % \resumeProjectHeading
+      % {\textbf{Greek InterVarsity Chapter Ministry Leader, Old Masters Host, Purdue Orientation Team Lead}{}}{}
+  \resumeSubHeadingListEnd
+
+%-----------SKILLS-----------
+\section{Skills}
+ \begin{itemize}[leftmargin=0.15in, label={}]
+    \small{\item{
+    \textbf{Languages}{: TypeScript/JavaScript, C++/C, Python, SQL (PostgreSQL), GLSL, HTML/CSS, Swift, Java} \\
+    \textbf{Frameworks \& Libraries}{: React, Node.js, Express, NestJS, OpenGL, FastAPI, Vitest, Three.js, OpenCV} \\
+    \textbf{Developer Tools}{: Git, GitHub, Docker, Jira, pgAdmin, Postman, Firebase, Supabase, Claude Code, GitHub Copilot} \\
+    }}
+ \end{itemize}
+
+%-------------------------------------------
+\end{document}

@@ -1,0 +1,211 @@
+%-------------------------
+% Resume in Latex
+% Author : Jake Gutierrez
+% Based off of: https://github.com/sb2nov/resume
+% License : MIT
+%------------------------
+
+\documentclass[letterpaper,11pt]{article}
+
+\usepackage{latexsym}
+\usepackage[empty]{fullpage}
+\usepackage{titlesec}
+\usepackage{marvosym}
+\usepackage[usenames,dvipsnames]{color}
+\usepackage{verbatim}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+\usepackage{fancyhdr}
+\usepackage[english]{babel}
+\usepackage{tabularx}
+\input{glyphtounicode}
+
+
+%----------FONT OPTIONS----------
+% sans-serif
+% \usepackage[sfdefault]{FiraSans}
+% \usepackage[sfdefault]{roboto}
+% \usepackage[sfdefault]{noto-sans}
+% \usepackage[default]{sourcesanspro}
+
+% serif
+% \usepackage{CormorantGaramond}
+% \usepackage{charter}
+
+
+\pagestyle{fancy}
+\fancyhf{} % clear all header and footer fields
+\fancyfoot{}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+
+% Adjust margins
+\addtolength{\oddsidemargin}{-0.5in}
+\addtolength{\evensidemargin}{-0.5in}
+\addtolength{\textwidth}{1in}
+\addtolength{\topmargin}{-.5in}
+\addtolength{\textheight}{1.0in}
+
+\urlstyle{same}
+
+\raggedbottom
+\raggedright
+\setlength{\tabcolsep}{0in}
+
+% Sections formatting
+\titleformat{\section}{
+  \vspace{-4pt}\scshape\raggedright\large
+}{}{0em}{}[\color{black}\titlerule \vspace{-5pt}]
+
+% Ensure that generate pdf is machine readable/ATS parsable
+\pdfgentounicode=1
+
+%-------------------------
+% Custom commands
+\newcommand{\resumeItem}[1]{
+  \item\small{
+    {#1 \vspace{-2pt}}
+  }
+}
+
+\newcommand{\resumeSubheading}[4]{
+  \vspace{-2pt}\item
+    \begin{tabular*}{0.97\textwidth}[t]{l@{\extracolsep{\fill}}r}
+      \textbf{#1} & #2 \\
+      \textit{\small#3} & \textit{\small #4} \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeSubSubheading}[2]{
+    \item
+    \begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
+      \textit{\small#1} & \textit{\small #2} \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeProjectHeading}[2]{
+    \item
+    \begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
+      \small#1 & #2 \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeSubItem}[1]{\resumeItem{#1}\vspace{-4pt}}
+
+\renewcommand\labelitemii{$\vcenter{\hbox{\tiny$\bullet$}}$}
+
+\newcommand{\resumeSubHeadingListStart}{\begin{itemize}[leftmargin=0.15in, label={}]}
+\newcommand{\resumeSubHeadingListEnd}{\end{itemize}}
+\newcommand{\resumeItemListStart}{\begin{itemize}}
+\newcommand{\resumeItemListEnd}{\end{itemize}\vspace{-5pt}}
+
+%-------------------------------------------
+%%%%%%  RESUME STARTS HERE  %%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+
+\begin{document}
+
+%----------HEADING----------
+% \begin{tabular*}{\textwidth}{l@{\extracolsep{\fill}}r}
+%   \textbf{\href{http://sourabhbajaj.com/}{\Large Sourabh Bajaj}} & Email : \href{mailto:[email redacted]}{[email redacted]}\\
+%   \href{http://sourabhbajaj.com/}{http://www.sourabhbajaj.com} & Mobile : [phone redacted] \\
+% \end{tabular*}
+
+\begin{center}
+    \textbf{\Huge \scshape Ilias Belassel} \\ \vspace{1pt}
+    \small [phone redacted] $|$ \href{mailto:[email redacted]}{\underline{[email redacted]}} $|$ 
+    \href{https://www.linkedin.com/in/ilias-belassel/}{\underline{linkedin.com/in/ilias-belassel/}} $|$
+    \href{https://github.com/ilias0081}{\underline{github.com/ilias0081}} $|$
+    \href{https://iliasbelassel.com/}{\underline{iliasbelassel.com}}
+\end{center}
+
+
+%-----------EDUCATION-----------
+\section{Education}
+  \resumeSubHeadingListStart
+    \resumeSubheading
+      {Bachelor of Computer Science Honours with Co-op}{Sep. 2023 -- Dec. 2027}
+      {University of Windsor}{Windsor, Ontario}
+      %  \resumeItemListStart
+      %   \resumeItem{Major GPA: 90}
+      %  \resumeItemListEnd
+  \resumeSubHeadingListEnd
+
+
+%-----------EXPERIENCE-----------
+\section{Work Experience}
+  \resumeSubHeadingListStart
+    \resumeSubheading
+      {Software Developer}{May 2025 -- Apr. 2026}
+      {DuroByte Inc.}{Oldcastle, Ontario}
+      \resumeItemListStart
+        \resumeItem{Contributed to a hybrid CRM and project-management web application for Time and Material businesses used internally by 40+ users, working in a 500,000+ LOC production codebase using JavaScript, PHP, and MySQL}
+        \resumeItem{Implemented a transaction-based audit architecture that records database changes, preserves historical data, and enables user-level undo and redo capabilities for transparent CRM data tracking and recovery workflows}
+        \resumeItem{Designed and implemented bidirectional synchronization between CRM systems and Google and Microsoft contacts, mail, and calendar services, including secure account connections and conflict-aware synchronization workflows}
+        \resumeItem{Reduced large CRM dataset loading times by over 50\% through lazy loading implementations and improved backend/frontend functionality supporting live CRM data consistency across modules}
+        \resumeItem{Developed CRM functionality including contact import/export (CSV, vCard, Google, Outlook), mail and calendar modules, scheduled tasks, and reusable filtering workflows that reduced repetitive filtering by approximately 75\%}
+      \resumeItemListEnd
+
+    \resumeSubheading
+      {Software Developer}{May 2024 -- August 2024}
+      {Proto Manufacturing}{LaSalle, Ontario}
+      \resumeItemListStart
+        \resumeItem{Created a desktop GUI application in Python with tools and utilities for XRD (X-Ray Diffraction) Stress Measurements on materials capable of calculating and comparing 400,000+ different materials}
+        \resumeItem{Engaged in full-stack development by engineering front-end GUIs in Tkinter and backend calculations and data handling using NumPy and CCTBX, achieving the company’s highest Bragg angle accuracy with measurable improvements over previous methods and a theoretical accuracy exceeding 99\%}
+        \resumeItem{Implemented graphs of the calculations with Matplotlib to effectively visualize and compare the stress and x-ray properties of materials}
+        \resumeItem{Enabled all hidden and displayed calculation data to be managed as JSON \& CIF files in an organized file system using the OS library, and to be exported to a spreadsheet constructed with Xlsxwriter for analysis}
+        \resumeItem{Collaborated and communicated carefully with PhD scientists from various fields to understand the complex scientific requirements and incorporate their visions}
+      \resumeItemListEnd
+  \resumeSubHeadingListEnd
+
+
+%-----------PROJECTS-----------
+\section{Projects}
+    \resumeSubHeadingListStart
+      \resumeProjectHeading
+          {\textbf{Andromeda Video} $|$ \emph{HTML, CSS, JavaScript, PHP, SQL}}{}
+          \resumeItemListStart
+            \resumeItem{Created a comprehensive and fully-functional video-sharing website, similar to YouTube and capable of uploading videos with file sizes up to 1024MB}
+            \resumeItem{Engineered both a user-friendly front end with HTML and CSS and an efficient back end with PHP and JavaScript}
+            \resumeItem{Designed and developed the account system and content entirely from scratch without the bloat from any external CMS frameworks (i.e. WordPress) which achieved speeds 4.9 times faster than YouTube according to GTmetrix}
+            \resumeItem{Utilized database normalization techniques in MySQL and PHP to build well-linked user profiles, subscriptions, videos, comments, and more}
+            \resumeItem{Used Apache, MySQL, FileZilla, XAMPP, and VSCode for development and currently hosted on Hostinger}
+          \resumeItemListEnd
+      % \resumeProjectHeading
+      %     {\textbf{UFC Bet Tracker} $|$ \emph{HTML, CSS, JavaScript}}{}
+      %     \resumeItemListStart
+      %       \resumeItem{Designed and implemented a website to track the profit of UFC bets on matches during WinHacks 2025 hackathon}
+      %       \resumeItem{Carefully crafted an impressive UI/UX with HTML, CSS, and front-end JavaScript in under 28 hours  }
+      %       \resumeItem{Pulled fighter data from an API with 100+ fighters and stored matches between them with JavaScript local storage}
+      %     \resumeItemListEnd
+      \resumeProjectHeading
+          {\textbf{Super Mario Bros.} $|$ \emph{Java}}{}
+          \resumeItemListStart
+            \resumeItem{Replicated Super Mario Bros. in Java Swing levels 1-1 and 1-2, achieving over 90\% accuracy in gameplay mechanics and level design compared to the original }
+            \resumeItem{Developed user inputs with Java AWT event listeners and used Java IO to draw images on the canvas dynamically}
+            \resumeItem{Built a custom level builder in Java to design both levels, with the ability to design other levels  }
+          \resumeItemListEnd
+    %  \resumeProjectHeading
+    %       {\textbf{Juggernaut} $|$ \emph{Python}}{}
+    %       \resumeItemListStart
+    %         \resumeItem{Produced a unique 2D shooter and platformer game in PyGame with a full sound system and level builder}
+    %         \resumeItem{Integrated a GUI for the menu with custom widgets for buttons and sliders and custom animations for the player}
+    %       \resumeItemListEnd
+    \resumeSubHeadingListEnd
+
+
+
+%
+%-----------PROGRAMMING SKILLS-----------
+\section{Technical Skills}
+ \begin{itemize}[leftmargin=0.15in, label={}]
+    \small{\item{
+     \textbf{Languages}{: Python, Java, C, C\#, SQL, JavaScript, PHP, HTML/CSS} \\
+     \textbf{Developer Tools}{: MySQL, Docker, GitHub, GitLab, Amazon Web Services, VS Code, XAMPP, Hostinger} \\
+     \textbf{Libraries}{: Tkinter, Cctbx, XlsxWriter, PyGame, Swing, NumPy, Matplotlib}
+     }}
+    \end{itemize}
+
+
+%-------------------------------------------
+\end{document}

@@ -1,0 +1,143 @@
+# yaml-language-server: $schema=https://raw.githubusercontent.com/rendercv/rendercv/refs/tags/v2.5/schema.json
+cv:
+  name: Ben Soyka
+  location: Minneapolis
+  email: [email redacted]
+  phone: "[redacted]"
+  custom_connections:
+    - fontawesome_icon: link
+      placeholder: bensoyka.com
+      url: https://bensoyka.com/?utm_source=cv&utm_medium=referral
+  social_networks:
+    - network: LinkedIn
+      username: bsoyka
+    - network: GitHub
+      username: bsoyka
+  sections:
+    summary:
+      - Creative and motivated undergraduate computer science student looking forward to gaining real-life industry experience in a fast-paced team. Passionate about guiding others through all things technology and excited to leverage skills learned in classes and activities to help other people.
+    education:
+      - institution: University of Minnesota - Twin Cities
+        area: Computer Science
+        degree: BS
+        start_date: 2024-08
+        location: Minneapolis, MN
+        highlights:
+          - "Cumulative GPA: 3.82"
+          - "Anticipated graduation: Dec 2027"
+          - "Dean's List: 4/4 semesters"
+    skills:
+      - label: Programming Languages
+        details: Python, Java, R, C++, C, OCaml, HTML, JavaScript, CSS, Perl, C#
+      - label: Tools
+        details: Git/GitHub, Amazon Web Services, Docker, Terraform, macOS, Linux, Windows
+    experience:
+      - company: Thomson Reuters
+        position: Software Engineer Intern
+        start_date: 2026-02-16
+        location: Eagan, MN (Hybrid)
+        summary: Contracted through Maverick Software Consulting.
+        highlights:
+          - Assisting in maintaining a legacy backend tax return processing codebase.
+      - company: Ben Soyka Photography
+        position: Photographer
+        start_date: 2023-04-23
+        highlights:
+          - Run a self-employed photography business, specializing in portrait and event photography, with 100+ client galleries delivered.
+          - Manage all aspects of the business, including photography, editing, client relations, advertising, and financial operations.
+          - Promote services through social media, a self-designed website, and campus marketing, fostering a strong client base through referrals.
+      - company: University of Minnesota Housing and Residential Life
+        position: Office Assistant
+        start_date: 2025-01-21
+        end_date: 2026-08-20
+        location: Minneapolis, MN
+        highlights:
+          - Provided essential support at 24/7 information desks in student residential halls, ensuring efficient customer service while also responding to building emergencies.
+          - Worked independently during overnight and late-hour shifts, demonstrating reliability and independence.
+    projects:
+      - name: "[Wikipedia Editing Bot](https://github.com/bsoyka/wikipedia-bot)"
+        start_date: 2022-03
+        highlights:
+          - Used Python and AWS to develop an event-driven platform to perform daily automated edits on the English Wikipedia.
+          - Reduced errors and mistakes to near-zero as the bot has performed over 20,000 trivial edits on live articles, saving human editors valuable time.
+      - name: "[Advent of Code Practice](https://github.com/bsoyka/advent-of-code)"
+        start_date: 2019-12
+        highlights:
+          - Solved 100+ programming puzzles during annual Advent of Code events using Python, practicing dynamic programming, graph algorithms, and testing workflows.
+          - Learned techniques to process large inputs with efficiency and accuracy.
+          - Maintain a collection of public solutions with proper documentation and a focus on clean, easy-to-understand code.
+    "Activities and Leadership":
+      - company: "[UMN Rocket Team](https://rkt.aem.umn.edu/)"
+        position: IREC Project Lead
+        start_date: 2025-09
+        location: Minneapolis, MN
+        highlights:
+          - Lead the team's project to enter the 2027 International Rocket Engineering Competition (IREC) through coordination with various leads, members, mentors, and outside partners.
+          - Research, develop, and test high-powered amateur rocketry projects focused on testing new concepts.
+          - Previously led recovery for the team's winning entry in the 2026 Space Grant Midwest High-Power Rocketry Competition.
+          - Designed, built, and launched [a personal rocket](https://github.com/bsoyka/prison-mike) to 1,995 ft, used to earn a Level 1 certification from the Tripoli Rocketry Association.
+      - company: "[UMN Science and Engineering Student Board](https://sesb.umn.edu/)"
+        position: Plumb Bob (CSE Week) Co-Director
+        start_date: 2026-02
+        location: Minneapolis, MN
+        highlights:
+          - Leading the preparation for CSE Week 2027, a five-day event to celebrate the UMN College of Science and Engineering and its student groups, after assisting with the previous year's event.
+          - Coordinate with other student planners, University officials, and sponsors to ensure success before and during the event.
+          - In 2026, focused on directing marketing and communication efforts to reach an estimated 4,000 attendees throughout the week, doubling student participation from the previous year.
+      - company: "[Verticality Casual Climbing at UMN](https://gopherlink.umn.edu/4984/home/)"
+        position: Treasurer
+        start_date: 2025-08
+        location: Minneapolis, MN
+        highlights:
+          - Serve as a founding officer of a student organization dedicated to casual rock climbing.
+          - Handle legal/financial matters as the club develops, including managing budgets, grant proposals, and compliance with IRS regulations and university policies.
+      - company: "[Twin Cities Rotaract Club at UMN](https://gopherlink.umn.edu/4567/home/)"
+        position: President
+        start_date: 2024-09
+        end_date: 2026-12-11
+        location: Minneapolis, MN
+        highlights:
+          - Led an active student organization dedicated to volunteering with various community initiatives in the Minneapolis area.
+          - Managed an executive board and officer team to lead the club's activities and decisions.
+          - Previously served as Vice President and Communications Coordinator.
+      - company: "[UMN Science and Engineering Student Board](https://sesb.umn.edu/)"
+        position: Mental Health Subdirector
+        start_date: 2024-09
+        end_date: 2025-05
+        location: Minneapolis, MN
+        highlights:
+          - Worked with other college-level student and administrative leadership to plan events that promoted positivity in the University of Minnesota community.
+    awards:
+      - name: Operation Homefront Military Child of the Year Semifinalist
+        date: 2024-01
+        location: San Antonio, TX
+        summary: Awarded for positively impacting local military families, schools, and communities.
+      - name: SevenDays Kindness Action Scholarship
+        date: 2024-01
+        location: Merriam, KS
+        summary: Awarded for my work in creating Blue Heartbeat, a school-wide campaign for mental health awareness and positive morale.
+      - name: Boy Scouts of America Eagle Scout
+        date: 2023-10
+        location: Fort Leavenworth, KS
+        summary: Demonstrated long-term leadership, initiative, and commitment to community service, earning the highest rank attainable in the Scouts BSA program.
+      - name: US Army Civilian Service Achievement Medal
+        date: 2022-04
+        location: El Paso, TX
+        summary: Awarded for supporting morale activities for thousands of military family members.
+design:
+  theme: classic
+  colors: {} # scripts/build.sh fills these in from my brand
+  typography:
+    font_family:
+      body: IBM Plex Sans
+      name: Funnel Display
+      headline: IBM Plex Sans
+      connections: IBM Plex Sans
+      section_titles: Funnel Display
+settings:
+  render_command:
+    dont_generate_markdown: true
+    dont_generate_html: true
+    dont_generate_typst: false # Needed for PDF
+    dont_generate_pdf: false
+    dont_generate_png: true

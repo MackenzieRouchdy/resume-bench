@@ -1,0 +1,175 @@
+\documentclass[letterpaper,10pt]{article}
+
+\usepackage{latexsym}
+\usepackage[empty]{fullpage}
+\usepackage{titlesec}
+\usepackage{marvosym}
+\usepackage[usenames,dvipsnames]{color}
+\usepackage{verbatim}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+\usepackage{fancyhdr}
+\usepackage[english]{babel}
+\usepackage{tabularx}
+\input{glyphtounicode}
+
+\pagestyle{fancy}
+\fancyhf{}
+\fancyfoot{}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+\newcommand{\resumeItem}[1]{
+  \item\small{
+    {#1 \vspace{-2pt}}
+  }
+}
+
+\newcommand{\resumeSubheading}[4]{
+  \vspace{-2pt}\item
+    \begin{tabular*}{0.97\textwidth}[t]{l@{\extracolsep{\fill}}r}
+      \textbf{#1} & #2 \\
+      \textit{\small#3} & \textit{\small #4} \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeSubSubheading}[2]{
+    \item
+    \begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
+      \textit{\small#1} & \textit{\small #2} \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeProjectHeading}[2]{
+    \item
+    \begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
+      \small#1 & #2 \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeSubItem}[1]{\resumeItem{#1}\vspace{-4pt}}
+
+\renewcommand\labelitemii{$\vcenter{\hbox{\tiny$\bullet$}}$}
+
+\newcommand{\resumeSubHeadingListStart}{\begin{itemize}[leftmargin=0.15in, label={}]}
+\newcommand{\resumeSubHeadingListEnd}{\end{itemize}}
+\newcommand{\resumeItemListStart}{\begin{itemize}}
+\newcommand{\resumeItemListEnd}{\end{itemize}\vspace{-5pt}}
+
+
+
+% Adjust margins
+\addtolength{\oddsidemargin}{-0.5in}
+\addtolength{\evensidemargin}{-0.5in}
+\addtolength{\textwidth}{1in}
+\addtolength{\topmargin}{-.5in}
+\addtolength{\textheight}{1.0in}
+
+\urlstyle{same}
+\raggedbottom
+\raggedright
+\setlength{\tabcolsep}{0in}
+
+\titleformat{\section}{
+  \vspace{-4pt}\scshape\raggedright\large
+}{}{0em}{}[\color{black}\titlerule \vspace{-5pt}]
+
+\pdfgentounicode=1
+
+\begin{document}
+
+\begin{center}
+  \textbf{\Huge \scshape Jeremy Fleming} \\ \vspace{1pt}
+  \small [phone redacted] $|$ \href{mailto:[email redacted]}{\underline{[email redacted]}} $|$ 
+  \href{https://linkedin.com/in/jeremyjfleming}{\underline{linkedin.com/in/jeremyjfleming}} $|$
+  \href{https://github.com/jeremyjfleming}{\underline{github.com/jeremyjfleming}}
+\end{center}
+
+\section{Education}
+  \resumeSubHeadingListStart
+    \resumeSubheading
+      {Case Western Reserve University}{Cleveland, OH}
+      {Bachelor of Science in Computer Science}{Aug. 2024 -- May 2027}
+      \resumeItemListStart
+        \resumeItem{Grade: 3.96/4.0 (Deans High Honors for all semesters)}
+        \resumeItem{Involvement: Collaborative Coding Club (Tech Lead) and ACM}
+        \resumeItem{Relevant coursework: Java Programming, Software Engineering, Databases, Data Structures and Algorithms, Machine Learning, Computer Networks, Programming Language Concepts, Computer Security}
+      \resumeItemListEnd
+  \resumeSubHeadingListEnd
+
+\section{Experience}
+\resumeSubHeadingListStart
+
+  \resumeSubheading
+    {CitiusTech (Client: IMO Health)}{Remote}
+    {Software Engineering Intern}{May 2025 -- July 2025}
+    \resumeItemListStart
+      \resumeItem{Developed and deployed comprehensive synthetic monitoring and telemetry solutions using Terraform, New Relic, and Java Spring, improving observability coverage across cloud services by 100\%.}
+      \resumeItem{Performed load and performance testing on Java Spring applications using K6, ensuring compliance with enterprise-grade standards and enhancing system reliability.}
+      \resumeItem{Collaborated with security teams on disaster recovery planning, vulnerability remediation, and NFR-driven compliance efforts, improving configuration compliance by 30\%.}
+    \resumeItemListEnd
+  \resumeSubheading
+      {PGH Networks}{Greentree, PA}
+      {Technology Intern}{May 2024 -- August 2024}
+      \resumeItemListStart
+        \resumeItem{Automated imaging and software setup for over 100 client computers using PowerShell scripts, reducing queue for refurbishment by 50\%.}
+        \resumeItem{Resolved OS and network issues for clients in hybrid environments, improving onboarding efficiency.}
+      \resumeItemListEnd
+
+  \resumeSubHeadingListEnd
+
+\section{Leadership \& Technical Projects}
+\resumeSubHeadingListStart
+
+  \resumeSubheading
+    {Varsity Tutors}{Remote}
+    {STEM Tutor}{August 2025 -- Present}
+    \resumeItemListStart
+      \resumeItem{Provided one-on-one instruction in Differential Equations, Calculus, Linear Algebra, and Algebra, adapting explanations to individual learning styles.}
+      \resumeItem{Developed structured problem-solving frameworks to build mathematical intuition, translating abstract concepts into clear, actionable explanations.}
+    \resumeItemListEnd
+
+  \resumeSubheading
+    {SpartanPath -- Collaborative Coding Club}{Case Western Reserve University}
+    {Tech Lead}{}
+    \resumeItemListStart
+      \resumeItem{Led development of a campus navigation mobile application using Flutter, coordinating a team of student developers.}
+      \resumeItem{Designed and integrated Mapbox API for real-time directions and campus points of interest.}
+      \resumeItem{Implemented a Firebase backend for authentication and data persistence, supporting scalable multi-user access.}
+    \resumeItemListEnd
+
+  \resumeSubheading
+    {New Employee Onboarding Application}{EAFab Corp.}
+    {Full-Stack Developer}{}
+    \resumeItemListStart
+      \resumeItem{Designed and developed a full-stack onboarding application using NestJS and Svelte.}
+      \resumeItem{Implemented secure workflows for collecting personal information, OSHA acknowledgments, and digital signatures.}
+      \resumeItem{Collaborated with stakeholders to translate compliance requirements into functional application features.}
+    \resumeItemListEnd
+
+  \resumeSubheading
+    {Interactive Demo Wall}{Eaton Corp.}
+    {Embedded Systems Developer}{}
+    \resumeItemListStart
+      \resumeItem{Engineered a mobile interactive demo wall powered by Raspberry Pi and C++.}
+      \resumeItem{Implemented intuitive navigation and control logic to support multiple demo modes in a physical environment.}
+    \resumeItemListEnd
+
+  \resumeSubheading
+    {Converge (\href{https://convergecal.com/}{\underline{convergecal.com}}) -- Collaborative Calendar Application}{}
+    {Full-Stack Developer}{}
+    \resumeItemListStart
+      \resumeItem{Built a full-stack team calendar app using FastAPI, Svelte 5, MariaDB, and JWT/Argon2 auth; containerized with Docker and deployed via CI/CD pipeline using Gitea Actions.}
+      \resumeItem{Implemented role-based permissions, shared calendar management, and invitation workflows; integrated Google, Microsoft, and ICS calendar sync via OAuth.}
+    \resumeItemListEnd
+
+\resumeSubHeadingListEnd
+
+\section{Technical Skills}
+  \resumeItemListStart
+    \resumeItem{Programming Languages: Java, C/C++, Python, JavaScript, HTML/CSS}
+    \resumeItem{Tools and Frameworks: React, Redux, NodeJS, NestJS, Svelte, Flutter, Docker, Terraform, AWS}
+    \resumeItem{Git, Unit Testing, RESTful APIs, SQL, Agile Methodologies}
+  \resumeItemListEnd
+  
+
+\end{document}

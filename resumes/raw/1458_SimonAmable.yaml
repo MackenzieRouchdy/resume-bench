@@ -1,0 +1,144 @@
+personal_information:
+  name: "Simon"
+  surname: "Amable"
+  date_of_birth: "[redacted]"
+  country: "Canada" 
+  city: "Ottawa"
+  address: "[redacted]"
+  zip_code: "[redacted]"
+  phone_prefix: "+1"
+  phone: "[redacted]"
+  email: "[email redacted]"
+  github: "https://github.com/SimonAmable"
+  linkedin: "https://www.linkedin.com/in/simon-amable-59ab091ab/" 
+  portfolio: "https://simonamable.com"
+education_details:
+  - education_level: "Bachelor's Degree"
+    institution: "Carleton University"
+    field_of_study: "Computer Science, Artificial Intelligence and Machine Learning"
+    final_evaluation_grade: "10.04/12.0 (A-)"
+    start_date: "September 2026"
+    year_of_completion: "April 2027"
+    exam:
+        Algorithms: "A"
+        Database Management Systems: "A+"
+        Web Development: "A+"
+        Operating Systems: "A-"
+        Software Engineering: "A"
+
+experience_details:
+  - position: "Data Engineer"
+    company: "Transport Canada"
+    division: "Enterprise Buisness Intelligence and Data Analytics (EBIDA)"
+    employment_period: "May 2024 – December 2024"
+    location: "Ottawa, ON"
+    industry: "Government"
+    key_responsibilities:
+      - responsibility_1: "Architected and implemented 40+ ETL pipelines in Microsoft Azure, facilitating seamless data integration from diverse internet sources, including MS Power BI and RESTful API endpoints."
+      - responsibility_2: "Engineered 20+ data transformation pipelines using Spark SQL on DataBricks, converting raw data into structured formats according to precise client specifications."
+      - responsibility_3: "Spearheaded two critical data ingestion initiatives, resulting in the development of reusable Jupyter Notebook templates that enhanced the organization's internal data processing capabilities."
+      - responsibility_4: "Designed and implemented an automation solution for Azure DevOps work order management, reducing the DevOps team administrative overhead by approximately 20 hours weekly."
+    skills_acquired:
+      - "ETL"
+      - "Azure"
+      - "Data Ingestion"
+      - "SQL"
+      - "Spark SQL"
+      - "DataBricks"
+      - "Jupyter Notebook"
+      - "Azure DevOps"
+
+  - position: "Full-Stack Developer"
+    company: "Seeking Remedy"
+    employment_period: "May 2024 – December 2024"
+    location: "Ottawa, ON"
+    industry: "E-commerce"
+    key_responsibilities:
+      - responsibility_1: "Developed and managed a globally reaching WooCommerce site featuring fully responsive CSS styling with attention-catching animations to deliver an engaging shopping experience to over 8000+ visitors."
+      - responsibility_2: "Integrated WooCommerce and WordPress APIs for efficient product and content management, supporting over 100 secure transactions through a trusted external payment gateway."
+    skills_acquired:
+      - "WooCommerce"
+      - "WordPress"
+      - "CSS"
+      - "Web Development"
+      - "API Integration"
+
+projects:
+  - name: "Full Stack Job Site"
+    description: "Developed a fully responsive job site to provide access to over 1,000 Canadian internships, offering a cost-free alternative to school-run co-op sites to over 100 daily users."
+    link: "https://github.com/SimonAmable/INTERN-CANADA"
+  - name: "Real Fall Damage Simulator"
+    description: "Developed an innovative system for the parkour game ”Chained Together” which utilizes an EMS device to deliver a physical stimulus to players each time they fall, greatly expediting player skill acquisition."
+    link: "https://github.com/SimonAmable"
+  - name: "Automated Job Applications"
+    description: "Completely automated my job application process on the Carleton Co-op site at all steps separated into several scripts mainly using Python and Selenium, combined into a Jenkins pipeline with a daily CRON trigger."
+    link: "https://github.com/SimonAmable/automating_my_job_applications"
+
+
+achievements:
+  - name: "Hackathon Lead Volunteer"
+    description: "Orchestrated technical operations and provided crucial infrastructure support for the Carleton University Hackathon, ensuring seamless experience for 200+ participants."
+  - name: "UOttaHack Bronze Medalist"
+    description: "Secured 3rd place among 500+ participants in national hackathon by developing an innovative EV navigation solution integrating Google Maps API, optimizing charging station discovery and route planning for electric vehicle users."
+
+
+certifications:
+  - name: "Databricks Fundamentals Accreditation"
+    description: "Demonstrated proficiency in Databricks platform fundamentals, including data engineering, SQL analytics, and Delta Lake operations."
+  - name: "Databricks Large Language Models (LLMs): Application through Production"
+    description: "Mastered the implementation and deployment of Large Language Models on Databricks, including fine-tuning, prompt engineering, and production workflows."
+
+
+languages:
+  - language: "English"
+    proficiency: "Fluent"
+  - language: "French"
+    proficiency: "Intermediate"
+  - language: "Russian"
+    proficiency: "Fluent"
+
+interests:
+  - "Modern LLM Technologies"
+  - "Full Stack Development"
+  - "Automation"
+  - "Entrepreneurship"
+  - "Open Source Projects"
+  
+availability:
+  notice_period: "4 or 8 months starting from May 2025"
+
+salary_expectations:
+  salary_range_usd: "40000 - 200000"
+
+self_identification:
+  gender: "Male"
+  pronouns: "He/Him"
+  veteran: "No"
+  disability: "No"
+  ethnicity: "African"
+
+legal_authorization:
+  eu_work_authorization: "No"
+  us_work_authorization: "No"
+  requires_us_visa: "Yes"
+  requires_us_sponsorship: "Yes"
+  requires_eu_visa: "Yes"
+  legally_allowed_to_work_in_eu: "No"
+  legally_allowed_to_work_in_us: "No"
+  requires_eu_sponsorship: "Yes"
+  canada_work_authorization: "Yes"
+  requires_canada_visa: "No"
+  legally_allowed_to_work_in_canada: "Yes"
+  requires_canada_sponsorship: "No"
+  uk_work_authorization: "No"
+  requires_uk_visa: "Yes"
+  legally_allowed_to_work_in_uk: "No"
+  requires_uk_sponsorship: "Yes"
+
+work_preferences:
+  remote_work: "Yes"
+  in_person_work: "Yes"
+  open_to_relocation: "Yes"
+  willing_to_complete_assessments: "Yes"
+  willing_to_undergo_drug_tests: "Yes"
+  willing_to_undergo_background_checks: "Yes"

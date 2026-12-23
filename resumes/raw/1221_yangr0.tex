@@ -1,0 +1,189 @@
+%-------------------------
+% Resume in Latex
+% Author : Jake Gutierrez
+% Based off of: https://github.com/sb2nov/resume
+% License : MIT
+%------------------------
+
+\documentclass[letterpaper,11pt]{article}
+
+\usepackage{latexsym}
+\usepackage[empty]{fullpage}
+\usepackage{titlesec}
+\usepackage{marvosym}
+\usepackage[usenames,dvipsnames]{color}
+\usepackage{verbatim}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+\usepackage{fancyhdr}
+\usepackage[english]{babel}
+\usepackage{tabularx}
+\input{glyphtounicode}
+
+
+%----------FONT OPTIONS----------
+% sans-serif
+% \usepackage[sfdefault]{FiraSans}
+% \usepackage[sfdefault]{roboto}
+% \usepackage[sfdefault]{noto-sans}
+% \usepackage[default]{sourcesanspro}
+
+% serif
+% \usepackage{CormorantGaramond}
+% \usepackage{charter}
+
+
+\pagestyle{fancy}
+\fancyhf{} % clear all header and footer fields
+\fancyfoot{}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+
+% Adjust margins
+\addtolength{\oddsidemargin}{-0.5in}
+\addtolength{\evensidemargin}{-0.5in}
+\addtolength{\textwidth}{1in}
+\addtolength{\topmargin}{-.5in}
+\addtolength{\textheight}{1.0in}
+
+\urlstyle{same}
+
+\raggedbottom
+\raggedright
+\setlength{\tabcolsep}{0in}
+
+% Sections formatting
+\titleformat{\section}{
+  \vspace{-4pt}\scshape\raggedright\large
+}{}{0em}{}[\color{black}\titlerule \vspace{-5pt}]
+
+% Ensure that generate pdf is machine readable/ATS parsable
+\pdfgentounicode=1
+
+%-------------------------
+% Custom commands
+\newcommand{\resumeItem}[1]{
+  \item\small{
+    {#1 \vspace{-2pt}}
+  }
+}
+
+\newcommand{\resumeSubheading}[4]{
+  \vspace{-2pt}\item
+    \begin{tabular*}{0.97\textwidth}[t]{l@{\extracolsep{\fill}}r}
+      \textbf{#1} & #2 \\
+      \textit{\small#3} & \textit{\small #4} \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeSubSubheading}[2]{
+    \item
+    \begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
+      \textit{\small#1} & \textit{\small #2} \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeProjectHeading}[2]{
+    \item
+    \begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
+      \small#1 & #2 \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeSubItem}[1]{\resumeItem{#1}\vspace{-4pt}}
+
+\renewcommand\labelitemii{$\vcenter{\hbox{\tiny$\bullet$}}$}
+
+\newcommand{\resumeSubHeadingListStart}{\begin{itemize}[leftmargin=0in, label={}]}
+\newcommand{\resumeSubHeadingListEnd}{\end{itemize}}
+\newcommand{\resumeItemListStart}{\begin{itemize}}
+\newcommand{\resumeItemListEnd}{\end{itemize}\vspace{-5pt}}
+
+%-------------------------------------------
+%%%%%%  RESUME STARTS HERE  %%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+
+\begin{document}
+
+\begin{center}
+    \textbf{\Huge \scshape Raymond Yang} \\ \vspace{3pt}
+    \href{mailto:[email redacted]}{\underline{[email redacted]}} $|$
+    \href{https://linkedin.com/in/yangr0}{\underline{linkedin.com/in/yangr0}} $|$
+    \href{https://github.com/yangr0}{\underline{github.com/yangr0}} $|$
+    \href{https://y4ng.dev}{\underline{y4ng.dev}}
+\end{center}
+
+%-----------EDUCATION-----------
+\section{Education}
+  \resumeSubHeadingListStart
+    \resumeSubheading
+      {University of Illinois Urbana-Champaign}{August 2024 -- May 2028 (Expected)}
+      {Bachelor of Science in Computer Science + Linguistics}{Urbana, IL}
+      \resumeItemListStart
+        \resumeItem{GPA: 3.63}
+        \resumeItem{Relevant Coursework: Discrete Structures, Data Structures, Computer Architecture, System Programming, Fault Tolerant Systems (graduate, Spring 2027), Algorithms (Spring 2027)}
+        \resumeItem{Organizations: ACM SIGPwny, ACM GNU/Linux Users' Group, Skateboarding Illini, GTO Illini}
+      \resumeItemListEnd
+  \resumeSubHeadingListEnd
+
+%-----------EXPERIENCE-----------
+\section{Experience}
+  \resumeSubHeadingListStart
+    \resumeSubheading
+      {DevOps Engineer}{March 2022 -- Present}
+      {Mezzanotte Labs}{Remote (Part-time)}
+      \resumeItemListStart
+        \resumeItem{Own all company infrastructure, including a GitOps platform (Terragrunt, FluxCD) that provisions isolated Kubernetes clusters from price-tier presets with per-cluster overrides, in one PR and 15 minutes instead of hours}
+        \resumeItem{Cut projected per-cluster cost about 65\% versus EKS by running self-managed Kubernetes on Hetzner, secured with SOPS-encrypted secrets and bootstrap credentials rotated every 3 hours}
+        \resumeItem{Ported a high-volume Rust log ingestion service from an HTTP server to AWS Lambda (Cargo Lambda, ALB, S3), all in Terraform, projecting about 60\% lower run cost}
+      \resumeItemListEnd
+
+    \resumeSubheading
+      {Security Engineer}{March 2025 -- August 2025}
+      {CVS Health (via Colossus Technologies Group)}{Remote (Contract)}
+      \resumeItemListStart
+        \resumeItem{Built a Rust prototype of a security data pipeline covering ingestion endpoint simulation (Splunk, CrowdStrike), OCSF normalization, and inline detection, designed for 100TB+ of data per day at near real-time latency}
+        \resumeItem{Caught unsustainable cost in the proposed AWS Managed Flink architecture and built a Terraform alternative on EKS with Karpenter autoscaling, projecting a 50\% cut in compute cost}
+        \resumeItem{Vendored only the 3 sources and 2 sinks the pipeline used from Datadog Vector instead of forking all $\sim$100 of its components, keeping the ingestion attack surface and dependency tree small}
+      \resumeItemListEnd
+
+    \resumeSubheading
+      {Software Engineer Intern}{September 2020 -- November 2021}
+      {Blackbot Security}{Remote}
+      \resumeItemListStart
+        \resumeItem{Integrated Mythic C2 and Atomic Red Team into the company's SILENTTRINITY-based C2 framework (Python)}
+        \resumeItem{Developed the C2's interactive operator console in Python prompt\_toolkit, used to task implants and manage sessions}
+        \resumeItem{Contributed 12 Linux attack simulations to Red Canary's Atomic Red Team (12k+ stars), the project's first coverage of MITRE ATT\&CK T1560.002, T1486, T1059.006, and T1053.006}
+      \resumeItemListEnd
+  \resumeSubHeadingListEnd
+
+%-----------PROJECTS-----------
+\section{Projects}
+    \resumeSubHeadingListStart
+      \resumeProjectHeading
+          {\textbf{\href{https://github.com/yangr0/OpenStations}{OpenStations}} $|$ \emph{TypeScript, React Native (Expo), Cloudflare Workers, R2, Supabase}}{}
+          \resumeItemListStart
+            \resumeItem{Building a marketplace app for stylists to rent idle salon stations, backed by Workers, Durable Objects, and Postgres}
+            \resumeItem{Wrote a streaming MP4 faststart remux in a Worker that moves moov ahead of mdat and patches stco/co64 offsets without buffering the media, so uploaded video plays instantly}
+            \resumeItem{Restricted the API to genuine app installs with iOS App Attest and Android Play Integrity, including signCount replay protection, key revocation, and per-device rate limits}
+          \resumeItemListEnd
+      \resumeProjectHeading
+          {\textbf{\href{https://github.com/yangr0/RBust}{RBust}} $|$ \emph{Rust}}{}
+          \resumeItemListStart
+            \resumeItem{Multithreaded web directory bruteforcer in Rust (rayon, isahc) with custom file extensions and timeouts}
+          \resumeItemListEnd
+    \resumeSubHeadingListEnd
+
+%-----------TECHNICAL SKILLS-----------
+\section{Technical Skills}
+ \begin{itemize}[leftmargin=0in, label={}]
+    \small{\item{
+     \textbf{Languages}{: Rust, Python, HCL, TypeScript, Bash, SQL, C} \\
+     \textbf{Infrastructure}{: Kubernetes, Terraform, Terragrunt, FluxCD, AWS, Cloudflare, Hetzner, Docker, GitHub Actions, Linux} \\
+     \textbf{Security}{: Detection Engineering, OCSF, MITRE ATT\&CK, Splunk, CrowdStrike, Offensive Tooling, SOPS} \\
+     \textbf{Frameworks/Tools}{: Actix Web, Cargo Lambda, DataFusion Ballista, React Native (Expo), Supabase, Flask} \\
+     \textbf{Spoken Languages}{: English, Chinese (Mandarin, Fuzhounese)}
+    }}
+ \end{itemize}
+
+\end{document}

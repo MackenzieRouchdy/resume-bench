@@ -1,0 +1,296 @@
+\documentclass[12pt, letterpaper]{article}
+
+% Packages:
+\usepackage[
+    ignoreheadfoot, % set margins without considering header and footer
+    top=1.3 cm, % seperation between body and page edge from the top
+    bottom=1.3 cm, % seperation between body and page edge from the bottom
+    left=2 cm, % seperation between body and page edge from the left
+    right=2 cm, % seperation between body and page edge from the right
+    footskip=1.0 cm, % seperation between body and footer
+    % showframe % for debugging 
+]{geometry} % for adjusting page geometry
+\usepackage{titlesec} % for customizing section titles
+\usepackage{tabularx} % for making tables with fixed width columns
+\usepackage{array} % tabularx requires this
+\usepackage[dvipsnames]{xcolor} % for coloring text
+\definecolor{primaryColor}{RGB}{0, 0, 0} % define primary color
+\definecolor{linkGray}{RGB}{100, 100, 100} % subdued color for secondary links
+\usepackage{enumitem} % for customizing lists
+\usepackage{fontawesome5} % for using icons
+\usepackage{amsmath} % for math
+\usepackage[
+    pdftitle={Zach Norman Resume},
+    pdfauthor={Zach Norman},
+    pdfcreator={LaTeX with RenderCV},
+    colorlinks=true,
+    urlcolor=primaryColor
+]{hyperref} % for links, metadata and bookmarks
+\usepackage[pscoord]{eso-pic} % for floating text on the page
+\usepackage{calc} % for calculating lengths
+\usepackage{bookmark} % for bookmarks
+\usepackage{lastpage} % for getting the total number of pages
+\usepackage{changepage} % for one column entries (adjustwidth environment)
+\usepackage{paracol} % for two and three column entries
+\usepackage{ifthen} % for conditional statements
+\usepackage{needspace} % for avoiding page brake right after the section title
+\usepackage{iftex} % check if engine is pdflatex, xetex or luatex
+\usepackage[T1]{fontenc}    % Ensures text is searchable/copyable
+\usepackage[utf8]{inputenc}  % Allows for special characters
+\usepackage{newtxtext}       % The "Times New Roman" font for pdflatex
+\usepackage{newtxmath}       % Matching math font (prevents errors)
+\usepackage{microtype}       % Improves character spacing (highly recommended)
+
+% Ensure that generate pdf is machine readable/ATS parsable:
+\ifPDFTeX
+    \input{glyphtounicode}
+    \pdfgentounicode=1
+    \usepackage[T1]{fontenc}
+    \usepackage[utf8]{inputenc}
+    \usepackage{lmodern}
+\fi
+
+\usepackage{charter}
+
+% Some settings:
+\raggedright
+\AtBeginEnvironment{adjustwidth}{\partopsep0pt} % remove space before adjustwidth environment
+\pagestyle{empty} % no header or footer
+\setcounter{secnumdepth}{0} % no section numbering
+\setlength{\parindent}{0pt} % no indentation
+\setlength{\topskip}{0pt} % no top skip
+\setlength{\columnsep}{0.15cm} % set column seperation
+% \setlength{\parskip}{0.05cm}
+\pagenumbering{gobble} % no page numbering
+
+\titleformat{\section}{\needspace{2\baselineskip}\bfseries\large}{}{0pt}{}[\vspace{1pt}\titlerule]
+
+\titlespacing{\section}{
+    % left space:
+    -1pt
+}{
+    % top space:
+    0.15 cm
+}{
+    % bottom space:
+    0.08 cm
+} % section title spacing
+
+\renewcommand\labelitemi{$\vcenter{\hbox{\small$\bullet$}}$} % custom bullet points
+\newenvironment{highlights}{
+    \begin{itemize}[
+        topsep=0.02 cm,
+        parsep=0.05 cm,
+        partopsep=0pt,
+        itemsep=0pt,
+        leftmargin=0 cm + 10pt
+    ]
+}{
+    \end{itemize}
+} % new environment for highlights
+
+
+\newenvironment{highlightsforbulletentries}{
+    \begin{itemize}[
+        topsep=0.02 cm,
+        parsep=0.05 cm,
+        partopsep=0pt,
+        itemsep=0pt,
+        leftmargin=10pt
+    ]
+}{
+    \end{itemize}
+} % new environment for highlights for bullet entries
+
+\newenvironment{onecolentry}{
+    \begin{adjustwidth}{
+        0 cm + 0.00001 cm
+    }{
+        0 cm + 0.00001 cm
+    }
+}{
+    \end{adjustwidth}
+} % new environment for one column entries
+
+\newenvironment{twocolentry}[2][]{
+    \onecolentry
+    \def\secondColumn{#2}
+    \setcolumnwidth{\fill, 4.5 cm}
+    \begin{paracol}{2}
+}{
+    \switchcolumn \raggedleft \secondColumn
+    \end{paracol}
+    \endonecolentry
+} % new environment for two column entries
+
+\newenvironment{threecolentry}[3][]{
+    \onecolentry
+    \def\thirdColumn{#3}
+    \setcolumnwidth{, \fill, 4.5 cm}
+    \begin{paracol}{3}
+    {\raggedright #2} \switchcolumn
+}{
+    \switchcolumn \raggedleft \thirdColumn
+    \end{paracol}
+    \endonecolentry
+} % new environment for three column entries
+
+\newenvironment{header}{
+    \setlength{\topsep}{0pt}\par\kern\topsep\centering\linespread{1.5}
+}{
+    \par\kern\topsep
+} % new environment for the header
+
+\newcommand{\placelastupdatedtext}{% \placetextbox{<horizontal pos>}{<vertical pos>}{<stuff>}
+  \AddToShipoutPictureFG*{% Add <stuff> to current page foreground
+    \put(
+        \LenToUnit{\paperwidth-2 cm-0 cm+0.05cm},
+        \LenToUnit{\paperheight-1.0 cm}
+    ){\vtop{{\null}\makebox[0pt][c]{
+        \small\color{gray}\textit{Last updated in September 2024}\hspace{\widthof{Last updated in September 2024}}
+    }}}%
+  }%
+}%
+
+% save the original href command in a new command:
+\let\hrefWithoutArrow\href
+
+% new command for external links:
+
+\begin{document}
+    \newcommand{\AND}{\unskip
+        \cleaders\copy\ANDbox\hskip\wd\ANDbox
+        \ignorespaces
+    }
+    \newsavebox\ANDbox
+    \sbox\ANDbox{$|$}
+
+    \begin{header}
+        \fontsize{18 pt}{18}\selectfont Zach Norman
+
+        \vspace{-5 pt}
+        \normalsize
+        \mbox{Malvern, PA}%
+        \kern 5.0 pt%
+        \AND%
+        \kern 5.0 pt%
+        \mbox{\hrefWithoutArrow{mailto:[email redacted]}{[email redacted]}}%
+        \kern 5.0 pt%
+        \AND%
+        \kern 5.0 pt%
+        \mbox{\hrefWithoutArrow{tel:[phone redacted]}{[phone redacted]}}%
+        % \kern 5.0 pt%
+        % \AND%
+        % \kern 5.0 pt%
+        % \mbox{\hrefWithoutArrow{https://yourwebsite.com/}{yourwebsite.com}}%
+        % \kern 5.0 pt%
+        % \AND%
+        % \kern 5.0 pt%
+
+        \vspace{-7 pt}
+        \mbox{\hrefWithoutArrow{https://linkedin.com/in/zachnorman02}{linkedin.com/in/zachnorman02}}%
+        \kern 5.0 pt%
+        \AND%
+        \kern 5.0 pt%
+        \mbox{\hrefWithoutArrow{https://github.com/zachnorman02}{github.com/zachnorman02}}%
+    \end{header}
+
+    \vspace{5 pt - 0.3 cm}
+
+    \section{Experience}
+    \vspace{0.15cm}
+    \begin{twocolentry}{
+        May 2023 - Present
+    }
+    \textbf{Application Engineer}, Vanguard -- Malvern, PA \end{twocolentry}
+    \vspace{0.05 cm}
+    \begin{onecolentry}
+      \begin{highlights}
+        \item Built the foundational infrastructure for a full-stack internal analytics platform (React/AG-Grid UI, Okta-secured API Gateway, PostgreSQL/Athena backend) and new Tableau dashboards, replacing manual Excel-based reporting for analysts across Equity and Fixed Income.
+        \item Lead the team's reporting automation initiative, ramping up independently on unfamiliar systems to own prioritization, roadmap, and code reviews for a Playwright/UIPath suite recovering an estimated 25-30+ hours of analyst time daily.
+        \item Architected serverless ETL pipelines in AWS Glue, Lambda, and S3 processing data across 50,000+ funds for downstream Risk Analytics and Performance Reporting, serving as the team's go-to resource for data troubleshooting and query support.
+        \item Led legacy infrastructure retirement and security remediation as a Level 2 Security Champion, decommissioning deprecated systems and resolving vulnerability findings across the team.
+        \item Proposed and built a time-zone-aware job scheduler that eliminated manual daylight saving updates, authored a shared Python library for common database and AWS functionality across the team's Glue and Lambda jobs, and led CI/CD migration from Bamboo to GitHub.
+      \end{highlights}
+    \end{onecolentry}
+    \vspace{0.05 cm}
+    \begin{twocolentry}{
+        Feb 2022 - Nov 2022
+    }
+    \textbf{Contracted Developer}, Orita -- Remote \end{twocolentry}
+    \vspace{0.05 cm}
+    \begin{onecolentry}
+      \begin{highlights}
+        \item Developed a Svelte application with user authentication and third-party integrations (Klaviyo, Shopify) enabling businesses to connect e-commerce data for analysis.
+        \item Automated business analytics report generation from JSON data using Django templates and CSS for consistent, reusable design.
+      \end{highlights}
+    \end{onecolentry}
+    \vspace{0.05 cm}
+    \begin{twocolentry}{
+        Jan 2022 - Sep 2022
+    }
+    \textbf{Developer Co-op}, Baltimore Orioles -- Baltimore, MD \end{twocolentry}
+    \vspace{0.05 cm}
+    \begin{onecolentry}
+      \begin{highlights}
+        \item Designed a full-stack dashboard using Django and React to aggregate and filter data for 32,000+ draft-eligible players, directly improving scouting efficiency and amateur draft decision-making.
+        \item Introduced advanced pitch-by-pitch editing features (add, delete, reorder, and mass-update) used by coaches and analysts to maintain accurate game records.
+        \item Optimized AWS Lambda functions for data retrieval, calculation, and population, ensuring accurate and reliable storage of game and player records.
+      \end{highlights}
+    \end{onecolentry}
+
+    \section{Projects}
+    \vspace{0.06cm}
+    \begin{twocolentry}{
+        Aug 2025 - Present
+    }
+    \textbf{Custom Discord Bot} \hrefWithoutArrow{https://github.com/zachnorman02/BradBot}{\textcolor{linkGray}{\textit{github.com/zachnorman02/BradBot}}} \end{twocolentry}
+    \vspace{0.05 cm}
+    \begin{onecolentry}
+      \begin{highlights}
+        \item Built and maintain a production Python bot hosted on AWS Lightsail, serving a 400+ member community with slash-commands for role management, content moderation, and event triggers.
+      \end{highlights}
+    \end{onecolentry}
+
+    \section{Education}
+    \vspace{0.05 cm}
+    \begin{twocolentry}{
+        Aug 2023 - Aug 2025
+    }
+    \textbf{Villanova University}, MS in Applied Statistics and Data Science \end{twocolentry}
+    % \vspace{0.10 cm}
+    \begin{twocolentry}{
+        \textit{GPA: 3.8/4.0}
+    }
+    \textit{Villanova, PA}
+    \end{twocolentry}
+    \vspace{0.12 cm}
+    \begin{twocolentry}{
+        Sep 2020 - Apr 2023
+    }
+    \textbf{Northeastern University}, BS in Computer Science and Mathematics \end{twocolentry}
+    % \vspace{0.10 cm}
+    \begin{twocolentry}{
+        \textit{GPA: 3.4/4.0}
+    }
+    \textit{Boston, MA}
+    \end{twocolentry}
+
+    \enlargethispage{1.5\baselineskip}\section{Technical Skills \& Certifications}
+    \vspace{0.15cm}
+    \begin{onecolentry}
+      \textbf{Languages:} Python, R, JavaScript/TypeScript, Java, SQL, HTML, CSS
+    \end{onecolentry}
+    \vspace{0.03cm}
+    \begin{onecolentry}
+      \textbf{Frameworks/Libraries:} pandas, tidyverse, React, Svelte, Django, Flask, Plotly/Dash, D3
+    \end{onecolentry}
+    \vspace{0.03cm}
+    \begin{onecolentry}
+      \textbf{Tools:} Git, AWS, Docker, dbt, Tableau
+    \end{onecolentry}
+    \vspace{0.03cm}
+    \begin{onecolentry}
+      \textbf{Certifications:} dbt Fundamentals, Google UX Design Specialization
+    \end{onecolentry}
+\end{document}

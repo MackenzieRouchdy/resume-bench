@@ -1,0 +1,203 @@
+\documentclass[letterpaper,11pt]{article}
+
+\usepackage{latexsym}
+\usepackage[empty]{fullpage}
+\usepackage{titlesec}
+\usepackage{marvosym}
+\usepackage[usenames,dvipsnames]{color}
+\usepackage{verbatim}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+\usepackage{fancyhdr}
+\usepackage[english]{babel}
+\usepackage{tabularx}
+\input{glyphtounicode}
+
+
+%----------FONT OPTIONS----------
+% sans-serif
+% \usepackage[sfdefault]{FiraSans}
+% \usepackage[sfdefault]{roboto}
+% \usepackage[sfdefault]{noto-sans}
+% \usepackage[default]{sourcesanspro}
+
+% serif
+% \usepackage{CormorantGaramond}
+% \usepackage{charter}
+
+
+\pagestyle{fancy}
+\fancyhf{} % clear all header and footer fields
+\fancyfoot{}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+
+% Adjust margins
+\addtolength{\oddsidemargin}{-0.5in}
+\addtolength{\evensidemargin}{-0.5in}
+\addtolength{\textwidth}{1in}
+\addtolength{\topmargin}{-.5in}
+\addtolength{\textheight}{1.0in}
+
+\urlstyle{same}
+
+\raggedbottom
+\raggedright
+\setlength{\tabcolsep}{0in}
+
+% Sections formatting
+\titleformat{\section}{
+  \vspace{-4pt}\scshape\raggedright\large
+}{}{0em}{}[\color{black}\titlerule \vspace{-5pt}]
+
+% Ensure that generate pdf is machine readable/ATS parsable
+\pdfgentounicode=1
+
+%-------------------------
+% Custom commands
+\newcommand{\resumeItem}[1]{
+  \item\small{
+    {#1 \vspace{-2pt}}
+  }
+}
+
+\newcommand{\resumeSubheading}[3]{
+  \vspace{-2pt}\item
+    \begin{tabular*}{0.97\textwidth}[t]{l@{\extracolsep{\fill}}r}
+      \textbf{#1} & #2 \\
+      \textit{\small#3} \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeSubSubheading}[2]{
+    \item
+    \begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
+      \textit{\small#1} & \textit{\small #2} \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeProjectHeading}[2]{
+    \item
+    \begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
+      \small#1 & #2 \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeSubItem}[1]{\resumeItem{#1}\vspace{-4pt}}
+
+\renewcommand\labelitemii{$\vcenter{\hbox{\tiny$\bullet$}}$}
+
+\newcommand{\resumeSubHeadingListStart}{\begin{itemize}[leftmargin=0.15in, label={}]}
+\newcommand{\resumeSubHeadingListEnd}{\end{itemize}}
+\newcommand{\resumeItemListStart}{\begin{itemize}}
+\newcommand{\resumeItemListEnd}{\end{itemize}\vspace{-5pt}}
+
+%-------------------------------------------
+%%%%%%  RESUME STARTS HERE  %%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+
+\begin{document}
+
+%----------HEADING----------
+% \begin{tabular*}{\textwidth}{l@{\extracolsep{\fill}}r}
+%   \textbf{\href{http://sourabhbajaj.com/}{\Large Sourabh Bajaj}} & Email : \href{mailto:[email redacted]}{[email redacted]}\\
+%   \href{http://sourabhbajaj.com/}{http://www.sourabhbajaj.com} & Mobile : [phone redacted] \\
+% \end{tabular*}
+
+\begin{center}
+    \textbf{\Huge \scshape Sachin Raja} \\ \vspace{1pt}
+    \href{https://github.com/sachinraja}{\underline{github.com/sachinraja}} $|$ 
+    \href{https://www.linkedin.com/in/s4chinraja/}{\underline{linkedin.com/in/s4chinraja}} $|$
+    \href{mailto:[email redacted]}{\underline{[email redacted]}}
+\end{center}
+
+
+%-----------EDUCATION-----------
+\section{Education}
+  \resumeSubHeadingListStart
+    \resumeSubheading
+      {University of California, Los Angeles}{September 2023 -- Present (expected June 2027)}
+      {BS in Computer Science}
+  \resumeSubHeadingListEnd
+
+
+%-----------EXPERIENCE-----------
+\section{Experience}
+  \resumeSubHeadingListStart
+      
+% -----------Multiple Positions Heading-----------
+%    \resumeSubSubheading
+%     {Software Engineer I}{Oct 2014 - Sep 2016}
+%     \resumeItemListStart
+%        \resumeItem{Apache Beam}
+%          {Apache Beam is a unified model for defining both batch and streaming data-parallel processing pipelines}
+%     \resumeItemListEnd
+%    \resumeSubHeadingListEnd
+%-------------------------------------------
+    \resumeSubheading
+      {Software Engineer Intern}{June 2026 -- September 2026}
+      {Archil}
+      \resumeItemListStart
+        \resumeItem{Worked on a distributed filesystem optimized for agentic (low latency, high concurrency) workloads and high throughput data storage}
+        \resumeItem{Optimized mounting the filesystem on multiple clients with a distributed leasing system, reducing per-write latency by cross-AZ latency (1-2 ms) and utilizing correctness tools (Antithesis) to ensure consistency}
+        \resumeItem{Designed and implemented sandbox networking primitives, including a firewall with IP/domain filtering and credential brokering, enabling users to secure untrusted workloads, such as agents}
+        \resumeItem{Implemented "serverless SQLite" on top of the distributed filesystem for multi-tenant systems that can scale to high read throughput}
+      \resumeItemListEnd
+
+    \resumeSubheading
+      {Software Engineer Intern}{January 2026 -- March 2026}
+      {Datacurve}
+      \resumeItemListStart
+        \resumeItem{Architected an end-to-end data pipeline for a frontier AI lab to improve the performance of an LLM on machine learning tasks and delivered reinforcement learning environments}
+        \resumeItem{Performed evaluation of frontier model to determine failure modes to target for data collection, quantifying the importance of each area of improvement}
+        \resumeItem{Implemented comprehensive quality checks on collected data to ensure a high-quality reward for post-training a model}
+        \resumeItem{Interfaced closely with researchers to understand model underperformance and data needs and standards}
+      \resumeItemListEnd
+
+    \resumeSubheading
+      {Software Engineer Intern}{June 2025 -- September 2025}
+      {Vercel}
+      \resumeItemListStart
+        \resumeItem{Implemented \href{https://vercel.com/blog/cdn-request-collapsing}{\underline{request collapsing}} and origin shielding for Vercel's global Content Delivery Network impacting 25 requests/second, serving them from Vercel's distributed cache instead of the origin server}
+        \resumeItem{Implemented a multilayered locking system which added greater cache coherency and intra-region and node synchronization}
+        \resumeItem{Refactored the codebase to support streaming responses from the Vercel proxy to the client for a faster time to first byte}
+      \resumeItemListEnd
+
+    \resumeSubheading
+      {Software Engineer Intern}{June 2024 -- September 2024}
+      {Vercel}
+      \resumeItemListStart
+        \resumeItem{
+        \href{https://x.com/cramforce/status/1835866844378575235}{\underline{Streamlined the process of creating and updating backend API services}}, enabling continuous deployments and reducing the time to deployment from up to a day to a few minutes}
+        \resumeItem{Proposed and developed a reverse proxy handling over 3k requests/second to 80 backend services}
+        \resumeItem{Utilized container orchestration and IaaS technology to manage the deployment of services}
+        \resumeItem{Built a robust alert system for API services ingesting logs from distributed systems and catching 2 incidents}
+        \resumeItem{Wrote internal documentation including an RFC and runbook}
+      \resumeItemListEnd
+      
+    \resumeSubheading
+      {Project Lead}{November 2021 -- September 2023}
+      {\href{https://trpc.io}{\underline{tRPC}}}
+      \resumeItemListStart
+        \resumeItem{Led the development of an open-source library making TypeScript server-client communication effortless}
+        \resumeItem{Grew the project to 30,000 GitHub stars and 250,000 weekly downloads}
+        \resumeItem{Co-led the development of a major version, \href{https://trpc.io/blog/typescript-performance-lessons}{\underline{optimizing TypeScript types}} to significantly reduce typechecking time and improve developer experience}
+        \resumeItem{Developed codemods to automate migrations and framework integrations (Vite, Bun, etc.) to expand library usage}
+      \resumeItemListEnd
+
+  \resumeSubHeadingListEnd
+
+%
+%-----------PROGRAMMING SKILLS-----------
+\section{Technical Skills}
+ \begin{itemize}[leftmargin=0.15in, label={}]
+    \small{\item{
+     \textbf{Languages}{: Rust, Go, C++, JavaScript, TypeScript, Python, HTML/CSS, Java, SQL } \\
+     \textbf{Frameworks}{: Kubernetes, Terraform, AWS } \\
+     \textbf{Developer Tools}{: Git, Docker }
+    }}
+ \end{itemize}
+
+
+%-------------------------------------------
+\end{document}

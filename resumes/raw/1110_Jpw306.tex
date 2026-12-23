@@ -1,0 +1,210 @@
+%-------------------------
+% Resume in Latex
+% Author : Jake Wright
+% Based off of: https://github.com/jakegut/resume/
+% License : MIT
+%------------------------
+
+\documentclass[letterpaper,11pt]{article}
+
+\usepackage{latexsym}
+\usepackage[empty]{fullpage}
+\usepackage{titlesec}
+\usepackage{marvosym}
+\usepackage[usenames,dvipsnames]{color}
+\usepackage{verbatim}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+\usepackage{fancyhdr}
+\usepackage[english]{babel}
+\usepackage{tabularx}
+\input{glyphtounicode}
+
+%----------FONT OPTIONS----------
+% sans-serif
+% \usepackage[sfdefault]{FiraSans}
+% \usepackage[sfdefault]{roboto}
+% \usepackage[sfdefault]{noto-sans}
+% \usepackage[default]{sourcesanspro}
+
+% serif
+% \usepackage{CormorantGaramond}
+% \usepackage{charter}
+
+\pagestyle{fancy}
+\fancyhf{} % clear all header and footer fields
+\fancyfoot{}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+
+% Adjust margins
+\addtolength{\oddsidemargin}{-0.5in}
+\addtolength{\evensidemargin}{-0.5in}
+\addtolength{\textwidth}{1in}
+\addtolength{\topmargin}{-.5in}
+\addtolength{\textheight}{1.0in}
+
+\urlstyle{same}
+
+\raggedbottom
+\raggedright
+\setlength{\tabcolsep}{0in}
+
+% Sections formatting
+\titleformat{\section}{
+  \vspace{-4pt}\scshape\raggedright\large
+}{}{0em}{}[\color{black}\titlerule \vspace{-5pt}]
+
+% Ensure that generate pdf is machine readable/ATS parsable
+\pdfgentounicode=1
+
+%-------------------------
+% Custom commands
+\newcommand{\resumeItem}[1]{
+  \item\small{
+    {#1 \vspace{-2pt}}
+  }
+}
+
+\newcommand{\resumeEducationSubheading}[4]{
+  \vspace{-2pt}\item
+    \begin{tabular*}{0.97\textwidth}[t]{l@{\extracolsep{\fill}}r}
+      \textbf{#1} & #2 \\
+      \textit{\small#3} & \textit{\small #4} \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeSubheading}[3]{
+  \vspace{-2pt}\item
+    \begin{tabular*}{0.97\textwidth}[t]{l@{\extracolsep{\fill}}r}
+      \textbf{#1} \\
+      \textit{\small{#2}} & #3 \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeExtendedSubheading}[2]{
+  \vspace{-2pt}\item
+    \begin{tabular*}{0.97\textwidth}[t]{l@{\extracolsep{\fill}}r}
+      \textit{\small{#1}} & #2 \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeSubSubheading}[2]{
+    \item
+    \begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
+      \textit{\small#1} & \textit{\small #2} \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeProjectHeading}[2]{
+    \item
+    \begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
+      \small#1 & #2 \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeSubItem}[1]{\resumeItem{#1}\vspace{-4pt}}
+
+\renewcommand\labelitemii{$\vcenter{\hbox{\tiny$\bullet$}}$}
+
+\newcommand{\resumeSubHeadingListStart}{\begin{itemize}[leftmargin=0.15in, label={}]}
+\newcommand{\resumeSubHeadingListEnd}{\end{itemize}}
+\newcommand{\resumeItemListStart}{\begin{itemize}}
+\newcommand{\resumeItemListEnd}{\end{itemize}\vspace{-5pt}}
+
+%-------------------------------------------
+%%%%%%  RESUME STARTS HERE  %%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+\begin{document}
+
+%----------HEADING----------
+% \begin{tabular*}{\textwidth}{l@{\extracolsep{\fill}}r}
+%   \textbf{\href{http://sourabhbajaj.com/}{\Large Sourabh Bajaj}} & Email : \href{mailto:[email redacted]}{[email redacted]}\\
+%   \href{http://sourabhbajaj.com/}{http://www.sourabhbajaj.com} & Mobile : [phone redacted] \\
+% \end{tabular*}
+
+\begin{center}
+    \textbf{\Huge \scshape Jake Wright} \\ \vspace{1pt}
+    \href{mailto:[email redacted]}{\underline{[email redacted]}} $|$ 
+    \small [phone redacted] $|$
+    \href{https://linkedin.com/in/jpw306/}{\underline{linkedin.com/in/jpw306/}}
+\end{center}
+
+%-----------OBJECTIVE-----------
+\section{Objective}
+  A highly motivated Computer Science major looking for an opportunity to gain hands-on experience in C++ software development for production code.
+
+%-----------EDUCATION-----------
+\section{Education}
+  \resumeSubHeadingListStart
+    \resumeEducationSubheading
+      {University of Central Florida}{Aug. 2022 -- May 2026}
+      {Bachelor of Science in Computer Science $|$ GPA: 3.679}{Orlando, FL}
+  \resumeSubHeadingListEnd
+
+%-----------EXPERIENCE-----------
+\section{Experience}
+  \resumeSubHeadingListStart
+    \resumeSubheading
+    {Wabtec Corporation}
+    {Software Engineer Co-Op (Scheduled) $|$ C++, Production Code}{Jan. 2026 -- May 2026}
+    \resumeItemListStart
+        \resumeItem{Returning to full-time co-op role to continue implementing and validating enhancements within C++ production code for critical subsystems}
+        \resumeItem{Scheduled to leverage prior experience in defect analysis and unit testing to ensure high code reliability and quality}
+        \resumeItem{Anticipate driving the completion of key software enhancements and design documentation initiated during the Summer 2025 internship}
+    \resumeItemListEnd
+    \resumeExtendedSubheading
+      {Software Engineer Intern $|$ C++, VectorCast, Waterfall Methodology}{May 2025 -- July 2025}
+      \resumeItemListStart
+        \resumeItem{Collaborated cross-functionally to work on and validate multiple defects with thousands of cumulative line changes}
+        \resumeItem{Implemented multiple software enhancements in production code, ensuring each change was rigorously tested and peer-reviewed for quality and reliability}
+        \resumeItem{Presented Artificial Intelligence best practices to boost productivity during the software development cycle}
+      \resumeItemListEnd
+    \resumeExtendedSubheading
+      {Systems and Software Engineer Intern $|$ DOORS, Waterfall Methodology}{May 2024 -- July 2024}
+      \resumeItemListStart
+        \resumeItem{Collaborated cross-functionally to manage thousands of system functional requirements}
+        \resumeItem{Created detailed software design documents for internal subsystems}
+        \resumeItem{Created, analyzed, and filtered through large data matrices exceeding 20,000 data points in Microsoft Excel}
+      \resumeItemListEnd
+    \resumeSubheading
+      {Northrop Grumman}
+      {Software Engineer Intern $|$ SFTP, PowerShell, Scripting, Agile Methodology}{May 2023 -- July 2023}
+      \resumeItemListStart
+        \resumeItem{SECRET Clearance obtained for this role}
+        \resumeItem{Automated and optimized secure file transfer over serial with PowerShell}
+        \resumeItem{Created and updated documentation for procedures and code base}
+    \resumeItemListEnd
+  \resumeSubHeadingListEnd
+
+%-----------PROJECTS-----------
+\section{Projects}
+    \resumeSubHeadingListStart
+      \resumeProjectHeading
+          {\textbf{SoundHaus} $|$ \emph{React, TypeScript, Electron, Agile Methodology}}{Aug. 2025 -- Present}
+          \resumeItemListStart
+            \resumeItem{Developed a version control desktop application for musicians, mirroring Git functionality to solve asynchronous collaboration bottlenecks}
+            \resumeItem{Reverse-engineered Ableton Live Session files to generate semantic diffs, abstracting $>$6,000 lines of XML changes per user action}
+            \resumeItem{Spearheaded user research to validate problem space and inform feature roadmap}
+          \resumeItemListEnd
+      \resumeProjectHeading
+          {\textbf{IEEE Guitar Hero Software Lead} $|$ \emph{C++, Agile Methodology}}{Aug. 2024 -- Present}
+          \resumeItemListStart
+            \resumeItem{Teach and develop alongside club members to create a multi-effects pedal using a Daisy Seed and an Arduino}
+            \resumeItem{Maintain an Agile methodology to meet deadlines and delegate tasks}
+            \resumeItem{Lead meetings to cover specific topics and goals on a weekly basis}
+          \resumeItemListEnd
+    \resumeSubHeadingListEnd
+
+%-----------PROGRAMMING SKILLS-----------
+\section{Technical Skills}
+ \begin{itemize}[leftmargin=0.15in, label={}]
+    \small{\item{
+     \textbf{Proficient}{: C++, Java, Python, C, PowerShell, HTML, CSS, Git, Agile Software Development, DOORS} \\
+     \textbf{Working Towards Proficiency}{: Real-Time Operating Systems, Javascript} \\
+     \textbf{Certifications}{: Java}
+    }}
+ \end{itemize}
+
+%-------------------------------------------
+\end{document}

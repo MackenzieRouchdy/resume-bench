@@ -1,0 +1,117 @@
+%-------------------------------------------------------------------------------
+% Ashwin Guda - Resume (September 2026)
+%-------------------------------------------------------------------------------
+\documentclass[letterpaper,10pt]{article}
+
+\usepackage[top=0.4in,bottom=0.4in,left=0.5in,right=0.5in]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{enumitem}
+\usepackage{titlesec}
+\usepackage{hyperref}
+\usepackage{textcomp}
+\usepackage{bm}
+
+\hypersetup{
+    colorlinks=true,
+    urlcolor=black,
+    linkcolor=black,
+    pdftitle={Ashwin Guda Resume},
+    pdfauthor={Ashwin Guda}
+}
+
+\pagestyle{empty}
+\setlength{\parindent}{0pt}
+\raggedbottom
+\raggedright
+
+\titleformat{\section}
+  {\normalfont\large\bfseries\uppercase}
+  {}{0em}{}[\vspace{-6pt}\rule{\textwidth}{0.8pt}]
+\titlespacing*{\section}{0pt}{4pt}{2pt}
+
+\newcommand{\headerrow}[2]{#1\hfill #2\\}
+
+\newcommand{\entry}[4]{%
+  \headerrow{\textbf{#1}}{#2}%
+  \headerrow{\textit{#3}}{#4}%
+}
+
+% #1 project name, #2 technologies, #3 date
+\newcommand{\project}[3]{%
+  \headerrow{\textbf{#1} $|$ \textit{#2}}{#3}%
+}
+
+\newenvironment{bullets}
+  {\begin{itemize}[leftmargin=*,labelsep=0.5em,topsep=1pt,itemsep=0pt,parsep=0pt]}
+  {\end{itemize}\vspace{1pt}}
+
+\begin{document}
+
+\begin{center}
+  {\LARGE\bfseries Ashwin Guda}\\[3pt]
+  [phone redacted] $|$ \href{mailto:[email redacted]}{[email redacted]} $|$
+  \href{https://linkedin.com/in/arguda/}{linkedin.com/in/arguda/}
+\end{center}
+
+\section{Education}
+
+\headerrow{\textbf{University of Florida, Herbert Wertheim College of Engineering}}{Gainesville, FL}
+\headerrow{\textit{Bachelor of Science in Computer Science, GPA: 3.6}}{Aug 2024 -- May 2028}
+\textit{Minor in Economics}\hfill Dean's List\\[3pt]
+\textbf{Relevant Coursework:} Data Structures and Algorithms, Operating Systems, Natural Language Processing, Intro to Software Engineering, Computer Organization, Discrete Structures\\
+\textbf{Involvements:} UF Association of Computing Machinery, UF Club Rock Climbing
+
+\section{Certifications and Skills}
+
+\textbf{Certifications:} Google Data Analytics Career Certificate \\
+\textbf{Skills:} Python, SQL, C++, C, Java, R, MATLAB, Git, AWS (Redshift, Athena), Redis, Tableau, Snowflake, MS Excel, Linux, Claude Code, REST API, Django, Flask, AI, Agentic Development, Docker, CI/CD
+
+\section{Experience}
+
+\entry{Affinity Solutions}{New York City, NY}
+      {Financial Institutions Analytics Intern}{Jun 2026 -- Aug 2026}
+\begin{bullets}
+  \item Authored the technical specification for a new audience segmentation feature, defining the \textbf{SQL} aggregation logic and queries behind its insights dashboard, improving engineering workflows by \textbf{80\%}
+  \item Documented an end-to-end offer syndication pipeline spanning \textbf{AWS Redshift} storage tables, \textbf{Python} execution scripts, and validation rules improving onboarding by \textbf{50\%}
+  \item Audited transaction datamart tables hosted in \textbf{AWS Redshift} and produced by upstream \textbf{Airflow DAGs} against specification, reconciling schema and data mismatches before downstream use improving data accuracy by \textbf{25\%}
+  \item Wrote test cases and seeded pre-production \textbf{SQL} tables to validate \textbf{Python ETL} output ahead of release
+\end{bullets}
+
+\entry{Mangomelon AI}{Remote}
+      {Data Analyst Intern}{Sep 2025 -- Apr 2026}
+\begin{bullets}
+  \item Queried and processed \textbf{25M+} healthcare records across multiple NIS (National Inpatient Sample) tables in \textbf{AWS Athena} (\textbf{8B+} total data values) using \textbf{SQL} and \textbf{Excel} and \textbf{AI} to analyze patient outcomes
+  \item Analyzed NIS data using \textbf{MS Excel} and \textbf{SQL} to assess patient outcomes based on diagnoses, procedures, and comorbidities utilizing \textbf{AI-led} workflows
+\end{bullets}
+
+\entry{cSigma Finance}{New York City, NY}
+      {Summer Intern}{Jun 2025 -- Aug 2025}
+\begin{bullets}
+  \item Analyzed company credit tapes to calculate liquidity and counter-party risk premiums utilizing \textbf{MS Excel}
+  \item Wrote a white paper outlining ways to improve liquidity premium calculations accuracy within their credit model by \textbf{30\%}
+\end{bullets}
+
+\section{Projects}
+
+\project{Autonomous Wildfire Detection \& Suppression}{Python, PyTorch, Jetson Orin NX}{Aug 2026 -- Present}
+\begin{bullets}
+  \item Designing a two-stage \textbf{ML} detection framework fusing \textbf{RGB} and \textbf{thermal} imagery into a \textbf{6-channel} tensor, with temporal filtering and event-level evaluation splits to suppress false alarms
+  \item Researching low-frequency acoustic flame suppression, modeling radiation efficiency to select waveguide confinement over free-field emission and designing a swept-frequency bench test
+  \item Evaluating airframe and sensor tradeoffs for a patrol drone, sizing endurance, payload mass, and onboard \textbf{Jetson Orin NX} compute against fleet coverage requirements
+\end{bullets}
+
+\project{Multithreaded Resale Market Intelligence Engine}{C++17, Multithreading, REST APIs, CMake}{July 2026}
+\begin{bullets}
+  \item Built a concurrent \textbf{C++} data pipeline using a custom \textbf{thread pool} to fetch and aggregate sold listing data from \textbf{eBay's Browse API} across consumer goods categories
+  \item Implemented \textbf{mutex-protected} aggregation to compute average resale margins, sales volume, and arbitrage opportunity scores across categories after platform fees
+\end{bullets}
+
+\project{Campus Network Pathfinder}{C++, STL, Graph Algorithms}{April 2026}
+\begin{bullets}
+  \item Built a \textbf{C++} application modeling a weighted graph of campus locations to compute the shortest routes and lowest-cost connection layouts
+  \item Implemented \textbf{Dijkstra's algorithm} with a \textbf{min-heap priority queue} for efficient shortest-path
+  \item Constructed a \textbf{minimum spanning tree} utilizing \textbf{Kruskal's} to create most efficient route layout for students
+\end{bullets}
+
+\end{document}

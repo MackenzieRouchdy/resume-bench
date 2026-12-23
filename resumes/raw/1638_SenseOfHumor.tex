@@ -1,0 +1,284 @@
+\documentclass[10pt, letterpaper]{article}
+
+    % Packages:
+    \usepackage[
+        ignoreheadfoot,
+        top=2 cm,
+        bottom=2 cm,
+        left=2 cm,
+        right=2 cm,
+        footskip=1.0 cm
+    ]{geometry}
+    \usepackage{titlesec}
+    \usepackage{tabularx}
+    \usepackage{array}
+    \usepackage[dvipsnames]{xcolor}
+    \definecolor{primaryColor}{RGB}{0, 0, 0}
+    \usepackage{enumitem}
+    \usepackage{fontawesome5}
+    \usepackage{amsmath}
+    \usepackage[
+        pdftitle={John Doe's CV},
+        pdfauthor={John Doe},
+        pdfcreator={LaTeX with RenderCV},
+        colorlinks=true,
+        urlcolor=primaryColor
+    ]{hyperref}
+    \usepackage[pscoord]{eso-pic}
+    \usepackage{calc}
+    \usepackage{bookmark}
+    \usepackage{lastpage}
+    \usepackage{changepage}
+    \usepackage{paracol}
+    \usepackage{ifthen}
+    \usepackage{needspace}
+    \usepackage{iftex}
+
+    \ifPDFTeX
+        \input{glyphtounicode}
+        \pdfgentounicode=1
+        \usepackage[T1]{fontenc}
+        \usepackage[utf8]{inputenc}
+        \usepackage{lmodern}
+    \fi
+
+    \usepackage{charter}
+
+    \raggedright
+    \AtBeginEnvironment{adjustwidth}{\partopsep0pt}
+    \pagestyle{empty}
+    \setcounter{secnumdepth}{0}
+    \setlength{\parindent}{0pt}
+    \setlength{\topskip}{0pt}
+    \setlength{\columnsep}{0.15cm}
+    \pagenumbering{gobble}
+
+    \titleformat{\section}{\needspace{4\baselineskip}\bfseries\large}{}{0pt}{}[\vspace{1pt}\titlerule]
+    \titlespacing{\section}{-1pt}{0.3 cm}{0.2 cm}
+
+    \renewcommand\labelitemi{$\vcenter{\hbox{\small$\bullet$}}$}
+
+    \newenvironment{highlights}{
+        \begin{itemize}[
+            topsep=0.10 cm,
+            parsep=0.10 cm,
+            partopsep=0pt,
+            itemsep=0pt,
+            leftmargin=0 cm + 10pt
+        ]
+    }{
+        \end{itemize}
+    }
+    \newenvironment{highlightsforbulletentries}{
+        \begin{itemize}[
+            topsep=0.10 cm,
+            parsep=0.10 cm,
+            partopsep=0pt,
+            itemsep=0pt,
+            leftmargin=10pt
+        ]
+    }{
+        \end{itemize}
+    }
+    \newenvironment{onecolentry}{
+        \begin{adjustwidth}{0 cm + 0.00001 cm}{0 cm + 0.00001 cm}
+    }{
+        \end{adjustwidth}
+    }
+    \newenvironment{twocolentry}[2][]{
+        \onecolentry
+        \def\secondColumn{#2}
+        \setcolumnwidth{\fill, 4.5 cm}
+        \begin{paracol}{2}
+    }{
+        \switchcolumn \raggedleft \secondColumn
+        \end{paracol}
+        \endonecolentry
+    }
+    \newenvironment{threecolentry}[3][]{
+        \onecolentry
+        \def\thirdColumn{#3}
+        \setcolumnwidth{, \fill, 4.5 cm}
+        \begin{paracol}{3}
+        {\raggedright #2} \switchcolumn
+    }{
+        \switchcolumn \raggedleft \thirdColumn
+        \end{paracol}
+        \endonecolentry
+    }
+    \newenvironment{header}{
+        \setlength{\topsep}{0pt}\par\kern\topsep\centering\linespread{1.5}
+    }{
+        \par\kern\topsep
+    }
+    \newcommand{\placelastupdatedtext}{
+    \AddToShipoutPictureFG*{
+        \put(
+            \LenToUnit{\paperwidth-2 cm-0 cm+0.05cm},
+            \LenToUnit{\paperheight-1.0 cm}
+        ){\vtop{{\null}\makebox[0pt][c]{
+            \small\color{gray}\textit{Last updated in September 2024}\hspace{\widthof{Last updated in September 2024}}
+        }}}
+    }
+    }
+    \let\hrefWithoutArrow\href
+
+    \begin{document}
+    \newcommand{\AND}{\unskip
+        \cleaders\copy\ANDbox\hskip\wd\ANDbox
+        \ignorespaces
+    }
+    \newsavebox\ANDbox
+    \sbox\ANDbox{$|$}
+    
+
+                    \begin{header}
+                    \fontsize{25 pt}{25 pt}\selectfont Swapnil Deb
+
+                    \vspace{5 pt}
+
+                    \normalsize
+                    \mbox{Paterson, NJ}%
+                    \kern 5.0 pt%
+                    \AND%
+                    \kern 5.0 pt%
+                    \mbox{\hrefWithoutArrow{mailto:[email redacted]}{[email redacted]}}%
+                    \kern 5.0 pt%
+                    \AND%
+                    \kern 5.0 pt%
+                    \mbox{\hrefWithoutArrow{tel:[phone redacted]}{[phone redacted]}}%
+                    \kern 5.0 pt%
+                    \AND%
+                    \kern 5.0 pt%
+                    \mbox{GitHub/swa2314 \AND Linkedin/Swapnil Deb}%
+                    \end{header}
+
+                    \vspace{5 pt - 0.3 cm}
+                
+\section{Skills}
+\begin{onecolentry}
+    \textbf{Languages:}
+        Python,
+        Java,
+        Bash,
+        C,
+        SQL,
+        Javascript,
+        Git,
+        Postman,
+        Visual Studio Code,
+        Figma,
+        Microsoft Office,
+        Azure Cloud,
+        NumPy,
+        Pandas,
+        MatPlotLib,
+        Sklearn,
+        Streamlit,
+        Plotly,
+        HuggingFace,
+        React(learning),
+        English (full proficiency),
+        Hindi (native/bilingual),
+        Bengali (native/bilingual),
+        Communication Skills,
+        Problem-solving,
+        Adaptability,
+    \end{onecolentry}
+\vspace{0.2 cm}
+\section{Career}
+
+                    \begin{twocolentry}{%
+                        Oct 2024 – Dec 2024
+                    }
+                        \textbf{PRUDENTIAL FINANCIAL} \\
+                        Technology \& Data Co-op
+                    \end{twocolentry}
+
+                    \vspace{0.10 cm}
+                    \begin{onecolentry}
+                        \begin{highlights}
+                            \item Leveraged Python to design and deploy a solution that streamlined data processing and improved analyst efficiency, freeing up to 30 minutes per assessment, demonstrating strong analytical and problem-solving skills applicable to explaining complex College Math concepts.
+        \item \u2022
+        \item Utilized internal ThreatConnect libraries and AttackIQ APIs to process, classify, and visualize large JSON datasets, showcasing ability to handle data and adapt to various platforms.
+        \item \u2022
+        \item Discovered and implemented undocumented API endpoints using Postman, enabling enhanced data integration and functionality, reflecting adaptability and resourcefulness in finding solutions.
+        \item \u2022
+        \item Developed a production-ready app ahead of schedule, incorporating features such as historical data retrieval and OS-based grouping, enhancing data clarity and usability, demonstrating commitment to delivering high-quality results and clear communication.
+        \item \u2022
+        \item Streamlined workflows and consolidated results into a single actionable field, improving data clarity and decision-making speed, demonstrating ability to personalize information for better understanding.
+                        \end{highlights}
+                    \end{onecolentry}
+                    \vspace{0.30 cm}
+                    
+
+                    \begin{twocolentry}{%
+                        Mar 2023 – May 2023
+                    }
+                        \textbf{UPS} \\
+                        Software Developer Internship
+                    \end{twocolentry}
+
+                    \vspace{0.10 cm}
+                    \begin{onecolentry}
+                        \begin{highlights}
+                            \item Implemented a program to prioritize deliveries based on factors like distance and weight, achieving a 20\% reduction in delivery time and efficient route optimization, showcasing ability to apply algorithms and optimize processes.
+        \item \u2022
+        \item Employed algorithms like Dijkstra's and A* with APIs such as OpenStreetMaps and Google Maps to enhance efficiency by 5\% and improve route planning, highlighting expertise in algorithm application and problem-solving.
+                        \end{highlights}
+                    \end{onecolentry}
+                    \vspace{0.30 cm}
+                    
+\section{Education}
+
+                    \begin{twocolentry}{%
+                        Sep 2023 – Dec 2025
+                    }
+                        \textbf{New Jersey Institute of Technology}\\Bachelor of Science: Computer Science
+                    \end{twocolentry}
+
+                    \vspace{0.10 cm}
+                    \begin{onecolentry}
+                        \begin{highlights}
+                            \item GPA: 3.657
+                        \end{highlights}
+                    \end{onecolentry}
+                
+
+                    \begin{twocolentry}{%
+                        Sep 2020 – Jan 2022
+                    }
+                        \textbf{Siliguri Institute of Technology}\\Bachelor of Science: Computer Science and Engineering (Transferred)
+                    \end{twocolentry}
+
+                    \vspace{0.10 cm}
+                    \begin{onecolentry}
+                        \begin{highlights}
+                            \item GPA: 4.0
+                        \end{highlights}
+                    \end{onecolentry}
+                
+\section{Awards}
+\begin{onecolentry}
+    \begin{highlights}
+        \item Winners of Hack Princeton 2023
+        \item Received a gold medal in the National Science Olympiad (India).
+        \item NJIT Deans List (2023 - 2025)
+    \end{highlights}
+\end{onecolentry}
+\section{Accomplishments}
+\begin{onecolentry}
+    \begin{highlights}
+        \item Coordinated by Passaic County Community College STEM Department and HISPA
+    \end{highlights}
+\end{onecolentry}
+\section{Projects}
+\begin{onecolentry}
+    \begin{highlights}
+        \item Actively developing an HRM platform leveraging AI to automate management tasks for small businesses, including automatic scheduling and payroll support, demonstrating practical application of AI and software development skills.
+        \item Developing a SAAS product utilizing Generative AI to conduct virtual interviews, providing feedback and improvement strategies, aiming to increase applicant's hire-ability, showcasing innovation and application of AI.
+        \item REZOOME (Python, Streamlit, Google Gemini Pro): Developed an AI-driven solution to enhance resume ATS scores, featuring an interactive UI for ATS score calculation and cover letter generation, resulting in a 66\% increase in application responses and 22 daily active users.
+        \item WaterProof (HTML/CSS/JAVASCRIPT/PYTHON/FLASK/MONGODB/VERBWIRE API/TWLIO): Created a blockchain-based water quality awareness system to inform people about local water quality.
+    \end{highlights}
+\end{onecolentry}
+\end{document}

@@ -1,0 +1,221 @@
+\documentclass[letterpaper,11pt]{article}
+
+\usepackage{iftex}
+\ifPDFTeX
+  \usepackage[T1]{fontenc}
+  \usepackage[utf8]{inputenc}
+\fi
+\usepackage{latexsym}
+\usepackage[empty]{fullpage}
+\usepackage{titlesec}
+\usepackage{marvosym}
+\usepackage[usenames,dvipsnames]{color}
+\usepackage{verbatim}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+\usepackage{fancyhdr}
+\usepackage[english]{babel}
+\usepackage{tabularx}
+
+
+%----------FONT OPTIONS----------
+% sans-serif
+% \usepackage[sfdefault]{FiraSans}
+% \usepackage[sfdefault]{roboto}
+% \usepackage[sfdefault]{noto-sans}
+% \usepackage[default]{sourcesanspro}
+
+% serif
+% \usepackage{CormorantGaramond}
+% \usepackage{charter}
+
+
+\pagestyle{fancy}
+\fancyhf{} % clear all header and footer fields
+\fancyfoot{}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+\setlength{\footskip}{5pt}
+
+% Adjust margins
+\addtolength{\oddsidemargin}{-0.5in}
+\addtolength{\evensidemargin}{-0.5in}
+\addtolength{\textwidth}{1in}
+\addtolength{\topmargin}{-.5in}
+\addtolength{\textheight}{1.0in}
+
+\urlstyle{same}
+
+\raggedbottom
+\raggedright
+\setlength{\tabcolsep}{0in}
+
+% Sections formatting
+\titleformat{\section}{
+  \vspace{-4pt}\scshape\raggedright\large
+}{}{0em}{}[\color{black}\titlerule \vspace{-5pt}]
+
+% Ensure that generated pdf is machine readable/ATS parsable under pdfLaTeX.
+\ifPDFTeX
+  \IfFileExists{glyphtounicode.tex}{\input{glyphtounicode}}{}
+  \pdfgentounicode=1
+\fi
+
+%-------------------------
+% Custom commands
+\newcommand{\resumeItem}[1]{
+  \item\small{
+    {#1 \vspace{-2pt}}
+  }
+}
+
+\newcommand{\resumeSubheading}[4]{
+  \vspace{-2pt}\item
+    \begin{tabular*}{0.97\textwidth}[t]{l@{\extracolsep{\fill}}r}
+      \textbf{#1} & #2 \\
+      \textit{\small#3} & \textit{\small #4} \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeEducationSubheading}[5]{
+  \vspace{-2pt}\item
+    \begin{tabular*}{0.97\textwidth}[t]{l@{\extracolsep{\fill}}r}
+      \textbf{#1} & #2 \\
+      \textit{\small#3} & \textit{\small #4} \\
+      \small\textbf{GPA:} #5 & \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeSubSubheading}[2]{
+    \item
+    \begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
+      \textit{\small#1} & \textit{\small #2} \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeProjectHeading}[2]{
+    \item
+    \begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
+      \small#1 & #2 \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeSubItem}[1]{\resumeItem{#1}\vspace{-4pt}}
+
+\renewcommand\labelitemii{$\vcenter{\hbox{\tiny$\bullet$}}$}
+
+% Underlined link text so readers can tell it is clickable
+\newcommand{\ghlink}[1]{\href{#1}{\underline{GitHub}}}
+
+\newcommand{\resumeSubHeadingListStart}{\begin{itemize}[leftmargin=0.15in, label={}]}
+\newcommand{\resumeSubHeadingListEnd}{\end{itemize}}
+\newcommand{\resumeItemListStart}{\begin{itemize}}
+\newcommand{\resumeItemListEnd}{\end{itemize}\vspace{-5pt}}
+
+%-------------------------------------------
+%%%%%%  RESUME STARTS HERE  %%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+
+\begin{document}
+
+%----------HEADING----------
+
+\begin{center}
+    \textbf{\Huge \scshape James Villanueva} \\ \vspace{2pt}
+    \small [phone redacted] $|$ \href{mailto:[email redacted]}{\underline{[email redacted]}} $|$ \href{https://www.linkedin.com/in/jamesuvillanueva/}{\underline{LinkedIn}} $|$ \href{https://github.com/jamesvillanueva-dev}{\underline{GitHub}}
+    $|$ San Diego, CA
+\end{center}
+
+%-----------EDUCATION-----------
+\section{Education}
+\resumeSubHeadingListStart
+
+\resumeEducationSubheading
+  {University of California, San Diego}
+  {Sep. 2024 -- Jun. 2028}
+  {Bachelor of Science in Computer Science}
+  {La Jolla, CA}
+  {3.6}
+
+\resumeItemListStart
+  \resumeItem{\textbf{Relevant Coursework:} Software Engineering, Data Structures and Object-Oriented Programming, Software Tools and Techniques, Discrete Mathematics, Computer Organization, Systems Programming, Algorithms}
+  \resumeItem{Minor in Spanish Literature}
+  \resumeItem{Member of ColorStack and Society of Hispanic Professional Engineers (SHPE)}
+\resumeItemListEnd
+
+  \resumeSubHeadingListEnd
+
+
+%-----------EXPERIENCE-----------
+\section{Experience}
+  \resumeSubHeadingListStart
+
+\resumeSubheading
+  {Software Engineering Team Lead}
+  {Mar. 2026 -- Jun. 2026}
+  {WatchTower $|$ Course Project @ UCSD $|$ \ghlink{https://github.com/cse110-sp26-group09/Watchtower-Course-Project}}
+  {La Jolla, CA}
+  \resumeItemListStart
+    \resumeItem{Led a team of \textbf{11 engineers} to design and build WatchTower, an observability platform that shows web developers the errors users hit, page load times, slow routes, and user activity via a browser SDK and live dashboard.}
+    % TODO(Q3): add a result here if you have one (usability-test score, class ranking, demo feedback).
+    \resumeItem{Owned \textbf{frontend and UI/UX design}, from wireframes, user flows, and UI decision records to building the landing page, \textbf{Clerk}-authenticated login, and an early dashboard prototype in \textbf{JavaScript/HTML/CSS} that visualized errors, user activity, and performance metrics.}
+    % TODO(Q2): confirm you coordinated the SDK / ingestion API / database integration.
+    \resumeItem{Coordinated sprint priorities, architecture decisions, and pull request reviews to integrate the browser SDK, \textbf{Node.js} ingestion API, and \textbf{Supabase/PostgreSQL} into an end-to-end telemetry pipeline; resolved \textbf{CodeQL} security findings (DOM-based XSS, insecure randomness).}
+  \resumeItemListEnd
+\resumeSubheading
+  {Undergraduate Research Assistant -- LLM Spoken Conversation Systems}
+  {Mar. 2026 -- Present}
+  {UCSD $|$ Supervised by Dr. Kristen Vaccaro $|$ \ghlink{https://github.com/jsnsnydr/ecm}}
+  {La Jolla, CA}
+  \resumeItemListStart
+    % TODO(Q1, Q4): confirm you built the DeBERTa classifier; add judge accuracy / F1 and conversation count if you have them.
+    \resumeItem{Built an automated evaluation pipeline for LLM-generated spoken conversations, pairing a \textbf{DeBERTa-v3} Hugging Face stance classifier for turn-level PRO/CON labels with an \textbf{LLM-as-a-Judge} (OpenAI API) that rates stance agreement and convergence on a JSON rubric with anchored scales and sanity-check rules.}
+    % TODO(Q1, Q5): confirm which metrics you implemented; add how they were validated.
+    \resumeItem{Developed metric pipelines for coherence, lexical diversity, turn-taking, persona consistency, and \textbf{disfluency}, using LLM-based coherence scoring (\textbf{ECoh-4B}), statistical diversity measures (\textbf{MTLD}, MATTR, Yule's K), NLI-based persona checks, and regex detection of filled pauses and repetitions.}
+    \resumeItem{Curated a text-to-speech voice library and agent persona set as core experimental variables, and reviewed human conversational speech corpora and prior literature to scope research questions and support controlled comparisons between human--human and LLM-generated conversations.}
+  \resumeItemListEnd
+
+
+  \resumeSubHeadingListEnd
+
+
+%-----------PROJECTS-----------
+\section{Projects}
+    \resumeSubHeadingListStart
+      % TODO(Q6): this repo is private, so the link 404s for recruiters.
+      \resumeProjectHeading
+  {\textbf{Club Connector} \ghlink{https://github.com/UCSDClubConnector/Frontend} $|$ \emph{TypeScript, React, TanStack Query, Vite}}{Jan. 2026 -- Present}
+\resumeItemListStart
+  \resumeItem{Building a web app that helps UCSD students discover campus organizations, follow clubs, browse and save club events, and get suggested organizations based on their interests.}
+  \resumeItem{Built the personalized \textbf{For You} page, suggested-organization discovery, and recently viewed orgs as \textbf{React}/\textbf{TypeScript} components, using \textbf{TanStack Query} for server-state caching and cross-view cache invalidation so every page reflects a write immediately.}
+  % TODO(Q7): swap in user / club counts here if the app is live.
+  \resumeItem{Added undo toasts for saving events and following clubs, plus client-side throttling for spammed write buttons to prevent duplicate API requests; shipped \textbf{50 merged pull requests}.}
+\resumeItemListEnd
+      % WatchTower now lives under Experience (Team Lead). Uncomment to list it here too.
+      % \resumeProjectHeading
+      %     {\textbf{WatchTower} \ghlink{https://github.com/cse110-sp26-group09/Watchtower-Course-Project} $|$ \emph{JavaScript, Node.js, Supabase/Postgres, Clerk, Jest, Playwright}}{Apr. 2026 -- Jun. 2026}
+      %     \resumeItemListStart
+      %       \resumeItem{Engineered an observability tool in an 11-person team using Agile methodologies, Git-based version control, and structured code review processes.}
+      %       \resumeItem{Built a full-stack platform with a browser SDK, authenticated dashboard, backend event ingestion, and database-backed telemetry storage for application monitoring.}
+      %     \resumeItemListEnd
+    \resumeSubHeadingListEnd
+
+\section{Certifications}
+ \resumeSubHeadingListStart
+    \resumeItem{\textbf{CodePath AI Engineering Certificate}}
+ \resumeSubHeadingListEnd
+
+%-----------PROGRAMMING SKILLS-----------
+\section{Technical Skills}
+ \begin{itemize}[leftmargin=0.15in, label={}]
+    \small{\item{
+     \textbf{Languages}{: Java, Python, C/C++, TypeScript, JavaScript, HTML/CSS, ARM assembly, LaTeX} \\
+     \textbf{Frameworks}{: React, Next.js, Node.js} \\
+     \textbf{Developer Tools}{: Git, GitHub, VS Code, Vim, Bash, Supabase/Postgres, Clerk, Playwright, OpenAI API} \\
+     \textbf{Professional Skills}{: Team leadership, code review, technical communication, debugging, collaboration, project planning} \\
+    }}
+ \end{itemize}
+
+
+%-------------------------------------------
+\end{document}

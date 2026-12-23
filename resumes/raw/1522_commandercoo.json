@@ -1,0 +1,177 @@
+{
+  "basics": {
+    "name": "William Zhou",
+    "label": "Student",
+    "image": "",
+    "email": "[email redacted]",
+    "summary": "Electrical and Computer engineering student broadly interested in autonomous systems and perception",
+    "profiles": []
+  },
+   "work": [
+    {
+      "name": "Biomechatronics Lab, North Carolina State University",
+      "position": "Research Intern",
+      "location": "Raleigh, North Carolina",
+      "startDate": "2023",
+      "endDate": "2024",
+      "highlights": [
+        "Designed and fabricated hardware in Fusion 360 for a novel prosthetic hand with tactile feedback and robotic arm transport system.",
+        "Developed user‑control interfaces in C++ using Arduino ESP32 microcontrollers and PlatformIO, enabling intuitive manipulation of the robotic arm.",
+        "Authored an abstract and poster on prosthetic robotic arm technology that was accepted for presentation at the IEEE International Conference on Advanced Intelligent Mechatronics (AIM) 2024."
+      ]
+    },
+    {
+      "name": "Triangle Aerial Drone Association",
+      "position": "Founder & Board Member",
+      "location": "Chapel Hill, North Carolina",
+      "startDate": "2022",
+      "endDate": "present",
+      "highlights": [
+        "Dedicated to promoting drone technology in the North Carolina Research Triangle region.",
+        "Mentored and taught two drone robotics teams that achieved top‑3 national placements at the National REC Aerial Drone Competition.",
+        "Developed a comprehensive technical resource guide analyzing competition drone source code, reverse‑engineering autonomy stacks, and implementing optimal navigation methods."
+      ]
+    },
+    {
+      "name": "College of Engineering, North Carolina State University",
+      "position": "Engineering Communication Intern",
+      "location": "Raleigh, North Carolina",
+      "startDate": "2025-09-01",
+      "endDate": "Present",
+      "highlights": [
+        "Brainstormed, filmed, and edited videos for the College of Engineering’s social‑media channels.",
+        "Collaborated with faculty, students, and other departments to produce promotional content showcasing engineering programs and research initiatives.",
+        "Utilized Adobe Premiere Pro to deliver high‑quality video content on tight turnaround schedules."
+      ]
+    },
+    {
+      "name": "Acoustofludic Lab, Duke University",
+      "position": "Research Intern",
+      "location": "Durham, North Carolina",
+      "startDate": "2023",
+      "endDate": "2023",
+      "highlights": [
+        "Advanced an innovative acoustic‑radiation‑force based technique for precise drug delivery into microfluidic droplets.",
+        "Optimized fluid circuit design using AutoCAD to determine the ideal convergence angle, enhancing droplet‑formation efficiency for acoustofluidic beam applications.",
+        "Designed and refined figures for poster presentations, documented iteration changes, and contributed to testing microfluidic devices with oscilloscopes and high‑speed microscopy."
+      ]
+    }
+  ],
+  "education": [
+    {
+      "institution": "North Carolina State University",
+      "location": "Raleigh, North Carolina",
+      "url": "https://www.ncsu.edu/",
+      "area": "Electrical and Computer Engineering",
+      "startDate": "2025",
+      "endDate": "2029",
+      "studyType": "Bachelor of Science",
+      "score": "3.97/4.00",
+      "courses": ["Statistical Inference, Computser System Programming, Electric Circuits"]
+    },
+    {
+      "institution": "North Carolina State University",
+      "location": "Raleigh, North Carolina",
+      "area": "Mathematics and Computer Science",
+      "studyType": "Dual Enrollment",
+      "startDate": "2023",
+      "endDate": "2025",
+      "score": "",
+      "courses": ["Multivariable Calculus, Differential Equations, Linear Algebra, Discrete Mathematics"]
+    }
+  ],
+  "awards": [
+    {
+      "title": "Presidential Volunter Service Award Gold",
+      "date": "2024, 2025",
+      "awarder": "POTUS"
+    },
+    {
+      "title": "National Merit Commended",
+      "date": "2024",
+      "awarder": "National Merit Scholarship Corporation",
+      "summary": ""
+    }
+  ],
+  "certifications": [
+    {
+      "name": "FAA Part 107",
+      "date": "2023",
+      "issuer": "Federal Aviation Administration",
+      "icon": "fa-solid fa-paper-plane"
+    },
+    {
+      "name": "EASA A1‑A3",
+      "date": "2023",
+      "issuer": "European Union Aviation Safety Agency",
+      "icon": "fa-solid fa-united-nations"
+    },
+    {
+      "name": "Basic Operations",
+      "date": "2024",
+      "issuer": "Transport Canada Civil Aviation Authority",
+      "icon": "fa-solid fa-map"
+    }
+  ],
+  "skills": [
+    {
+      "name": "Programming",
+      "level": "Master",
+      "icon": "fa-solid fa-code",
+      "keywords": [
+        "Python",
+        "C/C++",
+        "Git",
+        "LaTeX"
+      ]
+    },
+    {
+      "name": "Platform & Tools",
+      "level": "Master",
+      "icon": "fa-solid fa-tools",
+      "keywords": [
+        "Betaflight",
+        "Ardupilot",
+        "KiCAD",
+        "Fusion 360",
+        "Orcaslicer",
+        "Excel",
+        "Photoshop",
+        "Premiere Pro",
+        "Asana Enterprise"
+      ]
+    },
+    {
+      "name": "Technical Skills",
+      "level": "Master",
+      "icon": "fa-solid fa-microscope",
+      "keywords": [
+        "Oscilloscope",
+        "Function Generator",
+        "3D‑Printing",
+        "Soldering"
+      ]
+    }
+  ]
+
+  
+  ,
+  "languages": [
+    {
+      "language": "English",
+      "fluency": "Native speaker",
+      "icon": "fa-solid fa-globe"
+    },
+    {
+      "language": "Chinese",
+      "fluency": "Fluent",
+      "icon": "fa-solid fa-language"
+    }
+  ],
+  "projects": [
+    {
+      "name": "Please visit the Projects Page",
+      "url": "/projects/"
+    }
+  ]
+}

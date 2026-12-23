@@ -1,0 +1,166 @@
+%-------------------------
+% Resume in Latex
+% Author : Jake Rothstein
+% Based off of: https://github.com/sb2nov/resume
+% License : MIT
+%------------------------
+
+\documentclass[letterpaper,11pt]{article}
+\usepackage{lmodern}
+\usepackage{latexsym}
+\usepackage[empty]{fullpage}
+\usepackage{titlesec}
+\usepackage{marvosym}
+\usepackage[usenames,dvipsnames]{color}
+\usepackage{verbatim}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+\usepackage{fancyhdr}
+\usepackage[english]{babel}
+\usepackage{tabularx}
+\input{glyphtounicode}
+
+\pagestyle{fancy}
+\fancyhf{}
+\fancyfoot{}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+
+\addtolength{\oddsidemargin}{-0.5in}
+\addtolength{\evensidemargin}{-0.5in}
+\addtolength{\textwidth}{1in}
+\addtolength{\topmargin}{-.5in}
+\addtolength{\textheight}{1.0in}
+
+\urlstyle{same}
+
+\raggedbottom
+\raggedright
+\setlength{\tabcolsep}{0in}
+
+\titleformat{\section}{
+  \vspace{-4pt}\scshape\raggedright\large
+}{}{0em}{}[\color{black}\titlerule \vspace{-5pt}]
+
+\pdfgentounicode=1
+
+\newcommand{\resumeItem}[1]{
+  \item\small{#1 \vspace{-2pt}}
+}
+
+\newcommand{\resumeSubheading}[4]{
+  \vspace{-2pt}\item
+    \begin{tabular*}{0.97\textwidth}[t]{l@{\extracolsep{\fill}}r}
+      \textbf{#1} & #2 \\
+      \textit{\small#3} & \textit{\small #4} \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeProjectHeading}[2]{
+    \item
+    \begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
+      \small#1 & #2 \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeItemListStart}{\begin{itemize}}
+\newcommand{\resumeItemListEnd}{\end{itemize}\vspace{-5pt}}
+\newcommand{\resumeSubHeadingListStart}{\begin{itemize}[leftmargin=0.15in, label={}]}
+\newcommand{\resumeSubHeadingListEnd}{\end{itemize}}
+
+\begin{document}
+
+\begin{center}
+    \textbf{\Huge \scshape Jake Rothstein} \\ \vspace{1pt}
+    \small [phone redacted] $|$ \href{mailto:[email redacted]}{\underline{[email redacted]}} $|$
+    \href{https://linkedin.com/in/j-rothstein}{\underline{linkedin.com/in/j-rothstein}} $|$
+    \href{https://github.com/jakerothstein}{\underline{github.com/jakerothstein}} $|$
+    US Citizen
+\end{center}
+
+%-----------EDUCATION-----------
+
+\section{Education}
+  \resumeSubHeadingListStart
+    \resumeSubheading{Georgia Institute of Technology}{Atlanta, GA}
+    {B.S. Computer Science, GPA: 3.9}{May 2028}
+    \resumeItemListStart
+      \resumeItem{Concentrations: Systems \& Architecture, Cybersecurity. Member, GreyHat Cybersecurity Club.}
+      \resumeItem{Coursework: Operating Systems, Processor Design, Systems \& Networks, Design \& Analysis of Algorithms, Computer Organization \& Programming, Digital Design Lab, Human Dimension of Cybersecurity.}
+    \resumeItemListEnd
+  \resumeSubHeadingListEnd
+
+%-----------EXPERIENCE-----------
+
+\section{Experience}
+  \resumeSubHeadingListStart
+
+    \resumeSubheading{Palantir Technologies}{Palo Alto, CA}
+    {Software Engineer Intern}{Summer 2027}
+    \resumeItemListStart
+        \resumeItem{Summer 2027}
+    \resumeItemListEnd
+
+    \resumeSubheading{GitHub}{San Francisco, CA}
+    {Software Engineer Intern}{May 2026 -- August 2026}
+    \resumeItemListStart
+        \resumeItem{Integrated Google Cloud as a first-party model provider into Copilot's model-serving platform in Go, automating deployment and health checks across 11 production endpoints \& worked with MAI team to deploy their models.}
+        \resumeItem{Audited the migration and identified idle provisioned capacity, raising throughput on a constrained endpoint 4.6x.}
+        \resumeItem{Resolved a production outage by tracing 500 errors to an unindexed MySQL sort scanning 185K rows to return 127; instrumented the pipeline in Datadog, uncovering a nil stats client silently dropping every metric.}
+    \resumeItemListEnd
+
+    \resumeSubheading{Georgia Tech Financial Services Innovation Lab}{Atlanta, GA}
+    {Undergraduate Research Assistant (Time Series \& Natural Language Processing)}{2025 -- Present}
+    \resumeItemListStart
+        \resumeItem{Built a natural-language-to-SQL pipeline in Python using LangGraph with human-in-the-loop ambiguity detection, reaching 93.9\% recall and 80.6\% accuracy.}
+        \resumeItem{Built a config-driven PyTorch pipeline that pretrains transformer forecasting models on synthetic time series, fine-tunes them on real-time macroeconomic data vintages, and benchmarks them against classical baselines on a SLURM GPU cluster.}
+  
+    \resumeItemListEnd
+
+    \resumeSubheading{The Home Depot}{Atlanta, GA / Remote}
+    {Software Engineer Intern}{May 2025 -- August 2025}
+    \resumeItemListStart
+      \resumeItem{Re-architected internal event software supporting 100+ annual events and 5,000+ associates, driving requirements across Product, Design, and Engineering.}
+      \resumeItem{Built a Slack-integrated web application in Java Spring Boot and React, deployed on Google Kubernetes Engine with automated GitHub CI/CD pipelines.}
+    \resumeItemListEnd
+
+    \resumeSubheading{Computacenter}{Remote}
+    {Software Engineer Intern}{2022 -- 2023}
+    \resumeItemListStart
+      \resumeItem{Built a Slack application in FastAPI that let administrators onboard and offboard 5,000+ employees across ServiceNow, Opsgenie, PRTG, and Slack from a single workflow.}
+      \resumeItem{Developed a hardware error monitoring tool backed by NocoDB, scaled to 50+ customers.}
+    \resumeItemListEnd
+  \resumeSubHeadingListEnd
+
+%-----------PROJECTS-----------
+
+\section{Projects}
+  \resumeSubHeadingListStart
+
+    \resumeProjectHeading{\textbf{Matchy} $|$ \emph{FastAPI, Python, React, TypeScript}}{\textit{Fall 2025}}
+    \resumeItemListStart
+      \resumeItem{Built a matching service for the non-profit Team IMPACT pairing student-athletes with children facing serious illness, combining web scraping with model-driven ranking; placed 2nd at the JPMorganChase hackathon and earned an internship offer.}
+    \resumeItemListEnd
+    \vspace{-4pt}
+
+    \resumeProjectHeading{\textbf{PDF Malware Detector} $|$ \emph{Python, scikit-learn, SVM}}{\textit{Spring 2025}}
+    \resumeItemListStart
+      \resumeItem{Trained an SVM malware classifier on a 2022 PDF corpus, engineering structural features and benchmarking against logistic regression and random forest to reach 88\% accuracy; presented results at Millennium's New York office.}
+    \resumeItemListEnd
+    \vspace{-4pt}
+
+  \resumeSubHeadingListEnd
+
+%-----------TECHNICAL SKILLS-----------
+
+\section{Technical Skills}
+ \begin{itemize}[leftmargin=0.15in, label={}]
+    \small{\item{
+     \textbf{Languages}{: Go, Python, Java, TypeScript, JavaScript, C/C++, SQL} \\
+     \textbf{Backend \& Infrastructure}{: Spring Boot, FastAPI, Kubernetes, Docker, GCP, AWS, MySQL, PostgreSQL, MongoDB} \\
+     \textbf{Observability \& Tooling}{: Datadog, Grafana, Sentry, Splunk, Git, CI/CD, Linux} \\
+     \textbf{Frontend \& Libraries}{: React, HTML/CSS, Pandas, NumPy, PyTorch, Playwright, BeautifulSoup}
+    }}
+ \end{itemize}
+
+\end{document}

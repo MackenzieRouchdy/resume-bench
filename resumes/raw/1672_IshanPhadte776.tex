@@ -1,0 +1,323 @@
+%-----------------------------------------------------------------------------------------------------------------------------------------------%
+%	The MIT License (MIT)
+%
+%	Copyright (c) 2021 Jitin Nair
+%
+%	Permission is hereby granted, free of charge, to any person obtaining a copy
+%	of this software and associated documentation files (the "Software"), to deal
+%	in the Software without restriction, including without limitation the rights
+%	to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+%	copies of the Software, and to permit persons to whom the Software is
+%	furnished to do so, subject to the following conditions:
+%	
+%	THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+%	IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+%	FITNESS FOR A PARTICULAR PURPOSE AND NON-INFRINGEMENT. IN NO EVENT SHALL THE
+%	AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+%	LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+%	OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN
+%	THE SOFTWARE.
+%	
+%
+%-----------------------------------------------------------------------------------------------------------------------------------------------%
+
+%----------------------------------------------------------------------------------------
+%	DOCUMENT DEFINITION
+%----------------------------------------------------------------------------------------
+
+
+% article class because we want to customize the page and not use a cv template fully
+\documentclass[a4paper,12pt]{article}
+
+%----------------------------------------------------------------------------------------
+%	FONT
+%----------------------------------------------------------------------------------------
+
+% % font spec allows you to use TTF/OTF fonts directly
+% \usepackage{fontspec}
+% \defaultfontfeatures{Ligatures=TeX}
+
+% % modified for ShareLaTeX use
+% \setmainfont[
+% SmallCapsFont = Fontin-SmallCaps.otf,
+% BoldFont = Fontin-Bold.otf,
+% ItalicFont = Fontin-Italic.otf
+% ]
+% {Fontin.otf}
+
+%----------------------------------------------------------------------------------------
+%	PACKAGES
+%----------------------------------------------------------------------------------------
+
+\usepackage{url}
+\usepackage{parskip} 	
+
+%other packages for formatting
+\RequirePackage{color}
+\RequirePackage{graphicx}
+\usepackage[usenames,dvipsnames]{xcolor}
+\usepackage[scale=0.9]{geometry}
+
+
+%tabularx environment
+\usepackage{tabularx}
+
+%for lists within experience section
+\usepackage{enumitem}
+
+% centered version of 'X' col. type
+\newcolumntype{C}{>{\centering\arraybackslash}X} 
+
+%to prevent spillover of tabular into next pages
+\usepackage{supertabular}
+\usepackage{tabularx}
+\newlength{\fullcollw}
+\setlength{\fullcollw}{0.47\textwidth}
+
+%custom \section
+\usepackage{titlesec}				
+\usepackage{multicol}
+\usepackage{multirow}
+
+%CV Sections inspired by: 
+%http://stefano.italians.nl/archives/26
+\titleformat{\section}{\Large\scshape\raggedright}{}{0em}{}[\titlerule]
+\titlespacing{\section}{0pt}{5pt}{10pt}
+
+%for publications
+\usepackage[style=authoryear,sorting=ynt, maxbibnames=2]{biblatex}
+
+%Setup hyperref package, and colours for links
+\usepackage[unicode, draft=false]{hyperref}
+\definecolor{linkcolour}{rgb}{0,0.2,0.6}
+\hypersetup{colorlinks,breaklinks,urlcolor=linkcolour,linkcolor=linkcolour}
+\addbibresource{citations.bib}
+\setlength\bibitemsep{1em}
+
+%for social icons
+\usepackage{fontawesome5}
+
+%debug page outer frames
+%\usepackage{showframe}
+
+\usepackage{geometry}
+\newgeometry{left=1cm, right=1cm, top=1cm, bottom=0.5cm}
+
+
+%----------------------------------------------------------------------------------------
+%	BEGIN DOCUMENT
+%----------------------------------------------------------------------------------------
+\begin{document}
+
+% non-numbered pages
+\pagestyle{empty} 
+
+%----------------------------------------------------------------------------------------
+%	TITLE
+%----------------------------------------------------------------------------------------
+
+\begin{tabularx}{\linewidth}{@{}C@{}}
+
+\Huge{Ishan ``Shawn'' Phadte} \\[7pt]
+\href{https://github.com/IshanPhadte776}{\raisebox{-0.10\height}\ Github} \ $|$ \ 
+\href{https://linkedin.com/in/ishan-phadte}{\raisebox{-0.10\height}\ Linkedin} \ $|$ \ 
+[email redacted] \raisebox{-0.10\height}{$|$ [phone redacted]}
+\raisebox{-0.10\height}{$|$ Canadian / US Citizen} 
+
+
+
+\end{tabularx}
+
+%----------------------------------------------------------------------------------------
+%	EDUCATION
+%----------------------------------------------------------------------------------------
+
+\section{Education}
+\begin{tabularx}{1\linewidth}{@{}C@{}}
+\textbf{University of Ottawa}
+Honours BSc. \textbf{Computer Science} (4th Year, GPA: 3.5/4) {Sep 2021 - Dec 2025}
+\end{tabularx}
+
+%----------------------------------------------------------------------------------------
+% Skills SECTIONS
+%----------------------------------------------------------------------------------------
+
+%Skills
+\section{Skills}
+
+
+\begin{tabularx}{\linewidth}{@{}l X@{}}
+AWS Certification &  \normalsize{\textbf{AWS Certified Cloud Practitioner}}\\
+Programming Languages &  \normalsize{HTML5, CSS, Javascript, Python, Java, C++, SQL}\\
+Web Development &  \normalsize{React, Node.js, Next.js, MongoDB}\\
+Other Technologies  &  \normalsize{Docker, Github, Jenkins, Github Actions, Spring Boot, AWS}\\
+\end{tabularx}
+
+
+%----------------------------------------------------------------------------------------
+% Work Experience SECTIONS
+%----------------------------------------------------------------------------------------
+
+%Skills
+\section{Work Experience}
+
+\begin{tabularx}{\linewidth}{ @{}X r@{} }
+    {\textbf{Incoming Software Engineer}} $\vert$ {\textbf{Solace}} & \textit{January 2025 - May 2025} \\
+    \multicolumn{2}{@{}l}{\textit{(Linux, C++)}} \\
+\end{tabularx}
+
+
+\begin{tabularx}{\linewidth}{ @{}X r@{} }
+    {\textbf{Software Engineer}} $\vert$ {\textbf{JPlug.io}} & \textit{September 2024 - December 2024} \\
+    \multicolumn{2}{@{}l}{\textit{(Java, JUnit, Spring Boot, Github Actions, Docker)}} \\
+\end{tabularx}
+
+\begin{itemize} [nosep,leftmargin=*]
+    \item Designed and implemented front-end components using TypeScript and React, improving enhancing the user experience and functionality
+    \item Integrated REST APIs into React components to fetch and display dynamic data
+\end{itemize}
+
+\begin{tabularx}{\linewidth}{ @{}X r@{} }
+    {\textbf{Software Developer in Test}} $\vert$ {\textbf{Solace}} & \textit{May 2024 - August 2024} \\
+    \multicolumn{2}{@{}l}{\textit{(Java, JUnit, Spring Boot, Linux,  Github Actions, Docker)}} \\
+\end{tabularx}
+\begin{itemize} [nosep,leftmargin=*]
+    \item Implemented OAuth and Client Cert test coverage for JUnit test cases, improving security and authentication validation 
+    \item Refactored Bash scripts to improve code readability and reusability 
+    \item Developed Bash scripts to automate the local execution of connectors, improving efficiency by over \textbf{80\%}.
+    \item Developed automated Slack notifications for automated test runs, enhancing team communication
+\end{itemize}
+
+\begin{tabularx}{\linewidth}{ @{}X r@{} }
+    {\textbf{Software Engineer}} $\vert$ {\textbf{PickPack}} & \textit{September 2023 - December 2023} \\
+    \multicolumn{2}{@{}l}{\textit{(Python, Selenium, Github Actions)}} \\
+\end{tabularx}
+\begin{itemize}[nosep,leftmargin=*]
+    \item Created and documented 40+ comprehensive test cases using Selenium, covering diverse scenarios across 10+ websites to ensure robust functionality.
+    \item Developed a cross-browser test suite for global usability, ensuring compatibility across five major browsers and multiple languages.
+    \item Leveraged GitHub Actions for continuous testing and delivery by automating scheduled runs using cron jobs.
+\end{itemize}
+
+% \begin{tabularx}{\linewidth}{ @{}X r@{} }
+%     {\textbf{Freelance Developer}}  & \textit{June 2023 - August 2023} \\
+%     \multicolumn{2}{@{}l}{\textit{(React, Next.js, AWS)}} \\
+% \end{tabularx}
+% \begin{itemize}[nosep,leftmargin=*]
+%     \item Designed and developed a comprehensive e-commerce website, resulting in an increase in small business following and support. 
+%     \item Leveraged DynamoDB to store customer orders, implementing a seamless order tracking system.
+% \end{itemize}
+
+
+
+
+%Projects
+\section{Projects}
+
+\begin{tabularx}{\linewidth}{ @{}X r@{} }
+    \href{https://ishan-next-react-website.vercel.app/}{\textbf{CI/CD Pipeline for Personal Website}} & \textit{May 2023} \\
+    \multicolumn{2}{@{}l}{\textit{(React, TailwindCSS, Rest-API, Next.js, Github Actions)}} \\
+\end{tabularx} 
+
+
+\begin{minipage}{\linewidth}
+    \begin{itemize}[nosep,after=\strut, leftmargin=1em]
+    \item Developed a personal website using TailwindCSS for responsive layouts and implemented a CI/CD pipeline with GitHub Actions for automated deployment.
+    \end{itemize}
+\end{minipage}
+
+
+
+
+    
+
+\begin{tabularx}{\linewidth}{ @{}X r@{} }
+    \href{https://github.com/IshanPhadte776/LambdaEventTriggering}{\textbf{AWS Lambda Github Security Application }} & \textit{July 2023 - August 2023} \\
+    \multicolumn{2}{@{}l}{\textit{(Lambda, Cloudwatch, DynamoDB, SNS, Linux)}} \\
+\end{tabularx}
+% \begin{minipage}{\linewidth}
+%     \item Employed a suite of AWS Services to bolster the security of my GitHub account
+%     \item Enabled seamless comparison of GitHub repository details with DynamoDB data via AWS Lambda, utilizing GitHub's REST API, and updating via Amazon SNS.
+% \end{minipage}
+
+\begin{minipage}{\linewidth}
+    \begin{itemize}[nosep,after=\strut, leftmargin=1em]
+    \item Employed a suite of AWS Services to bolster the security of my GitHub account
+    \end{itemize}
+\end{minipage}
+
+% \begin{tabularx}{\linewidth}{ @{}X r@{} }
+
+% \href{https://github.com/IshanPhadte776/LambdaEventTriggering}
+
+% {\textbf{AWS Lambda Github Security Application}} $\vert$ & \textit{July 2023 - August 2023} \\
+%     \multicolumn{2}{@{}l}{\textit{(Lambda, Cloudwatch, DynamoDB, SNS, Linux)}} \\ \\
+% \end{tabularx}
+
+
+% \begin{minipage}{\linewidth}
+% \begin{itemize}[nosep,after=\strut, leftmargin=1em]
+%         % \item[-] Employed a suite of AWS Services to bolster the security of my GitHub account
+%         \item Enabled seamless comparison of GitHub repository details with DynamoDB data via AWS Lambda, utilizing GitHub's REST API, and updating via Amazon SNS.
+%     \end{itemize}
+% \end{minipage}
+
+
+
+    
+% \begin{tabularx}{\linewidth}{ @{}X r@{} }
+%     \href{https://github.com/IshanPhadte776/PDFQuestionScanner}{\textbf{ AI PDF QA Application  }} $\vert$ & \textit{Python, OpenAI, NLP, Embeddings} \\
+% \end{tabularx}
+% \begin{minipage}{\linewidth}
+%     \begin{itemize}[nosep,after=\strut, leftmargin=1em]
+%         \item[-]  Script extracts implicit answers from PDFs using key phrases
+%         \item[-] Utilizes OpenAI model for contextual and accurate solutions.
+%         \item[-] Parameters allow for tailored responses, enhancing flexibility and relevance. 
+%     \end{itemize}
+% \end{minipage}
+
+
+% \begin{tabularx}{\linewidth}{ @{}X r@{} }
+%     \href{https://github.com/IshanPhadte776/Terraform-Cloud-Provisioning-Project}{\textbf{ Terraform Cloud Provisioning Project  }} $\vert$ & \textit{AWS, Terraform, EC2, VPC, EBS, IAM } \\
+% \end{tabularx}
+% \begin{minipage}{\linewidth}
+%     \begin{itemize}[nosep,after=\strut, leftmargin=1em]
+%         \item[-] Designed and deployed an AWS Virtual Private Cloud (VPC), including subnets and security groups, using Terraform to ensure a secure and scalable foundation
+%         \item[-] Implemented AWS Security Groups to control inbound access, strengthening the infrastructure's security. Set up EBS volumes for efficient storage management
+%     \end{itemize}
+% \end{minipage}
+
+% \begin{tabularx}{\linewidth}{ @{}X r@{} }
+%     \href{https://github.com/IshanPhadte776/TheSoaringArtistWebsite}{\textbf{ScribbleSync}} $\vert$ & \textit{React, TailwindCSS, Vercel, Node.js, Socket.io, Express.js, MongoDB} \\
+% \end{tabularx}
+% \begin{minipage}{\linewidth}
+% \begin{itemize}[nosep,after=\strut, leftmargin=1em]
+%         \item[-] Spearheaded the creation of a cutting-edge web whiteboard application that empowers educators to conduct tech-enabled teaching sessions.
+%         \item[-] Orchestrated the development of a feature-rich platform integrating whiteboard functionality and real-time messaging capabilities.
+%         \item[-] Enabled teachers to enhance learning experiences by storing and sharing images, fostering continuity across lessons.
+%         \item[-] Leveraged MongoDB to securely store user information and images, ensuring efficient data management and retrieval.
+%     \end{itemize}
+%     \end{minipage}
+
+
+
+
+
+
+
+
+%----------------------------------------------------------------------------------------
+% Skills SECTIONS
+%----------------------------------------------------------------------------------------
+
+%Skills
+% \section{Clubs}
+
+
+% \begin{tabularx}{\linewidth}{ @{}X r@{} }
+%     {\textbf{UOttawa Page Turners}}  & \textit{September 2024 - } \\
+% \end{tabularx}
+% \begin{itemize}[nosep,leftmargin=*]
+%         \item Designed Club Website to display club information 
+% \end{itemize}
+\vfill
+\end{document}

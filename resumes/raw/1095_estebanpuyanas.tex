@@ -1,0 +1,119 @@
+\documentclass[letterpaper,11pt]{article}
+\usepackage{latexsym}
+\usepackage[empty]{fullpage}
+\usepackage{titlesec}
+\usepackage{marvosym}
+\usepackage[usenames,dvipsnames]{color}
+\usepackage{verbatim}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+\usepackage{fancyhdr}
+\usepackage[english]{babel}
+\usepackage{tabularx}
+\input{glyphtounicode}
+\pagestyle{fancy}
+\fancyhf{}
+\fancyfoot{}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+\addtolength{\oddsidemargin}{-0.5in}
+\addtolength{\evensidemargin}{-0.5in}
+\addtolength{\textwidth}{1in}
+\addtolength{\topmargin}{-.5in}
+\addtolength{\textheight}{1.35in}
+\urlstyle{same}
+\raggedbottom
+\raggedright
+\setlength{\tabcolsep}{0in}
+\titleformat{\section}{\vspace{-4pt}\scshape\raggedright\large}{}{0em}{}[\color{black}\titlerule \vspace{-5pt}]
+\pdfgentounicode=1
+\newcommand{\resumeItem}[1]{\item\small{{#1 \vspace{-2pt}}}}
+\newcommand{\resumeSubheading}[4]{\vspace{-2pt}\item
+    \begin{tabular*}{0.97\textwidth}[t]{l@{\extracolsep{\fill}}r}
+      \textbf{#1} & #2 \\
+      \textit{\small#3} & \textit{\small #4} \\
+    \end{tabular*}\vspace{-7pt}}
+\newcommand{\resumeCompanyHeading}[2]{\vspace{-2pt}\item
+    \begin{tabular*}{0.97\textwidth}[t]{l@{\extracolsep{\fill}}r}
+      \textbf{#1} & #2 \\
+    \end{tabular*}\vspace{-9pt}}
+\newcommand{\resumeRoleHeading}[2]{\item
+    \begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
+      \textit{\small#1} & \textit{\small #2} \\
+    \end{tabular*}\vspace{-7pt}}
+\newcommand{\resumeProjectHeading}[2]{\item
+    \begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
+      \small#1 & #2 \\
+    \end{tabular*}\vspace{-7pt}}
+\renewcommand\labelitemii{$\vcenter{\hbox{\tiny$\bullet$}}$}
+\newcommand{\resumeSubHeadingListStart}{\begin{itemize}[leftmargin=0.15in, label={}]}
+\newcommand{\resumeSubHeadingListEnd}{\end{itemize}}
+\newcommand{\resumeItemListStart}{\begin{itemize}}
+\newcommand{\resumeItemListEnd}{\end{itemize}\vspace{-5pt}}
+\newcommand{\resumeItemListEndLast}{\end{itemize}\vspace{-13pt}}
+\begin{document}
+\begin{center}
+    \textbf{\Huge \scshape Esteban Puyana Salazar} \\ \vspace{1pt}
+    \small \href{mailto:[email redacted]}{\underline{[email redacted]}} $|$ 
+    \href{https://linkedin.com/in/estebanpuyanas}{\underline{linkedin.com/in/estebanpuyanas}} $|$
+    \href{https://github.com/estebanpuyanas}{\underline{github.com/estebanpuyanas}}
+\end{center}
+\section{Experience}
+  \resumeSubHeadingListStart
+  \resumeCompanyHeading{Netcracker Technology Corporation}{Waltham, MA}
+  \resumeRoleHeading{Associate Solutions Engineer}{Sep 2026 - Present}
+  \resumeItemListStart
+        \resumeItem{Support senior SEs on pre-sales pursuits for Tier-1 telecom operators across North America and LATAM, positioning cloud-native BSS/OSS and AI solutions against client business and technical requirements through client meetings and industry tradeshows.}
+        \resumeItem{Developed demo environments, scenarios, and scripts for BSS, OSS, and full-stack (BSS + OSS) engagements with embedded AI use cases, tailoring product capabilities to each operator's evaluation criteria.}
+        \resumeItem{Executed live product demos for C-level stakeholders at an on-site executive summit for a strategic Tier-1 account, coordinating with sales, product, and engineering on demo readiness and narrative.}
+  \resumeItemListEnd
+  \resumeRoleHeading{Solutions Engineering Intern}{Jun 2026 - Aug 2026}
+  \resumeItemListStart
+        \resumeItem{Shaped the narrative and built supporting presentation materials for client-facing MVP and PoC demos, translating technical capabilities into a clear business case for on-site engagements.}
+  \resumeItemListEnd
+    \resumeSubheading
+      {EnviroLogix}{Portland, ME}
+      {Software Engineer Intern}{May 2025 - Aug 2025}
+      \resumeItemListStart
+        \resumeItem{Engineered an end-to-end automated testing pipeline for C/C++ and Qt modules, cutting release validation from 14 to 2 days and accelerating product delivery.}
+        \resumeItem{Partnered with cross-functional teams to prioritize high-impact test cases, replacing manual procedures with reusable suites that improved release reliability.}
+      \resumeItemListEnd
+    \resumeSubheading
+      {GHL Logica}{Bogota, Colombia}
+      {Data Architecture Engineer Co-Op}{Aug 2024 - Dec 2024}
+      \resumeItemListStart
+        \resumeItem{Partnered with business units to centralize data from $\sim$100 offices into unified Python + SQL pipelines orchestrated with Apache Airflow.}
+        \resumeItem{Containerized data infrastructure using Docker and managed SQL databases, enabling scalable operations and faster query performance.}
+      \resumeItemListEnd
+  \resumeSubheading
+      {Northeastern University Khoury College of Computer Sciences}{Boston, MA}
+      {Teaching Assistant: CS3000 - Algorithms \& Data Structures}{May 2026 - Jul 2026}
+  \resumeItemListStart
+        \resumeItem{Explained complex algorithmic concepts to 135 students across two sections through weekly recitations of 25–30 students and cross-section office hours.}
+  \resumeItemListEndLast
+  \resumeSubHeadingListEnd
+\section{Projects}
+    \resumeSubHeadingListStart
+        \resumeProjectHeading
+            {\textbf{Drillbit} $|$ {Python, RamaLama, FastMCP, ChromaDB, Podman, Textual}}{\emph{Apr 2026}}
+            \resumeItemListStart
+            \resumeItem{Selected as a top-5 finalist of 20 teams to pitch and live-demo to judges, winning 2nd Place Overall and Best MCP Integration at the Red Hat \& Open Accelerator Hackathon.}
+            \resumeItem{Built an AI-powered Fedora package discovery tool running LLMs fully locally (RamaLama + Podman) with RAG over $\sim$150k COPR packages, served via a Textual TUI and GNOME Shell search integration.}
+    \resumeItemListEndLast
+    \resumeSubHeadingListEnd
+\section{Technical Skills}
+ \begin{itemize}[leftmargin=0.15in, label={}]
+    \small{\item{
+     \textbf{Solutions}{: Technical discovery, demo development, PoC/MVP delivery, requirements mapping, executive presentations.} \\
+     \textbf{Domain \& Cloud}{: Telecom BSS/OSS, cloud-native (Kubernetes-based) platforms, AWS (EC2, S3, Lambda), Docker.} \\
+     \textbf{Languages}{: Python, SQL, Java, C++, JavaScript/TypeScript, Kotlin, HTML/CSS.} \\
+     \textbf{Data \& Tools}{: PostgreSQL, MySQL, MS SQL, MongoDB, Apache Airflow, MS Power Automate, React, Flask, Git, GraphQL, Postman.}
+    }}
+ \end{itemize}
+\section{Education}
+  \resumeSubHeadingListStart
+    \resumeSubheading
+      {Northeastern University}{Boston, MA}
+      {Double Bachelor of Science in Computer Science \& Philosophy}{Sept 2022 - Aug 2026}
+  \resumeSubHeadingListEnd
+\end{document}

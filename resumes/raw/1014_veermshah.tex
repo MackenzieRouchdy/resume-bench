@@ -1,0 +1,188 @@
+%-------------------------
+% Resume in Latex
+% Author : Jake Gutierrez
+% Based off of: https://github.com/sb2nov/resume
+% License : MIT
+%------------------------
+
+\documentclass[letterpaper,10pt]{article}
+
+\usepackage{latexsym}
+\usepackage[empty]{fullpage}
+\usepackage{titlesec}
+\usepackage{marvosym}
+\usepackage[usenames,dvipsnames]{color}
+\usepackage{verbatim}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+\usepackage{fancyhdr}
+\usepackage[english]{babel}
+\usepackage{tabularx}
+\input{glyphtounicode}
+
+\hypersetup{pdftitle={Veer Mickey Shah Resume}, pdfauthor={Veer Mickey Shah}}
+
+\pagestyle{fancy}
+\fancyhf{} % clear all header and footer fields
+\fancyfoot{}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+
+% Adjust margins
+\addtolength{\oddsidemargin}{-0.6in}
+\addtolength{\evensidemargin}{-0.6in}
+\addtolength{\textwidth}{1.2in}
+\addtolength{\topmargin}{-.65in}
+\addtolength{\textheight}{1.40in}
+
+\urlstyle{same}
+
+\raggedbottom
+\raggedright
+\setlength{\tabcolsep}{0in}
+
+% Sections formatting
+\titleformat{\section}{
+  \vspace{-9pt}\scshape\raggedright\large
+}{}{0em}{}[\color{black}\titlerule \vspace{-7pt}]
+
+% Ensure that generate pdf is machine readable/ATS parsable
+\pdfgentounicode=1
+
+%-------------------------
+% Custom commands
+\newcommand{\resumeItem}[1]{
+  \item\small{#1}
+}
+
+\newcommand{\resumeSubheading}[4]{
+  \item
+    \begin{tabular*}{0.97\textwidth}[t]{l@{\extracolsep{\fill}}r}
+      \textbf{#1} & #2 \\
+      \textit{\small#3} & \textit{\small #4} \\
+    \end{tabular*}\vspace{-1pt}
+}
+
+\newcommand{\resumeSubSubheading}[2]{
+    \item
+    \begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
+      \textit{\small#1} & \textit{\small #2} \\
+    \end{tabular*}\vspace{-1pt}
+}
+
+\newcommand{\resumeProjectHeading}[2]{
+    \item
+    \begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
+      \small#1 & #2 \\
+    \end{tabular*}\vspace{-1pt}
+}
+
+\newcommand{\resumeSubItem}[1]{\resumeItem{#1}}
+
+\renewcommand\labelitemii{$\vcenter{\hbox{\tiny$\bullet$}}$}
+
+\newcommand{\resumeSubHeadingListStart}{\begin{itemize}[leftmargin=0.15in, label={}, itemsep=2pt, parsep=0pt, topsep=1pt, partopsep=0pt]}
+\newcommand{\resumeSubHeadingListEnd}{\end{itemize}}
+\newcommand{\resumeItemListStart}{\begin{itemize}[itemsep=1pt, parsep=0pt, topsep=2pt, partopsep=0pt]}
+\newcommand{\resumeItemListEnd}{\end{itemize}\vspace{-5pt}}
+
+%-------------------------------------------
+%%%%%%  RESUME STARTS HERE  %%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+\begin{document}
+
+\begin{center}
+    \textbf{\Huge \scshape Veer Mickey Shah} \\ \vspace{6pt}
+    \footnotesize Dallas, TX $|$ U.S. Citizen $|$
+    \href{mailto:[email redacted]}{\underline{[email redacted]}} $|$
+    \href{https://www.veermshah.com}{\underline{veermshah.com}} $|$
+    \href{https://linkedin.com/in/veermickeyshah}{\underline{linkedin.com/in/veermickeyshah}} $|$
+    \href{https://github.com/veermshah}{\underline{github.com/veermshah}}
+\end{center}
+
+%-----------EDUCATION-----------
+\section{Education}
+  \resumeSubHeadingListStart
+    \resumeSubheading
+      {M.S. in Computer Science, Intelligent Systems}{Aug 2026 -- May 2027}
+      {University of Texas at Dallas}{GPA: 4.00}
+        \resumeItemListStart
+            \resumeItem{\textbf{Coursework:} Machine Learning, Deep Learning, Artificial Intelligence, Database Design, Compiler Construction}
+        \resumeItemListEnd
+    \resumeSubheading
+      {B.S. in Computer Science}{Aug 2023 -- May 2026}
+      {University of Texas at Dallas}{GPA: 3.89}
+        \resumeItemListStart
+            \resumeItem{\textbf{Honors:} CS Honors, National Merit Finalist Scholarship, Magna Cum Laude. \textbf{Coursework:} Data Structures and Algorithms, Statistics/Probability, Linear Algebra, Operating Systems, Computer Architecture, Software Engineering}
+        \resumeItemListEnd
+  \resumeSubHeadingListEnd
+
+%-----------EXPERIENCE-----------
+\section{Experience}
+  \resumeSubHeadingListStart
+    \resumeSubheading
+      {Software Engineering Intern}{Jun 2026 -- Aug 2026}
+      {Capital One}{Plano, TX}
+      \resumeItemListStart
+        \resumeItem{Engineered a network-automation platform on \textbf{AWS ECS Fargate} running \textbf{Ansible} playbooks on \textbf{3,400+ devices} across 50+ sites to detect config drift: a \textbf{Python/Flask} service and \textbf{SQS} worker on \textbf{DynamoDB}, deployed to 2 regions via \textbf{CDK}.}
+        \resumeItem{Built a \textbf{distributed scheduler} using \textbf{DynamoDB conditional writes} as an atomic lock, preventing duplicate playbook runs across concurrent workers in both regions, and added runtime versioning serving \textbf{127 playbooks} on demand from \textbf{Artifactory}.}
+        \resumeItem{Led the \textbf{multi-region production launch}, implementing \textbf{KMS CMK encryption}, \textbf{DynamoDB global tables}, cross-region replication, and \textbf{least-privilege IAM}, while hardening endpoints against \textbf{SSRF}, path traversal, and log injection.}
+        \resumeItem{Delivered observability and compliance hardening with structured \textbf{CloudWatch} logging using per-run correlation IDs, an immutable audit trail, point-in-time recovery, and an \textbf{SQS dead-letter queue}; contributed to a \textbf{280+ test suite}.}
+      \resumeItemListEnd
+    \resumeSubheading
+      {Software Engineering Intern}{Jun 2025 -- Dec 2025}
+      {Fidelity Investments}{Westlake, TX}
+      \resumeItemListStart
+        \resumeItem{Built a hybrid \textbf{semantic-lexical information retrieval} system using \textbf{AWS OpenSearch Serverless}, GPT-4o, FAISS, HNSW, and a Hugging Face reranker, boosting design speed for 500+ internal developers by 60\%.}
+        \resumeItem{Developed \textbf{3 AWS Lambda functions} in \textbf{Python}, automating data \textbf{ETL from RDS to S3} with complex \textbf{PostgreSQL} queries, embeddings with OpenAI, and hybrid search scoring, reducing manual search time by 80\%.}
+        \resumeItem{\textbf{Automated AWS infrastructure} with \textbf{CloudFormation} and \textbf{Jenkins}, cutting deployment from days to under 1 hour.}
+      \resumeItemListEnd
+    \resumeSubheading
+      {Director}{Dec 2025 -- Dec 2026}
+      {HackUTD, Association for Computing Machinery}{Richardson, TX}
+      \resumeItemListStart
+        \resumeItem{Led a \textbf{45-member team} running HackUTD, a top US student hackathon: \textbf{1,200+ hackers}, \textbf{15+ sponsors}, \textbf{$\mathbf{\$}$50K+ prizes}.}
+        \resumeItem{Won \textbf{10 hackathons} (\href{https://devpost.com/veermickey}{devpost.com/veermickey}), including HackTX, PennApps, TAMUhack, HackSMU, HackUTA, HackFin, HackUPC, and RowdyHacks, shipping robotics, AI, and blockchain projects at weekend hackathons.}
+      \resumeItemListEnd
+  \resumeSubHeadingListEnd
+
+%-----------PROJECTS-----------
+\section{Projects}
+    \resumeSubHeadingListStart
+      \resumeProjectHeading
+          {\textbf{Lumvar: Programming Language for LLM Agents} $|$ \emph{Rust, Compilers, Static Analysis, MCP, vLLM}}{}
+          \resumeItemListStart
+            \resumeItem{Built a \textbf{compiler in Rust} (16K lines, 7 crates) for a language where LLM contexts are \textbf{linear types}, so KV-cache leaks, use-after-free, and ambiguous context edits become compile errors.}
+            \resumeItem{Implemented \textbf{information-flow analysis} that labels every value trusted/untrusted and public/secret, rejecting any program where tool output could steer a privileged action or leak a secret, so \textbf{prompt injection} is caught before it runs.}
+            \resumeItem{Wrote an \textbf{abstract interpreter} that proves upper bounds on peak \textbf{KV-cache} bytes and prefill/decode tokens at compile time; runs on Claude, OpenAI, \textbf{vLLM}, SGLang, and llama.cpp, with an \textbf{MCP server} and npm/PyPI releases.}
+          \resumeItemListEnd
+      \resumeProjectHeading
+          {\textbf{Cambrian: Self-Evolving DeFi Agent Swarm} $|$ \emph{Go, PostgreSQL, Redis, Solana, LLMs, Docker}}{}
+          \resumeItemListStart
+            \resumeItem{Built a \textbf{27K-line Go} swarm where each trading agent is a genome (strategy, chain, LLM prompt, model) run by concurrent monitor and \textbf{LLM strategist} loops on Solana and Base testnets, with \textbf{Thompson sampling} choosing which agents reproduce.}
+            \resumeItem{Designed an epoch orchestrator that settles each agent's P\&L net of its own LLM and RPC costs, kills losers, and breeds winners through \textbf{mutation and crossover}, screening offspring with an LLM quality check, adversarial bull/bear review, and a \textbf{backtest}.}
+            \resumeItem{Runs on \textbf{PostgreSQL}, \textbf{Redis pub/sub}, a REST/WebSocket API, \textbf{AES-256-GCM} key encryption, and transaction allowlists.}
+          \resumeItemListEnd
+      \resumeProjectHeading
+          {\textbf{kaggle-agent: Autonomous ML Research Agent} $|$ \emph{Python, LightGBM, XGBoost, CatBoost, Optuna, PyTorch, SQLite}}{}
+          \resumeItemListStart
+            \resumeItem{Built an agent that downloads a \textbf{Kaggle} competition, profiles the data, picks a validation scheme, and has LLM or heuristic research agents propose experiments: \textbf{Optuna} tuning, feature engineering, and nested-CV \textbf{ensembles}.}
+            \resumeItem{Designed a crash-safe \textbf{SQLite} experiment queue and scheduler daemon running 1 GPU and N CPU workers that resume from per-fold checkpoints, choosing each next experiment by \textbf{UCB} over improvement rate minus compute cost.}
+            \resumeItem{Prevents \textbf{data leakage} with hashed frozen folds, out-of-fold target encoding, and a hidden holdout; submits only on approval.}
+          \resumeItemListEnd
+    \resumeSubHeadingListEnd
+
+%-----------PROGRAMMING SKILLS-----------
+\section{Technical Skills}
+\begin{itemize}[leftmargin=0.15in, label={}]
+  \small{\item{
+    \textbf{Languages}{: Python, Java, Go, TypeScript, JavaScript, C++, Rust, Swift, SQL} \\
+    \textbf{Cloud \& Infrastructure}{: AWS (Lambda, ECS Fargate, DynamoDB, S3, RDS, SQS, EventBridge, API Gateway, OpenSearch, CDK, CloudFormation, KMS, IAM, CloudWatch), Docker, Jenkins, GitHub Actions, CI/CD, Ansible, Git, Linux} \\
+    \textbf{Backend \& Data}{: PostgreSQL, Redis, Flask, FastAPI, Node.js, REST, WebSockets, MCP, Distributed Systems} \\
+    \textbf{Web \& Mobile}{: React, Next.js, React Native, Expo, SwiftUI} \\
+    \textbf{AI/ML}{: PyTorch, Scikit-learn, Pandas, NumPy, Hugging Face, LLM Agents, RAG, FAISS, Vector Search, Fine-Tuning} \\
+    \textbf{Certifications}{: AWS Certified Cloud Practitioner; Stanford Advanced Learning Algorithms \& Unsupervised Learning}
+  }}
+\end{itemize}
+
+\end{document}

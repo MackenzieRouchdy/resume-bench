@@ -1,0 +1,231 @@
+%-------------------------
+% Resume in Latex
+% Author : Brian Kam 
+% Based off of Jack's resume: https://github.com/sb2nov/resume
+%------------------------
+
+\documentclass[letterpaper,11pt]{article}
+
+\usepackage{latexsym}
+\usepackage[empty]{fullpage}
+\usepackage{titlesec}
+\usepackage{marvosym}
+\usepackage[usenames,dvipsnames]{color}
+\usepackage{verbatim}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+\usepackage{fancyhdr}
+\usepackage[english]{babel}
+\usepackage{tabularx}
+\input{glyphtounicode}
+
+
+%----------FONT OPTIONS----------
+% sans-serif
+% \usepackage[sfdefault]{FiraSans}
+% \usepackage[sfdefault]{roboto}
+% \usepackage[sfdefault]{noto-sans}
+% \usepackage[default]{sourcesanspro}
+
+% serif
+% \usepackage{CormorantGaramond}
+% \usepackage{charter}
+
+
+\pagestyle{fancy}
+\fancyhf{} % clear all header and footer fields
+\fancyfoot{}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+
+% Adjust margins
+\addtolength{\oddsidemargin}{-0.5in}
+\addtolength{\evensidemargin}{-0.5in}
+\addtolength{\textwidth}{1in}
+\addtolength{\topmargin}{-.5in}
+\addtolength{\textheight}{1.0in}
+
+\urlstyle{same}
+
+\raggedbottom
+\raggedright
+\setlength{\tabcolsep}{0in}
+
+% Sections formatting
+\titleformat{\section}{
+  \vspace{-4pt}\scshape\raggedright\large
+}{}{0em}{}[\color{black}\titlerule \vspace{-5pt}]
+
+% Ensure that generate pdf is machine readable/ATS parsable
+\pdfgentounicode=1
+
+%-------------------------
+% Custom commands
+\newcommand{\resumeItem}[1]{
+  \item\small{
+    {#1 \vspace{-2pt}}
+  }
+}
+
+\newcommand{\resumeSubheading}[4]{
+  \vspace{-2pt}\item
+    \begin{tabular*}{0.97\textwidth}[t]{l@{\extracolsep{\fill}}r}
+      \textbf{#1} & #2 \\
+      \textit{\small#3} & \textit{\small #4} \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeSubSubheading}[2]{
+    \item
+    \begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
+      \textit{\small#1} & \textit{\small #2} \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\experienceSubheading}[3]{
+  \vspace{-2pt}\item
+  \begin{tabular*}{0.97\textwidth}[t]{l@{\extracolsep{\fill}}r}
+    \textbf{#1} -- \textit{#2} & #3 \\
+  \end{tabular*}\vspace{-7pt}
+}
+
+
+\newcommand{\resumeProjectHeading}[1]{
+  \item
+    \begin{tabular*}{0.97\textwidth}{l}
+      \small#1 \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeSubItem}[1]{\resumeItem{#1}\vspace{-4pt}}
+
+\renewcommand\labelitemii{$\vcenter{\hbox{\tiny$\bullet$}}$}
+
+\newcommand{\resumeSubHeadingListStart}{\begin{itemize}[leftmargin=0.15in, label={}]}
+\newcommand{\resumeSubHeadingListEnd}{\end{itemize}}
+\newcommand{\resumeItemListStart}{\begin{itemize}}
+\newcommand{\resumeItemListEnd}{\end{itemize}\vspace{-5pt}}
+
+%-------------------------------------------
+%%%%%%  RESUME STARTS HERE  %%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+
+\begin{document}
+
+%----------HEADING----------
+% \begin{tabular*}{\textwidth}{l@{\extracolsep{\fill}}r}
+%   \textbf{\href{http://sourabhbajaj.com/}{\Large Sourabh Bajaj}} & Email : \href{mailto:[email redacted]}{[email redacted]}\\
+%   \href{http://sourabhbajaj.com/}{http://www.sourabhbajaj.com} & Mobile : [phone redacted] \\
+% \end{tabular*}
+
+\begin{center}
+    \textbf{\Huge \scshape Brian Kam} \\ \vspace{1pt}
+    \href{https://github.com/dhkam1102}{\underline{github.com/dhkam1102}} $|$
+    \href{https://linkedin.com/in/dhkam1102}{\underline{linkedin.com/in/dhkam1102}} $|$
+    \href{mailto:[email redacted]}{\underline{[email redacted]}} $|$
+    \underline{Los Angeles, CA}
+
+\end{center}
+
+
+%-----------EDUCATION-----------
+\section{Education}
+  \resumeSubHeadingListStart
+    \resumeSubheading
+      {UNIVERSITY OF CALIFORNIA IRVINE}{Irvine, CA}
+      {Bachelor of Science in Computer Science, Dean’s List (4x)}{Expected December 2026}
+  \resumeSubHeadingListEnd
+
+
+%-----------EXPERIENCE-----------
+\section{Experience}
+  \resumeSubHeadingListStart
+
+    \experienceSubheading
+    {American Express}{Software Engineer Intern}{June 2025 -- August 2025}
+      \resumeItemListStart
+      \resumeItem{Redesigned Elasticsearch tokenization and parsing methods, optimizing storage utilization up to 90\% to significantly improve query efficiency and reduce overall index footprint.}
+      \resumeItem{Built BPMN workflows in the ACE platform to automate recurring Elasticsearch indexing jobs, achieving 100\% hands-off patch deployments and eliminating manual intervention.}
+      \resumeItem{Migrated backend service from E0 (local) to E1/E2 (QA/Integration) by resolving 15+ environment-specific issues, validating deployments, and collaborating with cross-functional teams to ensure reliable release readiness.}      
+    \resumeItemListEnd
+
+    \experienceSubheading
+    {Quantinuum}{Software Engineer Intern}{September 2025 -- December 2025}
+      \resumeItemListStart
+      \resumeItem{Developed and maintained Cypress end-to-end test suites covering 200+ workflows, raising overall frontend test coverage to 60\% and significantly improving release confidence.}
+      \resumeItem{Implemented GitHub Actions CI/CD pipelines with Dockerized builds and automated test orchestration, streamlining deployment verification and reducing manual validation work by 15\%.}
+      \resumeItem{Standardized UI selector patterns and implemented 50+ new element IDs, dramatically improving test reliability and decreasing flaky test failures.}
+    \resumeItemListEnd
+
+    \experienceSubheading
+    {EVEMETA}{Software Engineer Intern}{July 2024 -- November 2024}
+      \resumeItemListStart
+      \resumeItem{Designed and deployed Go-based microservices to manage user login and signup information, enhancing system reliability by 10\%
+                    and reducing payment transaction errors by 10\% in a mid-scale IT environment while ensuring secure and efficient payment processing 
+                    across business systems.}
+      \resumeItem{Contributed to the development of a highly reliable video player using Flutter, implementing key features like
+                    play/pause, refresh, and advanced noise/haze reduction, which improved user satisfaction by 20\%, reduced
+                    buffering time by 25\%, and enabled smooth, low-latency streaming at 60 FPS}
+      \resumeItem{Developed a system to aggregate news articles from multiple sources using MongoDB, reducing memory usage
+                    by 20\%, accelerating content delivery speed by 35\%, and boosting data availability and consistency.}
+    \resumeItemListEnd
+
+    \experienceSubheading
+    {Commit The Change}{Software Developer Intern}{January 2024 -- June 2024}
+      \resumeItemListStart
+        \resumeItem{Designed and implemented scalable API endpoints using Flask(Python) and Java, optimizing backend
+                        performance by 20\% through efficient database interaction and streamlined logic, ensuring reliable data exchange.}
+        \resumeItem{Integrated RESTful APIs with frontend applications using React.js, ensuring seamless communication and
+                        supporting 300+ daily users, increasing data retrieval efficiency by 15\%.}
+        \resumeItem{Led and coordinated code reviews with 5 team members using GitHub, identifying and resolving over 30+
+                        code issues, improving code quality and maintainability by 25\%.}
+    \resumeItemListEnd
+
+  \resumeSubHeadingListEnd
+
+
+%-----------PROJECTS-----------
+% \section{Projects}
+%     \resumeSubHeadingListStart
+%       \resumeProjectHeading
+%           {\textbf{Fablix Movie Page} $|$ \emph{Java, Tomcat, AWS, GCP, Docker, Kubernetes}}
+%           \resumeItemListStart
+%             \resumeItem{Developed a responsive full-stack movie web app with advanced search, filtering, and autocomplete features; 
+%                         optimized backend using edit distance queries, RESTful APIs, and Redis caching, reducing response time by 40\% and search errors by 18\%.}
+%             \resumeItem{Deployed and orchestrated the system using  AWS EC2, ELB (Elastic Load Balancing),
+%                             Kubernetes, and Docker containers expanding scalability by 3x and reducing server response time by 30\%.}
+%           \resumeItemListEnd
+%     \resumeSubHeadingListEnd
+
+
+%-----------Activities-----------
+\section{Activities}
+    \resumeSubHeadingListStart
+      \resumeProjectHeading
+          {\textbf{LikeLion} $|$ \emph{Co-founder of LikeLion UCI}}
+          \resumeItemListStart
+            \resumeItem{Co-founded UCI’s first coding platform and led 10+ hands-on workshops, delivering peer-based technical education to 100+ 
+                            students with 80\% collaborative participation and real-world software training.}
+            \resumeItem{Mentored 50+ students through LikeLion’s global network, connecting peers across the U.S. West Coast and South Korea, 
+                            and facilitating tech projects and hackathons resulting in 20\% of participants securing internships.}
+        \resumeItemListEnd
+    \resumeSubHeadingListEnd
+
+
+%
+%-----------PROGRAMMING SKILLS-----------
+\section{Technical Skills}
+ \begin{itemize}[leftmargin=0.15in, label={}]
+    \small{\item{
+     \textbf{Programming Languages}{: Python, Go, Java, C/C++, HTML/CSS, JavaScript, Bash} \\
+     \textbf{Frameworks \& Libraries}{: Flask, FastAPI, React, Node.js} \\
+     \textbf{Tools}{: Elasticsearch, Kibana, BPMN, Git, Unix, MySQL, MongoDB, Docker, Kubernetes, AWS, GCP, Tomcat, Maven} \\
+     \textbf{Certifications}{: AWS Certified Cloud Practitioner (CLF-C02), AWS Certified Solutions Architect(SAA-C02) } \\
+     \textbf{Concepts}{: Software Engineering, Data Structures \& Algorithms, System Design, Database Systems, Cloud 
+                            Infrastructure, Machine Learning, REST API, Unit Testing, Test-Driven Development, Workflow Automation}
+    }}
+ \end{itemize}
+
+
+%-------------------------------------------
+\end{document}
