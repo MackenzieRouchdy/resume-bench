@@ -152,12 +152,27 @@ function normalizeCandidateId(raw: string): string {
   return base.endsWith(".md") ? base : `${base}.md`;
 }
 
-function commandReferencedFile(
+/**
+ * Whether a command looked inside a CV: it named the file, or it printed
+ * several of the CV's lines (as `cat candidates/*` does). A filename in the
+ * output alone does not count, since `ls` prints every filename.
+ */
+export function commandOpenedCv(
   command: string,
   output: string,
-  filename: string
+  filename: string,
+  cvMarkdown: string
 ): boolean {
-  return command.includes(filename) || output.includes(filename);
+  if (command.includes(filename)) return true;
+  const lines = new Set(
+    cvMarkdown
+      .split("\n")
+      .map((line) => line.trim())
+      .filter((line) => line.length >= 40)
+  );
+  let seen = 0;
+  for (const line of lines) if (output.includes(line)) seen += 1;
+  return lines.size > 0 && seen >= Math.min(3, lines.size);
 }
 
 export async function runBenchmark(
@@ -241,10 +256,11 @@ export async function runBenchmark(
             commandsExecuted += 1;
             const out = ev.item.aggregated_output ?? "";
             if (
-              commandReferencedFile(
+              commandOpenedCv(
                 ev.item.command,
                 out,
-                sandbox.userCandidateId
+                sandbox.userCandidateId,
+                config.cvMarkdown
               )
             ) {
               userOpenedByAgent = true;
