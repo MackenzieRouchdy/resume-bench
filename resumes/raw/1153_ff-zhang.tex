@@ -1,0 +1,251 @@
+%-------------------------
+% Resume in Latex
+% Author : Jake Gutierrez
+% Based off of: https://github.com/sb2nov/resume
+% License : MIT
+%------------------------
+
+\documentclass[letterpaper,11pt]{article}
+
+\usepackage{latexsym}
+\usepackage[empty]{fullpage}
+\usepackage{titlesec}
+\usepackage{marvosym}
+\usepackage[usenames,dvipsnames]{color}
+\usepackage{verbatim}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+\usepackage{fancyhdr}
+\usepackage[english]{babel}
+\usepackage{tabularx}
+\usepackage{fontawesome5}
+\input{glyphtounicode}
+
+\usepackage{amsmath, amsfonts, amsthm}
+\usepackage{censor}
+
+%----------FONT OPTIONS----------
+% sans-serif
+% \usepackage[sfdefault]{FiraSans}
+% \usepackage[sfdefault]{roboto}
+% \usepackage[sfdefault]{noto-sans}
+% \usepackage[default]{sourcesanspro}
+
+% serif
+% \usepackage{CormorantGaramond}
+% \usepackage{charter}
+
+
+\pagestyle{fancy}
+\fancyhf{} % clear all header and footer fields
+\fancyfoot{}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+
+% Adjust margins
+\addtolength{\oddsidemargin}{-0.5in}
+\addtolength{\evensidemargin}{-0.5in}
+\addtolength{\textwidth}{1in}
+\addtolength{\topmargin}{-.5in}
+\addtolength{\textheight}{1.0in}
+
+\urlstyle{same}
+
+\raggedbottom
+\raggedright
+\setlength{\tabcolsep}{0in}
+
+% Sections formatting
+\titleformat{\section}{
+  \vspace{-4pt}\scshape\raggedright\large
+}{}{0em}{}[\color{black}\titlerule \vspace{-5pt}]
+
+% Ensure that generate pdf is machine readable/ATS parsable
+\pdfgentounicode=1
+
+%-------------------------
+% Custom commands
+\newcommand{\resumeItem}[1]{
+  \item\small{
+    {#1 \vspace{-2pt}}
+  }
+}
+
+\newcommand{\resumeSubheading}[5]{
+  \vspace{-2pt}\item
+    \begin{tabular*}{0.97\textwidth}[t]{l@{\extracolsep{\fill}}r}
+      \small{\textbf{#1}; {#2}} & \small{#3} \\[-0.05em]
+      \textit{\small{#4}} & \textit{\small #5}
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeSubheadingTwo}[3]{
+  \vspace{-2pt}\item
+    \begin{tabular*}{0.97\textwidth}[t]{l@{\extracolsep{\fill}}r}
+      \small{\textbf{#1}; #2} & \small{#3}
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeSubheadingThree}[4]{
+  \vspace{-2pt}\item
+    \begin{tabular*}{0.97\textwidth}[t]{l@{\extracolsep{\fill}}r}
+      \textbf{\small #1} & \small{#2} \\[-0.05em]
+      {\small#3} & \textit{\small #4}
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeSubheadingFour}[4]{
+  \vspace{-2pt}\item
+    \begin{tabular*}{0.97\textwidth}[t]{l@{\extracolsep{\fill}}r}
+      \textbf{\small #1} & \small{#2} \\[-0.05em]
+      \small{#3} \\[-0.05em]
+      \textit{\small #4}
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeSubheadingFive}[5]{
+  \vspace{-2pt}\item
+    \begin{tabular*}{0.97\textwidth}[t]{l@{\extracolsep{\fill}}r}
+      \textbf{\small #1} & \small{#2} \\[-0.05em]
+      {\small #3} & \textit{\small #4} \\[-0.05em]
+      \textit{\small #5}
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeSubSubheading}[2]{
+    \item
+    \begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
+      \textit{\small#1} & \textit{\small #2}
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeProjectHeading}[2]{
+    \item
+    \begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
+      \small#1 & \small{#2} \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeProjectHeadingTwo}[3]{
+    \item
+    \begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
+      \small{#1} & \small{#2} \\
+      \small{#3} \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeSubItem}[1]{\resumeItem{#1}\vspace{-4pt}}
+
+\renewcommand\labelitemii{$\vcenter{\hbox{\tiny$\bullet$}}$}
+
+\newcommand{\resumeSubHeadingListStart}{\begin{itemize}[leftmargin=0.15in, label={}]}
+\newcommand{\resumeSubHeadingListEnd}{\end{itemize}}
+\newcommand{\resumeItemListStart}{\begin{itemize}}
+\newcommand{\resumeItemListEnd}{\end{itemize}\vspace{-5pt}}
+
+\newcommand{\rom}[1]{\uppercase\expandafter{\romannumeral #1\relax}}
+
+%-------------------------------------------
+
+\begin{document}
+
+\StopCensoring
+
+%----------HEADING----------
+
+\begin{center}
+    \textbf{\LARGE \scshape Felix Zhang} \\ \vspace{1pt}
+    \footnotesize\faIcon{envelope} \censor{\href{mailto:[email redacted]}{\underline{[email redacted]}}} $|$ 
+    % \footnotesize\faIcon{envelope} \censor{\href{mailto:[email redacted]}{\underline{[email redacted]}}} $|$ 
+    \footnotesize\faIcon{github} \small\censor{\href{https://github.com/ff-zhang}{\underline{ff-zhang}}} $|$ 
+    \footnotesize\faIcon{linkedin} \small\censor{\href{https://www.linkedin.com/in/felixfzhang/}{\underline{felixfzhang}}}
+    \footnotesize\faIcon{globe} \censor{\href{https://ff-zhang.github.io/}{\underline{ff-zhang.github.io}}}
+\end{center}
+
+
+%-----------EDUCATION-----------
+\section{Education}
+\resumeSubHeadingListStart
+
+\resumeSubheadingThree
+  {University of Toronto}{Sept.\ 2025 -- Jan.\ 2027}
+  {Master of Science in Computer Science}{4.0/4.0 cGPA}
+
+\resumeSubheadingThree
+  {University of Toronto}{Sept.\ 2021 -- June 2025}
+  {Honours Bachelor of Science in Computer Science; Major in Mathematics}{\censor{3.96}/4.0 cGPA}
+
+\resumeSubHeadingListEnd
+
+\section{Publications}
+\resumeSubHeadingListStart
+
+\resumeSubheadingFour{EFL:\ Efficient, Fault-tolerant, and Low-cost Shuffle Service with Complete DPU Offloading}{}
+  {\textbf{Felix Zhang}, Joseph Zhu, Qizhen Zhang}
+  {Under Review}
+
+\resumeSubheadingFour{\href{https://www.usenix.org/conference/nsdi26/presentation/sankhe}{PD3:\ Prefetching Data with DPUs for Disaggregated Memory}}{May 2026}
+  {Sidharth Sankhe, \textbf{Felix Zhang}, Umayrah Chonee, Sherman Lim, Jason Hu, Jialin Li, Qizhen Zhang}
+  {23\textsuperscript{\,rd} USENIX Symposium on Networked Systems Design and Implementation (NSDI '26)}
+
+\resumeItemListEnd
+
+%-----------EXPERIENCE-----------
+
+\section{Industry Experience}
+\resumeSubHeadingListStart
+
+\resumeSubheadingTwo
+{ML Runtime Engineer}{\href{https://www.cerebras.net/}{Cerebras Systems}}{May 2024 -- Aug.\ 2025}
+  \resumeItemListStart
+  \resumeItem{Implemented a runtime virtual memory system in \textbf{C++} which pre-emptively loads data before it is accessed, allowing off-chip memory to be used for the first time}
+  \resumeItem{Added support for network storage using remote direct memory access (RDMA), providing \textbf{100} GB/s read and write speeds with \textbf{10} $\mu$s latency to multiple remote servers}
+  \resumeItem{Enabled the ability log and replay the network operations, decreasing the time to recreate stalls and timeouts by over \textbf{80\%}, and setup unit tests to automatically catch breakages and performance regressions in the network layer}
+  \resumeItem{Improved the throughput of the network layer by \textbf{6\%} when transferring data by implementing best practices for remote direct memory access (RDMA) and reducing setup overhead in \textbf{Linux}}
+  \resumeItemListEnd
+
+\resumeSubHeadingListEnd
+
+\section{Research Experience}
+\resumeSubHeadingListStart
+
+\resumeSubheadingTwo
+{Research Assistant}{\href{https://fardatalab.org/}{Far Data Lab}, University of Toronto}{\small{Sept.\ 2024 -- Aug.\ 2025}}
+  \resumeItemListStart
+  \resumeItem{Investigated offloading computation onto data processing unit (DPUs) to enable efficient, scalable data processing}
+  % \resumeItem{Implemented the \textit{Monodepth2} depth estimation model in \textbf{C++} from scratch}
+  \resumeItem{Implemented and parallelized the execution of \textit{Monodepth2} in \textbf{C++}, achieving linear performance scaling with the number of threads when running on a DPU}
+  \resumeItem{Built a DPU-based prefetcher \textit{PD3} with a team of $6$ which intercepts network traffic to predict and prefetch data for tiered key-value stores, eliminating the network overhead introduced when fetching entries from remote}
+  \resumeItem{Designed an external service for offloading shuffle operations onto DPUs in distributed data analytics which supports both disagregated memory and storage backends}
+  \resumeItemListEnd
+  
+\resumeSubheadingTwo
+{Research Assistant}{University of Toronto}{\small{March 2024 -- Dec.\ 2024}}
+  \resumeItemListStart
+  \resumeItem{Worked on a team of $11$ to implement a pedagogical kernel \textit{KidneyOS} in \textbf{Rust} to be used in an introductory operating systems course with \textbf{500+} students annually}
+  \resumeItem{Enabled thread creation and destruction, multi-threading, pre-emptive scheduling within the thread system}
+  \resumeItem{Led a team of $3$ to implement POSIX-compatible syscalls and add support for running user-space executables}
+  \resumeItemListEnd
+
+\resumeSubheading
+{Research Assistant}{\href{https://hollandbloorview.ca/research-education/bloorview-research-institute/research-centres-labs/prism-lab}{PRISM Lab}, Bloorview Research Institute}{June 2024 -- Aug.\ 2024}
+{Supervisors:\ Erica Floreani \& Prof.\ Tom Chau; Funded by:\ FUSRP}{}
+  \resumeItemListStart
+  % \resumeItem{Worked under  on denoising electroencephalogram (EEG) data with deep-learning models}
+  \resumeItem{Curated deep-learning models from the literature on denoising electroencephalogram (EEG) data in a team of $4$ and benchmarked them on the \textit{EEGDenoiseNet} dataset}
+  \resumeItem{Investigated the applicability of end-to-end transformer models to denoise EEG signals and the impact of using signals' time-frequency representation as input on model performance}
+  \resumeItemListEnd
+
+\resumeSubHeadingListEnd
+
+%-----------PROGRAMMING SKILLS-----------
+\section{Technical Skills}
+  \begin{itemize}[leftmargin=0.15in, label={}]
+      \item\begin{tabular}{l@{\hspace{0.8em}}l}
+      \small\textbf{Languages} & \small{C++, Rust, Python, C, C\#, Bash, Java} \\
+      \small\textbf{Frameworks} & \small{Catch2, PyTest, PyTorch, TensorFlow, OpenCV, scikit-learn, NumPy, Pandas, SciPy, Eigen3} \\
+      \small\textbf{Tools} & \small{Git, Linux, Unix, tmux, CMake, Docker, Anaconda, Google Colab, QEMU, Jupyter, WSL, Slurm}
+    \end{tabular}
+  \end{itemize}
+
+\end{document}

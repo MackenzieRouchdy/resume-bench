@@ -1,0 +1,176 @@
+%-------------------------
+% Resume - Srinivas Mekala
+%-------------------------
+\documentclass[letterpaper,10.5pt]{article}
+
+\usepackage{latexsym}
+\usepackage[empty]{fullpage}
+\usepackage{titlesec}
+\usepackage{marvosym}
+\usepackage[usenames,dvipsnames]{color}
+\usepackage{verbatim}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+\usepackage{fancyhdr}
+\usepackage[english]{babel}
+\usepackage{tabularx}
+\usepackage{xcolor}
+\input{glyphtounicode}
+
+\pagestyle{fancy}
+\fancyhf{}
+\fancyfoot{}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+
+% Adjust margins
+\addtolength{\oddsidemargin}{-0.55in}
+\addtolength{\evensidemargin}{-0.55in}
+\addtolength{\textwidth}{1.1in}
+\addtolength{\topmargin}{-.65in}
+\addtolength{\textheight}{1.3in}
+
+\urlstyle{same}
+\raggedbottom
+\raggedright
+\setlength{\tabcolsep}{0in}
+
+% Section formatting
+\titleformat{\section}{
+  \vspace{-4pt}\scshape\raggedright\large
+}{}{0em}{}[\color{black}\titlerule \vspace{-5pt}]
+
+\pdfgentounicode=1
+
+%-------------------------
+% Custom commands
+\newcommand{\resumeItem}[1]{
+  \item\small{#1 \vspace{-2pt}}
+}
+
+\newcommand{\resumeSubheading}[4]{
+  \vspace{-2pt}\item
+    \begin{tabular*}{0.97\textwidth}[t]{l@{\extracolsep{\fill}}r}
+      \textbf{#1} & #2 \\
+      \textit{\small#3} & \textit{\small #4} \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeProjectHeading}[2]{
+    \item
+    \begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
+      \small#1 & #2 \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeSubHeadingListStart}{\begin{itemize}[leftmargin=0.15in, label={}]}
+\newcommand{\resumeSubHeadingListEnd}{\end{itemize}}
+\newcommand{\resumeItemListStart}{\begin{itemize}[leftmargin=0.2in]}
+\newcommand{\resumeItemListEnd}{\end{itemize}\vspace{-5pt}}
+
+%-------------------------------------------
+\begin{document}
+
+%---------- HEADING ----------
+\begin{center}
+    {\LARGE \scshape Srinivas Mekala} \\ \vspace{3pt}
+    \small Albany, NY $|$
+    \href{tel:[phone redacted]}{[phone redacted]} $|$
+    \href{mailto:[email redacted]}{[email redacted]} $|$
+    \href{https://srinivas-mekala.netlify.app}{srinivas-mekala.netlify.app} \\[2pt]
+    \href{https://linkedin.com/in/sri-nivas1227}{linkedin.com/in/sri-nivas1227} $|$
+    \href{https://github.com/sri-nivas1227}{github.com/sri-nivas1227}
+\end{center}
+
+%---------- SUMMARY ----------
+\section{Summary}
+\small{
+Full-stack software engineer with 2+ years of professional experience building scalable web applications and backend systems across fintech, health tech, and research domains. Proven track record of shipping production-grade features, leading refactoring initiatives, and modernizing legacy infrastructure. Skilled in leveraging AI-assisted development workflows (GitHub Copilot, Claude Code) to accelerate delivery without compromising code quality or security. Pursuing M.S. in Computer Science at University at Albany (May 2026).
+}
+
+%---------- EDUCATION ----------
+\section{Education}
+  \resumeSubHeadingListStart
+
+    \resumeSubheading
+      {University at Albany, SUNY}{Albany, NY}
+      {Master of Science in Computer Science $|$ GPA: 3.67/4.0}{Jan 2025 -- May 2026}
+
+  \resumeSubHeadingListEnd
+
+%---------- EXPERIENCE ----------
+\section{Experience}
+  \resumeSubHeadingListStart
+
+    \resumeSubheading
+      {Center for Human Services Research, SUNY RF}{Albany, NY}
+      {Programmer Analyst Intern}{Jun 2025 -- Present}
+      \resumeItemListStart
+        \resumeItem{Leading migration of a 20+ year-old ASP.NET WebForms monolith to a modern \textbf{.NET Core} RESTful API, serving \textbf{38+ sites} across the Healthy Families New York (HFNY) state initiative.}
+        \resumeItem{Architected \textbf{EF Core}-based services to modernize longitudinal data tracking for \textbf{5,000+ high-need families}, ensuring compliance with state-regulated data integrity requirements.}
+        \resumeItem{Maintained production systems with \textbf{24/7 uptime} while delivering incremental modernization on a complex, multi-site regulated health platform without disrupting active workflows.}
+        \resumeItem{Accelerated delivery using \textbf{AI-assisted development} (GitHub Copilot, Claude Code) for boilerplate generation, test writing, and code reviews — while enforcing security validation and architectural standards to ensure production-safe output.}
+      \resumeItemListEnd
+
+    \resumeSubheading
+      {OneAssure}{Bengaluru, India}
+      {Software Engineer}{Jul 2023 -- Jun 2024}
+      \resumeItemListStart
+        \resumeItem{\textbf{Promoted from intern to full-time SDE within 2 months} based on delivery quality and technical adaptability in a fast-paced insurtech startup.}
+        \resumeItem{Integrated \textbf{3+ major insurance provider APIs} into the aggregator platform, coordinating cross-functional stakeholders to ensure reliable, seamless data flow.}
+        \resumeItem{Spearheaded a codebase refactoring initiative that eliminated \textbf{80\% of redundant code}, establishing best practices that significantly improved long-term maintainability.}
+        \resumeItem{Built and maintained full-stack features across \textbf{FastAPI, Next.js, React, and Redux}, shipping production features across frontend and backend within agile sprint cycles.}
+      \resumeItemListEnd
+
+    \resumeSubheading
+      {Kalakumbh}{Remote, India}
+      {Software Developer Intern}{Feb 2023 -- Jul 2023}
+      \resumeItemListStart
+        \resumeItem{Designed and built the backend foundation from scratch for a startup mobile app using \textbf{Flask and MongoDB}, enabling core product functionality within a high-velocity early-stage team.}
+        \resumeItem{Engineered a real-time bidirectional chat system using \textbf{Socket.IO}, driving it from research to production and eliminating a key technical bottleneck blocking the app's public launch.}
+        \resumeItem{Contributed across the full stack using \textbf{React.js} for frontend features, rapidly iterating on product requirements in a zero-to-one startup environment.}
+      \resumeItemListEnd
+
+  \resumeSubHeadingListEnd
+
+%---------- PROJECTS ----------
+\section{Projects}
+  \resumeSubHeadingListStart
+
+    \resumeProjectHeading
+      {\textbf{Personal HomeServer \& Private Cloud} $|$ \emph{Ubuntu Server, Docker, Nginx, Cloudflare, Samba, DHCP/DNS} $|$ \href{https://www.linkedin.com/posts/sri-nivas1227_homeserver-shell-homelab-activity-7427714309562056704-3utd}{\underline{Preview Link}}}{}
+      \resumeItemListStart
+        \resumeItem{Self-hosted private cloud and NAS on a Linux server with \textbf{10+ containerized services}; implemented zero-trust remote access via Nginx and Cloudflare Tunnels — encrypted, no open ports.}
+      \resumeItemListEnd
+
+    \resumeProjectHeading
+      {\textbf{LinkHub} $|$ \emph{Next.js, Flask, MongoDB, JWT, TailwindCSS, Docker} $|$ \href{https://linkhub.srinivasmekala.dev}{\underline{Preview Link}}}{}
+      \resumeItemListStart
+        \resumeItem{Full-stack URL management platform with JWT auth, real-time data fetching, and mobile-first UI; fully containerized with Docker for consistent cross-environment deployments.}
+      \resumeItemListEnd
+
+    \resumeProjectHeading
+      {\textbf{Job Application Tracker} $|$ \emph{Next.js, Docker}}{}
+      \resumeItemListStart
+        \resumeItem{Built a full-featured job pipeline management tool with real-time status tracking and deadline monitoring, solving a tangible workflow problem with a clean, intuitive dashboard UI.}
+        \resumeItem{Containerized with \textbf{Docker} to ensure environment parity across development and production, enabling one-command deployment and seamless updates.}
+      \resumeItemListEnd
+
+  \resumeSubHeadingListEnd
+
+%---------- SKILLS ----------
+\section{Technical Skills}
+ \begin{itemize}[leftmargin=0.15in, label={}]
+    \small{\item{
+     \textbf{Languages}{: Python, JavaScript, TypeScript, C\#, SQL, Java, C} \\
+     \textbf{Frontend}{: React.js, Next.js, Redux, TailwindCSS, HTML/CSS} \\
+     \textbf{Backend}{: Node.js, FastAPI, Flask, .NET Core, ASP.NET, REST APIs, Socket.IO} \\
+     \textbf{Databases}{: PostgreSQL, SQL Server, MongoDB, Redis} \\
+     \textbf{Cloud \& DevOps}{: AWS, Azure, Docker, Kubernetes, CI/CD, GitHub Actions, Jenkins, Nginx} \\
+     \textbf{Tools \& Methods}{: Git, Linux, Bash, Agile, Scrum, Jira, Confluence, SDLC, OOP} \\
+     \textbf{AI \& Productivity}{: GitHub Copilot, Claude Code, Prompt Engineering, AI-assisted Code Review}
+    }}
+ \end{itemize}
+
+%-------------------------------------------
+\end{document}

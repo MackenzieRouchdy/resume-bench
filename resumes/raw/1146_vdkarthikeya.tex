@@ -1,0 +1,225 @@
+%-------------------------
+% Resume in Latex
+% Author : Jake Gutierrez
+% Based off of: https://github.com/sb2nov/resume
+% License : MIT
+%------------------------
+
+\documentclass[letterpaper,11pt]{article}
+
+\usepackage{latexsym}
+\usepackage{graphicx}
+\usepackage[empty]{fullpage}
+\usepackage{titlesec}
+\usepackage{marvosym}
+\usepackage[usenames,dvipsnames]{color}
+\usepackage{verbatim}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+\usepackage{fancyhdr}
+\usepackage[english]{babel}
+\usepackage{tabularx}
+\usepackage{fontawesome5}
+\usepackage{multicol}
+\usepackage{ulem}
+\normalem  % prevents ulem from changing \emph behavior
+\setlength{\multicolsep}{-3.0pt}
+\setlength{\columnsep}{-1pt}
+\input{glyphtounicode}
+
+\pagestyle{fancy}
+\fancyhf{}
+\fancyfoot{}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+
+\addtolength{\oddsidemargin}{-0.5in}
+\addtolength{\evensidemargin}{-0.4in}
+\addtolength{\textwidth}{0.99in}
+\addtolength{\topmargin}{-0.723in}
+\addtolength{\textheight}{0.983in}
+
+\urlstyle{same}
+\raggedbottom
+\raggedright
+\setlength{\tabcolsep}{0in}
+
+\titleformat{\section}{
+  \vspace{-4pt}\scshape\raggedright\large
+}{}{0em}{}[\color{black}\titlerule \vspace{-5pt}]
+
+\pdfgentounicode=1
+
+%-------------------------
+% Custom commands
+\newcommand{\resumeItem}[1]{%
+  \item\small{{#1\vspace{-2pt}}}%
+}
+
+\newcommand{\classesList}[4]{%
+  \item\small{{#1 #2 #3 #4\vspace{-2pt}}}%
+}
+
+\newcommand{\resumeSubheading}[4]{
+  \vspace{-2pt}\item
+    \begin{tabular*}{0.97\textwidth}[t]{l@{\extracolsep{\fill}}r}
+      \textbf{#1} & #2 \\
+      \textit{\small#3} & \textit{\small #4} \\
+    \end{tabular*}\vspace{-4.5pt}
+}
+
+\newcommand{\resumeCompactHeading}[4]{
+  \vspace{-2pt}\item
+    \begin{tabular*}{0.97\textwidth}[t]{l@{\extracolsep{\fill}}r}
+      \textbf{#1} & #4 \\
+      \textit{\small #2} & \textit{\small #3} \\
+    \end{tabular*}\vspace{-4.5pt}
+}
+
+\newcommand{\resumeLeadHeading}[4]{
+  \vspace{-2pt}\item
+    \begin{tabular*}{0.97\textwidth}[t]{l@{\extracolsep{\fill}}r}
+      \textbf{#1} & #4 \\
+      \textit{\small #2} & \textit{\small #3} \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeSubSubheading}[2]{
+    \item
+    \begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
+      \textit{\small#1} & \textit{\small #2} \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+% Project heading: title | tools ... GitHub always stays on ONE line. If it would overflow, it is
+% scaled down just enough to fit (and the build logs HEADING-SCALED so the tailor can shorten the tools).
+\newcommand{\resumeProjectHeading}[1]{
+    \item\small{%
+      \setbox0\hbox{\def\hfill{\hspace{1.5em}}#1}%
+      \ifdim\wd0>\linewidth
+        \typeout{HEADING-SCALED}%
+        \noindent\resizebox{\linewidth}{!}{\unhbox0}%
+      \else
+        #1%
+      \fi%
+      \vspace{-3pt}}%
+}
+
+\newcommand{\lk}{\,{\scriptsize$\nearrow$}}
+\newcommand{\resumeSubItem}[1]{\resumeItem{#1}\vspace{-4pt}}
+
+\renewcommand\labelitemii{$\vcenter{\hbox{\tiny$\bullet$}}$}
+
+\newcommand{\resumeSubHeadingListStart}{\begin{itemize}[leftmargin=0.15in, label={}]}
+\newcommand{\resumeSubHeadingListEnd}{\end{itemize}}
+\newcommand{\resumeItemListStart}{\begin{itemize}[itemsep=2pt, topsep=1pt]}
+\newcommand{\resumeItemListEnd}{\end{itemize}\vspace{-4pt}}
+
+%-------------------------------------------
+%%%%%%  RESUME STARTS HERE  %%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+\begin{document}
+
+%----------HEADING----------
+\begin{center}
+    \textbf{\Huge \scshape Dhana Karthikeya\kern-0.14em\ Ventrapragada} \\ \vspace{1pt}
+        \footnotesize
+    [phone redacted] $|$
+    \href{mailto:[email redacted]}{\uline{[email redacted]}} $|$
+    \href{https://www.linkedin.com/in/vdkarthikeya/}{\uline{linkedin.com/in/vdkarthikeya}} $|$
+    \href{https://github.com/vdkarthikeya}{\uline{github.com/vdkarthikeya}} $|$
+    \href{https://vdkarthikeya.github.io}{\uline{vdkarthikeya.github.io}}
+    \vspace{-1pt}
+\end{center}
+
+%-----------EDUCATION-----------
+\section{Education}
+\resumeSubHeadingListStart
+
+\resumeSubheading
+{University of California, Berkeley}{Expected Dec 2027}
+{B.A. in Data Science, Conc. in Applied Mathematics \;$|$\; GPA: 3.85/4.00}{Berkeley, CA}
+
+\resumeItemListStart
+\resumeItem{Relevant Coursework: Foundations of Data Science, Principles \& Techniques of Data Science, Probability for Data Science, Introduction to Machine Learning, Data Engineering, Optimization Models in Engineering}
+\resumeItemListEnd
+
+\resumeSubHeadingListEnd
+\vspace{-14pt}
+
+%-----------EXPERIENCE-----------
+\section{Experience}
+  \resumeSubHeadingListStart
+
+    \resumeCompactHeading
+        {IDX Exchange}{Data Science Intern}{Remote}{Jun 2026 - Aug 2026}
+        \resumeItemListStart
+            \resumeItem{Developed a machine learning model that predicts California home sale prices, typically within 8.6\% of the actual price, using 71K single-family sales cleaned from 143K raw records.}
+            \resumeItem{Benchmarked four model types and selected a tuned XGBoost (R\textsuperscript{2} of 0.88), finding that deeper trees improved accuracy more than a lower learning rate.}
+            \resumeItem{Resolved a data leakage bug that had invalidated early results, and nearly halved a simpler model's error (from 29\% to 15\%) by engineering a school district feature.}
+            \resumeItem{Found weak spots by price band: luxury homes (13\% error vs. 6.5\% mid-priced) and low-sales towns.}
+        \resumeItemListEnd
+
+    \resumeCompactHeading
+        {Guang Labs}{Engineering Intern}{Remote}{May 2026 - Aug 2026}
+        \resumeItemListStart
+             \resumeItem{Engineered a service for an AI video startup that classifies videos and images by type (sports, gaming, talking) using Gemini, retrying uncertain or malformed responses on different clips, up to 10 attempts.}
+             \resumeItem{Built an asynchronous submit-and-poll API that processes long videos in the background, so users get a job ID right away instead of waiting.}
+             \resumeItem{Stored each label, confidence score, and reasoning in a PostgreSQL table for auditing, backed by 86 tests.}
+             \resumeItem{Developed an in-app notification bell with 6 notification types that alerts users when their video finishes processing or fails.}
+        \resumeItemListEnd
+
+        \resumeCompactHeading
+            {UC Berkeley College of Computing, Data Science, and Society}{Undergraduate Course Staff, DATA C8}{Berkeley, CA}{Spring 2027}
+        \resumeItemListStart
+            \resumeItem{Course staff (UCS1) for Spring 2027 under Professors John DeNero and Ramesh Sridharan.}
+        \resumeItemListEnd
+
+        \resumeCompactHeading
+            {UC Berkeley Electrical Engineering and Computer Sciences}{Undergraduate Course Staff, CS 61A}{Berkeley, CA}{Jun 2026 - Aug 2026}
+        \resumeItemListStart
+            \resumeItem{Taught 4 weekly exam-prep sections in Python, Scheme, and SQL, reinforcing data structures like linked lists, trees, lists, and dictionaries, held office hours, and helped write midterm and final questions.}
+        \resumeItemListEnd
+
+  \resumeSubHeadingListEnd
+\vspace{-12pt}
+
+%-----------PROJECTS-----------
+\section{Projects}
+    \vspace{0pt}
+    \resumeSubHeadingListStart
+        \resumeProjectHeading
+            {\textbf{Climate Change Hypothesis Testing} $|$ \emph{Python, NumPy, Matplotlib} \hfill \href{https://github.com/vdkarthikeya/climate-analysis}{\uline{GitHub}}}
+        \resumeItemListStart
+            \resumeItem{Ran an A/B test (permutation test, 5,000 simulations) to check whether drought years were truly drier than other years, rejecting chance at the 5\% level (p = 0.026).}
+            \resumeItem{Built 99\% bootstrap confidence intervals (5,000 resamples) for monthly max temperatures, finding 9 of 12 months significantly hotter in 2019-2021 than in 1900-1960.}
+            \resumeItem{Flagged the multiple-testing risk of running 12 tests at once at a 1\% cutoff.}
+        \resumeItemListEnd
+        \vspace{2pt}
+
+        \resumeProjectHeading
+            {\textbf{LLM Arena Leaderboard} $|$ \emph{Python, scikit-learn, pandas, Plotly}}
+        \resumeItemListStart
+            \resumeItem{Ranked the top 20 LLMs from about 26K human-preference battles by fitting a Bradley-Terry model (logistic regression) and comparing it to raw win rates on held-out battles.}
+            \resumeItem{Bootstrapped 200 resamples for confidence intervals on each model's rank, and grouped prompts into topics with LSA and K-Means to compare leaderboards by topic.}
+        \resumeItemListEnd
+        \vspace{2pt}
+
+
+    \resumeSubHeadingListEnd
+\vspace{-12pt}
+
+
+%-----------TECHNICAL SKILLS-----------
+\section{Technical Skills}
+ \begin{itemize}[leftmargin=0.15in, label={}, itemsep=3pt]
+    \small{\item{
+     \textbf{Languages}{: Python, SQL, Java, TypeScript} \\[2pt]
+     \textbf{Statistics \& ML}{: A/B Testing, Hypothesis Testing, Bootstrapping, scikit-learn, XGBoost, PyTorch, Cross-Validation} \\[2pt]
+     \textbf{Data}{: pandas, NumPy, Matplotlib, seaborn, PostgreSQL (query plans, indexing), Plotly, Feature Engineering, Jupyter} \\[2pt]
+     \textbf{Engineering}{: FastAPI, React, Supabase, Claude API, REST APIs, AWS S3, pytest, Git}
+    }}
+ \end{itemize}
+ \vspace{-15pt}
+
+\end{document}

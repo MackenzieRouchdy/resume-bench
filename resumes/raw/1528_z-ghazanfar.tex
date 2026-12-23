@@ -1,0 +1,190 @@
+\documentclass[letterpaper,10pt]{article}
+\sloppy
+\usepackage{latexsym}
+\usepackage[empty]{fullpage}
+\usepackage{titlesec}
+\usepackage{marvosym}
+\usepackage{multicol}
+\usepackage[usenames,dvipsnames]{color}
+\usepackage{verbatim}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+\usepackage{fancyhdr}
+\usepackage[english]{babel}
+\usepackage[top=0.37in, bottom=0.5in, left=0.4in, right=0.4in]{geometry}
+\usepackage{tabularx}
+\usepackage{fontawesome5}
+\input{glyphtounicode}
+
+\pagestyle{fancy}
+\fancyhf{}
+\fancyfoot{}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+
+\urlstyle{same}
+\raggedbottom
+\raggedright
+\setlength{\tabcolsep}{0in}
+
+\titleformat{\section}{
+\vspace{-4pt}\scshape\raggedright\large
+}{}{0em}{}[\color{black}\titlerule \vspace{-5pt}]
+
+\pdfgentounicode=1
+
+\newcommand{\resumeItem}[1]{\item\small{{#1 \vspace{-2pt}}}}
+\newcommand{\resumeItemListEnd}{\end{itemize}\vspace{-6pt}}
+
+\newcommand{\resumeSubheading}[4]{
+  \vspace{-2pt}\item
+    \begin{tabular*}{0.97\textwidth}[t]{l@{\extracolsep{\fill}}r}
+      \textbf{#1} & #2 \\
+      \textit{\small#3} & \textit{\small #4} \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeSubSubSubheading}[3]{
+  \vspace{-2pt}\item
+    \begin{tabular*}{0.97\textwidth}[t]{l@{\extracolsep{\fill}}r}
+      \textbf{#1} & #2 \\
+      \textit{\small#3} \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeProjectHeading}[2]{
+  \item
+    \begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
+      \small#1 & #2 \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeSubItem}[1]{\resumeItem{#1}\vspace{-4pt}}
+\renewcommand\labelitemii{$\vcenter{\hbox{\tiny$\bullet$}}$}
+\newcommand{\resumeSubHeadingListStart}{\begin{itemize}[leftmargin=0.15in, label={}]}
+\newcommand{\resumeSubHeadingListEnd}{\end{itemize}}
+\newcommand{\resumeItemListStart}{\begin{itemize}[itemsep=0pt, topsep=3pt, parsep=0pt]}
+
+\begin{document}
+
+\begin{center}
+    \textbf{\Huge \scshape Zain Ghazanfar} \\ \vspace{1pt}
+    \small U.S. Citizen $|$
+    \small Atlanta, GA $|$
+    \small [phone redacted] $|$ \href{mailto:[email redacted]}{\small{[email redacted]}} $|$
+    \href{https://zainghazanfar.me}{\small \faGlobe\ zainghazanfar.me} $|$
+    \href{https://github.com/z-ghazanfar}{\small \faGithub\ z-ghazanfar} $|$
+    \href{https://linkedin.com/in/zainghazanfar}{\small \faLinkedin\ zainghazanfar}
+\end{center}
+
+\section{Education}
+  \resumeSubHeadingListStart
+    \resumeSubheading
+      {Georgia Institute of Technology}{Aug 2023 -- May 2026}
+			{B.S. in Computer Science; Minor in Financial Technology}{Atlanta, GA}
+
+			\smallskip 
+      \smallskip
+
+			\small
+      \begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
+      \textbf{Awards:} Zell Miller Scholarship, Faculty Honors, Dean's List \textbar \space \textbf{GPA:} 3.96/4.0 \\
+      \textbf{Relevant Coursework:} Machine Learning, Artificial Intelligence, Design \& Analysis of Algorithms, Data Structures \& Algorithms, \\
+      \quad Systems \& Networks, Probability \& Statistics, Applied Combinatorics, Perception \& Robotics
+      \end{tabular*}\vspace{-7pt}
+  \resumeSubHeadingListEnd
+
+% \section{Education}
+%   \resumeSubHeadingListStart
+%     \resumeSubheading
+%       {Georgia Institute of Technology}{Expected Dec 2026}
+%       {B.S. in Computer Science; Minors in Financial Technology \& Business Leadership}{Atlanta, GA}
+%       \smallskip 
+%       \small
+%       \begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
+%         \textit{Relevant Coursework:} Data Structures \& Algorithms, Object-Oriented Principles, Intro to AI, Computer Systems \& Networks, \\
+%         \quad Algorithms Design \& Analysis (CS 3510), Design \& Analysis of Algorithms (CS 4641/4646), Machine Learning, Reinforcement Learning, \\
+%         \quad Computer Organization \& Programming (CS 2200), Database Systems (CS 4400 or equivalent), Software Architecture \& Design, \\
+%         \quad Probability \& Statistics (ISYE 3770), Linear Algebra (MATH 3012), ECE 2031 (Digital Design), MGT 3101/4074/4067 (Business Leadership/FinTech electives) \\
+%         \textit{Awards:} Zell Miller Scholarship, Dean's List \quad | \quad \textit{GPA:} 3.94/4.0 \\
+%       \end{tabular*}\vspace{-7pt}
+%   \resumeSubHeadingListEnd
+% \resumeItemListEnd
+
+% \begin{comment}
+% \section{Education}
+% \resumeSubHeadingListStart
+% \resumeSubheading
+% {Georgia Institute of Technology}{Atlanta, GA}
+% {B.S. Computer Science, College of Computing | GPA: $4.00$, Dean's List}{\textit{Expected May 2026}}
+% \resumeSubHeadingListEnd
+% \resumeItem{\qquad \textbf{Concentration}: Devices \& Intelligence}
+% \resumeItem{\qquad \textbf{Relevant Coursework:} Data Structures \& Algorithms, Design \& Analysis of Algorithms, Discrete Mathematics, \\\qquad Introduction to AI, Object-Oriented Principles, Perception \& Robotics, Computer Systems \& Networks}
+% \end{comment}
+
+\section{Experience}
+\resumeSubHeadingListStart
+
+  \resumeSubSubSubheading
+  {Software Engineer -- Data Platform}{Jul 2026 -- Present}
+  {Arrowstreet Capital}
+
+  \resumeSubheading
+  {Machine Learning Engineer \& Co-Founder}{Jan 2024 -- Feb 2026}
+  {Zaphor Solutions}{Alpharetta, GA}
+  \resumeItemListStart
+    \resumeItem{Built scalable ML pipelines in \textbf{Python} using \textbf{Pandas} and \textbf{PostgreSQL} for real-time inventory tracking, sales trend analysis, and dynamic pricing optimization across 70+ SKUs, scaling revenue to over \$200K.}
+    \resumeItem{Developed and deployed time-series forecasting models (ARIMA, Prophet) and demand prediction algorithms to automate inventory management and reorder logic, maintaining a 95\% in-stock rate.}
+    \resumeItem{Applied reinforcement learning and statistical optimization to ad bidding and pricing, improving conversion rates by 20\% \\and reducing Advertising Cost of Sales (ACoS).}
+  \resumeItemListEnd
+
+  \resumeSubheading
+  {Software Engineer Intern – Research Systems}{June 2025 -- Aug 2025}
+  {Arrowstreet Capital}{Boston, MA}
+  \resumeItemListStart
+    \resumeItem{Engineered an access-control and provisioning layer on top of \textbf{Prefect} across research compute clusters, streamlining \\ onboarding of research workflows and minimizing downtime in mission-critical pipelines.}
+    \resumeItem{Developed an asynchronous \textbf{Python} client (asyncio, aiohttp) to synchronize Active Directory group states with Prefect APIs, enabling dynamic membership updates at scale with auditable dry-run simulation and real-time logging in GitLab UI.}
+    \resumeItem{Deployed containerized pipelines in \textbf{GitLab CI/CD} to orchestrate pre–market access validations across environments, \\ensuring consistent states before trading workflows launched and reducing operational risk.}
+    \resumeItem{Partnered with research, development, and infrastructure teams to optimize the automation layer for scalability and fault tolerance, ensuring seamless execution of trading and simulation pipelines.}
+  \resumeItemListEnd
+
+  \resumeSubheading
+  {Machine Learning Researcher}{Jul 2024 -- Dec 2025}
+  {Georgia Institute of Technology, ACT Lab}{Atlanta, GA}
+  \resumeItemListStart
+    \resumeItem{Implemented and trained deep reinforcement learning agents in \textbf{PyTorch}, leveraging CNNs and Transformers for feature extraction and \textbf{DQNs} for policy optimization, improving trajectory prediction accuracy by 12\% and reducing training convergence time by 18\%.}
+    \resumeItem{Led a subteam of 3 in refining architectures and conducting ablation studies, achieving a 15\% gain in control stability and demonstrating robustness across varied traffic and lane-change scenarios.}
+    \resumeItem{Automated high-fidelity training/evaluation pipelines in \textbf{CARLA} for large-scale simulations (500k+ frames), enabling reproducible benchmarking and accelerating experimentation throughput by 30\%.}
+  \resumeItemListEnd
+
+  \resumeSubSubSubheading
+  {Software Engineer Consultant}{Dec 2022 -- May 2024}
+  {Endor Media}
+  \resumeItemListStart
+    \resumeItem{Engineered \textbf{Python}-based automation pipelines for lead scoring and client outreach, integrating OpenAI GPT-3.5 Turbo and embedding models via API for classification and semantic scoring, reducing manual qualification workload by 40\%.}    
+    \resumeItem{Built data pipelines to ingest and normalize GoHighLevel API streams, integrating with a React-based UI and Node.js services to deliver real-time visibility into campaign KPIs and sales performance.}  
+  \resumeItemListEnd
+
+  \resumeSubheading
+  {Applied Data Science Researcher}{Jan 2023 -- May 2023}
+  {Georgia Institute of Technology, SMART Lab}{Atlanta, GA}
+  \resumeItemListStart
+    \resumeItem{Automated data analysis workflows for PZT thin-film experiments in \textbf{Python} using pandas and numpy, reducing manual processing time by 35\% and enabling reproducible statistical modeling.}
+    \resumeItem{Developed visualization pipelines in \textbf{Matplotlib/Seaborn} to evaluate switching dynamics, improving interpretability of experimental results for publication and presentation.}
+    \resumeItem{Engineered preprocessing and classification routines for 10k+ \textbf{GIWAXS} measurements, applying k-means clustering and statistical analysis to extract structured features for downstream predictive modeling.}
+  \resumeItemListEnd
+
+\resumeSubHeadingListEnd
+
+\section{Awards and Achievements}
+\resumeSubHeadingListStart
+\resumeProjectHeading{\textbf{Eagle Scout}}{Jun 2023}
+\resumeProjectHeading{\textbf{National Merit Semifinalist}}{Sep 2022}
+\resumeSubHeadingListEnd
+
+\section{Skills}
+\noindent \textbf{Languages:} Python, C++, Java, R, SQL/PostgreSQL, JavaScript/TypeScript, Go, Swift, Assembly, HTML/CSS, LaTeX \\
+\noindent \textbf{Frameworks \& Tools:} NumPy, Pandas, scikit-learn, TensorFlow, PyTorch, Jupyter, Matplotlib/Seaborn, Prefect, Docker/Kubernetes, Terraform, AWS, Git/GitLab CI/CD, FastAPI/Flask, React/Node.js \\
+\noindent \textbf{Concepts:} Reinforcement Learning, Time Series Forecasting, Predictive Modeling, Market Data Processing, Backtesting, Concurrency, Distributed \& Cloud Computing, High-Performance Computing, Natural Language Processing (NLP)
+
+\end{document}

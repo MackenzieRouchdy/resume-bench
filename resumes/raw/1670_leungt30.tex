@@ -1,0 +1,343 @@
+%-------------------------
+% Resume in Latex
+% Author : Jake Gutierrez
+% Based off of: https://github.com/sb2nov/resume
+% License : MIT
+%------------------------
+
+\documentclass[letterpaper,11pt]{article}
+
+\usepackage{latexsym}
+\usepackage[empty]{fullpage}
+\usepackage{titlesec}
+\usepackage{marvosym}
+\usepackage[usenames,dvipsnames]{color}
+\usepackage{verbatim}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+\usepackage{fancyhdr}
+\usepackage[english]{babel}
+\usepackage{tabularx}
+\input{glyphtounicode}
+
+
+%----------FONT OPTIONS----------
+% sans-serif
+% \usepackage[sfdefault]{FiraSans}
+% \usepackage[sfdefault]{roboto}
+% \usepackage[sfdefault]{noto-sans}
+% \usepackage[default]{sourcesanspro}
+
+% serif
+% \usepackage{CormorantGaramond}
+% \usepackage{charter}
+
+
+\pagestyle{fancy}
+\fancyhf{} % clear all header and footer fields
+\fancyfoot{}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+
+% Adjust margins
+\addtolength{\oddsidemargin}{-0.5in}
+\addtolength{\evensidemargin}{-0.5in}
+\addtolength{\textwidth}{1in}
+\addtolength{\topmargin}{-.5in}
+\addtolength{\textheight}{1.0in}
+
+\urlstyle{same}
+
+\raggedbottom
+\raggedright
+\setlength{\tabcolsep}{0in}
+
+% Sections formatting
+\titleformat{\section}{
+  \vspace{-4pt}\scshape\raggedright\large
+}{}{0em}{}[\color{black}\titlerule \vspace{-5pt}]
+
+% Ensure that generate pdf is machine readable/ATS parsable
+\pdfgentounicode=1
+
+%-------------------------
+% Custom commands
+\newcommand{\resumeItem}[1]{
+  \item\small{
+    {#1 \vspace{-2pt}}
+  }
+}
+
+\newcommand{\resumeSubheading}[4]{
+  \vspace{-2pt}\item
+    \begin{tabular*}{0.97\textwidth}[t]{l@{\extracolsep{\fill}}r}
+      \textbf{#1} & #2 \\
+      \textit{\small#3} & \textit{\small #4} \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeSubSubheading}[2]{
+    \item
+    \begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
+      \textit{\small#1} & \textit{\small #2} \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeProjectHeading}[2]{
+    \item
+    \begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
+      \small#1 & #2 \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeSubItem}[1]{\resumeItem{#1}\vspace{-4pt}}
+
+\renewcommand\labelitemii{$\vcenter{\hbox{\tiny$\bullet$}}$}
+
+\newcommand{\resumeSubHeadingListStart}{\begin{itemize}[leftmargin=0.15in, label={}]}
+\newcommand{\resumeSubHeadingListEnd}{\end{itemize}}
+\newcommand{\resumeItemListStart}{\begin{itemize}}
+\newcommand{\resumeItemListEnd}{\end{itemize}\vspace{-5pt}}
+
+%-------------------------------------------
+%%%%%%  RESUME STARTS HERE  %%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+
+\begin{document}
+
+%----------HEADING----------
+% \begin{tabular*}{\textwidth}{l@{\extracolsep{\fill}}r}
+%   \textbf{\href{http://sourabhbajaj.com/}{\Large Sourabh Bajaj}} & Email : \href{mailto:[email redacted]}{[email redacted]}\\
+%   \href{http://sourabhbajaj.com/}{http://www.sourabhbajaj.com} & Mobile : [phone redacted] \\
+% \end{tabular*}
+
+\begin{center}
+    \textbf{\Huge \scshape Timothy Leung} \\ \vspace{1pt}
+    \small [phone redacted] $|$ \href{mailto:[email redacted]}{\underline{[email redacted]}} $|$ 
+    \href{https://www.linkedin.com/in/timothy-leung-002831232/}{\underline{https://www.linkedin.com/in/timothy-leung-002831232/}} $|$
+    \href{https://github.com/leungt30}{\underline{https://github.com/leungt30}} $|$
+    \href{https://timothy-leung.vercel.app/}{\underline{https://timothy-leung.vercel.app/}}
+\end{center}
+
+
+%-----------EDUCATION-----------
+\section{Education}
+  \resumeSubHeadingListStart
+    \resumeSubheading
+      {McMaster University (3.9 GPA)}{Hamilton, ON}
+      {Honours Bachelor of Applied Science in Computer Science}{Sept. 2021 -- Apr. 2025}
+    \resumeItemListStart
+        \resumeItem{2021, Engineering Award of Excellence: Awarded to students entering Level 1 in the top 10\% of their faculty}
+        \resumeItem{\textbf{Relevant Courses:} Introduction to Programming (A+), Data Structures and Algorithms (A+), Introduction to Software Development (A+), Algorithms and Software Design (A), Databases (A+), Linear Algebra I (A+)}
+    \resumeItemListEnd
+    % \resumeSubheading
+    %   {Pierre Elliott Trudeau High School}{Markham, ON}
+    %   {OSSD}{Sept. 2017 -- June 2021}
+  \resumeSubHeadingListEnd
+
+%-----------SKILLS-----------
+\section{Key Skills}
+      \begin{itemize}[leftmargin=0.15in, label={}]
+      {\item{
+        {\textbf{Languages and frameworks:} Python, Java, C, C++, HTML, CSS, JS, SQL, Haskell, React, Astro, Tailwind, Elm} \\
+        {\textbf{Libraries:} Selenium, Tensorflow, Pandas, Sklearn, NumPy,  Tkinter, PGPlot}
+    }}
+      \end{itemize}
+      
+
+%-----------EXPERIENCE-----------
+\section{Experience}
+  \resumeSubHeadingListStart
+
+  
+    \resumeSubheading
+      {Research Assistant}{Hamilton, ON}
+      {McMaster University}{Oct 2023 -- now}
+      \resumeItemListStart
+        \resumeItem{Developed tools in \textbf{Python} to help test \textbf{autonomous car systems} }
+        \resumeItem{Utilized \textbf{CARLA and Aimsun} to simulate regular traffic conditions and developed navigation tools for CARLA}
+        \resumeItem{Collaborating in the development of a \textbf{car collision avoidance system}, focused on mitigating side car collisions.}
+    \resumeItemListEnd
+
+    
+    \resumeSubheading
+      {Logistics Executive}{Hamilton, ON}
+      {DeltaHacks}{Sep 2023 -- now}
+      \resumeItemListStart
+        \resumeItem{Handled and negotiated the order of custom merchandise for over 3000 items}
+        \resumeItem{Created and executed plans to feed over 700 DeltaHack participants}
+        \resumeItem{Collaborated with other teams to coordinate events in our selected venue}
+        \resumeItem{Organized over 50 volunteers to help execute the event in an orderly fasion}
+    \resumeItemListEnd
+        
+    % \resumeSubheading
+    %   {Summer Camp Instructor}{Markham, ON}
+    %   {Agape Summer Camp}{July -- Aug, 2022}
+    %   \resumeItemListStart
+    %     \resumeItem{Created a fun learning environment while teaching mathematics to 8 children ages 6-8}
+    %     \resumeItem{Curated and executed 4 weeks of day schedules with children activities that balance entertainment, exercise and learning for over 30 campers}
+
+    %   \resumeItemListEnd
+    
+    % \resumeSubheading
+    %   {Summer Camp Instructor}{Richmond Hill, ON}
+    %   {Richmond Hill Free Methodist Church}{July -- Aug, 2021}
+    %   \resumeItemListStart
+    %     \resumeItem{Planned activities to enrich campers experience for children aged 5-10}
+    %     \resumeItem{Managed finances for activities cost and purchased materials needed for all activities}
+    %     \resumeItem{Exercised critical thinking by implementing versions of planned games in a virtual setting for online-only campers}
+    %     \resumeItem{Collaborated with 3 other coordinators to create a common theme each day which our activities would be based upon}
+    %   \resumeItemListEnd
+      
+    % \resumeSubheading
+    %   {Information Officer}{Markham, ON}
+    %   {Elections Canada}{Oct. 2019 -- Oct. 2019}
+    %   \resumeItemListStart
+    %     \resumeItem{Verified Voter eligibility and directed voters to speed up voting process}
+    %     \resumeItem{Worked closely with 10+ other officers to reduce waiting times for voters}
+    %     \resumeItem{Demonstrated problem solving by making the venue more accessible for anyone with disabilities}
+        
+    % \resumeItemListEnd
+
+
+  \resumeSubHeadingListEnd
+
+%-----------Academics-----------
+% Pick 2-4 Courses relevant to the job you are applying for
+% \section{Academics}
+%     \resumeItemListStart
+%         \resumeItem{Linear Algebra 1 MATH1B03 (A+)}
+%             \resumeItemListStart
+%                 \resumeItem{Developed critical thinking skills while working with a team of 4 to efficiently solve complex problems}
+%                 \resumeItem{Formulated difficult proofs through the use of problem solving skills}
+%             \resumeItemListEnd
+%         \resumeItem{Data Structures and Algorithms COMPSCI 2C03 (A+)}
+%             \resumeItemListStart
+%                 \resumeItem{Worked in Java to implement various data structures and algorithms}
+%             \resumeItemListEnd
+%         \resumeItem{Computer Architecture COMPSCI 2GA3 (A)}
+%             \resumeItemListStart
+%                 \resumeItem{Worked in C and ARM Assembly language}
+%                 \resumeItem{Utilized bit manipulation and memory management skills}
+%             \resumeItemListEnd
+%         \resumeItem{Intro to Software Development COMPSCI 2ME3 (A+)}
+%             \resumeItemListStart
+%                 \resumeItem{Implemented design patterns such as: decorator, strategy, factory, observers, and adapters}
+%             \resumeItemListEnd
+%         \resumeItem{Algorithms and Software Design COMPSCI 2XC3 (A)}
+%             \resumeItemListStart
+%                 \resumeItem{Worked with Python to implement various algorithms}
+%                 \resumeItem{Utilized the strategy pattern to test and compare different algorithm's performances}
+%             \resumeItemListEnd
+%         \resumeItem{Databases COMPSCI 2DB3 (A+)}
+%             \resumeItemListStart
+%                 \resumeItem{Worked with SQL and DB2}
+%                 \resumeItem{Created database schemes following proper entity relationship procedures}
+%             \resumeItemListEnd
+        
+%       \resumeItemListEnd
+
+
+%-----------Awards-----------
+% \section{Awards}
+%     \resumeItemListStart
+%         \resumeItem{\textbf{2021, \textit{Engineering Award of Excellence}, McMaster University:} Awarded to students entering Level 1 in the top 10\% of their faculty}
+%         % \resumeItem{\textbf{2021, \textit{Honour Roll Medalist}, Pierre Elliot Trudeau High School}: Awarded to students with an average over 90\%}
+%       \resumeItemListEnd
+      
+%-----------Interests-----------
+% \section{Interests}
+%     \resumeItemListStart
+%         \resumeItem{Sample Text}
+%       \resumeItemListEnd
+    
+
+%-----------Projects-----------
+
+\section{Projects}
+  \resumeSubHeadingListStart
+      \resumeSubheading
+      {Pet Care Scheduling and Booking Platform}{}
+      {Wuff Dog Care Business}{July 2023 - now}
+      \resumeItemListStart
+        \resumeItem{Building website using \textbf{REACT} to create interactive and intuitive application }
+        \resumeItem{Connected platform to \textbf{firestore and realtime firebase} to allow for centralized control for client and live messaging}
+        % \resumeItem{Ensured project complied with stakeholder standards}
+      \resumeItemListEnd
+    \resumeSubheading
+      {Automated Valorant Rank Checker}{}
+      {Valorant Showdown}{July -- Aug, 2022}
+      \resumeItemListStart
+        \resumeItem{Worked with \textbf{Selenium} and \textbf{Python} to web-scrape information}
+        \resumeItem{Automated verification process of over 120 players}
+      \resumeItemListEnd
+    \resumeSubheading
+      {Valorant Showdown Official Website}{}
+      {Valorant Showdown}{2022-2023}
+      \resumeItemListStart
+        \resumeItem{Built website using \textbf{ASTRO} and \textbf{Tailwind}}
+        \resumeItem{Worked closely with client to ensure website met requirements in a timely and efficient manner}
+        % \resumeItem{Modified website to fit on all devices regardless of size}
+      \resumeItemListEnd
+    \resumeSubheading
+      {Voice Assistant}{}
+      {Personal Project}{July -- Aug, 2021}
+      \resumeItemListStart
+        \resumeItem{Voice assistant had access to live weather data, ability to play music, and answer basic commands}
+        \resumeItem{Created voice activated assistant using \textbf{Python}, \textbf{Tkinter}, and weather \textbf{APIs}}
+      \resumeItemListEnd
+          \resumeSubheading
+      {Infectious Disease Statistical Model}{}
+      {Data science project}{September 2023 - December 2023}
+      \resumeItemListStart
+        \resumeItem{Built a mathematical model based on the SIR model of infectious disease using \textbf{C++} with graphs via \textbf{PGPlot}}
+        \resumeItem{expanded upon SIR model to include realistic predictions based on vaccination rates, vaccination efficiency, vaccination duration, birthrates, death rates, and limited immunity duration}
+        \resumeItem{\textbf{Tested} the model against other models to ensure it could recreate known scenarios given the same starting parameters}
+      \resumeItemListEnd
+    % \resumeSubheading
+    %   {Multiple React Websites}{}
+    %   {Personal Project}{Aug-Oct, 2022}
+    %   \resumeItemListStart
+    %     \resumeItem{Created 2 static websites using \textbf{React}}
+    %     \resumeItem{Styled website to fit properly on different device sizes and followed other UI/UX practices}
+    % \resumeItemListEnd
+
+    % \resumeSubheading
+    %   {Vector Visualizer}{}
+    %   {McMaster Course Project}{2021-2022}
+    %   \resumeItemListStart
+    %     \resumeItem{Built Vector Visualization Tool using \textbf{Elm} with focuses on user experience}
+    %     \resumeItem{Facilitated effective collaboration and increased transparency between 4 other group members to optimize the quality of our teamwork and final product}
+    %     \resumeItem{Ensured project complied with stakeholder standards}
+    %   \resumeItemListEnd
+
+    % \resumeSubheading
+    %   {Personal Chatbot}{}
+    %   {Personal Project}{Feb - Now}
+    %   \resumeItemListStart
+    %     \resumeItem{Created and trained chatbot using \textbf{NLTK, numpy, tensorflow} to answer questions about me}
+    %     \resumeItem{CURRENTLY WORKING ON THIS PROJECT TODO}
+    %   \resumeItemListEnd
+\resumeSubHeadingListEnd
+
+% \section{References}
+%     \resumeItemListStart
+%         % \resumeItem{\textbf{Leo Lam}: Senior Consulting Manager - Exports at Ceridian}
+%         \resumeItem{\textbf{Ryszard Janicki}: Professor at McMaster University}
+        
+%     \resumeItemListEnd
+%
+% %-----------PROGRAMMING SKILLS-----------
+% \section{Technical Skills}
+%  \begin{itemize}[leftmargin=0.15in, label={}]
+%     \small{\item{
+%      \textbf{Languages}{: Python, Haskell, Elm, C/C++, SQL (MySQL), HTML/CSS} \\
+%      \textbf{Frameworks}{: React, Node.js, Flask, JUnit, WordPress, Material-UI, FastAPI} \\
+%      \textbf{Developer Tools}{: Git, Docker, TravisCI, Google Cloud Platform, VS Code, Visual Studio, PyCharm, IntelliJ, Eclipse} \\
+%      \textbf{Libraries}{: pandas, NumPy, Matplotlib}
+%     }}
+%  \end{itemize}
+
+
+%-------------------------------------------
+\end{document}

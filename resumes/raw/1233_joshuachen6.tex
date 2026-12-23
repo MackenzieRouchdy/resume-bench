@@ -1,0 +1,172 @@
+\documentclass[letterpaper,11pt]{article}
+
+\usepackage{latexsym}
+\usepackage[empty]{fullpage}
+\usepackage{titlesec}
+\usepackage{marvosym}
+\usepackage[usenames,dvipsnames]{color}
+\usepackage{verbatim}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+\usepackage{fancyhdr}
+\usepackage[english]{babel}
+\usepackage{tabularx}
+
+% Page formatting
+\pagestyle{fancy}
+\fancyhf{} 
+\fancyfoot{}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+
+% Adjust margins
+\addtolength{\oddsidemargin}{-0.5in}
+\addtolength{\evensidemargin}{-0.5in}
+\addtolength{\textwidth}{1in}
+\addtolength{\topmargin}{-.5in}
+\addtolength{\textheight}{1.0in}
+
+\urlstyle{same}
+
+% Section Formatting
+\titleformat{\section}{
+  \vspace{-4pt}\scshape\raggedright\large
+}{}{0em}{}[\color{black}\titlerule \vspace{-5pt}]
+
+% Custom commands
+\newcommand{\resumeItem}[1]{
+  \item\small{
+    {#1 \vspace{-2pt}}
+  }
+}
+
+\newcommand{\resumeSubheading}[4]{
+  \vspace{-1pt}\item
+    \begin{tabular*}{0.97\textwidth}[t]{l@{\extracolsep{\fill}}r}
+      \textbf{#1} & #2 \\
+      \textit{\small#3} & \textit{\small #4} \\
+    \end{tabular*}\vspace{-5pt}
+}
+
+\newcommand{\resumeSubItem}[2]{\resumeItem{#1}{#2}\vspace{-4pt}}
+
+\renewcommand{\labelitemi}{$\vcenter{\hbox{\tiny$\bullet$}}$}
+\renewcommand{\labelitemii}{$\vcenter{\hbox{\tiny$\bullet$}}$}
+
+\newcommand{\resumeSubHeadingListStart}{\begin{itemize}[leftmargin=0.15in, label={}]}
+\newcommand{\resumeSubHeadingListEnd}{\end{itemize}}
+\newcommand{\resumeItemListStart}{\begin{itemize}}
+\newcommand{\resumeItemListEnd}{\end{itemize}\vspace{-5pt}}
+
+%-------------------------------------------
+%%%%%%  RESUME STARTS HERE  %%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+\begin{document}
+
+%----------HEADING-----------------
+\begin{center}
+    \textbf{\Huge \scshape Joshua Chen} \\ \vspace{1pt}
+    \href{mailto:[email redacted]}{[email redacted]} $|$ [phone redacted] $|$ \href{https://me.jcsoftware.org}{me.jcsoftware.org} $|$ \href{https://github.com/joshuachen6}{github.com/joshuachen6} $|$ \href{https://www.linkedin.com/in/joshua-chen-b457aa331/}{linkedin.com/in/joshua-chen}
+\end{center}
+
+
+%-----------EDUCATION-----------------
+\section{Education}
+  \resumeSubHeadingListStart
+    \resumeSubheading
+      {University of Illinois at Urbana-Champaign}{Champaign, IL}
+      {Bachelor of Science, Computer Science + Bioengineering; GPA: 3.96}{Expected May 2028}
+      \resumeItemListStart
+        \resumeItem{\textbf{Relevant Coursework:} Data Structures, Computer Systems, Database Systems, Algorithms and Models of Computation, Software Engineering}
+      \resumeItemListEnd
+  \resumeSubHeadingListEnd
+
+
+%-----------TECHNICAL SKILLS-----------------
+\section{Technical Skills}
+ \begin{itemize}[leftmargin=0.15in, label={}]
+    \small{\item{
+     \textbf{Programming Languages}{: C++, Java, Python, SQL, Lua, Jinja} \\
+     \textbf{Libraries/Frameworks}{: Flask, Databricks, Azure, Github CI/CD, REST, TBB, ImGui, SFML, Eigen, LibTorch, Agile, Linux, Vim}
+    }}
+ \end{itemize}
+
+
+%-----------EXPERIENCE-----------------
+\section{Work Experience}
+  \resumeSubHeadingListStart
+
+    \resumeSubheading
+      {UIUC Biosensors}{Champaign, IL}
+      {Software Engineer}{October 2024 -- Present}
+      \resumeItemListStart
+        \resumeItem{Developed bioinspired cameras in Prof. Gruev's Biosensors Lab for cancer surgery visualization.}
+        \resumeItem{Built an event-based splitter processing \textbf{hundreds of thousands of events/sec} for a US Navy-affiliated imaging project, reconstructing camera data into fading frames using fast parallel compute with an \textbf{ImGui} interface.}
+        \resumeItem{Wrote \textbf{Verilog} firmware to add IMU support to a custom camera PCB and display its output.}
+      \resumeItemListEnd
+
+    \resumeSubheading
+      {Humana}{Remote $\rightarrow$ Louisville, KY}
+      {Platform Engineer Intern}{May 2025 -- Present (Part-Time School Year)}
+      \resumeItemListStart
+
+        \resumeItem{Developed \textbf{Databricks} dashboards for monitoring cloud resource usage and viewing customer consent and preferences, using \textbf{REST APIs}/\textbf{Azure} and \textbf{Databricks SQL} for data integration and storage.}
+        \resumeItem{Automated data collection, dashboard deployment, and Outlook notifications with \textbf{Github Actions CI/CD} and \textbf{Jinja}, cutting deployment time by \textbf{hours}.}
+        \resumeItem{Built a personal \textbf{LLM} coding agent that generated \textbf{80\%} of the code for large programs.}
+        \resumeItem{Developed an automatic \textbf{CVE} resolver for \textbf{Gradle} and \textbf{npm} projects that scans for vulnerabilities and remediates them by updating affected packages, cutting manual remediation work by \textbf{50\%}.}
+      \resumeItemListEnd
+
+  \resumeSubHeadingListEnd
+
+
+%-----------PROJECTS-----------------
+\section{Projects}
+  \resumeSubHeadingListStart
+
+    \resumeSubheading
+      {Prism Engine}{\href{https://github.com/joshuachen6/NewRayCast}{GitHub}}
+      {\textit{C++23, SFML, Lua}}{}
+      \resumeItemListStart
+        \resumeItem{Built a modular ray-casting game engine with custom physics, geometric collision detection, and Lua-based entity scripting.}
+      \resumeItemListEnd
+
+    \resumeSubheading
+      {Bitboard Chess Engine}{\href{https://github.com/joshuachen6/ChessCpp}{GitHub}}
+      {\textit{C++, SFML, ImGui}}{}
+      \resumeItemListStart
+        \resumeItem{Developed a bitboard-based chess engine using minimax with alpha-beta pruning and parallel search via \textbf{TBB}.}
+      \resumeItemListEnd
+
+    \resumeSubheading
+      {Motion Planning Toolkit}{\href{https://github.com/joshuachen6/RoboOpSuite}{GitHub}}
+      {\textit{C++20, Eigen, ImGui}}{}
+      \resumeItemListStart
+        \resumeItem{Built a robotics toolkit with quintic spline path planning, motion profiling, and PID control, plus a real-time trajectory visualizer.}
+      \resumeItemListEnd
+
+  \resumeSubHeadingListEnd
+
+
+%-----------STUDENT ORGANIZATIONS-----------------
+\section{Student Organizations}
+  \resumeSubHeadingListStart
+
+    \resumeSubheading
+      {iRobotics}{UIUC Campus}
+      {Director of Autonomous Vehicles}{May 2025 -- May 2026}
+      \resumeItemListStart
+        \resumeItem{Led two competition teams to compete in national and international competitions.}
+        \resumeItem{Hosted the international Pacbot competition, placing \textbf{top 5} against top universities.}
+      \resumeItemListEnd
+
+    \resumeSubheading
+      {iRobotics (Micromouse Competition Team)}{UIUC Campus}
+      {Captain}{September 2024 -- May 2025}
+      \resumeItemListStart
+        \resumeItem{Created custom maze solving robots to compete in the National Robotics Challenge, placing \textbf{top 10}.}
+        \resumeItem{Organized workshops to teach skills like \textbf{Python}, robotic control, and circuit design.}
+      \resumeItemListEnd
+
+  \resumeSubHeadingListEnd
+
+\end{document}

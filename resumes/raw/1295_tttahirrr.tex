@@ -1,0 +1,179 @@
+%-------------------------
+% Resume in Latex
+% Author : Tahir Tuzun
+% Based off of: https://github.com/sb2nov/resume
+% License : MIT
+%------------------------
+
+\documentclass[letterpaper,11pt]{article}
+
+\usepackage{latexsym}
+\usepackage[empty]{fullpage}
+\usepackage{titlesec}
+\usepackage{marvosym}
+\usepackage[usenames,dvipsnames]{color}
+\usepackage{verbatim}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+\usepackage{fancyhdr}
+\usepackage[english]{babel}
+\usepackage{tabularx}
+\input{glyphtounicode}
+
+
+%----------FONT OPTIONS----------
+// ... existing code ...
+
+\pagestyle{fancy}
+\fancyhf{} % clear all header and footer fields
+\fancyfoot{}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+
+% Adjust margins
+\addtolength{\oddsidemargin}{-0.5in}
+\addtolength{\evensidemargin}{-0.5in}
+\addtolength{\textwidth}{1in}
+\addtolength{\topmargin}{-.5in}
+\addtolength{\textheight}{1.0in}
+
+\urlstyle{same}
+
+\raggedbottom
+\raggedright
+\setlength{\tabcolsep}{0in}
+
+% Sections formatting
+\titleformat{\section}{
+  \vspace{-4pt}\scshape\raggedright\large
+}{}{0em}{}[\color{black}\titlerule \vspace{-5pt}]
+
+% Ensure that generate pdf is machine readable/ATS parsable
+\pdfgentounicode=1
+
+%-------------------------
+% Custom commands
+// ... existing code ...
+
+%-------------------------------------------
+%%%%%%  RESUME STARTS HERE  %%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+
+\begin{document}
+
+%----------HEADING----------
+// ... existing code ...
+
+%-----------EDUCATION-----------
+\section{Education}
+  \resumeSubHeadingListStart
+    \resumeSubheading
+      {Stony Brook University}{Stony Brook, NY}
+      {Bachelor of Science in Computer Science}{Jan. 2022 -- May 2025}
+  \resumeSubHeadingListEnd
+
+
+%-----------EXPERIENCE-----------
+\section{Experience}
+  \resumeSubHeadingListStart
+
+    \resumeSubheading
+      {Research Assistant, "REPLAY" Model}{Jan. 2025 -- May 2025}
+      {Stony Brook University}{Stony Brook, NY}
+      \resumeItemListStart
+        \resumeItem{\textbf{Conducted} EDA on 3.3\,M Gowalla and 9.45\,M Foursquare check\-ins—extracted diurnal/weekly and spatial features to inform model tuning.}
+        \resumeItem{\textbf{Reimplemented} REPLAY in PyTorch: built data pipeline, smoothed timestamp embeddings, and flashback mechanism; established baseline (recall@1 $\approx$ 11\%, MAP $\approx$ 26\%).}
+        \resumeItem{\textbf{Added} attention variants, layer normalization, gradient clipping, and LR scheduling—diagnosed and fixed NaN collapse to assess attention's impact.}
+        \resumeItem{\textbf{Enhanced} temporal modeling with dual Gaussian encoders (daily + weekly), boosting recall@1 from 10.9\% $\to$ 11.7\% and recall@5 from 24.3\% $\to$ 25.5\%.}
+        \resumeItem{\textbf{Developed} CPU-only Markov and LSTM prototypes achieving 25\% top-1 accuracy on 100 POIs with sub-second inference; built Flask front-end for real-time demos.}
+        
+        
+      \resumeItemListEnd
+
+    \resumeSubheading
+      {Software Engineering Intern}{Jan. 2022 -- May 2022}
+      {Pacific Northwest National Laboratory}{(Remote) Richland, WA}
+      \resumeItemListStart
+        \resumeItem{\textbf{Engineered} the Nanocartographer tool: developed real-time kinematic modeling routines and applied conversion matrix M to transform TEM double-tilt data into accurate stereographic atomic visualizations.}
+        \resumeItem{\textbf{Built} a Python back end to normalize large TEM datasets, compute stereographic projections, convert to tip/tilt angles, and expose REST APIs for the interactive front end.}
+        \resumeItem{\textbf{Collaborated} with microscopy researchers to integrate rotation-matrix frameworks and interface-mapping protocols for precise grain-boundary and lattice-orientation rendering.}
+        \resumeItem{\textbf{Presented} project goals, algorithmic workflows, and live atomic-mapping demos to senior management, faculty, and scientists via Google Teams.}
+        
+      \resumeItemListEnd
+
+
+
+
+  \resumeSubHeadingListEnd
+
+      
+% -----------Multiple Positions Heading-----------
+//    \resumeSubSubheading
+//     {Software Engineer I}{Oct 2014 - Sep 2016}
+//     \resumeItemListStart
+//        \resumeItem{Apache Beam}
+//          {Apache Beam is a unified model for defining both batch and streaming data-parallel processing pipelines}
+//     \resumeItemListEnd
+//    \resumeSubHeadingListEnd
+//-------------------------------------------
+
+    
+
+
+
+
+
+%-----------PROJECTS-----------
+\section{Projects}
+    \resumeSubHeadingListStart
+      \resumeProjectHeading
+          {\textbf{CVTweak-AI: Resume Optimization Chrome Extension} $|$ \emph{FastAPI, PostgreSQL, OpenAI API, Chrome Extension}}{Jan. 2025}
+          \resumeItemListStart
+            \resumeItem{\textbf{Developed} an AI-powered Chrome extension for resume optimization featuring cyberpunk UI, resume analysis, cover letter generation, and ATS compatibility scoring for job seekers.}
+            \resumeItem{\textbf{Built} FastAPI backend with PostgreSQL/pgvector for semantic search, OpenAI GPT-4 integration for analysis, and deployed to Render with Docker containerization achieving sub-2s response times.}
+            \resumeItem{\textbf{Implemented} Chrome extension with content script job extraction, local storage management, and real-time AI feedback; published to Chrome Web Store with comprehensive privacy policy compliance.}
+            \resumeItem{\textbf{Engineered} resume-job matching algorithms using vector embeddings, keyword analysis, and semantic similarity scoring to provide targeted optimization recommendations and cover letter personalization.}
+          \resumeItemListEnd
+          
+      \resumeProjectHeading
+          {\textbf{P4SBU: Parking Management System} $|$ \emph{React, Node.js, MongoDB, Stripe, Mapbox}}{Dec. 2024 -- May 2025}
+          \resumeItemListStart
+            \resumeItem{\textbf{Built} a full-stack parking management platform for SBU delivering live space availability, reservations, digital permits, and citation payments across 5 user roles.}
+            \resumeItem{\textbf{Developed} responsive React/Vite + Tailwind UI and RESTful Node/Express API (MongoDB) with JWT-based RBAC; integrated Mapbox maps and Stripe checkout; Containerized and deployed to Heroku.}
+            \resumeItem{\textbf{Authored} 25+ Cypress E2E and Jest unit tests, set up CI/CD and New Relic monitoring, achieving $>$90\% coverage and zero-error performance under 1 k+ concurrent-user load tests.}
+          \resumeItemListEnd
+      
+    \resumeSubHeadingListEnd
+
+
+
+//
+%-----------PROGRAMMING SKILLS-----------
+\section{Technical Skills}
+ \begin{itemize}[leftmargin=0.15in, label={}]
+    \small{\item{
+     \textbf{Languages \& Technologies}{: Java, Python, C, JavaScript, HTML/CSS, R, OCaml, MIPS} \\
+     \textbf{Frameworks \& Databases}{: React, Node.js, Express, FastAPI, MongoDB, PostgreSQL, TensorFlow, Scikit-Learn, OpenAI API, pgvector} \\
+     \textbf{Tools \& Libraries}{: Git, Docker, VS Code, PyCharm, IntelliJ, Google Colab, pandas, NumPy, Matplotlib, MovingPandas, npm, Mongoose}
+    }}
+ \end{itemize}
+
+
+%-------------------------------------------
+
+%------------AWARDS & LEADERSHIP------------
+
+\section{Awards and Leadership}
+ \begin{itemize}[leftmargin=0.15in, label={}]
+    \small{\item{
+     \textbf{Dean's List}{: Stony Brook University, Suffolk County Community College} \\
+     \textbf{President, Treasurer, Secretary}{: Kappa Sigma Fraternity | Sigma-Delta Chapter at Stony Brook University} \\
+     \textbf{Emerging Leader Award}{: Stony Brook University Inter-Fraternity and Sorority Council} \\
+     \textbf{Orientation Leader}{: Suffolk County Community College} \\
+    }}
+ \end{itemize}
+
+%-------------------------------------------
+
+
+\end{document} 

@@ -1,0 +1,92 @@
+%--------------------------------------------
+%   RESUME CONTENT
+%--------------------------------------------
+\documentclass{resume}
+
+\begin{document}
+
+\pagestyle{empty}
+
+\begin{tabularx}{\linewidth}{@{} C @{} }
+    \Huge{Mark Lee} \\[2.5pt]
+    Berkeley, CA \\[5pt]
+    \href{https://github.com/MarkymarkLee}{\raisebox{-0.05\height}\faGithub{}~MarkymarkLee}\hfill%
+    % \href{https://github.com/MarkymarkLee}{\raisebox{-0.05\height}\faGlobe{}~markymarklee.dev}\hfill%
+    \href{http://www.linkedin.com/in/markpclee}{\raisebox{-0.05\height}\faLinkedin{}~markpclee}\hfill%
+    \href{mailto:[email redacted]}{\raisebox{-0.05\height}\faEnvelope{}~[email redacted]}\hfill%
+    \href{tel:[phone redacted]}{\raisebox{-0.05\height}\faMobile{} [phone redacted]} \\
+\end{tabularx}
+
+\section{Education}
+\begin{tabularx}{\linewidth}{@{}X r@{}}
+    \textbf{University of California, Berkeley} (Berkeley, CA) & Aug 2026 \textendash{} May 2027 (Expected) \\
+    M.Eng. in Electrical Engineering \& Computer Science & \\
+\end{tabularx}
+
+% \vspace{0.5em}
+
+\begin{tabularx}{\linewidth}{@{}X r@{}}
+    \textbf{National Taiwan University} (Taipei, Taiwan) & Sep 2021 \textendash{} Jan 2026 \\
+    B.S. in Computer Science \& Information Engineering & GPA: 4.2/4.3 \\
+\end{tabularx}
+
+\section{Experiences}
+
+\begin{joblong}{Southern Taiwan University of Technology}{Backend \& Systems Engineer}{Apr 2026 \textendash{} Jun 2026}
+    \item Architected a scalable game backend using Golang and C\# for Unity. 
+    \item Deployed on GCP with automated CI/CD deployment pipelines.
+    \item Integrated custom accessibility hardware with a Unity game client for elderly users.
+\end{joblong}
+
+\begin{joblong}{Uni-President Enterprises Corp.}{AI Automation Engineer \& Consultant}{Feb 2026 \textendash{} Apr 2026}
+    \item Automated a full{-}day financial reporting process into a fully local desktop application.
+    \item Ensured data security by processing all information locally without any cloud dependency.
+\end{joblong}
+
+\begin{joblong}{Confidential Fintech Startup}{AI \& Backend Engineer - Contractor}{Aug 2025 \textendash{} Feb 2026}
+    \item{} Engineered backend APIs and data pipelines for a real{-}time stock analytics platform.
+    \item{} Accelerated financial analysis by 10x, enabling the team to meet client deadlines.
+    \item{} Built an AI chatbot and dashboard that automated internal workflows and operational processes.
+\end{joblong}
+
+\section{Projects}
+
+\begin{project}{Self{-}Hosted Home Server}{May 2025 \textendash{} Present}
+    \item{} Deployed a self{-}hosted home server with Proxmox, Docker, and Nginx for personal cloud services.
+    \item{} Serving 20 users with Nextcloud, movie/TV streaming, and a personal GitLab server.
+\end{project}
+
+\begin{project}{CaRPG \textemdash{} MakeNTU Hackathon
+        \href{https://youtu.be/mxu7UHagzcg}{[Video]}
+        \href{https://github.com/MarkymarkLee/CaRPG}{[Github]}}
+    {May 2024}
+    \item{} Pioneered a gun fight AR game for future cars utilizing novel hand{-}gesture CV control.
+    \item{} Integrated Pytorch/Mediapipe for real{-}time gesture recognition and tracking.
+    \item{} Won \textbf{1st place of AUO Enterprise Award} in MakeNTU Hackathon 2024.
+\end{project}
+
+% \begin{project}{Olaf Vision \textemdash{} \textit{Robot Perception and Learning} (A+)
+%         \href{https://docs.google.com/presentation/d/1Is2y5TNdOjudLpDG65aTcfut5XUKBFXZ4WjHuHnMHRU/edit?usp=sharing}{[Slides]}
+%         \href{https://github.com/MarkymarkLee/olaf-vision}{[Github]}} % chktex 8
+%     % chktex -8
+%     {Dec 2024}
+%     \item{} Innovated HRI systems by integrating VLMs and Imitation Learning for intuitive robot guidance.
+%     \item{} Developed a React web app to collect human{-}corrected robot trajectory data for model training.
+% \end{project}
+
+\begin{project}{E{-}MoTChi \textemdash{} \textit{Advanced Deep Learning} (A+)
+        \href{https://www.youtube.com/watch?v=ZJjq_77Nvso}{[Video]}
+        \href{https://github.com/MarkymarkLee/E-MoTChi}{[Github]}} % chktex 8
+    {Jan 2024}
+    \item{} Trained a transformer-based model with Human Evaluation Validation. 
+    \item{} Implemented a web app to visualize the model's predictions and evaluate its performance.
+\end{project}
+
+\section{Skills}
+\begin{tabularx}{\linewidth}{@{}l X@{}}
+    Programming & \normalsize{Python (PyTorch), Javascript, Golang, C/C++, shell}                                                \\
+    Tools       & \normalsize{Linux, Git, GCP, Docker, Proxmox, AWS, Claude}                                      \\
+    Courses     & \normalsize{Machine Learning, Deep Learning, Computer Vision, Data Structures \& Algorithms} \\
+\end{tabularx}
+
+\end{document}

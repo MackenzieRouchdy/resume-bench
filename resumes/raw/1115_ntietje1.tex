@@ -1,0 +1,255 @@
+\documentclass[letterpaper,11pt]{article}
+
+%----------PACKAGES----------
+
+\usepackage[empty]{fullpage}
+\usepackage{titlesec}
+\usepackage[usenames,dvipsnames]{color}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}    
+\usepackage{fancyhdr}
+\usepackage[english]{babel}
+\usepackage{tabularx}
+\usepackage{fontawesome5}
+\usepackage{fix-cm}    
+\input{glyphtounicode}
+
+%----------FONT OPTIONS----------
+
+\usepackage[default]{sourcesanspro}
+
+\newcommand\tab[1][1cm]{\hspace*{#1}}
+
+\pagestyle{fancy}
+\fancyhf{} % clear all header and footer fields
+\fancyfoot{}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+
+% Adjust margins
+\addtolength{\oddsidemargin}{-0.5in}
+\addtolength{\evensidemargin}{-0.5in}
+\addtolength{\textwidth}{1in}
+\addtolength{\topmargin}{-0.6in}
+\addtolength{\textheight}{1.0in}
+
+\urlstyle{same}
+\raggedbottom
+\raggedright
+\setlength{\tabcolsep}{0in}
+
+% Sections formatting
+\titleformat{\section}{
+  \vspace{-15pt}\scshape\raggedright\Large
+}{}{0em}{\vspace{-2pt}}[\color{black}\titlerule \vspace{-4pt}]
+
+% Ensure that generate pdf is machine readable/ATS parsable
+\pdfgentounicode=1
+
+% Itemize formatting
+\setlist[itemize]{leftmargin=*}
+
+%---------- CUSTOM COMMANDS ----------
+
+\newcommand{\resumeItem}[1]{
+  \item\small{
+    {#1 \vspace{-2.5pt}}
+  }
+}
+
+\newcommand{\resumeSubheading}[4]{
+  \vspace{-3pt}\item
+    \begin{tabular*}{0.97\textwidth}[t]{l@{\extracolsep{\fill}}r}
+    \vspace{-2pt}
+      \textbf{#1} & \textit{#2} \\
+      \textit{\small#3} & \textit{\small #4} \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeSubheadingDouble}[6]{
+  \vspace{-3pt}\item
+    \begin{tabular*}{0.97\textwidth}[t]{l@{\extracolsep{\fill}}r}
+    \vspace{-2pt}
+      \textbf{#1} & \textit{#2} \\
+      \vspace{-1pt}
+      \textit{\small#3} & \textit{\small #4} \\
+      \textit{\small#5} & \textit{\small #6} \\ 
+    \end{tabular*}\vspace{-5pt}
+}
+
+% \newcommand{\resumeSubheading}[4]{
+%   \vspace{-3pt}\item
+%     \begin{tabular*}{0.97\textwidth}[t]{l@{\extracolsep{\fill}}r}
+%       \textbf{#1} & #2 \\
+%       \textit{\small#3} & \textit{\small #4} \\
+%     \end{tabular*}\vspace{-7pt}
+% }
+
+\newcommand{\resumeSubSubheading}[2]{
+    \item
+    \begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
+      \textit{\small#1} & \textit{\small #2} \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeProjectHeading}[2]{
+    \item
+    \begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
+      \small#1 & #2 \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeSubItem}[1]{\resumeItem{#1}\vspace{-4pt}}
+
+\renewcommand\labelitemii{$\vcenter{\hbox{\tiny$\bullet$}}$}
+
+\newcommand{\resumeSubHeadingListStart}{\begin{itemize}[leftmargin=0.15in, label={}]}
+\newcommand{\resumeSubHeadingListEnd}{\end{itemize}}
+\newcommand{\resumeItemListStart}{\begin{itemize}}
+\newcommand{\resumeItemListEnd}{\end{itemize}\vspace{-5pt}}
+
+
+%-------------------------------------------
+%%%%%%  RESUME STARTS HERE  %%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+\begin{document}
+
+%----------HEADING----------
+
+\begin{center}
+    \textbf{\Huge \scshape Nicholas Tietje} \\ \vspace{5pt}
+    \href{https://github.com/ntietje1}{\raisebox{-0.05\height}\faGithub\ ntietje1} \ \tab[0.5cm] \ 
+    \href{https://www.linkedin.com/in/nicholas-tietje/}{\raisebox{-0.05\height}\faLinkedin\ nicholas-tietje} \ \tab[0.5cm] \ 
+    \href{https://www.nicktietje.com/}{\raisebox{-0.05\height}\faGlobeAmericas\ nicktietje.com} \ \tab[0.5cm] \ 
+    \href{mailto:[email redacted]}{\raisebox{-0.05\height}\faEnvelope \ [email redacted]} \ \tab[0.5cm] \ 
+    \href{tel:[phone redacted]}{\raisebox{-0.05\height}\faMobile \ [phone redacted]} \
+    % \vspace{-1pt}
+\end{center}
+
+%-----------EDUCATION-----------
+
+\section{\textbf{Education}}
+  \resumeSubHeadingListStart
+    \resumeSubheadingDouble
+      {Northeastern University}{Boston, MA}
+      {Master of Science in Computer Science, GPA 3.9/4.0}{Sept 2025 - May 2026}
+      {Bachelor of Science in Chemical Engineering and Computer Science, GPA 3.7/4.0}{Sept 2021 - May 2025}
+      \resumeItemListStart
+            % \resumeItem{\textbf{Activities \& Honors:} GPA 3.7/4.0, ChemE Car, CoMoChEng, AIChE, NUAGE, Dean's List, Dean's Scholar}
+            \resumeItem{\textbf{Relevant Coursework:} Distributed Systems, Artificial Intelligence, Machine Learning, Deep Learning, Generative AI, Software Engineering, Mobile Application Development, Object Oriented Design, Algorithms \& Data Structures, Database Design}
+      \resumeItemListEnd
+      \vspace{1pt}
+  \resumeSubHeadingListEnd
+
+%-----------EXPERIENCE-----------
+
+\section{\textbf{Experience}}
+  \resumeSubHeadingListStart
+
+  \resumeSubheading
+      {Software Engineer Intern}{Boston, MA}
+      {Northeastern University (NExT Consulting)}{Sept 2025 -- Dec 2025}
+      \resumeItemListStart
+            \resumeItem{Delivered technical leadership to 6 client-facing software teams, improving React/TypeScript, Python, and testing practices}
+            \resumeItem{Mentored 30+ developers on production engineering workflows including code review, CI/CD, debugging, and system design}
+            \resumeItem{Evaluated code quality, system design, and client communications to maintain high delivery standards for external partners}
+        \resumeItemListEnd
+    \vspace{4pt}
+
+  \resumeSubheading
+      {Software Engineer Intern}{Boston, MA}
+      {Fidelity Investments}{May 2025 -- Aug 2025}
+      \resumeItemListStart
+            \resumeItem{Developed request-money and spending-insight features for Fidelity’s Kotlin Android app, improving parent visibility into youth account activity}
+            \resumeItem{Streamlined teen user experience by implementing role-based feature gating to dynamically suppress or customize features}
+            \resumeItem{Prototyped Kotlin Multiplatform migration for internal CMS service, evaluating cross-platform business logic and  UI feasibility}
+        \resumeItemListEnd
+    \vspace{4pt}
+
+    \resumeSubheading
+        {Software Engineer Intern}{Boston, MA}
+        {Northeastern University (NExT Consulting)}{Sept 2024 -- Dec 2024}
+        \resumeItemListStart
+            \resumeItem{Built GitMarks, a full-stack TypeScript/React and Go platform that integrates GitHub workflows into coding assignments}
+            \resumeItem{Gathered requirements from professors and deployed a pilot program across several Northeastern University CS/DS courses}
+            \resumeItem{Integrated GitHub APIs for repository creation, assignment distribution, deadline tracking, submissions, and grade-enabled pull requests with TA feedback}
+        \resumeItemListEnd
+    \vspace{1pt}
+
+    \resumeSubheading
+      {Software Engineer Intern}{Boston, MA}
+      {State Street}{Jul 2024 -- Sept 2024}
+      \resumeItemListStart
+        \resumeItem{Designed a Python-based internal notification management system for 3000+ users, supporting subscription management, targeted delivery, and administrative workflows}
+        \resumeItem{Gathered requirements from stakeholders to define API contracts, data models, and compliance-aware access patterns}
+      \resumeItemListEnd
+    \vspace{1pt}
+    
+    % \resumeSubheading
+    %   {Research and Development Intern}{Boston, MA}
+    %   {Nano-C}{Jul 2023 -- Dec 2023}
+    %   \resumeItemListStart
+    %     \resumeItem{Optimized techniques for surfactant-free Single Walled Carbon Nanotube inks, improving R/T performance by 11\%}
+    %     \resumeItem{Developed novel chemical separation and purification methods to drive product refinement}
+    %   \resumeItemListEnd
+    % \vspace{1pt}
+
+\resumeSubheading
+      {Undergraduate Researcher}{Boston, MA}
+      {Computational Modeling in Chemical Engineering at Northeastern University}{Feb 2024 -- Jul 2024}
+      \resumeItemListStart
+      \resumeItem{Contributed to RMG-Py, a computational modeling software, by developing features and code optimizations in Python}
+        \resumeItem{Migrated RMG-Py output generation to YAML, improving interoperability and reducing output execution time by up to 50\%}
+      \resumeItemListEnd
+    \vspace{1pt}
+
+    \resumeSubheading
+      {Teaching Assistant}{Boston, MA}
+      {Northeastern University}{Jan 2024 -- May 2024}
+      \resumeItemListStart
+        \resumeItem{Mentored 250+ students in CS 3200 Database Design, delivering support through Piazza discussions and 1-on-1 office hours}
+        % \resumeItem{Evaluated assignments, labs, and exams, offering constructive feedback to enhance student learning outcomes}
+      \resumeItemListEnd
+    \vspace{1pt}
+
+\resumeSubHeadingListEnd
+
+
+%-----------PROJECTS-----------
+
+\section{\textbf{Projects}}
+  \resumeSubHeadingListStart
+  \resumeSubheading
+  {The Wizard's Archive: Collaborative TTRPG Management Platform \tab[0.5cm] \href{https://github.com/ntietje1/wizard-archive}{\raisebox{-0.05\height}\faGithub \tab[0.05cm] Github}}{}
+  {TypeScript, React, Convex, Cloudflare Workers, Yjs, BlockNote, Tiptap, TanStack Router, Tanstack Query, Tailwind CSS}{}
+  \resumeItemListStart
+  \resumeItem{Built a real-time collaborative document platform spanning rich-text notes, canvases, maps, and files with live multi-user conflict-free updates, cross-content wiki-links, and embedded documents}
+\resumeItem{Designed granular access-control, block-level sharing, view-as-user previews, document snapshots, rollback flows, and collaboration logic backed by 2000+ automated tests}
+  \resumeItemListEnd
+    \vspace{1pt}
+    \resumeSubheading
+      {LifeLinked: A MTG Life Tracking App \tab[0.5cm] \href{https://github.com/ntietje1/MTG_Life_Total_App}{\raisebox{-0.05\height}\faGithub \tab[0.05cm] Github}\tab[0.5cm] \href{https://play.google.com/store/apps/details?id=com.hypeapps.lifelinked}{\raisebox{-0.05\height}\faGooglePlay \tab[0.05cm] Google Play}\tab[0.5cm] \href{https://apps.apple.com/us/app/lifelinked-mtg-life-counter/id6503708612}{\raisebox{-0.05\height}\faApple \tab[0.05cm] App Store}}{}
+      {Kotlin, Compose/Kotlin Multiplatform, Gradle, Ktor, Koin, Android Studio, S3, Lambda}{}
+      \resumeItemListStart
+        \resumeItem{Launched a cross-platform mobile app, attracting 10,000+ installs across Google Play and App Store}
+        \resumeItem{Achieved 95\%+ code sharing between iOS and Android by leveraging Compose Multiplatform for unified UI and business logic}
+      \resumeItemListEnd
+        \vspace{1pt}
+        
+  \resumeSubHeadingListEnd
+
+  %-----------PROGRAMMING SKILLS-----------
+
+\section{\textbf{Technical Skills}}
+ \begin{itemize}[leftmargin=0.15in, label={}]
+    \small{\item{
+     \textbf{Languages:} \tab[4.08cm] {Python, TypeScript/JavaScript, Kotlin, Go, Java, MySQL, PostgreSQL, SQLite, HTML/CSS} \\
+     \vspace{3pt}
+     \textbf{Tools/Frameworks:} \tab[2.87cm] {React, Node.js, Git, Tanstack, Vite, Docker, FastAPI, Android, REST APIs, WebSockets} \\
+     \vspace{3pt}
+     \textbf{Cloud/Testing:} \tab[3.60cm] {AWS, Cloudflare Workers, Terraform, GitHub Actions, Vitest, Playwright, CI/CD, JWT} \\
+     \vspace{1pt}
+    }}
+ \end{itemize}
+
+\end{document}

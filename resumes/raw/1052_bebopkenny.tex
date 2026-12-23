@@ -1,0 +1,264 @@
+%-------------------------
+% Resume in Latex
+% Author : Jake Gutierrez
+% Based off of: https://github.com/sb2nov/resume
+% License : MIT
+%------------------------
+
+\documentclass[letterpaper,11pt]{article}
+
+\usepackage{latexsym}
+\usepackage[margin=0.75in]{geometry}  % or 1in if you prefer
+\usepackage{titlesec}
+\usepackage{marvosym}
+\usepackage[usenames,dvipsnames]{color}
+\usepackage{verbatim}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+\usepackage{fancyhdr}
+\usepackage[english]{babel}
+\usepackage{tabularx}
+\input{glyphtounicode}
+
+
+%----------FONT OPTIONS----------
+% sans-serif
+% \usepackage[sfdefault]{FiraSans}
+% \usepackage[sfdefault]{roboto}
+% \usepackage[sfdefault]{noto-sans}
+% \usepackage[default]{sourcesanspro}
+
+% serif
+% \usepackage{CormorantGaramond}
+% \usepackage{charter}
+
+
+\pagestyle{fancy}
+\fancyhf{} % clear all header and footer fields
+\fancyfoot{}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+
+% Adjust margins
+\addtolength{\oddsidemargin}{-0.5in}
+\addtolength{\evensidemargin}{-0.5in}
+\addtolength{\textwidth}{1in}
+\addtolength{\topmargin}{-.5in}
+\addtolength{\textheight}{1.0in}
+
+\urlstyle{same}
+
+\raggedbottom
+\raggedright
+\setlength{\tabcolsep}{0in}
+
+% Sections formatting
+\titleformat{\section}{
+  \vspace{-4pt}\scshape\raggedright\large
+}{}{0em}{}[\color{black}\titlerule \vspace{-5pt}]
+
+% Ensure that generate pdf is machine readable/ATS parsable
+\pdfgentounicode=1
+
+%-------------------------
+% Custom commands
+\newcommand{\resumeItem}[1]{
+  \item\small{
+    {#1 \vspace{-2pt}}
+  }
+}
+
+\newcommand{\resumeSubheading}[4]{
+  \vspace{-2pt}\item
+    \begin{tabular*}{0.97\textwidth}[t]{l@{\extracolsep{\fill}}r}
+      \textbf{#1} & #2 \\
+      \textit{\small#3} & \textit{\small #4} \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeSubSubheading}[2]{
+    \item
+    \begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
+      \textit{\small#1} & \textit{\small #2} \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeProjectHeading}[2]{
+    \item
+    \begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
+      \small#1 & #2 \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeSubItem}[1]{\resumeItem{#1}\vspace{-4pt}}
+
+\renewcommand\labelitemii{$\vcenter{\hbox{\tiny$\bullet$}}$}
+
+\newcommand{\resumeSubHeadingListStart}{\begin{itemize}[leftmargin=0.15in, label={}]}
+\newcommand{\resumeSubHeadingListEnd}{\end{itemize}}
+\newcommand{\resumeItemListStart}{\begin{itemize}}
+\newcommand{\resumeItemListEnd}{\end{itemize}\vspace{-5pt}}
+
+%-------------------------------------------
+%%%%%%  RESUME STARTS HERE  %%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+
+\begin{document}
+
+%----------HEADING----------
+% \begin{tabular*}{\textwidth}{l@{\extracolsep{\fill}}r}
+%   \textbf{\href{http://sourabhbajaj.com/}{\Large Sourabh Bajaj}} & Email : \href{mailto:[email redacted]}{[email redacted]}\\
+%   \href{http://sourabhbajaj.com/}{http://www.sourabhbajaj.com} & Mobile : [phone redacted] \\
+% \end{tabular*}
+
+\begin{center}
+    \textbf{\Huge \scshape Kenny Garcia} \\ \vspace{1pt}
+    \small [phone redacted] $|$ \href{https://[email redacted]}{\underline{[email redacted]}} $|$ 
+    \href{https://linkedin.com/in/kennygarcia15}{\underline{linkedin.com/in/kennygarcia15}} $|$
+    \href{https://github.com/bebopkenny}{\underline{github.com/bebopkenny}} $|$ \href{https://kennygarcia.net}{\underline{kennygarcia.net}}
+\end{center}
+
+
+%-----------EDUCATION-----------
+\section{Education}
+  \resumeSubHeadingListStart
+    \resumeSubheading
+      {California State University, Fullerton}{Fullerton, CA}
+      {Bachelor of Science in Computer Science}{Aug 2023 -- Expected May 2027}
+        \begin{itemize}[leftmargin=0.001in, label={}]
+    \small{\item{
+     \textbf{Relevant Coursework}{: Software Design, Linear Algebra, Software Testing, Natural Language Processing} }}
+     \end{itemize}
+  \resumeSubHeadingListEnd
+\vspace{-8pt}
+
+
+%-----------SKILLS-----------
+\section{Skills}
+ \begin{itemize}[leftmargin=0.15in, label={}]
+    \small{\item{
+     \textbf{Languages}{: C, C++, Python, Java, JavaScript, TypeScript, SQL} \\
+     \textbf{Frameworks \& Libraries}{: React.js, Next.js, Node.js, Pandas, NumPy, PyTorch, TensorFlow, PostgreSQL} \\
+     \textbf{Software Tools}{: Git, Docker, Neovim, Jupyter Notebook, Linux, Conda}
+    }}
+ \end{itemize}
+
+%-----------EXPERIENCE-----------
+\section{Experience}
+    \resumeSubHeadingListStart
+    \resumeProjectHeading
+          {\textbf{Coding and Math Instructor} $|$ \emph{Breakthrough Learning Center}}{June 2025 -- Present}
+          \resumeItemListStart
+            \resumeItem{Launched first coding program, teaching Python and CS fundamentals to 16 students with strong feedback}
+            \resumeItem{Designed project-based lessons, blending software tools, Git, Linux, and computer hardware fundamentals}
+            \resumeItem{Instructed Algebra through Calculus, assigning homework and quizzes while monitoring student progress closely}
+          \resumeItemListEnd
+          \resumeProjectHeading
+          {\textbf{Computer Science Instructor} $|$ \emph{Coding Minds Academy}}{Nov 2024 -- Sep 2025}
+          \resumeItemListStart
+            \resumeItem{Taught C++, Java, Python, Machine Learning, and Generative AI to about 40 students across cohorts}
+            \resumeItem{Guided student teams through capstone projects and organized final showcase presentations for parents}
+            \resumeItem{Improved student proficiency by reinforcing debugging skills, problem solving, and project based learning practices}
+          \resumeItemListEnd
+    \resumeSubHeadingListEnd
+      
+% -----------Multiple Positions Heading-----------
+%    \resumeSubSubheading
+%     {Software Engineer I}{Oct 2014 - Sep 2016}
+%     \resumeItemListStart
+%        \resumeItem{Apache Beam}
+%          {Apache Beam is a unified model for defining both batch and streaming data-parallel processing pipelines}
+%     \resumeItemListEnd
+%    \resumeSubHeadingListEnd
+%-------------------------------------------
+
+
+%-----------PROJECTS-----------
+\section{Projects}
+    \resumeSubHeadingListStart
+    \resumeProjectHeading
+          {\textbf{Elephant Hunt} $|$ \emph{\href{https://github.com/bebopkenny/Elephant-Hunt}{GitHub Repo}} $|$ \emph{Python, Streamlit, Supabase, PostgreSQL, Grok API}}{Aug 2025 -- Sep 2025}
+          \resumeItemListStart
+            \resumeItem{Co-developed a campus-wide scavenger hunt for 30 players across 6 teams during ACM and Node Buddies events}
+            \resumeItem{Engineered a Supabase backend to validate QR scans, update team scores in real time, and enforce unique team paths across 15+ stations}
+            \resumeItem{Integrated Grok chatbot riddles for puzzles while teaching AI prompt injection security}
+            \resumeItem{Educated students on AI prompt injection security by designing riddles exposing LLM vulnerabilities}
+          \resumeItemListEnd
+          \resumeProjectHeading
+          {\textbf{CSU Housing Attrition Predictor} $|$ \emph{\href{https://github.com/0x10jalencas/csu-summer-ai-camp-2025/tree/main}{GitHub Repo}} $|$ \emph{Python, scikit-learn, React, Next.js, SageMaker, S3}}{July 2025}
+          \resumeItemListStart
+            \resumeItem{Selected for CSU AI Summer Camp (50 of 900) and collaborated on attrition prediction project}
+            \resumeItem{Led model development in a team of 5 to predict SDSU housing attrition using a sigmoid neuron with {86\%} F1}
+            \resumeItem{Deployed trained model to Amazon SageMaker with S3-backed data pipeline and React-based dashboard}
+            \resumeItem{Engineered 22 features with pandas and sklearn for interpretable predictions by housing staff}
+          \resumeItemListEnd
+      \resumeProjectHeading
+          {\textbf{Gene Scope} $|$ \emph{\href{http://www.github.com/bebopkenny/Gene-Scope}{GitHub Repo}} $|$ \emph{Python, Flask, Next.js, PostgreSQL, Docker}}{May 2025 -- Sep 2025}
+          \resumeItemListStart
+            \resumeItem{Developed AI tool predicting variant pathogenicity with {90\%} accuracy using Evo2 LLM on Modal GPU}
+            \resumeItem{Reduced variant analysis time by {80\%} via H100 GPU backend deployed with Python and FastAPI}
+            \resumeItem{Built intuitive genome browser app in Next.js, enhancing user-driven genetic data exploration}
+          \resumeItemListEnd
+      % \resumeProjectHeading
+      %     {\textbf{GoCrawler} $|$ \emph{\href{https://www.github.com/bebopkenny/GoCrawler}{GitHub Repo} $|$ Go, Java Spring Boot, PostgreSQL, Next.js, Docker}}{April 2025 -- Present}
+      %     \resumeItemListStart
+      %       \resumeItem{Engineered distributed Go crawler with Redis queue and goroutines, scraping 50k URLs per minute}
+      %       \resumeItem{Containerized microservices on AWS Fargate, deployed via GitHub Actions CI, monitored by Prometheus}
+      %       \resumeItem{Built interactive Next.js dashboard visualizing crawl metrics, page rank, and broken-link maps}
+      %     \resumeItemListEnd
+    \resumeSubHeadingListEnd
+
+
+
+%
+
+%-----------PROGRAMS-----------
+% \section{Professional Development}
+%     \resumeSubHeadingListStart
+%             \resumeProjectHeading
+%           {\textbf{Cal Poly SLO CSU AI Summer Camp (Sponsored by AWS)} $|$ \emph{Selected Participant (50 of 900)}}{July 2025}
+%           \resumeItemListStart
+%             \resumeItem{Selected from 900+ CSU students for a week-long AI program focused on real campus challenges}
+%             \resumeItem{Learned prompt engineering, embeddings, multi-modal AI, and full-stack deployment via AWS}
+%             \resumeItem{Collaborated with a 5-person team under AWS mentors to design and pitch AI-driven campus solutions}
+%             \resumeItem{Learned prompt engineering, embeddings, and full-stack AI from AWS mentors in guided workshops}
+%           \resumeItemListEnd
+%           \resumeProjectHeading
+%           {\textbf{CodePath TIP 102 - Technical Interview Prep} $|$ \emph{Selected Participant}}{June 2025 -- Aug 2025}
+%           \resumeItemListStart
+%             \resumeItem{Completed 10-week selective program, mastering algorithms and mock technical interviews}
+%             \resumeItem{Practiced LeetCode-style drills, pair programming, and problem-solving labs with peers}
+%           \resumeItemListEnd
+%     \resumeSubHeadingListEnd
+
+
+
+%
+
+%-----------Leadership-----------
+\section{Leadership and Activities}
+    \resumeSubHeadingListStart
+    \resumeProjectHeading
+          {\textbf{Society of Hispanic Professional Engineers (SHPE)} $|$ \emph{Web Dev Board Member}}{Sep 2025 -- Present}
+          \resumeItemListStart
+            \resumeItem{Partnered with webmaster and board peers to rebuild chapter website, driving recruitment and event promotion}
+            \resumeItem{Contributed new features that increased workshop attendance and boosted chapter visibility}
+            \resumeItem{Supported chapter revival by providing technical leadership and open-source contributions to student resources}
+          \resumeItemListEnd
+          \resumeProjectHeading
+          {\textbf{Association For Computing Machinery (ACM)} $|$ \emph{Dev Project Manager, OS and AI Officer}}{July 2024 -- Present}
+          \resumeItemListStart
+            \resumeItem{Managed 8 student teams of 3 to 4 members delivering semester projects across domains}
+            \resumeItem{Organized kickoff workshop, created Discord channels, and weekly check ins for ongoing guidance}
+            \resumeItem{Mentored students on frontend, backend, and API design, supporting successful project delivery across all teams}
+            \resumeItem{Built hackathon page and events calendar for acmcsuf.com, increasing visibility and community engagement}
+            \resumeItem{Led AI workshops on LLMs, TensorFlow, and prompt engineering for audiences of more than 100}
+          \resumeItemListEnd
+    \resumeSubHeadingListEnd
+
+
+
+%
+
+%-------------------------------------------
+\end{document}

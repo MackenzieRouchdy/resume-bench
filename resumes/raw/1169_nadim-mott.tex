@@ -1,0 +1,224 @@
+    %%%%
+    % MTecknology's Resume
+    %%%%
+    % Author: Michael Lustfield
+    % License: CC-BY-4
+    % - https://creativecommons.org/licenses/by/4.0/legalcode.txt
+    %%%%
+
+    \documentclass[letterpaper,10pt]{article}
+    \usepackage{mteck}
+    %===================%
+    % Nadim's Resume %
+    %===================%
+
+    %\numberedPages % NOTE: lastpage requires a second build
+    %\documentFooter{\thepage of 2} % Does similar without using lastpage
+    \begin{document}
+    %---------%
+    % Heading %
+    %---------%
+    
+
+
+
+    \documentTitle{Nadim Mottu}{
+        % Web Version
+        %\raisebox{-0.05\height} \faPhone\ [redacted - web copy] ~
+        %\raisebox{-0.15\height} \faEnvelope\ [redacted - web copy] ~
+        %%
+        \href{tel:[phone redacted]}{
+        \raisebox{-0.05\height} \faPhone\ [phone redacted]} ~ | ~
+        \href{mailto:[email redacted]}{
+        \raisebox{-0.15\height} \faEnvelope\ [email redacted]} ~ | ~
+        \href{https://linkedin.com/in/nadim-mottu}{
+        \raisebox{-0.15\height} \faLinkedin\ nadim-mottu} ~ | ~
+        \href{https://github.com/nadim-mott}{
+        \raisebox{-0.15\height} \faGithub\ nadim-mott}
+    }
+
+    %---------%
+    % Summary %
+    %---------%
+
+    % \tinysection{Summary}
+    % Third year Computer Science and Math undergraduate looking to gain hands-on experience
+    % in a team oriented environment, challenge myself and work on industry
+    % defining projects. I've been programming since I was 12 years old, a passion
+    % I developed in tandem with a strong focus on mathematics and design.
+    % My skills, choices and experiences reflect that I am a strong creative
+    % thinker, a good people person with an interest in developing useful and
+    % ethical technology. You may find some of my recent projects on my
+    % github @nadim-mott.
+
+    %--------%
+    % Skills %
+    %--------%
+
+    \section{Skills}
+    \begin{multicols}{2}
+            \begin{tabular}{l l}
+                \textbf{Languages: } & Java, Python, C, C\#, MIPS, GML, Lua \\
+                \textbf{Web Dev: } & AWS, Apache2, JavaScript, HTML, CSS \\%, React, Next.js, FastAPI\\
+                \textbf{Databases: } & PostgreSQL, Prisma, SQLite \\
+            \end{tabular}
+            \begin{tabular}{lp{0.8\linewidth} lp{0.8\linewidth}}
+                \textbf{Libraries: } & Java Swing, Numpy, SciPy, scikit-learn, LangChain, \\ % JavaFX\\
+                \textbf{OS: } & Debian, Ubuntu, Fedora, Arch, Windows\\
+                \textbf{Tools: } & Docker, NextCloud, Latex, excel, GIMP, Unity, Adobe Photoshop, Adobe Premiere
+            \end{tabular}
+    \end{multicols}
+
+    %-----------%
+    % Education %
+    %-----------%
+
+    \section{Education}
+
+    \headingBf[\icon{uoft.png} ]{University of Toronto}{September 2022 -- May 2026} % Note: Adding year(s) exposes an implied age
+    \headingIt{Bachelor of Science}{Latest Seasonal GPA: 3.90/4.00 - Cumulative GPA:3.78/4.00}
+    \headingIt{Computer Science Specialist with a Focus in Theory of Computation, Minor in Mathematics}{}
+        \begin{resume_list}
+            % \item Courses Taken: Enriched Data Structures, Enriched Theory of Computation, Graph Theory, Analysis I\&II, Algebra I\&II, Probability and Statistics I, Topology, Computer Organization, Software Tools and Systems Programming, Software Design, Machine Learning, Artificial Intelligence, Programming on the Web, Databases, % Foundations of Computer Science I\&II
+            \item University Of Toronto International Scholar Award - Faculty of Arts and Science (2022-2026)//
+            Dean's List Scholar in the Faculty of Arts \& Science (2023--2025)//
+            Innis College Exceptional Achievement Award (2023--2024)
+            \item Graduate courses taken: CSC2221 - Introduction to the theory of distributed computing // CSC2421 - Online and other Myopic Algorithms
+        \end{resume_list}
+    \vspace{5pt} 
+    \headingBf[\icon{wis.jpg} ]{Washington International School}{2014 -- 2022}
+    \headingIt{IB - Bilingual Diploma}{IB: 41/45 - GPA: 7.00/7.00}
+    \begin{resume_list}
+        \item Higher level: Mathematics: Analysis and Approaches, 
+        Physics, Economics, 
+        \item Representative for student government (ISU) // Founder of Coding \&\& Computing Club
+        % \item Standard level: Language and Literature SL, 
+        % Chemistry SL, English: Literature SL
+    \end{resume_list}
+
+
+    %------------%
+    % Experience %
+    %------------%
+
+    \section{Experience}
+    \headingBf[\icon{torontoClimateObservatory.jpeg} ]{Toronto Climate Observatory}{May -- June 2024 ; May -- September 2025}
+    \headingIt{Research Assistant}{University of Toronto | Toronto, ON}
+    \begin{resume_list}
+        \item Designed a python library for collecting and extracting emissions data for fossil fuel fuel companies and financial institutions.
+        \item Created a pipeline for collecting and comparing data from multiple sources.
+        \item Developed and tested evaluation frameworks to assess the accuracy of AI based data extraction methods against human-annotated benchmarks.
+        % \item Collaboratively developed a CMIP6-based regional climate model to project temperature changes in Toronto; analyzed implications for outdoor skating rink viability. Co-authored research poster on improving public usability of complex climate data.
+        % \item Performed statistical analysis using NumPy, Matplotlib, and linear regression to evaluate model predictions and data usability trends.
+    \end{resume_list}
+    \headingBf[\icon{uoft.png} ]{Committee on the Environment, Climate Change, and Sustainability}{May -- September 2025}
+    \headingIt{Research Assistant}{University of Toronto | Toronto, ON}
+    \begin{resume_list}
+        \item Designed and evaluated an NLP-based chatbot to improve student access to sustainability information; conducted usability studies and iteratively refined question-answering accuracy using LangChain and retrieval-augmented generation.
+        \item Employed LangChain/LangGraph to explore agent-based architectures for dialogue systems in sustainability education contexts.
+    \end{resume_list}
+    \headingBf[\icon{unige.jpg} ]{University of Geneva / Manufacture Thinking}{January -- September 2025}
+    \headingIt{Volunteer}{University of Toronto | Toronto, ON}
+    \begin{resume_list}
+        \item Co-authored a chapter for an upcoming book on Agentic AI design, focusing on student-facing educational tools.
+        \item Designed and implemented a generative AI tool to create practice questions and introductory proof problems; evaluated question clarity and difficulty through user testing with undergraduate students.
+    \end{resume_list}
+    
+    
+    \headingBf[\icon{iDtech.jpg} ]{Internal Drive Tech}{June -- August 2024}
+    \headingIt{Summer Instructor}{Amazon HQ/American University | Washington, DC}
+    \begin{resume_list}
+        \item Taught 7 one-week classes to children 6-16 in coding skills with languages like scratch, Lua, Java and C\#
+        \item Helped over 50 students develop projects making sure to highlight important software engineering practices
+        such as testing, debugging, reviewing one another's work. Explained technical and mathematics concepts with application to CS. 
+        \item Collaborated with other instructors to develop curricula and filled in when needed.
+    \end{resume_list}
+
+    
+    % \headingBf[\icon{fundForPublic.jpeg} ]{Fund for the Public Interest}{May - July 2023}
+    % \headingIt{Field Manager}{Washington, DC}
+    % \begin{resume_list}
+    %     \item Led a team of 3-4 people canvassing door to door to rally the citizens of Virginia to pass a bill to reduce wasteful plastic packaging.
+    %     \item Raised over helped \$9000 for the cause, was the highest performing Canvasser in the DC office.
+    %     \item Trained new members
+    % \end{resume_list}
+    % \headingBf[\icon{syrian.png} ]{Syrian Community Network}{March -- December 2021}
+    % \headingIt{Homework Room Tutor}{Online}
+    % \begin{resume_list}
+    %     \item Tutored middle school Syrian refugees based in Chicago (IL) amidst the global pandemic in Math and English.
+    % \end{resume_list}
+    
+
+
+    %----------------------------%
+    % Extracurricular Activities %
+    %----------------------------%
+
+    \section{Published Reports and Papers}
+    \nocite{*}
+    \printbibliography[heading=none]
+
+    \section{Highlighted Projects}
+    
+
+    \headingBf{Ecliptica Town - An LLM Based Detective Game}{January 2025 -- April 2025}
+    \headingIt{\href{https://team-ecliptica.itch.io/ecliptica-town}{https://team-ecliptica.itch.io/ecliptica-town}}{}
+    \begin{resume_list}
+        \item Designed AI systems based on LLMs to simulate NPC interactions with agentic behavior in a detective video game.
+        \item Fine tuned models and optimized them to run on local hardware. Showcased at Zynga games studio and Level Up.
+    \end{resume_list}
+
+    \headingBf{Minesweeper Algorithm}{December 2024 -- Present}
+    \headingIt{\href{https://github.com/nadim-mott/minesweeper}{https://github.com/nadim-mott/minesweeper}}{}
+    \begin{resume_list}
+        \item Developed a terminal based implementation of popular puzzle game Minesweeper coded in C with separate compilation.
+        \item Uses AC-3 to automatically solve a puzzle or determine if a given puzzle can be solved without needing to make a guess.
+    \end{resume_list}
+
+    
+
+
+    % \headingBf{Scriptorium}{September 2024 -- December 2024}
+    % % TODO add url \headingIt{}{}
+    % \begin{resume_list}
+    %     \item Develop with a team a website in React and tailwindCSS allowing users to develop and share their code.
+    %     \item Provides isolation to all projects using Docker in backend, and allows users to run code in a safe environment.
+    %     \item Allows for user account creation authentication, rating, posts, and reporting. Follows REST best practices.
+    % \end{resume_list}
+    % \headingBf{D\&D Digital DM screen App}{April 2024 -- Present}
+    % \headingIt{\href{https://github.com/nadim-mott/DnD-Screen}{https://github.com/nadim-mott/DnD-Screen}}{}
+    % \begin{resume_list}
+    %     \item Developed a digital DM screen for Dungeons and Dragons in JavaFX. Follows the MVC design pattern.
+    %     \item Uses databases to store information on monsters and spells. Stores data with optimal use of custom data structures.        
+    % \end{resume_list}
+    % \headingBf{Tetris in Assembly}{January 2024 -- April 2024}
+    % \headingIt{\href{https://github.com/nadim-mott/tetris\_assembly}{https://github.com/nadim-mott/tetris\_assembly}}{}
+    % \begin{resume_list}
+    %     \item Developed a Tetris game in MIPS assembly language. Used the SATURN simulator to run the code.
+    %     \item Made use of low level programming techniques to develop the game. Used bit map to display the game and UI.
+    %     \item Collaborated with a partner. Wrote the game logic, graphics, and reviewed code written by my partner.
+    % \end{resume_list}  
+    
+    % \headingBf{Tetris in Assembly}{January 2024 -- April 2024}
+    % \headingIt{\href{https://github.com/nadim-mott/tetris\_assembly}{https://github.com/nadim-mott/tetris\_assembly}}{}
+    % \begin{resume_list}
+    %     \item Developed a Tetris game in MIPS assembly language. Used the SATURN simulator to run the code.
+    %     \item Made use of low level programming techniques to develop the game. Used bit map to display the game and UI.
+    %     \item Collaborated with a partner. Wrote the game logic, graphics, and reviewed code written by my partner.
+    % \end{resume_list}
+
+    % \headingBf{Mandelbrot Set Visualizer}{January 2022 -- April 2022}
+    % \headingIt{\href{https://github.com/nadim-mott/Making-Mandelbrot}{https://github.com/nadim-mott/Making-Mandelbrot}}{}
+    % \begin{resume_list}
+    %     \item Explored visualization techniques for fractals including the Mandelbrot set and Julia set using Java swing.
+    %     \item Experimentally compared approximation algorithms for the Mandelbrot set including randomized algorithms.
+    % \end{resume_list}
+    
+    % \headingBf{Caesar Productivity App}{September 2023 -- December 2023}
+    % \headingIt{\href{https://github.com/nadim-mott/Caesar}{https://github.com/nadim-mott/Caesar}}{}
+    % \begin{resume_list}
+    %     \item Developed a task and event management application in Java, adhering to Clean Architecture and SOLID principles.
+    %     \item Built the app from scratch as part of a team of three. Conducted code reviews for other contributors' use-cases.
+    % \end{resume_list}
+
+    \end{document}

@@ -1,0 +1,105 @@
+# TylerFlar
+
+## Education
+
+### University of California – San Diego — M.S. in Computer Science (Expected Mar 2027)
+
+La Jolla, CA
+
+### University of California – San Diego — B.S. in Computer Science; GPA: 3.8 (Mar 2025)
+
+La Jolla, CA
+
+## Skills
+
+Languages | Python, JavaScript/TypeScript, C/C++, HTML/CSS, C#, SQL, Bash, Rust, PowerShell, MATLAB Systems & Tools | Git, pytest, Python packaging (uv, maturin), Markdown, Playwright, Linux, OpenMP, Vitis HLS, MQTT LLM Agents | MCP servers, Claude Code, RAG (Qdrant, LangChain, FAISS), LangGraph, Codex Cloud & DevOps | GitHub Actions, AWS (Lambda, S3, IAM), Docker, Terraform, OpenTelemetry Web | React, Node.js, Eleventy, FastAPI, Vite/Vitest, OAuth/OIDC, Tailwind CSS, Astro Machine Learning | PyTorch, NumPy, matplotlib, Hugging Face Transformers, Jupyter, scikit-learn, pandas, Gymnasium Robotics | OpenCV, Unity, BLE angle-of-arrival, ROS, Visual SLAM (DROID-SLAM, VGGT-SLAM), GPS, Software-defined radio Databases | SQLAlchemy, SQLite, PostgreSQL, Neo4j, SQL Server, Oracle
+
+## Experience
+
+### UC San Diego Advanced Robotics and Controls Lab — La Jolla, CA (Hybrid) (Sep 2025 – Present)
+
+Student Researcher
+
+- Research autonomous navigation for a robotic endoscope inside the kidney, with a medical robotics company and physicians at UC San Diego Health.
+- Built a pipeline that fuses DROID-SLAM with a surgical robot's joint log into a scope pose for every video frame, scored on held-out runs by how far it drifts with the camera cut out.
+- Wrote a procedural kidney generator in Python that produces meshes, centerlines and stones, and rendered 4,532 endoscope frames across 12 of its kidneys, so navigation can be tested on many anatomies.
+- Tested 13 hypotheses on simulated endoscope video and found that texture and lighting predicted where visual odometry ran out of features (ROC-AUC 0.996 with one kidney held out at a time).
+
+### Lycanworks — Founder (Sep 2025 – Present)
+
+Remote
+
+- Founded a one-person studio that sells avatar bases for VRChat as Unity packages with PC and Quest builds, through Gumroad and its own website.
+- Wrote its Python release pipeline, which builds clean Blender and Substance Painter files through their APIs, scrubs local paths and stops the build if a leak scan of seven file formats finds anything.
+- Grew my art account on Instagram, where the studio took commissions, to 13K followers in less than a year by planning jokes and reels around what would be popular.
+
+### AquaMesh — La Jolla, CA (Hybrid) (Sep 2026 – Nov 2026)
+
+Technical Intern
+
+- Worked on the software, calibration and tuning of AquaSpectra, AquaMesh's in-water optical sensor first built for Scripps Institution of Oceanography, to ready it for research use.
+
+### Brightree — Technical Product Manager Intern (Jun 2026 – Sep 2026)
+
+Remote
+
+- Replaced Brightree's hand-edited Word API guides with a docs-as-code pipeline for 27 guides, with steps a coding agent followed to update them for the 26.08 and 26.10 releases, writing only what the source showed.
+- Built a read-only Node.js MCP server that runs AI-written SQL on the logs of Brightree's patient and billing API, rejecting any query with one of 26 write or admin keywords or a table read without the NOLOCK hint.
+- Mined 553M production API requests from 3,446 customer sites in SQL, with findings such as 74 order reads per order created, orders touching 7 API versions, unused read-replica endpoints and test traffic on production.
+
+### Engineers for Exploration — La Jolla, CA (Hybrid) (Jan 2023 – Oct 2025)
+
+Project Lead
+
+- Led two wildlife-tracking projects, mentored student teams (5–15 students at a time, 20+ in all), and on the radio tracker gave the team its specs and took its proposals to the San Diego Zoo Wildlife Alliance.
+
+### Radio Telemetry Tracker (Aug 2024 – Oct 2025)
+
+- Revived a dormant drone radio-tracking system, picking a new payload (onboard computer, GPS, SDR, telemetry radio) for a DJI Matrice 350, so in field trials about 4 hours of tracking on foot became a 20-minute flight.
+- Wrote the payload's Python field software (pytest in GitHub Actions), a framed Protobuf radio protocol with acks that also runs over a simulated link with no hardware attached, and a PyQt6/React ground station.
+
+### Leidos — Chief Engineer Intern (May 2025 – Sep 2025)
+
+Remote
+
+- Led a DOJ program's monitoring overhaul, from tool evaluation and a white paper to probes and ServiceNow alerts, cutting outage detection from hours to real time and saving $120K a year by showing how outages happened.
+- Wrote a C# tool that pulls action items out of ATF outage reports, files each one in ServiceNow through its REST API and exports their progress to Excel.
+- Got a return offer for the summer 2026 internship.
+
+### UC San Diego, CSE Department — La Jolla, CA (Hybrid) (Mar 2024 – Sep 2025)
+
+Tutor and Teaching Assistant
+
+- Tutored algorithms (CSE 101), theory of computation (CSE 105) and discrete math (CSE 21) for four terms, then was a TA for computer architecture (CSE 142L), with positive reviews every term.
+
+### Cubic Transportation Systems — San Diego, CA (Hybrid) (Jun 2023 – Sep 2023)
+
+Systems Engineering Intern
+
+- Built a Python and DOORS DXL tool that joins requirements with TestRail results in a live traceability matrix, cutting about a month of manual checking to 30 minutes.
+
+## Publications
+
+Julian Raheema, Connor Gag, **Tyler Flar**, Helena Bender, Matthew Zheng, Kurt Talke, Ryan Kastner, and Henrik I. Christensen | CHASER: Robust Human Following on a Legged Robot Using Vision and Bluetooth | 2026 IEEE/ASME International Conference on Advanced Intelligent Mechatronics (AIM), Genova, Italy, Jul 2026 | [[Paper]](https://hichristensen.com/publication/2026-chaser/)
+
+- Wrote the Bluetooth module's C host program and C++ ROS node for a system that cut tracking interruptions on Spot by 70% compared with vision alone.
+
+## Projects
+
+### FPGA Signal Processing — FIR, CORDIC, DFT and binary neural network kernels in Vitis HLS (CSE 237C group projects) (Sep 2026 – Dec 2026)
+
+- Optimized FIR, CORDIC, DFT and binary neural network kernels for Zynq FPGAs in Vitis HLS, cutting a 32-point DFT from 54,660 cycles to 302 and a digit classifier from 6,885 cycles an image to 51.
+
+### Jackdaw — Balatro simulator for reinforcement learning research (Mar 2026 – Dec 2026)
+
+- Reimplemented the Balatro engine in Python (all 150 jokers, bit-exact RNG) as a Gymnasium environment, then ported it to Rust, where it runs about 100 times faster.
+
+### Tasque — Agent platform built by directing coding agents, to see what they can and can't build (Mar 2026 – Oct 2026)
+
+- Built a self-hosted agent platform (about 27,000 lines of Python, 987 tests) almost entirely by directing Claude Code and Codex, to see how far coding agents could carry a real system, and ran 5,454 jobs on it.
+
+## Leadership
+
+### Triton Tails — Founding President (May 2023 – Jun 2025)
+
+- Founded a university-recognized student org and grew it to 400+ members in its first year, writing its handbook and building its website with Eleventy, Bootstrap and GitHub Actions.

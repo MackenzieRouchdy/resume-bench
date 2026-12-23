@@ -1,0 +1,358 @@
+\documentclass[10pt, letterpaper]{article}
+
+% Packages:
+\usepackage[
+    ignoreheadfoot,
+    top=1.2 cm,
+    bottom=1.2 cm,
+    left=1.4 cm,
+    right=1.4 cm,
+    footskip=1.0 cm,
+]{geometry}
+\usepackage{titlesec}
+\usepackage{tabularx}
+\usepackage{array}
+\usepackage[dvipsnames]{xcolor}
+\definecolor{primaryColor}{RGB}{0, 79, 144}
+\usepackage{enumitem}
+\usepackage{fontawesome5}
+\usepackage{amsmath}
+\usepackage[
+    pdftitle={Kian Kyars' CV},
+    pdfauthor={Kian Kyars},
+    pdfcreator={LaTeX with RenderCV},
+    colorlinks=true,
+    urlcolor=primaryColor
+]{hyperref}
+\usepackage[pscoord]{eso-pic}
+\usepackage{calc}
+\usepackage{bookmark}
+\usepackage{lastpage}
+\usepackage{changepage}
+\usepackage{paracol}
+\usepackage{ifthen}
+\usepackage{needspace}
+\usepackage{iftex}
+\usepackage{datetime2}
+
+% Ensure that generate pdf is machine readable/ATS parsable:
+\ifPDFTeX
+    \input{glyphtounicode}
+    \pdfgentounicode=1
+    \usepackage[T1]{fontenc}
+    \usepackage[utf8]{inputenc}
+    \usepackage{lmodern}
+\fi
+
+% Some settings:
+\AtBeginEnvironment{adjustwidth}{\partopsep0pt}
+\pagestyle{empty}
+\setcounter{secnumdepth}{0}
+\setlength{\parindent}{0pt}
+\setlength{\topskip}{0pt}
+\setlength{\columnsep}{0cm}
+
+\titleformat{\section}{\needspace{2\baselineskip}\bfseries\large}{}{0pt}{}[\vspace{1pt}\titlerule]
+
+\titlespacing{\section}{
+    -1pt
+}{
+    0.22 cm
+}{
+  0.14 cm
+}
+
+\renewcommand\labelitemi{$\circ$}
+\newenvironment{highlights}{
+    \begin{itemize}[
+        topsep=0.09 cm,
+        parsep=0.09 cm,
+        partopsep=0pt,
+        itemsep=0pt,
+        leftmargin=0.4 cm + 10pt
+    ]
+}{
+    \end{itemize}
+}
+
+\newenvironment{highlightsforbulletentries}{
+    \begin{itemize}[
+        topsep=0.09 cm,
+        parsep=0.09 cm,
+        partopsep=0pt,
+        itemsep=0pt,
+        leftmargin=10pt
+    ]
+}{
+    \end{itemize}
+}
+
+\newenvironment{onecolentry}{
+    \begin{adjustwidth}{
+        0.2 cm + 0.00001 cm
+    }{
+        0.2 cm + 0.00001 cm
+    }
+}{
+    \end{adjustwidth}
+}
+
+\newenvironment{twocolentry}[2][]{
+    \begin{adjustwidth}{
+        0.2 cm + 0.00001 cm
+    }{
+        0.2 cm + 0.00001 cm
+    }
+    \def\secondColumn{#2}
+    \setcolumnwidth{\fill, 5.2 cm}
+    \begin{paracol}{2}
+}{
+    \switchcolumn \raggedleft \secondColumn
+    \end{paracol}
+    \end{adjustwidth}
+}
+
+\newenvironment{header}{
+    \setlength{\topsep}{0pt}\par\kern\topsep\centering\linespread{1.5}
+}{
+    \par\kern\topsep
+}
+
+\let\hrefWithoutArrow\href
+\renewcommand{\href}[2]{\hrefWithoutArrow{#1}{#2}}
+
+\begin{document}
+    \newcommand{\AND}{\unskip
+        \cleaders\copy\ANDbox\hskip\wd\ANDbox
+        \ignorespaces
+    }
+    \newsavebox\ANDbox
+    \sbox\ANDbox{}
+    \begin{header}
+        \textbf{\fontsize{24 pt}{24 pt}\selectfont Kian Kyars}
+
+        \vspace{0.3 cm}
+
+        \normalsize
+        \mbox{\hrefWithoutArrow{mailto:[email redacted]}{\color{black}{\footnotesize\faEnvelope[regular]}\hspace*{0.13cm}[email redacted]}}%
+        \kern 0.25 cm%
+        \AND%
+        \kern 0.25 cm%
+        \mbox{\hrefWithoutArrow{https://kiankyars.github.io}{\color{black}{\footnotesize\faLink}\hspace*{0.13cm}kiankyars.github.io}}%
+        \kern 0.25 cm%
+        \AND%
+        \kern 0.25 cm%
+        \mbox{\hrefWithoutArrow{https://github.com/kiankyars}{\color{black}{\footnotesize\faGithub}\hspace*{0.13cm}kiankyars}}%
+        \kern 0.25 cm%
+        \AND%
+        \kern 0.25 cm%
+        \mbox{\hrefWithoutArrow{https://x.com/neuralkian}{\color{black}{\footnotesize\faTwitter}\hspace*{0.13cm}neuralkian}}%
+    \end{header}
+        
+    \section{Experience}
+
+        \begin{twocolentry}{August 2026 - December 2026}
+            \textbf{Independent Research \& Engineering}
+        \end{twocolentry}
+
+        \vspace{0.09 cm}
+        \begin{onecolentry}
+            \begin{highlights}
+                \item Taught \href{https://www.youtube.com/watch?v=QKNsHZatiWU}{From Watts to Tokens}, an 8-hour freeCodeCamp course on \href{https://kiankyars.github.io/gigawatt/}{AI data centers} (203k+ views)
+                \item Released v1 of my RLVR textbook with a new chapter on \href{https://rlvrbook.com/chapters/08-optimization-pressure-in-the-wild.html}{optimization pressure in the wild}
+                \item At \href{https://fr8.so/}{fr8} in Helsinki, wrote a \href{https://kiankyars.github.io/fr8/}{memo on inference costs, data center capacity, and GPU lifetimes}
+                \item Conducted 30+ interviews with ML researchers on reasoning, RL, and efficient inference for \href{https://www.youtube.com/@neuralkian}{Neural Kian}
+            \end{highlights}
+        \end{onecolentry}
+
+        \vspace{0.09 cm}
+
+        \begin{twocolentry}{March 2026 - August 2026}
+            \textbf{\href{https://www.judgmentlabs.ai}{Judgment Labs}}
+
+            \textit{Research Engineer}
+
+        \end{twocolentry}
+
+        \vspace{0.09 cm}
+        \begin{onecolentry}
+            \begin{highlights}
+                \item Created a clustering algorithm for agent traces using nearest-neighbor graphs and minimum spanning trees
+                \item Designed a harness for software engineering agents to learn from their execution traces
+                \item Implemented distributed PII redaction for agent traces and built a token-efficient MCP server
+            \end{highlights}
+        \end{onecolentry}
+
+        \vspace{0.09 cm}
+
+        \begin{twocolentry}{October 2025 - January 2026}
+            \textbf{\href{https://www.noemon.com}{Noemon}}
+            
+            \textit{Machine Learning Engineer}
+
+        \end{twocolentry}
+
+        \vspace{0.09 cm}
+        \begin{onecolentry}
+            \begin{highlights}
+                \item Developed an ARC-AGI-2 refinement solver with a ReAct approach
+            \end{highlights}
+        \end{onecolentry}
+
+        \vspace{0.09 cm}
+        
+        \begin{twocolentry}{
+            June 2025 - August 2025
+        }
+            \textbf{\href{https://fr8.so}{fr8} Cohort 1.0}
+
+        \end{twocolentry}
+
+        \vspace{0.09 cm}
+        \begin{onecolentry}
+            \begin{highlights}
+                \item Landed \href{https://github.com/JackHopkins/factorio-learning-environment/pulls?q=is\%3Apr+author\%3Akiankyars+is\%3Amerged+merged\%3A2025-06-01..2025-08-31}{35 merged PRs} to \href{https://github.com/JackHopkins/factorio-learning-environment/}{Factorio Learning Environment} across agent evaluation, Gym infrastructure, and testing
+            \end{highlights}
+        \end{onecolentry}
+
+        \vspace{0.09 cm}
+
+        \begin{twocolentry}{
+            September 2024 - June 2025
+        }
+            \textbf{Data-Driven Network and Cyber Security (DANS) Lab}
+
+            \textit{Undergraduate Research Assistant: Adaptive Anomaly Detection}
+        \end{twocolentry}
+
+        \vspace{0.09 cm}
+        \begin{onecolentry}
+            \begin{highlights}
+                \item Fine-tuned Qwen2.5, Llama 3, and DeepSeek-R1 7-8B with unsloth for provenance graph construction
+            \end{highlights}
+        \end{onecolentry}
+
+        \vspace{0.09 cm}
+
+        \begin{twocolentry}{
+            January 2025 - April 2025
+        }
+            \textbf{MANGA NLP Lab}
+
+            \textit{Undergraduate Research Assistant: Optimization}
+        \end{twocolentry}
+
+        \vspace{0.09 cm}
+        \begin{onecolentry}
+            \begin{highlights}
+                \item Reimplemented the FLORA optimizer and benchmarked it against LoRA with AdamW on 3B and 7B models
+            \end{highlights}
+        \end{onecolentry}
+
+        \vspace{0.09 cm}
+
+        \begin{twocolentry}{
+            May 2023 - August 2023
+        }
+            \textbf{Hochschule für Technik und Wirtschaft Dresden}
+
+            \textit{Summer Research Intern}
+        \end{twocolentry}
+
+        \vspace{0.09 cm}
+        \begin{onecolentry}
+            \begin{highlights}
+                \item DAAD RISE Intern; trained a 7-DOF Franka Emika arm in Nvidia Isaac Sim for block manipulation using TRPO and PPO
+            \end{highlights}
+        \end{onecolentry}
+
+        \vspace{0.09 cm}
+
+    \section{Projects}
+        \begin{twocolentry}{July 2026}
+            \textbf{\href{https://www.youtube.com/watch?v=FGT7LZbZe-g}{CHIPS: From Design to Data Center}}
+        \end{twocolentry}
+
+        \vspace{0.09 cm}
+        \begin{onecolentry}
+            \begin{highlights}
+                \item Taught a 2.5-hour freeCodeCamp course on the semiconductor supply chain (229k+ views)
+            \end{highlights}
+        \end{onecolentry}
+
+        \begin{twocolentry}{April 2026}
+            \textbf{\href{https://rlvrbook.com/}{Reinforcement Learning from Verifiable Rewards}}
+        \end{twocolentry}
+
+        \vspace{0.09 cm}
+        \begin{onecolentry}
+            \begin{highlights}
+                \item Wrote an 11-chapter textbook on verifier design, reward hacking, and reinforcement learning for agents
+            \end{highlights}
+        \end{onecolentry}
+
+        \begin{twocolentry}{February 2026}
+            \textbf{\href{https://www.youtube.com/watch?v=7q4D6_3syuE}{Data Parallelism from Scratch}}
+        \end{twocolentry}
+
+        \vspace{0.09 cm}
+        \begin{onecolentry}
+            \begin{highlights}
+                \item Implemented distributed data parallel training from scratch (\href{https://github.com/kiankyars/microddp}{microddp}): all-reduce, gradient bucketing, and overlapped communication; 1.75-hour freeCodeCamp course (21k+ views)
+            \end{highlights}
+        \end{onecolentry}
+
+        \vspace{0.09 cm}
+
+        \begin{twocolentry}{January 2026}
+            \textbf{\href{https://www.youtube.com/watch?v=D5F8kp_azzw}{Pipeline Parallelism from Scratch}}
+        \end{twocolentry}
+
+        \vspace{0.09 cm}
+        \begin{onecolentry}
+            \begin{highlights}
+                \item Implemented a PyTorch pipeline-parallel trainer from scratch (\href{https://github.com/kiankyars/micropp}{micropp}): model partitioning, send/recv primitives, and naive, GPipe, and 1F1B schedules; 3.5-hour freeCodeCamp course (39k+ views)
+            \end{highlights}
+        \end{onecolentry}
+
+        \vspace{0.09 cm}
+
+        \begin{twocolentry}{October 2025}
+            \textbf{\href{https://github.com/kiankyars/DeepLearning}{nanochat from Scratch}}
+        \end{twocolentry}
+
+        \vspace{0.09 cm}
+        \begin{onecolentry}
+            \begin{highlights}
+                \item Re-implemented and trained nanochat on an 8XH100 node with DeepSpeed ZeRO-2
+            \end{highlights}
+        \end{onecolentry}
+
+        \vspace{0.09 cm}
+
+        \begin{twocolentry}{June 2025}
+            \textbf{\href{https://github.com/kiankyars/Ultra-Scale-Playbook-Series}{Hugging Face Ultra Scale Playbook Series}}
+        \end{twocolentry}
+
+        \vspace{0.09 cm}
+        \begin{onecolentry}
+            \begin{highlights}
+                \item Created a \href{https://youtube.com/playlist?list=PLWVevi-n5pPy-Y9swxvs5AiTwA_QzUXsr\&si=TpY9vB9jMqNBk3aZ}{16-part video series} on the Hugging Face Ultra-Scale Playbook; recognized by \href{https://kiankyars.github.io/imgs/2025-08-29-weekly-victories/uspb.jpg}{Thomas Wolf}
+            \end{highlights}
+        \end{onecolentry}
+
+        \vspace{0.09 cm}
+
+    \section{Education}
+        \begin{twocolentry}{C/O 2025 \textit{Grade: 3.9/4.0}}
+            \textbf{BSc Computer Science, Honours - University of Alberta}
+        \end{twocolentry}
+
+    \section{Interests}
+        \begin{onecolentry}
+            \begin{highlights}
+                \item Polyglot (English, French, Farsi, German) and ultrarunner (longest distance: \href{https://flow.polar.com/shared/7ea63b8f2e9504d06c913efc08e9c8cd}{108.67 km})
+            \end{highlights}
+        \end{onecolentry}
+
+\end{document}

@@ -1,0 +1,224 @@
+%-------------------------
+% Resume in Latex
+% Author : Jake Gutierrez
+% Based off of: https://github.com/sb2nov/resume
+% License : MIT
+%------------------------
+
+\documentclass[letterpaper,11pt]{article}
+
+\usepackage{latexsym}
+\usepackage[empty]{fullpage}
+\usepackage{titlesec}
+\usepackage{marvosym}
+\usepackage[usenames,dvipsnames]{color}
+\usepackage{verbatim}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+\usepackage{fancyhdr}
+\usepackage[english]{babel}
+\usepackage{tabularx}
+\usepackage{fontawesome5}
+\usepackage{multicol}
+\setlength{\multicolsep}{-3.0pt}
+\setlength{\columnsep}{-1pt}
+\input{glyphtounicode}
+
+
+%----------FONT OPTIONS----------
+
+\pagestyle{fancy}
+\fancyhf{} % clear all header and footer fields
+\fancyfoot{}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+
+% Adjust margins
+\addtolength{\oddsidemargin}{-0.6in}
+\addtolength{\evensidemargin}{-0.5in}
+\addtolength{\textwidth}{1.19in}
+\addtolength{\topmargin}{-.7in}
+\addtolength{\textheight}{1.4in}
+
+\urlstyle{same}
+
+\raggedbottom
+\raggedright
+\setlength{\tabcolsep}{0in}
+
+% Sections formatting
+\titleformat{\section}{
+  \vspace{-4pt}\scshape\raggedright\large\bfseries
+}{}{0em}{}[\color{black}\titlerule \vspace{-5pt}]
+
+% Ensure that generate pdf is machine readable/ATS parsable
+\pdfgentounicode=1
+
+%-------------------------
+% Custom commands
+\newcommand{\resumeItem}[1]{
+  \item\small{
+    {#1 \vspace{-2pt}}
+  }
+}
+
+\newcommand{\classesList}[4]{
+    \item\small{
+        {#1 #2 #3 #4 \vspace{-2pt}}
+  }
+}
+
+\newcommand{\resumeSubheading}[4]{
+  \vspace{-2pt}\item
+    \begin{tabular*}{1.0\textwidth}[t]{l@{\extracolsep{\fill}}r}
+      \textbf{#1} & \textbf{\small #2} \\
+      \textit{\small#3} & \textit{\small #4} \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeSubSubheading}[2]{
+    \item
+    \begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
+      \textit{\small#1} & \textit{\small #2} \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeProjectHeading}[2]{
+    \item
+    \begin{tabular*}{1.001\textwidth}{l@{\extracolsep{\fill}}r}
+      \small#1 & \textbf{\small #2}\\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeSubItem}[1]{\resumeItem{#1}\vspace{-4pt}}
+
+\renewcommand\labelitemi{$\vcenter{\hbox{\tiny$\bullet$}}$}
+\renewcommand\labelitemii{$\vcenter{\hbox{\tiny$\bullet$}}$}
+
+\newcommand{\resumeSubHeadingListStart}{\begin{itemize}[leftmargin=0.0in, label={}]}
+\newcommand{\resumeSubHeadingListEnd}{\end{itemize}}
+\newcommand{\resumeItemListStart}{\begin{itemize}}
+\newcommand{\resumeItemListEnd}{\end{itemize}\vspace{-5pt}}
+
+%-------------------------------------------
+%%%%%%  RESUME STARTS HERE  %%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+
+\begin{document}
+
+%----------HEADING----------
+\begin{center}
+    {\Huge \scshape Ari Mirsky} \\ \vspace{1pt}
+    New York, NY \\ \vspace{1pt}
+    \small \raisebox{-0.1\height}\faPhone\ [phone redacted] ~ \href{mailto:[email redacted]}{\raisebox{-0.2\height}\faEnvelope\  \underline{[email redacted]}} ~
+    \href{https://www.linkedin.com/in/arimirsky/}{\raisebox{-0.2\height}\faLinkedin\ \underline{linkedin.com/in/arimirsky}}  ~
+    \href{https://github.com/AriMirsky}{\raisebox{-0.2\height}\faGithub\ \underline{github.com/AriMirsky}}
+    \vspace{-10pt}
+\end{center}
+
+
+%-----------EDUCATION-----------
+\section{Education}
+  \resumeSubHeadingListStart
+    \resumeSubheading
+      {Cornell University}{Aug. 2021 -- May 2025}
+      {Bachelor of Science in Computer Science, Minor in Mathematics}{Ithaca, NY}
+  \resumeSubHeadingListEnd
+\vspace{-16pt}
+
+%-----------EXPERIENCE-----------
+\section{Experience}
+ \resumeSubHeadingListStart
+    \resumeSubheading
+      {Amazon}{Jul. 2025 -- Present}
+      {Software Development Engineer I}{New York, NY}
+      \resumeItemListStart
+        \resumeItem{Built an MCP tool evaluation framework leveraging AI agents to automate response grading, establishing regression testing for prompt changes}
+        \resumeItem{Won a hackathon for an AI-powered feedback tool that generated context-aware multiple choice questions, increasing feedback granularity on the team's agent development platform used across Amazon}
+        \resumeItem{Led the consolidation and deprecation of legacy petabyte-scale data engineering platforms, reducing operational load by 1 SDE-year annually and simplifying onboarding for dependent teams}
+        \resumeItem{Built networking canaries leveraging static config analysis and live traffic probes to surface issues across 25,000+ teams, reducing detection time from hours to minutes}
+      \resumeItemListEnd
+      \vspace{-5pt}
+
+    \resumeSubheading
+      {Cornell University}{Aug. 2023 -- May 2025}
+      {Teaching Assistant}{Ithaca, NY}
+      \resumeItemListStart
+        \resumeItem{Awarded CIS TA Recognition Award for outstanding teaching across 4 semesters}
+        \resumeItem{Taught Discrete Structures (Fall 2023), Analysis of Algorithms (Spring 2024, Fall 2024), and Operating Systems (Spring 2025)}
+      \resumeItemListEnd
+      \vspace{-5pt}
+
+    \resumeSubheading
+      {Amazon}{May 2024 -- Aug. 2024}
+      {Software Engineer Intern}{New York, NY}
+      \resumeItemListStart
+        \resumeItem{Developed dataset correctness monitoring using AWS Glue, Lambda functions, and CloudWatch}
+        \resumeItem{Saved 5+ SDE hours/month of alarm debugging by building dataset health metric dashboards}
+        \resumeItem{Eliminated 25+ tickets/month with alarm consolidation and the deprecation of old systems}
+      \resumeItemListEnd
+      \vspace{-5pt}
+
+    \resumeSubheading
+      {Amazon}{May 2023 -- Aug. 2023}
+      {Software Engineer Intern}{New York, NY}
+      \resumeItemListStart
+        \resumeItem{Developed Grafana dashboards adopted across Amazon organizations for monitoring authentication metrics}
+        \resumeItem{Architected a microservice on EC2 and S3 using Amazon Redshift telemetry data, enabling Amazon services to assess Transitive Authentication adoption with sub-second responses}
+      \resumeItemListEnd
+      \vspace{-5pt}
+    
+    \resumeSubheading
+      {Niemack Research Group}{May 2022 -- Jun. 2023}
+      {Programmer Analyst}{Ithaca, NY}
+      \resumeItemListStart
+        \resumeItem{Engineered an automated data pipeline from telescope parameters to cosmological parameter constraints}
+        \resumeItem{Published open source code generalizable to other telescope designs and observing locations}
+        \resumeItem{Generated simulated sky maps using calculated sensitivity data to validate pipeline outputs}
+      \resumeItemListEnd
+      \vspace{-5pt}
+  \resumeSubHeadingListEnd
+\vspace{-16pt}
+%-----------PROJECTS-----------
+\section{Projects}
+    \resumeSubHeadingListStart
+    \resumeSubheading
+      {Cornell Autonomous Bicycle}{Oct. 2021 -- May 2025}
+      {Team Lead}{Ithaca, NY}
+      \resumeItemListStart
+        \resumeItem{Managed 15 members across software, mechanical, and business, coordinating hardware procurement, fabrication timelines, sponsor relations, and a public showcase to the Cornell community}
+      \resumeItemListEnd
+      \vspace{-7pt}
+
+      \resumeSubSubheading{Software Lead}{}
+      \resumeItemListStart
+        \resumeItem{Integrated vision, navigation, and controls systems including LiDAR-based perception, linear quadratic regulators for balance control, and ROS-based hardware interfaces}
+      \resumeItemListEnd
+      \vspace{-7pt}
+
+      \resumeSubSubheading{Navigation Lead}{}
+      \resumeItemListStart
+        \resumeItem{Researched, designed, and implemented reinforcement learning algorithms for obstacle avoidance including Q-learning, and a random forest model to optimize state space sampling density}
+      \resumeItemListEnd
+      \vspace{-7pt}
+
+      \resumeSubSubheading{Navigation Developer}{}
+      \resumeItemListStart
+        \resumeItem{Implemented path following and collision avoidance algorithms and integrated bicycle hardware with navigation software using ROS}
+      \resumeItemListEnd   
+      \vspace{-7pt}
+     \resumeSubHeadingListEnd
+       
+\vspace{-14pt}
+
+%-----------PROGRAMMING SKILLS-----------
+\section{Technical Skills}
+\vspace{-3pt}
+ \begin{itemize}[leftmargin=0.15in, label={}]
+    \small{\item{
+     \textbf{Languages}{: Java, TypeScript, Python, SQL, Scala, Kotlin, Go, Bash, Ruby, JavaScript, HTML/CSS, OCaml, C, C++} \\
+     \textbf{Frameworks}{: AWS CDK, Coral, Smithy, Spark, Docker, React, ROS, NumPy} \\
+     \textbf{Technologies}{: AWS (Lambda, DynamoDB, Kinesis, Step Functions, VPC, Route 53, and more), Grafana, Git, Protobuf} \\
+    }}
+ \end{itemize}
+\end{document}

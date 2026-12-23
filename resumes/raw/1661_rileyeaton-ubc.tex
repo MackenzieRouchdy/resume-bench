@@ -1,0 +1,240 @@
+%-------------------------------
+% General SWE Resume in LaTeX
+% Author: Riley Eaton
+% Many sections of the code used for formatting are from:
+% https://github.com/jakegut/resume
+%-------------------------------
+
+% page sizing
+\documentclass[letterpaper,10pt]{article}
+% all required packages
+\usepackage{latexsym}
+\usepackage[empty]{fullpage}
+\usepackage{titlesec}
+\usepackage{marvosym}
+\usepackage[usenames,dvipsnames]{color}
+\usepackage{verbatim}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+\usepackage{fancyhdr}
+\usepackage{fontawesome}
+\usepackage[english]{babel}
+\usepackage{tabularx}
+\input{glyphtounicode}
+
+%---------- Alternative Font Options ----------
+% sans-serif
+% \usepackage[sfdefault]{roboto}
+% serif
+% \usepackage{charter}
+
+% setting up style and footers/headers
+\pagestyle{fancy}
+\fancyhf{} % clear all header and footer fields
+\fancyfoot{}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+
+% fix margins
+\addtolength{\oddsidemargin}{-0.5in}
+\addtolength{\evensidemargin}{-0.5in}
+\addtolength{\textwidth}{1in}
+\addtolength{\topmargin}{-.5in}
+\addtolength{\textheight}{1.0in}
+\raggedbottom
+\raggedright
+\setlength{\tabcolsep}{0in}
+
+% hyperlink appearance
+\urlstyle{same}
+
+% sections formatting
+\titleformat{\section}{
+  \vspace{-4pt}\scshape\raggedright\large
+}{}{0em}{}[\color{black}\titlerule \vspace{-5pt}]
+
+% ensure that generate pdf is machine readable/ATS parsable
+\pdfgentounicode=1
+
+%------------- Custom Commands -------------
+% create a resume ordered list item
+\newcommand{\resumeItem}[1]{
+  \item\small{
+    {#1 \vspace{-2pt}}
+  }
+}
+
+% create a resume ordered list item for projects
+\newcommand{\resumeProjectItem}[1]{
+  \item\footnotesize{
+    {#1 \vspace{-1.5pt}}
+  }
+}
+
+% create subheading text on the resume
+\newcommand{\resumeSubheading}[4]{
+  \vspace{-0.9pt}\item
+    \begin{tabular*}{0.97\textwidth}[t]{l@{\extracolsep{\fill}}r}
+      \textbf{\small#1} & \small#2 \\
+      \textit{\small#3} & \textit{\small #4} \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+% create a sub-subheading text on the resume
+\newcommand{\resumeSubSubheading}[2]{
+    \item
+    \begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
+      \textit{\small#1} & \textit{\small #2} \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+% create a subheading for a project describing what was used to build it
+\newcommand{\resumeProjectHeading}[2]{
+    \item
+    \begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
+      \small#1 & #2 \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+% various resume commands to end sections
+\newcommand{\resumeSubItem}[2]{\resumeItem{#1}\vspace{-4pt}}
+\renewcommand\labelitemii{$\vcenter{\hbox{\tiny$\bullet$}}$}
+\newcommand{\resumeSubHeadingListStart}{\begin{itemize}[leftmargin=0.15in, label={}]}
+\newcommand{\resumeSubHeadingListEnd}{\end{itemize}}
+\newcommand{\resumeItemListStart}{\begin{itemize}}
+\newcommand{\resumeItemListEnd}{\end{itemize}\vspace{-5pt}}
+
+% define various spacing variables
+\def\iconSpace{0.5pt}
+\def\iconSpaceBefore{0.1pt}
+\def\proficiencySpace{3pt}
+\def\projectSpaceBefore{1pt}
+
+%--------------- RESUME CONTENT ---------------
+\begin{document}
+
+% Top of resume, where name and contact information are available as hyperlinks
+\begin{center}
+    \fontsize{18}{18}\textbf{\scshape Riley Eaton} \\ \vspace{2pt}
+    \small \faPhoneSquare \hspace{\iconSpace} [phone redacted]
+    $|$ \faEnvelope \hspace{\iconSpace} \underline{\href{mailto:[email redacted]}{[email redacted]}}
+    $|$ \faLinkedinSquare \hspace{\iconSpace} \underline{\href{https://linkedin.com/in/rileyeaton}{linkedin.com/in/rileyeaton}}
+    $|$ \faGithub \hspace{\iconSpace} \underline{\href{https://github.com/rileyeaton-ubc}{github.com/rileyeaton-ubc}}
+\end{center}
+
+%----------- Education Section ----------
+\section{Education}
+  \resumeSubHeadingListStart
+    % UBC
+    \resumeSubheading
+      {The University of British Columbia}{Sep 2024 -- Apr 2026 (Expected)}
+      {Master of Science in Computer Science; 4.0 GPA}{Kelowna, BC}
+      \resumeItemListStart
+        \resumeItem{Awarded the \textbf{UBC Okanagan Graduate Research Scholarship} in recognition of academic achievement}
+      \resumeItemListEnd
+    % Trent
+    \resumeSubheading
+      {Trent University}{Sep 2019 -- Apr 2023}
+      {Bachelor of Science Honours in Computer Science}{Peterborough, ON}
+      \resumeItemListStart
+        \resumeItem{Named to the Dean's Honour Roll}
+      \resumeItemListEnd
+  \resumeSubHeadingListEnd
+
+%----------- Experience Section -----------
+\section{Experience}
+  \resumeSubHeadingListStart
+    % BC Cancer
+    \resumeSubheading
+      {Graduate Student, Data Engineer}{Sep 2024 -- Present}
+      {BC Cancer}{Kelowna, BC}
+      \resumeItemListStart
+        \resumeItem{Conducting research in medical imaging analysis for early detection of \textbf{lung} and \textbf{breast} cancer}
+        \resumeItem{Engineering pipelines to de-identify (pseudonymize) patient data to enable future ML model development}
+      \resumeItemListEnd
+    % Graduate Council
+    \resumeSubheading
+      {Graduate Student Advisory Council Member}{Oct 2024 -- Present}
+      {The University of British Columbia}{Kelowna, BC}
+      \resumeItemListStart
+        \resumeItem{Advocating for graduate education and initiatives on campus as the faculty of Science representative to the Dean}
+      \resumeItemListEnd
+    % IBM SA
+    \resumeSubheading
+      {Solutions Architect, Data and AI}{Jun 2023 -- Aug 2024}
+      {IBM}{Toronto, ON}
+      \resumeItemListStart
+        \resumeItem{Developed custom demos, proof of concepts, workshops, and MVPs for clients, presenting to organizations or individual executives. Covered data management, data fabric, and generative AI product portfolios}
+        \resumeItem{Exceeded 2023 quota by \textbf{over 450\%}, achieved \textbf{top 1\%} for yearly learning hours, and invited to IBM's Golden Circle 2024}
+        \resumeItem{\textbf{Promoted} after 9 months to oversee territory outside of Ontario (MB, SK, NS, NB, NL, and P.E.I.)}
+      \resumeItemListEnd
+    % IBM Intern
+    \resumeSubheading
+      {Software Developer Intern, Full-Stack}{May 2020 -- May 2023}
+      {IBM}{Markham, ON}
+      \resumeItemListStart
+        \resumeItem{Collaborated in an Agile development team to build automation and productivity tools for sales enablement}
+        \resumeItem{Began first full-time internship in summer 2020 and subsequently \textbf{asked to return} for student-on-call positions and \textbf{two additional} summer internships, working with larger teams each term}
+        \resumeItem{Work from 2020 to 2022 culminated in an application that now serves as IBM's learning platform, adopted by over \textbf{14,000} sales professionals and \textbf{800} executives worldwide}
+      \resumeItemListEnd
+      % Trent grader
+      \resumeSubheading
+      {Undergraduate Grader, Computer Science}{Jan 2022 -- Apr 2022}
+      {Trent University}{Peterborough, ON}
+      \resumeItemListStart
+        \resumeItem{Graded assignments for \textbf{200} undergraduate students in C\# programming}
+        \resumeItem{Provided detailed, constructive feedback to help students improve coding practices, and offered individual help upon request}
+      \resumeItemListEnd
+  \resumeSubHeadingListEnd
+
+%----------- Projects Section -----------
+\section{Projects}
+    \resumeSubHeadingListStart
+      % Avionics SRAD flight computer 
+      \resumeProjectHeading
+          {\textbf{Avionics System, SRAD Flight Computer} $|$ \textit{C++, Arduino, ICs, Git}}{Oct 2024 -- Present}
+          \resumeItemListStart
+            \vspace{\projectSpaceBefore}
+            \resumeProjectItem{Subteam of the UBC Aerial Robotics and Rocketry Club, convening weekly to plan and solve new problems collaboratively}
+            \resumeProjectItem{Developing a custom avionics system for telemetry and descent control of high-power rocket during \textbf{Launch Canada 2025}}
+          \resumeItemListEnd
+      % Jersey Number Recognition
+      \resumeProjectHeading
+          {\href{https://github.com/rileyeaton-ubc/COSC519-Jersey-Number-Recognition}{\textbf{Deep Learning Pipeline: Jersey Number Recognition} \faGithub} \hspace{\iconSpace}$|$ \textit{Python, PyTorch, OpenCV, Git}}{Jan 2025 -- Apr 2025}
+          \resumeItemListStart
+            \vspace{\projectSpaceBefore}
+            \resumeProjectItem{Final project for UBC's Deep Learning course: Improve a published multi-stage deep learning pipeline for the SoccerNet Jersey Number Recognition Challenge using PARSeq, ViTPose, and a custom ResNet-34 legibility classifier.}
+            \resumeProjectItem{Achieved the highest EvalAI challenge accuracy of \textbf{86.04\%}, earning the \textbf{top grade} in the class}
+          \resumeItemListEnd
+      % IntelliShell
+      \resumeProjectHeading
+          {\href{https://github.com/rileyeaton-ubc/intellishell-ai-hackathon}{\textbf{Interactive Shell - IntelliShell} \faGithub} \hspace{\iconSpace}$|$ \textit{C, Unix, LLMs, Git}}{Sep 2024}
+          \resumeItemListStart
+            \vspace{\projectSpaceBefore}
+            \resumeProjectItem{A Unix shell written in C with all standard features, augmented with generative AI to help users learn the command line linterface. Invalid commands are processed by a large language model, which summarizes errors and suggests fixes.}
+            \resumeProjectItem{\textbf{Won 3\textsuperscript{rd} place} at UBC's AI for Social Good Hackathon}
+          \resumeItemListEnd
+      % Reinforcement learning tutorial
+      \resumeProjectHeading
+          {\href{https://youtu.be/e59wArs9kp4}{\textbf{Reinforcement Learning Tutorial} \faYoutubePlay} \hspace{\iconSpace}$|$ \textit{Python}}{Oct 2019}
+          \resumeItemListStart
+            \vspace{\projectSpaceBefore}
+            \resumeProjectItem{Developed a Q-learning program for pathfinding in first-year university, along with a tutorial video to educate others}
+            \resumeProjectItem{Used no ML libraries: the algorithm and underlying equations were implemented \textbf{manually}}
+          \resumeItemListEnd
+    \resumeSubHeadingListEnd
+
+%----------- Skills Section -----------
+\section{Proficiencies}
+\vspace{2pt}
+ \begin{itemize}[leftmargin=0.15in, label={}]
+    \small{\item{
+     \textbf{Technical Skills}{: Parallel Computing, Applied Computer Vision, Deep Learning Architectures, Relational Databases, NoSQL Databases (MongoDB), Data Pipelines, Medical Informatics, DICOM Standard, Unix/Linux, Fault Tolerance, Telemetry} \vspace{\proficiencySpace} \\ 
+     \textbf{Software Engineering}{: Version Control (Git), Agile, Kanban, TDD, Cloud Deployment, Backend, MLOps, CI/CD, REST APIs} \vspace{\proficiencySpace} \\ 
+     \textbf{Languages}{: Python, MATLAB, R, C, CUDA, Arduino, $C\#$, Java, JavaScript, HTML, CSS, PHP, SQL, MIPS Assembly, LaTeX} \vspace{\proficiencySpace} \\
+     \textbf{Developer Tools}{: Docker, GitHub Actions, AWS, IBM Cloud, .NET Framework, Jupyter, Jira, Trello, Markdown} \vspace{\proficiencySpace} \\
+     \textbf{Soft Skills}{: Technical Writing, Technical Sales, Client Relations, Public Speaking, Teaching, Mentorship, Adaptability}
+    }}
+ \end{itemize}
+
+\end{document}

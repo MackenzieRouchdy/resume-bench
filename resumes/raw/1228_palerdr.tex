@@ -1,0 +1,120 @@
+\documentclass[10pt,letterpaper]{article}
+\usepackage[letterpaper,top=0.48in,bottom=0.44in,left=0.58in,right=0.58in]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage{mathptmx}
+\usepackage{microtype}
+\usepackage{enumitem}
+\usepackage{xcolor}
+\IfFileExists{ulem.sty}{\usepackage[normalem]{ulem}\setlength{\ULdepth}{1.4pt}}{}
+\providecommand{\uline}[1]{\underline{#1}}
+\usepackage{hyperref}
+\definecolor{linkblue}{HTML}{1A4F9C}
+\definecolor{rulegray}{HTML}{444444}
+\hypersetup{
+colorlinks=true,
+urlcolor=linkblue,
+pdftitle={James Cenawood Resume 2028 V1},
+pdfauthor={James Cenawood},
+pdfsubject={Software Engineering and Backend}
+}
+\pagestyle{empty}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{0pt}
+\linespread{1.00}
+\raggedright
+\raggedbottom
+\newlength{\sectiongap}   \setlength{\sectiongap}{5.0pt}
+\newlength{\sectiondrop}  \setlength{\sectiondrop}{3.0pt}
+\newlength{\entrygap}     \setlength{\entrygap}{2.8pt}
+\newlength{\bulletgap}    \setlength{\bulletgap}{0.6pt}
+\newlength{\labelwd}
+\setlist[itemize]{
+leftmargin=0.22in,
+labelsep=0.07in,
+label=\raisebox{0.12ex}{\scriptsize$\bullet$},
+topsep=2.0pt,
+partopsep=0pt,
+parsep=0pt,
+itemsep=\bulletgap
+}
+\newcommand{\resumelink}[2]{\href{#1}{\uline{\textcolor{linkblue}{#2}}}}
+\newcommand{\resumesection}[1]{%
+\vspace{\sectiongap}%
+{\bfseries\MakeUppercase{#1}}\par
+\vspace{1.5pt}%
+{\color{rulegray}\hrule height 0.6pt}%
+\vspace{\sectiondrop}%
+}
+\newcommand{\entry}[3]{%
+\vspace{\entrygap}%
+\textbf{#1}\ \textcolor{rulegray}{\textbar}\ \textit{#2}\hfill #3\par
+\vspace{1.0pt}%
+}
+\newcommand{\detail}[2]{%
+\settowidth{\labelwd}{\textit{#1:} }%
+\hangindent=\labelwd\hangafter=1
+\textit{#1:} #2\par
+}
+\begin{document}
+\begin{center}
+{\fontsize{18}{20}\selectfont\bfseries JAMES CENAWOOD}\\[2.5pt]
+{\small
+\resumelink{mailto:[email redacted]}{[email redacted]}    \ \textcolor{rulegray}{\textbar}\     [phone redacted]    \ \textcolor{rulegray}{\textbar}\     \resumelink{https://github.com/palerdr}{github.com/palerdr}    \ \textcolor{rulegray}{\textbar}\     \resumelink{https://www.linkedin.com/in/james-cenawood/}{linkedin.com/in/james-cenawood}    \ \textcolor{rulegray}{\textbar}\     \resumelink{https://palerdr.github.io/}{palerdr.github.io}  }
+\end{center}
+
+\resumesection{Education}
+\textbf{Cornell University}\ \textcolor{rulegray}{\textbar}\ \textit{College of Engineering, Ithaca, NY}\hfill Aug 2024 -- May 2028 (Expected)\par
+\vspace{1.0pt}
+Bachelor of Science in Computer Science\ \textcolor{rulegray}{\textbar}\ GPA: 3.9\par
+\vspace{2.0pt}
+\detail{Coursework}{Object-Oriented Programming \& Data Structures, Functional Programming}
+\detail{In progress}{Analysis of Algorithms, Machine Learning}
+
+\resumesection{Experience}
+\entry{Northwell Health}{Data Science Intern -- New Hyde Park, NY}{Jun 2026 -- Aug 2026}
+\begin{itemize}
+\item Built a natural-language-to-SQL agent in Python and LangGraph that validates structured query plans against Epic EHR schema metadata before compiling SQL; enforced deterministic safety checks without patient-data access
+\item Raised top-5 retrieval hit rate from 53.8\% to 75\% across \textasciitilde{}250 analyst queries by combining BM25/SQLite full-text search with dense-vector retrieval over 40{,}551 Epic schema files and 482{,}130 chunks
+\item Tied for first in the intern Kaggle competition using an Optuna-tuned CatBoost and TabNet ensemble
+\end{itemize}
+
+\entry{Cornell Physical Intelligence}{Software Subteam Lead -- Ithaca, NY}{Dec 2025 -- Present}
+\begin{itemize}
+\item Lead an eight-engineer subteam, owning the research agenda and implementation for mapless visual navigation and collective-thrust/body-rate control in Anduril's AI Grand Prix; passed Virtual Qualifier 1 at 17.2s
+\item Enforced race-time telemetry limits to block policies from reading unavailable state; built a Python/PowerShell harness for simulator launch, scoring, telemetry capture, and experiment summaries
+\item Designed and administered 20+ technical interviews using an original drone-themed algorithms problem set
+\end{itemize}
+
+\entry{Cornell Extended Reality}{Software Team Member -- Ithaca, NY}{Aug 2025 -- Present}
+\begin{itemize}
+\item Designed a typed, multi-tenant memory backend for an AI smart-glasses assistant (FastAPI, PostgreSQL, SQLAlchemy), storing conversation episodes, time-scoped facts, summaries, and relationship graphs
+\item Built a natural-language person resolver with multi-pass name matching and disambiguation hints for descriptions that matched multiple stored identities
+\end{itemize}
+
+\resumesection{Projects}
+\entry{AlgoSplit}{Full-Stack Algorithmic Training Planner}{2025 -- 2026}
+\begin{itemize}
+\item Shipped authenticated web and iOS clients for an algorithmic training planner (FastAPI, Supabase, React, Expo), with workout logging, history, split comparison, and 3D stimulus visualization
+\item Cut p95 analysis latency from 31.9 ms to 3.85 ms (8.3$\times$) in a local benchmark by porting the analysis kernel to Rust; checked numeric parity with Python within 1e-8
+\item Modeled training stimulus and fatigue across 29 muscle regions from hypertrophy research; increased model-scored net weekly stimulus by 35\% on average across 100+ user-submitted splits
+\end{itemize}
+
+\entry{Surpassing the Leader}{Exact Stochastic-Game Solver}{2026}
+\begin{itemize}
+\item Built a stochastic-game solver and verification pipeline in Python, OCaml, C++, and Rust; proved a state-space reduction from 5.27 billion states to 289.4 million equivalence classes
+\item Replaced a linear-programming inner loop with a closed-form recurrence; solved the 289-million-class game in 49 seconds on a laptop, down from 1.5 hours on a 12-core desktop, with independent scalar verification
+\end{itemize}
+
+\entry{Sentinel}{1st Place, URMC x WICC x Gemini Hackathon}{2026}
+\begin{itemize}
+\item Built a QR-based waiting-room triage prototype (TypeScript, LangChain, Gemini API) with conversational intake and a deterministic Emergency Severity Index (ESI) rules engine for a live patient queue
+\item Designed queue controls with emergency overrides and promotion hysteresis; constrained Gemini to advisory reordering within severity bands and escalation requests
+\end{itemize}
+
+\resumesection{Skills \& Interests}
+{\small
+\detail{Languages}{Python, SQL, TypeScript, Rust, C++, OCaml}
+\detail{Tools \& Frameworks}{FastAPI, PostgreSQL, SQLAlchemy, React, Supabase, Docker, Git, LangGraph, PyTorch, TensorFlow}
+\detail{Interests}{Tournament Poker, Game Design, 3D Animation, Rock Climbing}
+}
+\end{document}

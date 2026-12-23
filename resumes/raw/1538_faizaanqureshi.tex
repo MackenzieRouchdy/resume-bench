@@ -1,0 +1,127 @@
+\documentclass[letterpaper,11pt]{article}
+\usepackage{fontspec}
+\setmainfont{PT Sans}[Scale=0.94, Ligatures=TeX]
+\usepackage{latexsym}
+\usepackage[empty]{fullpage}
+\usepackage{titlesec}
+\usepackage[usenames,dvipsnames]{color}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+\hypersetup{pdftitle={Faizaan Qureshi - Resume},pdfauthor={Faizaan Qureshi}}
+\usepackage{fancyhdr}
+\usepackage{tabularx}
+\pagestyle{fancy}
+\fancyhf{}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+\addtolength{\oddsidemargin}{-0.55in}
+\addtolength{\evensidemargin}{-0.55in}
+\addtolength{\textwidth}{1.1in}
+\addtolength{\topmargin}{-0.7in}
+\addtolength{\textheight}{1.4in}
+\urlstyle{same}
+\raggedbottom
+\raggedright
+\setlength{\tabcolsep}{0in}
+\titleformat{\section}{\vspace{-5pt}\raggedright\large\bfseries}{}{0em}{}[\color{black}\titlerule \vspace{-5pt}]
+
+\newcommand{\resumeItem}[1]{\item\small{#1 \vspace{-2pt}}}
+\newcommand{\resumeSubheading}[4]{
+  \vspace{-2pt}\item
+    \begin{tabular*}{\textwidth}[t]{l@{\extracolsep{\fill}}r}
+      \textbf{#1} & #2 \\
+      \textit{\small #3} & \textit{\small #4} \\
+    \end{tabular*}\vspace{-7pt}
+}
+\newcommand{\resumeProjectHeading}[2]{
+    \item
+    \begin{tabular*}{\textwidth}{l@{\extracolsep{\fill}}r}
+      \small#1 & #2 \\
+    \end{tabular*}\vspace{-7pt}
+}
+\renewcommand\labelitemii{$\vcenter{\hbox{\tiny$\bullet$}}$}
+\newcommand{\resumeSubHeadingListStart}{\begin{itemize}[leftmargin=0.0in, label={}]}
+\newcommand{\resumeSubHeadingListEnd}{\end{itemize}}
+\newcommand{\resumeItemListStart}{\begin{itemize}[itemsep=0.35pt]}
+\newcommand{\resumeItemListEnd}{\end{itemize}\vspace{-5pt}}
+
+\begin{document}
+
+\begin{center}
+  {\Huge \textbf{Faizaan Qureshi}} \\ \vspace{3pt}
+  \small
+  [phone redacted] ~$|$~
+  \href{mailto:[email redacted]}{\underline{[email redacted]}} ~$|$~
+  \href{https://faizaanqureshi.com}{\underline{faizaanqureshi.com}} ~$|$~
+  \href{https://linkedin.com/in/faizaan-qureshi}{\underline{linkedin.com/in/faizaan-qureshi}} ~$|$~
+  \href{https://github.com/faizaanqureshi}{\underline{github.com/faizaanqureshi}}
+\end{center}
+\vspace{-8pt}
+
+\section{EXPERIENCE}
+\resumeSubHeadingListStart
+
+\resumeSubheading{Distyl AI}{Aug 2026 -- Present}{AI Engineer}{New York, NY}
+\resumeItemListStart
+\resumeItem{Forward-deployed with a US health insurer whose prior authorization AI processes \textbf{5,000--10,000 cases nightly}. Partner with clinicians and engineers to define decision rules, test releases on site and resolve production incidents.}
+\resumeItem{Took over a stalled monitoring dashboard and built the first version in \textbf{18 days}. Simplified a nine-stage design to three workers that recover missed jobs and use an LLM to explain disagreements between model and clinician decisions.}
+\resumeItem{Fixed missing clinician data across \textbf{202,899 results} by correcting a parent-child join. Cut a quadratic query from \textbf{15+ minutes to 8 seconds}. The nightly pipeline now finishes in \textbf{about 14 minutes} after previously timing out at one hour.}
+\resumeItem{Found errors in about \textbf{22\% of reference labels} while evaluating the LLM on 141 cases. Added human review for approvals with blank decision steps and replayed \textbf{344 recorded outputs} to verify that no previous decisions changed.}
+\resumeItem{Found that failing LLM calls ran for a median of \textbf{11.6 minutes} and generated \textbf{128,000 tokens} versus the usual 700. Built and tested a 24,000-token cap, a single retry and cancellation of parallel tasks on failure.}
+\resumeItem{Built \textbf{cascading cancellation} for AI evaluations so stopping a run aborts unfinished jobs and blocks new child executions.}
+\resumeItem{Led the \textbf{Okta migration across five teams}. Corrected 128 configuration entries to preserve access mappings for 150 systems.}
+\resumeItemListEnd
+
+\resumeSubheading{Casca (YC S23)}{Feb 2025 -- Jan 2026}{Software Engineer Intern}{San Francisco, CA}
+\resumeItemListStart
+\resumeItem{Mapped workflows on site with bank underwriters, then independently built Casca’s \textbf{reporting platform} from scratch.}
+\resumeItem{Proposed and built a \textbf{multimodal report generator}. Recreated Salesforce reports from screenshots and prompts in \textbf{about 10 minutes per report}, including manual review, without writing custom APIs or chart code.}
+\resumeItem{Used \textbf{breadth-first search} to find join paths across bank-specific schemas. An LLM selected among those paths while a shared PostgreSQL engine aggregated results to prevent double-counting loans.}
+\resumeItem{Built nationwide lending maps and CSV exports for \textbf{Community Reinvestment Act} reviews. Enriched Census TIGER tracts with income data and served MBTiles from S3 to map loans within bank assessment areas.}
+\resumeItemListEnd
+
+\resumeSubheading{OMERS}{Sep 2024 -- Dec 2024 \textbar\ Jan 2023 -- Apr 2023}{Full-Stack (2024) and Back-End (2023) Software Engineer Intern}{Toronto, ON}
+\resumeItemListStart
+\resumeItem{Built dashboard components and APIs for members to view upcoming pension payments and benefit election options.}
+\resumeItem{Developed \textbf{Spring Boot APIs} to validate pension elections and sync records during an Oracle-to-PostgreSQL migration.}
+\resumeItemListEnd
+
+\resumeSubheading{Interac Corp.}{Jan 2024 -- Apr 2024}{Back-End Software Developer Intern}{Toronto, ON}
+\resumeItemListStart
+\resumeItem{Raised test coverage from \textbf{40\% to 80\%} across four payment services and helped implement role-based access for KONEK.}
+\resumeItemListEnd
+\resumeSubHeadingListEnd
+
+\section{PROJECTS}
+\resumeSubHeadingListStart
+\resumeProjectHeading{\textbf{Compozor} $|$ \emph{Founder \& CTO, AI agents for professional firms} $|$ \href{https://compozor.com}{\underline{compozor.com}}}{Jul 2026 -- Present}
+\resumeItemListStart
+\resumeItem{Built a \textbf{multi-tenant AI platform} in Python and launched a pilot with an accounting firm. Agents track document requests across Gmail and Outlook and turn staff instructions and example files into reusable reporting workflows.}
+\resumeItem{Implemented a \textbf{PostgreSQL job queue} with expiring leases and checkpoints for crash recovery. Combined automated source checks with independent model review to detect and repair errors in workbooks and reports.}
+\resumeItem{Combined vector and keyword search to answer staff questions with citations. Developed regression suites for \textbf{91 email scenarios and 12 workflows} using deterministic checks, model graders and replay.}
+\resumeItemListEnd
+\resumeProjectHeading{\textbf{Mirch} $|$ \emph{Solo developer, dish recommendations and social dining} $|$ \href{https://mirch.app}{\underline{mirch.app}}}{Sep 2025 -- Present}
+\resumeItemListStart
+\resumeItem{Launched an iOS app that reached \textbf{131 monthly active users in six weeks}. Turned menu photos into ranked dish recommendations using 512-dimensional embeddings, pgvector and diners’ ratings, likes and skips.}
+\resumeItem{Simulated 12 weeks of activity for 24 diners. In a separate test on 131 held-out ratings, the recommender ranked the rated dish in the top three \textbf{47\% of the time} versus 27\% for popularity alone.}
+\resumeItemListEnd
+\resumeSubHeadingListEnd
+
+\section{EDUCATION}
+\resumeSubHeadingListStart
+\resumeProjectHeading{\textbf{University of Waterloo} $|$ \emph{Honours Bachelor of Computer Science}}{2026}
+\resumeProjectHeading{\textbf{Wilfrid Laurier University} $|$ \emph{Honours BBA, President's Gold Scholarship (double degree)}}{2026}
+\resumeSubHeadingListEnd
+
+\section{SKILLS}
+\resumeSubHeadingListStart
+\item
+\resumeItemListStart
+\resumeItem{\textbf{Languages} $|$ Python, TypeScript, JavaScript, SQL, Java, C++}
+\resumeItem{\textbf{Applied AI} $|$ OpenAI Responses API, LLM agents, tool calling, RAG, model evaluation, multimodal AI, recommender systems}
+\resumeItem{\textbf{Frameworks \& Libraries} $|$ FastAPI, SQLAlchemy, React, Next.js, tRPC, Spring Boot, Capacitor, pytest}
+\resumeItem{\textbf{Data \& Infrastructure} $|$ PostgreSQL, pgvector, Supabase, Docker, AWS S3, Helm, GitHub Actions}
+\resumeItemListEnd
+\resumeSubHeadingListEnd
+
+\end{document}

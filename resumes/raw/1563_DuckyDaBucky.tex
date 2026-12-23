@@ -1,0 +1,281 @@
+%-------------------------
+% Resume in LaTeX
+% Hasnain Niazi
+% Based on Jake Gutierrez / sb2nov resume template
+%-------------------------
+
+\documentclass[letterpaper,11pt]{article}
+
+\usepackage{latexsym}
+\usepackage[empty]{fullpage}
+\usepackage{titlesec}
+\usepackage{marvosym}
+\usepackage[usenames,dvipsnames]{color}
+\usepackage{enumitem}
+\usepackage{iftex}
+\usepackage[hidelinks]{hyperref}
+\usepackage{fancyhdr}
+\usepackage[english]{babel}
+\usepackage{tabularx}
+\usepackage[none]{hyphenat}
+
+\ifPDFTeX
+  \input{glyphtounicode}
+\fi
+
+%----------PAGE STYLE----------
+\pagestyle{fancy}
+\fancyhf{}
+\fancyfoot{}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+
+%----------MARGINS----------
+\addtolength{\oddsidemargin}{-0.52in}
+\addtolength{\evensidemargin}{-0.52in}
+\addtolength{\textwidth}{1.04in}
+\addtolength{\topmargin}{-0.58in}
+\addtolength{\textheight}{1.12in}
+
+\urlstyle{same}
+\raggedbottom
+\raggedright
+\setlength{\tabcolsep}{0in}
+
+\hyphenpenalty=10000
+\exhyphenpenalty=10000
+
+%----------SECTION FORMATTING----------
+\titleformat{\section}
+  {\large\scshape\raggedright}
+  {}
+  {0em}
+  {}
+  [\color{black}\titlerule]
+
+\titlespacing*{\section}
+  {0pt}
+  {6pt}
+  {3pt}
+
+\ifPDFTeX
+  \pdfgentounicode=1
+\fi
+
+%-------------------------
+% CUSTOM COMMANDS
+%-------------------------
+
+\newcommand{\resumeItem}[1]{
+  \item \small{#1}
+}
+
+\newcommand{\resumeSubheading}[4]{
+  \item
+    \begin{tabular*}{0.97\textwidth}[t]{l@{\extracolsep{\fill}}r}
+      \textbf{#1} & #2 \\
+      \textit{\small #3} & \textit{\small #4} \\
+    \end{tabular*}
+}
+
+\newcommand{\resumeProjectHeading}[2]{
+  \item
+    \begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
+      \small #1 & #2 \\
+    \end{tabular*}
+}
+
+\newcommand{\resumeSubHeadingListStart}{
+  \begin{itemize}[leftmargin=0.15in, label={}, topsep=1pt, itemsep=2pt]
+}
+
+\newcommand{\resumeSubHeadingListEnd}{
+  \end{itemize}
+}
+
+\newcommand{\resumeItemListStart}{
+  \begin{itemize}[leftmargin=0.20in, topsep=1pt, itemsep=1pt]
+}
+
+\newcommand{\resumeItemListEnd}{
+  \end{itemize}
+}
+
+%-------------------------------------------
+% RESUME
+%-------------------------------------------
+
+\begin{document}
+
+%----------HEADER----------
+
+\begin{center}
+    \textbf{\Huge \scshape Hasnain Niazi} \\ \vspace{2pt}
+    \small
+    [phone redacted] $|$
+    \href{mailto:[email redacted]}{\underline{[email redacted]}} $|$
+    Richardson, TX $|$
+    \href{https://hasnain.us}{\underline{hasnain.us}} $|$
+    \href{https://github.com/DuckyDaBucky}{\underline{github.com/DuckyDaBucky}}
+\end{center}
+
+\vspace{-4pt}
+
+%-----------EDUCATION-----------
+
+\section{Education}
+
+\resumeSubHeadingListStart
+
+  \resumeSubheading
+    {The University of Texas at Dallas}
+    {Richardson, TX}
+    {Bachelor of Science in Computer Science}
+    {Expected Dec. 2027}
+
+\resumeSubHeadingListEnd
+
+\vspace{-4pt}
+
+%-----------EXPERIENCE-----------
+
+\section{Experience}
+
+\resumeSubHeadingListStart
+
+  \resumeSubheading
+    {Business Analyst and Developer Intern}
+    {May 2026 -- Aug. 2026}
+    {Gainwell Technologies}
+    {Arlington, TX}
+
+  \resumeItemListStart
+
+    \resumeItem{
+      Won Gainwell's Summer Intern Project Competition by building a Python/SQL repository analyzer that parsed enterprise codebases, validated metadata, and automated technical documentation generation.
+    }
+
+    \resumeItem{
+      Engineered SQL and Excel pipelines for data validation, normalization, reconciliation, and downstream Power BI analytics.
+    }
+
+    \resumeItem{
+      Developed ETL workflows for dataset transformation, automated merges, and enterprise data-quality checks.
+    }
+
+    \resumeItem{
+      Contributed to Azure DevOps workflows, UI optimization, debugging, documentation, and internal process automation.
+    }
+
+  \resumeItemListEnd
+
+\resumeSubHeadingListEnd
+
+\vspace{-4pt}
+
+%-----------PROJECTS-----------
+
+\section{Projects}
+
+\resumeSubHeadingListStart
+
+  \resumeProjectHeading
+    {\textbf{Kori + Homelab} $|$ \emph{TypeScript, Fastify, WebSockets, ESP32, AWS IoT, Linux}}
+    {2025 -- Present}
+
+  \resumeItemListStart
+
+    \resumeItem{
+      Architected a distributed IoT system connecting ESP32 devices to backend services through authenticated WebSockets, telemetry ingestion, and device-state synchronization.
+    }
+
+    \resumeItem{
+      Integrated AWS IoT for cloud telemetry, bidirectional messaging, event-driven communication, and remote device management.
+    }
+
+    \resumeItem{
+      Repurposed three desktop PCs into a self-hosted Linux cluster for containerized APIs, background workers, networking, and development infrastructure.
+    }
+
+  \resumeItemListEnd
+
+  \resumeProjectHeading
+    {\textbf{Taskmaster} $|$ \emph{Next.js, TypeScript, Supabase, PostgreSQL, pgvector, Gemini}}
+    {2025 -- 2026}
+
+  \resumeItemListStart
+
+    \resumeItem{
+      Engineered a full-stack academic platform for task management, scheduling, flashcards, resources, and AI-assisted study workflows.
+    }
+
+    \resumeItem{
+      Designed a PostgreSQL/Supabase backend with authentication, row-level security, persistent state, storage, and server-side APIs.
+    }
+
+    \resumeItem{
+      Implemented Gemini contextual assistance and pgvector semantic retrieval for course-aware AI workflows.
+    }
+
+  \resumeItemListEnd
+
+  \resumeProjectHeading
+    {\textbf{Fundthesis} $|$ \emph{Python, FastAPI, PyTorch, Next.js, PostgreSQL, NLP}}
+    {2025 -- 2026}
+
+  \resumeItemListStart
+
+    \resumeItem{
+      Built an AI financial analytics platform integrating market-data ingestion, sentiment analysis, forecasting, portfolio analytics, and NLP inference.
+    }
+
+    \resumeItem{
+      Developed FastAPI services for feature preprocessing, PyTorch inference, model-serving endpoints, and frontend integration.
+    }
+
+    \resumeItem{
+      Led a six-person engineering team across architecture, model integration, code review, Git workflows, and project delivery.
+    }
+
+  \resumeItemListEnd
+
+\resumeSubHeadingListEnd
+
+\vspace{-4pt}
+
+%-----------SKILLS-----------
+
+\section{Skills}
+
+{\small
+\textbf{Languages:} Python, C++, Java, TypeScript, JavaScript, SQL \\
+\textbf{Technologies:} Next.js, React, FastAPI, PyTorch, PostgreSQL, Supabase, AWS, AWS IoT, Docker, Linux, Azure
+}
+
+\vspace{2pt}
+
+%-----------CERTIFICATIONS-----------
+
+\section{Certifications}
+
+{\small
+MTA 98-367 Security Fundamentals $|$
+MTA 98-349 Windows OS Fundamentals $|$
+Pearson ITS Networking $|$
+CompTIA Network+
+}
+
+\vspace{2pt}
+
+%-----------AWARDS-----------
+
+\section{Awards}
+
+{\small
+\textbf{Winner} --- Gainwell Technologies Summer Intern Project Competition \hfill 2026 \\[1pt]
+\textbf{Best Use of Gemini API} --- HackUTD \hfill 2025 \\[1pt]
+\textbf{1st Place} --- Cognizant x AMF1 Gen-AI Ideathon \hfill 2025 \\[1pt]
+\textbf{2nd Place} --- AIS Student Project Showcase \hfill 2025
+}
+
+\end{document}

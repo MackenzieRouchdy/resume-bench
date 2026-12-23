@@ -1,0 +1,123 @@
+\documentclass[letterpaper,11pt]{article}
+\include{preamble}
+
+\begin{document}
+\begin{center}
+  \huge{\textbf{Conner Rose}} \\
+  \begin{itemize*}
+    \item[] \href{https://linkedin.com/in/ConnerRose}{linkedin.com/in/ConnerRose}
+    \item \href{https://github.com/ConnerRose}{github.com/ConnerRose}
+    \item \href{mailto:[email redacted]}{[email redacted]}
+    \item \href{tel:[phone redacted]}{[phone redacted]}
+  \end{itemize*}
+\end{center}
+
+\section{Education}
+\subheading{University of Michigan}{Ann Arbor, MI}{August 2022 - May 2026}
+{B.S.E. and M.S.E. in Computer Science, Minor in Mathematics}{GPA: 3.71/4.0}
+\begin{itemize}
+  \item \textbf{CS Coursework}: Data Structures and Algorithms, Discrete Math,
+        Machine Learning, Computer Organization, Computation Theory,
+        Web Systems, Operating Systems, Formal Verification of Systems
+        Software,
+        Search Engines, Distributed Systems, Advanced Compilers,
+        Randomness and Computation, Category Theory
+  \item \textbf{Mathematics Coursework}: Calculus I-IV, Linear Algebra,
+        Combinatorics and Graph Theory, Probability, Real Analysis, Graduate
+        Probability Theory, Advanced Linear Algebra, Discrete State Stochastic
+        Processes, Graduate Topology
+  \item \textbf{Involvement}: Traders at Michigan Head of SWE, Michigan Running Club, Poker Club
+\end{itemize}
+
+\section{Experience}
+\subheading{IMC Trading}{Chicago, IL}{June -- August 2025}
+{Software Engineer Intern - Equity Options Execution}{}
+\begin{itemize}
+  \item Developed component responsible for detecting and publishing \textbf{microstructural}
+        signals to auto trading deployments
+  \item Designed standalone C++ engine, achieving full feed handling on a single
+        deployment via \textbf{multithreading}, replacing existing Java/C++ system, which
+        previously required sharding traffic across several deployments per exchange
+  \item Implemented backwards compatible test fixture to leverage existing component
+        test suite for our new implementation
+  \item Managed rollout to \textbf{live trading} on AMEX, working with traders to guarantee parity
+        with existing component
+\end{itemize}
+\subheading{Bloomberg L.P.}{New York, NY}{June -- August 2024}
+{Software Engineer Intern -- Enterprise Data, Index Core Data}{}
+\begin{itemize}
+  \item Designed and implemented dependency resolution and automated testing
+        tool using \textbf{Python}, used by team of \textbf{80 engineers},
+        reducing turnaround time when modifying bond formulas in distributed
+        calculation engine by 80\%
+  \item Expanded testing coverage from single-field to \textbf{end-to-end}, identifying
+        existing bugs in calculation pipeline, and preventing bugs from being
+        introduced that would not have been identified previously, resulting in
+        more \textbf{robust system}
+\end{itemize}
+\subheading{Bloomberg L.P.}{New York, NY}{May -- August 2023}
+{CTO Office Intern -- Compute Architecture and OSPO}{}
+\begin{itemize}
+  \item Designed automated access revocation system using \textbf{Python} and
+        \textbf{LDAP}, deployed to \textbf{Docker}-containerized
+        \textbf{Jenkins Pipeline}, ensuring appropriate removal of inactive
+        accounts from Bloomberg's open-source GitHub repositories
+  \item Developed GitHub crawler using \textbf{Python} to audit all projects
+        contributed to by Bloomberg employees over 10 years, automating
+        contribution cataloging and open-source license compliance
+        verification, increasing audited projects by \textbf{3x}
+\end{itemize}
+
+\section{Projects}
+\subheading{Search Engine}{}{January - April 2025}
+{C++, Networks, Distributed Systems}{}
+\begin{itemize}
+  \item Implemented highly-compressed, on-disk reverse word index used to store
+        \textbf{500M pages'} data at 3KB of data per page
+  \item Built distributed web crawler capable of indexing 600 pages per second
+        per machine, deployed on 18 machines
+\end{itemize}
+\subheading{Omakase (Trading Game)}{}{March 2025}
+{C++20, TypeScript, React, WebSockets}{}
+\begin{itemize}
+  \item Developed real-time ETF trading game, played at UMich Trading Competition
+        by \textbf{120 players concurrently}
+  \item Implemented high-performance matching engine in \textbf{C++}, achieving average
+        order processing time of \textbf{75ns}, with \textbf{WebSocket}-based
+        communication protocol to support high
+        trading volume, avoiding continuous polling
+  \item Utilized \textbf{state machine replication} to ensure consistent state
+        resulting from potential backend crashes and reboots
+\end{itemize}
+\subheading{Network File Server}{}{December 2024}
+{C++20, Boost, Multithreading, Socket Programming, File Systems}{}
+\begin{itemize}
+  \item Designed and implemented \textbf{highly-concurrent} network file system in modern
+        \textbf{C++}, using \textbf{Boost} upgradeable reader-writer locks for
+        increased concurrency, while guaranteeing disk consistency in the event
+        of crashes
+\end{itemize}
+\subheadingLine{Operating System Kernel}{C++20}{October - November 2024}
+\begin{itemize}
+  \item Implemented thread-safe \textbf{virtual memory manager} in
+        \textbf{C++}, capable of servicing concurrent mmap requests
+  \item Wrote threading library in \textbf{C++}, supporting
+        mutexes, condition variables, and scheduling on multi-CPU systems
+\end{itemize}
+% \section{Competitions}
+% \subheadingLine{University of Michigan Collegiate Poker Tournament}{}{October 2024}
+% \begin{itemize}
+%   \item Placed 4th of 108 students from universities across the country,
+%         securing \$500 in prize money
+% \end{itemize}
+% \subheadingLine{IMC Prosperity 2}{Python}{April 2024}
+% \begin{itemize}
+%   \item Utilized ETF arbitrage, pairs trading, game theory simulations, and
+%         other strategies to place 53rd of 9,140 (\textbf{top 0.58\%})
+% \end{itemize}
+\section{Technical Skills}
+\textbf{Languages}: C++, C, Python, Go, JavaScript/TypeScript, HTML/CSS, SQL,
+\LaTeX \\
+\textbf{Tools}: Linux, Git, Docker, Jenkins, Django, React,
+PostgreSQL, MongoDB, Pandas, NumPy, (Neo)Vim, Tmux
+\end{document}

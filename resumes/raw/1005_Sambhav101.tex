@@ -1,0 +1,126 @@
+\documentclass[9.5pt, letterpaper]{article}
+\usepackage[top=0.4in, bottom=0.4in, left=0.55in, right=0.55in]{geometry}
+\usepackage[hidelinks]{hyperref}
+\usepackage[T1]{fontenc}
+\usepackage{inputenc}
+\usepackage{lmodern}
+\usepackage{microtype}
+\DisableLigatures{encoding = *, family = *}
+
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{0pt}
+
+\renewcommand{\section}[1]{%
+  \vspace{6pt}\noindent{\large\textbf{#1}}\par\vspace{-5pt}\noindent\rule{\linewidth}{0.4pt}\vspace{2pt}%
+}
+
+\newenvironment{tightlist}{
+  \begin{list}{$\bullet$}{
+    \setlength{\topsep}{1pt}
+    \setlength{\itemsep}{0pt}
+    \setlength{\parsep}{0pt}
+    \setlength{\leftmargin}{1.2em}
+  }
+}{\end{list}}
+
+\pagestyle{empty}
+
+\begin{document}
+
+% ── Header ───────────────────────────────────────────────────────────────────
+\begin{center}
+{\LARGE\textbf{SAMBHAV SHRESTHA}}\\[3pt]
+[email redacted] \textbar{}
+New York, NY, USA \textbar{}
+\href{https://linkedin.com/in/sambhav101}{linkedin.com/in/sambhav101} \textbar{}
+\href{https://sambhavshrestha.com}{sambhavshrestha.com}
+\end{center}
+
+% ── Education ────────────────────────────────────────────────────────────────
+\section{EDUCATION}
+
+\textbf{Stony Brook University - SUNY} \hfill August 2025 - May 2027\\
+\textit{Master's, Computer Science} \hfill \textit{GPA: 3.5}\\
+{\small Computer Vision, Natural Language Processing, Quantum Computing, Computer Architecture \& Assembly, Operating Systems}
+
+\smallskip
+
+\textbf{St. Joseph's College New York} \hfill September 2018 - June 2022\\
+\textit{Bachelor's, Computer Science and Mathematics} \hfill \textit{GPA: 3.93}\\
+{\small Advanced Algorithms \& Programming, Advanced Databases, Multivariable Calculus, Linear Algebra, Probability \& Statistics}
+
+% ── Professional Experience ───────────────────────────────────────────────────
+\section{PROFESSIONAL EXPERIENCE}
+
+\textbf{HCL Technologies} \hfill March 2024 - July 2025\\
+\textit{ML Infra Engineer at Meta} \hfill \textit{New York, NY, USA}
+\begin{tightlist}
+  \item Architected and deployed \textbf{Sherlock}, a production agentic AI system built with fine-tuned LLaMA and RAG to autonomously resolve ML infrastructure queries, reducing escalation volume and accelerating onboarding
+  \item Engineered monitoring systems and a doctor tool using PyTorch to track production LLM health, setting up real-time alerting for entropy explosions, weight deviations, and throughput degradation
+  \item Delivered end-to-end infrastructure support across the full experimentation and model deployment lifecycle, spanning CUDA kernels, distributed training, and model optimization
+\end{tightlist}
+
+\smallskip
+
+\textbf{Tarifica} \hfill June 2023 - February 2024\\
+\textit{Software/Data Engineer} \hfill \textit{New York, NY, USA}
+\begin{tightlist}
+  \item Built 300+ web scrapers using Python and BeautifulSoup and designed Flask-based RESTful ETL pipelines to ingest, transform, and route structured data to downstream PostgreSQL analytics systems with strict latency requirements
+\end{tightlist}
+
+\smallskip
+
+\textbf{Amazon} \hfill July 2022 - March 2023\\
+\textit{Software Development Engineer} \hfill \textit{Seattle, WA, USA}
+\begin{tightlist}
+  \item Designed and operated mission-critical microservices on AWS (EC2, Lambda, CloudWatch) powering Amazon Go and Just Walk Out retail stores
+  \item Led migration of a high-traffic service to AWS, reducing costs, latency, and support tickets while improving reliability through automated CI/CD pipelines
+  \item Delivered production features across Java, Kotlin, Python, TypeScript, and Ruby in a Linux environment
+\end{tightlist}
+
+\smallskip
+
+\textbf{Microsoft Research} \hfill June 2021 - July 2021\\
+\textit{Research Intern} \hfill \textit{New York, NY, USA}
+\begin{tightlist}
+  \item Extended the Financial Times police complaints study using R, uncovering novel race and gender patterns across datasets from NYC, Chicago, and Philadelphia
+  \item Built regression and ML models to surface insights, presenting findings through compelling visualizations to data scientists and engineers at Microsoft Research
+\end{tightlist}
+
+% ── Research & Projects ───────────────────────────────────────────────────────
+\section{RESEARCH \& PROJECTS}
+
+\textbf{Sherlock — Agentic AI System at Meta} \hfill \textit{Python, LLaMA, RAG, PyTorch}
+\begin{tightlist}
+  \item Built a production Agentic AI system fine-tuned on Meta's internal Workplace forum data, combining RAG with agentic reasoning to autonomously resolve ML infrastructure queries for engineers and research scientists
+\end{tightlist}
+
+\smallskip
+
+\textbf{Diffusion Noise Schedule Recovery by Probing} \hfill \textit{PyTorch, Diffusers, CUDA}
+\begin{tightlist}
+  \item Recovered a diffusion model's hidden noise schedule, output type, time scaling and mixing from its weights alone by forward-pass probing; median error under 7 of 1000 steps on 11 models, sampling within 0.6 FID of the true schedule
+\end{tightlist}
+
+\smallskip
+
+\textbf{Scenic Drone Simulator: Falsification and Hybrid Reachability} \hfill \textit{Python, Scenic, Webots}
+\begin{tightlist}
+  \item Falsified a drone tracking controller with Scenic and Webots, scored by STL robustness; a pursuit-lead repair cut failures from 143 to 28 of 300 scenes, and zonotope reachability proved 38 of 46 safe mode switches safe
+\end{tightlist}
+
+\smallskip
+
+\textbf{Kritive — Social Portfolio Platform} \hfill \textit{Next.js, TypeScript, PostgreSQL, Vercel}
+\begin{tightlist}
+  \item Built and launched a social platform where researchers and builders share projects and papers: ranked feed, profiles, collections, threaded comments, DMs and group chat, arXiv/GitHub import, OAuth sign-in, moderation tools; Neon Postgres with Drizzle, media on Cloudflare R2
+\end{tightlist}
+
+% ── Skills ────────────────────────────────────────────────────────────────────
+\section{SKILLS}
+
+\textbf{Languages:} Python, PyTorch, Java, Rust, C/C++, Kotlin, TypeScript, R, SQL, Verilog\\
+\textbf{ML / AI:} Transformers, Diffusers, Computer Vision, LLM, CUDA, RAG, TensorFlow, OpenCV, scikit-learn\\
+\textbf{Cloud \& Tools:} AWS, GCP, Docker, Flask, PostgreSQL, Linux/Unix
+
+\end{document}

@@ -1,0 +1,81 @@
+\documentclass[10pt]{article}
+\usepackage[margin=0.6in]{geometry}
+\usepackage{hyperref}
+\usepackage{xcolor}
+\usepackage{titlesec}
+\usepackage{enumitem}
+\definecolor{linkblue}{HTML}{0366d6}
+\hypersetup{
+    colorlinks=true,
+    urlcolor=linkblue
+}
+\titleformat{\section}{\large\bfseries}{}{0em}{}
+\setlength{\parindent}{0pt}
+
+\begin{document}
+
+\begin{center}
+    {\Huge\textbf{Benjamin Miller}}\\
+    \vspace{1mm}
+    \textit{Backend \& Systems Engineer -- ML Pipelines, CUDA Kernels, and Distributed Systems}\\
+    \vspace{1mm}
+    \href{mailto:EMAIL}{EMAIL} $\bullet$ \href{https://github.com/benamiller}{github.com/benamiller}\\
+\end{center}
+
+\section*{Education}
+\textbf{MSc, Computer Science (AI/ML)} \hfill \textit{2025}\\
+University of Illinois Urbana-Champaign -- \textit{4.0 GPA}\\
+\textbf{BSc, Computer Science (Software Systems)} \hfill \textit{2022}\\
+University of Victoria -- \textit{Dean's Entrance Scholarship, President's Scholarship}\\
+\textbf{Double Dogwood} \hfill \textit{2019}\\
+W.L. Seaton Secondary -- \textit{Valedictorian, DELF B2 French}
+
+\section*{Experience}
+\textbf{Backend \& Infrastructure Engineer} -- Canadian Tire \hfill \textit{Feb 2024 -- Jan 2025}
+\begin{itemize}[leftmargin=0.2in, itemsep=0pt]
+    \item Refactored Azure Databricks pipelines for customer data workflows, reducing runtime and cloud cost.
+    \item Built SPN/MS key rotation pipelines in ADO and led L2/L3 coordination for 24/7 rollout and validation.
+    \item Maintained Java microservices and topic config tooling for internal ingestion via Pulsar.
+    \item Provisioned and stabilized Pulsar infrastructure across CE, CC, and OCP clusters, fixing config drift.
+\end{itemize}
+
+\textbf{QA Developer (Automation)} -- Redbrick \hfill \textit{May 2022 -- Feb 2024}
+\begin{itemize}[leftmargin=0.2in, itemsep=0pt]
+    \item Built Playwright test suites; halved manual testing overhead, all versioned with Git.
+    \item Led investigation into a production bug affecting Google Workspace user profile images; collaborated with Customer Success across multiple support calls, identified workspace-specific access constraints, and implemented a robust encoded-image fallback to restore consistent rendering.
+\end{itemize}
+
+\section*{Projects}
+\textbf{zigtensor} \hfill \href{https://github.com/zigtensor/zigtensor}{github.com/zigtensor/zigtensor}
+\begin{itemize}[leftmargin=0.2in, itemsep=0pt]
+    \item Building a from-scratch machine learing library in Zig with C interoperability, supporting memory-safe in-place ops, broadcasting, and extensibility.
+    \item CUDA backend under development, designed to provide insight into GPU-based ML operations.
+    \item Focused on educational transparency and debug-accessible deep learning.
+\end{itemize}
+
+\textbf{mlzero} \hfill \href{https://mlzero.com}{mlzero.com}
+\begin{itemize}[leftmargin=0.2in, itemsep=0pt]
+    \item Full-stack ML learning platform with structured lessons and assessments.
+    \item Built with PostgreSQL, React, Next.js, and custom lesson rendering to teach ML interactively.
+\end{itemize}
+
+\textbf{UIUC Coursework Highlights (MSc)}
+\begin{itemize}[leftmargin=0.2in, itemsep=0pt]
+    \item \textit{NLP:} RNN for English-Spanish translation with attention and BLEU score evaluation.
+    \item \textit{DL for Healthcare:} CNN for pneumonia detection in chest X-rays using ResNet with transfer learning.
+    \item \textit{Applied ML:} Random forests, PCA and PCoA for dimensionality reduction and visualization.
+\end{itemize}
+
+\section*{Skills and Tools}
+\textbf{Languages:} Python, Zig, C, Java, TypeScript\\
+\textbf{ML/Scientific:} PyTorch, CUDA, TensorFlow, scikit-learn\\
+\textbf{DevOps:} Kubernetes, Azure (AKS, Databricks, DevOps), Helm, Pulsar\\
+\textbf{Data:} PostgreSQL, CosmosDB, Azure SQL\\
+\textbf{Dev Tools:} Neovim, Garuda i3 Linux, Zsh, Tmux
+
+\section*{Certifications}
+\href{https://coursera.org/share/f5fa4c831a360de7841411165ebabcc4}{Deep Learning Specialization}, \href{https://coursera.org/share/c8ccd34bd3358236ad3f17c5907bdf17}{Machine Learning Specialization} -- Stanford Online (Andrew Ng)
+
+\end{document}
+
+

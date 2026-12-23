@@ -1,0 +1,235 @@
+%-------------------------
+% Resume in Latex
+% Author : Caleb Aguirre-Leon
+% Based off of: https://github.com/jakegut/resume/tree/master
+% License : MIT
+%------------------------
+
+\documentclass[letterpaper,10pt]{article}
+
+\usepackage{latexsym}
+\usepackage[empty]{fullpage}
+\usepackage{titlesec}
+\usepackage{marvosym}
+\usepackage[usenames,dvipsnames]{color}
+\usepackage{verbatim}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+\usepackage{fancyhdr}
+\usepackage[english]{babel}
+\usepackage{tabularx}
+\usepackage{hyphenat}
+\usepackage{fontspec}
+\usepackage{fontawesome5}
+\usepackage{bookmark}
+
+%---------- FONT OPTIONS ----------
+% sans-serif
+% \usepackage[sfdefault]{FiraSans}
+\usepackage[sfdefault]{roboto}
+% \usepackage[sfdefault]{noto-sans}
+% \usepackage[default]{sourcesanspro}
+
+% serif
+% \usepackage{CormorantGaramond}
+% \usepackage{charter}
+
+
+\pagestyle{fancy}
+\fancyhf{} % clear all header and footer fields
+\fancyfoot{}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+
+% Adjust margins
+\addtolength{\oddsidemargin}{-0.5in}
+\addtolength{\evensidemargin}{-0.5in}
+\addtolength{\textwidth}{1in}
+\addtolength{\topmargin}{-.5in}
+\addtolength{\textheight}{1.0in}
+\setlength{\footskip}{3.60004pt}
+
+\urlstyle{same}
+
+\linespread{1.0}
+
+\raggedbottom
+\raggedright
+\setlength{\tabcolsep}{0in}
+
+% Sections formatting
+\titleformat{\section}{
+  \vspace{-4pt}\scshape\raggedright\small
+}{}{0em}{}[\color{black}\titlerule \vspace{-5pt}]
+
+% Ensure that generate pdf is machine readable/ATS parsable
+% Note: LuaLaTeX handles Unicode natively, no need for pdfgentounicode
+
+%-------------------------
+% Custom commands
+
+\newcommand{\resumeItem}[1]{
+  \item\small{
+    {#1 \vspace{-2pt}}
+  }
+}
+
+
+\newcommand{\resumeSubheading}[2]{
+  \vspace{1pt}\item
+    \begin{tabular*}{0.97\textwidth}[t]{l@{\extracolsep{\fill}}r}
+      \textit{\small{#1}} & \textit{\small #2} \\
+    \end{tabular*}\vspace{-6.5pt}
+}
+
+
+\newcommand{\resumeSubSubheading}[2]{
+    \vspace{-2pt}\item
+    \begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
+      \textit{\small#1} & \textit{\small #2} \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+
+\newcommand{\resumeEducationHeading}[4]{
+  \vspace{-2pt}\item
+    \begin{tabular*}{0.97\textwidth}[t]{l@{\extracolsep{\fill}}r}
+      \textbf{#1} & #2 \\
+      \textit{\small#3} & \textit{\small #4} \\
+    \end{tabular*}\vspace{-5pt}
+}
+
+\newcommand{\resumeObjectiveHeading}[1]{
+  \vspace{-2pt}\item
+    \begin{tabular*}{0.97\textwidth}[t]{l@{\extracolsep{\fill}}r}
+      #1
+    \end{tabular*}\vspace{-5pt}
+}
+
+
+\newcommand{\resumeProjectHeading}[2]{
+    \vspace{-2pt}\item
+    \begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
+      \small#1 & #2 \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+
+\newcommand{\resumeOrganizationHeading}[4]{
+  \vspace{-2pt}\item
+    \begin{tabular*}{0.97\textwidth}[t]{l@{\extracolsep{\fill}}r}
+      \textbf{#1} & \textit{\small #2} \\
+      \textit{\small#3}
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeSubItem}[1]{\resumeItem{#1}\vspace{-4pt}}
+
+\renewcommand\labelitemii{$\vcenter{\hbox{\tiny$\bullet$}}$}
+
+\newcommand{\resumeSubHeadingListStart}{\begin{itemize}[leftmargin=0.15in, label={}]}
+\newcommand{\resumeSubHeadingListEnd}{\end{itemize}\vspace{-10pt}}
+\newcommand{\resumeItemListStart}{\begin{itemize}}
+\newcommand{\resumeItemListEnd}{\end{itemize}\vspace{-5pt}}
+
+%-------------------------------------------
+%%%%%%  RESUME STARTS HERE  %%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+
+\begin{document}
+
+%---------- HEADING ----------
+
+\begin{center}
+    {\Large \textsc{Caleb Aguirre-Leon}} \\ \vspace{3pt}
+    \small
+    \hspace{.5pt}  \href{mailto:[email redacted]}{\faEnvelope  \hspace{0.125em} [email redacted]} \quad
+    \hspace{.5pt}  \href{https://www.linkedin.com/in/caleb-aguirre-leon/}{\faLinkedin \hspace{0.125em} https://www.linkedin.com/in/caleb-aguirre-leon/} \quad
+    \hspace{.5pt}  \href{https://github.com/lementknight}{\faGithub \hspace{0.125em} https://github.com/lementknight}
+\end{center}
+
+%----------- EDUCATION -----------
+\section{\textbf{EDUCATION:}}
+  \resumeSubHeadingListStart
+    \resumeEducationHeading
+      {Syracuse University
+      }{Syracuse, New York}
+      {B.S. in Computer Science, Minor Degree in Mathematics}{December 2025}
+  \resumeSubHeadingListEnd
+
+%----------- Personal Summary -----------
+
+\section{\textbf{PERSONAL SUMMARY:}} 
+  \vspace{2pt}
+  \resumeSubHeadingListStart
+    \small{\item{
+        {NYC-based data engineer with production-level experience supporting enterprise clients including Google and IBM, specializing in infrastructure modernization and data pipeline engineering} \\ \vspace{3pt}
+    }}
+  \resumeSubHeadingListEnd
+
+%----------- SKILLS -----------
+
+\section{\textbf{SKILLS:}}
+  \vspace{2pt}
+  \resumeSubHeadingListStart
+    \small{\item{
+        \textbf{Languages:}{ Python, Go, SQL (T-SQL), Java, C, HTML, CSS, JavaScript, Latex, Markdown.} \\ \vspace{3pt}
+        \textbf{Technologies:}{ AWS (S3, SQS), Snowflake, Apache Airflow, Microsoft SQL Server, Windows Remote Desktop Services, Poetry, Nox, Google Cloud Platform, Google Firebase, GitHub, GitHub Actions, Git, Bazel, Flask, Jinja, MySQL, Nginx, Prometheus, Grafana.} \\ \vspace{3pt}
+    }}
+  \resumeSubHeadingListEnd
+
+
+%----------- RELEVANT WORK EXPERIENCE -----------
+
+\section{\textbf{RELEVANT WORK EXPERIENCE:}}
+  \resumeSubHeadingListStart
+
+    \resumeSubheading
+      {\textbf{Data Engineer}, Attention Arc (LWDirect), Irvington, New York}{March 2026 \textbf{--} Present}{}{}
+        \resumeItemListStart
+            \resumeItem{Replaced the undocumented legacy Nielsen ingest with a single concurrent Go pipeline, reverse-engineering a closed-source JAR fetcher and a Perl decoder and consolidating 5 Python loaders, verified byte-for-byte against legacy output; cut download from \textasciitilde5 h to \textasciitilde10 min (3$\times$ the files) and processing from \textasciitilde1 h to \textasciitilde8 min (261M records).}
+            \resumeItem{Recovered the 24--41\% of cable/broadcast weekly records and truncated values the legacy parser lost by tracking down Nielsen's specs via its RSS feed and building a decoder from them (28 layouts, 2,073 fields); added satellite and PocketPiece feeds.}
+            \resumeItem{Introduced CI/CD on self-hosted GitHub Actions runners with Dagger-containerized format, lint, type, test, and coverage checks plus custom lint rules; packaged as Go/Python templates adopted by 8 repos in 2 weeks, cut CI runs from \textasciitilde14 to \textasciitilde4 min, and automated semver releases (\textasciitilde170 shipped).}
+            \resumeItem{Leading the FileMaker-to-Postgres migration to retire hourly FileMaker-to-SQL Server syncs: built a resumable exporter covering 12 layouts that moves 8.4M rows in \textasciitilde50 min (2.7$\times$ faster via one FileMaker session per worker); caught and repaired \textasciitilde273K rows corrupted by an encoding bug.}
+        \resumeItemListEnd
+
+    \resumeSubheading
+      {\textbf{Site Reliability Engineering Intern}, Google, New York, NY}{May 2024 \textbf{--} August 2024}{}{}
+        \resumeItemListStart
+        \resumeItem{Replaced the global release freeze for Monarch, Google's planet-scale monitoring system, with per-subsystem freezes: mapped 30+ production binaries to 5 team-owned subsystems (config, ingestion, storage, query, alerting), so one team's SLO breach no longer blocks the other four (80\% smaller blast radius).}
+        \resumeItem{Built a Go/Bazel tool that auto-generates subsystem metadata tags for Monarch's production jobs, so release tooling scopes freezes per subsystem instead of engineers scoping them by hand, binary by binary; documented it for adoption across all 5 owning teams.}
+        \resumeItemListEnd
+
+
+    \resumeSubheading
+    {\textbf{Quantum Open-Source Software Intern}, Qubit by Qubit and IBM Quantum, Manhattan, New York}{June 2022 \textbf{--} August 2022}{}{}
+        \resumeItemListStart
+            \resumeItem{Contributed a Grover's search benchmark to IBM's open-source Red Queen quantum benchmarking suite, merged upstream after 16 reviews, and built a Click-based CLI, Pytest harness, and Sphinx docs site for running and documenting benchmarks.}
+            \resumeItem{Reviewed 8 PRs from fellow contributors and a Qiskit core maintainer, requesting changes on 4 and approving 6 that merged upstream.}
+        \resumeItemListEnd
+
+  \resumeSubHeadingListEnd
+
+
+%----------- LEADERSHIP/ACTIVITIES -----------
+
+\section{\textbf{LEADERSHIP/ACTIVITIES:}}
+  \resumeSubHeadingListStart
+    \resumeSubheading
+    {\textbf{Co-Sponsorship Chair}, CuseHacks (Innovate Orange), Syracuse, New York }{January 2024 \textbf{--} May 2025}{}{}
+        \resumeItemListStart
+            \resumeItem{Spearheaded fundraising efforts for CuseHacks' bi-annual hackathon, securing \$7,500 through targeted corporate outreach and leveraging Notion to streamline agreement processes and deadline management.}
+            \resumeItem{Led weekly planning meetings with 20 e-board members, overseeing logistics for bi-annual hackathons and weekly workshops, resulting in 80\% increase in event attendance and 75\% improvement in participant satisfaction scores.}
+        \resumeItemListEnd
+
+    \resumeSubheading
+    {\textbf{President}, Syracuse University Dean's Advisory Panel, Syracuse, New York}{August 2023 \textbf{--} May 2025}{}{}
+        \resumeItemListStart
+            \resumeItem{Led 9-member panel, managing 3 committees and executing weekly community outreach events, resulting in 40\% increase in student engagement and implementation of 5 new initiatives to enhance engineering student experience.}
+            \resumeItem{Gathered and presented student body concerns to the Dean of Engineering monthly, leading to the implementation of 2 new policies and 5 improvements in student organization resources, benefiting 90\% of engineering students.}
+        \resumeItemListEnd
+
+  \resumeSubHeadingListEnd
+
+
+\end{document}

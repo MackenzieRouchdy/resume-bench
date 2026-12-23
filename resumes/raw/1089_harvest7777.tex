@@ -1,0 +1,230 @@
+%-------------------------
+% Resume in Latex
+% Author : Jake Gutierrez
+% Based off of: https://github.com/sb2nov/resume
+% License : MIT
+%------------------------
+
+\documentclass[letterpaper,11pt]{article}
+
+\usepackage{latexsym}
+\usepackage[empty]{fullpage}
+\usepackage{titlesec}
+\usepackage{marvosym}
+\usepackage[usenames,dvipsnames]{color}
+\usepackage{verbatim}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+\usepackage{fancyhdr}
+\usepackage[english]{babel}
+\usepackage{tabularx}
+\input{glyphtounicode}
+
+\pagestyle{fancy}
+\fancyhf{}
+\fancyfoot{}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+
+\addtolength{\oddsidemargin}{-0.5in}
+\addtolength{\evensidemargin}{-0.5in}
+\addtolength{\textwidth}{1in}
+\addtolength{\topmargin}{-.5in}
+\addtolength{\textheight}{1.0in}
+
+\urlstyle{same}
+
+\raggedbottom
+\raggedright
+\setlength{\tabcolsep}{0in}
+
+\titleformat{\section}{
+  \vspace{-7pt}\scshape\raggedright\large
+}{}{0em}{}[\color{black}\titlerule \vspace{-5pt}]
+
+\pdfgentounicode=1
+
+\newcommand{\resumeItem}[1]{
+\item\small{
+    {#1 \vspace{-2pt}}
+  }
+}
+
+\newcommand{\resumeSubheading}[4]{
+  \vspace{-2pt}
+\item
+  \begin{tabular*}{0.97\textwidth}[t]{l@{\extracolsep{\fill}}r}
+    \textbf{#1} & #2 \\
+    \textit{\small#3} & \textit{\small #4} \\
+  \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeProjectHeading}[2]{
+\item
+  \begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
+    \small#1 & #2 \\
+  \end{tabular*}\vspace{-7pt}
+}
+
+\renewcommand\labelitemii{$\vcenter{\hbox{\tiny$\bullet$}}$}
+
+\newcommand{\resumeSubHeadingListStart}{
+\begin{itemize}[leftmargin=0.15in, label={}]}
+    \newcommand{\resumeSubHeadingListEnd}{
+\end{itemize}}
+\newcommand{\resumeItemListStart}{
+\begin{itemize}}
+    \newcommand{\resumeItemListEnd}{
+\end{itemize}\vspace{-5pt}}
+
+\begin{document}
+
+\begin{center}
+  \textbf{\Huge \scshape Ryan Tran} \\ \vspace{1pt}
+  \small Torrance, CA $|$
+  \small
+  \href{mailto:[email redacted]}{\underline{[email redacted]}} $|$
+  \href{https://www.linkedin.com/in/wisp/}{\underline{linkedin.com/in/wisp}} $|$
+  \href{https://github.com/harvest7777}{\underline{github.com/harvest7777}}
+\end{center}
+
+\section{Education}
+\resumeSubHeadingListStart
+\resumeSubheading
+{BS Computer Science - 4.0/4.0 GPA}{May 2027}
+{California State University, Long Beach}{Long Beach, CA}
+\resumeSubHeadingListEnd
+
+\begin{itemize}[leftmargin=0.15in, label={}]
+    \small{
+    \item{
+        \textbf{Relevant Coursework}: DSA, Operating Systems,
+        Object-Oriented Programming, Distributed Computing
+    }}
+\end{itemize}
+
+\section{Experience}
+\resumeSubHeadingListStart
+
+\resumeSubheading
+{SpaceX}{May 2026 -- August 2026}
+{Software Engineer Intern}{Palo Alto, CA}
+\resumeItemListStart
+\resumeItem{Consolidated 4 repos into existing monorepo and
+decommissioned 6 microservices, cleaning 2 years of tech debt}
+\resumeItem{Rewrote CI manifest generation and comparison to fix the
+near 0\% accuracy rate of builds for 1,200 engineers}
+\resumeItem{Migrated OIDC to group based provider and built
+configuration interface, deleting 9k lines of hardcoded RBAC}
+\resumeItem{Mentored a new grad in fixing cert rotation failures, saving
+150 hours per day from 300 failed PR environments}
+\resumeItemListEnd
+
+\resumeSubheading
+{CSULB}{January 2026 -- Present}
+{Undergraduate Researcher}{Long Beach, CA}
+\resumeItemListStart
+\resumeItem{First-authored paper accepted to IEEE ICPADS 2026;
+architected and built an LLM multi-robot planning system}
+\resumeItem{Designed and wrote 43 tests for collisions, entity
+  life cycle, and
+pathfinding to uphold core simulations invariants}
+\resumeItem{Implemented an environment
+  builder, swappable rendering, and configurable runs for
+scalable experimentation}
+\resumeItemListEnd
+
+\resumeSubheading
+{Fetch AI}{September 2025 -- May 2026}
+{Software Engineer Intern}{Menlo Park, CA}
+\resumeItemListStart
+\resumeItem{Integrated Square into a LangGraph agent in collaboration
+with coffee shop owners, generating \$2k in sales}
+\resumeItem{Designed and deployed a multi-tenant ReAct agent serving
+25k live hacker queries across 4 hackathons}
+\resumeItem{Refactored and decoupled business
+rules from Django and FastAPI in integration tests, speeding up CI by 8 mins}
+\resumeItemListEnd
+
+\resumeSubheading
+{HTM Coaching}{September 2025 -- February 2026}
+{Software Engineer Intern}{Remote}
+\resumeItemListStart
+\resumeItem{Designed a relational schema with Supabase, enabling
+multi-tenancy, supporting \$20k ARR across 40 tenants}
+\resumeItem{Developed versioned SQL migration scripts, preserving
+100\% of data across 300k legacy production records}
+\resumeItem{Used Next.js prefetching and TanStack Query cache warming
+to cut tab switch latency from 200ms to 50ms}
+\resumeItem{Implemented Stripe integration tests and set up GitHub
+  Actions CI/CD pipeline,
+gating production deploys}
+\resumeItemListEnd
+
+\resumeSubheading
+{Bazalu}{May 2025 -- August 2025}
+{Software Engineer Intern}{Long Beach, CA}
+\resumeItemListStart
+\resumeItem{Implemented Sentry logging in Next.js and Fastify, found
+slow queries, and cut latency by 400ms via indexing}
+\resumeItem{Refactored 75 Fastify RPC endpoints into REST APIs,
+enabling consistent and structured API versioning}
+\resumeItem{Integrated pagination controls into search APIs,
+preventing request-size failures as catalog scaled past 5k items}
+\resumeItemListEnd
+
+\resumeSubHeadingListEnd
+
+\section{Projects}
+\resumeSubHeadingListStart
+
+\resumeProjectHeading
+{\underline{\textbf{\href{https://www.youtube.com/watch?v=IH_bbZ4oxDE}{1st
+Place - LAHacks}}}}{}
+\resumeItemListStart
+\resumeItem{Led a team of 5 in building a 5-agent LangGraph system,
+winning 1st out of 1k competitors and \$2k}
+\resumeItemListEnd
+
+% \resumeProjectHeading
+% {\underline{\textbf{\href{https://www.youtube.com/watch?v=rFgtk79PA-E}{1st
+% Place - MarinaHacks}}}}{}
+% \resumeItemListStart
+% \resumeItem{Developed and deployed a real-time multiplayer game
+% (Express.js, Socket.io, Docker, AWS EC2), placing 1st out of 80 competitors}
+% \resumeItemListEnd
+
+\resumeProjectHeading
+{\underline{\textbf{\href{https://harvest7777.github.io/binarytreeosu/}{Binary
+Tree OSU}}}}{}
+\resumeItemListStart
+\resumeItem{Built a binary tree visualization game with traversal
+validation, used by 300 CSULB students per semester}
+\resumeItem{Currently being used in CSULB Data Structures \&
+Algorithms as supplementary course curriculum}
+\resumeItemListEnd
+
+\resumeProjectHeading
+{\underline{\textbf{\href{}{imalockin}}}}{}
+\resumeItemListStart
+\resumeItem{Built a real time activity sharing platform which
+naturally gained 130 users and 2300 hours of active time}
+\resumeItemListEnd
+
+\resumeSubHeadingListEnd
+
+\section{Skills}
+\begin{itemize}[leftmargin=0.15in, label={}]
+    \small{
+    \item{
+        \textbf{Languages}: Python, TypeScript, C\#, Java, SQL, C++,
+        JavaScript, HTML, CSS, Bash\\
+        \textbf{Frameworks \& Backends}: React, Next.js, Express.js,
+        Fastify, FastAPI, LangChain, LangGraph, Entity Framework \\
+        \textbf{Databases}: PostgreSQL, MongoDB, CockroachDB,
+        Supabase, Firebase, ChromaDB, Pinecone, MySQL\\
+        \textbf{Developer Tools}: Git, Docker, Unix, Linux, AWS, Google
+    Cloud, Kubernetes, ArgoCD}}
+\end{itemize}
+
+\end{document}

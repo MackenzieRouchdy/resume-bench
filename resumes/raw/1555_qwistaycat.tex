@@ -1,0 +1,230 @@
+%-------------------------
+% Resume in Latex
+% Author : Christy Yu
+% Based off of: https://github.com/SwiftWinds/resume
+% License : MIT
+%------------------------
+
+\documentclass[letterpaper,11pt]{article}
+
+\usepackage{latexsym}
+\usepackage[empty]{fullpage}
+\usepackage{titlesec}
+\usepackage{marvosym}
+\usepackage[usenames,dvipsnames]{color}
+\usepackage{verbatim}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+\usepackage{fancyhdr}
+\usepackage[english]{babel}
+\usepackage{tabularx}
+\input{glyphtounicode}
+
+
+%----------FONT OPTIONS----------
+% sans-serif
+% \usepackage[sfdefault]{FiraSans}
+% \usepackage[sfdefault]{roboto}
+% \usepackage[sfdefault]{noto-sans}
+% \usepackage[default]{sourcesanspro}
+
+% serif
+% \usepackage{CormorantGaramond}
+% \usepackage{charter}
+
+
+\pagestyle{fancy}
+\fancyhf{} % clear all header and footer fields
+\fancyfoot{}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+
+% Adjust margins
+\addtolength{\oddsidemargin}{-0.5in}
+\addtolength{\evensidemargin}{-0.5in}
+\addtolength{\textwidth}{1in}
+\addtolength{\topmargin}{-.5in}
+\addtolength{\textheight}{1in}
+
+\urlstyle{same}
+
+\raggedbottom
+\raggedright
+\setlength{\tabcolsep}{0in}
+
+% Sections formatting
+\titleformat{\section}{
+  \vspace{-10pt}\scshape\raggedright\large
+}{}{0em}{}[\color{black}\titlerule \vspace{-5pt}]
+
+% Ensure that generate pdf is machine readable/ATS parsable
+\pdfgentounicode=1
+
+%-------------------------
+% Custom commands
+\newcommand{\resumeItem}[1]{
+  \item\small{
+    {#1 \vspace{-3pt}}
+  }
+}
+
+\newcommand{\resumeSubheading}[4]{
+  \vspace{-2pt}\item
+    \begin{tabular*}{0.97\textwidth}[t]{l@{\extracolsep{\fill}}r}
+      \textbf{#1} & #2 \\
+      \textit{\small#3} & \textit{\small #4} \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeSubSubheading}[2]{
+    \item
+    \begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
+      \textit{\small#1} & \textit{\small #2} \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeProjectHeading}[2]{
+    \vspace{-5pt}\item
+    \begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
+      \small#1 & #2 \\
+    \end{tabular*}\vspace{-2pt}
+}
+
+
+\newcommand{\resumeSubItem}[1]{\resumeItem{#1}\vspace{-4pt}}
+
+\renewcommand\labelitemii{$\vcenter{\hbox{\tiny$\bullet$}}$}
+
+\newcommand{\resumeSubHeadingListStart}{\begin{itemize}[leftmargin=0in, label={}]}
+\newcommand{\resumeSubHeadingListEnd}{\end{itemize}\vspace{-5pt}}
+\newcommand{\resumeItemListStart}{\begin{itemize}}
+\newcommand{\resumeItemListEnd}{\end{itemize}\vspace{-5pt}}
+\newcommand{\resumeProjectItemListEnd}{\end{itemize}\vspace{5pt}}
+
+
+%-------------------------------------------
+%%%%%%  RESUME STARTS HERE  %%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+
+\begin{document}
+
+% ----------HEADING----------
+% \begin{tabular*}{\textwidth}{l@{\extracolsep{\fill}}r}
+%   \textbf{\href{http://sourabhbajaj.com/}{\Large Sourabh Bajaj}} & Email : \href{mailto:[email redacted]}{[email redacted]}\\
+%   \href{http://sourabhbajaj.com/}{http://www.sourabhbajaj.com} & Mobile : [phone redacted] \\
+% \end{tabular*}
+
+\begin{center}
+  \textbf{\Huge \scshape Christy Yu} \\ \vspace{1pt}
+  \small[phone redacted] $|$ \href{mailto:[email redacted]}{\underline{[email redacted]}} $|$
+  \href{https://www.linkedin.com/in/christyyu/}{\underline{linkedin.com/in/christyyu}} $|$
+  \href{https://christyyu.me}{\underline{christyyu.me}} $|$
+  San Jose, CA
+\end{center}
+
+
+%-----------EDUCATION-----------
+\section{Education}
+\resumeSubHeadingListStart
+\resumeSubheading
+{Carnegie Mellon University}{3.9 GPA $|$ Aug. 2025 -- Aug. 2026}
+{Masters in Human Computer Interaction, School of Computer Science}{Pittsburgh, PA}
+\resumeSubheading
+{UC Santa Barbara}{3.75 GPA $|$ Aug. 2021 -- Jun. 2025}
+{B.S. Computer Science, Statistical Science Minor}{Santa Barbara, CA}
+\resumeSubHeadingListEnd
+
+%-----------EXPERIENCE-----------
+\section{Experience}
+\resumeSubHeadingListStart
+
+\resumeSubheading
+{Design Engineer Intern}{Oct. 2026 - Present}
+{\href{https://plasiv.com}{\underline{Plasiv}}}{San Jose, CA}
+\resumeItemListStart
+\resumeItem{Rebuilt the design system from Figma tokens to \textbf{44 coded components} in \textbf{2 weeks}, documented in Storybook, with a \textbf{DESIGN.md} guiding AI coding agents' UI changes}
+\resumeItem{Cut off-palette colors in new code from \textbf{23\% to 14\%} and off-scale font sizes from \textbf{15\% to 9\%}}
+\resumeItemListEnd
+
+\resumeSubheading
+{Designer \& Engineer Lead}{Jan. 2026 - Jul. 2026}
+{Collier Township (Capstone)}{Pittsburgh, PA}
+\resumeItemListStart
+\resumeItem{\textbf{Raised policy comprehension by 44\%} among low tech-literacy residents of a \textbf{9k-resident} township, covering decisions, legal constraints, and budgets}
+\resumeItem{Built AI aid to retrieve and analyze civic data, \textbf{cutting time by 50\%} for drafting new policies and grant proposals}
+\resumeItem{Validated product through 155 user tests, 30 qualitative interviews, 39 survey responses, and 6 in-person field visits}
+\resumeItemListEnd
+
+\resumeSubheading
+{Product Design Intern}{Jan. 2026 - Sep. 2026}
+{PLUS -- Tutoring platform of 3k+ students, 500+ tutors}{Pittsburgh, PA}
+\resumeItemListStart
+\resumeItem{Designed \textbf{3 student-tutor matching flows} with the PM and design lead, adding language compatibility and instant overrides to cut tutor supervisors' manual fixes}
+\resumeItemListEnd
+
+\resumeSubheading
+{UI/UX Design Intern}{Jun. 2025 - Aug. 2025}
+{Dawdle AI -- Anti-procrastination app startup, featured in KCBS radio}{San Francisco, CA}
+\resumeItemListStart
+\resumeItem{Designed \textbf{30+ screens} for the App Store launch (\textbf{200+ users, 5-star rating}), shaping AI coaching features with the CEO and engineers from beta feedback}
+\resumeItem{Built a \textbf{40+ component} design system in \textbf{Figma}, cutting design-to-dev iteration cycles by \textbf{25\%}}
+\resumeItemListEnd
+
+\resumeSubheading
+{Founding Designer \& Frontend Engineer}{Oct. 2024 -- Aug. 2025}
+{JAFFX | open-source guitar pedal startup}{Santa Barbara, CA}
+\resumeItemListStart
+\resumeItem{Secured \textbf{\$7,500} funding, \textbf{2nd in 44 teams} at UCSB New Ventures Competition, pitch deck co-wrote with CEO}
+\resumeItem{Established full brand identity and design system from scratch (logo, typography, color)}
+\resumeItem{Developed responsive main website \textbf{(Next.js \& React)} (live at \href{https://jaffx.audio}{\underline{jaffx.audio}})}
+\resumeItemListEnd
+
+\resumeSubheading
+{Software Engineer Intern}{Jun. 2024 -- Aug. 2024}
+{Lorentz Solution}{Santa Clara, CA}
+\resumeItemListStart
+\resumeItem{Automated library clean-up and migrated \textbf{44 dynamic libraries} from \textbf{RHEL6} to \textbf{RHEL8} via \textbf{Bash} scripting, cutting backup and release package storage by \textbf{10\%}}
+% \resumeItem{Executed regression unit tests on circuit simulation cases; analyzed, debugged and troubleshot on the updated libraries for
+% upcoming release of PeakView software}
+\resumeItemListEnd
+
+\resumeSubheading
+{Data Analyst Research Fellowship}{Jan. 2023 -- Aug. 2025}
+{Human Wildlife Conflict emLab}{Santa Barbara, CA}
+\resumeItemListStart
+\resumeItem{Built \textbf{habitat suitability ML models} in \textbf{R} for a \textbf{3rd-authored PNAS Nexus} paper on how climate change drives human-elephant conflict in Namibia}
+\resumeItemListEnd
+
+% -----------Multiple Positions Heading-----------
+%    \resumeSubSubheading
+%     {Software Engineer I}{Oct 2014 - Sep 2016}
+%     \resumeItemListStart
+%        \resumeItem{Apache Beam}
+%          {Apache Beam is a unified model for defining both batch and streaming data-parallel processing pipelines}
+%     \resumeItemListEnd
+%    \resumeSubHeadingListEnd
+%-------------------------------------------
+
+%-----------PROJECTS-----------
+\section{Projects}
+\resumeSubHeadingListStart
+\resumeProjectHeading
+{\textbf{\href{https://github.com/heyyysus/refract}{\underline{Refract}}} $|$ 2nd place research poster, annual showcase}{Jan. 2024 - May. 2024}
+\resumeItemListStart
+\resumeItem{Built the \textbf{ML model} and designed and coded the frontend \textbf{(Figma, JavaScript, Tailwind)} for an app that shields personal photos from deepfakes with \textbf{engineered pixel changes invisible to the human eye}; models trained on them \textbf{misidentify the face 70\% more often}}
+\resumeProjectItemListEnd
+
+{\textbf{Other projects on \href{https://github.com/qwistaycat?tab=repositories}{\underline{GitHub}}}}{}
+
+\resumeSubHeadingListEnd
+
+%-----------SKILLS-----------
+\section{Skills}
+\begin{itemize}[leftmargin=0.15in, label={}]
+  \small{\item{
+        \textbf{Design}{: Visual UI, Prototyping, Usability Testing, Computer Vision, Data Science, UX Research, Product Strategy, Digital Products, HCI, Figma, Photoshop, Adobe, Claude Code,  } \\
+        \textbf{Languages}{: Python, HTML/CSS/Javascript, TypeScript, R, SQL, C++, Java, Bash, MATLAB}
+        }}
+\end{itemize}
+
+\end{document}

@@ -1,0 +1,135 @@
+\documentclass[11pt,letterpaper]{article}
+
+\usepackage[margin=0.53in,top=0.46in,bottom=0.24in]{geometry}
+\usepackage{newtxtext}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{xcolor}
+\usepackage{hyperref}
+\usepackage{enumitem}
+\usepackage{tabularx}
+\usepackage{array}
+
+\pagestyle{empty}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{0pt}
+\setlength{\tabcolsep}{0pt}
+\renewcommand{\baselinestretch}{1.105}
+
+\hypersetup{
+  colorlinks=true,
+  urlcolor=blue,
+  linkcolor=blue
+}
+
+\newcommand{\sectionhead}[1]{%
+  \vspace{9pt}%
+  {\fontsize{15.8}{16}\selectfont\bfseries\MakeUppercase{#1}}\par
+  \vspace{1.5pt}\hrule height 1.4pt
+  \vspace{3pt}%
+}
+
+\newcommand{\entryline}[3]{%
+  \begin{tabularx}{\textwidth}{@{}>{\raggedright\arraybackslash}X r@{}}
+    \textbf{#1} \textit{#2} & #3
+  \end{tabularx}\vspace{1pt}
+}
+
+\newcommand{\roleline}[1]{%
+  {\itshape #1}\par\vspace{3pt}
+}
+
+\newlist{resumelist}{itemize}{1}
+\setlist[resumelist]{
+  label={-},
+  leftmargin=0pt,
+  labelsep=0.45em,
+  itemindent=0pt,
+  itemsep=0pt,
+  topsep=0pt,
+  parsep=0pt,
+  partopsep=0pt
+}
+
+\begin{document}
+
+\begingroup
+\centering
+  {\fontsize{22.5}{23}\selectfont\bfseries Jack B. Hughes}\par
+  \vspace{3pt}
+  {\fontsize{11.2}{12}\selectfont
+  [phone redacted] --- [email redacted] ---
+  \href{https://www.linkedin.com/in/john-hughes-b80491291/}{LinkedIn} ---
+  \href{https://jack-hughes.xyz}{My Portfolio} ---
+  West Lafayette, IN}\par
+  \vspace{2pt}
+  {\fontsize{11.2}{12}\selectfont Experienced designer seeking fall internship in mechanical design.}
+\par
+\endgroup
+\vspace{-8pt}
+
+\sectionhead{Education}
+
+\entryline{Purdue University School of Aeronautics and Astronautics}{(West Lafayette, IN)}{}
+\vspace{-4pt}
+\begin{tabularx}{\textwidth}{@{}>{\raggedright\arraybackslash}X r@{}}
+  \textit{B.S. in Aeronautical and Astronautical Engineering (major)} & Expected 5/2027
+\end{tabularx}\vspace{4pt}
+
+\textit{Computer Science (minor) and Mathematics (minor)}
+
+\sectionhead{Skills and Proficiencies}
+
+\textbf{Computer Aided Design:} Autodesk Inventor (4000+ hrs), Siemens NX (150 hrs), Onshape (100 hrs), Solidworks (30 hrs)\par
+\vspace{6pt}
+\textbf{Programming:} C/C++ (1600+ hrs), Java (1500+ hrs), Python (200 hrs), MATLAB (200 hrs), HTML/CSS/JS (100 hrs)\par
+\vspace{6pt}
+\textbf{Other:} Additive Manufacturing Design \& Iteration (5 years), Rapid Prototyping (9 years), Project Management (7 years)
+
+\sectionhead{Design \& Leadership Experience}
+
+\entryline{Purdue University ACM SIGBots Robotics Team}{(West Lafayette, IN)}{08/2022--05/2026}
+\roleline{Competition Team Lead/Chief Engineer (2022-2026)}
+
+\begin{resumelist}
+  \item Served as project manager and chief engineer of a 12+ person VEXU robotics team that competed globally against other universities in head-to-head matches with both operator and autonomously controlled periods
+  \item Applied Autodesk Inventor to design 8+ robots over four years and created 1000+ custom parts designed for FDM 3D printing, resin 3D printing, CO2 plastic laser cutting, Fiber metal laser cutting, CNC machining, and brake forming
+  \item Developed, iterated, and maintained a custom chassis tracking \& movement library in C/C++ used across all seasons
+  \item Architected multiple integrated software systems, including a computer vision-aimed turret robot: \href{https://photos.google.com/share/AF1QipPSmnpniX62r5TurTD_yCdQ2jUfrkF7iscLKwb5ZZkulpoHqmA_UDzbTiIOlbw5SQ}{Photos}, \href{https://github.com/purduesigbots/spinup-turret-15}{GitHub}
+\end{resumelist}
+
+\vspace{4pt}
+\roleline{President (2025-2026), Treasurer (2024-2025)}
+
+\begin{resumelist}
+  \item Managed 100 members across four competition teams, collaborating with university and corporate stakeholders
+  \item Led the club to another world championship victory in 2026 by managing \$30,000 annual budget and implementing new recruitment, training, and team-building programs, improving retention rates by 300\%
+\end{resumelist}
+
+\sectionhead{Professional Engineering Experience}
+
+\entryline{The Aerospace Corporation}{(El Segundo, CA)}{05/2026--Present}
+\roleline{Engineering Intern IV -- Space Architecture Concepts}
+
+\begin{resumelist}
+  \item Led the development of a reusable zero-g vacuum testbed rocket in under one month
+  \item Contributed to a multidisciplinary concept design study as the structures/CAD lead using Siemens NX
+  \item Created and maintained CAMEO (UAF) models to improve understanding of ever-changing USSF organizational structure and capability procurement processes
+  \item Modeled and analyzed various spacecraft constellation architectures for resiliency
+\end{resumelist}
+
+\vspace{5pt}
+\entryline{Sierra Space}{(Centennial, CO)}{05/2024--08/2025}
+\roleline{Technical Intern -- Sierra Defense Systems Engineering}
+
+\begin{resumelist}
+  \item Designed and manufactured a 3D-printed scale model of a satellite for use in classified meetings with customers
+  \item Diagrammed and architected system interfaces of early-stage satellite programs in CAMEO
+  \item Developed a CONOPs for a satellite program, prepared technical deliverables, and presented to customer stakeholders
+  \item Implemented this CONOPs as a set of CAMEO simulations supporting an interactive full-system behavioral model
+  \item Designed a parametric framework for spacecraft power consumption modeling in cooperation with responsible engineers
+  \item Created and owned the company's first master test plan document, dictating program test strategy from the system level down to every component test in collaboration with the customer, subject matter experts, and program management
+  \item Developed and implemented a novel technique for modeling and simulating spacecraft subsystem control loops and algorithms in CAMEO to coordinate across disciplines and optimize workflows
+\end{resumelist}
+
+\end{document}

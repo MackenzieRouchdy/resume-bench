@@ -1,0 +1,355 @@
+\documentclass[10pt, letterpaper]{article}
+
+% Packages:
+\usepackage[
+    ignoreheadfoot, % set margins without considering header and footer
+    top=1.25 cm, % seperation between body and page edge from the top
+    bottom=1.0 cm, % seperation between body and page edge from the bottom
+    left=1.25 cm, % seperation between body and page edge from the left
+    right=1.25 cm, % seperation between body and page edge from the right
+    footskip=1.0 cm, % seperation between body and footer
+    % showframe % for debugging
+]{geometry} % for adjusting page geometry
+\usepackage{titlesec} % for customizing section titles
+\usepackage{tabularx} % for making tables with fixed width columns
+\usepackage{array} % tabularx requires this
+\usepackage[dvipsnames]{xcolor} % for coloring text
+\definecolor{primaryColor}{RGB}{0, 0, 0} % define primary color
+\usepackage{enumitem} % for customizing lists
+\usepackage{fontawesome5} % for using icons
+\usepackage{amsmath} % for math
+\usepackage[
+    pdftitle={Arnav's Resume},
+    pdfauthor={Arnav Panigrahi},
+    pdfcreator={LaTeX with RenderCV},
+    colorlinks=true,
+    urlcolor=primaryColor
+]{hyperref} % for links, metadata and bookmarks
+\usepackage[pscoord]{eso-pic} % for floating text on the page
+\usepackage{calc} % for calculating lengths
+\usepackage{bookmark} % for bookmarks
+\usepackage{lastpage} % for getting the total number of pages
+\usepackage{changepage} % for one column entries (adjustwidth environment)
+\usepackage{paracol} % for two and three column entries
+\usepackage{ifthen} % for conditional statements
+\usepackage{needspace} % for avoiding page brake right after the section title
+\usepackage{iftex} % check if engine is pdflatex, xetex or luatex
+
+% Ensure that generate pdf is machine readable/ATS parsable:
+\ifPDFTeX
+    \input{glyphtounicode}
+    \pdfgentounicode=1
+    \usepackage[T1]{fontenc}
+    \usepackage[utf8]{inputenc}
+    \usepackage{lmodern}
+\fi
+
+\usepackage{charter}
+
+% Some settings:
+\raggedright
+\AtBeginEnvironment{adjustwidth}{\partopsep0pt} % remove space before adjustwidth environment
+\pagestyle{empty} % no header or footer
+\setcounter{secnumdepth}{0} % no section numbering
+\setlength{\parindent}{0pt} % no indentation
+\setlength{\topskip}{0pt} % no top skip
+\setlength{\columnsep}{0.15cm} % set column seperation
+\pagenumbering{gobble} % no page numbering
+
+\titleformat{\section}{\needspace{4\baselineskip}\bfseries\large}{}{0pt}{}[\vspace{1pt}\titlerule]
+
+\titlespacing{\section}{
+    % left space:
+    -1pt
+}{
+    % top space:
+    0.3 cm
+}{
+    % bottom space:
+    0.2 cm
+} % section title spacing
+
+\renewcommand\labelitemi{$\vcenter{\hbox{\small$\bullet$}}$} % custom bullet points
+\newenvironment{highlights}{
+    \begin{itemize}[
+        topsep=0.10 cm,
+        parsep=0.10 cm,
+        partopsep=0pt,
+        itemsep=0pt,
+        leftmargin=0 cm + 10pt
+    ]
+}{
+    \end{itemize}
+} % new environment for highlights
+
+
+\newenvironment{highlightsforbulletentries}{
+    \begin{itemize}[
+        topsep=0.10 cm,
+        parsep=0.10 cm,
+        partopsep=0pt,
+        itemsep=0pt,
+        leftmargin=10pt
+    ]
+}{
+    \end{itemize}
+} % new environment for highlights for bullet entries
+
+\newenvironment{onecolentry}{
+    \begin{adjustwidth}{
+        0 cm + 0.00001 cm
+    }{
+        0 cm + 0.00001 cm
+    }
+}{
+    \end{adjustwidth}
+} % new environment for one column entries
+
+\newenvironment{twocolentry}[2][]{
+    \onecolentry
+    \def\secondColumn{#2}
+    \setcolumnwidth{\fill, 4.5 cm}
+    \begin{paracol}{2}
+}{
+    \switchcolumn \raggedleft \secondColumn
+    \end{paracol}
+    \endonecolentry
+} % new environment for two column entries
+
+\newenvironment{threecolentry}[3][]{
+    \onecolentry
+    \def\thirdColumn{#3}
+    \setcolumnwidth{, \fill, 4.5 cm}
+    \begin{paracol}{3}
+    {\raggedright #2} \switchcolumn
+}{
+    \switchcolumn \raggedleft \thirdColumn
+    \end{paracol}
+    \endonecolentry
+} % new environment for three column entries
+
+\newenvironment{header}{
+    \setlength{\topsep}{0pt}\par\kern\topsep\centering\linespread{1.5}
+}{
+    \par\kern\topsep
+} % new environment for the header
+
+\newcommand{\placelastupdatedtext}{% \placetextbox{<horizontal pos>}{<vertical pos>}{<stuff>}
+  \AddToShipoutPictureFG*{% Add <stuff> to current page foreground
+    \put(
+        \LenToUnit{\paperwidth-2 cm-0 cm+0.05cm},
+        \LenToUnit{\paperheight-1.0 cm}
+    ){\vtop{{\null}\makebox[0pt][c]{
+        \small\color{gray}\textit{Last updated in September 2024}\hspace{\widthof{Last updated in September 2024}}
+    }}}%
+  }%
+}%
+
+% save the original href command in a new command:
+\let\hrefWithoutArrow\href
+
+% new command for external links:
+
+\titlespacing{\section}{-1pt}{0.3cm}{0.1cm} % Reduced section spacing
+\setlength{\parskip}{0pt} % Reduce paragraph spacing
+
+\renewenvironment{highlights}{
+    \begin{itemize}[
+        topsep=0.05cm,
+        parsep=0.10cm,
+        partopsep=1pt,
+        itemsep=0pt,
+        leftmargin=0cm + 10pt
+    ]
+}{
+    \end{itemize}
+}
+
+\begin{document}
+    \newcommand{\AND}{\unskip
+        \cleaders\copy\ANDbox\hskip\wd\ANDbox
+        \ignorespaces
+    }
+    \newsavebox\ANDbox
+    \sbox\ANDbox{$|$}
+
+    \begin{header}
+        \fontsize{20pt}{20pt}\selectfont Arnav Panigrahi
+
+        \vspace{2pt}
+
+        \small
+        \mbox{California, USA}%
+        \kern 5.0 pt%
+        \AND%
+        \kern 5.0 pt%
+        \mbox{\hrefWithoutArrow{tel:[phone redacted]}{[phone redacted]}}%
+        \kern 5.0 pt%
+        \AND%
+        \kern 5.0 pt%
+        \mbox{\hrefWithoutArrow{mailto:[email redacted]}{[email redacted]}}%
+        \kern 5.0 pt%
+        \AND%
+        \kern 5.0 pt%
+        \mbox{\hrefWithoutArrow{https://www.arnavpanigrahi.com/}{Portfolio}}%
+        \kern 5.0 pt%
+        \AND%
+        \kern 5.0 pt%
+        \mbox{\hrefWithoutArrow{https://www.linkedin.com/in/arnavpanigrahi}{LinkedIn}}%
+    \end{header}
+
+% \section*{Professional Summary}
+% \begin{highlights}
+% \item Full-stack software engineer with 3 years of experience building production web platforms, distributed APIs, and automation systems across healthcare, logistics, and enterprise software domains.
+% \item Experienced designing scalable backend services and cloud-native systems using Python, TypeScript, FastAPI, Node.js, and Google Cloud; optimized infrastructure reducing operational costs by 90\% while improving system latency and reliability.
+% \end{highlights}
+
+\section{Experience}
+
+\begin{twocolentry}{Mar 2025 – Present}
+\textbf{Software Developer}, AllCheer -- California, USA
+\end{twocolentry}
+\vspace{0.05cm}
+\begin{onecolentry}
+\begin{highlights}
+\item Built a HIPAA compliant LangChain agent-driven ROI automation orchestrating stakeholder authorization, compliance validation, and document distribution, enforcing multi-party approval logic and reducing manual processing time by 60\%.
+\item Engineered a containerized FastAPI microservice that emulates authenticated user sessions against RethinkBH endpoints to fetch records directly, bypassing public APIs with 24--48 hour delays and enabling near real-time retrieval.
+\item Built a React + TypeScript internal analytics dashboard integrating OpenAI APIs and NLP pipelines to extract structured entities from unstructured therapist notes, improving clinical scheduling insights and achieving 92\% extraction accuracy.
+\end{highlights}
+\end{onecolentry}
+
+\vspace{0.3cm}
+
+\begin{twocolentry}{Jun 2024 – Dec 2024}
+\textbf{Software Developer Intern}, AllCheer -- California, USA
+\end{twocolentry}
+\vspace{0.05cm}
+\begin{onecolentry}
+\begin{highlights}
+\item Developed a Python-based logistics system integrating Google Maps Distance Matrix and Routing APIs to compute multi-stop schedules for a 20-provider workforce (~1500 routes/month), exposing route computation via REST APIs.
+\item Designed REST API schemas and backend integration layers enabling the logistics engine to interact with internal databases and scheduling systems while validating workflow automation prototypes through rapid R\&D using Make.com.
+\end{highlights}
+\end{onecolentry}
+
+\vspace{0.3cm}
+
+\begin{twocolentry}{Jan 2022 – Aug 2023}
+\textbf{Junior Software Developer}, Pinnacle Consulting LLC -- Bhubaneswar, India
+\end{twocolentry}
+\vspace{0.05cm}
+\begin{onecolentry}
+\begin{highlights}
+\item Integrated ArcGIS Online geospatial services into Angular and .NET enterprise dashboards for a \$75M utility provider, enabling real-time visualization of infrastructure assets and reducing operational oversight errors by 30\%.
+\item Delivered 3 ERP platforms using Node.js, Angular, and SQL Server, implementing JWT-based RBAC, optimized relational queries, and modular service architecture to automate invoicing and reporting workflows, improving efficiency by 25\%.
+\end{highlights}
+\end{onecolentry}
+
+\vspace{0.3cm}
+
+\section{Technical Skills}
+
+\begin{onecolentry}
+\textbf{Languages:} Python, TypeScript, JavaScript, SQL, C\#, Java
+\end{onecolentry}
+
+\vspace{0.1cm}
+
+\begin{onecolentry}
+\textbf{Backend:} FastAPI, Node.js (Express), REST APIs, WebSockets, Microservices, Authentication (JWT/OAuth)
+\end{onecolentry}
+
+\vspace{0.1cm}
+
+\begin{onecolentry}
+\textbf{Frontend:} React, SvelteKit, Angular, TypeScript, TailwindCSS, Vite
+\end{onecolentry}
+
+\vspace{0.1cm}
+
+\begin{onecolentry}
+\textbf{Cloud \& DevOps:} Google Cloud, AWS, Docker, CI/CD pipelines, Serverless architectures
+\end{onecolentry}
+
+\vspace{0.1cm}
+
+\begin{onecolentry}
+\textbf{Databases:} PostgreSQL, SQL Server, MongoDB, Redis, Pinecone (Vector DB)
+\end{onecolentry}
+
+\vspace{0.1cm}
+
+\begin{onecolentry}
+\textbf{AI Systems:} LangChain Agents, Retrieval-Augmented Generation (RAG), LLMs
+\end{onecolentry}
+
+\section{Projects}
+
+% \begin{twocolentry}{2025}
+% \textbf{\href{https://github.com/notquite28/abliteration}{LLM Abliteration \& Interpretability (LiquidAI LFM2.5)}} | PyTorch, Hugging Face, NumPy
+% \end{twocolentry}
+% \vspace{0.05cm}
+% \begin{onecolentry}
+% \begin{highlights}
+% \item Built an interpretability pipeline analyzing transformer internal activations using PyTorch hooks and residual stream analysis, implementing weight orthogonalization methods to identify refusal directions in the LFM2.5-1.2B architecture.
+% \item Developed inference-time interventions to reduce model refusals for educational prompts, adapting research techniques to
+% a custom architecture through precise manipulation of internal feature representations.
+% \end{highlights}
+% \end{onecolentry}
+
+% \vspace{0.3cm}
+
+\begin{twocolentry}{2026}
+\textbf{\href{https://github.com/notquite28/langchain-rag}{LangChain RAG System for Knowledge Retrieval}} | LangChain, OpenAI, Qdrant, FastAPI
+\end{twocolentry}
+\vspace{0.05cm}
+\begin{onecolentry}
+\begin{highlights}
+\item Engineered a production-ready RAG system with config-driven ingestion, semantic chunking, OpenAI embeddings, and Qdrant vector search (top-k optimization), enabling low-latency, context-aware QA over domain-specific corpora.
+\item AI assistant-style retrieval workflows with LangChain, hardening against injection, source attribution, retry logic, and lazy initialization, and validated system reliability through mocked unit and real-API integration testing.
+\end{highlights}
+\end{onecolentry}
+\vspace{0.3cm}
+
+\begin{twocolentry}{2026}
+\textbf{\href{https://github.com/notquite28/nier-archive-site}{Nier Archive (Real-Time Site)}} | SvelteKit 5, TypeScript, Cloudflare Workers, Durable Objects
+\end{twocolentry}
+\vspace{0.05cm}
+\begin{onecolentry}
+\begin{highlights}
+\item Engineered a globally distributed web application using SvelteKit and Cloudflare Workers, implementing stateful WebSocket sessions via Durable Objects to enable real-time cursor presence across clients.
+\item Streamlined content delivery by building a custom Vite plugin for build-time markdown parsing and deploying the application globally using Cloudflare Pages and KV storage for edge-optimized performance.
+\end{highlights}
+\end{onecolentry}
+\vspace{0.3cm}
+\begin{twocolentry}{2025}
+\textbf{\href{https://github.com/notquite28/bedtime.ai}{bedtime.ai – Multi-Modal AI Storytelling Platform}} |  Phi-3, EfficientNet, TTS, FastAPI, React
+\end{twocolentry}
+\vspace{0.05cm}
+\begin{onecolentry}
+\begin{highlights}
+\item Built a multi-modal AI assistant that transforms user sketches into narrated stories using fine-tuned EfficientNet classification, Phi-3 LLM generation, and Coqui TTS within a real-time inference pipeline, deployed on Google Cloud
+\item Developed an end-to-end ML system with dataset preprocessing, model fine-tuning (250 classes), and prompt engineering for Phi-3, orchestrated via FastAPI with optimizations for inference latency, accuracy, and user experience
+\end{highlights}
+\end{onecolentry}
+
+\section{Education}
+
+\begin{twocolentry}{Sep 2023 – Mar 2025}
+\textbf{University of California, Riverside}
+\end{twocolentry}
+\vspace{0.05cm}
+\begin{onecolentry}
+MS in Computer Science \\
+\textit{Relevant Coursework: Data Structures and Algorithms, Artificial Intelligence, Computer Architecture, Operating Systems}
+\end{onecolentry}
+
+\vspace{0.15cm}
+
+% \begin{twocolentry}{Jul 2018 – Mar 2022}
+% \textbf{Vellore Institute of Technology, Amaravati}
+% \end{twocolentry}
+% \begin{onecolentry}
+% BTech in Computer Science and Engineering
+% \end{onecolentry}
+
+\end{document}

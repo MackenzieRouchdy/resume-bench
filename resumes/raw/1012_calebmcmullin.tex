@@ -1,0 +1,217 @@
+%-------------------------
+% Resume in Latex
+% Author : Caleb McMullin
+% Based off of: https://github.com/sb2nov/resume
+%------------------------
+
+\documentclass[letterpaper,11pt]{article}
+
+\usepackage{latexsym}
+\usepackage[empty]{fullpage}
+\usepackage{titlesec}
+\usepackage{marvosym}
+\usepackage[usenames,dvipsnames]{color}
+\usepackage{verbatim}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+\usepackage{fancyhdr}
+\usepackage[english]{babel}
+\usepackage{tabularx}
+\usepackage{graphicx}
+\input{glyphtounicode}
+
+
+%----------FONT OPTIONS----------
+% sans-serif
+% \usepackage[sfdefault]{FiraSans}
+\usepackage[sfdefault]{roboto}
+% \usepackage[sfdefault]{noto-sans}
+% \usepackage[default]{sourcesanspro}
+
+% serif
+% \usepackage{CormorantGaramond}
+% \usepackage{charter}
+
+
+\pagestyle{fancy}
+\fancyhf{} % clear all header and footer fields
+\fancyfoot{}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+
+% Adjust margins
+\addtolength{\oddsidemargin}{-0.5in}
+\addtolength{\evensidemargin}{-0.5in}
+\addtolength{\textwidth}{1in}
+\addtolength{\topmargin}{-.5in}
+\addtolength{\textheight}{1.0in}
+
+\urlstyle{same}
+
+\raggedbottom
+\raggedright
+\setlength{\tabcolsep}{0in}
+
+% Sections formatting
+\titleformat{\section}{
+  \vspace{-4pt}\scshape\raggedright\large
+}{}{0em}{}[\color{black}\titlerule \vspace{-5pt}]
+
+% Ensure that generate pdf is machine readable/ATS parsable
+\pdfgentounicode=1
+
+%-------------------------
+% Custom commands
+\newcommand{\resumeItem}[1]{
+  \item\small{
+    {#1 \vspace{-2pt}}
+  }
+}
+
+\newcommand{\resumeSubheading}[4]{
+  \vspace{-2pt}\item
+    \begin{tabular*}{0.97\textwidth}[t]{l@{\extracolsep{\fill}}r}
+      \textbf{#1} & #2 \\
+      \textit{\small#3} & \textit{\small #4} \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeSubSubheading}[2]{
+    \item
+    \begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
+      \textit{\small#1} & \textit{\small #2} \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeProjectHeading}[2]{
+    \item
+    \begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
+      \small#1 & #2 \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeSubItem}[1]{\resumeItem{#1}\vspace{-4pt}}
+
+\renewcommand\labelitemii{$\vcenter{\hbox{\tiny$\bullet$}}$}
+
+\newcommand{\resumeSubHeadingListStart}{\begin{itemize}[leftmargin=0.15in, label={}]}
+\newcommand{\resumeSubHeadingListEnd}{\end{itemize}}
+\newcommand{\resumeItemListStart}{\begin{itemize}}
+\newcommand{\resumeItemListEnd}{\end{itemize}\vspace{-5pt}}
+
+% Icons
+\newcommand{\phoneicon}{\raisebox{-0.5ex}{\includegraphics[height=10pt]{icons/phone-icon.png}}}
+\newcommand{\emailicon}{\raisebox{-0.4ex}{\includegraphics[height=10pt]{icons/email-icon.png}}}
+\newcommand{\linkedinicon}{\raisebox{-0.6ex}{\includegraphics[height=12pt]{icons/linkedin-icon.png}}}
+\newcommand{\githubicon}{\raisebox{-0.8ex}{\includegraphics[height=12pt]{icons/github-icon.png}}}
+\newcommand{\portfolioicon}{\raisebox{-0.5ex}{\includegraphics[height=10pt]{icons/portfolio-icon.png}}}
+\newcommand{\homeicon}{\raisebox{-0.5ex}{\includegraphics[height=10pt]{icons/house-solid.png}}}
+
+%%%%%%  RESUME STARTS HERE  %%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+\begin{document}
+
+%----------HEADING----------
+% \begin{tabular*}{\textwidth}{l@{\extracolsep{\fill}}r}
+%   \textbf{\href{http://sourabhbajaj.com/}{\Large Sourabh Bajaj}} & Email : \href{mailto:[email redacted]}{[email redacted]}\\
+%   \href{http://sourabhbajaj.com/}{http://www.sourabhbajaj.com} & Mobile : [phone redacted] \\
+% \end{tabular*}
+
+\begin{center}
+    \textbf{\Huge \scshape Caleb McMullin} \\ \vspace{1pt}
+    {\footnotesize
+        \phoneicon\ [phone redacted] $|$
+        \emailicon\ \href{mailto:[email redacted]}{[email redacted]} $|$
+        \linkedinicon\ \href{https://linkedin.com/in/caleb-mcmullin}{linkedin.com/in/caleb-mcmullin} $|$
+        \githubicon\ \href{https://github.com/calebmcmullin}{github.com/calebmcmullin}
+    }
+\end{center}
+%-----------EDUCATION-----------
+\section{Education}
+  \resumeSubHeadingListStart
+    \resumeSubheading
+      {California State University, Fullerton}{Fullerton, CA}
+      {B.S. in Computer Science}{Aug 2025 -- May 2027}
+    \resumeSubheading
+      {Irvine Valley College}{Irvine, CA}
+      {Completed lower-division coursework in Computer Science before transferring}{Aug 2023 -- May 2025}
+    \resumeSubheading
+      {Relevant Coursework}{}
+      {Software Engineering, Algorithm Engineering, Cybersecurity}{}
+  \resumeSubHeadingListEnd
+
+%-----------TECHNICAL SKILLS-----------
+\section{Technical Skills}
+\begin{itemize}[leftmargin=0.15in, label={}]
+    \small{\item{
+        \textbf{Languages}{: Python, JavaScript, SQL, C/C++, C\#, HTML/CSS} \\
+        \textbf{Frameworks/Libraries}{: FastAPI, Flask, React, Node.js, pytest, Pydantic, aiosqlite, Vite} \\
+        \textbf{Cloud/DevOps}{: Docker, Docker Compose, GitHub Actions, GHCR, Linux, Ubuntu Server, Tailscale, CI/CD} \\
+        \textbf{Databases/Tools}{: SQLite, MongoDB, Git, GitHub, Jira, Arduino, REST, OAuth 2.0, RBAC}
+    }}
+\end{itemize}
+
+
+%-----------PROJECTS-----------
+\section{Projects}
+\resumeSubHeadingListStart
+
+    %---------PROJECT1---------
+    \resumeProjectHeading
+        {\href{https://github.com/calebmcmullin/garage-sentinel}{\textbf{Garage Sentinel}} $|$ \emph{Python, FastAPI, Docker, Linux, GitHub Actions, Tailscale, pytest}}{}
+        \resumeItemListStart
+            \resumeItem{Architected and maintain a 24/7 self-hosted \textbf{cloud storage platform} on a dedicated Ubuntu Linux server, managing physical infrastructure, persistent storage, networking, and containerized production services.}
+            \resumeItem{Engineered a fully automated \textbf{CI/CD} pipeline using GitHub Actions, Docker Compose, and GHCR, deploying versioned container releases in \textbf{1--3 minutes} with automated health verification.}
+            \resumeItem{Developed asynchronous \textbf{FastAPI} REST services for media storage and system telemetry, implementing multi-provider OAuth, role-based authorization, secure account linking, and automated pytest tests.}
+            \resumeItem{Configured private remote access via \textbf{Tailscale}, enabling secure connectivity to the production server from outside the local network without publicly exposing application ports.}
+        \resumeItemListEnd
+
+    %---------PROJECT2---------
+    \resumeProjectHeading
+        {\href{https://github.com/calebmcmullin/ledtube-server.git}{\textbf{IoT DJ Lighting System}} $|$ \emph{Python, Flask, JavaScript, C++, Arduino, UDP}}{}
+        \resumeItemListStart
+            \resumeItem{Designed and fabricated \textbf{5--8 custom IoT lighting tubes} using ESP8266 microcontrollers, 60-LED arrays, and 3D-printed enclosures for \textbf{\$12 per unit}, achieving an estimated \textbf{88\% reduction in hardware costs} versus commercial alternatives.}
+            \resumeItem{Engineered a distributed Wi-Fi control system using custom \textbf{UDP} communication and embedded C++ firmware, supporting automatic device discovery, connectivity recovery, and synchronized animations.}
+            \resumeItem{Built a \textbf{Flask-based control interface} enabling real-time RGB lighting, BPM-synchronized animations, and independent device control from anywhere within local Wi-Fi coverage; tested through extended operation and live events.}
+        \resumeItemListEnd
+
+    %---------PROJECT3---------
+    \resumeProjectHeading
+        {\href{https://github.com/calebmcmullin/tuffys-belly.git}{\textbf{Tuffy's Belly}} $|$ \emph{Python, Flask, React, MongoDB, Jira}}{}
+        \resumeItemListStart
+            \resumeItem{Led a \textbf{5-member Agile development team}, coordinating Jira sprints, task assignments, and GitHub code reviews to deliver a full-stack campus dining platform.}
+            \resumeItem{Developed a \textbf{React and Flask REST API} application covering \textbf{15 dining locations}, integrating interactive Leaflet maps, MongoDB rating aggregation, and authenticated review management.}
+        \resumeItemListEnd
+
+    %---------PROJECT4---------
+    \resumeProjectHeading
+        {\href{https://github.com/calebmcmullin/McMullin-Estates}{\textbf{McMullin Estates}} $|$ \emph{Python, FastAPI, React, OAuth 2.0}}{}
+        \resumeItemListStart
+            \resumeItem{Built a \textbf{full-stack} real estate application integrating a \textbf{React} frontend and FastAPI REST backend with \textbf{Google OAuth} 2.0, session authentication, and responsive client-side navigation.}
+        \resumeItemListEnd
+\resumeSubHeadingListEnd
+
+%-----------EXPERIENCE-----------
+\section{Experience}
+  \resumeSubHeadingListStart
+
+    \resumeSubheading
+        {Uber Driver}{May 2018 -- June 2023}
+        {Uber}{Irvine, CA}
+        \resumeItemListStart
+          \resumeItem{Completed 4,700–7,200 deliveries a year while maintaining a perfect customer rating, applying strong time-management to ensure consistently on-time deliveries.}
+
+    \resumeItemListEnd
+  \resumeSubHeadingListEnd
+
+
+%-----------extracurricular-----------
+\section{Extracurricular}
+    \resumeSubHeadingListStart
+        \resumeProjectHeading
+            {\textbf{Association for Computing Machinery (ACM)} $|$ \emph{Club Member}}{Aug 2025 -- Present}
+\resumeSubHeadingListEnd
+%-------------------------------------------
+
+
+\end{document}

@@ -1,0 +1,183 @@
+%-------------------------
+% Resume in Latex
+% Author : James Barry
+% License : MIT
+%------------------------
+
+\documentclass[letterpaper,10.5pt]{article}
+\usepackage{hyperref}
+\hypersetup{
+  colorlinks=true,
+  linkcolor=black,
+  filecolor=black,
+  urlcolor=black,
+  citecolor=black
+}
+\usepackage{latexsym}
+\usepackage[empty]{fullpage}
+\usepackage{titlesec}
+\usepackage{marvosym}
+\usepackage[usenames,dvipsnames]{color}
+\usepackage{verbatim}
+\usepackage{enumitem}
+\usepackage{fancyhdr}
+\usepackage{multirow}
+\usepackage{textgreek}
+\usepackage{amsmath}
+
+% No headers/footers for a one-page resume
+\pagestyle{empty}
+\thispagestyle{empty}
+
+% Adjust margins
+\usepackage[top=0.4in, bottom=0.4in, left=0.45in, right=0.45in]{geometry}
+
+\urlstyle{same}
+
+\raggedbottom
+\raggedright
+\setlength{\tabcolsep}{0in}
+
+% Sections formatting
+\titleformat{\section}{
+  \vspace{-4pt}\scshape\raggedright\large
+}{}{0em}{}[\color{black}\titlerule \vspace{-5pt}]
+
+%-------------------------
+% Custom commands
+\newcommand{\resumeItem}[2]{
+  \item\small{
+    \textbf{#1}{: #2 \vspace{-2pt}}
+  }
+}
+
+\newcommand{\resumeItemNH}[1]{
+  \item\small{
+    {#1 \vspace{-2pt}}
+  }
+}
+
+\newcommand{\resumeSubheading}[4]{
+  \vspace{-1pt}\item
+    \begin{tabular*}{0.98\textwidth}{l@{\extracolsep{\fill}}r}
+      \textbf{#1} & #2 \\
+      \textit{\small#3} & \textit{\small #4} \\
+    \end{tabular*}\vspace{-5pt}
+}
+
+\newcommand{\resumeSubItem}[2]{\resumeItem{#1}{#2}\vspace{-4pt}}
+
+\renewcommand{\labelitemii}{$\circ$}
+
+\newcommand{\resumeSubHeadingListStart}{\begin{itemize}[leftmargin=*,label={}]}
+\newcommand{\resumeSubHeadingListStartBullets}{\begin{itemize}[leftmargin=*]}
+\newcommand{\resumeSubHeadingListEnd}{\end{itemize}}
+\newcommand{\resumeItemListStart}{\begin{itemize}}
+\newcommand{\resumeItemListEnd}{\end{itemize}}
+
+\usepackage{array}
+\makeatletter
+\newcommand\HUGE{\@setfontsize\Huge{32}{40}}
+\newcolumntype{L}{>{\hb@xt@\z@\bgroup}l<{\hss\egroup}}
+\newcolumntype{C}{>{\centering\arraybackslash}c}
+\newcolumntype{R}{>{\hb@xt@\z@\bgroup\hss}r<{\egroup}}
+\makeatother
+
+%-------------------------------------------
+%%%%%%  CV STARTS HERE  %%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+\begin{document}
+%----------HEADING-----------------
+\begin{center}
+    {\Huge \textbf{James Barry}}
+    \vspace{2pt}
+
+    [phone redacted] ~\textbar~
+    \href{mailto:[email redacted]}{[email redacted]} ~\textbar~
+    College Park, MD \\
+
+    \href{https://www.linkedin.com/in/James-J-Barry/}{LinkedIn: James-J-Barry} ~\textbar~
+    \href{https://github.com/James-J-Barry}{GitHub: James-J-Barry} ~\textbar~
+    \href{https://jbarry.tech}{Portfolio: jbarry.tech}
+\end{center}
+\vspace{-8pt}
+
+%---- SKILLS -------------------------
+\section{Technical Skills}
+\small
+\textbf{Languages}: Python, TypeScript, JavaScript, Java, C, Rust, R, MATLAB
+
+\textbf{AI \& Machine Learning}: LLM Evaluation, MCP, LLM Prompt Engineering, Vector Embeddings, NLP, PyTorch, scikit-learn
+
+\textbf{Frameworks \& Tools}: React, Next.js, PostgreSQL, AWS, Docker, Splunk, Git, GitHub Actions (CI/CD), Linux, HPC (PBS/Slurm)
+\normalsize
+
+%-----------EDUCATION-----------------
+\section{Education}
+  \resumeSubHeadingListStart
+    \resumeSubheading
+      {University of Maryland}{College Park, MD}
+      {B.S. Computer Science, Minor: Computational Finance \quad GPA: 3.97/4.0}{Expected Graduation May 2028}
+      \resumeItemListStart
+        \resumeItem{Coursework}
+          {Machine Learning, Algorithms, Advanced Data Structures, Computer Systems, Data Science, Linear Algebra, Applied Probability \& Statistics, Financial Markets \& Financial Datasets}
+        \resumeItem{Leadership}
+          {Logistics Director, Bitcamp Hackathon: led $\sim$20 organizers for 1,400+ attendees; Education Chair, Kappa Theta Pi: ran professional development and corporate networking events for 70+ members}
+      \resumeItemListEnd
+  \resumeSubHeadingListEnd
+
+%-----------EXPERIENCE-----------------
+\section{Professional Experience}
+  \resumeSubHeadingListStart
+
+  \resumeSubheading
+      {T. Rowe Price}{Owings Mills, MD}
+      {Software Engineering Intern --- AI Engineering \& Application Development}{May 2026 -- Aug 2026}
+      \resumeItemListStart
+        \resumeItemNH{Engineered a data-enrichment pipeline for an AI-powered AWS cost-optimization tool, surfacing \textbf{\$252,634/year} in savings across 517 EC2 instances via pricing lookups and automated recommendation logic in a React/TypeScript frontend.}
+        \resumeItemNH{Optimized data-pipeline query architecture, expanding EC2 coverage from 515 to \textbf{4,154 instances} and uncovering an additional \$111,622/year in savings by resolving Splunk API result caps and data dilution in mixed-resource queries.}
+        \resumeItemNH{Raised AI-generated report data quality from \textbf{76\% to 96\%} field coverage via a systematic audit of 79 fields across 15 panels.}
+        \resumeItemNH{Diagnosed a critical failure by tracing a 58MB error response to a Splunk proxy misconfiguration, restoring access to \textbf{104,205 AWS resources} across 200 accounts by migrating 5 Python API modules.}
+      \resumeItemListEnd
+
+  \resumeSubheading
+      {Parsons Corp.\ @ ARL DoD Supercomputing Research Center}{Aberdeen Proving Ground, MD}
+      {Software Engineer \& Data Scientist Intern}{Jun 2025 -- Aug 2025}
+      \resumeItemListStart
+        \resumeItemNH{Built and deployed a scalable evaluation system for semantic similarity algorithms over \textbf{100,000+ Army Test Incident Reports}, improving evaluator accuracy and efficiency.}
+        \resumeItemNH{\textbf{Improved similarity search precision by 280\%+} via multi-stage LLM summarization pipelines and prompt engineering.}
+        \resumeItemNH{\textbf{Cut processing time by 8$\times$} by parallelizing LLM analysis across 8-node HPC clusters using PBS batch jobs.}
+      \resumeItemListEnd
+
+  \resumeSubheading
+      {First Year Innovation and Research Experience (FIRE)}{College Park, MD}
+      {Quantum Machine Learning Researcher}{Aug 2024 -- Dec 2025}
+      \resumeItemListStart
+        \resumeItemNH{Engineered a Quantum PCA (QPCA) algorithm using Quantum Phase Estimation to extract eigenvalues without full covariance matrices, cutting theoretical complexity from $\mathcal{O}(N^3)$ to $\mathcal{O}(\text{poly}(\log N))$; simulated density matrix exponentiation for IonQ.}
+        \resumeItemNH{Validated \textbf{86\% reconstruction parity} with classical PCA on 16$\times$16 MNIST digit images using Mean Squared Error.}
+      \resumeItemListEnd
+
+  \resumeSubHeadingListEnd
+
+%-----------PROJECTS-----------------
+\section{Projects}
+  \resumeSubHeadingListStart
+    \resumeSubheading
+      {BarryBudget --- Personal Finance Web \& Mobile App (solo)}{\href{https://barrybudget.com}{barrybudget.com}}
+      {Next.js, React, TypeScript, React Native/Expo, PostgreSQL/Prisma, Plaid, Stripe, MCP}{}
+      \resumeItemListStart
+        \resumeItemNH{Shipped a read-only MCP server (``Agent Access'') letting Claude Desktop, Claude Code, and other agents query a user's budgets, transactions, and net worth via user-minted API tokens; it can never move money or edit budgets.}
+        \resumeItemNH{Built the full stack solo (web, iOS/Android, backend): Plaid webhook-driven, cursor-based transaction sync with AES-256-GCM token encryption, passkey/TOTP two-factor auth, and usage-based Stripe billing with webhook-synced entitlements.}
+        \resumeItemNH{Directed agentic development (Claude Code) via a living spec, with CI (Vitest, Playwright) gating every change.}
+      \resumeItemListEnd
+    \resumeSubheading
+      {Volatility Surface \& Model-Divergence Engine}{\href{https://github.com/James-J-Barry/OptionsPricingCalculator}{GitHub}}
+      {Python, NumPy/SciPy, scikit-learn, Streamlit}{}
+      \resumeItemListStart
+        \resumeItemNH{Engineered a live pipeline ingesting and validating 1,000+ real-time market records, feeding a Monte Carlo (GBM) simulation and a Newton-Raphson/Brent solver to recover latent model parameters.}
+        \resumeItemNH{Cross-validated a constrained parametric fit against a gradient-boosted model of the live market surface, cutting model-vs-market error by \textbf{$\sim$90\%} versus a naive baseline.}
+      \resumeItemListEnd
+  \resumeSubHeadingListEnd
+
+%-------------------------------------------
+\end{document}

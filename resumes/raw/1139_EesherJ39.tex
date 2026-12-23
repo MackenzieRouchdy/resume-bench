@@ -1,0 +1,129 @@
+% Eesher Janda - SWE internship and co-op resume
+% Compile with pdfLaTeX. Body text is 10pt (11pt article + \small).
+\documentclass[letterpaper,11pt]{article}
+
+\usepackage[margin=0.50in]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage{titlesec}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+\usepackage{tabularx}
+\usepackage{iftex}
+\ifPDFTeX
+  \input{glyphtounicode}
+  \pdfgentounicode=1
+\fi
+\hypersetup{pdftitle={Eesher Janda - Resume},pdfauthor={Eesher Janda}}
+
+\pagestyle{empty}
+\urlstyle{same}
+\raggedright
+\raggedbottom
+\setlength{\parindent}{0pt}
+\setlength{\tabcolsep}{0pt}
+
+\titleformat{\section}{\large\bfseries}{}{0pt}{}[\titlerule]
+\titlespacing*{\section}{0pt}{5pt}{2pt}
+
+\newcommand{\resumelink}[2]{\href{#1}{\underline{#2}}}
+\newcommand{\resumeSubheading}[4]{%
+  \begin{tabular*}{\textwidth}{l@{\extracolsep{\fill}}r}
+    \textbf{#1} & \small #2 \\
+    \textit{\small #3} & \textit{\small #4} \\
+  \end{tabular*}\vspace{0pt}
+}
+\newcommand{\resumeProjectHeading}[3]{%
+  \begin{tabular*}{\textwidth}{l@{\extracolsep{\fill}}r}
+    \small\textbf{#1} $|$ \textit{#2} & \small #3 \\
+  \end{tabular*}\vspace{1pt}
+}
+\newenvironment{resumeItems}{%
+  \begin{itemize}[leftmargin=0.18in,label=\textbullet,
+    itemsep=1pt,topsep=1pt,parsep=0pt,partopsep=0pt]\small
+}{\end{itemize}\vspace{0pt}}
+\newcommand{\resumeItem}[1]{\item #1}
+\newcommand{\resumeSkillRow}[2]{%
+  \begin{tabularx}{\textwidth}{@{}>{\bfseries}l >{\raggedleft\arraybackslash}X@{}}
+    #1 & #2
+  \end{tabularx}\vspace{-2pt}%
+}
+
+\begin{document}
+
+\begin{center}
+  {\fontsize{25}{28}\selectfont\bfseries Eesher Janda}\\[4pt]
+  \small [phone redacted] $|$
+  \href{mailto:[email redacted]}{[email redacted]} $|$
+  \resumelink{https://eesherj.com}{eesherj.com} $|$
+  \resumelink{https://github.com/EesherJ39}{github.com/EesherJ39} $|$
+  \resumelink{https://www.linkedin.com/in/eesherjanda/}{linkedin.com/in/eesherjanda}
+\end{center}
+\vspace{-7pt}
+
+\section{Education}
+\resumeSubheading
+  {University of Guelph}{Guelph, ON}
+  {Bachelor of Computing in Computer Science $|$ Minor in Business}{Expected April 2028}
+{\small
+  \textbf{Coursework:} Data Structures \& Algorithms, Operating Systems, Distributed Systems, Software Engineering\\
+  \textbf{Honours:} Dean's Honour List (Fall 2024, Winter 2025)\par
+}
+
+\section{Experience}
+\resumeSubheading
+  {Codentrel}{Mississauga, ON}
+  {Software Engineering Intern}{May 2026 - Aug 2026}
+\begin{resumeItems}
+  \resumeItem{Contributed to the development of a custom CRM with a React reporting dashboard for Codentrel's workforce operations platform, automating recurring reports that saved \textbf{10 staf{}f hours per week}.}
+  \resumeItem{More than doubled the CRM's reporting capacity \textbf{from 8 to 18 requests per second} and halved response time \textbf{from 12 to 6 seconds} by removing duplicate PostgreSQL queries.}
+  \resumeItem{Reduced refresh time for the CRM's reporting dashboard by 98\%, \textbf{from 30 seconds to under 500\,ms}, by replacing periodic checks with live updates powered by WebSockets and Redis.}
+  \resumeItem{Resolved \textbf{50+ issues reported during beta testing}, f{}ixing interface and data-loading problems and adding drill-down reports, date f{}ilters, and CSV exports for self-service reporting.}
+  \resumeItem{Built a CI quality gate with 60+ Playwright suites in GitHub Actions and automated AWS ECS deployments, preventing \textbf{2 conf{}irmed production defects} while maintaining full coverage of released dashboard features.}
+\end{resumeItems}
+
+\resumeSubheading
+  {Google Developer Groups on Campus - University of Guelph}{Guelph, ON}
+  {Volunteer and Workshop Mentor}{Sep 2024 - Present}
+\begin{resumeItems}
+  \resumeItem{Expanded access to hands-on web-development training for \textbf{approximately 100 participants across 10 workshops} by coordinating sessions covering frontend development, APIs, GitHub, and deployment.}
+  \resumeItem{Guided \textbf{5 participants} through building and deploying personal portfolio websites, providing live debugging and one-on-one support in HTML, CSS, JavaScript, GitHub, and Firebase.}
+\end{resumeItems}
+
+\section{Projects}
+\resumeProjectHeading
+  {\resumelink{https://github.com/EesherJ39/TriageCI}{TriageCI}}
+  {TypeScript, Node.js, SQLite, Docker}{2026}
+\begin{resumeItems}
+  \resumeItem{Built a CI reliability platform that f{}lags unreliable tests and recurring regressions before release.}
+  \resumeItem{Achieved \textbf{100\% detection of 5 seeded f{}laky tests and 3 recurring regressions} across three benchmark runs by analyzing GitHub and JUnit test history with TypeScript, Node.js, and SQLite.}
+  \resumeItem{Processed \textbf{375,000 test results with zero processing failures} at more than 12,000 results per second by combining authenticated webhooks, duplicate-event protection, and controlled background processing.}
+\end{resumeItems}
+
+\resumeProjectHeading
+  {\resumelink{https://github.com/EesherJ39/raft-kv}{RaftKV}}
+  {Java, C11, JNI, Python, Docker}{2026}
+\begin{resumeItems}
+  \resumeItem{Built a fault-tolerant key-value database that elects a leader and replicates writes during server failures.}
+  \resumeItem{Kept all three nodes consistent through \textbf{1,000 simulated failures} and passed \textbf{all 13 protocol and consistency checks} by using the Raft leader election algorithm and requiring a majority of nodes to conf{}irm each read and write.}
+  \resumeItem{Restored service in \textbf{186\,ms} after terminating the active leader in a live three-process cluster, then verif{}ied automatic re-election, post-failure writes, and restart catch-up.}
+\end{resumeItems}
+
+\resumeProjectHeading
+  {\resumelink{https://github.com/EesherJ39/SyncLab}{SyncLab}}
+  {C\#, ASP.NET Core, React, TypeScript, WebSockets}{2026}
+\begin{resumeItems}
+  \resumeItem{Built an end-to-end encrypted collaborative editor using a CRDT to merge real-time and of{}f{}line changes on reconnect.}
+  \resumeItem{Verif{}ied \textbf{30,000 encryption and decryption operations with zero mismatches} by automatically comparing each result with the original data.}
+  \resumeItem{Delivered \textbf{20,000 real-time messages across f{}ive clients} using persistent WebSocket connections, completing local tests in \textbf{about 135\,ms} with no messages missing, duplicated, or out of order.}
+\end{resumeItems}
+
+\section{Technical Skills}
+{\small
+  \resumeSkillRow{Languages}{Python, C, C++, Java, C\#, TypeScript/JavaScript, SQL}
+  \resumeSkillRow{Frameworks \& APIs}{React, ASP.NET Core, Node.js, REST APIs, WebSockets}
+  \resumeSkillRow{Testing \& Delivery}{Jest, Playwright, Vitest, GitHub Actions (CI/CD), AWS ECS, Docker, Git}
+  \resumeSkillRow{Data \& Systems}{PostgreSQL, SQLite, Redis, Prometheus, Linux/Unix, CMake}
+}
+
+\end{document}

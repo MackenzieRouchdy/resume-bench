@@ -1,0 +1,124 @@
+{
+  "basics": {
+    "name": "Hridayesh Lekhak",
+    "label": "Junior Computer Science Student",
+    "email": "[email redacted]",
+    "phone": "[redacted]",
+    "website": "https://Lekhak123.github.io",
+    "summary": "Junior Computer Science student at UT Arlington, interested in Machine Learning, Natural Language Processing, and full-stack development.",
+    "location": {
+      "address": "[redacted]",
+      "postalCode": "[redacted]",
+      "city": "Arlington",
+      "countryCode": "US",
+      "region": "TX"
+    },
+    "profiles": [
+      {
+        "network": "LinkedIn",
+        "username": "hridayeshlekhak",
+        "url": "https://www.linkedin.com/in/hridayeshlekhak/"
+      },
+      {
+        "network": "GitHub",
+        "username": "Lekhak123",
+        "url": "https://github.com/Lekhak123"
+      }
+    ]
+  },
+  "education": [
+    {
+      "institution": "The University of Texas at Arlington",
+      "area": "Computer Science",
+      "studyType": "BS",
+      "startDate": "2023-08-01",
+      "endDate": "2027-05-01",
+      "gpa": "",
+      "courses": []
+    }
+  ],
+  "work": [
+    {
+      "company": "Arlington Computational Linguistics Lab",
+      "position": "Research Group Member",
+      "website": "https://uta-acl2.github.io/index.html",
+      "startDate": "2023-09-01",
+      "endDate": "Present",
+      "summary": "Contributed to the design and development of multiple research projects, creating novel datasets and building machine learning models for analyzing canine vocal communication. Dedicated to this work during summer and semester breaks, which resulted in multiple publications in top-tier conferences on topics including phonetic discovery, emotional analysis, and longitudinal studies of dog barks."
+    },
+    {
+      "company": "UT Arlington, College of Engineering",
+      "position": "Web Developer",
+      "startDate": "2023-06-01",
+      "endDate": "Present",
+      "summary": "Responsible for managing departmental web applications including the CSE Colloquium, Faculty Candidate Review, GTA Evaluation, Ph.D. Milestone, Ph.D. Annual Review, Room Management, and Tenure and Promotion applications. Improved website-wide search query performance by over 90% using a caching mechanism."
+    },
+    {
+      "company": "SilverLine System Integrators Pvt. Ltd.",
+      "position": "Junior Full Stack Developer",
+      "startDate": "2022-12-01",
+      "endDate": "2023-06-01",
+      "summary": "Spearheaded the development of 5+ full-stack applications using Django and Flask for the fintech startup. Designed and implemented backend systems, including APIs and authentication mechanisms for point-of-sale devices. Built responsive front-end interfaces with ReactJS and Next.JS, and managed SQL databases. Also responsible for deploying to our cloud servers."
+    }
+  ],
+  "publications": [
+    {
+      "name": "A Data-driven Approach to the Longitudinal Study of Canine Vocal Pattern Development",
+      "publisher": "ACM MM 25 (Brave New Ideas)",
+      "releaseDate": "2025",
+      "website": "",
+      "summary": ""
+    },
+    {
+      "name": "DogSpeak: A Canine Vocalization Classification Dataset",
+      "publisher": "ACM MM 25 (Datasets Track)",
+      "releaseDate": "2025",
+      "website": "",
+      "summary": ""
+    },
+    {
+      "name": "Emotional Canines: A Dataset for Analysis of Arousal and Valence in Dog Vocalization",
+      "publisher": "ACM MM 25 (Datasets Track)",
+      "releaseDate": "2025",
+      "website": "",
+      "summary": ""
+    },
+    {
+      "name": "Toward Automatic Discovery of a Canine Phonetic Alphabet",
+      "publisher": "Proceedings of the 63rd Annual Meeting of the Association for Computational Linguistics",
+      "releaseDate": "2025",
+      "website": "https://aclanthology.org/2025.acl-long.451/",
+      "summary": ""
+    }
+  ],
+  "skills": [
+    {
+      "name": "Programming",
+      "level": "",
+      "keywords": ["Python", "JavaScript", "TypeScript", "Java", "SQL", "PHP", "C"]
+    },
+    {
+      "name": "Frameworks/Tools",
+      "level": "",
+      "keywords": ["Next.js", "React", "Flask", "Django", "Node.js", "Express", "Jinja", "Postman"]
+    },
+    {
+      "name": "Databases",
+      "level": "",
+      "keywords": ["MongoDB", "SQL", "SQLite", "Redis"]
+    },
+    {
+      "name": "Other Skills",
+      "level": "",
+      "keywords": ["Full Stack Development", "Machine Learning", "OpenCV", "REST", "Automation", "GraphQL", "Git", "Nginx", "Linux", "Agile Development", "Data Scraping"]
+    }
+  ],
+  "awards": [
+    {
+      "title": "UTA CSE Departmental REU Grants (Spring 2024, Fall 2024)",
+      "date": "2024",
+      "awarder": "CSE Department, UTA",
+      "summary": "Received two consecutive research grants for projects in the emerging field of animal language processing under the supervision of Dr. Kenny Zhu."
+    }
+  ]
+}

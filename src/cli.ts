@@ -14,7 +14,7 @@ import {
 } from "./types.js";
 
 function printHelp(): void {
-  console.log(`resume-bench — Test whether your CV makes the cut against 1,000 real public CVs
+  console.log(`resume-bench — Test whether your CV makes the cut against 1,704 real public CVs
 
 Commands:
   npm run cli -- stats

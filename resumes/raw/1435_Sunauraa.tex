@@ -1,0 +1,157 @@
+%------------------------
+% Ethan's Résumé Template
+% Author: necusjz
+% License: CC-BY-4.0
+%------------------------
+\documentclass[letterpaper,9pt]{article}
+
+\usepackage{latexsym}
+\usepackage[empty]{fullpage}
+\usepackage{titlesec}
+\usepackage{marvosym}
+\usepackage[usenames,dvipsnames]{color}
+\usepackage{verbatim}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+\usepackage{fancyhdr}
+\usepackage[english]{babel}
+\usepackage{tabularx}
+\usepackage{ragged2e}
+\input{glyphtounicode}
+
+% font options
+\usepackage{newpxtext}
+\linespread{1.05}  % palladio needs more leading (space between lines)
+\usepackage[T1]{fontenc}
+
+\pagestyle{fancy}
+\fancyhf{}  % clear all header and footer fields
+\fancyfoot{}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+\renewcommand\labelitemi{$\vcenter{\hbox{\footnotesize$\bullet$}}$}
+\renewcommand\labelitemii{$\vcenter{\hbox{\footnotesize$\bullet$}}$}
+
+% adjust margins
+\addtolength{\oddsidemargin}{-0.5in}
+\addtolength{\evensidemargin}{-0.5in}
+\addtolength{\textwidth}{1in}
+\linespread{1.0}
+\addtolength{\topmargin}{-.6in}
+\addtolength{\textheight}{1.2in}
+
+\urlstyle{same}
+
+\raggedbottom
+\raggedright
+\setlength{\tabcolsep}{0in}
+\setlength{\footskip}{5pt}
+
+% sections formatting
+\titleformat{\section}{
+  \vspace{-2pt}\scshape\raggedright\large
+}{}{0em}{}[\color{black}\titlerule\vspace{-5pt}]
+
+% ensure that generate pdf is machine readable/ATS parsable
+\pdfgentounicode=1
+
+% custom commands
+\newcommand{\cvitem}[1]{
+  \item\small{
+    {#1\vspace{-2pt}}
+  }
+}
+
+\newcommand{\cvheading}[4]{
+  \vspace{-2pt}\item
+    \begin{tabular*}{\textwidth}[t]{l@{\extracolsep{\fill}}r}
+      \textbf{#1} & #2 \\
+      \small#3 & \small #4 \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\cvoneline}[3]{
+  \vspace{-2pt}\item
+    \begin{tabular*}{\textwidth}[t]{l@{\extracolsep{\fill}}r}
+      \textbf{#1} \small\textit{-- #2} & \small\textit{#3} \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\hyphenpenalty=10000
+\exhyphenpenalty=10000
+
+\newcommand{\cvheadingstart}{\begin{itemize}[leftmargin=0in, label={}]}
+\newcommand{\cvheadingend}{\end{itemize}}
+\newcommand{\cvitemstart}{\begin{itemize}[leftmargin=0.15in, itemsep=1pt, topsep=2pt, parsep=0pt]\justifying}
+\newcommand{\cvitemend}{\end{itemize}\vspace{-1pt}}
+
+\begin{document}
+
+% contact information
+\begin{center}
+  {\LARGE\scshape\textbf{Son Dao}} \\
+  \vspace{2pt}\small
+  [phone redacted] $|$ \href{mailto:[email redacted]}{[email redacted]} $|$ \href{https://github.com/Sunauraa}{github.com/Sunauraa}
+\end{center}
+
+\section{Education}
+\cvheadingstart
+\cvheading{Stony Brook University}{Stony Brook, NY}{\textit{Bachelor of Science in Computer Science and Mathematics}}{\textit{Expected May 2029}}
+\cvitemstart
+    \cvitem{\textbf{GPA:} \textbf{3.9/4.0}, Dean's List; Global Excellence Scholarship (\textbf{\$6K per year})}
+    \cvitem{\textbf{Relevant Coursework:} Data Structures \& Algorithms, OOP, Discrete Math, Linear Algebra, Probability \& Statistics, Data Science}
+\cvitemend
+\cvheadingend
+
+\section{Experience}
+\cvheadingstart
+\cvheading{SCIRE Lab}{Stony Brook, NY}{\textit{Research Assistant}}{\textit{September 2025 -- Present}}
+\cvitemstart
+    \cvitem{Outperformed task-adaptive pretraining baselines by \textbf{0.9 average F1} across \textbf{8 benchmarks} in 4 domains, including \textbf{+4.8 F1} on a 515-example task, by designing a Masked Context Modeling (MCM) pretraining objective for RoBERTa}
+    \cvitem{Improved zero-shot dense retrieval by \textbf{6.0 NDCG@10} (\textbf{+24\%} relative) over the public DPR checkpoint across \textbf{14 BEIR datasets}, by initializing DPR retrievers from MCM encoders and benchmarking against a baseline trained on identical data}
+    \cvitem{Scaled self-supervised pretraining from \textbf{110M to 3.5B parameters} (BERT, RoBERTa, DeBERTa, XLM-R) on multi-GPU A100/H100 clusters, by implementing DDP/FSDP, mixed precision, and dynamic masking in PyTorch}
+    \cvitem{Raised relation-classification F1 by \textbf{1.9 points} over the baseline, by building an error-diagnosis toolkit (t-SNE, leave-one-token-out attribution, spectral rank analysis) and using its findings to design span-aware and NER-based masking strategies}
+    \cvitem{Ran \textbf{hundreds of multi-seed finetuning jobs} unattended across GLUE, AdvGLUE, and BEIR, by building reproducible eval pipelines and a memory-aware GPU scheduler}
+\cvitemend
+\cvheadingend
+
+\section{Projects}
+\cvheadingstart
+\cvheading{DSA Visualizer $|$ \href{https://github.com/Sunauraa/sbucsvisualizer}{GitHub} $|$ \href{https://sbu-dsa-visualizer.vercel.app}{Website}}{Stony Brook, NY}{\textit{Author}}{\textit{July 2026 -- Present}}
+\cvitemstart
+    \cvitem{Grew an interactive DSA platform to \textbf{100+ Stony Brook students} via adoption in CSE 214, with \textbf{8 modules} animating each operation alongside its code}
+    \cvitem{Let students step through their own Java in the browser, \textbf{matching real JVM output} on every starter program, by building a \textbf{custom Java interpreter} in a Web Worker that records each execution step}
+    \cvitem{Turned watching into practice with auto-generated ``what happens next?'' quizzes and \textbf{200+ LeetCode problems} mapped to concepts}
+    \cvitem{Synced progress and step-pinned notes across devices at \textbf{\$0/month} by building local-first Google sign-in on Supabase with row-level security and a daily job that revives the paused free-tier database}
+    \cvitem{Made the site work offline with content-hashed immutable caching and a service worker, verified by a \textbf{970+ check} browser test suite}
+\cvitemend
+
+\cvheading{Soren: Somewhat Obsessive Recruiting Engine, Nonstop $|$ \href{https://github.com/Sunauraa/Soren}{GitHub} $|$ \href{https://sunauraa.github.io/Soren/}{Demo}}{Stony Brook, NY}{\textit{Author}}{\textit{October -- November 2026}}
+\cvitemstart
+    \cvitem{Caught job postings within hours of publication, which web search misses (\textbf{0 of 94} search results were under 24 h old), by having Soren use Claude Code to search for hiring companies by role, then read their job boards daily without an LLM across \textbf{9 platforms} (\textbf{132 companies in 49 s})}
+    \cvitem{Cut Claude Code's cost per job application \textbf{3$\times$} (\textbf{\$0.30 to \$0.09}, \textbf{53 to 8 turns}) vs Playwright MCP with every scored field correct, by giving it Soren's browser, which pre-fills everything needing no judgement and shows Claude only the fields left; with a local 32B model as the brain, \textbf{16 of 33} fully correct applications vs \textbf{0 of 33}}
+    \cvitem{Made a \textbf{14B web agent beat a tuned 32B one} on 42 unseen real forms (\textbf{31 vs 24} handled correctly) and cut hidden-field data theft from \textbf{17 of 23 forms to 1}, in the research behind Soren, by routing routine form steps to small, bounded LLM calls checked in code}
+    \cvitem{Matched a 32B LLM at picking the safe button on pop-ups (\textbf{94.4\%} vs 91.3\% right when answering) at \textbf{47.5 ms} on one CPU thread, by training \textbf{two 434K-parameter} byte-level Transformers that now handle Soren's pop-ups}
+\cvitemend
+
+\cvheadingend
+
+\section{Awards}
+\cvheadingstart
+\cvheading{Microsoft Aspire Lead Finalist $|$ \href{https://github.com/Sunauraa/lead-aspire}{GitHub} $|$ \href{https://drive.google.com/file/d/1Kjr9d2JY9eK7Efpf5E1aPF1L3xBh3QcI/view?usp=sharing}{Demo}}{Manhattan, NY}{\textit{Microsoft}}{\textit{October 2026}}
+\cvitemstart
+    \cvitem{Selected as a finalist (\textbf{top 1.7\%} of 1,000+ applicants) to work as a Microsoft Cloud \& AI Specialist for a day on a real customer challenge}
+    \cvitem{Built \textbf{DataScout}, an AI data-discovery tool for \textbf{Mastercard} deal teams that replaces manual data requests with one search that ranks matching data across internal, partner, and public sources and drafts access requests}
+    \cvitem{Developed with React, FastAPI, and Azure AI (Foundry, AI Search), with sensitivity-based access rules and \textbf{608 automated tests}, after interviewing a Mastercard employee to define the problem}
+\cvitemend
+\cvoneline{ICPC Greater New York Regional $|$ \href{https://icpc.global/ICPCID/C5TXWKPXJ2PU}{Profile}}{\textbf{Honorable Mention}}{2025}
+\cvoneline{LeetCode Weekly Contests $|$ \href{https://leetcode.com/u/SonySonySony/}{Profile}}{Rating \textbf{1690}, \textbf{top 15\%} of contestants}{2025 -- Present}
+\cvheadingend
+
+\section{Skills}
+\cvitemstart
+    \cvitem{\textbf{Languages:} Python, C++, SQL, Bash, JavaScript, HTML/CSS \quad \textbf{Tools:} PyTorch, scikit-learn, pandas, NumPy, Git, Jupyter}
+    \cvitem{\textbf{ML Techniques:} Self-Supervised Pretraining, Representation Learning, Dense Retrieval, Retrieval-Augmented Generation}
+\cvitemend
+
+\end{document}

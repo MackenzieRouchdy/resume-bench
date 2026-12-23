@@ -1,0 +1,89 @@
+\documentclass[a4paper,11pt]{article}
+
+\usepackage{enumitem}
+\usepackage{geometry}
+\geometry{margin=0.35in}
+\usepackage{titlesec}
+\usepackage{xcolor}
+\usepackage{hyperref}
+\usepackage{fontawesome} % (Not required; kept to match your format. Avoid icons for ATS.)
+
+\hypersetup{
+    colorlinks=true,
+    urlcolor=blue
+}
+
+\pagenumbering{gobble}
+\setlength{\parindent}{0pt}
+\setlist[itemize]{noitemsep, topsep=0pt}
+\titleformat{\section}{\large\bfseries\color{black}}{}{0em}{}[\titlerule]
+\titleformat{\subsection}[runin]{\bfseries}{}{0pt}{}[ -- ]
+
+\begin{document}
+
+\begin{center}
+    {\Huge \textbf{Nischal Bhandari}}\\
+    \vspace{0.1em}
+    \href{mailto:[email redacted]}{[email redacted]} $\cdot$ [phone redacted] $\cdot$ Austin,~TX \\
+    \href{https://github.com/zkyko}{github.com/zkyko} $\cdot$ \href{https://www.linkedin.com/in/nischal-bhandari-09187a29b/}{linkedin.com/in/nischal-bhandari} \\
+    {\small Seeking SDET / QA Automation Engineer roles}
+\end{center}
+
+\vspace{-0.5em}
+
+\section*{Professional Summary}
+SDET / QA Automation Engineer with experience building Playwright-based automation for enterprise workflows. Strong focus on maintainable test architecture (stable locator strategy, reusable abstractions), CI execution, and actionable run artifacts (logs, screenshots, dashboards). Comfortable collaborating across QA, engineering, and product to ship reliable releases.
+
+\vspace{-0.25em}
+
+\section*{Technical Skills}
+\textbf{Languages:} Python, TypeScript/JavaScript, SQL, Bash \\
+\textbf{Automation:} Playwright, Pytest, Page Object Model (POM), data-driven testing, flaky test reduction \\
+\textbf{CI/Tooling:} GitHub Actions, Allure reporting, artifacts (logs/screenshots), dashboards \\
+\textbf{Backend (supporting):} FastAPI, PostgreSQL, SQLAlchemy, Alembic \\
+\textbf{Platforms:} Microsoft Dynamics 365 F\&O, Salesforce \\
+
+\vspace{-0.25em}
+
+\section*{Experience}
+\textbf{Software Engineering Intern (Automation Tooling)} -- Four Hands, Austin, TX \hfill \textit{May 2024 -- Present}
+\begin{itemize}
+    \item Built an internal ``record $\rightarrow$ generate $\rightarrow$ run'' workflow system for Microsoft D365 F\&O + e-commerce, turning manual flows into executable artifacts.
+    \item Designed a page-identity + locator registry layer (heuristics + metadata) to stabilize automation and accelerate failure diagnosis.
+    \item Integrated CI execution + reporting (Allure, run artifacts, dashboards) so runs are reproducible and changes are easier to review.
+    \item Partnered with QA, engineering, and product teams during Agile sprints to align automation coverage with release priorities.
+\end{itemize}
+
+\textbf{Backend Developer Intern} -- Prosway (Startup, Remote) \hfill \textit{Apr 2024 -- Jul 2024}
+\begin{itemize}
+    \item Built REST APIs using FastAPI + PostgreSQL to automate internal workflows and reduce manual operational steps.
+    \item Implemented authentication, CRUD endpoints, and tests with Pytest; contributed through code reviews and iterative delivery.
+\end{itemize}
+
+\textbf{QA Analyst -- Server Validation} -- ZT Systems, Georgetown, TX \hfill \textit{May 2023 -- Aug 2023}
+\begin{itemize}
+    \item Automated RAID and BIOS validation using Python and Bash, cutting manual test time by 30\%.
+    \item Collaborated with hardware engineers to identify and resolve 75+ production-level server configuration issues.
+\end{itemize}
+
+\vspace{-0.25em}
+
+\section*{Projects}
+\textbf{QA Studio (RecorderApp)} --- Architecture-first site for an Electron automation workbench \hfill \href{https://github.com/zkyko/RecorderApp}{Repo}\\
+\begin{itemize}
+    \item Documented system architecture (workspace model, recorder $\rightarrow$ codegen $\rightarrow$ execution) and built interactive demos using a mock backend.
+\end{itemize}
+
+\textbf{StockTradingApp} --- FastAPI + PostgreSQL schema/API foundation (systems project) \hfill \href{https://github.com/zkyko/StockTradingApp}{Repo}\\
+\begin{itemize}
+    \item Implemented a normalized data model (clients, accounts, orders, executions, transactions) with SQLAlchemy and Alembic migrations.
+\end{itemize}
+
+\vspace{-0.25em}
+
+\section*{Education}
+\textbf{B.S. in Computer Science; Mathematics} \hfill Texas State University, San Marcos, TX --- \textit{2025} \\
+
+\end{document}
+
+

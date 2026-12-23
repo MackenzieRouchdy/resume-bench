@@ -3,3 +3,7 @@ node_modules/
 .hallmark/
 __pycache__/
 *.pyc
+
+# Collected CVs awaiting review (never commit)
+candidates/
+candidates.new/

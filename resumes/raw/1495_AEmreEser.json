@@ -1,0 +1,305 @@
+{
+  "info": {
+    "name": "Ahmet Emre Eser",
+    "label": "Computer Science and Electrical Engineering Student",
+    "image": "",
+    "email": "emre dot eser at sabanciuniv dot edu",
+    "url": "https://linkedin.com/ahmet-emre-eser/",
+    "summary": "Computer Science and Engineering student with a dual degree in Electrical Engineering, experienced in RTL design and computer architecture research.",
+    "location": {
+      "address": "[redacted]",
+      "postalCode": "[redacted]",
+      "city": "Istanbul",
+      "countryCode": "TR",
+      "region": "Turkey"
+    },
+    "profiles": [
+      {
+        "network": "LinkedIn",
+        "username": "ahmet-emre-eser",
+        "url": "https://linkedin.com/ahmet-emre-eser/"
+      },
+      {
+        "network": "GitHub",
+        "username": "AEmreEser",
+        "url": "https://github.com/AEmreEser"
+      }
+    ]
+  },
+  "education": [
+    {
+      "institution": "University of California, San Diego",
+      "location": "San Diego, California",
+      "url": "",
+      "area": "Electrical and Computer Engineering",
+      "studyType": "Master of Science",
+      "startDate": "2025-09-22",
+      "endDate": "2027-06-01",
+      "score": "4.00/4.00",
+      "courses": ["Computer Engineering Track (EC79)"]
+    },
+    {
+      "institution": "Sabanci University",
+      "location": "Istanbul, Turkey",
+      "url": "https://www.sabanciuniv.edu/",
+      "area": "Computer Science and Engineering",
+      "studyType": "Bachelor of Science",
+      "startDate": "2021-09-01",
+      "endDate": "2025-06-01",
+      "score": "3.73/4.00",
+      "courses": [
+        "Full Scholarship",
+        "High Honor Award: Fall & Spring 2021-22, Fall & Spring 2022-23, Spring 2023-24",
+        "Completed 28% more ECTS engineering credits than required",
+        "GPA: 3.73/4.00"
+      ]
+    },
+    {
+      "institution": "Sabanci University",
+      "location": "Istanbul, Turkey",
+      "url": "https://www.sabanciuniv.edu/",
+      "area": "Electrical Engineering",
+      "studyType": "Bachelor of Science (dual degree)",
+      "startDate": "2023-05-01",
+      "endDate": "2024-09-01 (Discontinued)",
+      "courses": ["Quit with 4 core credits (1 course) to go."]
+    },
+    {
+      "institution": "Robert College of Istanbul",
+      "location": "Istanbul, Turkey",
+      "studyType": "High School Diploma",
+      "startDate": "2016-08-01",
+      "endDate": "2021-06-01",
+      "courses": [
+        "Admits the top 0.01% of ∼1.2M entrants of the nation-wide high school placement exam.",
+        "Member of the selective global G30 school alliance.",
+        "GPA: 91.22/100"
+      ]
+    }
+  ],
+  "experience": [
+    {
+      "name": "Sabanci University",
+      "position": "DNN Accelerator Architectures Research Assistant",
+      "url": "https://www.sabanciuniv.edu/",
+      "startDate": "2024-09-01",
+      "endDate": "2025-06-01",
+      "highlights": [
+        "Worked on the design of a DNN training accelerator for the DARTS neural architecture search (NAS) algorithm",
+        "Determined unit specifications based on the existing DARTS software & algorithms",
+        "Designed latency optimized floating point adder & multiplier circuits in Verilog, validated in Verilator"
+      ]
+    },
+    {
+      "name": "EPFL / Ecole Polytechnique Federale de Lausanne, PARSA Lab",
+      "position": "Computer Architecture Research Intern",
+      "url": "https://midgard.epfl.ch/our-technology/",
+      "startDate": "2024-06-01",
+      "endDate": "2024-09-01",
+      "highlights": ["Implemented a VA translation prefetcher for Midgard Virtual Memory Framework in Chisel HDL", "Advised by Prof. Babak Falsafi."]
+    },
+    {
+      "name": "ADI / Analog Devices Integrated",
+      "position": "RTL Design Co-op",
+      "url": "https://www.analog.com/",
+      "startDate": "2023-09-01",
+      "endDate": "2024-06-01",
+      "highlights": [
+        "Implemented NIST compliant elliptic curve digital signature and key exchange operations on hardware in Verilog",
+        "Developed elliptic curve digital signature and Diffie-Hellman software for the MAXQ Systems on Chip in C",
+        "My work is planned to be implemented on silicon in Q1 2027.",
+        "Received full time return offer and positive reviews."
+      ]
+    },
+    {
+      "name": "Sabanci University",
+      "position": "Teaching Assistant - CS401: Computer Architecture",
+      "url": "https://www.sabanciuniv.edu/",
+      "startDate": "2024-02-01",
+      "endDate": "2024-05-01",
+      "highlights": ["Presented problem session content, graded exams & homework, held office hours"]
+    },
+    {
+      "name": "Sabanci University",
+      "position": "Research Assistant - Cryptographic Accelerator Design",
+      "url": "https://www.sabanciuniv.edu/",
+      "startDate": "2023-09-01",
+      "endDate": "2024-04-01",
+      "highlights": [
+        "Worked on RISC-V ISA extension for post quantum cryptography algorithm (Kyber, Dilithium, NTT) acceleration.",
+        "Implemented number theoretic transformations in riscv assembly for reference metrics. Advised by Prof. Erkay Savas."
+      ]
+    },
+    {
+      "name": "ADI / Analog Devices Integrated",
+      "position": "RTL Design Intern",
+      "url": "https://www.analog.com/",
+      "startDate": "2023-06-01",
+      "endDate": "2023-09-01",
+      "highlights": [
+        "Implemented elliptic curve point operations on hardware in SystemVerilog for a cryptography coprocessor",
+        "Developed a regression testing script for said elliptic curve cryptography accelerator in Jenkins, Python & Bash",
+        "Optimized area of said elliptic curve cryptography coprocessor",
+        "Received Co-Op conversion offer and positive reviews"
+      ]
+    },
+    {
+      "name": "TUBITAK Bilgem",
+      "position": "Back-end Software Development Intern",
+      "url": "https://www.tubitak.gov.tr/",
+      "startDate": "2023-01-01",
+      "endDate": "2023-02-01",
+      "highlights": ["Developed an email microservice for the Safir-Depo suite’s note taking app using Quarkus and Apache Kafka."]
+    },
+    {
+      "name": "Sabanci University",
+      "position": "Learning Assistant - CS204: Advanced Programming",
+      "url": "https://www.sabanciuniv.edu/",
+      "startDate": "2022-09-01",
+      "endDate": "2023-01-01",
+      "highlights": ["Assisted problem sessions, held office hours."]
+    }
+  ],
+  "skills": [
+    {
+      "name": "Hardware Design",
+      "level": "",
+      "keywords": ["Verilog (Fluent)", "SystemVerilog (Fluent)", "Chisel (Intermediate)"]
+    },
+    {
+      "name": "Architectures",
+      "level": "",
+      "keywords": ["RISC-V (Knowledgeable)", "AVR (Knowledgeable)", "MIPS (Knowledgeable)", "ARM (Basic)", "x86 (Basic)"]
+    },
+    {
+      "name": "Tools & Protocols",
+      "level": "",
+      "keywords": ["Cadence Virtuoso", "Git", "Verilator", "QEMU", "OpenOCD", "Vivado", "Linux/Unix", "SVN", "Makefile", "Jenkins"]
+    },
+    {
+      "name": "Programming Languages",
+      "level": "",
+      "keywords": ["C/C++ (Fluent)", "Python (Fluent)", "Bash (Intermediate)", "CUDA (Intermediate)", "TCL (Basic)", "Matlab (Basic)"]
+    }
+  ],
+  "languages": [
+    {
+      "language": "English",
+      "fluency": "Fluent"
+    },
+    {
+      "language": "German",
+      "fluency": "Intermediate"
+    },
+    {
+      "language": "Turkish",
+      "fluency": "Native"
+    }
+  ],
+  "projects": [
+    {
+      "name": "Standard Cell Library for 180nm XFAB PDK",
+      "summary": "Design and layout of serial adder, D latch, D flip flop, full adder, NAND, NOR cells",
+      "highlights": [],
+      "startDate": "2025-12-01",
+      "endDate": "2025-12-01",
+      "url": "https://github.com/AEmreEser/Standard-Cell-Library-for-XT018"
+    },
+    {
+      "name": "Messenger with Signal Protocol",
+      "summary": "Encryption, decryption and secure messaging via the Signal protocol.",
+      "highlights": [],
+      "startDate": "2023-12-01",
+      "endDate": "2023-12-01",
+      "url": "https://github.com/AEmreEser/Cryptography_Implementations/blob/main/signal_protocol_client/Client_basic_phase3.py"
+    },
+    {
+      "name": "32 bit OS for x86",
+      "summary": "Bootloader and VGA drivers functional, boots into kernel.",
+      "highlights": [],
+      "startDate": "2023-07-01",
+      "endDate": "2023-09-01",
+      "url": "https://github.com/AEmreEser/HomemadeOS"
+    },
+    {
+      "name": "Sobel Edge Detection Module",
+      "summary": "Reads color input image from SRAM, outputs result through VGA. Area: 130 std cells, avg 14.45 cell pins on Xilinx Spartan 3E.",
+      "highlights": [],
+      "startDate": "2023-05-01",
+      "endDate": "2023-05-01",
+      "url": "https://github.com/AEmreEser/Sobel-Edge-Detection-FPGA"
+    },
+    {
+      "name": "Bluetooth Environmental Sensing Beacon",
+      "summary": "Interfaces with two I2C sensors, advertises sensor data through low energy GAP protocol.",
+      "highlights": [],
+      "startDate": "2023-04-01",
+      "endDate": "2023-04-01",
+      "url": "https://github.com/AEmreEser/Environmental-Sensing-BLE-Device-ESP32"
+    },
+    {
+      "name": "Global Smoking Statistics Database",
+      "summary": "",
+      "highlights": [],
+      "startDate": "2023-04-01",
+      "endDate": "2023-04-01",
+      "url": ""
+    },
+    {
+      "name": "Morse Code Processor Module",
+      "summary": "Deciphers Morse code input in real time and outputs to a 7 segment display array.",
+      "highlights": [],
+      "startDate": "2023-02-01",
+      "endDate": "2023-02-01",
+      "url": "https://github.com/AEmreEser/Morse-Code-Processor-Module"
+    },
+    {
+      "name": "Elevator Control Module",
+      "summary": "Manages coinciding calls according to priority logic.",
+      "highlights": [],
+      "startDate": "2023-01-01",
+      "endDate": "2023-01-01",
+      "url": "https://github.com/AEmreEser/Elevator-Control-Module"
+    }
+  ],
+  "awards": [],
+  "certificates": [],
+  "publications": [],
+  "interests": [
+    {
+      "name": "Informatics",
+      "icon": "",
+      "keywords": []
+    }
+  ],
+  "references": [],
+  "volunteer": [
+    {
+      "organization": "Crossing Paths Foundation",
+      "location": "Istanbul, Turkey",
+      "position": "Convention Organizer and Coordinator - Informatics Days 2022",
+      "url": "https://kesisenyollar.org/",
+      "startDate": "2022-08-01",
+      "endDate": "2022-12-01",
+      "summary": "Organized a day-long event hosting ∼20 professionals from leading tech companies and ∼300 students from all around Turkey at Sabanci University campus."
+    },
+    {
+      "organization": "Crossing Paths Foundation",
+      "location": "Redwood City, CA (remote)",
+      "position": "Volunteer",
+      "url": "https://kesisenyollar.org/",
+      "startDate": "2022-07-01",
+      "endDate": "2023-03-01",
+      "summary": "Arranged YouTube interviews with engineering professionals. Wrote social media posts regarding organized events."
+    },
+    {
+      "organization": "Sabanci University",
+      "location": "Istanbul, Turkey",
+      "position": "Promotional Representative",
+      "url": "https://www.sabanciuniv.edu/",
+      "startDate": "2022-02-01",
+      "endDate": "2022-06-01",
+      "summary": "Guided visitors in campus tours."
+    }
+  ]
+}

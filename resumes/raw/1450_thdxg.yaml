@@ -1,0 +1,142 @@
+personal:
+  name: Ethan (Taehoon) Lee
+  email: [email redacted]
+  url: https://thdxg.dev
+  visa: US Permanent Resident
+  profiles:
+    - network: LinkedIn
+      username: ethantlee
+      url: https://linkedin.com/in/ethantlee
+    - network: GitHub
+      username: thdxg
+      url: https://github.com/thdxg
+
+education:
+  - institution: Carnegie Mellon University
+    area: Master of Software Engineering (4.0/4.0 GPA)
+    startDate: 2026-08-01
+    endDate: 2028-12-01
+    location: Pittsburgh, PA
+    courses:
+      - Distributed Systems
+      - Operating Systems
+      - Cloud Computing
+      - System Design
+  - institution: Emory University
+    area: BS in Computer Science (3.99/4.0 GPA, Magna Cum Laude, 5x Dean's List)
+    startDate: 2023-08-01
+    endDate: 2026-05-01
+    location: Atlanta, GA
+    courses:
+      - Data Structures & Algorithms
+      - Computer Architecture
+      - Databases
+      - Object-oriented Programming
+
+work:
+  - position: Software Engineering Intern
+    organization: Tesla
+    location: Fremont, CA
+    startDate: 2027-01-11
+    endDate: 2027-05-21
+    highlights:
+      - Incoming intern in the platform team, building scalable observability pipelines for Kubernetes fleets
+  - position: Founding Software Engineer
+    organization: Huddle Surety
+    location: Atlanta, GA
+    startDate: 2025-09-01
+    endDate: 2027-01-01
+    highlights:
+      - Built an AI platform replacing manual surety bond processing at 10x speed, running 100+ bonds daily across 5 agencies
+      - Designed and developed the core Go REST API spanning 100+ endpoints with Redis caching and Temporal orchestration
+      - Engineered Python LLM retrieval (RAG) pipelines with cross-document context, generating bond forms at 95% accuracy
+      - Shipped a role-based web frontend delivering distinct surety agent and contractor UX in React, Next.js, and TypeScript
+      - Architected end-to-end distributed tracing with OpenTelemetry, enabling per-client usage metrics and cost analysis
+  - position: Software Engineering Intern
+    organization: UKG
+    location: Atlanta, GA
+    startDate: 2025-05-01
+    endDate: 2025-08-01
+    highlights:
+      - Automated infrastructure operations in a hybrid cloud environment spanning 4 on-prem datacenters and 3 GCP regions
+      - Built a TLS certificate lifecycle monitor in Go, packaged as a Helm chart and scheduled as a Kubernetes CronJob, replacing manual healthchecks of 200+ Linux VMs and cutting annual certificate renewal time by 50%
+      - Partnered with Grafana Labs engineers to build database synthetic monitoring using Grafana K6 and Blackbox Exporters
+      # - Developed a Go REST API using concurrent scatter-gather to aggregate network metrics across 5 Kubernetes clusters
+  - position: Software Engineering Intern
+    organization: eStreamly
+    location: Atlanta, GA
+    startDate: 2024-06-01
+    endDate: 2024-08-01
+    highlights:
+      - Cut redundant API calls by 40% with client-side caching and reactive state store in livestream shopping platform video UI
+      - Created a multi-stage Docker build and CI/CD release pipeline on GCP Cloud Build, improving deployment speed by 35%
+
+projects:
+  - name: "Kubernetes Homelab & Contribution"
+    link: https://headlamp.thdxg.dev
+    skills:
+      - Kubernetes
+      - Linux
+      - Operating System
+      - CI/CD
+    highlights:
+      - Operated a Kubernetes cluster on 2 Raspberry Pi Linux nodes, serving 20+ projects including personal website
+      - Automated GitOps CI/CD and provisioned public ingress using Cilium container networking interface and Gateway API
+      - Contributed upstream to Kubernetes as a SIG Docs member, authoring Korean documentation on scheduling and eviction
+  - name: "Macterm: Terminal Emulator with Persistent Multiplexing"
+    link: https://macterm.thdxg.dev
+    skills:
+      - Swift
+      - SwiftUI
+      - C
+    highlights:
+      - Led development of an open-source macOS terminal emulator with 20 global contributors and 10K+ downloads
+      - Implemented session persistence, declarative layout, fuzzy command palette, password manager, and extension system
+  - name: "DooleyOnline: Emory Student Marketplace"
+    link: https://github.com/dooleyonline
+    skills:
+      - Go
+      - Next.js
+      - React
+      - TypeScript
+      - PostgreSQL
+      - AWS
+    highlights:
+      - Launched a campus marketplace of 150+ users with a Go, PostgreSQL backend and Next.js, TypeScript, React frontend
+      - Implemented real-time buyer-seller chat over WebSockets with persisted message history and S3-backed image uploads
+  # - name: "Spotify Warped: HCI Research & Publication"
+  #   link: https://dl.acm.org/doi/10.1145/3772318.3790875
+  #   skills:
+  #     - Python
+  #     - JavaScript
+  #     - React
+  #   highlights:
+  #     - Published at ACM CHI 2026 on Spotify's algorithmic feedback loops, building Python pipelines over 100 GB of user data
+
+skills:
+  - category: Languages
+    skills:
+      - Go
+      - Python
+      - TypeScript
+      - Java
+      - C
+      - JavaScript
+      - Rust
+      - SQL
+      - Swift
+      - x86 Assembly
+  - category: Technologies
+    skills:
+      - Kubernetes
+      - Docker
+      - Linux
+      - AWS
+      - GCP
+      - PostgreSQL
+      - Redis
+      - Git
+      - Helm
+      - OpenTelemetry
+      - Prometheus
+      - Grafana

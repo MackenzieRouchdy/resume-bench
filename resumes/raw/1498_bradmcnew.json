@@ -1,0 +1,136 @@
+{
+  "basics": {
+    "name": "Brad McNew",
+    "email": "[email redacted]",
+    "phone": "[redacted]",
+    "website": "https://bradmcnew.github.io",
+    "summary": "A highly motivated Computer Science student at the University of Michigan with experience in full-stack development, AI/ML, and technical consulting. Passionate about building innovative solutions and leading entrepreneurial projects.",
+    "location": {
+      "address": "[redacted]",
+      "postalCode": "[redacted]",
+      "city": "Ann Arbor",
+      "countryCode": "US",
+      "region": "MI"
+    },
+    "profiles": [
+      {
+        "network": "LinkedIn",
+        "username": "bradmcnew",
+        "url": "https://linkedin.com/in/bradmcnew"
+      },
+      {
+        "network": "GitHub",
+        "username": "bradmcnew",
+        "url": "https://github.com/bradmcnew"
+      }
+    ]
+  },
+  "work": [
+    {
+      "company": "Discuno",
+      "position": "Founder & Full-Stack Developer",
+      "website": "https://discuno.com",
+      "startDate": "2024-08",
+      "endDate": "Present",
+      "summary": "A web platform connecting prospective students with verified university mentors.",
+      "highlights": [
+        "Architected and developed a full-stack mentorship platform from the ground up using Next.js deployed on Vercel.",
+        "Led the full product lifecycle from ideation and user research to a successful beta launch, acquiring an initial cohort of 50+ early users through targeted campus outreach and social media campaigns.",
+        "Designed and implemented secure payment processing with Stripe, including webhook-based communication for real-time transaction handling.",
+        "Conducted 20+ user interviews and usability tests to gather feedback."
+      ]
+    },
+    {
+      "company": "University of Michigan, ITS",
+      "position": "Technical Consultant",
+      "website": "",
+      "startDate": "2025-01",
+      "endDate": "Present",
+      "summary": "",
+      "highlights": [
+        "Provide direct technical support to over 1,000 students and faculty, resolving an average of 150+ tickets per month related to software, hardware, and network connectivity issues.",
+        "Troubleshoot complex issues with university-wide enterprise systems, including Canvas, Duo 2FA, and Adobe Creative Cloud, improving user uptime and satisfaction."
+      ]
+    }
+  ],
+  "education": [
+    {
+      "institution": "University of Michigan",
+      "area": "Bachelor of Science in Computer Science",
+      "studyType": "",
+      "startDate": "",
+      "endDate": "2027",
+      "gpa": null,
+      "courses": [
+        "Data Structures & Algorithms",
+        "Web Systems",
+        "User Interface Development",
+        "Database Management Systems",
+        "Startup Sales"
+      ]
+    }
+  ],
+  "skills": [
+    {
+      "name": "Languages",
+      "level": "",
+      "keywords": [
+        "Python",
+        "JavaScript/TypeScript",
+        "Java",
+        "C++",
+        "SQL",
+        "HTML/CSS"
+      ]
+    },
+    {
+      "name": "Frameworks",
+      "level": "",
+      "keywords": [
+        "React",
+        "Node.js",
+        "Express",
+        "Next.js",
+        "Flask",
+        "Tailwind CSS",
+        "JUnit"
+      ]
+    },
+    {
+      "name": "Databases & Tools",
+      "level": "",
+      "keywords": [
+        "PostgreSQL",
+        "MongoDB",
+        "Git",
+        "Docker",
+        "AWS (EC2, S3)",
+        "Figma",
+        "Jira",
+        "Postman"
+      ]
+    }
+  ],
+  "languages": [],
+  "interests": [],
+  "references": [],
+  "publications": [],
+  "presentations": [],
+  "teaching": [],
+  "portfolio": [
+    {
+      "name": "Embedded AI Chat",
+      "category": "RAG-Enabled Chatbots for SMB Websites",
+      "date": "Fall 2024",
+      "url": "/posts/2024/09/embedded-ai-chat/",
+      "description": "Developed retrieval-augmented generation (RAG) chatbots integrated into local business websites to answer customer queries with context-aware responses. <a href='/posts/2024/09/embedded-ai-chat/'>Read more...</a> <br/> <b>Tech Stack:</b> n8n, OpenAI API, Pinecone, Node.js, TypeScript, Webhooks"
+    },
+    {
+      "name": "Axite AI",
+      "category": "Python Agent for Sim2Real Sensor Validation",
+      "date": "Winter 2025",
+      "url": "/posts/2025/02/axite-ai/",
+      "description": "Built a Python-based software agent that attaches to a robot, logs live sensor streams using Rerun, and synchronizes with a server for sim-to-real differential analysis. <a href='/posts/2025/02/axite-ai/'>Read more...</a> <br/> <b>Tech Stack:</b> Python, Rerun, WebSockets, AWS, Docker"
+    }
+  ]
+}

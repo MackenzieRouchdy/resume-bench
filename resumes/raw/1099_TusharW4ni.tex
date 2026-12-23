@@ -1,0 +1,240 @@
+%-------------------------
+% Author : Tushar Wani
+% Based off of: https://github.com/sb2nov/resume
+%------------------------
+
+\documentclass[letterpaper,11pt]{article}
+
+\usepackage{latexsym}
+\usepackage[empty]{fullpage}
+\usepackage{titlesec}
+\usepackage{marvosym}
+\usepackage[usenames,dvipsnames]{color}
+\usepackage{verbatim}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+\usepackage{fancyhdr}
+\usepackage[english]{babel}
+\usepackage{tabularx}
+\usepackage{fontawesome5}
+\input{glyphtounicode}
+% \usepackage[left=0.7in,top=0.7in,right=0.7in,bottom=0.7in]{geometry}
+
+%----------FONT OPTIONS----------
+% sans-serif
+% \usepackage[sfdefault]{FiraSans}
+% \usepackage[sfdefault]{roboto}
+% \usepackage[sfdefault]{noto-sans}
+\usepackage[default]{sourcesanspro}
+% serif
+% \usepackage{CormorantGaramond}
+% \usepackage{charter}
+
+\pagestyle{fancy}
+\fancyhf{} % clear all header and footer fields
+\fancyfoot{}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+
+% Adjust margins
+\addtolength{\oddsidemargin}{-0.5in}
+\addtolength{\evensidemargin}{-0.5in}
+\addtolength{\textwidth}{1in}
+\addtolength{\topmargin}{-.5in}
+\addtolength{\textheight}{1.0in}
+
+\urlstyle{same}
+
+\raggedbottom
+\raggedright
+\setlength{\tabcolsep}{0in}
+
+% Sections formatting
+\titleformat{\section}{
+  \vspace{-4pt}\scshape\raggedright\large
+}{}{0em}{}[\color{black}\titlerule \vspace{-5pt}]
+% \titleformat{\section}{
+%   \vspace{-4pt}\scshape\raggedright\large
+% }{}{0em}{}[\vspace{-9pt}]
+
+
+% Ensure that generate pdf is machine readable/ATS parsable
+\pdfgentounicode=1
+
+%-------------------------
+% Custom commands
+\newcommand{\resumeItem}[1]{
+  \item\small{
+    {#1 \vspace{-2pt}}
+  }
+}
+
+\newcommand{\resumeSubheading}[4]{
+  \vspace{-2pt}\item
+    \begin{tabular*}{0.97\textwidth}[t]{l@{\extracolsep{\fill}}r}
+      \textbf{#1} & #2 \\
+      \textit{\small#3} & \textit{\small #4} \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeSubSubheading}[2]{
+    \item
+    \begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
+      \textit{\small#1} & \textit{\small #2} \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeProjectHeading}[2]{
+    \item
+    \begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
+      \small#1 & #2 \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeSubItem}[1]{\resumeItem{#1}\vspace{-4pt}}
+
+\renewcommand\labelitemii{$\vcenter{\hbox{\tiny$\bullet$}}$}
+
+\newcommand{\resumeSubHeadingListStart}{\begin{itemize}[leftmargin=0.15in, label={}]}
+\newcommand{\resumeSubHeadingListEnd}{\end{itemize}}
+\newcommand{\resumeItemListStart}{\begin{itemize}}
+\newcommand{\resumeItemListEnd}{\end{itemize}\vspace{-5pt}}
+
+\begin{document}
+%----------HEADING----------
+\begin{center}
+    \textbf{\Huge Tushar Wani} \\ \vspace{2pt}
+    \small
+    \href{https://github.com/TusharW4ni}{github.com/TusharW4ni} \; \;
+    \href{https://www.linkedin.com/in/tushar-m-wani/}{linkedin.com/in/tushar-m-wani} \; \;
+    \href{mailto:[email redacted]}{[email redacted]} \; \;
+    [phone redacted] \; \;
+    Plano, TX \; \;
+    F-1 Visa
+\end{center}
+
+%--------SUMMARY----------
+\begin{center}
+  \vspace{-1pt}
+  \emph{Passionate about crafting reliable software that makes the lives of my users easier and more enjoyable.} 
+\end{center}
+\vspace{-15pt}
+
+ %-----------EXPERIENCE-----------
+\section{Experience}
+  \resumeSubHeadingListStart
+  \resumeProjectHeading{\textbf{ParOne} - Part-time Software Engineering Intern}{Sep 2025 -- Dec 2025}
+  \resumeItemListStart
+    \resumeItem{Migrated a tvOS app to \textbf{Contentful CMS} using \textbf{Swift} improving content management}
+    \resumeItem{Automated the migration of 500+ videos, images, and text assets using \textbf{Python} scripts}
+  \resumeItemListEnd
+
+  \resumeProjectHeading{\textbf{CBRE} - Software Engineering Intern}{Jun 2025 -- Aug 2025}
+  \resumeItemListStart
+    \resumeItem{Optimized ETL pipeline, cutting execution time by 96\%, enabling more timely reporting}
+    \resumeItem{Built and deployed APIs to expose data to \textbf{ServiceNow}, collaborating with the cloud team on \textbf{Azure} integration}
+    \resumeItem{Rapidly learned \textbf{Microsoft SQL Server} \& \textbf{T-SQL} with the help of internal AI tools}
+    \resumeItem{Contributed production-ready solutions in a \textbf{Kanban Agile} environment}
+  \resumeItemListEnd
+
+  \resumeSubHeadingListEnd
+
+%-----------PROJECTS-----------
+\section{Projects}
+\resumeSubHeadingListStart
+  \resumeProjectHeading{\textbf{TWCGateway} - Onboarding web application for The Warren Center (TWC)}{}
+  \resumeItemListStart
+    \resumeItem{Built a full-stack onboarding system (\textbf{ReactJS}, \textbf{ExpressJS}, \textbf{Prisma}, \textbf{PostgreSQL}) deployed on \textbf{AWS S3/CloudFront}}
+    \resumeItem{Digitized pen-based workflows, replacing 90\% of manual processes and improving data accuracy via centralized records}
+  \resumeItemListEnd
+
+  \resumeProjectHeading{\textbf{Generative Coverless Steganography} - Senior design project implementing a novel data hiding method from a research paper}{}
+  \resumeItemListStart
+    \resumeItem{Implemented in \textbf{Python} using the \textbf{SDXL Turbo image model} to encode secret data into the features of generated images}
+    \resumeItem{Achieved 100\% extraction accuracy, validating robustness against attacks, and contributed a new open-source tool}
+  \resumeItemListEnd
+
+  \resumeProjectHeading{\textbf{Comet Marketplace} - Pre-owned marketplace for UTD community}{}
+  \resumeItemListStart
+    \resumeItem{Developed a prototype marketplace with real-time chat (\textbf{WebSockets, Socket.IO}) and local photo uploads}
+    \resumeItem{Improved usability by implementing critical features like advanced search filters, bookmarks, and improved messaging}
+  \resumeItemListEnd
+
+  % \resumeProjectHeading{\textbf{AirWrite} - What}{}
+  %   \resumeItemListStart
+  %     \resumeItem{\textbf{How?}}
+  %     \resumeItem{\textbf{Impact?}}
+  %   \resumeItemListEnd
+
+\resumeSubHeadingListEnd
+
+%-----------Awards--------------
+\section{Awards}
+  \resumeSubHeadingListStart
+    \resumeProjectHeading{\textbf{Axxess Hackathon} - 2$^{nd}$ place}{Feb 2024}
+      \resumeItemListStart
+        \resumeItem{Developed a web app using \textbf{ReactJS} and \textbf{Django} to help COPD patients monitor their symptoms}
+        \resumeItem{Used \textbf{k-means ML algorithm} on a COPD dataset from \textbf{Kaggle} to assign scores for severity of their symptoms }
+      \resumeItemListEnd
+    \resumeProjectHeading{\textbf{HackUTD} - 3$^{rd}$ place}{Nov 2023}
+      \resumeItemListStart
+        \resumeItem{Developed a website to buy stake in houses and other properties}
+        \resumeItem{Used a \textbf{Vision-and-Language Transformer (ViLT)} model fine-tuned for property evaluation based on photos}
+      \resumeItemListEnd
+
+  \resumeSubHeadingListEnd
+
+
+%-----------Leadership-----------
+\section{Leadership}
+  \resumeSubHeadingListStart
+    \resumeProjectHeading
+      {\textbf{EPICS Mentor} - Coached teams building software for non-profits}
+      {Jun 2024 - Dec 2025}
+      \resumeItemListStart
+        \resumeItem{Fostered collaboration and accountability across teams}
+        \resumeItem{Implemented agile practices with \textbf{GitHub Projects} and ensured quality via \textbf{pull request} reviews}
+        \resumeItem{Led workshops on \textbf{Auth0} and \textbf{Prisma}, emphasizing practical use and tradeoffs}
+      \resumeItemListEnd
+
+  \resumeProjectHeading{\textbf{Short-Term Working Group} - Creating resources for the Software Engineering course}{Aug 2024 - Dec 2024}
+    \resumeItemListStart
+      \resumeItem{Produced a 14+ min video and compiled a playlist of 6 tutorials simplifying core web development concepts}
+      % \resumeItem{Designed video thumbnails with \textbf{Figma} and documented meetings to align a 7-member team}
+      \resumeItem{Improved the student learning experience and simplified the semester-long project}
+    \resumeItemListEnd
+
+  %\resumeProjectHeading{\textbf{History of Aviation Archives}}{Jan 2023 - May 2023}
+  %  \resumeItemListStart
+  %    \resumeItem{Processed and cataloged the 5.7 linear ft John Wiren Collection for long-term preservation}
+  %    \resumeItem{Authored detailed archival documentation to enhance accessibility of primary sources}
+  %  \resumeItemListEnd
+
+  \resumeSubHeadingListEnd
+
+
+% -----------TECHNICAL SKILLS-----------
+\section{Technical Skills}
+ \begin{itemize}[leftmargin=0.15in, label={}]
+    \small{\item{
+     \textbf{Languages}{: Python, Java, TypeScript, C\#, SQL (PostgreSQL, SQLite, SQL Server)} \\
+     \textbf{Frameworks}{: NuxtJS, NextJS, Vue, React, TailwindCSS, ExpressJS, PrismaORM} \\
+     \textbf{Developer Tools}{: AWS S3, AWS Cloudfront, Docker, Git, GitHub Projects} \\
+    %  \textbf{Relevant Coursework}{: Data Structures and Algorithms, Database Systems, Software Engineering, Machine Learning} \\
+    }}
+ \end{itemize}
+
+%-----------EDUCATION-----------
+\section{Education}
+  \resumeSubHeadingListStart
+    \resumeProjectHeading{\textbf{Masters of Science in Computer Science}}{Aug 2025 - May 2026}
+      \resumeItem{University of Texas at Dallas}
+    \vspace{-5pt}
+  \resumeSubHeadingListEnd
+  \resumeSubHeadingListStart
+    \resumeProjectHeading{\textbf{Bachelor of Science in Computer Science}}{Aug 2022 - May 2025}
+      \resumeItem{University of Texas at Dallas}
+  \resumeSubHeadingListEnd
+
+
+\end{document}

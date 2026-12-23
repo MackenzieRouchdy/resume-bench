@@ -1,0 +1,90 @@
+{
+  "name": "Roan Detweiler-Bedell",
+  "location": "Lake Oswego, OR ↔ Salt Lake City, UT",
+  "email": "[email redacted]",
+  "phone": "[redacted]",
+  "address": "[redacted]",
+  "tagline": "I quickly learn the tools a project needs and turn new challenges into working software. From AI workflows to interactive web apps.",
+  "status": "Available for summer 2026 internships and more",
+  "education": [
+    {
+      "date": "Aug 2025 — Present",
+      "title": "Westminster University",
+      "school": "Westminster University",
+      "role": "BS in Computer Science · Salt Lake City, UT",
+      "description": "Pursuing BS in Computer Science (Expected Spring 2028). Recipient of a full-tuition Tuition Exchange (TE) Scholarship through Lewis & Clark College."
+    },
+    {
+      "date": "Aug 2024 — May 2025",
+      "title": "University of Vermont",
+      "school": "University of Vermont",
+      "role": "Computer Science · President's List",
+      "description": "Completed foundational CS coursework in data structures, systems, and accelerated software development with President's List honors prior to transferring."
+    }
+  ],
+  "experience": [
+    {
+      "date": "May 2026 — Aug 2026",
+      "startDate": "May 2026",
+      "endDate": "Aug 2026",
+      "title": "Voicyd Web Infrastructure",
+      "company": "Voicyd Web Infrastructure",
+      "role": "Full-Stack Migration & DevOps Lead",
+      "location": "",
+      "description": "Executed complete platform recovery and modernization across Rails 6.1 and Angular 9/Webpack architectures. Resolved legacy OpenSSL 3.0 incompatibility, resolved native gem dependencies (PostgreSQL/Nokogiri), repaired cookie session proxy handling, and restored AWS RDS data connectivity."
+    },
+    {
+      "date": "May 2025 — Aug 2025",
+      "startDate": "May 2025",
+      "endDate": "Aug 2025",
+      "title": "Drone Amplified",
+      "company": "Drone Amplified",
+      "role": "Hardware & Firmware Intern · Lincoln, NE",
+      "location": "Lincoln, NE",
+      "description": "Assembled and evaluated drone avionics and payloads for wildfire mitigation. Programmed diagnostic circuit testing routines in C++ and Arduino."
+    },
+    {
+      "date": "Jan 2022 — Jan 2023",
+      "startDate": "Jan 2022",
+      "endDate": "Jan 2023",
+      "title": "Palisades World Language School",
+      "company": "Palisades World Language School",
+      "role": "Cadet Teacher",
+      "location": "Lake Oswego, OR",
+      "description": "Used 12 years of Spanish fluency to teach elementary students. Developed lesson plans, assisted teachers, and provided 1:1 tutoring."
+    },
+    {
+      "date": "Jun 2024 — May 2025",
+      "startDate": "Jun 2024",
+      "endDate": "May 2025",
+      "title": "Impact Action Sports",
+      "company": "Impact Action Sports",
+      "role": "Referee",
+      "location": "Tualatin, OR",
+      "description": "Developed strong interpersonal skills serving customers. Led sporting events and private parties."
+    }
+  ],
+  "awards": [
+    "National Society of Leadership and Success — UVM (2026)",
+    "AP Scholar with Distinction — College Board (2024, 2025)",
+    "Oregon Seal of Biliteracy in Spanish",
+    "National Honor Society — 3 year member",
+    "Spanish National Honor Society — 3 year member"
+  ],
+  "communityService": [
+    {
+      "org": "Down Syndrome Network of Oregon",
+      "dates": "Aug 2021 - Jun 2025",
+      "description": "Led sporting activities and supported teams. Raised funds through 50/50 raffles at Timbers soccer games. Organized parties."
+    },
+    {
+      "org": "Ronald McDonald House",
+      "dates": "Aug 2021 - Jun 2024",
+      "description": "Led meal preparation for families facing serious health threats. Made cards for patients and organized clothing for hospitalized children."
+    }
+  ],
+  "languages": [
+    { "name": "English", "level": "Native" },
+    { "name": "Spanish", "level": "Fluent" }
+  ]
+}

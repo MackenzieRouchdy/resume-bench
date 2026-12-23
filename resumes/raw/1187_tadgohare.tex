@@ -1,0 +1,206 @@
+\documentclass[letterpaper,11pt]{article}
+
+\usepackage{latexsym}
+\usepackage[empty]{fullpage}
+\usepackage{titlesec}
+\usepackage{marvosym}
+\usepackage[usenames,dvipsnames]{color}
+\usepackage{verbatim}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+\usepackage{fancyhdr}
+\usepackage[english]{babel}
+\usepackage{tabularx}
+\input{glyphtounicode}
+
+
+%----------FONT OPTIONS----------
+% sans-serif
+% \usepackage[sfdefault]{FiraSans}
+\usepackage[sfdefault]{roboto}
+% \usepackage[sfdefault]{noto-sans}
+% \usepackage[default]{sourcesanspro}
+
+% serif
+% \usepackage{CormorantGaramond}
+% \usepackage{charter}
+
+
+\pagestyle{fancy}
+\fancyhf{} % clear all header and footer fields
+\fancyfoot{}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+
+% Adjust margins
+\addtolength{\oddsidemargin}{-0.5in}
+\addtolength{\evensidemargin}{-0.5in}
+\addtolength{\textwidth}{1in}
+\addtolength{\topmargin}{-.5in}
+\addtolength{\textheight}{1.0in}
+
+\urlstyle{same}
+
+\raggedbottom
+\raggedright
+\setlength{\tabcolsep}{0in}
+
+\setlength{\footskip}{5pt} 
+
+% Sections formatting
+\titleformat{\section}{
+  \vspace{-4pt}\scshape\raggedright\large
+}{}{0em}{}[\color{black}\titlerule \vspace{-5pt}]
+
+% Ensure that generate pdf is machine readable/ATS parsable
+\pdfgentounicode=1
+
+%-------------------------
+% Custom commands
+\newcommand{\resumeItem}[1]{
+  \item\small{
+    {#1 \vspace{-2pt}}
+  }
+}
+
+\newcommand{\resumeSubheading}[4]{
+  \vspace{-2pt}\item
+    \begin{tabular*}{0.97\textwidth}[t]{l@{\extracolsep{\fill}}r}
+      \textbf{#1} & #2 \\
+      \textit{\small#3} & \textit{\small #4} \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeSubSubheading}[2]{
+  \item
+  \begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
+    \textit{\small#1} & \textit{\small #2} \\
+  \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeProjectHeading}[2]{
+  \item
+  \begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
+    \small#1 & #2 \\
+  \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeSubItem}[1]{\resumeItem{#1}\vspace{-4pt}}
+
+\renewcommand\labelitemii{$\vcenter{\hbox{\tiny$\bullet$}}$}
+
+\newcommand{\resumeSubHeadingListStart}{\begin{itemize}[leftmargin=0.15in, label={}]}
+\newcommand{\resumeSubHeadingListEnd}{\end{itemize}}
+\newcommand{\resumeItemListStart}{\begin{itemize}}
+\newcommand{\resumeItemListEnd}{\end{itemize}\vspace{-5pt}}
+
+%-------------------------------------------
+%%%%%%  RESUME STARTS HERE  %%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+
+\begin{document}
+
+%----------HEADING----------
+% \begin{tabular*}{\textwidth}{l@{\extracolsep{\fill}}r}
+%   \textbf{\href{http://sourabhbajaj.com/}{\Large Sourabh Bajaj}} & Email : \href{mailto:[email redacted]}{[email redacted]}\\
+%   \href{http://sourabhbajaj.com/}{http://www.sourabhbajaj.com} & Mobile : [phone redacted] \\
+% \end{tabular*}
+
+\begin{center}
+  \textbf{\Huge \scshape tadg o'hare} \\ \vspace{1pt}
+  \small \href{tel:[phone redacted]}{\underline{[phone redacted]}} $|$ \href{mailto:[email redacted]}{\underline{[email redacted]}} $|$ 
+  \href{https://linkedin.com/in/tadg-ohare}{\underline{linkedin.com/in/tadg-ohare}} 
+\end{center}
+
+
+%-----------EDUCATION-----------
+\section{Education}
+  \resumeSubHeadingListStart
+    \resumeSubheading
+      {Carleton University}{Ottawa, ON}
+      {Bachelor of Computer Science}{September 2021 -- May 2026}
+    \resumeSubheading
+      {Westdale Secondary School}{Hamilton, ON}
+      {French Immersion Certificate}{September 2016 -- June 2020}
+  \resumeSubHeadingListEnd
+
+%-----------EXPERIENCE-----------
+\section{Experience}
+  \resumeSubHeadingListStart
+    \resumeSubheading
+      {Data Analyst/Project Support Officer}{May 2024 - May 2026}
+      {Health Canada}{Ottawa, ON}
+        \resumeItemListStart
+          \resumeItem{Created Power BI dashboards for various programs in HR to track progress}
+          \resumeItem{Migrated data from outdated systems to SharePoint for easier access and better collaboration between teams}
+          \resumeItem{Modernized the tracking, database, and reporting systems from outdated software to Power Platform and SharePoint}
+          \resumeItem{Analyzed large datasets to find trends and patterns to help with decision making}
+          \resumeItem{Modernized internal training modules using front-end design.}
+          \resumeItem{Gained the ability to solve technical problems and communicate with non-technical staff working with a non-technical team and solving technical problems independently without the help of management}
+        \resumeItemListEnd
+
+    \resumeSubheading
+      {Student Systems Engineer}{May 2022 - September 2022}
+      {Canadian Air Transport Security Authority (CATSA | ACSTA)}{Ottawa, ON}
+        \resumeItemListStart
+          \resumeItem{Upgraded systems for a return to work in a post-COVID working environment}
+          \resumeItem{Worked on creating tools to further help with workflow tasks}
+          \resumeItem{Spoke both English and French in a professional environment}
+        \resumeItemListEnd
+
+  \resumeSubHeadingListEnd
+
+%-----------VOLUNTEER-----------
+\section{Volunteer Experience}
+  \resumeSubHeadingListStart
+    \resumeSubheading
+      {Branch Ambassador}{July 2025 -- May 2026}
+      {Young Professionals Network}{Ottawa, ON}
+        \resumeItemListStart
+          \resumeItem{Assist the YPN with communications for upcoming networking events such as GCMegaConnEX, as well as help facilitate these events}
+          \resumeItem{Delivered a talk at a networking event to assist young Government of Canada employees in navigating their careers}
+        \resumeItemListEnd
+  \resumeSubHeadingListEnd
+
+%-----------PROJECTS-----------
+\section{Projects}
+  \resumeSubHeadingListStart
+    
+    \resumeProjectHeading
+      {\textbf{Comparing Head-Up and Head-Down Displays in Simulated Driving} $|$ \emph{Eye Tracking, HCI, Data Analysis}}{April 2026}
+        \resumeItemListStart
+          \resumeItem{Designed a study to compare the effectiveness of head-up and head-down displays using eye tracking devices}
+          \resumeItem{Used eye tracking technology to measure situation awareness and gaze time on the road}
+          \resumeItem{Measured the cognitive workload for different types of navigational displays}
+        \resumeItemListEnd
+
+    \resumeProjectHeading
+      {\textbf{Integrated Case Management System} $|$ \emph{Dataverse, SQL, Power BI, Power Automate, Agile}}{Febuary 2026}
+        \resumeItemListStart
+          \resumeItem{Planned and created a centralized relational database to replace old Excel trackers across multiple teams}
+          \resumeItem{Automated workflows using Power Automate to automate data entry tasks from structured emails}
+          \resumeItem{Developed an interactive dashboard in Power BI with daily updates to modernize the reporting system}
+        \resumeItemListEnd
+
+    % \resumeProjectHeading
+    %       {\textbf{Apple Health App Redesign} $|$ \emph{Figma, HCI, Apple Design Resources}}{March 2025}
+    %         \resumeItemListStart
+    %           \resumeItem{Remodeled the Apple Health app to meet HCI design standards}
+    %           \resumeItem{Removed bloat within the app for better access to health data}
+    %           \resumeItem{Used Apple's UI kit to ensure company standards were followed}
+    %         \resumeItemListEnd
+
+  \resumeSubHeadingListEnd
+
+%-----------PROGRAMMING SKILLS-----------
+\section{Technical Skills}
+  \begin{itemize}[leftmargin=0.15in, label={}]
+    \small{\item{
+      \textbf{Languages}{: SQL, Python, C/C++/C\#, DAX/VBS, HTML/CSS/JS} \\
+      \textbf{Frameworks}{: Postgres, Dataverse, MongoDB/Mongoose, Brightspace} \\
+      \textbf{Software}{: Power Platform, Power BI, Fabric, SharePoint Administrator, MS Office Suite (Excel, Word, Teams, PowerPoint)} \\
+      \textbf{Certifications}{: Have held multiple security clearances for Government of Canada as high as Secret}
+    }}
+  \end{itemize}
+
+\end{document}

@@ -1,0 +1,111 @@
+\documentclass{chicv}
+\usepackage{xcolor}
+\usepackage{graphicx}
+\usepackage{hyperref}
+\usepackage{multicol}
+\usepackage{hologo}
+\usepackage{fontawesome5}
+\usepackage{relsize}
+
+\titleformat{\section}{\large\bfseries}{}{0em}{}[\titlerule]
+\renewcommand{\baselinestretch}{1.05}
+\setlength{\parskip}{0.1em}
+\setlength{\parindent}{0pt}
+\usepackage[normalem]{ulem}
+
+\renewcommand{\ULthickness}{0.7pt}
+\renewcommand{\ULdepth}{0.7ex}
+\begin{document}
+
+\name{Yikai Tang}
+\begin{basicinfo}
+\info{\faHome\,\href{https://wintermelooooo.github.io/}{\uline{Homepage}}\!\!\!\!\!\!\!}
+\info{\email{[redacted]}}
+\info{\github{WinterMelooooo}[https://github.com/WinterMelooooo]}
+\end{basicinfo}
+\definecolor{darkgray}{RGB}{90,90,90}
+%================= EDUCATION ======================
+\section*{Education}
+
+\textbf{Carnegie Mellon University (CMU)} \hfill \textit{Aug 2026 -- Present} \\
+Advisor: \textbf{Prof.\ Katerina Fragkiadaki} \hfill Master of Science in Robotics (MSR), Robotics Institute
+
+\textbf{University of California, Berkeley} \hfill \textit{Jan 2025 -- May 2025} \\
+Advisor: \textbf{Prof.\ Jitendra Malik} \hfill Visiting Student, BGA Program, GPA: 3.9
+
+\textbf{Shanghai Jiao Tong University (SJTU)} \hfill \textit{Sep 2022 -- Jun 2026} \\
+Advisor: \textbf{Prof.\ Yunbo Wang} \hfill B.E. in Computer Science and Technology (IEEE Honor Class), GPA: 3.8
+%================= Berkeley RESEARCH ======================
+\section*{Publications}
+{\footnotesize $^{\ast}$Equal contribution}
+
+\textbf{TUCO: Curating Simulation Demonstrations for Sim-to-Real Robot Policy Co-Training} \hfill {\scriptsize\href{https://arxiv.org/abs/2610.05407}{\faFilePdf[regular]\,\uline{Paper}}\hspace{0.35em}\href{https://tuco-curation.github.io/}{\faGlobe\,\uline{Web}}\hspace{0.35em}\href{https://github.com/Z-yiwei/tuco}{\faGithub\,\uline{Code}}} \\
+\textit{{\color{darkgray} N. Zhu*}, {\color{darkgray} M. Zhao*}, \textbf{Y. Tang*}, {\color{darkgray} Z. Sun}, {\color{darkgray} P. Li}, {\color{darkgray} D. Ni}, {\color{darkgray} J. Jia}, {\color{darkgray} J. Yang}}
+
+\textbf{AXIS: A Growable Community-Driven Data Engine for Scalable Robot Manipulation} \hfill {\scriptsize\href{https://arxiv.org/abs/2607.21588}{\faFilePdf[regular]\,\uline{Paper}}\hspace{0.35em}\href{https://axisaiorg.github.io/AXIS-V1/}{\faGlobe\,\uline{Web}}\hspace{0.35em}\href{https://github.com/AxisAIOrg/Axis-V1-Training}{\faGithub\,\uline{Code}}\hspace{0.35em}\href{https://huggingface.co/datasets/axisrobotics/Franka-Dataset}{\faDatabase\,\uline{Data}}} \\
+\textit{{\color{darkgray} M. Zhao*}, {\color{darkgray} D. Huang*}, \textbf{Y. Tang*}, {\color{darkgray} P. Li*}, {\color{darkgray} M. Yan*}, {\color{darkgray} R. Zhuang*}, {\color{darkgray} Y. Huang*}, {\color{darkgray} J. Wang}, {\color{darkgray} H. Zhai}, {\color{darkgray} T. Zhou}, {\color{darkgray} R. Zhang}, {\color{darkgray} Z. Luo}, {\color{darkgray} Y. Huang}, {\color{darkgray} J. Yang}, {\color{darkgray} J. Li}}
+
+\textbf{What Matters in Quality-Aware VLA Pretraining: A Benchmark and Empirical Study} \hfill {\scriptsize\href{https://arxiv.org/abs/2610.18869}{\faFilePdf[regular]\,\uline{Paper}}\hspace{0.35em}\href{https://axis-bench.github.io/}{\faGlobe\,\uline{Web}}} \\
+\textit{{\color{darkgray} M. Yan}, {\color{darkgray} L. Gong}, {\color{darkgray} D. Huang}, {\color{darkgray} Z. Li}, {\color{darkgray} T. Zhang}, {\color{darkgray} W. Zhang}, {\color{darkgray} H. Jiang}, {\color{darkgray} P. Li}, {\color{darkgray} J. Zhang}, {\color{darkgray} M. Zhao}, \textbf{Y. Tang}, {\color{darkgray} H. Zhai}, {\color{darkgray} Z. Wang}, {\color{darkgray} R. Liang}, {\color{darkgray} Y. Huang}, {\color{darkgray} L. Shao}, {\color{darkgray} C. Liu}, {\color{darkgray} K. Hang}, {\color{darkgray} Z. Fan}, {\color{darkgray} M. Tomizuka}, {\color{darkgray} J. Yang}, {\color{darkgray} J. Li}}
+
+\textbf{DIPOLE: Fusing Vision and Geometry for Robust Visuomotor Generalization} \hfill {\scriptsize \href{https://arxiv.org/abs/2511.22445}{\faFilePdf[regular]\,\uline{Paper}}\hspace{0.35em}\href{https://wintermelooooo.github.io/VGDP_WebPage/}{\faGlobe\,\uline{Web}}\hspace{0.35em}\href{https://github.com/WinterMelooooo/Visual-Geometry-Diffusion-Policy}{\faGithub\,\uline{Code}}} \\
+\textit{\textbf{Y. Tang*}, {\color{darkgray} H. Geng*}, {\color{darkgray} J. Jia}, {\color{darkgray} Y. Hu}, {\color{darkgray} S. Zang}, {\color{darkgray} J. Yang}, {\color{darkgray} P. Abbeel}, {\color{darkgray} J. Malik}}
+
+\textbf{ISF-VLA: An Implicit 3D Vision-Language-Action Model Capitalizing on 3D-Aware Vision Foundation Models through Implicit Spatial Fusion} \hfill {\scriptsize \href{https://personal.ntu.edu.sg/boan/papers/IROS2026_ISF-VLA.pdf}{\faFilePdf[regular]\,\uline{Paper}}} \\
+\textit{{\color{darkgray} S. Zang}, {\color{darkgray} S. Wei}, {\color{darkgray} H. Geng}, \textbf{Y. Tang}, {\color{darkgray} B. An}, {\color{darkgray} S. Jayavelu}, {\color{darkgray} P. Abbeel}, {\color{darkgray} J. Malik}}
+
+\textbf{RoST3R: Robot-Aware Dynamic 3D Reconstruction from RGB Input for Robotic Manipulation} \hfill {\scriptsize \href{https://rost3r-project.github.io/files/RoST3R.pdf}{\faFilePdf[regular]\,\uline{Paper}}\hspace{0.35em}\href{https://rost3r-project.github.io/}{\faGlobe\,\uline{Web}}} \\
+\textit{{\color{darkgray} Y. Han}, {\color{darkgray} H. Geng}, {\color{darkgray} J. Zhang}, {\color{darkgray} Z. Chen}, \textbf{Y. Tang}, {\color{darkgray} C. Cheng}, {\color{darkgray} P. Li}, {\color{darkgray} T. Darrell}, {\color{darkgray} P. Abbeel}, {\color{darkgray} J. Malik}, {\color{darkgray} Y. Wang}}
+
+
+%================= EXPERIENCE ======================
+\section*{Experience}
+{\footnotesize $^{\ast}$First / Co-First Author}
+
+
+\href{https://axisrobotics.ai}{\textbf{Axis Robotics}\ {\scalebox{0.6}{\faExternalLink*}}} \hfill \textit{Feb 2026 -- Aug 2026} \\
+Co-Founder
+
+{\leftskip=1.5em
+\textbf{AXIS$^{\ast}$} — Growable community-driven data engine; open-sourced AXIS Dataset V1 \hfill \textit{Feb 2026 -- May 2026} \par
+\textbf{TUCO$^{\ast}$} — Curating simulation demonstrations for sim-to-real co-training \hfill \textit{Jun 2026 -- Sep 2026} \par
+\textbf{AXIS-Bench} — Quality-aware VLA pretraining benchmark and empirical study \hfill \textit{Jun 2026 -- Sep 2026} \par
+}
+
+\href{https://bair.berkeley.edu}{\textbf{BAIR, UC Berkeley}\ {\scalebox{0.6}{\faExternalLink*}}} \hfill \textit{Mar 2025 -- Nov 2025} \\
+Research Assistant \hfill Advisor: \textbf{Prof.\ Jitendra Malik}
+
+{\leftskip=1.5em
+\textbf{DIPOLE$^{\ast}$} — Multimodal diffusion policy with modality-aware fusion \hfill \textit{Mar 2025 -- Sep 2025} \par
+\textbf{RoST3R} — Robot-aware dynamic 3D reconstruction from RGB \hfill \textit{Mar 2025 -- Sep 2025} \par
+\textbf{ISF-VLA} — Implicit 3D spatial fusion for VLA models \hfill \textit{Sep 2025 -- Nov 2025} \par
+}
+
+\href{https://wyb15.github.io}{\textbf{Yunbo Lab, SJTU}\ {\scalebox{0.6}{\faExternalLink*}}} \hfill \textit{Oct 2023 -- Dec 2024} \\
+Research Assistant \hfill Advisor: \textbf{Prof.\ Yunbo Wang}
+
+{\leftskip=1.5em
+\textbf{DeformSDF$^{\ast}$} — Physics-aware SDF reconstruction for highly deformable objects \hfill \textit{Aug 2024 -- Dec 2024} \par
+\textbf{Intuitive Physics Fluids} — Multi-view real-world fluid reconstruction \hfill \textit{Oct 2023 -- Jul 2024} \par
+}
+%================= HONORS ======================
+\section*{Honors and Awards}
+SJTU Merit Scholarship for Academic Excellence (Category C) — 2023 \\
+Class Student Leader in Academics — 2022
+
+%================= Professional Service ==================
+\section*{Professional Service}
+Workshop Organizer: \textbf{[NeurIPS 2026]}
+\href{https://embodied-world-models.github.io/#assistance}{Embodied World Models for Decision Making\ {\scalebox{0.6}{\faExternalLink*}}}
+
+
+
+%================= ACTIVITIES ======================
+\section*{Leadership and Activities}
+Debate Team, SJTU — Competed in 30+ tournaments; mentored 20+ members.
+
+%================= SKILLS ======================
+\section*{Technical Skills}
+Python, C++, Coq; PyTorch, ROS2, Transformers, Open3D; Linux, Git
+
+\end{document}

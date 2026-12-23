@@ -1,0 +1,203 @@
+\documentclass[letterpaper,11pt]{article}
+
+\usepackage{latexsym}
+\usepackage[empty]{fullpage}
+\usepackage{titlesec}
+\usepackage{marvosym}
+\usepackage[usenames,dvipsnames]{color}
+\usepackage{verbatim}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+\usepackage{fancyhdr}
+\usepackage[english]{babel}
+\usepackage{tabularx}
+\usepackage{fontawesome5}
+% \input{glyphtounicode}
+
+
+%----------FONT OPTIONS----------
+% sans-serif
+% \usepackage[sfdefault]{FiraSans}
+% \usepackage[sfdefault]{roboto}
+% \usepackage[sfdefault]{noto-sans}
+% \usepackage[default]{sourcesanspro}
+
+% serif
+% \usepackage{CormorantGaramond}
+% \usepackage{charter}
+
+
+\pagestyle{fancy}
+\fancyhf{} % clear all header and footer fields
+\fancyfoot{}
+\setlength{\footskip}{2pt}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+
+% Adjust margins
+\addtolength{\oddsidemargin}{-0.5in}
+\addtolength{\evensidemargin}{-0.5in}
+\addtolength{\textwidth}{1in}
+\addtolength{\topmargin}{-.5in}
+\addtolength{\textheight}{1.0in}
+
+\urlstyle{same}
+
+\raggedbottom
+\raggedright
+\setlength{\tabcolsep}{0in}
+
+% Sections formatting
+\titleformat{\section}{
+  \vspace{-8pt}\scshape\raggedright\large
+}{}{0em}{}[\color{black}\titlerule \vspace{-8pt}]
+
+% Ensure that generate pdf is machine readable/ATS parsable
+% \pdfgentounicode=1
+
+%-------------------------
+% Custom commands
+\newcommand{\resumeItem}[1]{
+  \item\small{
+    {#1 \vspace{-2pt}}
+  }
+}
+
+\newcommand{\resumeSubheading}[4]{
+  \vspace{-2pt}\item
+    \begin{tabular*}{0.97\textwidth}[t]{l@{\extracolsep{\fill}}r}
+      \textbf{#1} & #2 \\
+      \textit{\small#3} & \textit{\small #4} \\
+    \end{tabular*}\vspace{-6pt}
+}
+
+\newcommand{\resumeSubSubheading}[2]{
+    \item
+    \begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
+      \textit{\small#1} & \textit{\small #2} \\
+    \end{tabular*}\vspace{-10pt}
+}
+
+\newcommand{\resumeProjectHeading}[2]{
+    \item
+    \begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
+      \small#1 & #2 \\
+    \end{tabular*}\vspace{-10pt}
+}
+
+\newcommand{\resumeSubItem}[1]{\resumeItem{#1}\vspace{-4pt}}
+
+\renewcommand\labelitemii{$\vcenter{\hbox{\tiny$\bullet$}}$}
+
+\newcommand{\resumeSubHeadingListStart}{\begin{itemize}[leftmargin=0.15in, label={}]}
+\newcommand{\resumeSubHeadingListEnd}{\end{itemize}}
+\newcommand{\resumeItemListStart}{\begin{itemize}}
+\newcommand{\resumeItemListEnd}{\end{itemize}\vspace{-8pt}}
+
+%-------------------------------------------
+%%%%%%  RESUME STARTS HERE  %%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+
+\begin{document}
+\setlength{\parskip}{0pt}
+\setlength{\itemsep}{0pt}
+
+
+\begin{center}
+    \textbf{\Huge \scshape Megh Rathod} \\ \vspace{1pt}
+    \small [phone redacted] $|$ \href{mailto:[email redacted]}{\underline{[email redacted]}} $|$ 
+    \href{https://linkedin.com/in/meghrathod}{\underline{linkedin.com/in/meghrathod}} $|$
+    \href{https://github.com/meghrathod}{\underline{github.com/meghrathod}}
+\end{center}
+
+
+%-----------EXPERIENCE-----------
+\section{Experience}
+  \resumeSubHeadingListStart
+    \resumeSubheading
+    {Software Engineer Intern}{Feb. 2026 -- May 2026}
+    {Cyber Health}{}
+    \resumeItemListStart
+      \resumeItem{\textbf{Privacy Automation Pipeline:} Built a \textbf{LangGraph}-powered \textbf{Python} pipeline using \textbf{Playwright MCP} to automatically discover and apply privacy and security settings across 15+ online services, giving users hands-free protection with no manual steps required.}
+      \resumeItem{Developed a cross-platform desktop app in \textbf{TypeScript} and \textbf{Electron} that runs the automation workflows locally, keeping user credentials secure on-device and providing a simple one-click interface.}
+      \resumeItem{Wrote reusable modules covering login flows, settings navigation, and change verification for each supported platform, making it easy to extend coverage to new services.}
+    \resumeItemListEnd
+
+    \resumeSubheading
+    {Software Engineer Intern}{May 2025 -- August 2025}
+    {Exiger}{New York, NY}
+    \resumeItemListStart
+      \resumeItem{\textbf{LLM-Based BoM Generator:} Built an AI agent pipeline using \textbf{LangGraph} and \textbf{LLMs} to automatically generate Bills of Materials (BoM) for complex products. The system breaks products down into \textbf{1,000s of sub-components} using recursive AI workflows, with a review agent that checks and improves outputs for accuracy.}
+      \resumeItem{Built data extraction pipelines and prompt chains to pull structured information from messy supplier and product data, improving output accuracy across different input formats.}
+      \resumeItem{Packaged the system as \textbf{Docker} images and deployed on \textbf{AWS ECS} to process thousands of supply chain records in parallel.}
+          \resumeItemListEnd
+
+
+    \resumeSubheading
+      {Software Engineer}{May 2023 -- May 2024}
+      {Dell Technologies}{}
+      \resumeItemListStart
+      \resumeItem{\textbf{Implemented Authentication:} Integrated \textbf{OAuth2 + JWT} across 15+ microservices in the Quote Deal Planning (QDP) platform, removing the need for a separate API Gateway. This reduced average API response latency by \textbf{18\%} as measured on Dynatrace.}
+      \resumeItem{
+        \textbf{Frontend Development:} Migrated the deprecated frontend from \textbf{Angular 5} to \textbf{Angular 11} and built new quoting workflows in \textbf{React}, improving performance and accessibility while fixing 80+ critical vulnerabilities flagged by \textbf{Snyk}.}
+      \resumeItem{
+        \textbf{Secured Microservices:} Updated the HTTP security setup in \textbf{Java Spring Boot 3} to meet compliance requirements, adding stricter CORS rules and CSRF protections.
+      }
+      \resumeItemListEnd
+
+  \resumeSubHeadingListEnd
+
+
+
+
+  
+%-----------PROJECTS-----------
+\section{Projects}
+    \resumeSubHeadingListStart
+      \resumeProjectHeading
+          {\textbf{Plant Disease Detection} $|$ \emph{Python, PyTorch, Ray, FastAPI, ONNX, Docker} $|$ \href{https://github.com/meghrathod/plantdisease-ml}{\faGithub}}{}
+          \resumeItemListStart
+            \resumeItem{Fine-tuned a \textbf{ConvNeXt-Small} image classifier using \textbf{Ray} for distributed training, reaching \textbf{67.9\% accuracy across 89 disease classes} to help speed up agricultural insurance claim processing}
+            \resumeItem{Served the model via a \textbf{FastAPI} server using \textbf{ONNX INT8 quantization}, cutting model size by \textbf{71\%} to 57MB while keeping response time under \textbf{150ms} at 8 req/sec}
+          \resumeItemListEnd
+
+      \resumeProjectHeading
+          {\textbf{Sampark} $|$ \emph{React, Node.js, GraphQL $|$ Community Platform}}{}
+          \resumeItemListStart
+            \resumeItem{Built a \textbf{React} web app with a Node.js backend serving 3,000+ community members with real-time updates, image and video sharing for Yogi Divine Society of NJ}
+            \resumeItem{Developed \textbf{GraphQL} schemas for member and event management, donation processing via Stripe, and push notifications using Firebase Cloud Messaging}
+          \resumeItemListEnd
+    \resumeSubHeadingListEnd
+
+
+%-------------------------------------------
+
+%-----------PROGRAMMING SKILLS-----------
+\section{Skills}
+\begin{itemize}[leftmargin=0.15in, label={}]
+    \small{\item{
+        \begin{tabbing}
+        \hspace{2.5cm} \= \hspace{5cm} \= \kill % Set the tab stops
+        \textbf{Languages:} \> Python, TypeScript, Java, Golang, SQL (MySQL, PostgreSQL), GraphQL\\
+        \textbf{Frameworks:} \> PyTorch, TensorFlow, LangGraph, Ray, FastAPI, React, Spring Boot, Node.js, Angular \\
+        \textbf{Tools:} \> AWS, Docker, Kubernetes, MLFlow, Git, Snyk, Dynatrace, Linux
+        \end{tabbing}
+    }}
+\end{itemize}
+
+
+%-----------EDUCATION-----------
+\section{Education}
+  \resumeSubHeadingListStart
+    \resumeSubheading
+      {New York University}{New York, USA}
+      {Master of Science in Computer Engineering $|$ GPA: \textbf{3.9}}{Sep. 2024 -- May 2026}
+    \resumeSubheading
+      {Shiv Nadar University}{Delhi-NCR, India}
+      {Bachelor of Technology in Computer Science and Engineering $|$ GPA: \textbf{3.8}}{Aug. 2020 -- May 2024}
+
+  \resumeSubHeadingListEnd
+
+
+
+\end{document}

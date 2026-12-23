@@ -1,0 +1,208 @@
+%!TEX TS-program = xelatex
+%!TEX encoding = UTF-8 Unicode
+% Awesome CV LaTeX Template for CV/Resume
+%
+% This template has been downloaded from:
+% https://github.com/posquit0/Awesome-CV
+%
+% Original author:
+% Claud D. Park <[email redacted]>
+% http://www.posquit0.com
+%
+% Template license:
+% CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/)
+%
+
+
+%-------------------------------------------------------------------------------
+% CONFIGURATIONS
+%-------------------------------------------------------------------------------
+\documentclass[11pt, letterpaper]{awesome-cv}
+
+\geometry{left=1.4cm, top=.4cm, right=1.4cm, bottom=1.2cm, footskip=.5cm}
+
+\fontdir[fonts/]
+
+\definecolor{awesome}{HTML}{1F3864}
+
+\setbool{acvSectionColorHighlight}{true}
+
+\renewcommand{\acvHeaderSocialSep}{\quad\textbar\quad}
+
+\makeatletter
+\patchcmd{\@sectioncolor}{\color}{\mdseries\color}{}{}
+\makeatother
+
+% Skills as flowing lines: each list starts right after its label (class default
+% is a two-column table with right-aligned labels)
+\renewenvironment{cvskills}{%
+  \vspace{2.0mm}
+  \begin{flushleft}
+  \setlength{\parskip}{0.5mm}
+}{%
+  \end{flushleft}
+}
+\renewcommand*{\cvskill}[2]{%
+  \skilltypestyle{#1}\hspace{1ex}\skillsetstyle{#2}\par
+}
+
+%-------------------------------------------------------------------------------
+%	PERSONAL INFORMATION
+%-------------------------------------------------------------------------------
+\name{Nicholas}{Lachhman}
+
+\mobile{[redacted]}
+\email{[redacted]}
+\homepage{nicholaslachhman.com}
+\github{NicholasL1}
+\linkedin{nicholas-lachhman1}
+
+%-------------------------------------------------------------------------------
+\begin{document}
+
+\makecvheader[C]
+
+%-------------------------------------------------------------------------------
+%	SUMMARY
+%-------------------------------------------------------------------------------
+\cvsection{Summary}
+
+\begin{cvparagraph}
+Full-stack engineer with 3+ years of experience across fintech, insurance, and media, specializing in TypeScript, React/Next.js, Node.js/NestJS, and PostgreSQL, shipping production features that serve 250,000+ users.
+\end{cvparagraph}
+
+\vspace{-4mm}
+
+%-------------------------------------------------------------------------------
+%	EXPERIENCE
+%-------------------------------------------------------------------------------
+\cvsection{Experience}
+
+\begin{cventries}
+
+  \cventry
+    {\color{awesome}{ASSOCIATE FULL-STACK ENGINEER}}
+    {OMERS}
+    {Toronto, ON}
+    {Jan. 2025 -- Present}
+    {
+      \begin{cvitems}
+        \item{Led end-to-end delivery of the Leave Period Dashboard (Next.js/NestJS), partnering with product and design to let employers manage \textbf{1,000+} employee leaves with full audit trails, routing \textbf{\$1M+} annually}
+        \item{Designed and built a retirement planner integrating REST APIs for pension, RRSP, TFSA, CPP, and OAS data, serving \textbf{250,000+} plan members and replacing a manual planning process}
+        \item{Shipped the Disability Dashboard a month early by offloading report queries to async Redis caching, cutting query times \textbf{96\%}}
+        \item{Optimized PostgreSQL performance using Kysely, EXPLAIN plans, and targeted indexing, reducing p95 latency by \textbf{45\%}}
+        \item{Established a Jest and React Testing Library suite of \textbf{500+} unit and integration tests, enforced at \textbf{92\%+} coverage in CI/CD}
+        \item{Integrated Claude Code to accelerate migrations, provisioning flows, and test automation, owning design and code review}
+        \item{Instrumented critical services with Datadog APM and RUM dashboards and alerting, reducing MTTR by \textbf{40\%}}
+      \end{cvitems}
+    }
+
+  \vspace{4mm}
+
+  \cventry
+    {\color{awesome}{DATA ENGINEER INTERN}}
+    {Canada Life}
+    {Toronto, ON}
+    {Sep. 2024 -- Dec. 2024}
+    {
+      \begin{cvitems}
+        \item{Built SQL/PySpark ETL pipelines on Databricks and Azure Data Factory, automating campaign outreach for \textbf{1M+} customers}
+        \item{Designed a unified schema integrating customer data for \textbf{8M+} customers, cutting downstream retrieval time by \textbf{25\%}}
+      \end{cvitems}
+    }
+
+  \vspace{4mm}
+
+  \cventry
+    {\color{awesome}{SOFTWARE ENGINEER INTERN}}
+    {Radical AI}
+    {New York, NY}
+    {Apr. 2024 -- Aug. 2024}
+    {
+      \begin{cvitems}
+        \item{Created a shared library of \textbf{10+} reusable Next.js components adopted by three teams, reducing UI development time \textbf{20\%}}
+        \item{Reduced search query latency by \textbf{44\%} by redesigning the Firebase schema and adding indexing and caching to Node.js functions}
+        \item{Implemented RBAC and Firestore security rules governing access for \textbf{10,000+} users, eliminating unauthorized access}
+      \end{cvitems}
+    }
+
+  \vspace{4mm}
+
+  \cventry
+    {\color{awesome}{SOFTWARE ENGINEER INTERN}}
+    {Pelmorex Corp.}
+    {Oakville, ON}
+    {May 2023 -- Aug. 2023}
+    {
+      \begin{cvitems}
+        \item{Refactored the proxy-server authentication layer in TypeScript, reducing authentication errors by \textbf{33\%}}
+        \item{Implemented token sanitization for LoginRadius users, eliminating a token-replay vulnerability across \textbf{10,000+} accounts}
+        \item{Deployed containerized microservices to Kubernetes clusters, cutting deployment time by \textbf{40\%}}
+        \item{Delivered net-new temperature and wind layers on TWN Maps using React, MapLibre GL, and GeoJSON}
+      \end{cvitems}
+    }
+
+\end{cventries}
+
+%-------------------------------------------------------------------------------
+%	PROJECTS
+%-------------------------------------------------------------------------------
+\cvsection{Projects}
+
+\begin{cventries}
+
+  \cventry
+  {Next.js, React, TypeScript, Go, AWS Textract, Claude API, Supabase, Tailwind CSS}
+  {\href{https://finsplain.net}{\textcolor{black}{\underline{FinSplain}}}}
+  {}
+  {}
+  {
+    \begin{cvitems}
+      \item {Built a full-stack AI platform that parses and explains complex financial documents, reaching \textbf{100+} users at peak}
+      \item {Engineered a stateless Go (chi v5) microservice with RS256 JWT auth, token-bucket rate limiting, and multipart upload validation}
+      \item {Integrated an OCR-to-AI pipeline (AWS Textract, Claude) for fee detection, with Supabase Auth and RLS policies}
+    \end{cvitems}
+  }
+
+\end{cventries}
+
+%-------------------------------------------------------------------------------
+%	SKILLS
+%-------------------------------------------------------------------------------
+\cvsection{Skills}
+
+\begin{cvskills}
+  \cvskill
+  {Languages}
+  {TypeScript, JavaScript, Python, Go, Java, SQL, HTML/CSS}
+  \cvskill
+  {Frameworks}
+  {React, Next.js, Node.js, NestJS, Express, Redux, GraphQL, Tailwind CSS}
+  \cvskill
+  {Data \& Infrastructure}
+  {PostgreSQL (SQL), Redis, MongoDB, Supabase, Firebase, Docker, Kubernetes, AWS, CI/CD, REST APIs}
+  \cvskill
+  {Testing \& Observability}
+  {Jest, React Testing Library, Apache JMeter, Postman, Datadog (APM, RUM)}
+  \cvskill
+  {AI Development Tools}
+  {Claude Code, Claude API, AWS Textract}
+\end{cvskills}
+
+%-------------------------------------------------------------------------------
+%	EDUCATION
+%-------------------------------------------------------------------------------
+\cvsection{Education}
+\vspace{-2mm}
+
+\begin{cventries}
+  \cventry
+  {2020-2025}
+  {BSc Computer Science, First Class Standing (GPA: 3.8/4.0)}
+  {York University}
+  {Toronto, ON}
+  {}
+\end{cventries}
+
+%-------------------------------------------------------------------------------
+\end{document}

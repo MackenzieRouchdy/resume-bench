@@ -1,0 +1,301 @@
+%-------------------------
+% Resume in Latex
+% Author : Gabriel Sison
+% Based off of: https://github.com/sb2nov/resume
+% License : MIT
+%------------------------
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%  Random Stuff %%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\documentclass[letterpaper,11pt]{article}
+\usepackage{latexsym}
+\usepackage[empty]{fullpage}
+\usepackage{titlesec}
+\usepackage{marvosym}
+\usepackage[usenames,dvipsnames]{color}
+\usepackage{verbatim}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+\usepackage{fancyhdr}
+\usepackage[english]{babel}
+\usepackage{tabularx}
+\usepackage{fontawesome5}
+\usepackage{multicol}
+\setlength{\multicolsep}{-3.0pt}
+\setlength{\columnsep}{-1pt}
+\input{glyphtounicode}
+\pagestyle{fancy}
+\fancyhf{} % clear all header and footer fields
+\fancyfoot{}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+% Adjust margins
+\addtolength{\oddsidemargin}{-0.6in}
+\addtolength{\evensidemargin}{-0.5in}
+\addtolength{\textwidth}{1.19in}
+\addtolength{\topmargin}{-.7in}
+\addtolength{\textheight}{1.4in}
+\urlstyle{same}
+\raggedbottom
+\raggedright
+\setlength{\tabcolsep}{0in}
+% Sections formatting
+\titleformat{\section}{
+  \vspace{-7pt}\scshape\raggedright\large\bfseries
+}{}{0em}{}[\color{black}\titlerule \vspace{0pt}]
+% Ensure that generate pdf is machine readable/ATS parsable
+\pdfgentounicode=1
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%  Commands  %%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\newcommand{\resumeItem}[1]{
+  \item\small{
+    {#1 \vspace{-3pt}}
+  }
+}
+\newcommand{\resumeSubheading}[4]{
+  \vspace{-3pt}\item
+    \begin{tabular*}{1.0\textwidth}[t]{l@{\extracolsep{\fill}}r}
+      \textbf{#1} & \textbf{\small #2} \\
+      \textit{\small#3} & \textit{\small #4} \\
+    \end{tabular*}\vspace{-7pt}
+}
+\newcommand{\resumeSubheadingContinue}[2]{
+  \vspace{-3pt}
+    \begin{tabular*}{1.0\textwidth}[t]{l@{\extracolsep{\fill}}r}
+      \textit{\small#1} & \textit{\small #2} \\
+    \end{tabular*}\vspace{-7pt}
+}
+\newcommand{\resumeProjectHeading}[2]{
+  \vspace{-3pt}\item
+    \begin{tabular*}{1.0\textwidth}[t]{l@{\extracolsep{\fill}}r}
+      \textbf{#1} & \textbf{\small #2} \\
+    \end{tabular*}\vspace{-7pt}
+}
+\newcommand{\resumeSubItem}[1]{\resumeItem{#1}\vspace{0pt}}
+\renewcommand\labelitemi{$\vcenter{\hbox{\tiny$\bullet$}}$}
+\renewcommand\labelitemii{$\vcenter{\hbox{\tiny$\bullet$}}$}
+\newcommand{\resumeSubHeadingListStart}{\begin{itemize}[leftmargin=0.0in, label={}]}
+\newcommand{\resumeSubHeadingListEnd}{\end{itemize}}
+\newcommand{\resumeItemListStart}{\begin{itemize}}
+\newcommand{\resumeItemListEnd}{\end{itemize}\vspace{0pt}}
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%  Heading  %%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\begin{document}
+    \begin{center}
+        % NAME
+        {\Huge\scshape Johnathan Mo} 
+        % SUBHEADING
+        
+        \small
+        % Contact line with short, visible URLs on one line, now with underlines
+        \href{mailto:[email redacted]}{\underline{[email redacted]}} \,|\, 
+        \href{https://linkedin.com/in/johnathan-mo}{\underline{linkedin.com/in/johnathan-mo}} \,|\, 
+        \href{https://github.com/23jmo}{\underline{github.com/23jmo}} \,|\,  
+        \underline{NYC} \,|\, \underline{[phone redacted]}
+        
+    \end{center}
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%  Education  %%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\section{Education}
+  \resumeSubHeadingListStart
+  
+    % MAIN INFORMATION
+     \resumeSubheading
+    {Columbia University}{New York City, NY}
+    {Bachelors of Engineering in Computer Science}{Expected May 2027}
+        \resumeItemListStart
+            \resumeItem{\textbf{GPA:} 3.95/4.0 — Deans List $|$ \textbf{Selected Coursework:} Data Structures, Advanced Programming, Operating Systems, Databases, User Interface Design, Discrete Math, Linear Algebra}
+            \resumeItem{\textbf{Activities:} Columbia Organizatoin of Rising Entrepreneurs, Columbia Graphical User Interface Lab, Columbia Build Lab, Application Development Initiative, Tawianese American Student Association E-board Member}
+        \resumeItemListEnd
+
+    % \resumeSubheading
+    % {University of Michigan}{Ann Arbor, MI}
+    % {Bachelors of Engineering in Biomedical Engineering; Minor in Computer Science}{Aug 2023 - May 2024}
+    %     % BULLET POINTS
+    %     \resumeItemListStart
+    %         \resumeItem{\textbf{GPA:} 4.0/4.0 }
+    %         % |\textbf{Selected Coursework:} Data Structures and Programming, BioInspired Design, Discrete Math, Multivariate Calculus}
+    %         % \resumeItem{\textbf{Activities:} Michigan Research and Discovery Scholars, V1 Tech Entrepreneurship (Head of Marketing), Entrepreneurial Leadership Program (was the only freshman in the cohort)}
+    %     \resumeItemListEnd
+
+    % \resumeSubheading
+    % {The Harker School}{San Jose, CA}{High School Diploma}{}
+    %     % BULLET POINTS
+    %     \resumeItemListStart
+    %         \resumeItem{\textbf{Activities:} Medical Club (Co-President), Public Health Club (Co-President), Health Occupational Students of America (VP of Competitions), Varsity Swimming, Jazz Band}
+    %         \resumeItem{\textbf{Awards:} National Merit Finalist, AP Scholar with Distinction, Leadership Certificate, Presidential Volunteer's Service Award Gold (x3) }
+    %     \resumeItemListEnd
+        
+  \resumeSubHeadingListEnd
+
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%  Experience  %%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\section{Experience}
+    \resumeSubHeadingListStart
+
+    \resumeSubheading
+    {Susquehanna International Group}{Bala Cynwyd, Pennsylvania}
+        % POSITION 1
+        {Incoming Quantitative Strategy Developer}{June 2026 - August 2026}
+        
+        % COMPANY 1
+         \resumeSubheading
+        {Google}{Sunnyvale, California}
+            % POSITION 1
+            {Software Engineering Intern}{May 2025 - Aug 2025}
+            \resumeItemListStart
+                \resumeItem{Slashed over \textbf{\$250,000} in compute costs annually by implementing a native VM root filesystem for Google's global compute fleet using \textbf{C++} that increased read performance by \textbf{96.3\%} and write performance by \textbf{60.12\%} by removing the necessity for a host-to-guest passthrough filesystem. First intern project on team ever to make it to production.}
+                \resumeItem{Independently designed the system and added repeatable benchmarks confirming read/write gains; implemented comprehensive \textbf{Unit Tests} and \textbf{Integration Tests} to ensure robust deployment of the VM filesystem solution.}
+            \resumeItemListEnd
+            
+        % \resumeSubheading
+        % {Mayah Design}{Hybrid in NYC, New York}
+        %     % POSITION 1
+        %     {Software Engineering Intern}{August 2024 - January 2025}
+        %     \resumeItemListStart
+        %         \resumeItem{Improved customer retention by 39\% by constructing a product visualization features using \textbf{React.js}, \textbf{TailwindCSS}, and \textbf{Node.js} for a novel interior design recommendation web platform as measured by internal analytics.}
+        %         \resumeItem{Collaborated with product managers, other developers, and the CEO to deploy code over \textbf{AWS} and \textbf{Docker}. Utilized \textbf{SQL} and \textbf{Spring Boot} to optimize the furniture database, leading to a 60\% increase in recommendation accuracy.}
+        %         % \resumeItem{Delivered oral presentation to an audience of over 200. Presented at site-wide poster fair.}
+        %     \resumeItemListEnd
+            
+        \resumeSubheading
+        {National Institute of Biomedical Imaging and Bioengineering (NIBIB)}{Bethesda, MD}
+            % POSITION 1
+            {Software Engineering Summer Intern, IDEAS Lab}{June 2024 - August 2024}
+            \resumeItemListStart
+                \resumeItem{Launched a medical augmented reality application tool for, integrating \textbf{Unity}, \textbf{C\#}, and \textbf{Photon Fusion} for multi-user interactions. Leveraged \textbf{OpenAI} and \textbf{Microsoft Azure Speech Cognition Services} for intelligent voice commands.}
+                \resumeItem{Altered NIH's AR research roadmap as youngest intern by presenting project to the Scientific Director of the NIBIB and a team of 12 surgeons and residency students to demonstrate the potential for AR to transform surgical workflows.}
+                % \resumeItem{Delivered oral presentation to an audience of over 200. Presented at site-wide poster fair.}
+            \resumeItemListEnd
+
+        % COMPANY 1
+ %        \resumeSubheading
+ %        {University of Michigan Cai Lab}{Ann Arbor, MI}
+ %            % POSITION 1
+ %            {Research Intern}{September 2023 - May 2024}
+ %            \resumeItemListStart
+ %                \resumeItem{
+ % Innovated machine learning algorithm for 3D segmentation of neurons in brain scans leveraging \textbf{Python}, U-Net architecture, and libraries like \textbf{wandb}, \textbf{TensorFlow}, and \textbf{PyTorch}, leading to 50\% reduction in memory usage.}
+ %                \resumeItem{Engineered a 3D flood-filling algorithm using set operations, leading to a 26x reduction in processing time.
+ %                }
+ %            \resumeItemListEnd
+
+        % COMPANY 2
+        \resumeSubheading
+        {Stanford Ophthalmic Informatics and Artificial Intelligence Group}{Palo Alto, CA}
+            % POSITION 1
+            {Research Intern}{May 2023 - September 2023}
+            \resumeItemListStart
+                \resumeItem{Executed self-led research leveraging \textbf{Google Cloud Platform}, \textbf{Hugging Face} Transformers, \textbf{NumPy}, \textbf{Pandas}, \textbf{PyTorch}, and \textbf{Gradio} to compare CNNs against visual large language models for glaucoma recognition.}
+                \resumeItem{Harnessed \textbf{few-shot} and \textbf{chain-of-thought} prompting to improve VLLM performance by 30\%.}
+            \resumeItemListEnd
+            
+            % POSITION 2
+            % \resumeSubheadingContinue
+            % {POSITION 2}{DATES}
+            % \resumeItemListStart
+            %     \resumeItem{WHAT YOU DID}
+            %     \resumeItem{WHAT YOU DID}
+            % \resumeItemListEnd
+            
+            % % POSITION 3
+            % \resumeSubheadingContinue
+            % {POSITION 3}{DATES}
+            % \resumeItemListStart
+            %     \resumeItem{WHAT YOU DID}
+            %     \resumeItem{WHAT YOU DID}
+            % \resumeItemListEnd
+
+        % COMPANY 3
+%         \resumeSubheading
+%         {Equal Access Robotics}{Palo Alto, CA}
+%             % POSITION 1
+%             {Founder and CEO}{November 2020 - August 2023}
+%             \resumeItemListStart
+%                 \resumeItem{
+% Created and led a 501c(3) nonprofit organization dedicated to bringing robotics access to students of all backgrounds; taught 500+ students from 10+ different countries.
+% }
+%                 \resumeItem{
+% Demonstrated leadership by managing a team of 40 volunteers, coordinating meetings across multiple timezones; held virtual classes for orphaned students in Bamako, Mali; held an in-person summer camp for 20 students. 
+% }
+%             \resumeItemListEnd
+            
+    \resumeSubHeadingListEnd
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%  PROJECTS  %%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\section{Personal Projects} 
+    \resumeSubHeadingListStart
+    \resumeProjectHeading
+    {\href{https://devpost.com/software/omnom-hg16v3}{\raisebox{-0.2\height}\ \underline{OmNom — Autonomous Food Delivery Robot (Click Here)}}}
+    {}
+    \resumeItemListStart
+        \resumeItem{Built a 6ft autonomous end-to-end food delivery robot at \textbf{TreeHacks 2025} from scratch in 36 hours that fetches food across Stanford's campus, winning \textbf{Most Creative Hack}. Combined \textbf{YOLOv8} + \textbf{CLIP} indoor navigation, \textbf{GPS}/\textbf{IMU} outdoor waypoint following, and a \textbf{GPT-4} vision state machine for autonomous iPad kiosk ordering.}
+    \resumeItemListEnd
+
+\resumeProjectHeading
+    {\href{https://devpost.com/software/mira-3xqlos}{\raisebox{-0.2\height}\ \underline{MIRA — AI Smart Mirror for Virtual Try-Ons (Click Here)}}}
+    {}
+    \resumeItemListStart
+    \resumeItem{Built a smart mirror that delivers real-time styling feedback, winning the \textbf{\$10{,}000 VISA Prize} at \textbf{TreeHacks 2026}. Combined \textbf{MediaPipe} pose tracking, 2D garment compositing, a \textbf{Claude Agents SDK} loop with a persistent memory layer, \textbf{Perplexity Sonar} for live product search, and \textbf{ElevenLabs} + \textbf{Deepgram} for real-time conversational AI.}
+    \resumeItemListEnd
+
+\resumeProjectHeading
+    {\href{https://www.youtube.com/@jmooooooooo}{\raisebox{-0.2\height}\ \underline{YouTube Channel w/ 10k Subscribers (Click Here)}}}
+    {}
+    \resumeItemListStart
+        \resumeItem{Grew a YouTube channel on computer science, university, and tech to \textbf{10{,}000+ subscribers} and \textbf{7{,}000{,}000+ impressions}, landing recurring brand sponsorships with productivity tools including \textbf{Akiflow, BenQ, Scrimba, etc.}}
+    \resumeItemListEnd
+
+\resumeProjectHeading
+    {\href{https://playtypr.com/}{\raisebox{-0.2\height}\ \underline{PlayTypr — Multiplayer Typeracing Game (Click Here)}}}
+    {}
+    \resumeItemListStart
+        \resumeItem{Launched a real-time multiplayer typeracing game built with \textbf{TypeScript}, \textbf{WebSockets}, and \textbf{Express}, deployed on \textbf{Railway}, reaching \textbf{$\approx$1{,}000 daily active users at peak}.}
+    \resumeItemListEnd
+
+        % \resumeProjectHeading
+        % {\href{https://pitch.com/v/professor-parrot-72peq3}{\raisebox{-0.2\height}\ \underline{Professor Parrot}}}
+        % % Date
+        % {}
+        % \resumeItemListStart
+        %     \resumeItem{Designed an AI-powered Advanced Placement (AP) tutoring website using \textbf{Hybrid.js}, \textbf{Redis}, \textbf{Lang-chain}, \textbf{OpenAI}, and deployed with \textbf{Heroku} to simplify and explain AP material to students without access to AP courses.}
+        % \resumeItemListEnd
+        
+        % Project 1
+%         \resumeProjectHeading{\href{https://www.canva.com/design/DAE91Zr9Yp4/ghtS6JCP_accL3v9LbqaZQ/edit}{\raisebox{0.05\height}\ \underline{GANs and CNNs to Detect Skin Conditions}}}
+%         % Date
+%         {}
+%         \resumeItemListStart
+%             \resumeItem{
+% Modified a version of the Pix2Pix Generative Adversarial Network (GAN) architecture and Inception v3 Convolutional Neural Network (CNN) model with \textbf{Python} to more accurately detect skin conditions; awarded 1st award at local science fair, 4th place at the California Science and Engineering Fair (CSEF).
+% }
+        % \resumeItemListEnd
+    
+        % Project 2
+%         \resumeProjectHeading
+%         {More Accurately Diagnosing Skin Conditions on Diverse Skin Types -\href{https://www.canva.com/design/DAEW4-HlgoA/PefUF-fxl0hf6VWU5B-HLA/edit}{\raisebox{-0.2\height}\ \underline{LINK}}}
+%         % Date
+%         {}
+%         \resumeItemListStart
+%             \resumeItem{
+% Designed an ensemble of Convolutional Neural Networks and novel image preprocessing algorithm to normalize lighter and darker skin images; awarded 2nd award at local science fair. 
+% }
+%         \resumeItemListEnd
+        
+    \resumeSubHeadingListEnd
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%  Technical Skills  %%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\section{Technical Skills}
+
+    \vspace{-7pt}
+    \begin{itemize}
+    [leftmargin=0.15in, label={}]\small{\item{
+        \textbf{Awards}{: \textbf{5x} Hackathon Winner (TreeHacks x2, YHack, Devfest, etc.), Afore Grant Fellow, Perfect ACT and PSAT} \\
+        % LANGUAGES
+        \textbf{Languages}{: C, C++, C\#, Python, Java, HTML/CSS/JavaScript, SQL, TypeScript, Bash, Protobuf} \\
+        % TOOLS
+        % TECHNOLOGIES
+        \textbf{Technologies/Frameworks}{: Git, PyTorch, Next.js, React, MRTK3, Photon, Redis, Heroku, TensorFlow, Linux/UNIX, gRPC, LangChain, CI/CD, Tmux, Docker, Postman, Vercel, Netlify, Unity, Xcode, Figma } \\
+        %INTERESTS
+        \textbf{Interests}{: Content Creation,Video Editing, Vlogging, Calisthenics, Hiking, Swimming, Saxophone, Anime} \\}}
+    \end{itemize}
+\end{document}
