@@ -1,6 +1,5 @@
 # Christopher Pham
 **Senior Software Engineer**  
-[email redacted]
 # About Me
 I'm a KU alumni and full stack software developer with 9+ years of experience at companies in healthcare, finance, insurance, and ed-tech industries. Collaboration and peer-to-peer feedback energizes me. I contribute to a culture of learning and growth by teaching and mentoring others. I value trust-building behaviors from *Speed of Trust* and *Radical Candor* for creating psychological safety in the workspace.
 ## Top Skills

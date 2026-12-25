@@ -1,6 +1,6 @@
 # Surya Nallamatti
 
-Toronto, ON | [phone redacted] | [email redacted] | [LinkedIn](https://www.linkedin.com/in/mavullusuryaraghava-nallamatti/)
+Toronto, ON | [LinkedIn](https://www.linkedin.com/in/mavullusuryaraghava-nallamatti/)
 
 ## Professional Summary
 

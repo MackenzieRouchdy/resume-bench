@@ -1,7 +1,5 @@
 # Swayam Prakash Sahoo
 
-**Phone:** [phone redacted]  
-**Email:** [email redacted]  
 **Portfolio:** https://swayam-op.web.app  
 **LinkedIn:** [Add URL]  
 **LeetCode:** [Add URL]

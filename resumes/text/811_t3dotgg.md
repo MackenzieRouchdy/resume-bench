@@ -94,7 +94,6 @@ Title: Computer Science (Bachelor of Science) and Music Technology (Bachelor of 
 
 ### Contact
 
-- Email: [email redacted]
 - Website: [t3.gg](https://t3.gg)
 - Github: [TheoBr](http://github.com/theobr)
 - Twitter: [TheoOnTwitch](https://twitter.com/TheoOnTwitch)

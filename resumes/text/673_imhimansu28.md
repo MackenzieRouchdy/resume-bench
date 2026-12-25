@@ -4,7 +4,7 @@
 
 Python · Django · Flask · REST APIs · PostgreSQL · JavaScript · Automation · AI APIs
 
-Lucknow, India · [email redacted] · github.com/imhimansu28
+Lucknow, India | github.com/imhimansu28
 
 ## Professional Summary
 

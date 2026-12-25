@@ -2,7 +2,7 @@
 
 **Full Stack Engineer**
 
-📧 <[email redacted]> | 📱 [phone redacted] | 📍 Memphis, TN
+📍 Memphis, TN
 
 -----
 ****

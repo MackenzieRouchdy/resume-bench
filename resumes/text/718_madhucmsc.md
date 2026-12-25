@@ -1,7 +1,5 @@
 # MADHUSUDAN C
 
-Mobile: "[redacted]" | E-mail: [email redacted]
-
 ## Professional Summary
 
 Veeva CRM Test Lead with 10+ years of experience configuring and testing Veeva CRM features including Call Planning, Approved Email, CLM, and Events Management, integrated with Veeva Vault and Salesforce. Strong REST/SOAP API testing background for multi-system integrations, hands-on experience with Salesforce platform testing and debugging, and proven leadership reviewing code/scripts, driving testing strategy, and delivering in CI/CD-aligned Agile environments.

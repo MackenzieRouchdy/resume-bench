@@ -1,8 +1,7 @@
 # Aryan Bhanot
 
 - Calgary, AB, Canada
-- +1 [phone redacted]
-- [email redacted]
+- +1
 - LinkedIn: https://www.linkedin.com/in/aryan-bhanot-609650245/
 - GitHub: https://github.com/aryanbhanot05
 

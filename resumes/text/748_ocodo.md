@@ -1,4 +1,4 @@
-Singapore - [[email redacted]](mailto:[email redacted]) - [phone redacted] - skype: jasonm23
+Singapore -  -  - skype: jasonm23
 
 # Online
 

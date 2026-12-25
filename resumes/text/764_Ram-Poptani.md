@@ -1,6 +1,6 @@
 # RAM POPTANI | SOFTWARE DEVELOPER
 
-**Mumbai** | [phone redacted] | [email redacted] | LinkedIn | GitHub
+**Mumbai** | LinkedIn | GitHub
 
 ---
 

@@ -1,6 +1,6 @@
 # HANZLA AHMAD
 **Full-Stack & Systems Software Engineer**  
-Lahore, Pakistan | [phone redacted] | [email redacted]  
+Lahore, Pakistan
 [Portfolio: hanzlaahmad.com](https://hanzlaahmad.com) | [LinkedIn: linkedin.com/in/hanzlaahmadcheema](https://linkedin.com/in/hanzlaahmadcheema) | [GitHub: github.com/hanzlaahmadcheema](https://github.com/hanzlaahmadcheema)
 
 ---

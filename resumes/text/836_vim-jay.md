@@ -1,6 +1,6 @@
 # Vijaysurya Mandala
 
-[phone redacted] · [email redacted] · [linkedin.com/in/mandalavijaysurya](https://linkedin.com/in/mandalavijaysurya) · Hyderabad, India
+[linkedin.com/in/mandalavijaysurya](https://linkedin.com/in/mandalavijaysurya) · Hyderabad, India
 
 ---
 

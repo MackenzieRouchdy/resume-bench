@@ -2,7 +2,6 @@
 
 **Software Engineer**  
 Bangpli, Samut Prakarn  
-📧 [email redacted] | 📞 [phone redacted]  
 Portfolio: [punyaphat-portfolio.vercel.app](https://punyaphat-portfolio.vercel.app/) | GitHub: [punyaphatsura](https://github.com/punyaphatsura) | LinkedIn: [Punyaphat Surakiatkamjorn](https://www.linkedin.com/in/punyaphat-surakiatkamjorn-91a1842a2/)
 
 ## Summary

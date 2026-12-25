@@ -1,6 +1,6 @@
 # SARAH OLSON
 **Software Developer**
-Seattle, WA | [phone redacted] | [email redacted]
+Seattle, WA
 lynnx.dev | github.com/sarahlynnx
 
 ---

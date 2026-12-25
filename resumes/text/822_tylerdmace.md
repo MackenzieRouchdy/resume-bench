@@ -1,5 +1,5 @@
 # Tyler Mace - Curriculum Vitae
-##### Salt Lake City, UT | [phone redacted] | [email redacted]
+##### Salt Lake City, UT
 
 ## Current
 Exploring new opportunities. Currently interested in the areas of AI, blockchains, computational biology & bioinformatics, and complex systems engineering.

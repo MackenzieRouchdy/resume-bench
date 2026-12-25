@@ -1,6 +1,6 @@
 # SIBA PRASAD BEHERA
 **Full Stack Developer | MERN Stack & React Native**  
-Bhubaneswar, Odisha, India • [phone redacted] • [email redacted]  
+Bhubaneswar, Odisha, India
 [LinkedIn](https://www.linkedin.com/in/siba-pb) • [GitHub](https://github.com/SPBehera)
 
 ---

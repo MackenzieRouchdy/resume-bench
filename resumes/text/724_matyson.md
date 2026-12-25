@@ -1,6 +1,6 @@
 # Matheus Luís Bernardi
 
-Malmö, Sweden | [phone redacted] | [phone redacted] | [email redacted]  
+Malmö, Sweden
 [Portfolio](http://matyson.vercel.app) | [GitHub](https://github.com/matyson) | [LinkedIn](https://www.linkedin.com/in/matheus-bernardi)
 
 ## Professional Experience

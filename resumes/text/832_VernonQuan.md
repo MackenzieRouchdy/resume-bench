@@ -2,8 +2,6 @@
 
 ## Contact
 
-- Phone: "[redacted]"
-- Email: [email redacted]
 - GitHub: github.com/vernonquan
 - LinkedIn: linkedin.com/in/vernonquan
 

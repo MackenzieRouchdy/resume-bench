@@ -2,8 +2,6 @@
 
 **Full Stack Developer · React · Node.js · PostgreSQL · REST APIs**
 
--   📞 [phone redacted]
--   ✉️ [email redacted]
 -   🌐 https://almostalok.tech
 -   💻 https://github.com/almostalok
 -   🔗 https://linkedin.com/in/almostalok

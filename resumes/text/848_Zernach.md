@@ -4,7 +4,7 @@
 
 ### Agentic Infrastructure + Product Engineering
 
-[<em>Portfolio: </em>](<https://ryan.zernach.com>)[<strong>Ryan.Zernach.com</strong>](<https://ryan.zernach.com>) • <em> Email: </em><em>[email redacted]</em> • [<em>LinkedIn </em>](<https://linkedin.com/in/zernach/>)<em>• </em>[<em>GitHub</em>](<https://github.com/zernach>)<em> • Remote • FinTech + Healthcare</em>
+[<em>Portfolio: </em>](<https://ryan.zernach.com>)[<strong>Ryan.Zernach.com</strong>](<https://ryan.zernach.com>) • <em> Email: </em> • [<em>LinkedIn </em>](<https://linkedin.com/in/zernach/>)<em>• </em>[<em>GitHub</em>](<https://github.com/zernach>)<em> • Remote • FinTech + Healthcare</em>
 ## HIGHLIGHTS
 
 - [Distributed systems engineer with 10+ years in Payments, Agents, Mobile Apps, Websites, DevOps + MLOps Systems](<https://ryan.zernach.com/portfolio>)

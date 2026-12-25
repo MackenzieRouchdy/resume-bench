@@ -1,9 +1,6 @@
 # Aaron K. Clark
 
-[(571) · 297 · 5406](tel:[phone redacted])  
-<[email redacted]>
-
-[address redacted] MINDEN, NE  
+ MINDEN, NE
 [linkedin.com/in/aaronkclark](https://linkedin.com/in/aaronkclark)  
 [github.com/CryptoJones](https://github.com/CryptoJones)
 

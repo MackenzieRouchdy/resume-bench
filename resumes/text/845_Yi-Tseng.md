@@ -1,7 +1,6 @@
 # Yi Tseng
 
 ```
-Email: [email redacted]
 LinkedIn: https://www.linkedin.com/in/yi-tseng/
 Medium: https://medium.com/@a86487817
 ```

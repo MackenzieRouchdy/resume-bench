@@ -8,8 +8,6 @@
 ## Contact
 
 - **Name:** Abdullah Khalid
-- **Phone:** [phone redacted] (Mobile)
-- **Email:** [email redacted]
 - **LinkedIn:** https://www.linkedin.com/in/abdullah-khalid-823790284/
 - **GitHub:** https://github.com/abdulah-0
 - **Location:** Rawalpindi, Pakistan (Work)

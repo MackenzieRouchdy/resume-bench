@@ -1,7 +1,7 @@
 # Julio César Gómez González
 
 **Software Engineer | Game Developer | AI-Augmented Developer**  
-[[email redacted]](mailto:[email redacted]) | +52 [phone redacted]  
++52
 [Linkedin: /in/JulioGmz89](https://www.linkedin.com/in/JulioGmz89) | [Github: JulioGmz89](https://github.com/JulioGmz89)
 
 ## TECHNICAL SKILLS

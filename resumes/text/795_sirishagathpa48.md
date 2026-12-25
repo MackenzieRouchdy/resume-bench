@@ -2,8 +2,6 @@
 
 # Sirisha Gathpa
 
-*Email:* [email redacted]  
-*Phone:* [phone redacted]  
 *LinkedIn:*(https://www.linkedin.com/in/sirishagathpa48/)  
 *GitHub:* (https://github.com/sirishagathpa48/)
 

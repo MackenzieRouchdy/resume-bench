@@ -79,7 +79,6 @@ B.Sc. in Computer Science, [University], Lima, Peru                    2021–20
   Thesis: "[Title]" — Advisor: Prof. [Name]
   Relevant coursework: Machine Learning, Distributed Systems, Numerical Methods
 
-
 RESEARCH EXPERIENCE
 
 Undergraduate Researcher, [Lab], [University]                     2025–2026
@@ -87,14 +86,12 @@ Undergraduate Researcher, [Lab], [University]                     2025–2026
   against [baseline] on [dataset, size]. Achieved [metric], a [X]%
   improvement over the baseline. Code and experiment logs: [repo link].
 
-
 TECHNICAL EXPERIENCE
 
 Software Engineer, [Company]                                      2024–2026
   Built and profiled [system] serving [scale]. Reduced p99 latency from
   [X] to [Y] through [specific technique]. Designed the benchmarking
   harness used to validate the change.
-
 
 SCIENTIFIC SOFTWARE
 

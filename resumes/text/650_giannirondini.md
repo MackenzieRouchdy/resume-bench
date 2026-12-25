@@ -2,7 +2,7 @@
 
 **Principal Engineer · Solution Architect · AI Platform & Developer Experience**
 
-📧 [email redacted] · 🌍 Italian Nationality · 🔗 [github.com/giannirondini](https://github.com/giannirondini)
+🌍 Italian Nationality · 🔗 [github.com/giannirondini](https://github.com/giannirondini)
 
 ---
 

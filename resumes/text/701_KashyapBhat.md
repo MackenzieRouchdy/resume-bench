@@ -1,6 +1,6 @@
 # Hi, I'm Kashyap Bhanu Das 👋
 
- [LinkedIn](https://linkedin.com/in/kashyapdas/) | 📍 HSR Layout, Bengaluru | [[email redacted]](mailto:[email redacted]) | 
+ [LinkedIn](https://linkedin.com/in/kashyapdas/) | 📍 HSR Layout, Bengaluru
 
 ---
 

@@ -1,6 +1,6 @@
 # Adam McNeil
 
-St. Louis, Missouri · [github.com/adamMcneil](https://github.com/adamMcneil) · [phone redacted] · [[email redacted]](mailto:[email redacted])
+St. Louis, Missouri · [github.com/adamMcneil](https://github.com/adamMcneil)
 
 ## Profile
 

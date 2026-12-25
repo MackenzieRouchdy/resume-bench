@@ -1,6 +1,6 @@
 # **Adam Grady**	Senior Software Engineer
 
-[[phone redacted]](tel:[phone redacted]) | [[email redacted]](mailto:[email redacted]) | [linkedin.com/in/adam-grady](http://linkedin.com/in/adam-grady) | [github.com/BlueFrog130](http://github.com/BlueFrog130) | [adamgrady.dev](https://adamgrady.dev)
+[linkedin.com/in/adam-grady](http://linkedin.com/in/adam-grady) | [github.com/BlueFrog130](http://github.com/BlueFrog130) | [adamgrady.dev](https://adamgrady.dev)
 React, TypeScript & . NET Specialist with 6+ Years Building Production Web Applications
 Sioux Falls, SD
 

@@ -1,6 +1,6 @@
 # Michael Borck
 
-Perth, WA · [email redacted] · [phone redacted]  
+Perth, WA
 https://linkedin.com/in/michaelborck · https://github.com/michael-borck · https://borck.dev · https://borck.education
 
 ## Summary

@@ -3,7 +3,7 @@
 **Full-Stack Software Engineer**  
 Addis Ababa, Ethiopia
 
-[Email](mailto:[email redacted]) · [LinkedIn](https://www.linkedin.com/in/eyob-derese-asefa-132157278/) · [GitHub](https://github.com/eyobderese)
+[LinkedIn](https://www.linkedin.com/in/eyob-derese-asefa-132157278/) · [GitHub](https://github.com/eyobderese)
 
 ## Professional summary
 

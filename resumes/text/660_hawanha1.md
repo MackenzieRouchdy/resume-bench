@@ -1,6 +1,6 @@
 # Muhammad Hamza
 
-Lahore, Pakistan | [email redacted] | [phone redacted]
+Lahore, Pakistan
 LinkedIn: https://www.linkedin.com/in/hawanha1 | Portfolio: https://muhammad-hamza.me/
 
 ## Professional Summary

@@ -2,7 +2,7 @@
 
 **Software Engineer · React & Node.js · AI Agents & Automation**
 
-Bergara, Gipuzkoa, Basque Country (Spain) | [email redacted] | [phone redacted] | github.com/mounirb-dev | portfolio-ten-tawny-98.vercel.app
+Bergara, Gipuzkoa, Basque Country (Spain) | github.com/mounirb-dev | portfolio-ten-tawny-98.vercel.app
 
 ## Profile
 

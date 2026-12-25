@@ -1,6 +1,6 @@
 # Krrish Mahar
 
-**Email:** [[email redacted]](mailto:[email redacted]) | **Phone:** [phone redacted] | **Location:** Mumbai, India  
+**Location:** Mumbai, India
 **GitHub:** [github.com/krrishmahar](https://github.com/krrishmahar) | **LinkedIn:** [linkedin.com/in/krrishmahar](https://linkedin.com/in/krrishmahar)  
 **Education:** Bachelor in Computer Engineering, Mumbai University (2023 – 2027) | **CGPA:** 7.77
 

@@ -112,7 +112,7 @@ Looking for a **remote-first** role where I can:
 
 ## 📬 Contact
 
-- ✉️ Email: [email redacted]  
+- ✉️ Email:
 - 🐦 Twitter/X: [@flyscott424039](https://x.com/flyscott424039)  
 - 🌐 Facebook: [facebook.com/share/19Ch4HpQJA](https://www.facebook.com/share/19Ch4HpQJA/?mibextid=qi2Omg)  
 - 🔗 GitHub: [github.com/scottfly189](https://github.com/scottfly189)

@@ -1,6 +1,5 @@
 # Anshul Kumar
 **Full Stack & Distributed Systems Engineer**  
-📞 [phone redacted] | 📧 [[email redacted]](mailto:[email redacted])  
 🌐 [LinkedIn](https://linkedin.com/in/anshulkumar07) | 🐙 [GitHub](https://github.com/anshullakra007) | 🏆 [Codeforces](https://codeforces.com/profile/anshullakra8)
 
 ---
@@ -89,8 +88,6 @@
 ### 9. **[CodeLens AI](https://github.com/anshullakra007/codelens-ai)** | [Live Demo](https://codelens-ai-ixqc.onrender.com/)
 *Python, FastAPI, React.js, Google Gemini Flash, Docker*
 - Built an automated, hyper-optimized code review agent that audits code snippets for time and space complexity bottlenecks, catches bugs, and generates refactored solutions.
-
-
 
 ---
 

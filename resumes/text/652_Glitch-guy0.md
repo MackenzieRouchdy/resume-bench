@@ -51,8 +51,6 @@ Ship a working AI agent in 30 minutes with full type safety, memory management, 
 
 | Platform | Link |
 |---|---|
-| Email | [email redacted] |
-| Phone | [phone redacted] |
 | GitHub | github.com/Glitch-guy0 |
 | Blog | glitch-guy0.github.io/blog |
 | Location | Bangalore, India |
@@ -142,8 +140,6 @@ Currently accepting freelance/contract AI and backend engineering projects. Open
 
 ## 9. Contact
 
-**Email:** [email redacted]
-**Phone:** [phone redacted]
 **Location:** Bangalore, India (open to remote work)
 
 **Contact Form Fields:** Name, Email, Message

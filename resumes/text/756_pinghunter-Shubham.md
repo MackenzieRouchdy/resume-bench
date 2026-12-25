@@ -2,8 +2,6 @@
 
 ## Contact
 - Location: West Bengal, India
-- Email: [email redacted]
-- Phone: "[redacted]"
 - LinkedIn: linkedin.com/in/shubham-singh
 - GitHub: github.com/Shubhamking201
 

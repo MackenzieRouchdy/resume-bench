@@ -1,7 +1,7 @@
 # HARSH HIRAWAT
 **AI Engineer & Full-Stack Developer**
 
-[[email redacted]](mailto:[email redacted]) | [[phone redacted]](tel:[phone redacted]) | [greenhacker.in](https://greenhacker.in) | [github.com/GreenHacker420](https://github.com/GreenHacker420)
+[greenhacker.in](https://greenhacker.in) | [github.com/GreenHacker420](https://github.com/GreenHacker420)
 
 ---
 

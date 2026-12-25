@@ -1,7 +1,7 @@
 # Manikanta Gopi
 **Software Engineer II | Cloud Architecture & DevOps Specialist**
 
-📧 [email redacted] | 🔗 [GitHub](https://github.com/ItsManikantaGopi) | 💼 [LinkedIn](https://linkedin.com/in/manikanta-gopi-549163190) | 📍 India (IST)
+🔗 [GitHub](https://github.com/ItsManikantaGopi) | 💼 [LinkedIn](https://linkedin.com/in/manikanta-gopi-549163190) | 📍 India (IST)
 
 ---
 

@@ -1,7 +1,7 @@
 # Ramin FARAJPOUR CAMI
 **Software Engineer**
 
-[linkedin.com/in/raminfp](https://www.linkedin.com/in/raminfp) | [github.com/raminfp](https://github.com/raminfp) | [email redacted]
+[linkedin.com/in/raminfp](https://www.linkedin.com/in/raminfp) | [github.com/raminfp](https://github.com/raminfp)
 
 ## Summary
 Software Engineer with 8+ years of experience specializing in systems programming, web development, and security research. Expert in designing scalable distributed systems and open-source security. Known for fostering collaboration and delivering high-impact solutions through innovative problem-solving and technical leadership.
