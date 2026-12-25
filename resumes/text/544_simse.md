@@ -1,6 +1,6 @@
 # Simon Sorensen
 
-London, UK | [simse@simse.io](mailto:simse@simse.io) | <https://simse.io/>
+London, UK | <https://simse.io/>
 
 - **LinkedIn**: simse
 - **GitHub**: simse

@@ -10,7 +10,6 @@ Passionate technology professional with over a decade of experience in software 
 
 ## Open Source Projects
 
-
 - [PySdfScad](https://github.com/traverseda/PySdfScad)
 
 A sophisticated project that compiles the OpenSCAD programming language into Python, providing seamless integration with proper tracebacks. This project also includes a QT-based graphical user interface (GUI) for enhanced usability. Although still in development, PySdfScad showcases advanced programming techniques and cross-language compilation capabilities.

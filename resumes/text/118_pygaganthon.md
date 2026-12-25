@@ -1,6 +1,6 @@
 # Gagandeep Singh Jossan
 
-Seattle, WA | gagan1994508@gmail.com | (214) 984-6527 | [linkedin.com/in/gagansingh508](https://linkedin.com/in/gagansingh508)
+Seattle, WA | [linkedin.com/in/gagansingh508](https://linkedin.com/in/gagansingh508)
 
 ## Summary
 

@@ -3,7 +3,7 @@
   "basics": {
     "name": "Izaac Zavaleta",
     "label": "Staff QA Engineer",
-    "email": "izaac@linux.com",
+    "email": "[email redacted]",
     "url": "https://www.izaac.me",
     "summary": "Staff QA Engineer with a decade-plus of hands-on ownership of quality for Kubernetes and Rancher-based enterprise platforms. Designs end-to-end automation architectures (Playwright, Cypress, Node.js, Python) that hold up across multi-version release trains, builds CI/CD quality gates that catch regressions before they ship, and drives performance and systems-level validation from HTTP layer down to OS syscalls. Comfortable leading test strategy, framework design, and release regression for distributed, multi-tier applications on Linux.",
     "location": {

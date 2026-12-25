@@ -1,6 +1,6 @@
 # Arjun Parasuram Prasad
 
-[ap9334@nyu.edu](mailto:ap9334@nyu.edu) | +1-914-336-0944 | <https://prasadboi.github.io> | New York, US
+<https://prasadboi.github.io> | New York, US
 
 - **LinkedIn**: [arjun-p-prasad](https://linkedin.com/in/arjun-p-prasad)
 - **GitHub**: [prasadboi](https://github.com/prasadboi)

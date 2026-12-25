@@ -2,7 +2,7 @@
 
 **Software Engineer**
 
-[mtkocak@gmail.com](mailto:mtkocak@gmail.com) | +42(077) 525-9871 | Prague
+Prague
 
 - **Mutlu Kocak**: [http://mtkocak.net](http://mtkocak.net)
 

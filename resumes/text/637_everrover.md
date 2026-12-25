@@ -6,7 +6,7 @@ on delivering scalable, low-latency and event-driven software solutions.
 
 On a personal front, I'm interested in all facets of computer science, especially in cybersecurity, application-development and system design. And I work consistently to keep learning and improving my skills and gain appropriate knowledge in these areas.
 
-Email📧:: deyol.abhishek@gmail.com | Phone📱:: +91 8130867503 | Location📍:: New Delhi, India
+Location📍:: New Delhi, India
 
 ---
 
@@ -33,7 +33,6 @@ Email📧:: deyol.abhishek@gmail.com | Phone📱:: +91 8130867503 | Location📍
 - <u>**Tools:**</u> Axios, Debezium, S3, Cloud Functions
 - <u>**Frontend programming:**</u> **JavaScript, NextJS, HTML/HTML5, CSS, Sass/SCSS, Bulma, Materialize, TailwindCSS, Bootstrap**
 - <u>**Deep-learning tools:**</u> Keras, PyTorch, Anaconda and major data manipulation libraries, SciKit Learn, OpenCV
-
 
 ### *Cybersecurity*
 

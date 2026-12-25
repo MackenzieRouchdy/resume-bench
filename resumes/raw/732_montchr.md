@@ -5,7 +5,7 @@ title: Résumé
 
 # Chris Montgomery
 ## Software Developer
-[chris@cdom.io](mailto:chris@cdom.io)
+[[email redacted]](mailto:[email redacted])
 https://github.com/montchr
 
 ### Experience

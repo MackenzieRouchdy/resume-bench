@@ -2,7 +2,7 @@
 
 www.ragtagthrone.com
 
-ragtagthrone@gmail.com | github.com/garretthogan | linkedin.com/in/garretthogandev
+github.com/garretthogan | linkedin.com/in/garretthogandev
 
 Passionate software engineer and problem solver with more than 10 years of experience building internal tools, dashboards, workflow systems, creative design software, and browser based interactive apps. Strong front end background across JavaScript, React, Vue, Angular, Three.js, and WebGL with experience planning and shipping ambiguous products.
 

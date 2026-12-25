@@ -2,7 +2,7 @@
 
 I build software
 
-(608) 774-1120 | [eric@eric-fritz.com](mailto:eric@eric-fritz.com?subject=Resume) | additional resume details at [eric-fritz.com](https://eric-fritz.com)
+additional resume details at [eric-fritz.com](https://eric-fritz.com)
 
 Staff software engineer with over 8 years of professional experience and over 10 years of experience researching and creating developer tools. Focusing on compounding the ability of fellow engineers.
 

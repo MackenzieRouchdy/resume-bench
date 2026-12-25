@@ -1,6 +1,6 @@
 # Saksham Gurbhele
 
-**Dublin, Ireland** | **sakshamm@duck.com** | **+353 89 9681625** | **github.com/sakshamgurbhele**
+**Dublin, Ireland** | **github.com/sakshamgurbhele**
 
 ---
 

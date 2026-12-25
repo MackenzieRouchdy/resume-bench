@@ -2,8 +2,8 @@
 
 **Junior Software Engineer · Python · Backend · DevOps · Security**
 
-* **Phone:** +8801316014105
-* **Email:** [myself.walid@gmail.com](mailto:myself.walid@gmail.com)
+* **Phone:** [phone redacted]
+* **Email:** [[email redacted]](mailto:[email redacted])
 * **Location:** Mirpur 10, Dhaka – 1205
 * **Profiles:** [LinkedIn](https://www.linkedin.com/in/shrekbytes) | [GitHub](https://github.com/shrekbytes) | [Portfolio Website](https://shrekbytes.me)
 

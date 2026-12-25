@@ -2,10 +2,7 @@
 
 Sun S. D. Tan
 
-+33 621 024 173
-sunix@sunix.org
 [@__sunix_](https://x.com/__sunix_)
-
 
 ## Experience
 
@@ -145,7 +142,6 @@ sunix@sunix.org
   - Helped set up and manage the venue, ensuring a smooth experience for speakers and participants.
   - Provided on-site support during the event, resolving issues and facilitating communication between organizers and attendees.
 
-
 ## Conferences & Talks
 
 ### Keynote
@@ -220,7 +216,6 @@ Talks under this track:
 - **RivieraDev 2023**
   - Je brasse ma bière dans ma cuisine
 
-
 ## Publications, Podcasts & Media
 
 ### Magazine Articles
@@ -246,7 +241,6 @@ Talks under this track:
   - *Java, JKube et Quarkus : l'interview de Sun Tan*  
   - Discussion on Java cloud-native development, Kubernetes tooling with JKube,
     and modern Java frameworks such as Quarkus.
-
 
 ## Education
 - **Master in Engineering - Computer Science and Networks** (2001 - 2004) - Université de Marne-la-Vallée

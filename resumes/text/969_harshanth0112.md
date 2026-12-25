@@ -2,7 +2,7 @@
 
 **AWS Cloud Computing | AI Engineer | Python Full Stack Developer | Computer Vision**
 
-+91-9842584621 | harshanthr064@gmail.com | [LinkedIn](https://www.linkedin.com/in/harshanth0112h) | [GitHub](https://github.com/harshanth0112) | [Portfolio](https://harshanth0112.github.io/portfolio/)
+[LinkedIn](https://www.linkedin.com/in/harshanth0112h) | [GitHub](https://github.com/harshanth0112) | [Portfolio](https://harshanth0112.github.io/portfolio/)
 
 ## Professional Objective
 

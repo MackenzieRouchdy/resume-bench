@@ -2,7 +2,7 @@
 
 **Software Engineer & Technology Leader**
 
-[hello@ryanjensen.dev](mailto:hello@ryanjensen.dev) | <https://ryanjensen.dev> | West Des Moines, IA, US
+<https://ryanjensen.dev> | West Des Moines, IA, US
 
 - **GitHub**: [rjrjensen](https://github.com/rjrjensen)
 - **LinkedIn**: [rjrjensen](https://www.linkedin.com/in/rjrjensen/)

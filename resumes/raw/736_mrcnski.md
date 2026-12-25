@@ -6,7 +6,7 @@ last-updated: "Jan 2025"
 
 # Marcin Swieczkowski - Sr Software Developer
 
-- Kansas City, MO **/** +1 (516) 329-8753 **/** [marcin@realemail.net](mailto:marcin@realemail.net)
+- Kansas City, MO **/** +1 [phone redacted] **/** [[email redacted]](mailto:[email redacted])
 - [github.com/mrcnski](https://github.com/mrcnski) **/**
   [gitlab.com/mrcnski](https://gitlab.com/mrcnski) **/**
   [linkedin.com/in/mrcnski](https://linkedin.com/in/mrcnski) **/**

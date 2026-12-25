@@ -48,7 +48,7 @@ Upon request, your files will be deleted from the repository and purged from git
 
 ## Structure
 
-- `resumes/raw/` — Original source files as published by each engineer. `001`–`1000` are exact copies; from `1001` on, email addresses, phone numbers and street addresses are redacted
+- `resumes/raw/` — Original source files as published by each engineer. unchanged except that email addresses, phone numbers, street addresses and birth dates are redacted
 - `resumes/text/` — Clean GitHub Flavored Markdown (`.md`) versions of all 1,704 CVs, formatted to render properly in any Markdown viewer while preserving all content
 - `manifest.json` — Structured index mapping each CV ID to its source repository, public URL, raw file, Markdown file, character count, SHA-256 hash, seniority `level`, engineering `tracks`, estimated `years_experience`, top `skills`, `detected_roles`, and `region` (`north_america`, `other` or `unknown`)
 
@@ -114,3 +114,5 @@ Estimated from the places named in each CV.
 ### Collecting More
 
 `scripts/collect_early_career.py` searches GitHub and writes redacted candidates to `candidates/` (git-ignored) for review. `scripts/import_candidates.py` then converts, checks and tags them, and adds them to the dataset. Both explain their options at the top of the file.
+
+`scripts/redact_cvs.py` redacts contact details in CVs that are already in the dataset. Run it with `--check` to list files that still need it.

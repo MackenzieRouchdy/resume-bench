@@ -2,7 +2,7 @@
 
 **Java Developer | Backend Developer (Spring Boot)**
 
-Siwan, Bihar | +91-9234957966 | khustarhussain8@gmail.com | [GitHub](https://github.com/khustar04) | [LinkedIn](https://linkedin.com/in/khustarhussain04/)
+Siwan, Bihar | [GitHub](https://github.com/khustar04) | [LinkedIn](https://linkedin.com/in/khustarhussain04/)
 
 ## Summary
 

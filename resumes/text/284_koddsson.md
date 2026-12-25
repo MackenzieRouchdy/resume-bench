@@ -2,7 +2,7 @@
 
 **Software Developer**
 
-[cv@koddsson.com](mailto:cv@koddsson.com) | <http://koddsson.com> | Amsterdam, NL
+<http://koddsson.com> | Amsterdam, NL
 
 - **Github**: [koddsson](https://github.com/koddsson)
 

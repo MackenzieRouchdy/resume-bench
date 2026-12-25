@@ -1,6 +1,6 @@
 # Daniël Wykerd
 
-Johannesburg, South Africa | [daniel@wykerd.dev](mailto:daniel@wykerd.dev) | <https://wykerd.dev>
+Johannesburg, South Africa | <https://wykerd.dev>
 
 - **LinkedIn**: wykerd
 - **GitHub**: Wykerd

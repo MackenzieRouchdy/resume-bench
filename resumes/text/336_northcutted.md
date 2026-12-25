@@ -2,7 +2,7 @@
 
 **Lead Software Engineer | Platform Engineering | Containers | Software Supply Chain Security**
 
-[northcutted@gmail.com](mailto:northcutted@gmail.com) | +1 (618) 541-8770 | <https://resume.northcutt.dev> | Charleston, Illinois, US
+<https://resume.northcutt.dev> | Charleston, Illinois, US
 
 - **LinkedIn**: [https://www.linkedin.com/in/edward-northcutt-b06386101/](https://www.linkedin.com/in/edward-northcutt-b06386101/)
 - **GitHub**: [northcutted](https://github.com/northcutted)

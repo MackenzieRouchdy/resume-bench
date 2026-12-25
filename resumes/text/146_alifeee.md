@@ -2,7 +2,7 @@
 
 **Software Engineer & Web Designer**
 
-[alfie@alfierenn.dev](mailto:alfie@alfierenn.dev) | <https://alfierenn.dev/> | Sheffield, UK
+<https://alfierenn.dev/> | Sheffield, UK
 
 - **Blog**: [https://blog.alifeee.co.uk](https://blog.alifeee.co.uk)
 - **Website**: [https://alifeee.co.uk](https://alifeee.co.uk)

@@ -2,7 +2,7 @@
 
 **Senior Software Engineer**
 
-[hire-me@iosifv.com](mailto:hire-me@iosifv.com) | (+44) 759 713 7739 | <https://iosifv.com> | London, UK
+<https://iosifv.com> | London, UK
 
 - **github**: [Github: iosifv](https://github.com/iosifv)
 - **linkedin**: [LinkedIn: iosifv](https://www.linkedin.com/in/iosifv/)

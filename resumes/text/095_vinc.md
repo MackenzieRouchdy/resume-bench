@@ -2,7 +2,7 @@
 
 **Software Engineer**
 
-[contact@vincentollivier.com](mailto:contact@vincentollivier.com) | <https://vincentollivier.com> | Paimpol, Bretagne, FR
+<https://vincentollivier.com> | Paimpol, Bretagne, FR
 
 - **GitHub**: [vinc](https://github.com/vinc)
 - **Twitter**: [vinc686](https://twitter.com/vinc686)

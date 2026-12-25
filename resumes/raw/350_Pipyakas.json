@@ -3,12 +3,12 @@
     "basics": {
         "name": "Nguyen Ngoc Quy",
         "label": "Software Engineer | C++ Systems, AI Infrastructure & Backend Tooling",
-        "email": "pipyakas@gmail.com",
-        "phone": "+84 918 211 296",
+        "email": "[email redacted]",
+        "phone": "[redacted]",
         "url": "https://quynn.dev",
         "summary": "Software Engineer with 5+ years of experience in high-performance C++ systems, backend tooling, and local AI infrastructure. Specialized in containerized vLLM serving, agentic routing gateways, tool-calling workflows, and large-scale server stress testing. Proven track record of optimizing latency, concurrency, and developer productivity across distributed teams.",
         "location": {
-            "address": "Hanoi, Vietnam"
+            "address": "[redacted]"
         }
     },
     "work": [

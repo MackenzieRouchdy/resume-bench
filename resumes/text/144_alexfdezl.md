@@ -2,7 +2,7 @@
 
 **Software Engineer and Full stack developer**
 
-[alexfdezl99@gmail.com](mailto:alexfdezl99@gmail.com) | Barcelona, Spain, ES
+Barcelona, Spain, ES
 
 ## Experience
 

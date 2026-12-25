@@ -1,6 +1,6 @@
 # Andrew Wu
 
-[andrewwuca@gmail.com](mailto:andrewwuca@gmail.com) | +1-647-451-7652 | <https://www.andrewwu.ca/>
+<https://www.andrewwu.ca/>
 
 - **GitHub**: andrewwu13
 - **LinkedIn**: andrew-wu13

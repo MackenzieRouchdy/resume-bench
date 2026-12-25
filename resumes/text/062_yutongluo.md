@@ -2,7 +2,7 @@
 
 **Senior Software Engineer**
 
-[yutong@yutongluo.com](mailto:yutong@yutongluo.com) | (206) 472-9699 | <https://www.yutongluo.com>
+<https://www.yutongluo.com>
 
 ## Summary
 

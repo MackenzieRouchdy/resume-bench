@@ -2,7 +2,7 @@
 
 **Platform/DevOps Engineer**
 
-[vitormuzzi@gmail.com](mailto:vitormuzzi@gmail.com) | <https://vitormuzzi.dev/>
+<https://vitormuzzi.dev/>
 
 - **LinkedIn**: [vitormuzzi](https://linkedin.com/in/vitormuzzi)
 

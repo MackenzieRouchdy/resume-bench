@@ -2,7 +2,7 @@ __JIS MON E S__
 
 Lead Software Engineer 
 
-Calicut, Kerala, India | \+91 85479 83028 | [tojis\.sunny@gmail\.com](mailto:tojis.sunny@gmail.com)  
+Calicut, Kerala, India | [phone redacted] | [[email redacted]](mailto:[email redacted])  
 
 LinkedIn: [linkedin\.com/in/jis\-sunny\-28241815a](http://linkedin.com/in/jis-sunny-28241815a) | GitHub: [github\.com/jissunny](http://github.com/jissunny) |
 

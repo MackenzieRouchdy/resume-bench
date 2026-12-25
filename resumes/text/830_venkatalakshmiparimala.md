@@ -1,6 +1,6 @@
 # Venkata Lakshmi Parimala Pasupuleti
 
-venkatalakshmiparimala@gmail.com | +1-703-261-5410 | Fairfax, Virginia 22030
+Fairfax, Virginia
 [LinkedIn](https://www.linkedin.com/in/venkata-lakshmi-parimala) | [GitHub](https://github.com/venkatalakshmiparimala) | [Portfolio](https://venkatalakshmiparimala.github.io/Portfolio/about.html)
 
 ---

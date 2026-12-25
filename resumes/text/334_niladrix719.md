@@ -2,7 +2,7 @@
 
 **Software Developer**
 
-[niladrix719@gmail.com](mailto:niladrix719@gmail.com) | +91 7001 599 126 | <https://johndoe.dev> | Kolkata, India, IN
+<https://johndoe.dev> | Kolkata, India, IN
 
 - **LinkedIn**: [niladri-adhikary](https://www.linkedin.com/in/niladri-adhikary-932872221/)
 - **X**: [niladrix719](https://x.com/niladrix719)

@@ -1,6 +1,6 @@
 # Houssem Menhour
 
-00210 Helsinki, Finland | [husmen93@gmail.com](mailto:husmen93@gmail.com) | +358 46 xxx xxxx | <https://husmen.xyz>
+00210 Helsinki, Finland | <https://husmen.xyz>
 
 - **LinkedIn**: husmen
 - **GitHub**: husmen

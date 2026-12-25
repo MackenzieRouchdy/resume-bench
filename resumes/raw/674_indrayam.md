@@ -5,8 +5,8 @@
 Staff Software Engineer, Solutions Architect, DevOps, AI-Pilled
 
 - Austin, TX
-- (408) 597-7614
-- anand.sharma@gmail.com
+- [phone redacted]
+- [email redacted]
 - [LinkedIn](https://www.linkedin.com/in/indrayam/)
 
 ## Summary

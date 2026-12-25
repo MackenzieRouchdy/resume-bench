@@ -2,7 +2,7 @@
 
 **Software Engineer - Passionate about technology - Team worker - Always available for a chat - Love sports, coffee, music and food**
 
-[me@fernandoarteaga.dev](mailto:me@fernandoarteaga.dev) | <https://fernandoarteaga.dev> | Quebec, CA
+<https://fernandoarteaga.dev> | Quebec, CA
 
 ## Summary
 

@@ -1,7 +1,5 @@
 # Tyler Weaver
 
-[maybe@tylerjw.dev](mailto:maybe@tylerjw.dev) | +13039035681
-
 - **GitHub**: tylerjw
 - **LinkedIn**: tyler-weaver-b504626
 

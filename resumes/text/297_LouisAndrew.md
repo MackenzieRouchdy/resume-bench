@@ -2,7 +2,7 @@
 
 **Software Engineer**
 
-[louisandrew3@gmail.com](mailto:louisandrew3@gmail.com) | <https://louis-andrew.com> | Berlin
+<https://louis-andrew.com> | Berlin
 
 - **LinkedIn**: [https://www.linkedin.com/in/louis-andrew/](https://www.linkedin.com/in/louis-andrew/)
 - **GitHub**: [https://github.com/louisandrew](https://github.com/louisandrew)

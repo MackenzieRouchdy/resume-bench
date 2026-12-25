@@ -3,8 +3,8 @@
   "basics": {
     "name": "Gambhir Sharma",
     "label": "DevOps Engineer",
-    "email": "hey@gambhir.dev",
-    "phone": "+39 351 474 6445",
+    "email": "[email redacted]",
+    "phone": "[redacted]",
     "url": "https://gambhir.dev",
     "image": "public/me.png",
     "summary": "DevOps Engineer with hands-on experience building and deploying cloud-native applications on Kubernetes and AWS. Experienced in CI/CD automation, GitOps, infrastructure as code, observability, and DevSecOps using tools such as GitHub Actions, Helm, ArgoCD, Prometheus, Grafana, and Terraform. Strong software engineering background with TypeScript, Python, Go, and PostgreSQL, enabling automation and scalable infrastructure solutions. Also experienced with networking and 6G ISAC research.",

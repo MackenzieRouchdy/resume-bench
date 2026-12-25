@@ -2,7 +2,7 @@
 
 **SRE / DevOps / Platform Engineer**
 
-[mail@dppereyra.com](mailto:mail@dppereyra.com) | +63(917)874-8013 / +63(908)822-0122 | Las Pinas City, Metro Manila, PH
+Las Pinas City, Metro Manila, PH
 
 - **X**: [dptpereyra](https://x.com/dptpereyra)
 - **LinkedIn**: [dppereyra](https://www.linkedin.com/in/dppereyra)

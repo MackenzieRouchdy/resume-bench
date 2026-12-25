@@ -1,7 +1,5 @@
 # Kevin F.
 
-* Email: [me@kevinfiol.com](mailto:me@kevinfiol.com)
-* Phone: 802-753-0369
 * Location: Florida, USA
 * Homepage: [kevinfiol.com](https://www.kevinfiol.com)
 * Portfolio: [github.com/kevinfiol](https://www.github.com/kevinfiol)

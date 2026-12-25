@@ -1,9 +1,6 @@
 # Sunny Singh 
-sunnysingh.vpcoe@gmail.com
 
 sunnysingh.in
-
-(+91) 7070956760
 
 ## Professional Summary
 
@@ -40,7 +37,6 @@ sunnysingh.in
         Role Senior Software Developer
 
         Technology .NET Core 3.1, C#, Angular 8, WebAPI 2, TFS, VSCode, SqlServer, AZURE
-
 
     Project Title Attributor
 

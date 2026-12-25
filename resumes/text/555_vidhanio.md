@@ -2,7 +2,7 @@
 
 **Software Developer**
 
-[me@vidhan.io](mailto:me@vidhan.io) | vidhan.io
+vidhan.io
 
 - **GitHub**: [vidhanio](https://github.com/vidhanio)
 - **LinkedIn**: [/in/vidhanio](https://www.linkedin.com/in/vidhanio)

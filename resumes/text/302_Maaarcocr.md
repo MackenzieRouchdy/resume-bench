@@ -2,7 +2,7 @@
 
 **Software Maker**
 
-[marcoc.r@outlook.com](mailto:marcoc.r@outlook.com) | +447871218445 | <http://rudilosso.me> | London, UK
+<http://rudilosso.me> | London, UK
 
 - **Twitter**: [Maaarcocr](https://twitter.com/Maaarcocr)
 - **GitHub**: [Maaarcocr](https://github.com/Maaarcocr)

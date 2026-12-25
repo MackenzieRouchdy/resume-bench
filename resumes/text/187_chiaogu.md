@@ -2,7 +2,7 @@
 
 **Frontend Engineer**
 
-[chiaogu@gmail.com](mailto:chiaogu@gmail.com) | Seattle, WA, US
+Seattle, WA, US
 
 - **Github**: [chiaogu](https://github.com/chiaogu)
 - **LinkedIn**: [chiaogu](https://linkedin.com/in/chiaogu)

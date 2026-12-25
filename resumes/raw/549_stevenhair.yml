@@ -2,7 +2,7 @@ $schema: https://raw.githubusercontent.com/jsonresume/resume-schema/v1.0.0/schem
 basics:
   name: Steven Hair
   label: Software Engineering Manager
-  email: me@stevenhair.com
+  email: [email redacted]
   summary: >
     Accomplished software engineering leader passionate about building and guiding teams to success.
     With over ten years of hands-on experience, I excel in inspiring innovation, fostering collaboration, and driving meaningful change through the adoption of new technologies.

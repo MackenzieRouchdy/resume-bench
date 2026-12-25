@@ -2,7 +2,7 @@
 
 **Full-Stack Developer · SaaS Products · AI Integration**
 
-[alex.roventa94@gmail.com](mailto:alex.roventa94@gmail.com) | +40 746 629 827 | <https://alexandru-roventa.ro> | Satu Mare, RO
+<https://alexandru-roventa.ro> | Satu Mare, RO
 
 - **GitHub**: [Alcrro](https://github.com/Alcrro)
 - **LinkedIn**: [alexandru-roventa](https://www.linkedin.com/in/alexandru-roventa/)

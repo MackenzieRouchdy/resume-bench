@@ -2,7 +2,7 @@
 
 **Software Engineer**
 
-[marc.demierre@gmail.com](mailto:marc.demierre@gmail.com) | <https://www.marcdemierre.me> | Villars-sur-Glâne, Fribourg, CH
+<https://www.marcdemierre.me> | Villars-sur-Glâne, Fribourg, CH
 
 - **LinkedIn**: [marcdemierre](https://www.linkedin.com/in/marcdemierre/)
 - **GitHub**: [mdemierre](https://github.com/mdemierre)

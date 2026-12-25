@@ -2,7 +2,7 @@
 
 Backend, Cloud Infrastructure & Security Automation Software Engineer
 
-California (Open to Remote) | emiliano@emilianoaguilar.dev | [linkedin.com/in/emilianoaguilar](https://linkedin.com/in/emilianoaguilar) | [github.com/emilianoaguilardev](https://github.com/emilianoaguilardev) | [emilianoaguilar.dev](https://emilianoaguilar.dev)
+California (Open to Remote) | [linkedin.com/in/emilianoaguilar](https://linkedin.com/in/emilianoaguilar) | [github.com/emilianoaguilardev](https://github.com/emilianoaguilardev) | [emilianoaguilar.dev](https://emilianoaguilar.dev)
 
 ## Summary
 

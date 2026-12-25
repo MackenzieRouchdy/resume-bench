@@ -1,6 +1,6 @@
 # Adam McNeil
 
-St. Louis, Missouri · [github.com/adamMcneil](https://github.com/adamMcneil) · (636) 312-7281 · [adamwmcneil@gmail.com](mailto:adamwmcneil@gmail.com)
+St. Louis, Missouri · [github.com/adamMcneil](https://github.com/adamMcneil) · [phone redacted] · [[email redacted]](mailto:[email redacted])
 
 ## Profile
 

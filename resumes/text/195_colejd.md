@@ -2,7 +2,7 @@
 
 **Lead iOS Developer**
 
-[contact@jons.website](mailto:contact@jons.website) | 207-949-4265 | <https://jons.website> | Boston, MA
+<https://jons.website> | Boston, MA
 
 - **GitHub**: [GitHub](https://github.com/colejd)
 - **LinkedIn**: [LinkedIn](https://www.linkedin.com/in/colejd)

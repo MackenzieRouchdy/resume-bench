@@ -2,7 +2,6 @@
 
 ## Senior Software Engineer
 
-📧 [ben@harvey.onl](mailto:ben@harvey.onl)  
 🌐 [GitHub: bendharvey](https://github.com/bendharvey)  
 📍 Location: Australia, NSW, Newcastle
 

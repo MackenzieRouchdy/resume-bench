@@ -1,7 +1,5 @@
 # Saray Alexandra Martinez
 
-[sarayalexandra.martinez@gmail.com](mailto:sarayalexandra.martinez@gmail.com) | +52 443-213-5785
-
 - **GitHub**: Saristeidyn
 - **LinkedIn**: saray-martinez-sam
 

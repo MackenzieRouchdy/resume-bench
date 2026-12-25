@@ -5,9 +5,9 @@
 
 ## OMAR JOB ABESAMIS
 
-Mt Pleasant\*, Michigan 48858  
-**PHONE:** (989) 941 4534 | (415) 910 6385  
-**EMAIL:** ojwebdev@gmail.com  
+Mt Pleasant\*, Michigan  
+**PHONE:** [phone redacted] | [phone redacted]  
+**EMAIL:** [email redacted]  
 **[GITHUB](https://github.com/ajbodev),
 [LINKEDIN](https://linkedin.com/in/ojwebdev), 
 [WEBSITE](https://ajbodev.github.io), 

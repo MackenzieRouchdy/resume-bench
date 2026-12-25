@@ -2,8 +2,6 @@
 
 **Software Developer**
 
-[weolopez@gmail.com](mailto:weolopez@gmail.com) | (404) 664-4899
-
 ## Summary
 
 Software Developer with a proven track record of working with clients on delivering solutions to challenging business problems. Consistently delivers innovative technology with diverse teams.

@@ -4,8 +4,8 @@
 
 Seattle, WA
 https://horn.gg
-david@horn.gg
-858.775.3298
+[email redacted]
+[phone redacted]
 
 ---
 

@@ -2,11 +2,10 @@
 
 **Founding Engineer @ Listen Labs**
 
-[peteole2707@gmail.com](mailto:peteole2707@gmail.com) | <https://ole-petersen.vercel.app> | San Francisco, CA, US
+<https://ole-petersen.vercel.app> | San Francisco, CA, US
 
 - **GitHub**: [peteole](https://github.com/peteole)
 - **LinkedIn**: [olepetersen](https://www.linkedin.com/in/olepetersen)
-- **Email**: mailto:peteole2707@gmail.com
 
 ## Summary
 

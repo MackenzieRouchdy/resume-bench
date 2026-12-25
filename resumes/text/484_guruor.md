@@ -2,7 +2,7 @@
 
 **Senior Software Engineer**
 
-[connect.govinds@gmail.com](mailto:connect.govinds@gmail.com) | +919944299002 | <https://guruor.in> | Udaipur, Rajasthan, IN
+<https://guruor.in> | Udaipur, Rajasthan, IN
 
 - **linkedin**: [connectgovinds](https://www.linkedin.com/in/connectgovinds)
 - **github**: [guruor](https://www.github.com/guruor)

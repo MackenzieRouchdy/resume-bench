@@ -2,7 +2,7 @@
 
 **Engineering Executive & Software Architect · Agentic-AI Engineering · Rust / Nix**
 
-[ido.samuelson@gmail.com](mailto:ido.samuelson@gmail.com) | 7204537927 | Denver, US
+Denver, US
 
 - **GitHub**: [i-am-logger](https://github.com/i-am-logger)
 

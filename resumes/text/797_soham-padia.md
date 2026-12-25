@@ -1,8 +1,6 @@
 # Soham Himanshubhai Padia
 
-Boston, MA 02130  
-(319) 202-3067  
-padia.so@northeastern.edu  
+Boston, MA  
 [soham-padia.github.io](https://soham-padia.github.io)  
 [linkedin.com/in/soham-padia](https://linkedin.com/in/soham-padia)  
 Visa: F-1 student (CPT-eligible for internships)

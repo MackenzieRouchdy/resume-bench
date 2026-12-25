@@ -2,7 +2,7 @@
 
 **Information and Software Architect**
 
-[manosbatsis@gmail.com](mailto:manosbatsis@gmail.com) | US
+US
 
 - **LinkedIn**: [manosbatsis](https://www.linkedin.com/in/manosbatsis/)
 - **Twitter**: [mbatsis](https://twitter.com/mbatsis)

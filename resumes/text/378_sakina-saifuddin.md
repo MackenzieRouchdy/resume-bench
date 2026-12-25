@@ -2,7 +2,7 @@
 
 **Data Science And AI Graduate Student @ University of Houston**
 
-[ssaifudd@cougarnet.uh.edu](mailto:ssaifudd@cougarnet.uh.edu) | (346) 870-0136 | <https://sakina-saifuddin.github.io> | Houston, Texas, US
+<https://sakina-saifuddin.github.io> | Houston, Texas, US
 
 - **Website**: [sakina-saifuddin.github.io](https://sakina-saifuddin.github.io)
 

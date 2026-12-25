@@ -1,6 +1,6 @@
 # EYOBED FELEKE
 
-eyobed7b@gmail.com &nbsp;|&nbsp; +251 923 162 988 &nbsp;|&nbsp; [linkedin.com/in/eyobed-feleke](https://www.linkedin.com/in/eyobed-feleke-5157a9166/) &nbsp;|&nbsp; [github.com/eyobed7b](https://github.com/eyobed7b) &nbsp;|&nbsp; [eyobed7b.github.io](https://eyobed7b.github.io/) &nbsp;|&nbsp; Addis Ababa, Ethiopia
+ &nbsp;|&nbsp;  &nbsp;|&nbsp; [linkedin.com/in/eyobed-feleke](https://www.linkedin.com/in/eyobed-feleke-5157a9166/) &nbsp;|&nbsp; [github.com/eyobed7b](https://github.com/eyobed7b) &nbsp;|&nbsp; [eyobed7b.github.io](https://eyobed7b.github.io/) &nbsp;|&nbsp; Addis Ababa, Ethiopia
 
 ---
 

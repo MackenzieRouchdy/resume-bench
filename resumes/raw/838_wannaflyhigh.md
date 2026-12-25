@@ -3,7 +3,7 @@
 - **求職方向：** 前端工程師、後端工程師、全端工程師
 - **工作型態：** 兼職／實習；希望每週工作約 3 天
 - **地點：** 台北市、新北市；可接受遠端工作
-- **Email：** joeydai901108@gmail.com
+- **Email：** [email redacted]
 - **GitHub：** [wannaflyhigh](https://github.com/wannaflyhigh)
 
 ---

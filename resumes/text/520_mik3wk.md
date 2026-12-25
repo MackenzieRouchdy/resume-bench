@@ -1,6 +1,6 @@
 # Michael Peterson
 
-Bordentown, NJ | [michaelgordanpeterson@gmail.com](mailto:michaelgordanpeterson@gmail.com) | tel:+1-609-954-5900
+Bordentown, NJ
 
 - **LinkedIn**: michaelgpeterson
 

@@ -2,8 +2,6 @@
 
 ## Contact
 - Location: Bangalore, India
-- Phone: +91-9934732847
-- Email: abhinavjha0239@gmail.com
 - GitHub: github.com/abhinavjha0239
 
 ## Summary

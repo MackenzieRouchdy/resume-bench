@@ -8,7 +8,7 @@ basics:
   label: Senior Software Engineer
   image: &i https://avatars.githubusercontent.com/u/13529705
   picture: *i # Older versions get the image URL from this field
-  email: me@justingaffney.dev
+  email: [email redacted]
   phone: ''
   url: https://justingaffney.dev
 
@@ -16,7 +16,7 @@ basics:
 
   location:
     address: ''
-    postalCode: '4000'
+    postalCode: "[redacted]"
     city: Brisbane
     countryCode: AU
     region: Queensland

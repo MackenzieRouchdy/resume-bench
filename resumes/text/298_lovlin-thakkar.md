@@ -2,7 +2,7 @@
 
 **Senior Software Engineer II**
 
-[lovlinthakkar99@gmail.com](mailto:lovlinthakkar99@gmail.com) | <https://lovl.in/> | India, IN
+<https://lovl.in/> | India, IN
 
 - **LinkedIn**: [lovlin-thakkar](https://in.linkedin.com/in/lovlin-thakkar)
 - **GitHub**: [lovlin-thakkar](https://github.com/lovlin-thakkar)

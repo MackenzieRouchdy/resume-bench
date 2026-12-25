@@ -1,13 +1,11 @@
 # Alex Do's Curriculum Vitae
 
 **Name:** Alex Do  
-**Email:** alex.do@email.com  
 **Location:** New York, NY
 
 ## Summary:
 
 As a data scientist with a PhD degree and 5 years of work experience (see my [education](#education)), I have a deep understanding of statistical modeling, machine learning, and data visualization. My career has been focused on solving complex business problems through the use of data-driven insights, and I have a proven track record of delivering measurable results (see [experience](#experience) section). As a data scientist with a PhD degree and 5 years of work experience (see my [education](#education) section), I have a deep understanding of statistical modeling, machine learning, and data visualization (more details in [skills](#skills) section). My career has been focused on solving complex business problems through the use of data-driven insights, and I have a proven track record of delivering measurable results (see [experience](#experience) section).Example of my work can be found [here](analysis_example.ipynb).
-
 
 ## Educatio {#education}n:
 
@@ -40,7 +38,6 @@ As a data scientist with a PhD degree and 5 years of work experience (see my [ed
 - Developed machine learning models to predict customer behavior for a financial client, resulting in a 25% increase in loan approvals
 - Created a dashboard to visualize key performance metrics for a marketing campaign, resulting in a 30% increase in conversions
 - Collaborated with cross-functional teams to develop and implement data-driven solution
-
 
 ### Data Analyst, DEF Corporation, Urbana-Champaign, IL, 2011-201 ```{dropdown}6
 

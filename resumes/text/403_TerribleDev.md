@@ -2,7 +2,7 @@
 
 **Software Engineer**
 
-[tparnell8@gmail.com](mailto:tparnell8@gmail.com) | (603) 988-8441 | <http://blog.terribledev.io> | Nashua, NH, US
+<http://blog.terribledev.io> | Nashua, NH, US
 
 - **Twitter**: [terribledev](https://twitter.com/TerribleDev)
 - **github**: [terribledev](https://github.com/TerribleDev)

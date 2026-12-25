@@ -41,4 +41,4 @@ B.Sc. in Computer and Systems Sciences, Stockholm University (2021 - 2024 · 180
 
 ---
 
-Part of [Joel Hägvall](https://joelhagvall.com/) · [All pages](https://joelhagvall.com/llms.txt) · Contact: work@joelhagvall.com
+Part of [Joel Hägvall](https://joelhagvall.com/) · [All pages](https://joelhagvall.com/llms.txt) · Contact: [email redacted]

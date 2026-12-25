@@ -8,7 +8,7 @@
 # Yury Syrovetsky
 
 Montenegro (UTC+1/+2) • Remote • Open to relocation \
-job32@cblp.su • +382-68-216-739                     \
+[email redacted] • [phone redacted]                     \
 linkedin.com/in/cblpsu • github.com/cblp
 
 ## Professional Summary

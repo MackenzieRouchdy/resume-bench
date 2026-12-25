@@ -1,6 +1,6 @@
 # Alexander Reinthal
 
-Gothenburg, Sweden | [email@reinthal.me](mailto:email@reinthal.me) | +46709186850 | <https://reinthal.me/>
+Gothenburg, Sweden | <https://reinthal.me/>
 
 - **LinkedIn**: alexander-reinthal
 - **GitHub**: reinthal

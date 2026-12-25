@@ -2,7 +2,7 @@
 
 **MERN Full-Stack Developer**
 
-Hyderabad, Telangana | +91 9177815266 | krishnareddynaga6@gmail.com | LinkedIn | GitHub | Portfolio
+Hyderabad, Telangana | LinkedIn | GitHub | Portfolio
 
 ## Professional Summary
 

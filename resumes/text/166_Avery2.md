@@ -2,7 +2,7 @@
 
 **Software Developer**
 
-[justinaverychan@gmail.com](mailto:justinaverychan@gmail.com) | (734) 418-3290 | <https://www.averychan.site/> | Madison, Wisconsin, US
+<https://www.averychan.site/> | Madison, Wisconsin, US
 
 - **Link**: [https://github.com/Avery2](https://github.com/Avery2)
 - **Link**: [https://www.linkedin.com/in/avery2/](https://www.linkedin.com/in/avery2/)

@@ -2,7 +2,7 @@
 
 **Software Engineer**
 
-[nelson20@gmail.com](mailto:nelson20@gmail.com) | 509-727-3168 | <http://resume.pnwnelson.com> | Tri-Cities, Washington, US
+<http://resume.pnwnelson.com> | Tri-Cities, Washington, US
 
 - **Twitter**: [pnwnelson](http://twitter.com/pnwnelson)
 - **GitHub**: [pnwnelson](http://github.com/pnwnelson)

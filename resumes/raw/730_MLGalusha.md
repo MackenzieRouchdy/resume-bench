@@ -1,6 +1,6 @@
 # Mason Galusha
 
-masonlgalusha.careers@gmail.com | 304-546-5850 | Raleigh, NC
+[email redacted] | [phone redacted] | Raleigh, NC
 github.com/MLGalusha | linkedin.com/in/masonlgalusha | voicesthatremain.com
 
 ## Summary

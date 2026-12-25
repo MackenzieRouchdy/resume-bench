@@ -1,8 +1,7 @@
 # Aryan Bhanot
 
 - Calgary, AB, Canada
-- +1 (825) 935-3555
-- aryanbhanot2005@gmail.com
+- +1
 - LinkedIn: https://www.linkedin.com/in/aryan-bhanot-609650245/
 - GitHub: https://github.com/aryanbhanot05
 

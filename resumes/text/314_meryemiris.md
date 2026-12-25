@@ -2,7 +2,7 @@
 
 **Software Developer**
 
-[irismeryem.96@gmail.com](mailto:irismeryem.96@gmail.com) | +90 (534) 297-9720 | İstanbul, Turkey
+İstanbul, Turkey
 
 - **LinkedIn**: [meryemiris](https://www.linkedin.com/in/meryemiris/)
 - **GitHub**: [meryemiris](https://www.github.com/meryemiris/)
@@ -26,7 +26,7 @@ I'm a Frontend Developer with skills in React(Next.js), Vue.js, and TypeScript, 
 
 A Single-page application uses Useless Facts API and Next.js App Router
 
-- To demonstrate the functionality of the app feel free to sign in or here's an existed user credantials: Email: test@gmail.com Password: test123
+- To demonstrate the functionality of the app feel free to sign in or here's an existed user credantials: Email:  Password: test123
 - Fact viewer; Fetches random facts from the Useless Facts API using Axios
 - User Authentication; Utilizes Supabase server-side Auth for user creation
 - Save facts; Fact basket feature; enables users to add both random and today's facts to the basket. Saved facts feature; retrieves facts from the database, permanent storage.

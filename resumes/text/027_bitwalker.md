@@ -1,6 +1,6 @@
 # Paul Schoenfelder
 
-Saratoga Springs, New York | [paulschoenfelder@fastmail.com](mailto:paulschoenfelder@fastmail.com) | 952-905-4095 | [bitwalker.org](http://bitwalker.org)
+Saratoga Springs, New York | [bitwalker.org](http://bitwalker.org)
 
 ## About Me
 

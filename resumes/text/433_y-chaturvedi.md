@@ -2,7 +2,7 @@
 
 **Computer Science Graduate Student**
 
-[yash10chaturvedi@gmail.com](mailto:yash10chaturvedi@gmail.com) | <https://y-chaturvedi.github.io/> | Atlanta, Georgia, US
+<https://y-chaturvedi.github.io/> | Atlanta, Georgia, US
 
 ## Summary
 

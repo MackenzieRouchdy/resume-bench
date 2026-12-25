@@ -2,7 +2,7 @@
 
 **Software Developer**
 
-Satara, Maharashtra | 8530948605 | prachizanjurne0388@gmail.com | [Portfolio](https://my-portfolio-iyw7.onrender.com/) | [GitHub](https://github.com/prachizanjurne0388-hue/)
+Satara, Maharashtra | [Portfolio](https://my-portfolio-iyw7.onrender.com/) | [GitHub](https://github.com/prachizanjurne0388-hue/)
 
 ## Career Objective
 

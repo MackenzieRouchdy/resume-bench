@@ -1,5 +1,5 @@
 Muhammad Abdullah Khan
-+92 330 5418008 | abdullahkhitran2005@gmai l.com
+[phone redacted] | abdullahkhitran2005@gmai l.com
 | https://www.linkedin.com/in/abdullah-khan-845607362
 SUMMARY
 Full Stack AI Engineer with strong Flutter-based mobile development experience and 2+ years of

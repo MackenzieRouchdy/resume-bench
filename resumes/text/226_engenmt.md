@@ -2,7 +2,7 @@
 
 **Full-Stack Software Developer**
 
-[resume@michaelengen.com](mailto:resume@michaelengen.com) | michaelengen.com | Columbus, OH, US
+michaelengen.com | Columbus, OH, US
 
 - **in/michael-engen**: [https://www.linkedin.com/in/michael-engen/](https://www.linkedin.com/in/michael-engen/)
 

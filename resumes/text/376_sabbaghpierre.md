@@ -1,6 +1,6 @@
 # Pierre Sabbagh
 
-[sabbaghpierre@proton.me](mailto:sabbaghpierre@proton.me) | (961) 76 630 992 | sabbaghpierre.github.io
+sabbaghpierre.github.io
 
 ## Experience
 

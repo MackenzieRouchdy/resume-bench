@@ -2,7 +2,7 @@
 
 **Tech Lead - Business Application Architect**
 
-[mlahlou@protonmail.ch](mailto:mlahlou@protonmail.ch) | 078.700.04.99 | Massongy, FR
+Massongy, FR
 
 - **GitHub**: [medfreeman](https://github.com/medfreeman)
 - **LinkedIn**: [medfreeman](https://www.linkedin.com/in/medfreeman/)

@@ -120,7 +120,7 @@ the startup culture.
 
 ## Contacts
 
-* <a href="mailto:&#110;&#101;&#109;&#115;&#104;&#105;&#108;&#111;&#118;&#064;&#103;&#109;&#097;&#105;&#108;&#046;&#099;&#111;&#109;">&#110;&#101;&#109;&#115;&#104;&#105;&#108;&#111;&#118;&#064;&#103;&#109;&#097;&#105;&#108;&#046;&#099;&#111;&#109;</a>
+* <a href="mailto:[email redacted]">[email redacted]</a>
 * <a href="https://github.com/MadRabbit">GitHub/MadRabbit</a>
 * <a href="https://twitter.com/nemshilov">@nemshilov</a>
 * <a href="https://au.linkedin.com/pub/nikolay-nemshilov/14/78b/78">LinkedIn</a>

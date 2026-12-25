@@ -2,7 +2,7 @@
 
 Sr. Software Developer Engineer in Test | MBA | MPM | MLO | RSM® | QA | SDET
 
-El Salvador | [jvaldepenas@outlook.com](mailto:jvaldepenas@outlook.com) | [503 1234-5678](https://wa.me/50312345678) | [Website](https://jvaldepenas.com) | [LinkedIn](https://www.linkedin.com/in/javaldepenas/) | [GitHub](https://github.com/ja-valdepenas)
+El Salvador | [Website](https://jvaldepenas.com) | [LinkedIn](https://www.linkedin.com/in/javaldepenas/) | [GitHub](https://github.com/ja-valdepenas)
 
 ## Summary
 

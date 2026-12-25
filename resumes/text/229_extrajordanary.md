@@ -2,7 +2,7 @@
 
 **Mobile developer, Game designer, Pixel Manipulator**
 
-[jordan@byjor.com](mailto:jordan@byjor.com) | (831) 277-1019 | <http://byjor.com> | Palo Alto, California, US
+<http://byjor.com> | Palo Alto, California, US
 
 - **GitHub**: [extrajordanary](https://github.com/extrajordanary)
 - **LinkedIn**: [jordanxarnesen](https://www.linkedin.com/in/jordanxarnesen)

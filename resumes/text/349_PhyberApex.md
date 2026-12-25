@@ -2,7 +2,7 @@
 
 **PMTS Software Engineer at Salesforce**
 
-[janis@phyberapex.de](mailto:janis@phyberapex.de) | (+49) 157-30404362 | <https://phyberapex.de> | Kaiserslautern, Rhineland-Palatinate, DE
+<https://phyberapex.de> | Kaiserslautern, Rhineland-Palatinate, DE
 
 - **LinkedIn**: [janis-walliser-41687278](https://www.linkedin.com/in/janis-walliser-41687278/)
 - **Github**: [PhyberApex](https://github.com/PhyberApex/)

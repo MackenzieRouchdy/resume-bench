@@ -1,7 +1,7 @@
 # ISAAC BYLES
 **Senior Software Engineer & Technical Leader**
 
-📧 isaac.byles@email.com | 📱 +44 (0) 123 456 7890 | 🌐 London, United Kingdom  
+📧 [email redacted] | 📱 [phone redacted] | 🌐 London, United Kingdom  
 💼 LinkedIn: linkedin.com/in/isaacbyles | 🔗 GitHub: github.com/isaacbyles
 
 ---

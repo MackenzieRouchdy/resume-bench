@@ -2,7 +2,7 @@
 
 **Staff Software Engineer**
 
-[ivan@szkiba.hu](mailto:ivan@szkiba.hu) | <https://ivan.szkiba.hu> | Budapest Metropolitan Area, HU
+<https://ivan.szkiba.hu> | Budapest Metropolitan Area, HU
 
 - **GitHub**: [https://github.com/szkiba](https://github.com/szkiba)
 - **LinkedIn**: [https://www.linkedin.com/in/szkiba](https://www.linkedin.com/in/szkiba)

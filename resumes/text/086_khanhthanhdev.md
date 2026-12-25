@@ -2,7 +2,7 @@
 
 **Electrical Engineering student and Software Engineer**
 
-[25thanh.tk@vinuni.edu.vn](mailto:25thanh.tk@vinuni.edu.vn) | +84 364 491 720 | Hanoi, Vietnam, VN
+Hanoi, Vietnam, VN
 
 - **GitHub**: [khanhthanhdev](https://github.com/khanhthanhdev)
 - **LinkedIn**: [khanhthanhdev](https://www.linkedin.com/in/khanhthanhdev/)

@@ -1,7 +1,7 @@
 # Chirag Kushwaha
 
-**Email:** [chiragkushwaha1811+resume@gmail.com](mailto:chiragkushwaha1811+resume@gmail.com)  
-**Phone:** [+916387935021](tel:+916387935021)  
+**Email:** [[email redacted]](mailto:[email redacted])  
+**Phone:** [[phone redacted]](tel:[phone redacted])  
 **LinkedIn:** [Chirag Kushwaha](https://www.linkedin.com/in/chirag-kushwaha/)  
 **GitHub:** [ChiragKushwaha](https://github.com/ChiragKushwaha)  
 **Twitter:** [@ChiragKushwaha_](https://x.com/ChiragKushwaha_)  

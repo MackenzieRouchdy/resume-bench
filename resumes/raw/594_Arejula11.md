@@ -1,7 +1,7 @@
 # Miguel Aréjula Aísa
 ## Contact Information
-- Email: arejula10@gmail.com
-- Phone: +34 601 49 10 89
+- Email: [email redacted]
+- Phone: "[redacted]"
 - LinkedIn: https://www.linkedin.com/in/miguel-arejula-aisa-653088291
 - GitHub: https://github.com/Arejula11
 - Blog: https://www.are-dev.es

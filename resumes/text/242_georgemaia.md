@@ -2,7 +2,7 @@
 
 **Web Developer**
 
-[georgemaia@gmail.com](mailto:georgemaia@gmail.com) | <https://georgemaia.github.io/> | Natal, Rio Grande do Norte, BR
+<https://georgemaia.github.io/> | Natal, Rio Grande do Norte, BR
 
 - **Linkedin**: [georgemaia](http://linkedin.com/in/georgemaia)
 - **Github**: [georgemaia](http://github.com/georgemaia)

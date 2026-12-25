@@ -2,9 +2,9 @@
 
 **Web Developer**
 
-[jeremiahjakesnell@gmail.com](mailto:jeremiahjakesnell@gmail.com) | (325) 428-8427 | <https://jakesnell.dev/> | Clyde, Texas, USA
+<https://jakesnell.dev/> | Clyde, Texas, USA
 
-- **Google**: mailto:jeremiahjakesnell@gmail.com
+- **Google**:
 - **LinkedIn**: [jeremiah-snell](https://www.linkedin.com/in/jeremiah-snell/)
 - **GitHub**: [jeremiahsnell](https://github.com/jeremiahsnell)
 - **Facebook**: [jeremiah.snell](https://www.facebook.com/jeremiah.snell/)

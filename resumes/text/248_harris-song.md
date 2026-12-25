@@ -1,6 +1,6 @@
 # Harris Song
 
-[songharris2006@g.ucla.edu](mailto:songharris2006@g.ucla.edu) | 626-295-6721 | <https://harrissong.com> | Los Angeles, CA, US
+<https://harrissong.com> | Los Angeles, CA, US
 
 - **LinkedIn**: [harris-song](https://linkedin.com/in/harris-song)
 - **GitHub**: [bobbykabob](https://github.com/bobbykabob)

@@ -2,7 +2,7 @@
 
 **French Senior/Lead Software Engineer | Backend & Microservices Specialist (.NET/C#)**
 
-[utassidis@gmail.com](mailto:utassidis@gmail.com) | +33 6 63 23 46 62 | Paris, France, FR
+Paris, France, FR
 
 - **GitHub**: [ulyssetsd](https://github.com/ulyssetsd/)
 - **LinkedIn**: [ulyssetassidis](https://linkedin.com/in/ulyssetassidis/)

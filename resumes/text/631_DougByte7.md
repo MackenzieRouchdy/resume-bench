@@ -70,5 +70,4 @@ Title: Computer Science (Bachelor of Science)
 
 ### Contact
 
-- Email: dougbyte7@gmail.com
 - Github: [DougByte7](http://github.com/DougByte7)

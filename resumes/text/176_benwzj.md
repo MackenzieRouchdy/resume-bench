@@ -2,7 +2,7 @@
 
 **Software Engineer**
 
-[ben.wen@hotmail.com](mailto:ben.wen@hotmail.com) | 0403882005 | <https://www.benwen.link> | Ferntree Gully, Victoria, AU
+<https://www.benwen.link> | Ferntree Gully, Victoria, AU
 
 - **Github**: [benwzj](https://www.benwen.link)
 

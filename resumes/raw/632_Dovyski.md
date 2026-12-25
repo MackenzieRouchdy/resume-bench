@@ -10,7 +10,7 @@ Software Engineer and technical leader with 20+ years of experience building sof
 
 ## Contact
 
-Chapecó, Brazil · [dovyski@gmail.com](mailto:dovyski@gmail.com) · [+55 49 999420008](tel:+5549999420008)
+Chapecó, Brazil · [[email redacted]](mailto:[email redacted]) · [[phone redacted]](tel:[phone redacted])
 
 [Website](https://fernandobevilacqua.com) · [GitHub](https://github.com/Dovyski) · [LinkedIn](https://linkedin.com/in/fernandobevilacqua) · [Google Scholar](https://scholar.google.se/citations?user=GOWYhzwAAAAJ&hl=en&oi=ao)
 

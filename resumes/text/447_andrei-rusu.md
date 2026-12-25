@@ -1,6 +1,6 @@
 # Andrei Rusu
 
-[rusu.c.andrei@gmail.com](mailto:rusu.c.andrei@gmail.com) | <https://andrei-rusu.github.io/MyCV/>
+<https://andrei-rusu.github.io/MyCV/>
 
 - **LinkedIn**: andrei-c-rusu-5a0a89106
 - **GitHub**: andrei-rusu

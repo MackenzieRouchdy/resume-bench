@@ -46,7 +46,6 @@ Software developer with 25 years of engineering experience, including 11 years f
   - Automated notifications via text and email.
   - Database integration for data collection and analysis.
 
-
 ## Core Skills
 
 ### Programming Languages & Tools

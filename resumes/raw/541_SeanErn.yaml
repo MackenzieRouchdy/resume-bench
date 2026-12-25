@@ -3,8 +3,8 @@
 # full PDF and removed for the public one; see scripts/render-cv.mjs.
 cv:
   name: Sean Ernstes
-  location: Kalamazoo, MI 49009
-  email: seanern@gatech.edu
+  location: Kalamazoo, MI
+  email: [email redacted]
   phone: ${CV_PHONE}
   photo:
   website:

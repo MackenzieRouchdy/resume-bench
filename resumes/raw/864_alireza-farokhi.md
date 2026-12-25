@@ -110,7 +110,7 @@ My journey began at iQStudio, a freelance web development team. Highlights of th
 
 Ready to embark on a journey of innovation and excellence? I'd love to connect with you:
 
-- <span class="li-icon">{% include svg/phone.svg %}</span><span>+44 737 9337 345</span>
+- <span class="li-icon">{% include svg/phone.svg %}</span><span>[phone redacted]</span>
 - <span class="li-icon">{% include svg/mail.svg %}</span><a href="mailto:{{ site.email }}">{{ site.email }}</a>
 - <span class="li-icon">{% include svg/linkedin.svg %}</span><a href="https://www.linkedin.com/in/{{ site.linkedin_username }}">LinkedIn</a>
 

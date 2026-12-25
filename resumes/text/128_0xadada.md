@@ -2,7 +2,7 @@
 
 **Software Architect**
 
-[developer@0xADADA.pub](mailto:developer@0xADADA.pub) | Upon request | <https://0xadada.pub/> | Somerville, Massachusetts, US
+Upon request | <https://0xadada.pub/> | Somerville, Massachusetts, US
 
 - **GitHub**: [0xadada](https://github.com/0xadada/)
 

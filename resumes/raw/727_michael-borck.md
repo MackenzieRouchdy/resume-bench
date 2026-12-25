@@ -1,6 +1,6 @@
 # Michael Borck
 
-Perth, WA · michael.borck@curtin.edu.au · 0402 297 573  
+Perth, WA · [email redacted] · [phone redacted]  
 https://linkedin.com/in/michaelborck · https://github.com/michael-borck · https://borck.dev · https://borck.education
 
 ## Summary

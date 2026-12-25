@@ -2,7 +2,7 @@
 
 **Data/Software Engineer**
 
-[alexander.matsievsky@yandex.com](mailto:alexander.matsievsky@yandex.com) | +7 (925) 311-3856 | Moscow, RU
+Moscow, RU
 
 - **GitHub**: [alexander-matsievsky](https://github.com/alexander-matsievsky)
 - **Telegram**: [alexander_matsievsky](https://t.me/alexander_matsievsky)

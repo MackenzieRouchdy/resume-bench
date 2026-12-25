@@ -2,7 +2,7 @@
 
 **Senior Product Manager**
 
-[v67hyjnw@duck.com](mailto:v67hyjnw@duck.com) | <https://thib.space> | Belfast, NI
+<https://thib.space> | Belfast, NI
 
 - **LinkedIn**: [thibaultbarillon](https://www.linkedin.com/in/thibaultbarillon/)
 

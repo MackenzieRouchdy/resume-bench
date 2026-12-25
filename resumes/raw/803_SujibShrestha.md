@@ -5,7 +5,7 @@ tags: ["resume", "experience", "education", "skills", "achievements"]
 
 # Sujib Shrestha
 
-Software Developer | Kathmandu, Nepal | sujeeb98@gmail.com
+Software Developer | Kathmandu, Nepal | [email redacted]
 
 Sujib specializes in backend systems and generative AI integration, with full-stack experience across React and Next.js. His work covers RESTful APIs, real-time WebSocket systems, role-based access control, database design, and LLM-powered features.
 

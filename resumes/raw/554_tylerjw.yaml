@@ -1,8 +1,8 @@
 # yaml-language-server: $schema=https://raw.githubusercontent.com/rendercv/rendercv/refs/tags/v2.8/schema.json
 cv:
   name: Tyler Weaver
-  email: maybe@tylerjw.dev
-  phone: "+13039035681"
+  email: [email redacted]
+  phone: "[redacted]"
   social_networks:
     - network: GitHub
       username: tylerjw

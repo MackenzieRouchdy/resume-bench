@@ -1,8 +1,8 @@
 # Rebecca Conley
 
 📍 Durham, NC  
-📧 rebecca.leigh.conley@gmail.com  
-📞 919-448-6757  
+📧 [email redacted]  
+📞 [phone redacted]  
 💻 [GitHub](https://github.com/yourusername) | [LinkedIn](https://linkedin.com/in/yourprofile)  
 
 ---

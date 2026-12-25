@@ -1,6 +1,5 @@
 >Senior Software Engineer with more than 14 years of experience designing and building scalable software systems, cloud-native platforms, distributed microservices, and enterprise applications. My expertise focuses on backend development with C# and .NET, cloud platforms, event-driven architectures, Domain-Driven Design, and high-performance distributed systems. Throughout my career I have worked across fintech, e-commerce, industrial automation, CRM/ERP systems, online payments, cryptocurrency exchanges, and EV charging infrastructure. In recent years I have specialized in electric vehicle charging platforms and roaming protocols such as OCPI and OICP, helping build highly available services that support charging networks across Europe. I am passionate about software architecture, platform reliability, observability, clean code, and creating maintainable systems that scale.
 
-
 **Senior Software Engineer • .NET & Cloud Architect**
 
 Based in: Amsterdam, Netherlands

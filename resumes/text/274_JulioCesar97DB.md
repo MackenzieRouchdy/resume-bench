@@ -2,7 +2,7 @@
 
 **Software Engineer, Frontend**
 
-[juliocesar97db@gmail.com](mailto:juliocesar97db@gmail.com) | +1 561-543-5788 | <https://www.juliocesardb.com> | West Palm Beach, Florida, US
+<https://www.juliocesardb.com> | West Palm Beach, Florida, US
 
 - **LinkedIn**: [juliocesardb](https://www.linkedin.com/in/juliocesardb/)
 - **X**: [juliocesardb_](https://x.com/juliocesardb_)

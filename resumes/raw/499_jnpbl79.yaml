@@ -2,8 +2,8 @@ lastUpdated: '2025-12-03T03:14:18-07:00'
 basics:
   name: "Pablo L\xF3pez"
   label: Software Developer
-  email: jnpbl79@gmail.com
-  phone: +52 66250-89761
+  email: [email redacted]
+  phone: "[redacted]"
   website: https://resume.pablolopez.dev
   timezone: (UTC-07:00) America - Hermosillo
   summary: I have great adaptability, the ability to work collaboratively with cross-functional
@@ -26,8 +26,8 @@ languages:
   fluency: Professional
 profiles:
 - network: Email
-  username: jnpbl79@gmail.com
-  url: mailto:jnpbl79+resume@gmail.com
+  username: [email redacted]
+  url: mailto:[email redacted]
   mdIcon: "\U0001F4E7"
   display: true
 - network: Website

@@ -1,7 +1,5 @@
 # Ravi Kumar
 
-[kumarravi1165@gmail.com](mailto:kumarravi1165@gmail.com) | 8979525713
-
 ## Experience
 
 ### Software Engineer III — Nike (Oct 2021 – Present)

@@ -3,10 +3,10 @@ name: Vicente Javier Viera Guízar
 headline: Software Engineer
 location: Guadalajara, Jalisco, Mexico
 contacts:
-  - label: vicentejvg@outlook.com
-    url: mailto:vicentejvg@outlook.com
-  - label: +52 33 1178 2995
-    url: tel:+523311782995
+  - label: [email redacted]
+    url: mailto:[email redacted]
+  - label: [phone redacted]
+    url: tel:[phone redacted]
   - label: Personal Web Page
     url: https://vicentejvg.netlify.app/
   - label: linkedin.com/in/vicentejvg

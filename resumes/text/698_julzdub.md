@@ -1,6 +1,6 @@
 # Julian Welge
 
-Spokane, WA | Open to remote, hybrid, or relocation | [509-251-0217](tel:+15092510217) | [julianwelge@gmail.com](mailto:julianwelge@gmail.com)
+Spokane, WA | Open to remote, hybrid, or relocation
 
 [LinkedIn](https://www.linkedin.com/in/julian-welge-193b44132) | [GitHub](https://github.com/julzdub) | [Portfolio](https://julzdub.github.io)
 

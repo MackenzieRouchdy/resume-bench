@@ -3,9 +3,9 @@
 name: Greg Reeve
 alternateName: Gregory Freeman Reeve
 website: http://greeve.github.io
-email: greevester@gmail.com
-address: 254 N 400 E Provo, UT 84606
-phone: 801.888.7719
+email: [email redacted]
+address: "[redacted]"
+phone: "[redacted]"
 github: greeve
 # other social profiles that are visible to machines only
 sameAs:

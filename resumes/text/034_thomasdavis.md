@@ -2,7 +2,7 @@
 
 **Web Developer**
 
-[thomasalwyndavis@gmail.com](mailto:thomasalwyndavis@gmail.com) | <https://lordajax.com> | Melbourne, AU
+<https://lordajax.com> | Melbourne, AU
 
 - **twitter**: [ajaxdavis](https://twitter.com/ajaxdavis)
 - **github**: [thomasdavis](https://github.com/thomasdavis)

@@ -1,6 +1,6 @@
 # Suhail Tailor
 
-San Jose | 309-205-2647 | Suhail.tailor@sjsu.edu | LinkedIn: suhail-tailor-10016322b | GitHub: [github.com/Sptailor](https://github.com/Sptailor) | Portfolio: [sptailor.github.io/Portfolio/](https://sptailor.github.io/Portfolio/)
+San Jose | LinkedIn: suhail-tailor-10016322b | GitHub: [github.com/Sptailor](https://github.com/Sptailor) | Portfolio: [sptailor.github.io/Portfolio/](https://sptailor.github.io/Portfolio/)
 
 Seeking a full-time Software Engineering Internship for Summer 2027
 

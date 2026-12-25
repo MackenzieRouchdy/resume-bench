@@ -1,6 +1,6 @@
 Jared Bake
 Software Developer | Computer Science
-208-740-9053 | 18jabake@gmail.com | LinkedIn: linkedin.com/in/jared-bake | GitHub: github.com/JaredBake
+[phone redacted] | [email redacted] | LinkedIn: linkedin.com/in/jared-bake | GitHub: github.com/JaredBake
 EDUCATION
 Brigham Young University, Provo, UT
 Bachelor of Science in Computer Science, April 2026

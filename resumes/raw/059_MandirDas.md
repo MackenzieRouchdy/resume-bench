@@ -1,6 +1,6 @@
 Mandir Das
 Flutter Developer  ·  AWS Cloud  ·  AI-Integrated Applications
-+91 9800987956  ·  dasmandir0@gmail.com  ·  Siliguri, WB  ·  GitHub  ·  LinkedIn
+[phone redacted]  ·  [email redacted]  ·  Siliguri, WB  ·  GitHub  ·  LinkedIn
 SUMMARY
 Flutter developer with production deployments on the Google Play Store and Apple App Store. Specialises in BLoC architecture, Firebase integration, and AWS cloud infrastructure (EC2, Fargate, ECS, S3, Lambda, RDS). Built and shipped an AI-powered chatbot using AWS Bedrock / Nova Pro that cut support queries by ~25%. Advocates clean architecture, SOLID principles, and WCAG accessibility. Comfortable across the full mobile-to-cloud stack.
 TECHNICAL SKILLS

@@ -1,5 +1,5 @@
 # RAKESH GEDDAM
-Novi, MI | 516-852-3579 | rakeshgeddam2025@gmail.com | [github.com/rakeshgeddam](https://github.com/rakeshgeddam) | [linkedin.com/in/rakeshge](https://linkedin.com/in/rakeshge)
+Novi, MI | [github.com/rakeshgeddam](https://github.com/rakeshgeddam) | [linkedin.com/in/rakeshge](https://linkedin.com/in/rakeshge)
 
 ## SUMMARY
 Software Engineer with 4+ years of experience specializing in data engineering, agentic AI systems, and LLM workflow engineering. Designed and shipped end-to-end data pipelines on Snowflake and Databricks, and engineered Antigravity agentic workflows with token-aware state management.

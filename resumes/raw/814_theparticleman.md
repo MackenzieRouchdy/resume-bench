@@ -2,7 +2,7 @@
 
 # Jonathan Turner
 
-(801) 360-3510 · jonathan.m.turner@gmail.com
+[phone redacted] · [email redacted]
 
 [mythicant.com](https://mythicant.com/) · [github.com/theparticleman](https://github.com/theparticleman) · [linkedin.com/in/jonathan-m-turner](https://www.linkedin.com/in/jonathan-m-turner/)
 

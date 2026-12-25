@@ -1,6 +1,6 @@
 # Md. Nur Amin Sifat
 
-Mirpur-2, Dhaka, Bangladesh | +8801758809212 | mdnuraminsifat380@gmail.com
+Mirpur-2, Dhaka, Bangladesh
 
 ## Education
 

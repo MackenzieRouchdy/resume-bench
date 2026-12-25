@@ -1,6 +1,6 @@
 # Arafat Bin Reza
 
-Software Engineer | Mirpur, Dhaka | arafat.reza.developer@gmail.com | +8801625420852 | [LinkedIn](https://www.linkedin.com/in/arafat-bin-reza/) | [GitHub](https://github.com/arafat-bin-reza/) | [Resume](https://arafat-bin-reza.github.io/resume/)
+Software Engineer | Mirpur, Dhaka | [LinkedIn](https://www.linkedin.com/in/arafat-bin-reza/) | [GitHub](https://github.com/arafat-bin-reza/) | [Resume](https://arafat-bin-reza.github.io/resume/)
 
 ## Career Summary
 
@@ -132,8 +132,7 @@ Graduated with a strong foundation in computer science principles, data structur
 - **Name:** Suvasish Chowdhury
 - **Organization:** Beacontech Limited (Previous Organization OSS)
 - **Designation:** Sr. Software Engineer
-- **Email:** suvasish.chowdhury@beacontechbd.com
-- **Mobile No:** +8801810170822
+- **Mobile No:**
 - **Relation:** Professional (Ex-colleague)
 
 ### Reference 2
@@ -141,6 +140,5 @@ Graduated with a strong foundation in computer science principles, data structur
 - **Name:** Obyed Ullah Khan
 - **Organization:** Brac IT (Previous Organization OSS)
 - **Designation:** Software Quality Engineer
-- **Email:** obyed.oss@gmail.com
-- **Mobile No:** +13093509015
+- **Mobile No:**
 - **Relation:** Professional (Ex-colleague)

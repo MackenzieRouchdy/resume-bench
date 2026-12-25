@@ -2,7 +2,7 @@
 
 **Software Engineer**
 
-[contact@claranceliberi.me](mailto:contact@claranceliberi.me) | <https://www.claranceliberi.me> | Kigali, RW
+<https://www.claranceliberi.me> | Kigali, RW
 
 - **GitHub**: [claranceliberi](https://github.com/claranceliberi)
 - **Twitter**: [claranceliberi](https://twitter.com/claranceliberi)

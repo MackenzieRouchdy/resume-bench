@@ -1,6 +1,6 @@
 # santiago bassani
 
-Dublin, Ireland | [santiago.bassani96@gmail.com](mailto:santiago.bassani96@gmail.com) | tel:+353-087-613-4007 | <https://levensworth.com/>
+Dublin, Ireland | <https://levensworth.com/>
 
 - **LinkedIn**: santiago-bassani
 - **GitHub**: levensworth

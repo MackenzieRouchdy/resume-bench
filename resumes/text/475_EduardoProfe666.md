@@ -1,6 +1,6 @@
 # Eduardo González
 
-Havana, Cuba | [eduardoglezdev@gmail.com](mailto:eduardoglezdev@gmail.com) | +5355839297 | <https://eduardoprofe666.github.io/>
+Havana, Cuba | <https://eduardoprofe666.github.io/>
 
 - **LinkedIn**: eduardoprofe666
 - **GitHub**: EduardoProfe666

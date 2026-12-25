@@ -1,6 +1,6 @@
 # Cristian Hernandez
 
-Caracas, Venezuela (VET, UTC−4) | [cristianhernandez9007@gmail.com](mailto:cristianhernandez9007@gmail.com) | +584241919084
+Caracas, Venezuela (VET, UTC−4)
 
 - **LinkedIn**: cristian-hernández-66b457304
 - **GitHub**: icristianhernandez

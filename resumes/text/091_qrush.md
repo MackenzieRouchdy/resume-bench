@@ -1,12 +1,12 @@
 # Nick Quaranto
 
-Boston, MA | [nick@quaran.to](mailto:nick@quaran.to) | [GitHub](https://github.com/qrush) | [Twitter (@qrush)](https://twitter.com/qrush) | [quaran.to/resume](https://quaran.to/resume/)
+Boston, MA | [GitHub](https://github.com/qrush) | [Twitter (@qrush)](https://twitter.com/qrush) | [quaran.to/resume](https://quaran.to/resume/)
 
 *ledger of personal capitalism*
 
 My focus has always been on the human side of development - I love to bring unknown techniques to the forefront and make them accessible for everyone. I work best in diverse teams, and have worked remotely for over 10 years. Let's create something amazing together!
 
-Check out [my GitHub](https://github.com/qrush) for more, and please bug me via email: [nick@quaran.to](mailto:nick@quaran.to).
+Check out [my GitHub](https://github.com/qrush) for more, and please bug me via email: .
 
 — Nick ([@qrush](https://twitter.com/qrush))
 

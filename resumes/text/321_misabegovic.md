@@ -2,7 +2,7 @@
 
 **Staff Engineer**
 
-[info@muhamed.at](mailto:info@muhamed.at) | <https://muhamed.at> | Vienna, AT
+<https://muhamed.at> | Vienna, AT
 
 - **LinkedIn**: [muhamed-isabegovic](https://linkedin.com/in/muhamed-isabegovic)
 - **X**: [m_isabegovic](https://x.com/m_isabegovic)

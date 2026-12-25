@@ -2,7 +2,7 @@
 
 **Software Engineer**
 
-[alex@ibexlabs.xyz](mailto:alex@ibexlabs.xyz) | +1 (404) 317-1005 +359 (87) 949-2717 | Remote
+Remote
 
 ## Summary
 

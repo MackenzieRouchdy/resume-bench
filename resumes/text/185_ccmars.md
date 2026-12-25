@@ -2,7 +2,7 @@
 
 **Senior Full-Stack Engineer & Designer**
 
-[CM@ColeMarshall.net](mailto:CM@ColeMarshall.net) | <https://ColeMarshall.net> | Madison, WI, US
+<https://ColeMarshall.net> | Madison, WI, US
 
 - **GitHub**: [ccmars](https://github.com/ccmars)
 - **LinkedIn**: [colemarshall](https://www.linkedin.com/in/colemarshall)

@@ -2,7 +2,7 @@
 
 **Software Engineer | Data Engineer | Backend Developer**
 
-[datorot@outlook.com](mailto:datorot@outlook.com) | +573213369251 | <https://datorot.com> | Bogotá, Colombia, CO
+<https://datorot.com> | Bogotá, Colombia, CO
 
 - **LinkedIn**: [daniel-alejandro-toro-tobar-a13578120](https://www.linkedin.com/in/daniel-alejandro-toro-tobar-a13578120/)
 - **GitHub**: [datorot93](https://github.com/datorot93)

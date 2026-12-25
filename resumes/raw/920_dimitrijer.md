@@ -5,7 +5,7 @@ twitter: dradojevic
 github: dimitrijer
 linkedin: dimitrijer
 website: dimitrije.website
-email: me@dimitrije.website
+email: [email redacted]
 date: \today
 ---
 ---

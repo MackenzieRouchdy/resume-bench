@@ -2,7 +2,7 @@
 
 **IIoT Full Stack Developer**
 
-[qybi.dev@gmail.com](mailto:qybi.dev@gmail.com) | <https://www.qybi.dev> | Latisana, Italy, IT
+<https://www.qybi.dev> | Latisana, Italy, IT
 
 - **GitHub**: [Qybi](https://github.com/Qybi)
 - **LinkedIn**: [raffaele-trivillin](https://www.linkedin.com/in/raffaele-trivillin/)

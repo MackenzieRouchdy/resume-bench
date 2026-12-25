@@ -1,6 +1,6 @@
 # Pierre-Hugues Husson
 
-+33 6 06 65 67 06 | phh@phh.me | [Twitter (phhusson)](https://twitter.com/phhusson) | [GitHub (phhusson)](https://github.com/phhusson)
++33 6 | [Twitter (phhusson)](https://twitter.com/phhusson) | [GitHub (phhusson)](https://github.com/phhusson)
 
 ## Work experience
 

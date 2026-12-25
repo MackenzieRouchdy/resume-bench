@@ -1,6 +1,6 @@
 # Anamol Shrestha
 
-Fort Worth, TX | (940) 735-0096 | anamol.stha@gmail.com | [LinkedIn](https://www.linkedin.com/in/anamol-s-0b9065168/)
+Fort Worth, TX | [phone redacted] | [email redacted] | [LinkedIn](https://www.linkedin.com/in/anamol-s-0b9065168/)
 
 ---
 

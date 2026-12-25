@@ -2,7 +2,7 @@
 
 **Programmer**
 
-[f.rahman.id@gmail.com](mailto:f.rahman.id@gmail.com) | - | <http://fazlurrahman.com> | Tangerang Selatan, Banten, ID
+- | <http://fazlurrahman.com> | Tangerang Selatan, Banten, ID
 
 - **LinkedIn**: [Fazlur Rahman](https://www.linkedin.com/in/fazlurr/)
 - **Twitter**: [fazzlurr](https://twitter.com/fazzlurr)

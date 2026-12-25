@@ -1,7 +1,7 @@
 # Octavio Jimenez Gonzalez - Sr. Software / Data Engineer
 
 - **Location:** León, México
-- **Email:** [octaviojigo@hotmail.com](mailto:octaviojigo@hotmail.com)
+- **Email:** [[email redacted]](mailto:[email redacted])
 - **LinkedIn:** [www.linkedin.com/in/ojg-dev](https://www.linkedin.com/in/ojg-dev)
 - **GitHub:** [www.github.com/TavoJG](https://github.com/TavoJG)
 

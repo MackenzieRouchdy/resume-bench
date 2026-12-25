@@ -1,6 +1,6 @@
 # Muhammad Hamza
 
-Lahore, Pakistan | dev.hamza.010@gmail.com | (+92) 311 435 6722
+Lahore, Pakistan
 LinkedIn: https://www.linkedin.com/in/hawanha1 | Portfolio: https://muhammad-hamza.me/
 
 ## Professional Summary

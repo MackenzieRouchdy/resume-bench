@@ -4,8 +4,6 @@
 - Full name: Sudharsan Srinivasan
 - Job title: Full Stack Software Engineer
 - Location: Dallas, TX | Open to Relocation
-- Email: sudharsanak1010@gmail.com
-- Phone: (682) 283-0833
 - LinkedIn: https://linkedin.com/in/sudharsan-srinivasan10
 - GitHub: https://github.com/sudharsan-ak
 - Portfolio: https://sudharsansrinivasan.com

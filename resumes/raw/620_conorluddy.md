@@ -9,7 +9,7 @@ heroImage: sseipad.jpg
 ## Conor Luddy
 ### Software Engineer at Hudson's Bay Company
 
-conorluddy@gmail.com
+[email redacted]
 
 
 I'm a front-end developer from Galway, working in web development professionally since 2006, and dabbling in it since before 2000. I hold a BSc (Hons) in Software Development from GMIT in Galway, Ireland. I'm mostly interested in working on RESTful Node/Javascript stacks, with any of the current leading frameworks. Over the past few years I've built things in Ember, Vue, React and Angular that are now being used in the wild. I also have a strong interest in graphic and web design and regularly take on freelance design work. When I'm not glued to a screen I enjoy a spot of photography and videography. You can find more info on all of the above on my website at www.conorluddy.com
@@ -65,6 +65,6 @@ Education Galway-Mayo Institute of Technology BSc (Hons), Computing in Software 
 Page 4
 Conor Luddy
 Software Engineer at Hudson's Bay Company
-conorluddy@gmail.com
+[email redacted]
 Contact Conor on LinkedIn
 Page 5

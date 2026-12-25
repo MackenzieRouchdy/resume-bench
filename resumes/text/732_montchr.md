@@ -1,6 +1,5 @@
 # Chris Montgomery
 ## Software Developer
-[chris@cdom.io](mailto:chris@cdom.io)
 https://github.com/montchr
 
 ### Experience
@@ -28,7 +27,6 @@ Web Developer
 - Leading company-wide product demonstrations
 - Providing one-on-one support for editorial and sales teams
 
-
 #### Temple University Klein College of Media and Communication
 Web Developer
 *January 2013 – December 2014*
@@ -40,7 +38,6 @@ Web Developer
 - Mentored fellow student workers
 - Spearheaded use of open-source development and a modern workflow
 
-
 #### The Temple News
 Web Editor
 *June 2012 – May 2014*
@@ -49,12 +46,10 @@ Web Editor
 - Developed new features, maintenance, designed unique pages for special issues
 - Led web production of a longform multimedia story, ‘Chop, Boom, You’re Gone’
 
-
 ### Skills
 
 PHP, CSS3/Sass, JavaScript (ES6+), WordPress, Git/GitHub, jQuery, Backbone, React,
 Webpack/Rollup, AWS, MySQL, Redis
-
 
 ### Education
 

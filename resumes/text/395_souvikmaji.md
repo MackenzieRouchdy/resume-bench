@@ -2,7 +2,7 @@
 
 **Senior Software Engineer | Backend & Distributed Systems**
 
-[souvikmaji94@gmail.com](mailto:souvikmaji94@gmail.com) | (+91) 9432489362 | <https://cv.souviks.in> | Kolkata, West Bengal, IN
+<https://cv.souviks.in> | Kolkata, West Bengal, IN
 
 - **GitHub**: [souvikmaji](https://github.com/souvikmaji)
 - **LinkedIn**: [souvikmaji](https://www.linkedin.com/in/souvikmaji)

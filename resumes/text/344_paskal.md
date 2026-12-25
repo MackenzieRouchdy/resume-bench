@@ -2,7 +2,7 @@
 
 **Production Engineer, trading infrastructure**
 
-[paskal.07@gmail.com](mailto:paskal.07@gmail.com) | +31645790406 | Amsterdam, NL
+Amsterdam, NL
 
 - **GitHub**: [paskal](https://github.com/paskal)
 - **LinkedIn**: [Dmitry V](https://www.linkedin.com/in/verhoturov/)

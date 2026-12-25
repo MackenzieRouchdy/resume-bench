@@ -1,6 +1,6 @@
 # RANDALL SEWELL
 
-+1 (917) 620-9366 | [randallsewell@fastmail.com](mailto:randallsewell@fastmail.com) | Portland, OR | [github.com/mindaika](https://github.com/mindaika)
++1 | Portland, OR | [github.com/mindaika](https://github.com/mindaika)
 
 ---
 
@@ -31,7 +31,6 @@ _July 2025 - Present_
 - Delivered ~45 tracked feature/bug tickets and merged ~32 pull requests over the year, owning the work end-to-end from data modeling through deployment, security/permissions, and SQL job scheduling.
 - Solved complex data-quality problems: deduplication of awards and grant PIs, person-identity consolidation, point-in-time item-history ordering to match legacy reporting, and reconciliation of new-vs-legacy outputs.
 - Established engineering standards for the codebase — consistent formatting, naming conventions, static code analysis cleanup, an automated test-results framework, and ETL watermark/row-count tracking for load auditing.
-
 
 **Data Engineering**
 
@@ -83,7 +82,6 @@ _July 2025 - Present_
 - Collaborate with engineers and analysts across the university
 - Advance research support by ensuring efficient data systems
 
-
 ## Discover Claims LLC | Charlotte, NC
 
 # Lead Data Engineer
@@ -113,7 +111,6 @@ _February 2025 - April 2025_
 
 - Developed and maintained in-house C#/.NET console applications, including updating legacy code and patching critical security vulnerabilities in production systems
 - Documented coding changes and propagated software through Microsoft DevOps tools
-
 
 ## CareOregon | Portland, OR
 
@@ -173,7 +170,6 @@ _December 2020 - December 2024_
 - Developed geocoding functionality in C# to retrieve geolocation data for clinic locations, integrating the solution into SSIS jobs to support web team mapping requirements
 - Created software to retrieve data from REST APIs using C# to update geolocation information for subscribers
 - Developed various C# applications and utilities to support data processing and integration workflows
-
 
 ## Cambia | Portland, OR
 
@@ -236,7 +232,6 @@ T**echnical Leadership and Mentorship**
 - Worked effectively with minimal supervision while adhering to corporate standards.
 - Actively participated in improving job skills and contributing to the company's learning environment.
 
-
 ## Castelli US | Portland, OR
 
 # Software Engineer / IT Specialist
@@ -287,7 +282,6 @@ _June 2014 - June 2019_
 - Knowledgeable in enterprise tools, including **SQL Server Enterprise Manager**, **DTS**, **Query Analyzer**, and **Reporting Services**.
 - Specialized in the configuration and optimization of mobile and handheld smart devices for enterprise workflows.
 
-
 ## Cambia | Portland, OR
 
 # Software Development Engineering Intern
@@ -298,7 +292,6 @@ _January 2014 - June 2014_
 - Authored clear and comprehensive documentation to support technical processes, project workflows, and system designs.
 - Conducted systems analysis and design to develop scalable, efficient, and user-centric solutions tailored to organizational needs.
 - Developed SOAP API
-
 
 ## Portland Community College | Portland, OR
 
@@ -319,7 +312,6 @@ _March 2012 - December 2013_
 - Created and maintained technical documentation and learning resources to support students in the lab and beyond.
 - Promoted a positive and inclusive environment to help all students feel supported in achieving their academic goals.
 
-
 ## OHSU | Portland, OR
 
 # Research Technician II
@@ -335,7 +327,6 @@ _February 2010 - August 2013_
 - Managed healthcare-related datasets with a focus on data integrity, security, and usability for translational neuroscience research.
 - Leveraged expertise in data management and analysis to streamline workflows, optimize research outputs, and foster collaboration across interdisciplinary teams.
 
-
 ## Columbia University | New York, NY
 
 # Senior Research Technician
@@ -348,7 +339,6 @@ _August 2006 - June 2009_
 - Authored clear and comprehensive documentation of experimental protocols, data workflows, and system architectures to promote reproducibility and collaboration.
 - Applied systems analysis and design methodologies to develop and optimize tools for data acquisition, management, and integration in the lab environment.
 - Collaborated with interdisciplinary teams to ensure accurate data handling and analysis, supporting translational research objectives in neuroscience.
-
 
 ## USAF | Clovis, NM
 

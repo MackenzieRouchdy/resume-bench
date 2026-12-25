@@ -4,7 +4,7 @@
 
 ## **Contact**
 
-* **Email**: one.amitj@gmail.com
+* **Email**: [email redacted]
 
 * **GitHub**: [github.com/oneamitj](https://github.com/oneamitj)
 

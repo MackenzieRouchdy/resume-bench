@@ -1,7 +1,5 @@
 # Joel Hawksley
 
-Email: joel@hawksley.org
-
 Action-oriented, pragmatic technical leader who cultivates innovation and drives results
 
 ## What I'm looking for

@@ -6,11 +6,11 @@
 ![Photo][personal photo]
 
   * Date of Birth
-    : 22 February, 1981
+    : [redacted]
   * Nationality
     : Dutch
   * Email
-    : [me@gbraad.nl][personal email]
+    : [[email redacted]][personal email]
   * Links
     :  
      Website [http://gbraad.nl/][personal website]  
@@ -334,7 +334,7 @@
 
 
 [personal photo]: ./gbraad-fc.png "Profile photo"
-[personal email]: mailto:me@gbraad.nl "Email address"
+[personal email]: mailto:[email redacted] "Email address"
 [personal website]: http://gbraad.nl "Personal website"
 [linkedin profile]: http://linkedin.com/in/gbraad/ "LinkedIn"
 

@@ -10,7 +10,7 @@ Name: *Alexandre MUTEL*
 Age: *Born in 1973*  
 Situation: *Married, 2 children*  
 Location: *Grenoble, France*  
-Email: *alexandre_mutel at live.com* \
+Email: *[email redacted]* \
 Social medias: [@xoofx](https://mastodon.social/@xoofx) on Mastodon \
 GitHub: https://github.com/xoofx/ \
 ***Latest update: Sep 24th, 2026***

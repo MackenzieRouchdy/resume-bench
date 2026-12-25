@@ -2,7 +2,7 @@
 
 **Mid-Senior Front-End Developer**
 
-[ianrpoecomco@gmail.com](mailto:ianrpoecomco@gmail.com) | +57 319 321 9450 | <https://IanRestrepo.com> | Pereira, Risaralda, CO
+<https://IanRestrepo.com> | Pereira, Risaralda, CO
 
 - **LinkedIn**: [Ian Restrepo](https://www.linkedin.com/in/ianrestrepo/)
 - **X**: [ianrpoecom](https://x.com/ianrpoecom)

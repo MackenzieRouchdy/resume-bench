@@ -2,7 +2,7 @@
 
 Computer Engineering Student
 
-Antalya, Manisa | [burakyalcin.4510@gmail.com](mailto:burakyalcin.4510@gmail.com) | +90 507 083 37 94 | [LinkedIn](https://linkedin.com/in/burakyalcin) | [GitHub](https://github.com/burakyalcin) | 2002
+Antalya, Manisa | +90 507  | [LinkedIn](https://linkedin.com/in/burakyalcin) | [GitHub](https://github.com/burakyalcin) | 2002
 
 ## Summary
 
@@ -89,6 +89,6 @@ A Python-based application for real-time lyrics display
 
 ## References
 
-- **Prof. Dr. Ümit Deniz ULUŞAR** — Chair, Department of Computer Engineering, Akdeniz University | [umitulusar@akdeniz.edu.tr](mailto:umitulusar@akdeniz.edu.tr) | +90 533 326 86 07
-- **Alper ÖZEN** — Software Development Manager, SAN TSG | [alperozn@gmail.com](mailto:alperozn@gmail.com) | +90 506 690 10 19
-- **Furkan ÜNSAL** — Human Resources Specialist, TÜBİTAK | [f.unsal08@gmail.com](mailto:f.unsal08@gmail.com) | +90 538 407 19 94
+- **Prof. Dr. Ümit Deniz ULUŞAR** — Chair, Department of Computer Engineering, Akdeniz University
+- **Alper ÖZEN** — Software Development Manager, SAN TSG
+- **Furkan ÜNSAL** — Human Resources Specialist, TÜBİTAK

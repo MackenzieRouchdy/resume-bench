@@ -1,7 +1,5 @@
 # Alireza Farokhi
 
-+44 737 9337 345
-
 ## Unlocking Innovation Through Technology
 
 I am a seasoned software engineer driven by a relentless passion for innovation. My journey in web development has not only equipped me with a deep understanding of the field but also honed my problem-solving skills. Collaborative by nature, I thrive in team environments, consistently delivering results that exceed expectations. My commitment to personal growth is unwavering, as I continuously enhance both my technical and interpersonal skills. I am excited to reflect on my career achievements and look forward to new opportunities to pioneer innovative web solutions.
@@ -79,7 +77,5 @@ My journey began at iQStudio, a freelance web development team. Highlights of th
 ## Get in Touch
 
 Ready to embark on a journey of innovation and excellence? I'd love to connect with you:
-
-- +44 737 9337 345
 
 Let's collaborate to unlock the full potential of technology together!

@@ -1,6 +1,6 @@
 # Hal W Canary
 
-Durham, NC, USA | [halcanary@gmail.com](mailto:halcanary@gmail.com) | [+1-919-724-2801](tel:+1-919-724-2801) | <https://halcanary.org/>
+Durham, NC, USA | <https://halcanary.org/>
 
 ## Professional Summary
 

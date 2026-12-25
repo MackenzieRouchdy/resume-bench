@@ -1,6 +1,6 @@
 # Muhammad Hassan
 
-Software Engineer | SaaS Backends, LLM Agents and Evals | muhammad.hassan.99.cs@gmail.com | [LinkedIn](https://linkedin.com/in/hassanhere) | [GitHub](https://github.com/hassanhere99) | [muhammad-hassan-dev.vercel.app](https://muhammad-hassan-dev.vercel.app)
+Software Engineer | SaaS Backends, LLM Agents and Evals | [LinkedIn](https://linkedin.com/in/hassanhere) | [GitHub](https://github.com/hassanhere99) | [muhammad-hassan-dev.vercel.app](https://muhammad-hassan-dev.vercel.app)
 
 ## Summary
 

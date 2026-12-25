@@ -6,7 +6,7 @@ header-includes:
 
 # Al Duncanson
 
-Grand Rapids, MI -- <alDuncanson@proton.me>
+Grand Rapids, MI -- <[email redacted]>
 
 ## Notable experience
 

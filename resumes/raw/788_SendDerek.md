@@ -1,7 +1,7 @@
 # Derek Hildreth
 
 **Belgrade, Montana**  
-(406) 696-1740 • sendderek@gmail.com  
+[phone redacted] • [email redacted]  
 linkedin.com/in/derekhildreth • github.com/sendderek
 
 ---

@@ -3,14 +3,14 @@
     "name": "Raphael Bobillot",
     "label": "Senior Software Engineer",
     "image": "/portfolio/rbobillot.jpeg",
-    "email": "raphael.bobillot@gmail.com",
+    "email": "[email redacted]",
     "phone": null,
     "url": "https://fansbinder.com",
     "summary": "I started programming in 2013, mainly in C and Bash. I fell in love with functional programming, particularly Scala (with ZIO2), and enjoy exploring new technologies and languages (these days, I love Gleam).",
     "theme": "purple",
     "location": {
-      "address": "6 RUE DE L ECHAUDE",
-      "postalCode": "75006",
+      "address": "[redacted]",
+      "postalCode": "[redacted]",
       "city": "Paris",
       "countryCode": "FR",
       "region": "Ile-de-France"

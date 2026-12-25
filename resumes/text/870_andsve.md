@@ -1,12 +1,12 @@
 # Sven Andersson
 
-+46 (0)73 680 86 29 | jobs@svenandersson.se | [GitHub](http://github.com/andsve) | [Bitbucket](http://bitbucket.org/andsve) | [LinkedIn](http://se.linkedin.com/in/andsve)
+[GitHub](http://github.com/andsve) | [Bitbucket](http://bitbucket.org/andsve) | [LinkedIn](http://se.linkedin.com/in/andsve)
 
 ## Bio
 
 I'm a software professional with a Master's degree in *Computer Science: Algorithms, Languages and Logic*. My main focus is game engine development, graphics and realtime rendering. I'm interested in design and user interfaces. Outside of work I spend much of my free time developing games and tools.
 
-tel.: +46 (0)73 680 86 29 | email: jobs@svenandersson.se
+tel.:
 
 ## Experience
 

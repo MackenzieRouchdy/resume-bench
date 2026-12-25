@@ -1,6 +1,6 @@
 # Júlio Santos
 **Full Stack & DevOps Developer — Next.js · Node.js · PostgreSQL · AWS · CI/CD**
-Paulista, PE — Brazil | +55 (81) 98660-1822 | juliorasantos@gmail.com
+Paulista, PE — Brazil
 [portifoliosantos-eight.vercel.app](https://portifoliosantos-eight.vercel.app) | [linkedin.com/in/juliorasantos](https://linkedin.com/in/juliorasantos) | [github.com/Shuralot](https://github.com/Shuralot)
 
 ---

@@ -1,7 +1,7 @@
 ```markdown
 # ADITYA PANDEY
 AI Developer | Software Developer | AI AGENTS
-+91 6360469908 | placement.adityapandey@gmail.com | www.linkedin.com/in/aditya-pandey4464 | Bangalore
+[phone redacted] | [email redacted] | www.linkedin.com/in/aditya-pandey4464 | Bangalore
 
 **Summary**
 

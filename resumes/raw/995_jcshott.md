@@ -6,7 +6,7 @@
 <i> Full Stack Software developer based in Boulder, Colorado</i> <br>
 
 
-[![Mail](https://simpleicons.org/icons/gmail.svg) jcshott@gmail.com](mailto:jcshott@gmail.com)
+[![Mail](https://simpleicons.org/icons/gmail.svg) [email redacted]](mailto:[email redacted])
 [![GitHub](https://simpleicons.org/icons/github.svg) github.com/jcshott](https://github.com/jcshott)
 [![LinkedIn](https://simpleicons.org/icons/linkedin.svg) linkedin.com/in/coreyshott](https://linkedin.com/in/coreyshott)
 

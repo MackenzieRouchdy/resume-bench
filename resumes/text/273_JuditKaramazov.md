@@ -2,7 +2,7 @@
 
 **developer, philologist & tightrope walker**
 
-[j.lazaromoyano7@gmail.com](mailto:j.lazaromoyano7@gmail.com) | <https://karamazfolio.vercel.app> | Barcelona, ES
+<https://karamazfolio.vercel.app> | Barcelona, ES
 
 - **Instagram**: [@miss.oranjediscodancer](https://www.instagram.com/miss.oranjediscodancer/)
 - **Linkedin**: [@juditlazaromoyano](https://www.linkedin.com/in/juditlazaromoyano/)

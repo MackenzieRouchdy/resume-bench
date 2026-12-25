@@ -1,6 +1,6 @@
 # Andor Polgar
 
-+31617697002 | Amsterdam
+Amsterdam
 
 - **LinkedIn**: [https://www.linkedin.com/in/andorstaffed/](https://www.linkedin.com/in/andorstaffed/)
 - **GitHub**: [https://github.com/andorthehood](https://github.com/andorthehood)

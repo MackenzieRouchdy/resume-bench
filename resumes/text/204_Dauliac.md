@@ -2,7 +2,7 @@
 
 **Senior Platform Engineer  -  Developer Experience**
 
-[joen@fake.me](mailto:joen@fake.me) | +33000000 | <https://github.com/Dauliac> | Bordeaux, FR
+<https://github.com/Dauliac> | Bordeaux, FR
 
 - **LinkedIn**: [Julien Dauliac](https://www.linkedin.com/in/julien-dauliac-26a577135/)
 - **GitHub**: [Dauliac](https://github.com/Dauliac)

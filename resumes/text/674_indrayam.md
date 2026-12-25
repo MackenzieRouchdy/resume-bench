@@ -5,8 +5,6 @@
 Staff Software Engineer, Solutions Architect, DevOps, AI-Pilled
 
 - Austin, TX
-- (408) 597-7614
-- anand.sharma@gmail.com
 - [LinkedIn](https://www.linkedin.com/in/indrayam/)
 
 ## Summary
@@ -65,7 +63,6 @@ Simply put, I like to build things that matter, evangelize the ideas behind them
 - Provide insightful thought leadership and technical solutions while evangelizing solutions to Cisco IT customers.
 - Reduced costs by launching the Cisco FCS Software Distribution solution using Dev Hub Download to support shipping FCS binaries as container images instead of paying Cloud Providers to host FCS container images.
 - Led efforts to standardize an enterprise-scale PPM tool for Operations and Engineering, including conducting a thorough analysis of Aha!, Atlassian Jira Align, and ServiceNow.
-
 
 #### Senior DevOps Architect
 

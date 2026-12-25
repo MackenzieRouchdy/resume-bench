@@ -1,7 +1,7 @@
 # Kenneth W. Bingham
 AI Engineer · Backend & Platform Engineer · Full-Stack
 United States · Mountain Time · Open to hybrid and remote
-801-425-2652 · ken.bingham64@gmail.com · linkedin.com/in/kenneth-bingham-11378b10 · github.com/kenbin64
+[phone redacted] · [email redacted] · linkedin.com/in/kenneth-bingham-11378b10 · github.com/kenbin64
 
 ## Summary
 Software engineer with 10+ years building reliable systems end to end across regulated, high-stakes domains: U.S. Air Force programs (held a Secret clearance), healthcare and insurance, fintech, and fleet payments. Beginning August 2025, on my own initiative, I committed to AI engineering in depth, well beyond day-to-day use: how large language models actually work, and how to make them reliable through operating directives and geometric representation. I architect and ship real systems with measured results, full-stack from database to cloud deploy, and I prove my work with tests and reproducible numbers. Seeking an AI engineering or backend / platform role where reliability and cost-efficiency matter.

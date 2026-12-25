@@ -1,6 +1,6 @@
 # William Ramsay
 
-Vancouver, BC | [me@wramsay.com](mailto:me@wramsay.com) | +1 (250) 302-9268 | <https://terminal.wramsay.com>
+Vancouver, BC | <https://terminal.wramsay.com>
 
 ## Skills
 

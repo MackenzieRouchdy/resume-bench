@@ -1,9 +1,9 @@
 # Sunny Singh 
-sunnysingh.vpcoe@gmail.com
+[email redacted]
 
 sunnysingh.in
 
-(+91) 7070956760
+[phone redacted]
 
 ## Professional Summary
 

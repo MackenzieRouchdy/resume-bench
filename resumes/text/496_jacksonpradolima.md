@@ -1,6 +1,6 @@
 # Jackson Antonio do Prado Lima
 
-São Bento do Sul, Santa Catarina, Brazil | [jacksonpradolima@gmail.com](mailto:jacksonpradolima@gmail.com) | +55 41 988-213-968
+São Bento do Sul, Santa Catarina, Brazil
 
 - **LinkedIn**: pradolima
 - **GitHub**: jacksonpradolima

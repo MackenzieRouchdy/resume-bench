@@ -4,13 +4,13 @@
     "name": "Claudiu Ionescu",
     "label": "Senior Full Stack Engineer",
     "image": "",
-    "email": "claudijon@gmail.com",
-    "phone": "+1-609-800-2528",
+    "email": "[email redacted]",
+    "phone": "[redacted]",
     "url": "https://claudiu.io",
     "summary": "Full-stack engineer with 15+ years of experience specializing in Node.js, TypeScript, and AWS serverless architectures. I have a proven track record of building complex systems from scratch, including inventory management platforms, real-time scrapers, and automated repricing tools. My technical background is complemented by leadership training (Landmark TMLP) and experience managing international development teams.",
     "location": {
-      "address": "1401 SW 22nd St",
-      "postalCode": "33145",
+      "address": "[redacted]",
+      "postalCode": "[redacted]",
       "city": "Miami",
       "countryCode": "US",
       "region": "Florida"
@@ -28,8 +28,8 @@
       },
       {
         "network": "Email",
-        "username": "hello@claudiu.io",
-        "url": "mailto:hello@claudiu.io"
+        "username": "[email redacted]",
+        "url": "mailto:[email redacted]"
       }
     ]
   },

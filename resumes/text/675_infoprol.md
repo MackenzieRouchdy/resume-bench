@@ -2,7 +2,7 @@
 
 **Full Stack Engineer**
 
-📧 <infoprol@icloud.com> | 📱 (901) 279-6443 | 📍 Memphis, TN 38103
+📍 Memphis, TN
 
 -----
 ****

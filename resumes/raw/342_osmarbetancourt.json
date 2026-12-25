@@ -3,8 +3,8 @@
   "basics": {
     "name": "Osmar Alejandro Betancourt Avello",
     "label": "Tech Leader & End-to-End AI Platform Engineer (Full Stack · Cloud · DevSecOps · MCPs / AI Agents)",
-    "email": "oaba.dev@gmail.com",
-    "phone": "+584121817101",
+    "email": "[email redacted]",
+    "phone": "[redacted]",
     "url": "https://www.betancourtosmar.com",
     "summary": "End-to-end AI platform engineer and software-agency founder with 5+ years of experience. Architects and ships production systems across the whole stack: self-hosted Kubernetes handling millions of requests/day, multi-service backends (Django, Rust, Node), native iOS/Android apps, and AI-agent/LLM integrations (OpenAI, Anthropic, Gemini, MCP), owning delivery from architecture through cloud/IaC, CI/CD, observability, and DevSecOps.",
     "location": { "city": "Caracas", "countryCode": "VE", "region": "Distrito Capital" },

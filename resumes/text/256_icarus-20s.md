@@ -1,6 +1,6 @@
 # Ayush Sharma Kaundinya
 
-[ayushask.2002@gmail.com](mailto:ayushask.2002@gmail.com) | +977 9842916508 | <https://icarus-20s.github.io/> | Nepal
+<https://icarus-20s.github.io/> | Nepal
 
 - **LinkedIn**: [Ayush Sharma](https://www.linkedin.com/in/ayush-sharma-54baa0265/)
 - **GitHub**: [icarus-20s](https://github.com/icarus-20s)

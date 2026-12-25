@@ -2,14 +2,13 @@
 
 **Ph.D. in Computer Science · Machine Learning & NLP**
 
-[abdelrahman.abdallah@uibk.ac.at](mailto:abdelrahman.abdallah@uibk.ac.at) | +20 11 1137 1734 | <https://abdoelsayed2016.github.io/> | Innsbruck, Tyrol, AT
+<https://abdoelsayed2016.github.io/> | Innsbruck, Tyrol, AT
 
 - **Personal Website**: [abdoelsayed2016.github.io](https://abdoelsayed2016.github.io/)
 - **GitHub**: [abdoelsayed2016](https://github.com/abdoelsayed2016)
 - **Assiut University**: [Assiut University](https://www.aun.edu.eg/)
 - **University of Innsbruck**: [University of Innsbruck](https://www.uibk.ac.at/)
 - **LinkedIn**: [Abdelrahman Abdallah](https://www.linkedin.com/in/abdrahman-abdallah-b61030122/)
-- **Email**: mailto:abdoelsayed2016@gmail.com
 
 ## Summary
 

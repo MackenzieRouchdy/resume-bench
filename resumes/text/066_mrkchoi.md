@@ -1,6 +1,6 @@
 # Kenneth Choi
 
-408-239-3088 | kennethichoi@gmail.com | www.kchoi.io | [LinkedIn](https://www.linkedin.com/in/kenneth-choi-42502a35/) | [GitHub](https://github.com/mrkchoi)
+www.kchoi.io | [LinkedIn](https://www.linkedin.com/in/kenneth-choi-42502a35/) | [GitHub](https://github.com/mrkchoi)
 
 ## Work Experience
 

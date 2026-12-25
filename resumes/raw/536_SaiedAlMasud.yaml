@@ -8,8 +8,8 @@
 cv:
   name: Saied Al Masud
   # Header order and labels follow cv-source/main.tex.
-  phone: "+880 1775603500"
-  email: saiedalmasud@gmail.com
+  phone: "[redacted]"
+  email: [email redacted]
   custom_connections:
     - placeholder: Linkedin
       url: https://www.linkedin.com/in/saied-al-masud-ankon/
@@ -135,7 +135,7 @@ cv:
       # TODO: This file is public once pushed. Confirm that this referee's name,
       # phone number and email may be published in the generated PDF.
       - label: Dr. Mohammad Mahmudul Hasan
-        details: "Associate Professor, Department of Computer Science; Member, Research and Publication Steering Committee (FST); American International University-Bangladesh (AIUB); Mobile: +880 1717-176957; Email: m.hasan@aiub.edu"
+        details: "Associate Professor, Department of Computer Science; Member, Research and Publication Steering Committee (FST); American International University-Bangladesh (AIUB); Mobile: [phone redacted]; Email: [email redacted]"
 
 # Layout tuned to match the LaTeX resume: US Letter, serif, section rules,
 # tight margins and black links. Theme defaults are not modified on disk.

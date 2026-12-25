@@ -1,6 +1,6 @@
 # Deekshith Bommarthi
 
-[deekshith.bh0509@gmail.com](mailto:deekshith.bh0509@gmail.com) | +91 8008565518 | [Portfolio](https://deekshith0509.github.io/Portfolio.html) | [GitHub (deekshith0509)](https://github.com/deekshith0509/) | [LinkedIn (deekshith-bommarthi)](https://www.linkedin.com/in/deekshith-bommarthi)
+[Portfolio](https://deekshith0509.github.io/Portfolio.html) | [GitHub (deekshith0509)](https://github.com/deekshith0509/) | [LinkedIn (deekshith-bommarthi)](https://www.linkedin.com/in/deekshith-bommarthi)
 
 Software Engineer at Infosys (SAP BTP unit) specializing in GenAI-driven SAP application development and autonomous AI agents; experienced across full-stack web, native Android, and system automation.
 

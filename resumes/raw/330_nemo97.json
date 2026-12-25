@@ -4,12 +4,12 @@
       "name": "Subhas Sing",
       "label": "Fullstack Sr. Software Engineer",
       "image": "",
-      "email": "subhas.sing@gmail.com",
-      "phone": "+1-480-319-5677",
+      "email": "[email redacted]",
+      "phone": "[redacted]",
       "url": "https://subhas.dev",
       "summary": "Over 15 years of IT experience in Analysis, Design, Development, and Testing with various technologies in web-based applications.\n Expertise in migrating large monolithic applications to event-driven microservice-based architecture using React, Spring Boot, Kafka, JMS, Avro Schema, and OAuth.\n Proficient in front-end UI technologies such as React, NodeJS, jQuery, and Webpack.\n Skilled in designing and developing multi-tier web applications using ReactJS, Spring Boot, Spring MVC, Spring JDBC, MongoDB, Hibernate, Java, JSP, Java Servlet, jQuery, REST Services, CSS, and SQL.\n Experienced in optimizing J2EE application servers and applications for memory and performance.\n Familiar with scripting languages for automation such as PowerShell, Python, and Bash.\n Knowledgeable in unit testing frameworks like JUnit, Selenium, and Playwright for automated functional testing.\n Extensive experience with build tools such as Maven, Gradle, Ant, Jenkins, GitHub, SVN, IntelliJ, and Eclipse.\n Experienced in building applications with Kubernetes and Docker, and deploying them in Kubernetes clusters.\n Configured and maintained Jenkins and AWS CI/CD pipelines for application deployment.\n",
       "location": {        
-        "postalCode": "85249",
+        "postalCode": "[redacted]",
         "city": "Chandler",
         "countryCode": "US",
         "region": "Arizona"

@@ -1,6 +1,6 @@
 # Emil Kerrén
 
-Soluppgången 22, Lund, Skåne, 224 81 | 070-00 98 575 | [emil.kerren@gmail.com](mailto:emil.kerren@gmail.com)
+Soluppgången 22, Lund, Skåne, 224 81
 
 ## Profile Summary
 

@@ -2,7 +2,7 @@
 
 **Computer Engineer - Software & Infrastructure**
 
-[hello@andri.dk](mailto:hello@andri.dk) | <https://andri.dk> | Aalborg, Nordjylland, DK
+<https://andri.dk> | Aalborg, Nordjylland, DK
 
 - **GitHub**: [andrioid](https://github.com/andrioid)
 - **Mastodon**: [@hachyderm.io/andrioid](https://hachyderm.io/@andrioid)

@@ -8,7 +8,7 @@ description: CV of Duvan M. González Escobar — networks and transport (SNMP, 
 ---
 <h1>Duvan Mauricio González Escobar</h1>
 <div class="row"><span class="place">Software Engineer · Networks and Transport · FCAPS · Backend in 24/7 production · Santander, Cantabria · Remote (Spain)</span></div>
-<div class="row"><span class="place"><a href="mailto:dugonzal@protonmail.com">dugonzal@protonmail.com</a> · <a href="https://github.com/dugonzal">github.com/dugonzal</a></span></div>
+<div class="row"><span class="place"><a href="mailto:[email redacted]">[email redacted]</a> · <a href="https://github.com/dugonzal">github.com/dugonzal</a></span></div>
 
 <h2>Profile</h2>
 

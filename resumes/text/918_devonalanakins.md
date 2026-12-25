@@ -1,6 +1,6 @@
 # Devon Akins
 
-hello@devonakins.com | [GitHub](https://github.com/devonalanakins) | [Download résumé (PDF)](/assets/devon-akins-resume.pdf)
+[GitHub](https://github.com/devonalanakins) | [Download résumé (PDF)](/assets/devon-akins-resume.pdf)
 
 ## Professional Experience
 

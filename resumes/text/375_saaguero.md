@@ -2,7 +2,7 @@
 
 **SRE and DevOps**
 
-[contact@santiagoaguero.com](mailto:contact@santiagoaguero.com) | <https://santiagoaguero.com> | Argentina, AR
+<https://santiagoaguero.com> | Argentina, AR
 
 - **LinkedIn**: [saaguero](https://ar.linkedin.com/in/saaguero)
 - **GitHub**: [saaguero](https://github.com/saaguero)

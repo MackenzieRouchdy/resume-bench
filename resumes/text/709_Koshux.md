@@ -7,7 +7,6 @@ Beyond coding, James is a continuous learner and mentor. Whether refining UX, op
 
 While known as the reigning table soccer champion at RS2, he is also an avid gym-goer, business strategist, and tech enthusiast who enjoys listening to podcasts and exploring new challenges.
 
-
 # Experience  
 
 ## European Commission - Application/Cloud Architect (2025 - Present)
@@ -36,10 +35,8 @@ While known as the reigning table soccer champion at RS2, he is also an avid gym
 - Celery – Designed and implemented a MERN-stack payment gateway integration for Trust Payments.  
 - Celery – Built a phase 1 of the restaurant order management system, optimizing workflow automation.  
 
-
 ## Business & Ventures  
 - Founder, Cannabis Retail & Cultivation Association – Developing a brick-and-mortar business with automated operations and tech-driven supply chain efficiency.
-
 
 # Education  
 
@@ -50,5 +47,4 @@ While known as the reigning table soccer champion at RS2, he is also an avid gym
 
 # Contact  
 📍 Malta
-📧 lanzonprojects@gmail.com 
 🔗 [jameslanzon.com](http://jameslanzon.com)

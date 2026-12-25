@@ -2,7 +2,7 @@
 
 Principal developer, engineering manager
 
-Boulogne-Billancourt, France | Phone: Ask me | [nerfyoda@gmail.com](mailto:nerfyoda@gmail.com) | [GitHub](https://github.com/klaude) | [LinkedIn](https://www.linkedin.com/in/kevinlaude) | Pronouns: [he/him](https://en.pronouns.page/he)
+Boulogne-Billancourt, France | Phone: Ask me | [GitHub](https://github.com/klaude) | [LinkedIn](https://www.linkedin.com/in/kevinlaude) | Pronouns: [he/him](https://en.pronouns.page/he)
 
 ## Summary
 

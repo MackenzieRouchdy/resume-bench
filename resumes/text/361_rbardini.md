@@ -2,7 +2,7 @@
 
 **Senior Software Engineer**
 
-[rafael@rbardini.com](mailto:rafael@rbardini.com) | <https://rbardini.com> | Amsterdam, North Holland, NL
+<https://rbardini.com> | Amsterdam, North Holland, NL
 
 - **GitHub**: [rbardini](https://github.com/rbardini)
 - **LinkedIn**: [rbardini](https://www.linkedin.com/in/rbardini)

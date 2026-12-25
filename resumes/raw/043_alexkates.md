@@ -1,6 +1,6 @@
 # Alex Kates
 
-Philadelphia, PA | daniel.alexander.kates@gmail.com | [alexkates.dev](https://alexkates.dev) | [github.com/alexkates](https://github.com/alexkates) | [linkedin.com/in/alexanderkates](https://www.linkedin.com/in/alexanderkates)
+Philadelphia, PA | [email redacted] | [alexkates.dev](https://alexkates.dev) | [github.com/alexkates](https://github.com/alexkates) | [linkedin.com/in/alexanderkates](https://www.linkedin.com/in/alexanderkates)
 Full-Stack Engineer | TypeScript, Next.js, Expo, AWS Serverless, Supabase
 
 ## Professional Summary

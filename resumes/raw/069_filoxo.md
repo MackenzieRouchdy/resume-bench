@@ -9,7 +9,7 @@ title: 'Online resume for Carlos Filoteo'
 
 <div class="flex justify-center **:space-x-8">
 
-[c.filoteo12@gmail.com](mailto:c.filoteo12@gmail.com){.site-link}
+[[email redacted]](mailto:[email redacted]){.site-link}
 [LinkedIn](https://linkedin.com/in/carlosfiloteo){.site-link}
 [GitHub](https://github.com/filoxo){.site-link}
 

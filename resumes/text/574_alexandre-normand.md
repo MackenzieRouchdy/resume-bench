@@ -15,10 +15,8 @@ I'm an experienced remote `Java` and `Go` developer with a great passion for mak
 - Had fun contributing to the new Fitbit Data Warehouse running in [GCP](https://cloud.google.com) using Dataflow, Airflow, BigQuery, Data Catalog. 
 - My proudest and more significant contribution was our access management slack app named _Sherlock Holmesboarding_. Sherlock integrated all of ldap (for getting managers), google groups (to review, add and remove access), Data Catalog (to list policy tags) and BigQuery (for inventory but also for archival of access requests) to make for a pretty nice and smile inducing experience to manage Data Warehouse access flows. 
 
-
 ### Traveling in USA and Canada, October 2017 - October 2018
 - Spent 1 year on the road with the family in our VW Vanagon (aka Westy) and acquiring some world, less technical and slightly more social and mechanical experience.
-
 
 ### [Opower](https://www.opower.com), San Francisco/Portland 2012 - 2017
 **Senior Software Engineer**, Data Services.

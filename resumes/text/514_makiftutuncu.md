@@ -1,6 +1,6 @@
 # Mehmet Akif Tütüncü
 
-Utrecht, Netherlands | [mat@akif.dev](mailto:mat@akif.dev) | +31 6 87986887 | <https://akif.dev>
+Utrecht, Netherlands | <https://akif.dev>
 
 ## Introduction
 

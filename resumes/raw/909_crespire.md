@@ -4,7 +4,7 @@ title: "Simmon Li's Resume"
 ---
 # Simmon Li
 ## Resume
-* Email: [hello@crespire.dev](mailto:hello@crespire.dev)
+* Email: [[email redacted]](mailto:[email redacted])
 * Located in Toronto, Ontario, Canada
 * [![Github](https://img.shields.io/badge/-crespire-000?style=flat-square&logo=github&logoColor=azure&color=181717)](https://github.com/crespire)
 * [![LinkedIn](https://img.shields.io/badge/-Simmon_Li-000?style=flat-square&logo=linkedin&logoColor=azure&color=0A66C2)](https://www.linkedin.com/in/simmonli/)

@@ -1,7 +1,5 @@
 # Sergio Prada
 
-[sergioeprada@hotmail.com](mailto:sergioeprada@hotmail.com)
-
 ## Summary
 
 Senior Software Engineer with 9+ years of experience building, optimizing, and supporting real-time 3D software across game engine internals, simulators, VR, and multi-platform applications. Deep expertise in Unity engine architecture, C++ and C#, performance profiling and optimization, memory management, and build systems and CI/CD.

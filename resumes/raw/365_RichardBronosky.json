@@ -4,8 +4,8 @@
     "name": "Bruno Bronosky",
     "label": "Principal DevOps Engineer | Team Lead & Trainer",
     "image": "http://www.gravatar.com/avatar/959ccd33301cb3c15953c1a632a36763?s=500",
-    "email": "job-application@bronosky.com",
-    "phone": "(404) 992-7866",
+    "email": "[email redacted]",
+    "phone": "[redacted]",
     "url": "https://bronosky.com/resume/",
     "urlPrintable": "https://bronosky.com/resume/",
     "urlPdf": "https://bronosky.com/resume/pdf/",
@@ -13,8 +13,8 @@
     "summary": "Principal DevOps engineer with 30+ years building and running production systems, from data center racks to\nAWS, Azure, and GCP. I replace manual operations with tested automation (Terraform, Ansible, GitHub Actions,\nPython, Bash, PowerShell) and teach teams to own it: DevOps trainer for four enterprise clients worth $3B to\n$1T, and co-manager of a 30-developer team. I use AI coding agents daily (Claude Code, Codex, Gemini CLI,\nOpenClaw) and self-hosted LLMs to ship infrastructure work faster.",
     "exhaustiveSummary": "Born in the Appalachian mountains of West Virginia to a radio electronics technician, Bruno grew up in coal mining\ncountry where most of his classmates remain. He never threw a ball with his father, though they did attend a\nhandful of Cincinnati Reds baseball games. They spent their nights and weekends soldering Heathkit projects from\nRadio Shack (my first computer was a [Heathkit H89](https://vintagecomputer.com/heathkit-h89.html)) and writing\ngames and equation solvers in Borland Turbo Basic, then Turbo Pascal, and eventually Delphi.\nWhen calling his father in 1995 to tell him Bruno got his first professional programming gig, they both saw this\nlike getting drafted into MLB. Every day Bruno feels like \"the luckiest man in baseball\" to have escaped the coal\nmines.\n\n# What Bruno does:\n\n- cloud computing: OpenStack Amazon Web Services, Microsoft Azure, Google Cloud Platform, Linode, DigitalOcean, Heroku\n- container services: Docker, Kubernetes, Nomad, ECS, EKS\n- infrastructure orchestration and automation with Terraform, Ansible, Chef, Argo\n- infrastructure and capacity planning\n- data center operations\n- OpenVPN, SSH tunneling, network security\n- troubleshoot network issues\n- DBA for DynamoDB, Kafka, Cassandra, MongoDB, CouchDB, PostgreSQL, MySQL\n- administer various Unix and GNU/Linux\n- administer virtualization hosts and guests\n- optimize RAID, swap, cache\n- archaeology of code, protocol, process\n- manage systems engineers, software developers\n- manage vendors, contractors\n- manage client SLAs, vendor SLAs\n- study complex systems and make them accessible to various audiences\n- {review, recommend} application {architecture, code}\n- maintain SDLC process\n- develop web and mobile applications\n- architect {cloud, web, mobile} solutions\n- {develop, deploy} {iPhone, Android} apps\n- {develop, deploy} {Cordova, React Native} HTML5+CSS3+JS apps\n- {audit, deploy} {developer code, data migrations}\n- {transform, migrate} data\n- audit application code for security and performance\n\n# What Bruno is:\n\n- teacher\n- strong verbal and written communicator\n- excellent troubleshooter, debugger, and problem bisector\n- unrepentant command line addict\n- ambiguity assassin",
     "location": {
-      "address": "French Quarter",
-      "postalCode": "70116",
+      "address": "[redacted]",
+      "postalCode": "[redacted]",
       "city": "New Orleans",
       "countryCode": "US",
       "region": "LA"

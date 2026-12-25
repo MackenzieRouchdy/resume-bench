@@ -2,7 +2,7 @@
 
 **Software Engineer**
 
-[maxn90@gmail.com](mailto:maxn90@gmail.com) | US
+US
 
 - **LinkedIn**: [maxanderssons](https://www.linkedin.com/in/maxanderssons/)
 

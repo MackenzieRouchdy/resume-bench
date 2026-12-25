@@ -2,7 +2,7 @@
 
 **Web Developer, Full Stack, Networking.**
 
-[cristhofer.rg06@gmail.com](mailto:cristhofer.rg06@gmail.com) | (506) 6086-5218 | Guanacaste, Costa Rica, CR
+Guanacaste, Costa Rica, CR
 
 - **GitHub**: [Crisfertho](https://github.com/Crisfertho)
 - **LinkedIn**: [Cristhofer Rivera Gómez](https://www.linkedin.com/in/cristhoferrg92/)

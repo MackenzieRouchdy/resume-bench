@@ -1,7 +1,5 @@
 # Harvey Mackie
 
-[harveymackie@outlook.com](mailto:harveymackie@outlook.com) | +447305988633
-
 - **LinkedIn**: harvey-mackie
 - **GitHub**: harvey-mackie
 

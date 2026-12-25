@@ -2,7 +2,7 @@
 
 AI Developer | Software Developer | AI Agents
 
-Bangalore | +91 6360469908 | placement.adityapandey@gmail.com | [LinkedIn](https://www.linkedin.com/in/aditya-pandey4464)
+Bangalore | [LinkedIn](https://www.linkedin.com/in/aditya-pandey4464)
 
 ## Summary
 

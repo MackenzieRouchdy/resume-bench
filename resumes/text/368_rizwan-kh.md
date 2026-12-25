@@ -2,7 +2,7 @@
 
 **AI LLM Technology Architect Manager**
 
-[khan.rizwan1@outlook.com](mailto:khan.rizwan1@outlook.com) | <https://rizwan-kh.github.io/> | Toronto, Canada
+<https://rizwan-kh.github.io/> | Toronto, Canada
 
 - **Linkedin**: [rizwan-khan](https://www.linkedin.com/in/rizwan-khan/)
 - **Github**: [@rizwan-kh](https://github.com/rizwan-kh)

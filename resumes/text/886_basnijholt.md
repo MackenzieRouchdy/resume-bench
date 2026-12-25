@@ -1,6 +1,6 @@
 # Bas Nijholt, PhD
 
-[Kirkland, WA, USA](https://goo.gl/maps/W1zKYYEFjKA2HuyW8) | [bas@nijho.lt](mailto:bas@nijho.lt) | [+1 (425) 531-4341](tel:+14255314341) | [nijho.lt](https://nijho.lt) | [GitHub](https://github.com/basnijholt) | [LinkedIn](https://www.linkedin.com/in/basnijholt/)
+[Kirkland, WA, USA](https://goo.gl/maps/W1zKYYEFjKA2HuyW8) | [nijho.lt](https://nijho.lt) | [GitHub](https://github.com/basnijholt) | [LinkedIn](https://www.linkedin.com/in/basnijholt/)
 
 ## Introduction
 

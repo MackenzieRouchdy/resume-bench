@@ -2,7 +2,7 @@
 
 Software Engineer
 
-Târgu Mureș, Romania | `ervin_szilagyi[at]outlook.com` | [Website](https://ervinszilagyi.dev/) | [LinkedIn](https://www.linkedin.com/in/szilagyiervin/) | [GitHub](https://github.com/Ernyoke) | [Twitter](https://twitter.com/ervin_szilagyi) | [BlueSky](https://bsky.app/profile/ervinszilagyi.dev) | [dev.to](https://dev.to/ervin_szilagyi) | [StackOverflow](https://stackoverflow.com/users/7661119/ervin-szilagyi) (16K+ reputation, part of [top 100 Romanian users](https://data.stackexchange.com/stackoverflow/query/1625946/my-position-from-romanian-users)) | [DevOps StackExchange](https://devops.stackexchange.com/users/27214/ervin-szilagyi)
+Târgu Mureș, Romania | `` | [Website](https://ervinszilagyi.dev/) | [LinkedIn](https://www.linkedin.com/in/szilagyiervin/) | [GitHub](https://github.com/Ernyoke) | [Twitter](https://twitter.com/ervin_szilagyi) | [BlueSky](https://bsky.app/profile/ervinszilagyi.dev) | [dev.to](https://dev.to/ervin_szilagyi) | [StackOverflow](https://stackoverflow.com/users/7661119/ervin-szilagyi) (16K+ reputation, part of [top 100 Romanian users](https://data.stackexchange.com/stackoverflow/query/1625946/my-position-from-romanian-users)) | [DevOps StackExchange](https://devops.stackexchange.com/users/27214/ervin-szilagyi)
 
 ## About Me
 
@@ -15,7 +15,6 @@ I consider myself an advocate of open-source technology. Some of my open-source 
 ## Personal Information
 
 - **Address**: Târgu Mureș, Romania
-- **Date of birth**: 15/01/1993
 - **Nationality**: Romanian
 - **Languages**: English, Hungarian, Romanian
 

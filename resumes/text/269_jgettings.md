@@ -2,7 +2,7 @@
 
 **Senior Software Engineer**
 
-[jennifer.wystup@gmail.com](mailto:jennifer.wystup@gmail.com) | <https://jgettings.github.io> | Brooklyn, NY, US
+<https://jgettings.github.io> | Brooklyn, NY, US
 
 - **LinkedIn**: [jen-gettings](http://www.linkedin.com/in/jen-gettings)
 - **Github**: [jgettings](https://github.com/jgettings)

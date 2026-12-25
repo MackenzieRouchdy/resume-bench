@@ -2,7 +2,7 @@
 
 **{'en': 'Telecommunications Engineer', 'es': 'Ingeniero de Telecomunicaciones'}**
 
-[andres.kenji@outlook.com](mailto:andres.kenji@outlook.com) | (+57) 301 6679447 | <https://linkedin.com/in/oarf> | Bogotá, Bogotá
+<https://linkedin.com/in/oarf> | Bogotá, Bogotá
 
 - **Twitter**: [Kenji_Andres](https://x.com/kenji_andres)
 

@@ -1,6 +1,6 @@
 # LYSANDRO CARIOCA BRAGA
 
-Montreal, QC, Canada | +1 (438) 466-8370 | [lysandroc@gmail.com](mailto:lysandroc@gmail.com) | [LinkedIn (@lysandroc)](https://linkedin.com/in/lysandroc) | [GitHub (@lysandroc)](https://github.com/lysandroc)
+Montreal, QC, Canada | +1 | [LinkedIn (@lysandroc)](https://linkedin.com/in/lysandroc) | [GitHub (@lysandroc)](https://github.com/lysandroc)
 
 Software engineer with ten years of experience developing and scaling applications. Outstanding problem solver with an aptitude for troubleshooting and the ability to quickly master new skill technology.
 

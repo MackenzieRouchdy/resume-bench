@@ -1,6 +1,6 @@
 # Gianmarco Dancel Gamo
 
-Brescia, IT | [gamogianmarco@gmail.com](mailto:gamogianmarco@gmail.com) | +39 324 825 1107
+Brescia, IT
 
 - **LinkedIn**: gianmarcogamo
 

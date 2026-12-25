@@ -1,6 +1,6 @@
 # Madani Sai Vardhan
 
-madanisaivardhan@gmail.com | +91 6302671238 | [GitHub](https://github.com/Sai-Vardhan12)
+[GitHub](https://github.com/Sai-Vardhan12)
 
 ## Professional Summary
 

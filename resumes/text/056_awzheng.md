@@ -1,6 +1,6 @@
 # Andrew Zheng
 
-[andrew.zheng1@uwaterloo.ca](mailto:andrew.zheng1@uwaterloo.ca) | in/andrewzheng2007 | [github.com/awzheng](https://github.com/awzheng) | [awzheng.me](https://awzheng.me)
+in/andrewzheng2007 | [github.com/awzheng](https://github.com/awzheng) | [awzheng.me](https://awzheng.me)
 
 ## Experience
 

@@ -2,7 +2,7 @@
 
 **Software Engineer**
 
-[montoyitaaa1022@gmail.com](mailto:montoyitaaa1022@gmail.com) | +57 (310) 855-1628 | <https://portfolio-simonmontoya.vercel.app/> | Santa Rosa de Osos, Antioquia, COL
+<https://portfolio-simonmontoya.vercel.app/> | Santa Rosa de Osos, Antioquia, COL
 
 - **Github**: [montoyitadevelp](https://github.com/montoyitadevelp)
 - **Linkedin**: [simón-restrepo-montoya-071244249](https://www.linkedin.com/in/sim%C3%B3n-restrepo-montoya-071244249/)

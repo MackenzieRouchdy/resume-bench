@@ -14,7 +14,7 @@ Software Professional with broad experience in Full Stack, Fintech, Cryptocurren
 * **Languages:** C, C++, Java, Javascript, Python, Ruby
 * **Devops:** AWS, Heroku, Terraform, Linux, Docker
 
-**Email:** john dot duhamel at gmail dot com
+**Email:** [email redacted]
 
 ## Employment
 

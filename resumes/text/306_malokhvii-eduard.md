@@ -2,7 +2,7 @@
 
 **Senior Software Engineer**
 
-[malokhvii.ee@gmail.com](mailto:malokhvii.ee@gmail.com) | Chernivtsi, UA
+Chernivtsi, UA
 
 - **LinkedIn**: [malokhvii-eduard](https://www.linkedin.com/in/malokhvii-eduard)
 - **GitHub**: [malokhvii-eduard](https://github.com/malokhvii-eduard)

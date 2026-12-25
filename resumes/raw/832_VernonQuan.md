@@ -2,8 +2,8 @@
 
 ## Contact
 
-- Phone: (415) 341-2920
-- Email: vernonquan@gmail.com
+- Phone: "[redacted]"
+- Email: [email redacted]
 - GitHub: github.com/vernonquan
 - LinkedIn: linkedin.com/in/vernonquan
 

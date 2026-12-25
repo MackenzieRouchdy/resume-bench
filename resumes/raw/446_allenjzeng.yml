@@ -5,8 +5,8 @@ basics:
   name: "Allen Zeng"
   label: "Senior AL/ML Software Engineer"
   picture: /assets/webp/presentation.webp
-  email: "allenzeng@berkeley.edu"
-  phone: "(661) 317-0068"
+  email: "[email redacted]"
+  phone: "[redacted]"
   website: "https://allenjzeng.github.io"
   summary: <object data="/assets/pdf/AllenZengResume.pdf" width="100%" height="750" type="application/pdf"></object>
   # summary: >
@@ -20,8 +20,8 @@ basics:
   #   undergraduate studies, he also has extensive experience with deep learning,
   #   machine learning, image processing, and 3D surface reconstruction.
   # location:
-  #   address: "address"
-  #   postalCode: "CA 99999"
+  #   address: "[redacted]"
+  #   postalCode: "[redacted]"
   #   city: "city"
   #   countryCode: "US"
   #   region: "California"

@@ -2,7 +2,7 @@
 
 **Senior Software Engineer**
 
-[cas.cardoso90@gmail.com](mailto:cas.cardoso90@gmail.com) | Porto, Porto, PT
+Porto, Porto, PT
 
 - **LinkedIn**: [cassiocardoso](https://www.linkedin.com/in/cassiocardoso/)
 - **GitHub**: [cassiocardoso](https://github.com/cassiocardoso)

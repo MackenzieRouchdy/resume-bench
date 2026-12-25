@@ -1,6 +1,6 @@
 # Bambang Gunawan Tanjung
 
-Jakarta, Indonesia | [bambanggunawan887@gmail.com](mailto:bambanggunawan887@gmail.com) | <https://www.bambanggunawan.id>
+Jakarta, Indonesia | <https://www.bambanggunawan.id>
 
 - **LinkedIn**: bambanggunawanid
 

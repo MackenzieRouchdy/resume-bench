@@ -1,6 +1,6 @@
 # Marcos Bellucci
 
-Montevideo, UY GMT-3 | (+598) 98-613-144 | delbetu@gmail.com | Portfolio: [delbetu.github.io](https://delbetu.github.io) | Github: [github.com/delbetu](https://github.com/delbetu) | Linkedin: [www.linkedin.com/in/marcos-bellucci](https://www.linkedin.com/in/marcos-bellucci/?locale=en_US)
+Montevideo, UY GMT-3 | Portfolio: [delbetu.github.io](https://delbetu.github.io) | Github: [github.com/delbetu](https://github.com/delbetu) | Linkedin: [www.linkedin.com/in/marcos-bellucci](https://www.linkedin.com/in/marcos-bellucci/?locale=en_US)
 
 ## Summary
 
@@ -84,12 +84,12 @@ Experienced Full-stack Rails/React Software Engineer with a growth mindset and p
 
 ### Vaidehi Kulkarni
 
-Manager at Salesforce, Trailhead | Chicago, Illinois | vkulkarni@salesforce.com | +1 630-235-1168
+Manager at Salesforce, Trailhead | Chicago, Illinois
 
 Vaidehi was my direct manager while I worked as Software Engineer for Salesforce at Trailhead from 2018 to 2019.
 
 ### Carlos Ghan
 
-Technical leader, Oktana | Montevideo, Uruguay | cgahn@oktana.com | +598 99-038-590
+Technical leader, Oktana | Montevideo, Uruguay
 
 Carlos was my boss and teammate while working at Trailhead.

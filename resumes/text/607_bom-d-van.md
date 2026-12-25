@@ -3,8 +3,6 @@
 ## Summary
 
 * Name: Xiaofan Hu
-* Email: xiaofan.xhu@gmail.com
-* Phone: +86 15224019502
 * GitHub: https://github.com/bom-d-van
 * Blog: https://www.xhu.buzz/
 

@@ -3,8 +3,8 @@
 ## Contact Information
 
 - **Name:** John Developer
-- **Email:** <john.developer@email.com>
-- **Phone:** +1 (555) 123-4567
+- **Email:** <[email redacted]>
+- **Phone:** [phone redacted]
 - **Location:** San Francisco, CA
 - **LinkedIn:** linkedin.com/in/johndeveloper
 - **GitHub:** github.com/johndeveloper

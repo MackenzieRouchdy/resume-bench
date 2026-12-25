@@ -2,7 +2,7 @@
 
 *Engineering Lead - AI-Powered Voice Platform*
 
-[postbox.ritamchakraborty@gmail.com](mailto:postbox.ritamchakraborty@gmail.com) • [+91 8945008966](tel:+918945008966) • [Newtown, Kolkata](https://maps.app.goo.gl/Y2TqxJSoU4QjnWTP6) • [LinkedIn](https://www.linkedin.com/in/ritamchakraborty/) • [GitHub](https://github.com/RitamChakraborty) • [Website](https://ritamchakraborty.github.io) • [LeetCode](https://leetcode.com/RitamChakraborty/)
+[Newtown, Kolkata](https://maps.app.goo.gl/Y2TqxJSoU4QjnWTP6) • [LinkedIn](https://www.linkedin.com/in/ritamchakraborty/) • [GitHub](https://github.com/RitamChakraborty) • [Website](https://ritamchakraborty.github.io) • [LeetCode](https://leetcode.com/RitamChakraborty/)
 
 <!-- Bio -->
 Engineering Lead with 6+ years of experience specialized in architecting high-throughput backend systems (Node.js, AWS, Kafka) and deploying AI driven voice platforms. I have a proven track record of leading teams to deliver scalable infrastructure by significantly reducing operational costs.

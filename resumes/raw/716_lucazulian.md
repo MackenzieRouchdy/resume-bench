@@ -1,8 +1,8 @@
 # Luca Zulian — Staff Engineer
 
-- Phone: +39 347 529 4448
+- Phone: "[redacted]"
 - Location: Milan, Italy
-- Email: info@lucazulian.it
+- Email: [email redacted]
 - LinkedIn: https://www.linkedin.com/in/zulianluca
 - GitHub: https://github.com/lucazulian
 - Last updated: November 2026

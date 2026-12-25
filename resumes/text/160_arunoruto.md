@@ -2,7 +2,7 @@
 
 **Research Assistant**
 
-[mirza.arnaut@tu-dortmund.de](mailto:mirza.arnaut@tu-dortmund.de) | <https://arnaut.me> | Dortmund, North Rhine-Westphalia, DE
+<https://arnaut.me> | Dortmund, North Rhine-Westphalia, DE
 
 - **LinkedIn**: [mirza-arnaut-78589b14b](https://www.linkedin.com/in/mirza-arnaut-78589b14b/)
 - **ResearchGate**: [Mirza_Arnaut](https://www.researchgate.net/profile/Mirza_Arnaut)

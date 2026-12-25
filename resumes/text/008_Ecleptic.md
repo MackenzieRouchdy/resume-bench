@@ -2,7 +2,7 @@
 
 **Software Engineer**
 
-[cameron@camerongreens.com](mailto:cameron@camerongreens.com) | <https://camerongreens.com>
+<https://camerongreens.com>
 
 - **GitHub**: [Ecleptic](https://github.com/Ecleptic)
 - **LinkedIn**: [cameron-k-green](https://www.linkedin.com/in/cameron-k-green/)

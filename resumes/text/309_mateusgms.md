@@ -2,7 +2,7 @@
 
 **Software Engineer**
 
-[mateus@mateusgomes.dev](mailto:mateus@mateusgomes.dev) | +55 (61) 992482874 | <https://mateusgomes.dev> | Brasilia, Distrito Federal, BR
+<https://mateusgomes.dev> | Brasilia, Distrito Federal, BR
 
 - **Twitter**: [mateusgomes_dev](https://x.com/mateusgomes_dev)
 

@@ -1,6 +1,6 @@
 # Gabriel Silva
 
-São Paulo, Brazil | [me@souzagab.com](mailto:me@souzagab.com)
+São Paulo, Brazil
 
 - **LinkedIn**: souzagab
 - **GitHub**: souzagab

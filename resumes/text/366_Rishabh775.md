@@ -2,7 +2,7 @@
 
 **Frontend Engineer**
 
-[rishabh797604@gmail.com](mailto:rishabh797604@gmail.com) | +91 8827761206 | <https://my-portfolio-nine-eta-41.vercel.app/>
+<https://my-portfolio-nine-eta-41.vercel.app/>
 
 - **GitHub**: [https://github.com/Rishabh775](https://github.com/Rishabh775)
 - **LinkedIn**: [https://www.linkedin.com/in/rishabh-singh-794171205/](https://www.linkedin.com/in/rishabh-singh-794171205/)

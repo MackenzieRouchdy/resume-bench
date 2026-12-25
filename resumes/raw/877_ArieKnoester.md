@@ -3,7 +3,7 @@ author: Arie Knoester
 title: Software Developer
 tagline:
   field1: Software Engineer
-  field2: \href{mailto:arie.knoester42@gmail.com}{arie.knoester42@gmail.com}
+  field2: \href{mailto:[email redacted]}{[email redacted]}
   field3: Chicago, IL, USA
   field4: \href{https://github.com/ArieKnoester}{github.com/ArieKnoester}
 format:

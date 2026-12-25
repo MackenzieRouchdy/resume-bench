@@ -2,12 +2,12 @@
 
 **Senior Software Engineer**
 
-[maxime.sainlot@gmail.com](mailto:maxime.sainlot@gmail.com) | +41 78 240 30 18 | maximesainlot.com | Zweisimmen
+maximesainlot.com | Zweisimmen
 
 - **GitHub**: [fritzip](https://github.com/fritzip)
 - **LinkedIn**: [maxime-sainlot](https://www.linkedin.com/in/maxime-sainlot/)
 - **StackOverflow**: [fritzip](https://stackoverflow.com/users/2935371/fritzip)
-- **WhatsApp**: [+33 6 31 20 17 77](https://wa.me/33631201777)
+- **WhatsApp**:
 - **Telegram**: [fritzip](https://t.me/fritzip)
 
 ## Summary

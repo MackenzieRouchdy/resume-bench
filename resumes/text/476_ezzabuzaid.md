@@ -1,6 +1,6 @@
 # Ezz Abuzaid
 
-Amman, Jordan | [ezzabuzaid@gmail.com](mailto:ezzabuzaid@gmail.com) | +962792807794 | <https://ezz.sh>
+Amman, Jordan | <https://ezz.sh>
 
 - **LinkedIn**: ezzabuzaid
 - **GitHub**: ezzabuzaid

@@ -54,7 +54,7 @@ High School (graduated - baccalauréat diploma)
 
 Contact
 -------
-email: **[me(at)mihail(dot)co](mailto:me(at)mihail(dot)co?subject=Resume)**
+email: **[[email redacted]](mailto:[email redacted]?subject=Resume)**
 
 web: **[mihail.co](https://mihail.co)**
 

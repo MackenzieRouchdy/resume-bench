@@ -1,5 +1,5 @@
 # Muhammad Daniyal
-**BS CS'27 | Full-Stack & AI Engineering** daniyal2771@gmail.com | +923165605744 | Islamabad, Pakistan | Portfolio | LinkedIn | Github  
+**BS CS'27 | Full-Stack & AI Engineering** [email redacted] | [phone redacted] | Islamabad, Pakistan | Portfolio | LinkedIn | Github  
 
 ***
 

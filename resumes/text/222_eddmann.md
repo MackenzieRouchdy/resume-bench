@@ -2,7 +2,7 @@
 
 **Lead Software Engineer**
 
-[the@eddmann.com](mailto:the@eddmann.com) | <https://eddmann.com> | London, England, GB
+<https://eddmann.com> | London, England, GB
 
 - **GitHub**: [eddmann](https://github.com/eddmann)
 - **LinkedIn**: [eddmann](https://www.linkedin.com/in/eddmann/)

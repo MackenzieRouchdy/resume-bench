@@ -2,7 +2,7 @@
 
 **Full-Stack Software Engineer | Node.js • React • TypeScript**
 
-Lagos, Nigeria | +234 912 657 0599 | [horlartundhey@gmail.com](mailto:horlartundhey@gmail.com)
+Lagos, Nigeria
 GitHub: github.com/horlartundhey
 
 ---

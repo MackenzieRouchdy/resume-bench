@@ -2,7 +2,7 @@
 
 **Creative Technologist**
 
-[stefan.marks.ac@gmail.com](mailto:stefan.marks.ac@gmail.com) | +64 (9) 921 9999 ext 5028 | <http://stefanmarks.info> | Auckland, Auckland, NZ
+<http://stefanmarks.info> | Auckland, Auckland, NZ
 
 - **ORCID**: [0000-0002-5997-3136](https://orcid.org/0000-0002-5997-3136)
 - **Google Scholar**: [b0t3AiQAAAAJ](https://scholar.google.com/citations?user=b0t3AiQAAAAJ)

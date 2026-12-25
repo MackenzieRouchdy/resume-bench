@@ -2,7 +2,7 @@
 
 **Staff Software Engineer**
 
-[mail@numacanedo.com](mailto:mail@numacanedo.com) | (228) 918 0181 | Atlanta, GA, US
+Atlanta, GA, US
 
 - **LinkedIn**: [numacanedo](https://linkedin.com/in/numacanedo)
 

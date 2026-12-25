@@ -9,7 +9,7 @@
 
 <span class="iconify" data-icon="ic:outline-location-on"></span> Illinois, USA
 : <span class="iconify" data-icon="tabler:brand-linkedin"></span> [linkedin.com/in/christian-tannahill](https://linkedin.com/in/christian-tannahill)
-: <span class="iconify" data-icon="tabler:mail"></span> [christiantannahill2@gmail.com](mailto:christiantannahill2@gmail.com)
+: <span class="iconify" data-icon="tabler:mail"></span> [[email redacted]](mailto:[email redacted])
 
 ## Summary
 

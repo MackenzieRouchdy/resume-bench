@@ -1,7 +1,5 @@
 # Chris Willmore
 
-[chris@treedub.org](mailto:chris@treedub.org)
-
 ## Profile
 
 A senior software engineer with seventeen years of experience delivering key features and API in the Apple ecosystem, and a strong background in type design, music, mathematics, and computer science.

@@ -1,6 +1,6 @@
 # Ben Little
 
-[ben.little@benlittle.dev](mailto:ben.little@benlittle.dev) | <https://benlittle.dev> | Louisville, Colorado, US
+<https://benlittle.dev> | Louisville, Colorado, US
 
 - **GitHub**: [littlebenlittle](https://github.com/littlebenlittle)
 

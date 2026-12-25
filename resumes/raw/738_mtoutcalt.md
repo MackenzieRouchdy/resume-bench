@@ -1,6 +1,6 @@
 # Mark Outcalt  
 **SOFTWARE ENGINEER**  
-Epping, New Hampshire | (262) 751-7138 | [mtoutcalt@gmail.com](mailto:mtoutcalt@gmail.com) | [markoutcalt.com](https://markoutcalt.com)  
+Epping, New Hampshire | [phone redacted] | [[email redacted]](mailto:[email redacted]) | [markoutcalt.com](https://markoutcalt.com)  
 [Github](https://github.com/mtoutcalt)  
 
 ---

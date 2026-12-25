@@ -2,7 +2,7 @@
 
 **Engineering Leader**
 
-[nickmoline@gmail.com](mailto:nickmoline@gmail.com) | +1-650-996-1889 | <https://nickmoline.com> | Irvine, California, US
+<https://nickmoline.com> | Irvine, California, US
 
 - **LinkedIn**: [NickMoline](https://www.linkedin.com/in/nickmoline)
 - **GitHub**: [NickMoline](https://github.com/nickmoline)

@@ -2,7 +2,7 @@
 
 **Lead DevOps Engineer at ADX Labs, Inc**
 
-[me@andrewpjackson.com](mailto:me@andrewpjackson.com) | 612-900-8118 | US
+US
 
 - **LinkedIn**: [ajack](https://www.linkedin.com/in/ajack/)
 - **Twitter**: [andrewpjackson_](https://twitter.com/andrewpjackson_)

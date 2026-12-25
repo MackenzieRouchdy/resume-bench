@@ -4,8 +4,8 @@ basics:
   name: Omid Reyhani
   label: Senior Software Engineer @ Betsson Group | Developing High-Performance Systems
   image: ''
-  email: omid.reyhani@gmail.com
-  phone: "+35679760086"
+  email: [email redacted]
+  phone: "[redacted]"
   url: http://omidreyhani.github.io/
   summary: |-
     Backend:
@@ -21,7 +21,7 @@ basics:
     Designed and executed comprehensive testing strategies, including e2e, integration, and unit tests, with tools like xUnit, NUnit, MSTest, Jest, and Cypress.
   location:
     countryCode: US
-    address: Malta
+    address: "[redacted]"
   profiles:
   - network: LinkedIn
     username: reyhani

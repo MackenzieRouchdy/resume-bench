@@ -1,6 +1,6 @@
 # Yash Chandnani
 
-+91 8459550071 | [yash.chandnani07@gmail.com](mailto:yash.chandnani07@gmail.com) | [linkedin.com/in/yash-chandnani07/](https://linkedin.com/in/yash-chandnani07/) | [github.com/yashchandnani07](https://github.com/yashchandnani07) | Pune, India
+[phone redacted] | [[email redacted]](mailto:[email redacted]) | [linkedin.com/in/yash-chandnani07/](https://linkedin.com/in/yash-chandnani07/) | [github.com/yashchandnani07](https://github.com/yashchandnani07) | Pune, India
 
 ---
 

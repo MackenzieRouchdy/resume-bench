@@ -2,7 +2,7 @@
 
 **PhD Candidate & Research Engineer — LLMs for Software Engineering**
 
-[chenyuwang@smu.edu.sg](mailto:chenyuwang@smu.edu.sg) | <https://jamesnolan17.github.io/> | Singapore (Permanent Resident), SG
+<https://jamesnolan17.github.io/> | Singapore (Permanent Resident), SG
 
 - **GitHub**: [JamesNolan17](https://github.com/JamesNolan17)
 - **Google Scholar**: [Chenyu Wang](https://scholar.google.com/citations?user=fGg1YJUAAAAJ)

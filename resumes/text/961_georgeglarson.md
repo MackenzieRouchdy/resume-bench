@@ -1,6 +1,6 @@
 # George Larson
 
-Pittsburgh, PA | [george.g.larson@pm.me](mailto:george.g.larson@pm.me) | 412-945-0101 | [LinkedIn](https://www.linkedin.com/in/georgelarson/) | [georgelarson.me](https://georgelarson.me/)
+Pittsburgh, PA | [LinkedIn](https://www.linkedin.com/in/georgelarson/) | [georgelarson.me](https://georgelarson.me/)
 
 ## Director of Technology
 

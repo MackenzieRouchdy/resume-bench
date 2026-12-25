@@ -1,6 +1,6 @@
 # Jared Joselowitz
 
-London, United Kingdom | [jaredjoss123@gmail.com](mailto:jaredjoss123@gmail.com)
+London, United Kingdom
 
 - **LinkedIn**: jaredjoselowitz
 - **GitHub**: jaredjoss

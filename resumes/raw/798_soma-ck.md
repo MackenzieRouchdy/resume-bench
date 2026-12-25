@@ -1,7 +1,7 @@
 # Soma Chénard-Koné
 
-Montréal, QC · **(438) 889-9128**
-[chenardkone@gmail.com](mailto:chenardkone@gmail.com) · [github.com/soma-ck](https://github.com/soma-ck) · [LinkedIn](https://www.linkedin.com/in/soma-chenardkone)
+Montréal, QC · **[phone redacted]**
+[[email redacted]](mailto:[email redacted]) · [github.com/soma-ck](https://github.com/soma-ck) · [LinkedIn](https://www.linkedin.com/in/soma-chenardkone)
 
 Backend and infrastructure developer, Montréal. I make systems that move data and hold up.
 

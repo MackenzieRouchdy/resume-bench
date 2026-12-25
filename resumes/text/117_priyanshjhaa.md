@@ -2,7 +2,7 @@
 
 **Software Engineer — Full-Stack / Backend**
 
-Jaipur, India (IST) | Open to remote | +91 74897 25428 | priyanshjhaa17@gmail.com | [priyanshhjha.me](https://priyanshhjha.me) | [github.com/priyanshjhaa](https://github.com/priyanshjhaa) | [linkedin.com/in/priyansh-jha-489966284](https://linkedin.com/in/priyansh-jha-489966284)
+Jaipur, India (IST) | Open to remote | [priyanshhjha.me](https://priyanshhjha.me) | [github.com/priyanshjhaa](https://github.com/priyanshjhaa) | [linkedin.com/in/priyansh-jha-489966284](https://linkedin.com/in/priyansh-jha-489966284)
 
 ## Summary
 

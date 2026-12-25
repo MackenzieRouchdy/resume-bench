@@ -1,4 +1,4 @@
-[Download résumé (PDF)](/assets/devon-akins-resume.pdf) · [Email Devon](mailto:hello@devonakins.com) · [GitHub](https://github.com/devonalanakins)
+[Download résumé (PDF)](/assets/devon-akins-resume.pdf) · [Email Devon](mailto:[email redacted]) · [GitHub](https://github.com/devonalanakins)
 
 ## Professional experience
 

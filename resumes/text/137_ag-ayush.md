@@ -2,7 +2,7 @@
 
 **Senior Software Engineer**
 
-[ag.goelayush@gmail.com](mailto:ag.goelayush@gmail.com) | (315) 572-6532 | <https://ayushgoel.com> | San Diego, California, US
+<https://ayushgoel.com> | San Diego, California, US
 
 ## Summary
 

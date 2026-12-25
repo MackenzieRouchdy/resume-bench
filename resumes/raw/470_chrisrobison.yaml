@@ -11,8 +11,8 @@ basics:
   location:
     city: San Francisco
     region: CA
-  email: cdr@cdr2.com
-  phone: (415) 810-6991
+  email: [email redacted]
+  phone: "[redacted]"
   picture: https://cdr2.com/cdr-business.jpg
   website: https://www.cdr2.com/
   profiles:

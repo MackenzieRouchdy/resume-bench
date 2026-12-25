@@ -2,8 +2,6 @@
 
 <https://ukaza.perdana.dev>
 
-<mailto:ukaza@perdana.dev>
-
 [LinkedIn](https://www.linkedin.com/in/ukazap)
 
 [GitHub](https://github.com/ukazap)
@@ -62,20 +60,17 @@ Seeking remote position for back-end engineering (Elixir or Ruby) with an opport
   
   Tech stack: Elixir, Erlang OTP, PostgreSQL, VerneMQ, Apache Kafka.
 
-
 * __Oct 2019 - May 2021__: Software Engineer at [Itsavirus](https://itsavirus.com/), Bali, Indonesia
 
   Work in mobility and smart city projects in the Netherlands. Developed Rails applications, refactored and maintained legacy software.
   
   Tech stack: varied by client (Ruby, PHP, Java).
 
-
 * __Sep 2018 - May 2021__: Software Engineer at [Melalie](https://www.melalie.com), Bali, Indonesia
 
   Build a motorbike rental platform. In charge of architecture and system design, develop and maintain an internal REST API, implement location-based search, and setting up infrastructure.
   
   Tech stack: Ruby on Rails, PostgreSQL, Redis.
-
 
 * __Aug 2016 - Aug 2018__: Software Developer at [Jurnal](https://www.jurnal.id), Jakarta, Indonesia
 

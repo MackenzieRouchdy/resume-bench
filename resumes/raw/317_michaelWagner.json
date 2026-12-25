@@ -6,7 +6,7 @@
     "name": "Mikey Wagner",
     "label": "Senior Software Engineer",
     "picture": "images/mikey-red.jpg",
-    "email": "wagnerdmike@gmail.com",
+    "email": "[email redacted]",
     "summary": "Senior Software Engineer with 11+ years building fast, reliable interfaces for complex infrastructure products. Strongest in React, Vue, Python, TypeScript, and Tailwind, with a track record of turning legacy codebases into maintainable systems and shipping products that become top revenue drivers. Additionally, I have spent years touring the world in bands and have eaten nearly as much spicy food as Sean Evans on Hot Ones.",
     "background": "Currently at Zayo, I built an internal component library in React, Tailwind, and TypeScript that consolidated 40+ duplicated components into a single tested, documented system - enabling a full React and Node upgrade and reducing bug maintenance across the org. I also architected a NOC tooling suite of dashboards, analytics, and automation that significantly reduced triage time for network operations engineers. Before that at PacketFabric, I led frontend engineering for Cloud Router, connecting AWS, Google Cloud, and Azure environments, from early development through becoming the company's top revenue-generating product. Earlier, while contracting for Google through Left Field Labs, I was one of a small team of engineers who built Collaboration of the Cosmos, a flagship interactive experience for Google I/O 2020. Throughout my career I have delivered under tight deadlines for clients including Honda, AT&T, AWS, Intuit, Walmart, and more.",
     "location": {

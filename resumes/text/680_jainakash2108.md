@@ -1,7 +1,7 @@
 # Akash Jain
 **Senior Full Stack Engineer** — Java · Kotlin · Spring Boot · React · TypeScript · Distributed Systems · Azure (AKS)
 
-Oslo, Norway · +47 47 74 11 78 · jainakash.11@gmail.com · linkedin.com/in/jainakash2108 · github.com/jainakash2108
+Oslo, Norway | linkedin.com/in/jainakash2108 · github.com/jainakash2108
 
 **Certifications:** Azure Developer Associate · Azure Fundamentals · GitHub Foundations · OAuth 2.0 · Docker · Kubernetes
 

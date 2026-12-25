@@ -2,7 +2,7 @@
 
 **Senior Full-Stack Engineer**
 
-[alexprofir512@gmail.com](mailto:alexprofir512@gmail.com) | Timișoara, RO
+Timișoara, RO
 
 - **GitHub**: [alex-profir](https://github.com/alex-profir)
 - **LinkedIn**: [Alex Profir](https://ro.linkedin.com/in/alex-profir-410a6a221)

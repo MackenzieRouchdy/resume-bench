@@ -1,6 +1,6 @@
 # Marco Richetta
 
-Copenhagen, Denmark | [marcorichetta@gmail.com](mailto:marcorichetta@gmail.com) | <https://marcorichetta.dev/>
+Copenhagen, Denmark | <https://marcorichetta.dev/>
 
 - **LinkedIn**: marco-richetta
 - **GitHub**: marcorichetta

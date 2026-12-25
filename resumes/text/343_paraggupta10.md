@@ -2,7 +2,7 @@
 
 **DevOps Engineer / Site Reliability Engineer**
 
-[gupta.parag@outlook.com](mailto:gupta.parag@outlook.com) | <https://paraggupta10.github.io/> | IN
+<https://paraggupta10.github.io/> | IN
 
 - **GitHub**: [paraggupta10](https://github.com/paraggupta10)
 - **LinkedIn**: [parag-gupta10](https://linkedin.com/in/parag-gupta10)

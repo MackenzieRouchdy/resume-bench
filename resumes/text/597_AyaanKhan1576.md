@@ -1,7 +1,6 @@
 # Ayaan Khan
 
 Islamabad, Pakistan  
-Email: khanayaan.2003@gmail.com  
 GitHub: https://github.com/AyaanKhan1576  
 LinkedIn: https://linkedin.com/in/ayaan-khan-b7ba11325  
 

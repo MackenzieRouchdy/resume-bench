@@ -1,5 +1,5 @@
 Andrew Zheng
-andrew.zheng1@uwaterloo.ca | in/andrewzheng2007 | github.com/awzheng | awzheng.me
+[email redacted] | in/andrewzheng2007 | github.com/awzheng | awzheng.me
 Experience
 Software Engineer Intern | Miovision | Waterloo, ON May 2026 – Aug 2026
 • Re-engineered RAUC firmware update path for Yocto-based x86-64 MioconnectOS Linux devices in Node.js via adaptive

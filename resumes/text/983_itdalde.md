@@ -2,7 +2,7 @@
 
 Senior Software Engineer
 
-Nasipit, Agusan del Norte | <itdalde@gmail.com> | +63967 945 5698
+Nasipit, Agusan del Norte
 
 ## Profile
 

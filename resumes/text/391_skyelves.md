@@ -1,6 +1,6 @@
 # Ke Wang
 
-[wangke971111@gmail.com](mailto:wangke971111@gmail.com) | <https://skyelves.github.io> | Menlo Park, CA, US
+<https://skyelves.github.io> | Menlo Park, CA, US
 
 - **Google Scholar**: [kKKXtiIAAAAJ](https://scholar.google.com/citations?hl=zh-CN&user=kKKXtiIAAAAJ)
 - **GitHub**: [skyelves](https://github.com/skyelves)

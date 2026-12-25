@@ -5,8 +5,8 @@
 </div>
 
 <ul class="no-bullet">
-    <li>Email: brian@bweave.rocks</li>
-    <li>Phone: 404.993.6917</li>
+    <li>Email: [email redacted]</li>
+    <li>Phone: [phone redacted]</li>
     <li>Github: <a href="https://github.com/bweave">https://github.com/bweave</a></li>
     <li>Codepen: <a href=">https://codepen.io/brianweaver">https://codepen.io/brianweaver</a></li>
     <li>Blog: <a href="https://bweave.rocks">http://bweave.rocks</a></li>
@@ -132,4 +132,4 @@ I'm a husband and father of 3 beautiful girls. Family and faith are the cornerst
 
 ----
 
-Brian Weaver -- [brian@bweave.rocks](brian@bweave.rocks) -- 404.993.6917
+Brian Weaver -- [[email redacted]]([email redacted]) -- [phone redacted]

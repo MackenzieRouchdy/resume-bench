@@ -2,7 +2,7 @@
 
 **Human-Centered AI Researcher**
 
-[hello@jweisz.org](mailto:hello@jweisz.org) | <https://jweisz.org/> | New York, US
+<https://jweisz.org/> | New York, US
 
 - **Google Scholar**: [84FWSVUAAAAJ](https://scholar.google.com/citations?user=84FWSVUAAAAJ&hl=en)
 - **ORCID**: [0000-0003-2228-2398](https://orcid.org/0000-0003-2228-2398)

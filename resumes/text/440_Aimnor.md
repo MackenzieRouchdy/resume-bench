@@ -1,6 +1,6 @@
 # Marion FABRE
 
-Paris, France | [m.fabre123@gmail.com](mailto:m.fabre123@gmail.com)
+Paris, France
 
 - **LinkedIn**: info-marion-fabre
 - **GitHub**: Aimnor

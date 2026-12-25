@@ -2,7 +2,7 @@
 
 Desenvolvedor de software sênior
 
-João Pessoa, Paraíba, Brasil | +5569999629262 (Mobile) | [gladsonbrito@gmail.com](mailto:gladsonbrito@gmail.com) | [LinkedIn](https://www.linkedin.com/in/gladson-s-brito) | [GitHub](https://github.com/gladson)
+João Pessoa, Paraíba, Brasil | [LinkedIn](https://www.linkedin.com/in/gladson-s-brito) | [GitHub](https://github.com/gladson)
 
 ## Resumo
 
@@ -10,7 +10,7 @@ Sou desenvolvedor de software há mais de 10 anos e tenho bastante experiência 
 
 Tenho um ótimo relacionamento com pessoas, compartilhando e trocando conhecimentos e habilidades. Vivências com times/squads multidisciplinares e com metodologias ágeis Scrum e Kanban. Também já atuei como líder de projeto/equipe realizando cronogramas, estimativas, acompanhamento e execução das atividades, tenho certificação scrum master.
 
-Entre outras experiências, destaco domínio em administração de ambientes Linux, Docker, shell script e cloud computing, entre outras experiências. A minha satisfação e prazer em desenvolver soluções que tragam valor e impacto para facilitar a vida das pessoas. Se você enxergou em mim uma oportunidade bacana, não exite em entrar em contato: [gladsonbrito@gmail.com](mailto:gladsonbrito@gmail.com). Vamos conversar?
+Entre outras experiências, destaco domínio em administração de ambientes Linux, Docker, shell script e cloud computing, entre outras experiências. A minha satisfação e prazer em desenvolver soluções que tragam valor e impacto para facilitar a vida das pessoas. Se você enxergou em mim uma oportunidade bacana, não exite em entrar em contato: . Vamos conversar?
 
 ## Principais competências
 

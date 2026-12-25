@@ -1,6 +1,6 @@
 # Osinachi Chukwujama
 
-[osinachi.chukwujama@gmail.com](mailto:osinachi.chukwujama@gmail.com) | +2348105487627 | <https://www.linkedin.com/in/chukwujama-osinachi>
+<https://www.linkedin.com/in/chukwujama-osinachi>
 
 ## Experience
 

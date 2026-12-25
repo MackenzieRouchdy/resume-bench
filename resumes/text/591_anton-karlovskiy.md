@@ -1,8 +1,8 @@
 # Kevin Kamto  
 
 📍 Location: Boone, NC  
-📧 Email: kevin.kamto.us@outlook.com  
-📞 Phone: +1 828 379 3642  
+📧 Email:
+📞 Phone:
 🔗 GitHub: https://github.com/user2745  
 🔗 LinkedIn: https://www.linkedin.com/in/kevin-kamto  
 

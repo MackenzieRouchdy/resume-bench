@@ -1,8 +1,6 @@
 # Nathan Espejo - Resume
 
 ## Contact
-- Phone: 416-825-7510
-- Email: nate.e.espejo@gmail.com
 - LinkedIn: linkedin.com/in/nathan-espejo
 - GitHub: github.com/HasNate618
 - Portfolio: nathanespejo.com

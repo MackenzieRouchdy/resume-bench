@@ -2,7 +2,7 @@
 
 **Software Engineer · AI-Native Developer & Tech Lead**
 
-[danielanchondo07@gmail.com](mailto:danielanchondo07@gmail.com) | +52 8781657636 | <https://daniel-anchondo.com> | Coahuila, México, MX
+<https://daniel-anchondo.com> | Coahuila, México, MX
 
 - **LinkedIn**: [daniel-anchondo](https://linkedin.com/in/daniel-anchondo)
 - **GitHub**: [DanielAF07](https://github.com/DanielAF07)

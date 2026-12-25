@@ -1,6 +1,6 @@
 # Kim Cyriel S. Avillanosa
 
-Puerto Princesa City, Palawan, Philippines | [careers.kmavillanosa@gmail.com](mailto:careers.kmavillanosa@gmail.com) | +63-945-287-3791 | ['https://itsavillanosa.com', 'https://kmavillanosa.github.io/kmavillanosa']
+Puerto Princesa City, Palawan, Philippines | ['https://itsavillanosa.com', 'https://kmavillanosa.github.io/kmavillanosa']
 
 - **LinkedIn**: kmavillanosa
 - **GitHub**: kmavillanosa

@@ -1,10 +1,10 @@
 ---
 title: Sage Raflik
 summary: Full-stack software developer
-email: raflik.sage@gmail.com
+email: [email redacted]
 github: ['https://github.com/neonfuz', 'github.com/neonfuz']
 website: ['https://neonfuz.xyz', 'neonfuz.xyz']
-phone: (707) 362 - 5705
+phone: "[redacted]"
 location: Milwaukee WI
 ---
 

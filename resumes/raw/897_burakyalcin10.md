@@ -1,6 +1,6 @@
 Burak YALÇIN Computer Engineering Student
-burakyalcin.4510@gmail.com
-+90 507 083 37 94
+[email redacted]
++90 507 [phone redacted]
 linkedin.com/in/burakyalcin
 Antalya, Manisa
 github.com/burakyalcin
@@ -60,8 +60,8 @@ UBMK 2024, Erasmus+ KA 154, TÜBİTAK 2209A, 42 Hour Java
 
 References
 Prof. Dr. Ümit Deniz ULUŞAR , Chair, Department of Computer Engineering, Akdeniz University
-umitulusar@akdeniz.edu.tr, +90 533 326 86 07
+[email redacted], [phone redacted]
 Alper ÖZEN , Software Development Manager, SAN TSG
-alperozn@gmail.com, +90 506 690 10 19
+[email redacted], [phone redacted]
 Furkan ÜNSAL , Human Resources Specialist, TÜBİTAK
-f.unsal08@gmail.com, +90 538 407 19 94
+[email redacted], [phone redacted]

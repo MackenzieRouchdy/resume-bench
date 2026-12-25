@@ -7,7 +7,7 @@ pageClass: l-resume
 <section class="c-resume-heading">
     <h1 class="c-resume-heading__title">Matt Gaunt-Seo</h1>
     <ul class="c-resume-heading__links">
-    <li><a href="mailto:matt@gaunt.dev">matt@gaunt.dev</a></li>
+    <li><a href="mailto:[email redacted]">[email redacted]</a></li>
     <li><a href="https://www.linkedin.com/in/mattgaunt/">linkedin.com/in/mattgaunt/</a></li>
     <li><a href="https://github.com/gauntface">github.com/gauntface</a></li>
     </ul>

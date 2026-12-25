@@ -2,7 +2,7 @@
 
 **Full Stack Developer**
 
-[driley3@gmail.com](mailto:driley3@gmail.com) | (901) 626-0345 | <http://danielriley.tech> | Millburn, US
+<http://danielriley.tech> | Millburn, US
 
 - **LinkedIn**: [driley3](https://www.linkedin.com/in/driley3)
 

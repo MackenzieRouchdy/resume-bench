@@ -2,7 +2,7 @@
 
 **Software Engineer**
 
-Sydney, Australia | herbsca1@gmail.com | [GitHub](https://github.com/cherbie)
+Sydney, Australia | [GitHub](https://github.com/cherbie)
 
 ## Summary
 

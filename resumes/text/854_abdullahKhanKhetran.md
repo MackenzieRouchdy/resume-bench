@@ -1,6 +1,6 @@
 # Muhammad Abdullah Khan
 
-+92 330 5418008 | abdullahkhitran2005@gmail.com | [LinkedIn](https://www.linkedin.com/in/abdullah-khan-845607362)
+[LinkedIn](https://www.linkedin.com/in/abdullah-khan-845607362)
 
 ## Summary
 

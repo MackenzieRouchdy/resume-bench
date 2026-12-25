@@ -2,7 +2,7 @@
 
 **Master Certified Technical Specialist**
 
-[info@achim-christ.de](mailto:info@achim-christ.de) | +49-174-588-9624 | <https://www.achim-christ.de>
+<https://www.achim-christ.de>
 
 - **LinkedIn**: [https://www.linkedin.com/in/achim-christ](https://www.linkedin.com/in/achim-christ)
 - **Xing**: [https://www.xing.com/profile/Achim_Christ2](https://www.xing.com/profile/Achim_Christ2)

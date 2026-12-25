@@ -4,8 +4,6 @@
 
 ## **Contact**
 
-* **Email**: one.amitj@gmail.com
-
 * **GitHub**: [github.com/oneamitj](https://github.com/oneamitj)
 
 * **LinkedIn**: [linkedin.com/in/oneamitj](https://www.linkedin.com/in/oneamitj)

@@ -1,6 +1,6 @@
 # Nandaram Salman
 
-Tirupati, Andhra Pradesh | salmannandaram2@gmail.com | +91 8688272598 | LinkedIn | GitHub | Portfolio
+Tirupati, Andhra Pradesh | LinkedIn | GitHub | Portfolio
 
 ## Career Objective
 

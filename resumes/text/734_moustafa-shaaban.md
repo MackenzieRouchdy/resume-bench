@@ -5,7 +5,6 @@
 -----------------------------------------------------------------
 ## Contact
 ---------
-* Email: Moustafa-Shaaban@outlook.com       
 * Phone + Whatsapp Number: 0201018989702
 * [Website](https://moustafa-shaaban.github.io/)
 * [LinkedIn](https://www.linkedin.com/in/moustafa-shaaban)

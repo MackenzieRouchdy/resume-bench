@@ -8,8 +8,6 @@
 ## Contact
 
 - **Name:** Abdullah Khalid
-- **Phone:** (+92) 3349211642 (Mobile)
-- **Email:** abdullahkhalid00019@gmail.com
 - **LinkedIn:** https://www.linkedin.com/in/abdullah-khalid-823790284/
 - **GitHub:** https://github.com/abdulah-0
 - **Location:** Rawalpindi, Pakistan (Work)

@@ -3,7 +3,7 @@
 
 | Email                | Phone        | Github             |
 | -------------------- | ------------ | ------------------ |
-| hickscj@proton.me | 320-420-6629 | github.com/hickscj |
+| [email redacted] | [phone redacted] | github.com/hickscj |
 
 ## Education
 **B.A. Computer Science** - Harding University

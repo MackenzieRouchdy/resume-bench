@@ -2,7 +2,7 @@
 
 Senior Software Developer · Front-End Team Lead
 
-mackevicius.pmac@gmail.com · Vilnius, Lithuania
+[email redacted] · Vilnius, Lithuania
 
 Software engineer and front-end team lead with 5+ years of experience building enterprise web applications. I work across Angular, React, Node.js, and Python, and I use AI agents with TDD approach in my daily development work.
 

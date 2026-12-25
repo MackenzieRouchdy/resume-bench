@@ -1,6 +1,6 @@
 # Ravi Ramakrishnan Athmanathan
 
-Pleasanton, CA | [rathmanathan@outlook.com](mailto:rathmanathan@outlook.com)
+Pleasanton, CA
 
 - **LinkedIn**: ravirathmanathan
 

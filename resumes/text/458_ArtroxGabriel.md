@@ -1,6 +1,6 @@
 # Antonio Gabriel Carmo Rego
 
-Fortaleza, CE, Brazil | [antgabriel.dev@gmail.com](mailto:antgabriel.dev@gmail.com) | +55 (85) 98951-1803
+Fortaleza, CE, Brazil
 
 - **LinkedIn**: antgabriel
 - **GitHub**: ArtroxGabriel

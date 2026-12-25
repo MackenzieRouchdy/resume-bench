@@ -2,7 +2,7 @@
 
 **Data Engineer**
 
-[cristian@abrante.me](mailto:cristian@abrante.me) | +34 634 682 893 | <https://cristianabrante.com> | Barcelona, Spain, ES
+<https://cristianabrante.com> | Barcelona, Spain, ES
 
 - **LinkedIn**: [cristianabrante](https://www.linkedin.com/in/cristianabrante/)
 - **GitHub**: [CristianAbrante](https://github.com/CristianAbrante)

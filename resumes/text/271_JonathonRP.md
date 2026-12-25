@@ -2,8 +2,6 @@
 
 **FullStack Software Engineer**
 
-[jreesep@gmail.com](mailto:jreesep@gmail.com)
-
 - **Linkedin**: [Jonathon Reese Perry](https://www.linkedin.com/in/jonathon-reese-perry-b89945129/)
 - **Github**: [JonathonRP](https://github.com/JonathonRP)
 

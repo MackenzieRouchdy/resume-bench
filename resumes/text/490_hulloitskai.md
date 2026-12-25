@@ -1,7 +1,5 @@
 # Kai Xie
 
-[hello@itskai.me](mailto:hello@itskai.me)
-
 - **GitHub**: [hulloitskai](https://github.com/hulloitskai)
 - **LinkedIn**: [hulloitskai](https://linkedin.com/in/hulloitskai)
 

@@ -5,7 +5,7 @@ Heungsub Lee
 ============
 
 Contact {: .label }
-: [heungsub@subl.ee](mailto:heungsub@subl.ee)
+: [[email redacted]](mailto:[email redacted])
   {: .attr }
 
 Web Sites {: .label }

@@ -2,7 +2,7 @@
 
 **Ph.D. Student at UIUC**
 
-[hsus2@illinois.edu](mailto:hsus2@illinois.edu) | <https://huhuman.github.io> | Champaign, Illinois, US
+<https://huhuman.github.io> | Champaign, Illinois, US
 
 - **GitHub**: [huhuman](https://github.com/huhuman)
 - **LinkedIn**: [shunhsianghsu](https://www.linkedin.com/in/shunhsianghsu/)

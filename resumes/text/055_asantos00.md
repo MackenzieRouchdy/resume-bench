@@ -2,7 +2,7 @@
 
 **Engineering lead / Full-stack developer**
 
-[alexandre.santozz@gmail.com](mailto:alexandre.santozz@gmail.com) | <https://alexandrempsantos.com> | Ericeira, Lisbon, PT
+<https://alexandrempsantos.com> | Ericeira, Lisbon, PT
 
 - **twitter**: [ampsantos0](https://twitter.com/ampsantos0)
 - **github**: [asantos00](https://github.com/asantos00)

@@ -2,10 +2,9 @@
 
 **Software Developer**
 
-[hrithikrana216@gmail.com](mailto:hrithikrana216@gmail.com) | <https://ritikrana.com> | Delhi, India, IN
+<https://ritikrana.com> | Delhi, India, IN
 
 - **GitHub**: [@ritik_Rana](https://github.com/ritikdevelop)
-- **Email**: mailto:hrithikrana216@gmail.com
 - **LinkedIn**: [Ritik Rana](https://www.linkedin.com/in/ritik-rana-37aa0b232/)
 
 ## Summary

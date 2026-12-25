@@ -1,6 +1,6 @@
 # Daniel Rodriguez
 
-hello@dani-rodriguez.info | [LinkedIn (Daniel Rodríguez Ramírez)](https://www.linkedin.com/in/daniel-rodriguez-ramirez-6373a391/) | [GitHub](https://github.com/erperejildo) | [StackOverflow (4858133)](https://stackoverflow.com/users/4858133/dani)
+[LinkedIn (Daniel Rodríguez Ramírez)](https://www.linkedin.com/in/daniel-rodriguez-ramirez-6373a391/) | [GitHub](https://github.com/erperejildo) | [StackOverflow (4858133)](https://stackoverflow.com/users/4858133/dani)
 
 ## Summary
 

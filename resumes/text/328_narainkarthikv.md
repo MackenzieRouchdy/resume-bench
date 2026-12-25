@@ -2,12 +2,11 @@
 
 **AI-Augmented Software Engineer**
 
-[narainkarthik812@gmail.com](mailto:narainkarthik812@gmail.com) | <https://narainkarthikv.com/> | Coimbatore, India, IN
+<https://narainkarthikv.com/> | Coimbatore, India, IN
 
 - **LinkedIn**: [Narainkarthik Vellingiri](https://www.linkedin.com/in/narainkarthik-vellingiri/)
 - **GitHub**: [narainkarthikv](https://github.com/narainkarthikv)
 - **Medium**: [narainkarthikv](https://narainkarthikv.medium.com/)
-- **Email**: mailto:narainkarthik812@gmail.com
 
 ## Summary
 

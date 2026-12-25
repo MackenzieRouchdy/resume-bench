@@ -2,7 +2,7 @@
 
 **Staff Engineer & Senior Consultant**
 
-Phone: [+47 45 80 65 89](tel:+4745806589) | Email: [christian.ekrem@gmail.com](mailto:christian.ekrem@gmail.com) | [LinkedIn](https://www.linkedin.com/in/christian-ekrem) | [cekrem.github.io](https://cekrem.github.io)
+[LinkedIn](https://www.linkedin.com/in/christian-ekrem) | [cekrem.github.io](https://cekrem.github.io)
 
 ## Summary
 
@@ -16,7 +16,7 @@ Before tech, Christian worked in film and TV as a director and cinematographer. 
 
 Outside work: father of three, reads the Bible daily, plays multiple instruments, lifts weights, and stays competitive at chess and Super Smash Bros. He's a regular contributor to [Elm Weekly](https://www.elmweekly.nl/), writes at [cekrem.github.io](https://cekrem.github.io), and contributes to open source.
 
-**Interested in working with Christian?** [Get in touch with Ensō Consulting](mailto:christian@enso.no,mia@enso.no,havard@enso.no)
+**Interested in working with Christian?**
 
 ## Education
 
@@ -263,7 +263,5 @@ Java, PHP, Node.js, Vue.js, Angular, Swift/iOS
 
 ## Contact
 
-- **Email:** [christian.ekrem@gmail.com](mailto:christian.ekrem@gmail.com)
-- **Phone:** [+47 45 80 65 89](tel:+4745806589)
 - **LinkedIn:** [linkedin.com/in/christian-ekrem](https://www.linkedin.com/in/christian-ekrem)
 - **Website:** [cekrem.github.io](https://cekrem.github.io)

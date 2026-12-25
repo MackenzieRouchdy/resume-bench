@@ -2,7 +2,7 @@
 
 **Agentic Systems Architect**
 
-[serbyn.vitalii@gmail.com](mailto:serbyn.vitalii@gmail.com) | <https://serbyn.io> | Kyiv, Ukraine, UA
+<https://serbyn.io> | Kyiv, Ukraine, UA
 
 - **LinkedIn**: [vitalii-serbyn-b517a083](https://www.linkedin.com/in/vitalii-serbyn-b517a083)
 - **GitHub**: [vitamin33](https://github.com/vitamin33)

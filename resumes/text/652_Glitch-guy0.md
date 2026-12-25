@@ -51,8 +51,6 @@ Ship a working AI agent in 30 minutes with full type safety, memory management, 
 
 | Platform | Link |
 |---|---|
-| Email | prajwalm9845@gmail.com |
-| Phone | +91 98451 20297 |
 | GitHub | github.com/Glitch-guy0 |
 | Blog | glitch-guy0.github.io/blog |
 | Location | Bangalore, India |
@@ -142,8 +140,6 @@ Currently accepting freelance/contract AI and backend engineering projects. Open
 
 ## 9. Contact
 
-**Email:** prajwalm9845@gmail.com
-**Phone:** +91 98451 20297
 **Location:** Bangalore, India (open to remote work)
 
 **Contact Form Fields:** Name, Email, Message

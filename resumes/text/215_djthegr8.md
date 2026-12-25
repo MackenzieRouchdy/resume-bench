@@ -2,7 +2,7 @@
 
 **B.Tech EE student**
 
-[dweepjoshipuracar@gmail.com](mailto:dweepjoshipuracar@gmail.com) | +91 9353493288 | <https://djthegr8.github.io> | Kanpur, Uttar Pradesh, IN
+<https://djthegr8.github.io> | Kanpur, Uttar Pradesh, IN
 
 - **LinkedIn**: [dj-ai](https://linkedin.com/in/dj-ai)
 - **GitHub**: [djthegr8](https://github.com/djthegr8)

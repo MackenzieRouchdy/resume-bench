@@ -3,8 +3,8 @@
 
 > [buegling.com](http://buegling.com)
 > [github.com/neonichu](https://github.com/neonichu)
-> [boris@buegling.com](mailto:boris@buegling.com)
-> +49 176 20162696
+> [[email redacted]](mailto:[email redacted])
+> [phone redacted]
 
 ------
 

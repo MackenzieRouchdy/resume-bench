@@ -1,7 +1,7 @@
 # Jônatas Davi Paganini
 **Systems Researcher — PostgreSQL Storage Internals, Multidimensional Indexing & Computational Biology**  
 📍 Paraíso, SC, Brazil *(Willing to relocate to Europe)*  
-✉️ [jonatasdp@gmail.com](mailto:jonatasdp@gmail.com) | 🐙 [github.com/jonatas](https://github.com/jonatas) | 🔗 [linkedin.com/in/jonatasdp](https://linkedin.com/in/jonatasdp) | 🌐 [ideia.me](https://ideia.me)
+🐙 [github.com/jonatas](https://github.com/jonatas) | 🔗 [linkedin.com/in/jonatasdp](https://linkedin.com/in/jonatasdp) | 🌐 [ideia.me](https://ideia.me)
 
 ---
 

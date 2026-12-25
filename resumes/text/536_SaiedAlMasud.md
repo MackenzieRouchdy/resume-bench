@@ -1,6 +1,6 @@
 # Saied Al Masud
 
-Dhaka, Bangladesh | [saiedalmasud@gmail.com](mailto:saiedalmasud@gmail.com) | +880 1775603500
+Dhaka, Bangladesh
 
 ## Career Objective
 
@@ -104,4 +104,4 @@ GPA: 5.00/5.00
 
 ## References
 
-- **Dr. Mohammad Mahmudul Hasan**: Associate Professor, Department of Computer Science; Member, Research and Publication Steering Committee (FST); American International University-Bangladesh (AIUB); Mobile: +880 1717-176957; Email: m.hasan@aiub.edu
+- **Dr. Mohammad Mahmudul Hasan**: Associate Professor, Department of Computer Science; Member, Research and Publication Steering Committee (FST); American International University-Bangladesh (AIUB); Mobile: ; Email:

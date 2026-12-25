@@ -1,5 +1,5 @@
 **George Larson**\
-[george.g.larson@pm.me](mailto\:george.g.larson@pm.me) • 412-945-0101 • [LinkedIn](https://www.linkedin.com/in/georgelarson/) • [georgelarson.me](https://georgelarson.me/) • Pittsburgh, PA
+[[email redacted]](mailto\:[email redacted]) • [phone redacted] • [LinkedIn](https://www.linkedin.com/in/georgelarson/) • [georgelarson.me](https://georgelarson.me/) • Pittsburgh, PA
 
 ---
 

@@ -2,7 +2,7 @@
 
 **Software Engineer**
 
-[armando.hvillalobos@outlook.com](mailto:armando.hvillalobos@outlook.com) | (222) 119-9393 | <https://arvillalobos.github.io>
+<https://arvillalobos.github.io>
 
 - **LinkedIn**: [Luis Armando Hernández Villalobos](http://linkedin.com/in/luis-armando-hernandez-villalobos-682234260)
 - **Github**: [ArVillalobos](https://github.com/ArVillalobos)

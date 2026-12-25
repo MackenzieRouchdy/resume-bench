@@ -3,8 +3,8 @@
 basics:
     name: "Joshua Harlow"
     label: "Senior Staff Software Engineer"
-    email: "harlowja@gmail.com"
-    phone: "(408) 679-7845"
+    email: "[email redacted]"
+    phone: "[redacted]"
     summary: |
       Highly talented engineer with many years of experience in distributed
       systems, web systems, cloud platforms, opensource sofware and even some
@@ -18,8 +18,8 @@ basics:
       measure) and enjoy working with smart and talented other engineers
       and even some management as needed ;)
     location:
-      address: "45 Albatross Ct."
-      postalCode: "CA 95008"
+      address: "[redacted]"
+      postalCode: "[redacted]"
       city: "Campbell"
       countryCode: "US"
       region: "California"

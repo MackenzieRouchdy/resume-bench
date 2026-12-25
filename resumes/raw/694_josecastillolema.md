@@ -1,7 +1,7 @@
 # José Castillo Lema
 
 **Software Engineer**
-Madrid, Spain | [josecastillolema@gmail.com](mailto:josecastillolema@gmail.com) | [LinkedIn](https://www.linkedin.com/in/jose-castillo-lema/) | [Blog](https://josecastillolema.github.io/) | [GitHub](https://github.com/josecastillolema)
+Madrid, Spain | [[email redacted]](mailto:[email redacted]) | [LinkedIn](https://www.linkedin.com/in/jose-castillo-lema/) | [Blog](https://josecastillolema.github.io/) | [GitHub](https://github.com/josecastillolema)
 
 ---
 

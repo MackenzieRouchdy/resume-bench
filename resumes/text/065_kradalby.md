@@ -2,7 +2,7 @@
 
 **Software Engineer**
 
-[kristoffer@dalby.cc](mailto:kristoffer@dalby.cc) | +47 456 73 429 | <https://kradalby.no> | Leiden, NL
+<https://kradalby.no> | Leiden, NL
 
 - **GitHub**: github.com/kradalby
 - **linkedin**: linkedin.com/in/kradalby

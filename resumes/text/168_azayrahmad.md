@@ -2,7 +2,7 @@
 
 **Senior Software Developer**
 
-[azayrahmad@gmail.com](mailto:azayrahmad@gmail.com) | +62 852 1752 0879 | <https://azayrahmad.github.io> | Denpasar, Bali, ID
+<https://azayrahmad.github.io> | Denpasar, Bali, ID
 
 - **LinkedIn**: [aziz-rahmad](https://linkedin.com/in/aziz-rahmad)
 - **GitHub**: [azayrahmad](https://github.com/azayrahmad)

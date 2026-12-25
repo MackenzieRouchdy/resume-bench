@@ -2,7 +2,7 @@
 
 **Software Engineer**
 
-[royhudson2099@gmail.com](mailto:royhudson2099@gmail.com) | +507 65643275 | Ciudad de Panamá, Panamá, PTY
+Ciudad de Panamá, Panamá, PTY
 
 - **LinkedIn**: [Roy Hudson](https://www.linkedin.com/in/roy-hudson-55a01a175/)
 - **X**: [Roy Hudson](https://twitter.com/RoyGHudsonO)

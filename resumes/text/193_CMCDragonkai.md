@@ -2,7 +2,7 @@
 
 **Developer**
 
-[roger.qiu@polyhack.io](mailto:roger.qiu@polyhack.io) | <https://gist.github.com/CMCDragonkai>
+<https://gist.github.com/CMCDragonkai>
 
 - **Github**: [CMCDragonkai](https://github.com/CMCDragonkai)
 - **LinkedIn**: [qiuroger](https://www.linkedin.com/in/qiuroger)

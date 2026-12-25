@@ -1,6 +1,6 @@
 # Willem Vanhulle
 
-willemvanhulle@protonmail.com | [www.willemvanhulle.tech](https://www.willemvanhulle.tech) | +32 479 080 252
+ | [www.willemvanhulle.tech](https://www.willemvanhulle.tech) |
 
 ## Experience
 

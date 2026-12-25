@@ -1,6 +1,6 @@
 # Saul Cooperman
 
-United Kingdom | [saulcoops@gmail.com](mailto:saulcoops@gmail.com) | +44 7943 080 262 | <https://saul.sh/>
+United Kingdom | <https://saul.sh/>
 
 - **LinkedIn**: saul-cooperman
 

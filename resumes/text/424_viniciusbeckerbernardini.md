@@ -2,7 +2,7 @@
 
 **Senior Full Stack Developer**
 
-[vbkmma@gmail.com](mailto:vbkmma@gmail.com) | BR
+BR
 
 - **LinkedIn**: [vinicius-b-bernardini](https://www.linkedin.com/in/vinicius-b-bernardini/)
 

@@ -1,6 +1,6 @@
 # Yogeash Nehra
 
-Auckland, NZ | 02041296097 | yogi.nehra14@gmail.com  
+Auckland, NZ
 LinkedIn: https://linkedin.com/in/yogeash-nehra | GitHub: https://github.com/yogeash-nehra | Portfolio: https://yogeashnehra.com
 
 ## Profile

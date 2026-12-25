@@ -2,7 +2,7 @@
 
 Senior Software Engineer & Technical Leader
 
-London, United Kingdom | <isaac.byles@email.com> | +44 (0) 123 456 7890 | [LinkedIn](https://linkedin.com/in/isaacbyles) | [GitHub](https://github.com/isaacbyles)
+London, United Kingdom | [LinkedIn](https://linkedin.com/in/isaacbyles) | [GitHub](https://github.com/isaacbyles)
 
 ## Professional Summary
 

@@ -1,6 +1,6 @@
 # Aniket Mandloi
 
-+91-78984-46115 | aniketmandloi900@gmail.com | LinkedIn | GitHub | Portfolio
+LinkedIn | GitHub | Portfolio
 
 ## Technical Skills
 

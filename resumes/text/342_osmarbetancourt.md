@@ -2,7 +2,7 @@
 
 **Tech Leader & End-to-End AI Platform Engineer (Full Stack · Cloud · DevSecOps · MCPs / AI Agents)**
 
-[oaba.dev@gmail.com](mailto:oaba.dev@gmail.com) | +584121817101 | <https://www.betancourtosmar.com> | Caracas, Distrito Capital, VE
+<https://www.betancourtosmar.com> | Caracas, Distrito Capital, VE
 
 - **GitHub**: [osmarbetancourt](https://github.com/osmarbetancourt)
 - **LinkedIn**: [BetancourtOsmar](https://www.linkedin.com/in/BetancourtOsmar)

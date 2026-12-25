@@ -1,6 +1,6 @@
 # Joe Wiegert
 
-[jrwiegs@gmail.com](mailto:jrwiegs@gmail.com) | <https://www.jrwportfolio.com/>
+<https://www.jrwportfolio.com/>
 
 - **LinkedIn**: jrwiegs
 - **GitHub**: jrwiegsDev

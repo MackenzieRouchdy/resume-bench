@@ -1,6 +1,6 @@
 # Fagner Rosa
 
-Brazil | +55 11 95390-7832 | fpr@fastmail.com | [linkedin.com/in/fagner-rosa-ruby-on-rails-developer](http://linkedin.com/in/fagner-rosa-ruby-on-rails-developer)
+Brazil | [linkedin.com/in/fagner-rosa-ruby-on-rails-developer](http://linkedin.com/in/fagner-rosa-ruby-on-rails-developer)
 
 **Ruby on Rails Developer | Hotwire | ReactJS | RSpec | Sidekiq | GraphQL**
 

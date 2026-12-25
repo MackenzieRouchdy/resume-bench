@@ -1,7 +1,5 @@
 # Pedro Fontanarrosa
 
-Email: pfontanarrosa@gmail.com | Tel: +44 756 459 4770
-
 ## Summary
 
 Broadly skilled researcher with a strong foundation in computational/software engineering and biological sciences. Extensive experience developing Genetic Design Automation (GDA) tools and mathematical models for genetic circuit design acquired during Master's and PhD research. Currently expanding into advanced machine learning algorithm development at UCL—designing custom Gaussian process regression kernels, applying Bayesian inference with VAR regression for time-series analysis, and developing physics-informed neural networks to infer biological system dynamics. Excels in remote, multidisciplinary collaborations.

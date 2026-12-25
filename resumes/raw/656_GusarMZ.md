@@ -1,7 +1,7 @@
 # Alex Do's Curriculum Vitae
 
 **Name:** Alex Do  
-**Email:** alex.do@email.com  
+**Email:** [email redacted]  
 **Location:** New York, NY
 
 ## Summary:

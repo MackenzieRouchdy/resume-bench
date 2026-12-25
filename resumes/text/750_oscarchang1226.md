@@ -1,7 +1,6 @@
 # Oscar Chang
 
 ## Contact Information
-- **Email:** oscarchang1226@gmail.com
 - **LinkedIn:** [linkedin.com/in/oscarchang1226](https://linkedin.com/in/oscarchang1226)
 - **GitHub:** [github.com/oscarchang1226](https://github.com/oscarchang1226)
 
@@ -28,7 +27,6 @@ Full Stack Software Engineer with 8 years of experience designing and developing
 - Design user interfaces with ReactJS and VueJS to ensure responsive and seamless user experiences across devices.
 - Mentor junior developers and conduct code reviews.
 - Actively participate in Agile practices including daily stand-ups, sprint planning, and code reviews, contributing to collaborative team efficiency and project success.
-
 
 ### Software Developer
 *June 2016 - July 2021*

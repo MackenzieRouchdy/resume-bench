@@ -1,5 +1,5 @@
 # Tyler Mace - Curriculum Vitae
-##### Salt Lake City, UT | (385) 288 9444 | tylerdmace at gmail dot com
+##### Salt Lake City, UT | [phone redacted] | [email redacted]
 
 ## Current
 Exploring new opportunities. Currently interested in the areas of AI, blockchains, computational biology & bioinformatics, and complex systems engineering.

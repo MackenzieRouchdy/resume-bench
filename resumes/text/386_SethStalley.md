@@ -2,7 +2,7 @@
 
 **Senior Software Engineer**
 
-[sethstalley@gmail.com](mailto:sethstalley@gmail.com) | +1 (425) 748-4054 | <https://sethstalley.com> | US
+<https://sethstalley.com> | US
 
 - **Twitter**: [sethstalley](https://twitter.com/sethstalley)
 

@@ -1,7 +1,7 @@
 ### Andrew S. Erwin
 
-Kiel, WI • (920) 306-5189  
-andrewerwin73@gmail.com • [andrewthecoder.com](https://andrewthecoder.com)  
+Kiel, WI • [phone redacted]  
+[email redacted] • [andrewthecoder.com](https://andrewthecoder.com)  
 [github.com/andrewthecodertx](https://github.com/andrewthecodertx) • [linkedin.com/in/andrewthecoder](https://linkedin.com/in/andrewthecoder)
 
 #### Software Engineer | Web Developer | AI Researcher

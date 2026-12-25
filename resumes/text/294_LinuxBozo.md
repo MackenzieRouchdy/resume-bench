@@ -2,8 +2,6 @@
 
 **Engineering Leadership**
 
-[linuxbozo@gmail.com](mailto:linuxbozo@gmail.com)
-
 - **github**: [linuxbozo](https://github.com/linuxbozo)
 
 ## Summary

@@ -3,9 +3,9 @@
 **Senior Software Engineer**
 
 📍 Palestine, Jenin  
-📞 +970 598 509 358 | +970 569 633 512  
+📞 [phone redacted] | [phone redacted]  
 🌐 [abusalameh.dev](https://abusalameh.dev)  
-✉️ future.adv2@gmail.com  
+✉️ [email redacted]  
 
 ---
 

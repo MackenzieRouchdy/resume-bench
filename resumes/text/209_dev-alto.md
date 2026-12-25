@@ -2,7 +2,7 @@
 
 **Student and Aspiring Software Engineer**
 
-[hernandez29@my.smccd.edu](mailto:hernandez29@my.smccd.edu) | (650) 703-0570 | Daly City, California, US
+Daly City, California, US
 
 - **LinkedIn**: [Jonnald Hernandez](https://www.linkedin.com/in/jonnaldh/)
 

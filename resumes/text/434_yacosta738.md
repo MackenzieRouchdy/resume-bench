@@ -2,7 +2,7 @@
 
 **Senior software engineer and architect building reliable distributed systems for banking and fintech.**
 
-[contact@yunielacosta.com](mailto:contact@yunielacosta.com) | +34 687 687 869 | <https://yunielacosta.com> | valencia, Valencia, ES
+<https://yunielacosta.com> | valencia, Valencia, ES
 
 - **X**: [yacosta738](https://x.com/yacosta738)
 - **GitHub**: [yacosta738](https://github.com/yacosta738)

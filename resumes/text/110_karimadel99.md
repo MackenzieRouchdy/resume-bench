@@ -2,7 +2,7 @@
 
 **Frontend Tech Lead | React · TypeScript · AI-Powered Products**
 
-Cairo, Egypt | karim.adel9922@gmail.com | +20 101 029 8062 | [LinkedIn](https://linkedin.com/in/karim-adel-961506222) | [GitHub](https://github.com/karimadel99) | [Portfolio](https://portfolio-karimadels-projects.vercel.app)
+Cairo, Egypt | [LinkedIn](https://linkedin.com/in/karim-adel-961506222) | [GitHub](https://github.com/karimadel99) | [Portfolio](https://portfolio-karimadels-projects.vercel.app)
 
 ## Professional Summary
 

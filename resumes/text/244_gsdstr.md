@@ -2,7 +2,7 @@
 
 **Full-stack Software Engineer & Founding Engineer | 10+ Years Web & Mobile Mastery (JavaScript, Python, Java, Kotlin, Swift) | MVP Specialist | Startup Architect | Math & CS Master's**
 
-[gsdstr@gmail.com](mailto:gsdstr@gmail.com) | +90 535 679 07 60 | <https://www.joul.in> | Mersin, Turkey, TR
+<https://www.joul.in> | Mersin, Turkey, TR
 
 - **LinkedIn**: [stepan-grigorovich](https://www.linkedin.com/in/stepan-grigorovich/)
 - **GitHub**: [gsdstr](https://github.com/gsdstr)

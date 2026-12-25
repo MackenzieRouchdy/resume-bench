@@ -1,6 +1,6 @@
 # Navinn Ravindaran
 
-[navinn@duck.com](mailto:navinn@duck.com) | <https://navn.me> | New York, New York, US
+<https://navn.me> | New York, New York, US
 
 - **github-alt**: [navn-r](https://github.com/navn-r)
 - **linkedin**: [navn-r](https://www.linkedin.com/in/navn-r)

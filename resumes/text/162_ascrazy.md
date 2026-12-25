@@ -2,7 +2,7 @@
 
 **Senior Software Engineer**
 
-[i.alexandr.sh@gmail.com](mailto:i.alexandr.sh@gmail.com) | <https://linkedin.com/in/ashahorsky/> | PL
+<https://linkedin.com/in/ashahorsky/> | PL
 
 - **LinkedIn**: [ashahorsky](https://linkedin.com/in/ashahorsky/)
 - **GitHub**: [ascrazy](https://github.com/ascrazy)

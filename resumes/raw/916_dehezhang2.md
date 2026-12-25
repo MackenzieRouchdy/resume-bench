@@ -416,7 +416,7 @@ body, .page, .page__content, .author__name, .author__bio,
 </style>
 
 <div class="cv-meta">
-  <span><i class="fas fa-fw fa-envelope"></i> <a href="mailto:deheng.zhang@insait.ai">deheng.zhang@insait.ai</a></span>
+  <span><i class="fas fa-fw fa-envelope"></i> <a href="mailto:[email redacted]">[email redacted]</a></span>
   <span><i class="fas fa-fw fa-map-marker-alt"></i> Sofia, Bulgaria</span>
   <span><i class="fas fa-fw fa-globe"></i> <a href="https://dehezhang2.github.io/">dehezhang2.github.io</a></span>
 </div>

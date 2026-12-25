@@ -1,6 +1,4 @@
 # Noah Williams
-- Email: noah.williams@example.dev
-- Phone: +44 11 111 11111
 
 ## Profile
 Noah Williams is a seasoned Full Stack Engineer with 18 years of experience in software development, specializing in building both front-end and back-end of applications. With a strong foundation in multiple programming languages including Java, Python, HTML/CSS, JavaScript, and frameworks such as Angular, React, and Node.js, Noah excels in developing responsive and efficient software solutions. His profound knowledge in managing databases like MySQL and MongoDB and his expertise in UI/UX design make him a perfect fit for innovative environments like AI Fund.

@@ -1,6 +1,6 @@
 # Dev Namdev
 
-devnamdevcse@gmail.com | [LinkedIn](https://www.linkedin.com/in/devnamdev/) | [GitHub](https://github.com/devnamdev2003)
+[LinkedIn](https://www.linkedin.com/in/devnamdev/) | [GitHub](https://github.com/devnamdev2003)
 
 ## Education
 

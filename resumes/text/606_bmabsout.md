@@ -1,10 +1,6 @@
 # Bassel El Mabsout 
 ## Software Developer
 
-> [bme11@mail.aub.edu](mailto:bme11@mail.aub.edu)  
-> (961) 70-975965
-
-
 > [PDF Output](resume.pdf)
 
 ------

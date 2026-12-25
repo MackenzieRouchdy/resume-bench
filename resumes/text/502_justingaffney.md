@@ -2,7 +2,7 @@
 
 **Senior Software Engineer**
 
-[me@justingaffney.dev](mailto:me@justingaffney.dev) | <https://justingaffney.dev> | Brisbane, Queensland, AU
+<https://justingaffney.dev> | Brisbane, Queensland, AU
 
 - **GitHub**: [justingaffney](https://github.com/justingaffney)
 - **LinkedIn**: [justingaffney-dev](https://linkedin.com/in/justingaffney-dev)

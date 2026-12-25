@@ -2,7 +2,7 @@
 
 **Software Engineer**
 
-[anil.selvi13@gmail.com](mailto:anil.selvi13@gmail.com) | <https://github.com/selvianl> | TR
+<https://github.com/selvianl> | TR
 
 - **LinkedIn**: [selvianl](https://www.linkedin.com/in/selvianl/)
 - **Github**: [selvianl](https://www.github.com/selvianl/)

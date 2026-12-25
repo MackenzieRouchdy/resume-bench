@@ -2,7 +2,7 @@
 
 **Senior Backend Software Engineer**
 
-[eu@lucasmezencio.com](mailto:eu@lucasmezencio.com) | +351 938 232 024 | <https://about.me/lucasmezencio> | Lourinhã, Lisbon, Portugal
+<https://about.me/lucasmezencio> | Lourinhã, Lisbon, Portugal
 
 - **linkedin**: [lucasmezencio](https://linkedin.com/in/lucasmezencio)
 - **github**: [lucasmezencio](https://github.com/lucasmezencio)

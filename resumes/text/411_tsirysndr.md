@@ -2,7 +2,7 @@
 
 **FullStack JS & Golang Developer**
 
-[tsiry.sndr@gmail.com](mailto:tsiry.sndr@gmail.com) | +261 34 42 899 31 | <https://profile.codersrank.io/user/tsirysndr> | Antananarivo, Analamanga, MG
+<https://profile.codersrank.io/user/tsirysndr> | Antananarivo, Analamanga, MG
 
 - **Twitter**: [tsiry_sndr](https://twitter.com/tsiry_sndr)
 - **Github**: [tsirysndr](https://github.com/tsirysndr)

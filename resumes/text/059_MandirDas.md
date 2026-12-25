@@ -2,7 +2,7 @@
 
 Flutter Developer | AWS Cloud | AI-Integrated Applications
 
-+91 9800987956 | dasmandir0@gmail.com | Siliguri, WB | GitHub | LinkedIn
+Siliguri, WB | GitHub | LinkedIn
 
 ## Summary
 

@@ -1,6 +1,6 @@
 # Aaryn Biro
 
-**Principal Engineer & Founder** · London, ON · aaryn.alexander@gmail.com  
+**Principal Engineer & Founder** · London, ON · [email redacted]  
 [github.com/aabiro](https://github.com/aabiro) · [linkedin.com/in/aabiro](https://www.linkedin.com/in/aabiro/)
 
 ## Professional summary

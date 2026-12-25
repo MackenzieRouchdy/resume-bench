@@ -1,6 +1,6 @@
 # Guneet Aggarwal
 
-[guneetaggarwal@gmail.com](mailto:guneetaggarwal@gmail.com) | <https://guneet.dev/>
+<https://guneet.dev/>
 
 - **LinkedIn**: guneet-aggarwal
 - **GitHub**: guneet-xyz

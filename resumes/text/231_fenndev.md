@@ -2,7 +2,7 @@
 
 **Full-Stack Software Developer**
 
-[contact@fenndev.io](mailto:contact@fenndev.io) | 907-312-0573 | <https://fenndev.io> | Tacoma, Washington, US
+<https://fenndev.io> | Tacoma, Washington, US
 
 - **GitHub**: [fenndev](https://github.com/fenndev)
 - **LinkedIn**: [fenndev](https://linkedin.com/in/fenndev)

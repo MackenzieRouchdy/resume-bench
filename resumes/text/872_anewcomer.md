@@ -1,6 +1,6 @@
 # Aaron Newcomer
 
-resume@aaronnewcomer.net | +1 (720) 446-8093
++1
 
 ## Technical Skills
 

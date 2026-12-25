@@ -1,6 +1,6 @@
 # Satria Bagus Wicaksono
 
-[contact@satriabw.dev](mailto:contact@satriabw.dev) | <https://satriabw.dev> | Hasselt, BE
+<https://satriabw.dev> | Hasselt, BE
 
 - **Google Scholar**: [https://scholar.google.com/citations?user=k3686FsAAAAJ&hl=en](https://scholar.google.com/citations?user=k3686FsAAAAJ&hl=en)
 - **GitHub**: [satriabw](https://github.com/satriabw)

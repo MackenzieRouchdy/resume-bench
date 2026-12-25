@@ -2,7 +2,7 @@
 
 **Software Developer**
 
-[lpdavis13@gmail.com](mailto:lpdavis13@gmail.com) | (740)334-8424 | <http://lucky13.technology> | Redwood City, California, US
+<http://lucky13.technology> | Redwood City, California, US
 
 - **LinkedIn**: [lpdavis](https://www.linkedin.com/in/lpdavis/)
 - **Github**: [spookyd](https://github.com/spookyd)

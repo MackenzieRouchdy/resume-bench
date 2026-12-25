@@ -1,8 +1,6 @@
 # Ryan Carey
 
 San Francisco, CA
-me@ryancarey.ca
-(530) 588 8410
 
 github.com/protean-shake
 linkedin.com/in/yaryancarey

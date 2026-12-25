@@ -3,12 +3,12 @@
     "name": "Italo Zambrano",
     "label": "Full Stack Software Engineer",
     "image": "/me.jpeg",
-    "email": "antonioitalo.xzz@gmail.com",
-    "phone": "+593 994688464",
+    "email": "[email redacted]",
+    "phone": "[redacted]",
     "summary": "I'm a Fullstack Software Engineer with solid experience in designing and building scalable web applications using Python, Go, Node.js, and TypeScript, react and angular. I’ve worked extensively with cloud platforms like AWS and Azure, containerization tools such as Docker, and infrastructure as code using Terraform. My background includes implementing solutions based on microservices architecture, domain-driven design (DDD), and clean architecture principles. I enjoy collaborating in agile environments, solving complex problems, and delivering high-quality software.",
     "location": {
-      "address": "Miguel Medina y SN",
-      "postalCode": "170208",
+      "address": "[redacted]",
+      "postalCode": "[redacted]",
       "city": "Quito",
       "countryCode": "EC",
       "region": "Ecuador"
@@ -57,12 +57,12 @@
     {
       "name": "Sebastian Alvarez",
       "job": "Senior Software Engineer",
-      "email": "sebask8er.alvarez@gmail.com"
+      "email": "[email redacted]"
     },
     {
       "name": "Gabriel Viera",
       "job": "Senior Software Engineer",
-      "email": "cristhian.viera1@gmail.com"
+      "email": "[email redacted]"
     }
   ],
   "education": [

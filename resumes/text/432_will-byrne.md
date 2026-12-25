@@ -2,7 +2,7 @@
 
 **Senior Full Stack Software Developer**
 
-[will.alex.byrne@gmail.com](mailto:will.alex.byrne@gmail.com) | +447429700455 | <https://willbyrne.dev> | UK
+<https://willbyrne.dev> | UK
 
 - **LinkedIn**: [will-byrne-34418853](https://www.linkedin.com/in/will-byrne-34418853/)
 - **GitHub**: [will-byrne](https://github.com/will-byrne)

@@ -3,12 +3,12 @@
 		"name": "Clark Mitchell",
 		"label": "Software Developer",
 		"picture": "",
-		"email": "contact@clarkmitchell.dev",
-		"phone": "(352) 613-1150",
+		"email": "[email redacted]",
+		"phone": "[redacted]",
 		"website": "https://clarkmitchell.dev",
 		"location": {
-			"address": "318 Oak Place",
-			"postalCode": "80829",
+			"address": "[redacted]",
+			"postalCode": "[redacted]",
 			"city": "Manitou Springs",
 			"countryCode": "US",
 			"region": "Colorado"
@@ -119,6 +119,6 @@
   }],
 	"references": [{
         "name": "Cameron Cooper",
-        "email": "lessercylinder@gmail.com"
+        "email": "[email redacted]"
 	}]
 }

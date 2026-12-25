@@ -1,6 +1,6 @@
 # Kane Nguyen
 
-Ho Chi Minh City, Vietnam | [nguyenxuankha5371@gmail.com](mailto:nguyenxuankha5371@gmail.com) | +84915421830 | <https://kanenguyen.com>
+Ho Chi Minh City, Vietnam | <https://kanenguyen.com>
 
 - **LinkedIn**: kha-nguyen-29732a209
 - **GitHub**: KaneNguyen03

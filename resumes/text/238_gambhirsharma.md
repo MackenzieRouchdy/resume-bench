@@ -2,7 +2,7 @@
 
 **DevOps Engineer**
 
-[hey@gambhir.dev](mailto:hey@gambhir.dev) | +39 351 474 6445 | <https://gambhir.dev> | Rome, IT
+<https://gambhir.dev> | Rome, IT
 
 - **GitHub**: [gambhirsharma](https://github.com/gambhirsharma)
 - **LinkedIn**: [gambhir-sharma](https://www.linkedin.com/in/gambhir-sharma/)

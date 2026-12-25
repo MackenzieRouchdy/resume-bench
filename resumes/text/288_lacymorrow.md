@@ -2,7 +2,7 @@
 
 **Agentic & web engineer + open-source developer + hardware hacker**
 
-[me@lacymorrow.com](mailto:me@lacymorrow.com) | (704) 451-6680 | <https://www.lacymorrow.com> | Charlotte, US
+<https://www.lacymorrow.com> | Charlotte, US
 
 - **LinkedIn**: [lacymorrow](https://www.linkedin.com/in/lacymorrow/)
 - **Twitter**: [lacybuilds](https://x.com/lacybuilds)

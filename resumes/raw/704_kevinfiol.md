@@ -5,8 +5,8 @@ template = "resume.html"
 
 # Kevin F.
 
-* Email: [me@kevinfiol.com](mailto:me@kevinfiol.com)
-* Phone: 802-753-0369
+* Email: [[email redacted]](mailto:[email redacted])
+* Phone: [phone redacted]
 * Location: Florida, USA
 * Homepage: [kevinfiol.com](https://www.kevinfiol.com)
 * Portfolio: [github.com/kevinfiol](https://www.github.com/kevinfiol)

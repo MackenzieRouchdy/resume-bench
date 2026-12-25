@@ -2,7 +2,7 @@
 
 **Computer and Informatics Engineer**
 
-[benja.jorquera.j@gmail.com](mailto:benja.jorquera.j@gmail.com) | (+569) 93362209 | <https://benjajorquera.github.io/> | Santiago, RM, CL
+<https://benjajorquera.github.io/> | Santiago, RM, CL
 
 ## Summary
 

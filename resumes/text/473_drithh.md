@@ -1,6 +1,6 @@
 # Adriel Alfeus Hutabarat
 
-Bekasi, Jawa Barat | [adrielalfeus@gmail.com](mailto:adrielalfeus@gmail.com) | +6281293586210 | <https://adriel.id>
+Bekasi, Jawa Barat | <https://adriel.id>
 
 - **GitHub**: drithh
 

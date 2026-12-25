@@ -1,6 +1,6 @@
 # Craig Buchek
 
-[craig.buchek@gmail.com](mailto:craig.buchek@gmail.com) | 314-374-5780 | <https://craigbuchek.com> | [GitHub](https://github.com/booch)
+<https://craigbuchek.com> | [GitHub](https://github.com/booch)
 
 ## Summary
 

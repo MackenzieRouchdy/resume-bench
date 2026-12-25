@@ -2,7 +2,7 @@
 
 How to write a top-tier, ATS-friendly resume good enough to pass resume screenings by Google, Amazon, Facebook and Microsoft
 
-[contact@techinterviewhandbook.org](mailto:contact@techinterviewhandbook.org) | [GitHub Discussion](https://github.com/buffyhridoy/aipapersummary//discussions)
+[GitHub Discussion](https://github.com/buffyhridoy/aipapersummary//discussions)
 
 Not sure why you're still not getting shortlisted at some or all of the top tech companies? Your software engineer resume could be the issue.
 
@@ -328,6 +328,6 @@ The ATS also allows recruiters to see all the roles you have applied to at their
 
 ---
 
-And that is it from me in terms of resume preparation - hope this helps! If you have any other tips you would like to share with others on Tech Interview Handbook, do reach out to me at [contact@techinterviewhandbook.org](mailto:contact@techinterviewhandbook.org) or create a new [GitHub discussion item](https://github.com/buffyhridoy/aipapersummary//discussions).
+And that is it from me in terms of resume preparation - hope this helps! If you have any other tips you would like to share with others on Tech Interview Handbook, do reach out to me at  or create a new [GitHub discussion item](https://github.com/buffyhridoy/aipapersummary//discussions).
 
 Summary checklist of the four key steps to create a great software engineering resume (image: `four-steps-to-create-a-software-engineer-resume.jpg`).

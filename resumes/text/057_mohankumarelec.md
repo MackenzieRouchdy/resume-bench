@@ -2,7 +2,7 @@
 
 Open Source Contributor | Tech Blogger | Software Engineer
 
-[mail@mohanram.dev](mailto:mail@mohanram.dev) | [github.com/mohankumarelec](https://github.com/mohankumarelec) | [mohanram.dev](https://mohanram.dev) | [linkedin.com/in/mohrama](https://www.linkedin.com/in/mohrama)
+[github.com/mohankumarelec](https://github.com/mohankumarelec) | [mohanram.dev](https://mohanram.dev) | [linkedin.com/in/mohrama](https://www.linkedin.com/in/mohrama)
 
 ## Summary
 

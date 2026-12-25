@@ -2,7 +2,7 @@
 
 ## Software Engineering • University of Waterloo
 
-## [github.com/alykhank](https://github.com/alykhank) • [alykhan.com](https://alykhan.com) • [me@alykhan.com](mailto:me@alykhan.com)
+## [github.com/alykhank](https://github.com/alykhank) • [alykhan.com](https://alykhan.com) • [[email redacted]](mailto:[email redacted])
 
 ### Skills
 

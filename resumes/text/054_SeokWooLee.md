@@ -1,7 +1,5 @@
 # SeokWoo Lee
 
-+82-10-6419-6373 | [skwu658@gmail.com](mailto:skwu658@gmail.com)
-
 ## Professional Summary
 
 - I have nearly 5 years of software development experience, mostly on the iOS platform.

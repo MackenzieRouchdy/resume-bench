@@ -2,7 +2,7 @@
 
 **Staff Platform Engineer | Computer Science MSc @ Georgia Tech**
 
-[diofeher@gmail.com](mailto:diofeher@gmail.com) | <http://blog.diofeher.net> | Joao Pessoa, PB, BR
+<http://blog.diofeher.net> | Joao Pessoa, PB, BR
 
 - **Linkedin**: [diofeher](https://linkedin.com/in/diofeher)
 - **Blog**: [diofeher](https://blog.diofeher.net/)

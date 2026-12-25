@@ -1,6 +1,6 @@
 # Jacob Nisnevich
 
-Seattle, WA | <jacob.nisnevich@mail.com> | (818) 519-0127 | [github.com/jacobnisnevich](https://github.com/jacobnisnevich/)
+Seattle, WA | [github.com/jacobnisnevich](https://github.com/jacobnisnevich/)
 
 ## Summary
 

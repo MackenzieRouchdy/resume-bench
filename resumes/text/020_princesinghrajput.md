@@ -1,6 +1,6 @@
 # Prince Kumar
 
-Mohali, Punjab, India | +91-8292222569 | psr8084@gmail.com | LinkedIn | GitHub | Porfolio
+Mohali, Punjab, India | LinkedIn | GitHub | Porfolio
 
 ## Professional Experience
 

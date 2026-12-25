@@ -2,7 +2,7 @@
 
 **Software Engineer**
 
-[haodt1990@gmail.com](mailto:haodt1990@gmail.com) | Ho Chi Minh, Viet Nam
+Ho Chi Minh, Viet Nam
 
 - **Github**: [haodt](https://github.com/haodt)
 

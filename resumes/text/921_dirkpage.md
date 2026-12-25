@@ -1,6 +1,6 @@
 # Dirk Page
 
-Software Developer | Winnipeg, MB | [dirkpage.dev](https://dirkpage.dev) | dirkpage@hotmail.com
+Software Developer | Winnipeg, MB | [dirkpage.dev](https://dirkpage.dev)
 
 ## Summary
 

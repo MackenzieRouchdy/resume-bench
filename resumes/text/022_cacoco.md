@@ -2,7 +2,7 @@
 
 **Senior Staff Software Engineer**
 
-[coco@alumni.rice.edu](mailto:coco@alumni.rice.edu) | <https://angstrom.io> | San Francisco, CA, US
+<https://angstrom.io> | San Francisco, CA, US
 
 - **LinkedIn**: [cacoco](https://www.linkedin.com/in/cacoco/)
 - **GitHub**: [cacoco](https://github.com/cacoco)

@@ -1,7 +1,7 @@
 # Christopher Moroney
 
-Seattle, WA - 425-445-1021 
-christopher.moroney1@gmail.com
+Seattle, WA - [phone redacted] 
+[email redacted]
 
 [https://github.com/chrismoroney](https://github.com/chrismoroney) - [https://www.linkedin.com/in/christopher-moroney-36baa11a3/](https://www.linkedin.com/in/christopher-moroney-36baa11a3/)
 

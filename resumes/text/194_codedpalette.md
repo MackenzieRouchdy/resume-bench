@@ -2,7 +2,7 @@
 
 **Full-stack developer**
 
-[daniel.blindr@gmail.com](mailto:daniel.blindr@gmail.com) | +972 (53) 930-7348 | <https://codedpalette.github.io> | Ramat Gan, IL
+<https://codedpalette.github.io> | Ramat Gan, IL
 
 - **GitHub**: [codedpalette](https://github.com/codedpalette)
 - **LinkedIn**: [Daniel Blinder](https://www.linkedin.com/in/daniel-blinder-25a10566/)

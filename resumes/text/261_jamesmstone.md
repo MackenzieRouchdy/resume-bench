@@ -2,7 +2,7 @@
 
 **Software Developer**
 
-[jamesmstone@hotmail.com](mailto:jamesmstone@hotmail.com) | +61 488 720 346 | <https://blog.jamesst.one> | Melbourne, VIC, AUS
+<https://blog.jamesst.one> | Melbourne, VIC, AUS
 
 - **Github**: [jamesmstone](https://github.com/jamesmstone)
 - **Linkedin**: [James Stone](https://www.linkedin.com/in/jamesmstone711)

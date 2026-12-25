@@ -1,7 +1,7 @@
 **Brian Rabil**
 Full Stack Developer & AI Engineer
 Dallas, TX
-Email: brianrabil@gmail.com | [LinkedIn](https://www.linkedin.com/in/brianrabil/) | [GitHub](https://github.com/brianrabil) | [X](https://x.com/brianrabil)
+Email: [email redacted] | [LinkedIn](https://www.linkedin.com/in/brianrabil/) | [GitHub](https://github.com/brianrabil) | [X](https://x.com/brianrabil)
 
 ---
 

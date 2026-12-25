@@ -1,6 +1,6 @@
 # Heungsub Lee
 
-[heungsub@subl.ee](mailto:heungsub@subl.ee) | [subl.ee](https://subl.ee/) | [github.com/sublee](https://github.com/sublee) | [linkedin.com/in/sublee](https://linkedin.com/in/sublee)
+[subl.ee](https://subl.ee/) | [github.com/sublee](https://github.com/sublee) | [linkedin.com/in/sublee](https://linkedin.com/in/sublee)
 
 ## Interest
 

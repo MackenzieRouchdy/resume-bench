@@ -6,7 +6,7 @@ permalink: /resume/
 
 ### 🧑‍💻 Henry Leou  
 Senior Software Engineer
-[LinkedIn](https://linkedin.com/in/henryleou) | [GitHub](https://github.com/henryleou) | [Email](henryleou@berkeley.edu)  
+[LinkedIn](https://linkedin.com/in/henryleou) | [GitHub](https://github.com/henryleou) | [Email]([email redacted])  
 > 📄 *Download full resume as PDF [here](assets/henryleou_resume_2025.pdf)*  
 
 ---

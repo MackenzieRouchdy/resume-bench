@@ -1,6 +1,6 @@
 # E. Dunham
 
-Remote, Oregon, USA | resume@edunham.net | [edunham.net](https://edunham.net) | [github.com/edunham](https://github.com/edunham)
+Remote, Oregon, USA | [edunham.net](https://edunham.net) | [github.com/edunham](https://github.com/edunham)
 
 ## Skills
 

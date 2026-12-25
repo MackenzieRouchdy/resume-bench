@@ -1,6 +1,6 @@
 # David Bliss
 
-Southeast England | [work@davidbliss.me](mailto:work@davidbliss.me)
+Southeast England
 
 - **GitHub**: blissd
 - **LinkedIn**: davidbliss

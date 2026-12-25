@@ -1,6 +1,6 @@
 # Arie Knoester
 
-Software Developer | Software Engineer | Chicago, IL, USA | <arie.knoester42@gmail.com> | [github.com/ArieKnoester](https://github.com/ArieKnoester) | [arieknoester.github.io](https://arieknoester.github.io/)
+Software Developer | Software Engineer | Chicago, IL, USA | [github.com/ArieKnoester](https://github.com/ArieKnoester) | [arieknoester.github.io](https://arieknoester.github.io/)
 
 ## Objective
 

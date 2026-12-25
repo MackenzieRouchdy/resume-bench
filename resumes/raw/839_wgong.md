@@ -1,6 +1,6 @@
 # Noah Williams
-- Email: noah.williams@example.dev
-- Phone: +44 11 111 11111
+- Email: [email redacted]
+- Phone: "[redacted]"
 
 ## Summary
 Noah Williams is a distinguished Software Engineering Leader with an 18-year tenure in the technology industry, specializing in managing remote and in-office teams. His expertise spans software development, process innovation, and enhancing team collaboration. Highly proficient in Ruby, Python, JavaScript, TypeScript, and Elixir, he has deep expertise in various front end frameworks. Noah's significant experience in data science and machine learning has enabled him to spearhead successful deployments of scalable AI solutions and innovative data model development.

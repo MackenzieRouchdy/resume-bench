@@ -2,7 +2,7 @@
 
 **Aspiring Software Engineer | B.Tech Computer Science and Engineering**
 
-Chennai, India | jaladankiamulyalakshmi@gmail.com | +91 7382472427 | LinkedIn | GitHub
+Chennai, India | LinkedIn | GitHub
 
 ## Summary
 

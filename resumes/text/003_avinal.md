@@ -2,7 +2,7 @@
 
 Software Engineer, Open Sourcerer (Oct 2024)
 
-[avinal.space](https://avinal.space) | ripple@avinal.space | [GitHub](https://github.com/avinal) | [LinkedIn](https://www.linkedin.com/in/avinal)
+[avinal.space](https://avinal.space) | [GitHub](https://github.com/avinal) | [LinkedIn](https://www.linkedin.com/in/avinal)
 
 ## Experience
 

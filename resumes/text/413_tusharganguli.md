@@ -2,7 +2,7 @@
 
 **Machine Learning Researcher**
 
-[firstname.lastname@colostate.edu](mailto:firstname.lastname@colostate.edu) | Foster City, California, US
+Foster City, California, US
 
 ## Experience
 

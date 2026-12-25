@@ -2,7 +2,7 @@
 
 **Senior Software Engineer**
 
-[contact@codyrobibero.dev](mailto:contact@codyrobibero.dev) | (201) 785-4944 | <https://codyrobibero.dev> | Glendale, Colorado, US
+<https://codyrobibero.dev> | Glendale, Colorado, US
 
 - **GitHub**: [crobibero](https://github.com/crobibero)
 - **LinkedIn**: [codyrobibero](https://linkedin.com/in/codyrobibero)

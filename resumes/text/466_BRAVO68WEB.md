@@ -1,6 +1,6 @@
 # Jyotirmoy Bandyopadhayaya
 
-Hyderabad, India · Open to Remote | [hi@b68.dev](mailto:hi@b68.dev) | +91 6291559872 | <https://itsmebravo.dev>
+Hyderabad, India · Open to Remote | <https://itsmebravo.dev>
 
 - **LinkedIn**: bravo68web
 - **GitHub**: bravo68web

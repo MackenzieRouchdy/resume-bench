@@ -1,6 +1,6 @@
 # Vili Ikäheimo
 
-Tampere, Finland | [vili.vikaheim@gmail.com](mailto:vili.vikaheim@gmail.com) | <https://vikaheimo.dev/>
+Tampere, Finland | <https://vikaheimo.dev/>
 
 - **LinkedIn**: vili-ikaheimo
 - **GitHub**: Vikaheimo

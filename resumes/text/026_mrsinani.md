@@ -1,6 +1,6 @@
 # Danaid Sinani
 
-[danaidsinani01@gmail.com](mailto:danaidsinani01@gmail.com) | (917) 972-4855 | [linkedin.com/in/mrsinani](https://linkedin.com/in/mrsinani/) | [github.com/mrsinani](https://github.com/mrsinani) | [danaidsinani.com](https://danaidsinani.com)
+[linkedin.com/in/mrsinani](https://linkedin.com/in/mrsinani/) | [github.com/mrsinani](https://github.com/mrsinani) | [danaidsinani.com](https://danaidsinani.com)
 
 ## Experience
 

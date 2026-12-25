@@ -2,7 +2,7 @@
 
 **Software Engineer**
 
-[daein0lee@gmail.com](mailto:daein0lee@gmail.com) | (+82) 10-6273-3127 | <https://lazyren.github.io/>
+<https://lazyren.github.io/>
 
 - **Github**: [LazyRen](https://github.com/LazyRen)
 - **LinkedIn**: [Lee, DaeIn](https://www.linkedin.com/in/daein-lee-3b6ba9139/)

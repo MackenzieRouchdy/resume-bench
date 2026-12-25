@@ -4,7 +4,6 @@ Cleveland, Ohio · Senior Software Engineer (Red Hat) · side-studio founder (Te
 
 Enterprise integration and data quality engineer who also ships small, public products. Day job is Red Hat. Telep IO is a solo side studio, not a full-time employer.
 
-- Email: [jon@telep.io](mailto:jon@telep.io)
 - Site: [jonathantelep.com](https://jonathantelep.com)
 - Request time: [jonathantelep.com/request](https://jonathantelep.com/request)
 - Studio contact: [telep.io/contact](https://telep.io/contact)

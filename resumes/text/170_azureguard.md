@@ -2,7 +2,7 @@
 
 **Security Architecture | GRC | DevSecOps | AppSec | AWS**
 
-[hi@daryl.one](mailto:hi@daryl.one) | <https://daryl.one> | Singapore, Singapore, SG
+<https://daryl.one> | Singapore, Singapore, SG
 
 - **LinkedIn**: [daryl-wong-jl](https://linkedin.com/in/daryl-wong-jl)
 - **GitHub**: [azureguard](https://github.com/azureguard)

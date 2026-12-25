@@ -1,6 +1,6 @@
 # LJ Redmond
 
-Davenport, IA | [ljredmond9@gmail.com](mailto:ljredmond9@gmail.com)
+Davenport, IA
 
 - **LinkedIn**: ljredmond
 - **GitHub**: ljredmond9

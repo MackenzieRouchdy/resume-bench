@@ -2,7 +2,7 @@
 
 **Developer, Cloud and Infrastructure Engineer**
 
-[hello@couto.io](mailto:hello@couto.io) | <https://couto.io/> | Porto, PT
+<https://couto.io/> | Porto, PT
 
 - **GitHub**: [elisiariocouto](https://github.com/elisiariocouto)
 - **LinkedIn**: [elisiariocouto](https://linkedin.com/in/elisiariocouto)

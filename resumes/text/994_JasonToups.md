@@ -1,6 +1,6 @@
 # Jason Toups
 
-[me@jasontoups.com](mailto:me@jasontoups.com) | [LinkedIn](https://www.linkedin.com/in/jasontoups/) | [Portfolio](https://jasontoups.github.io/) | [Github](https://github.com/JasonToups) | [404.625.6530](tel:4046256530)
+ | [LinkedIn](https://www.linkedin.com/in/jasontoups/) | [Portfolio](https://jasontoups.github.io/) | [Github](https://github.com/JasonToups) |
 
 ## Summary
 

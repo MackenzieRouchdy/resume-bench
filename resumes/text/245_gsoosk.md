@@ -2,7 +2,7 @@
 
 **Ph.D. Student**
 
-[habibif@uci.edu](mailto:habibif@uci.edu) | <https://www.ics.uci.edu/~habibif/> | Irvine, USA
+<https://www.ics.uci.edu/~habibif/> | Irvine, USA
 
 - **github**: [gsoosk](https://github.com/gsoosk)
 - **linkedin**: [farzad-habibi-7927a8142](https://www.linkedin.com/in/farzad-habibi-7927a8142/)

@@ -5,8 +5,8 @@ toc: true
 ---
 
 - Sydney
-- <codejma@gmail.com>
-- 0433 808 445
+- <[email redacted]>
+- [phone redacted]
 - <http://jma.im>
 - <http://github.com/sthtodo>
 

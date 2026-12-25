@@ -1,6 +1,6 @@
 # Maple (胡淼)
 
-Blog: <http://miao.hu> | GitHub: [github.com/humiaozuzu](https://github.com/humiaozuzu) | Email: maplevalley8(at)gmail(dot)com
+Blog: <http://miao.hu> | GitHub: [github.com/humiaozuzu](https://github.com/humiaozuzu)
 
 ## Skills
 

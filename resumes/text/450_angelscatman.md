@@ -1,6 +1,6 @@
 # Angel Gerardo Cecilio Rodríguez
 
-Puebla, Mexico | [angel.cecilio.dev@gmail.com](mailto:angel.cecilio.dev@gmail.com) | +52 238 194 2612 | <https://angelscatman.me>
+Puebla, Mexico | <https://angelscatman.me>
 
 - **LinkedIn**: angel-scatman
 - **GitHub**: angelscatman

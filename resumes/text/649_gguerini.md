@@ -12,7 +12,6 @@ Software Developer with 10+ years of experience delivering innovative and qualit
  - Effective communicator with good leadership and project management skills
  - Highly adaptable in quickly changing technical environments with strong organizational and analytical skills
 
-
 ## Work Experience:
 
 ### MeYouHealth - August 2013 - Present moment - Boston, MA USA
@@ -20,7 +19,6 @@ Software Developer with 10+ years of experience delivering innovative and qualit
 __Rails and RubyMotion Engineer__
 
 Working with Ruby on Rails and Ruby Motion on Hello200 (iOS app).
-
 
 ### Antlia IT Consultancy - July 2010 - February 2012 - São Paulo, Brazil
 

@@ -1,6 +1,6 @@
 # Gowon Patterson
 
-Atlanta, GA, USA | [contact@gowon.dev](mailto:contact@gowon.dev) | <https://gowon.dev>
+Atlanta, GA, USA | <https://gowon.dev>
 
 - **LinkedIn**: gowon
 - **GitHub**: gowon

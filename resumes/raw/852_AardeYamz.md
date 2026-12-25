@@ -4,7 +4,7 @@ title: Yannis Lam Resume
 contact:
   - "[yannislam.org](https://yannislam.org)"
   - Braintree, MA
-  - "[email@yannislam.org](mailto:email@yannislam.org)"
+  - "[[email redacted]](mailto:[email redacted])"
   - "[linkedin.com/in/yannis-lam](https://www.linkedin.com/in/yannis-lam)"
 ---
 

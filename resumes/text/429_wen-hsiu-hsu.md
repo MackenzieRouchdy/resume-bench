@@ -2,7 +2,7 @@
 
 **{'zh': '前端工程師', 'en': 'Frontend Engineer'}**
 
-[kevin.hsu.hws@gmail.com](mailto:kevin.hsu.hws@gmail.com) | <https://resume.hsiu.soy> | {'zh': '新北市', 'en': 'New Taipei City'}, {'zh': '台灣', 'en': 'Taiwan'}
+<https://resume.hsiu.soy> | {'zh': '新北市', 'en': 'New Taipei City'}, {'zh': '台灣', 'en': 'Taiwan'}
 
 - **github**: [wen-hsiu-hsu](https://github.com/wen-hsiu-hsu)
 - **linkedin**: [kevin-hws](https://www.linkedin.com/in/kevin-hws)

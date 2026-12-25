@@ -2,7 +2,7 @@
 
 **AI Engineer & Software Developer**
 
-[sarmientoblancojosedaniel@gmail.com](mailto:sarmientoblancojosedaniel@gmail.com) | +55 21 99997 3432 | <https://github.com/DanielSarmiento04> | Rio de Janeiro, Brazil, BR
+<https://github.com/DanielSarmiento04> | Rio de Janeiro, Brazil, BR
 
 - **LinkedIn**: [jose-sarmiento](https://linkedin.com/in/jose-sarmiento-83a1a8222)
 - **GitHub**: [DanielSarmiento04](https://github.com/DanielSarmiento04)

@@ -2,7 +2,7 @@
 
 **CEO · AI Engineer · Software Developer**
 
-udaysinhsapate19@gmail.com | [udaysinh.me](https://udaysinh.me) | Pune, India
+[udaysinh.me](https://udaysinh.me) | Pune, India
 
 ---
 

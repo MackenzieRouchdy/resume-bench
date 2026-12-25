@@ -119,6 +119,6 @@ I used to live in Latin America with my wife, but after two kids we became subst
 
 > GitHub: github.com/JasonHorsleyTech
 >
-> Email: Jason@JasonHorsley.tech
+> Email: [email redacted]
 >
-> Phone: 512-202-6952
+> Phone: [phone redacted]

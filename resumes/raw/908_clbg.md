@@ -1,7 +1,7 @@
 # Cheng Peng
 
-- <pengcheng@live.ca>
-- +86 13070157185
+- <[email redacted]>
+- [phone redacted]
 - [LinkedIn](https://www.linkedin.com/in/%E7%A8%8B-%E5%BD%AD-8557029b/)
 - Beijing, China
 

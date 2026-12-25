@@ -1,7 +1,7 @@
 # José Castillo Lema
 
 **Software Engineer**
-Madrid, Spain | [josecastillolema@gmail.com](mailto:josecastillolema@gmail.com) | [LinkedIn](https://www.linkedin.com/in/jose-castillo-lema/) | [Blog](https://josecastillolema.github.io/) | [GitHub](https://github.com/josecastillolema)
+Madrid, Spain | [LinkedIn](https://www.linkedin.com/in/jose-castillo-lema/) | [Blog](https://josecastillolema.github.io/) | [GitHub](https://github.com/josecastillolema)
 
 ---
 
@@ -47,8 +47,6 @@ Madrid, Spain | [josecastillolema@gmail.com](mailto:josecastillolema@gmail.com) 
 * Red Hat Impact Excellence Program Contributor *| 2023*
 * Red Hat Impact Program Contributor *| 2022*
 * Aspiring Manager Program *| 2021*
-
-
 
 ## Education
 

@@ -2,7 +2,7 @@
 
 **Backend Engineer**
 
-[me@davidcel.is](mailto:me@davidcel.is) | <https://davidcel.is/> | Portland, Oregon
+<https://davidcel.is/> | Portland, Oregon
 
 - **GitHub**: [davidcelis](https://github.com/davidcelis)
 - **Mastodon**: [@davidcelis@xoxo.zone](https://xoxo.zone/@davidcelis)

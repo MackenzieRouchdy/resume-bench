@@ -2,7 +2,7 @@
 
 **Lead Software Engineer**
 
-[anurag16890@gmail.com](mailto:anurag16890@gmail.com) | <https://www.anuragashok.com> | Singapore, SG
+<https://www.anuragashok.com> | Singapore, SG
 
 - **LinkedIn**: [anurag-ashok](https://www.linkedin.com/in/anurag-ashok)
 - **Portfolio**: [anuragashok](https://www.anuragashok.com)

@@ -1,6 +1,6 @@
 # Pavan Kumar Gupta
 
-+91-8005872338 | pavangupta150605@gmail.com | LinkedIn: pavankumargupta | GitHub: Pavangupta05 | Portfolio
+LinkedIn: pavankumargupta | GitHub: Pavangupta05 | Portfolio
 
 ## Summary
 

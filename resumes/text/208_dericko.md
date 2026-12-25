@@ -2,7 +2,7 @@
 
 **Software Engineer**
 
-[olsonderick@gmail.com](mailto:olsonderick@gmail.com) | 209.450.3948 | <https://detc.cc> | Cambridge,, MA
+<https://detc.cc> | Cambridge, MA
 
 - **Github**: [github.com/dericko](https://github.com/dericko)
 - **LinkedIn**: [/in/derickolson](https://www.linkedin.com/in/derickolson)

@@ -2,7 +2,7 @@
 
 **Software Developer**
 
-[contact@clarkmitchell.dev](mailto:contact@clarkmitchell.dev) | (352) 613-1150 | <https://clarkmitchell.dev> | Manitou Springs, Colorado, US
+<https://clarkmitchell.dev> | Manitou Springs, Colorado, US
 
 - **Github**: [ClarkMitchell](https://github.com/ClarkMitchell)
 - **Gitlab**: [ClarkCSMitchell](https://gitlab.com/clarkcsmitchell)

@@ -5,14 +5,14 @@ basics:
   name: "John Rogers"
   label: "Software Engineer"
   picture: "./assets/img/240avatar.png"
-  email: "john.deja.vu.rogers@gmail.com"
-#  phone: "(847) 406-0663"
+  email: "[email redacted]"
+#  phone: "[redacted]"
   website: "https://john-rogers.com"
   summary: >
     John is a US Marine Corps Veteran and Senior Software & Solutions Engineer at USMEPCOM, where he is the technical lead for GitLab CI/CD, AWS GovCloud deployments, and AI pilots built on AWS Bedrock. He holds a B.S. in I.T. Security and Management from Campbell University and CompTIA Security+. He builds full-stack web and iOS apps through his company, 3 Stags, LLC, and brings proven leadership in analysis, coaching, and team building, with a strength for translating business requirements into delivered technical solutions.
   location:
-    # address: "2712 Broadway St"
-    # postalCode: "IL 60073"
+    # address: "[redacted]"
+    # postalCode: "[redacted]"
     city: "Round Lake Beach"
     countryCode: "US"
     region: "Illinois"

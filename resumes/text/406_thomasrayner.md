@@ -2,7 +2,7 @@
 
 **Senior Security Software Engineer at Microsoft, CISSP**
 
-[thmsrynr@outlook.com](mailto:thmsrynr@outlook.com) | <https://thomasrayner.ca/findme> | Redmond, Washington, US
+<https://thomasrayner.ca/findme> | Redmond, Washington, US
 
 - **LinkedIn**: [thomasrayner](https://www.linkedin.com/in/thomasrayner/)
 - **GitHub**: [thomasrayner](https://github.com/thomasrayner)

@@ -4,13 +4,13 @@
     "name": "Mohammed Essaddek",
     "label": "Ingénieur logiciel senior | Expert Technique .NET",
     "image": "",
-    "email": "mohammed@essaddek.com",
-    "phone": "+212 6 64 26 16 12",
+    "email": "[email redacted]",
+    "phone": "[redacted]",
     "url": "https://essaddek.com",
     "summary": "👋 Welcome to my interactive terminal resume!\n\n🚀 I am an accomplished Senior Software Engineer and .NET Technical Expert with 10+ years of experience specializing in .NET technologies, cloud architecture, and DevOps practices. Currently leading technical initiatives at Teal Technology Services (OCP Subsidiary), I excel in architecting scalable solutions and mentoring development teams.\n\n💡 Core Expertise:\n• Languages & Frameworks: C#, .NET Core, ASP.NET MVC, Entity Framework, Angular, TypeScript, JavaScript, Next.js, Hono.js\n• Cloud & DevOps: Microsoft Azure (IoT Hub, Functions, App Services, DevOps), CI/CD, Docker, Infrastructure as Code\n• Database: SQL Server, PostgreSQL, MongoDB, Oracle, MySQL\n• Architecture: Microservices, REST APIs, Event-Driven Design, Feature-Based Architecture\n• Monitoring & Observability: Grafana, Prometheus, Loki\n• Leadership: Technical Architecture, Code Review, Team Mentoring, Agile/Scrum\n• Tools: Visual Studio, VS Code, Azure DevOps, Git, Docker\n\n🎯 Proven track record of delivering mission-critical applications including IoT tracking systems, government portals, enterprise-scale solutions, and SaaS platforms. Passionate about clean code, best practices, and continuous learning.\n\n📍 Based in Morocco | Open to remote opportunities worldwide | Fluent in French, Arabic, and English",
     "location": {
       "countryCode": "MA",
-      "address": "Casablanca, Morocco",
+      "address": "[redacted]",
       "city": "Casablanca",
       "region": "Casablanca-Settat"
     },

@@ -1,6 +1,6 @@
 # Al Duncanson
 
-Grand Rapids, MI -- <alDuncanson@proton.me>
+Grand Rapids, MI --
 
 ## Notable experience
 

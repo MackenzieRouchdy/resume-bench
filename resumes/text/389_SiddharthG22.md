@@ -1,6 +1,6 @@
 # Siddharth Ganapathy
 
-[siddharthg26@berkeley.edu](mailto:siddharthg26@berkeley.edu) | <https://siddharthg22.github.io> | Berkeley, California, US
+<https://siddharthg22.github.io> | Berkeley, California, US
 
 - **GitHub**: [siddharthg22](https://github.com/siddharthg22)
 - **LinkedIn**: [siddharth-rg](https://www.linkedin.com/in/siddharth-rg)

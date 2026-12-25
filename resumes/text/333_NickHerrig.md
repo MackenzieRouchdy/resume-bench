@@ -2,7 +2,7 @@
 
 **Software Engineer**
 
-[neherrig@mail.com](mailto:neherrig@mail.com) | (630) 234-9125 | <http://nickherrig.com> | Ames, Iowa, US
+<http://nickherrig.com> | Ames, Iowa, US
 
 - **Twitter**: [nickherrig](https://twitter.com/NickHerrig)
 - **Github**: [NickHerrig](https://github.com/NickHerrig)

@@ -2,7 +2,7 @@
 
 **Computer Software**
 
-[vamshi.basupalli@outlook.com](mailto:vamshi.basupalli@outlook.com) | <https://www.vamboy.co> | Austin, Texas, US
+<https://www.vamboy.co> | Austin, Texas, US
 
 - **Github**: [vamshikr](https://github.com/vamshikr)
 - **Linkedin**: [https://www.linkedin.com/in/vamshi-basupalli](https://www.linkedin.com/in/vamshi-basupalli)

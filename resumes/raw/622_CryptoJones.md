@@ -1,9 +1,9 @@
 # Aaron K. Clark
 
-[(571) · 297 · 5406](tel:15712975406)  
-<aaron.clark@milcyber.org>
+[(571) · 297 · 5406](tel:[phone redacted])  
+<[email redacted]>
 
-PO BOX 28 MINDEN, NE 68959  
+[address redacted] MINDEN, NE  
 [linkedin.com/in/aaronkclark](https://linkedin.com/in/aaronkclark)  
 [github.com/CryptoJones](https://github.com/CryptoJones)
 

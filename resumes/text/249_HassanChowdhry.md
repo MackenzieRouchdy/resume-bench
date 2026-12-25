@@ -1,6 +1,6 @@
 # Hassan Chowdhry
 
-[hassan.chowdhry@dal.ca](mailto:hassan.chowdhry@dal.ca) | (902) 448-7101 | <https://hassanchowdhry.com> | Vancouver, NS / BC, CA
+<https://hassanchowdhry.com> | Vancouver, NS / BC, CA
 
 - **Google Scholar**: [Hassan Chowdhry](https://scholar.google.com/citations?user=rW6MVrYAAAAJ&hl=en)
 - **ORCID**: [Hassan Chowdhry](https://orcid.org/0009-0005-8454-4500)

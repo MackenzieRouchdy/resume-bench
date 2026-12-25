@@ -2,7 +2,6 @@
 **SOFTWARE ENGINEER**
 
 * **Location:** Niort, France
-* **Email:** gaetan@gpoblon.net
 * **Website:** www.gpoblon.net
 * **LinkedIn:** linkedin/gpoblon
 * **GitHub:** github/gpoblon

@@ -2,7 +2,7 @@
 
 **Building compelling user interfaces.**
 
-[me@spencerrhodes.dev](mailto:me@spencerrhodes.dev) | US
+US
 
 - **LinkedIn**: [oobleck](https://www.linkedin.com/in/oobleck/)
 

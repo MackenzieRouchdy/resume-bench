@@ -2,7 +2,7 @@
 
 **Back-end Software Engineer**
 
-[dinhphu28@dinhphu28.com](mailto:dinhphu28@dinhphu28.com) | (+84) 935 841 912 | <https://www.dinhphu28.com> | Ho Chi Minh City, Ho Chi Minh City, VN
+<https://www.dinhphu28.com> | Ho Chi Minh City, Ho Chi Minh City, VN
 
 - **Twitter**: [dinhphu28](https://x.com/dinhphu28)
 

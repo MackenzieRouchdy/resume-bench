@@ -1,6 +1,6 @@
 # Ziad Hamdy Abdelhady
 
-Software Engineer | +201011515124 | ziadhamdy667@gmail.com | LinkedIn | GitHub | LeetCode
+Software Engineer | LinkedIn | GitHub | LeetCode
 
 ## Summary
 

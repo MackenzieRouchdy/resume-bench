@@ -2,7 +2,7 @@
 
 **Android Developer**
 
-[andriy.matkivskiy@gmail.com](mailto:andriy.matkivskiy@gmail.com) | <https://github.com/amatkivskiy> | Dnipro, Dnipropetrovsk
+<https://github.com/amatkivskiy> | Dnipro, Dnipropetrovsk
 
 - **Github**: [https://github.com/amatkivskiy](https://github.com/amatkivskiy)
 - **Linkedin**: [https://ua.linkedin.com/in/andriy-matkivskiy-44154673](https://ua.linkedin.com/in/andriy-matkivskiy-44154673)

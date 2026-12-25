@@ -2,7 +2,7 @@
 
 **Data Science & Financial Engineering Master Student**
 
-[kamilmellouk@gmail.com](mailto:kamilmellouk@gmail.com) | +41 (0) 76 503 54 10 | <https://www.linkedin.com/in/kamilmellouk> | Ecublens VD, Vaud, CH
+<https://www.linkedin.com/in/kamilmellouk> | Ecublens VD, Vaud, CH
 
 - **LinkedIn**: [kamilmellouk](https://www.linkedin.com/in/kamilmellouk)
 

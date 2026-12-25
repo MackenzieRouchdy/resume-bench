@@ -6,9 +6,9 @@ permalink: /resume/
 <a class="pdf-link screen-only" href="/resume.pdf">(download this as a PDF)</a>
 <div id="name">Charlie Tran</div>
 <div id="contact_info">
-  (858) 829-2148
+  [phone redacted]
   &bull;
-  <a  href="mailto:hi@charlietran.com">hi@charlietran.com</a>
+  <a  href="mailto:[email redacted]">[email redacted]</a>
 </div>
 <hr>
 <div id="description">Engineering lead and full stack developer</div>

@@ -2,7 +2,7 @@
 
 **Senior IT Project Manager / Full Stack Developer**
 
-[coz.steven@gmail.com](mailto:coz.steven@gmail.com) | +33 616680290 | <https://www.linkedin.com/in/steven-coz-100978a9> | Brest, France, FR
+<https://www.linkedin.com/in/steven-coz-100978a9> | Brest, France, FR
 
 - **LinkedIn**: [steven-coz](https://linkedin.com/in/steven-coz-100978a9)
 - **GitHub**: [stvncz](https://github.com/stvncz)

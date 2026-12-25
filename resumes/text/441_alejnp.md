@@ -1,6 +1,6 @@
 # Alejandro Núñez Pérez
 
-Granada, Spain | [alejnp@proton.me](mailto:alejnp@proton.me)
+Granada, Spain
 
 - **LinkedIn**: alejnp
 - **GitHub**: alejnp

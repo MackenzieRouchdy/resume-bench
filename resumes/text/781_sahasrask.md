@@ -2,8 +2,6 @@
 
 # Sahasra Kamatam
 
-**Email:** ak67771@umbc.edu  
-**Phone:** (667) 406-6966  
 **LinkedIn:**(https://www.linkedin.com/in/sahasra-kamatam-851763197/)  
 **GitHub:** (https://github.com/sahasrask)
 
@@ -55,7 +53,6 @@ positives by 35% and improve reliability.
 **ONLINE SHOPPING SYSTEM**  
 - Orchestrated the development of a robust Online Shopping System utilizing Angular for frontend development, resulting in a responsive and intuitive user interface, reducing bounce rates by 40% and increasing user engagement by 25%.
 - Integrated Spring Boot and Hibernate for backend development, ensuring seamless data management and transaction handling,resulting in a 30% improvement in system performance and a 50% reduction in API response time, enhancing overall user experience.
-
 
 ## Skills
 - **Programming Languages:** C, C++, Java, Python, JavaScript, Angular JS, SQL, Data Structures and Algorithms, HTML, Bootstrap, JSP, JDBC, Machine Learning, Big Data Analysis, Statistics and Visualization, Natural Language Processing.

@@ -1,6 +1,6 @@
 # Mike Agar
 
-Kitchener, Ontario | [agarithm@gmail.com](mailto:agarithm@gmail.com?subject=Inquiry%20from%20online%20resume) | +1.226.339.4486 | [linkedin.com/in/mikeagar](https://linkedin.com/in/mikeagar)
+Kitchener, Ontario | [linkedin.com/in/mikeagar](https://linkedin.com/in/mikeagar)
 
 ## Summary
 

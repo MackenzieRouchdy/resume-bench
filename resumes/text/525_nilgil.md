@@ -2,7 +2,7 @@
 
 **Software Engineer**
 
-[nilgil183@gmail.com](mailto:nilgil183@gmail.com) | Seoul, KR
+Seoul, KR
 
 ## Summary
 

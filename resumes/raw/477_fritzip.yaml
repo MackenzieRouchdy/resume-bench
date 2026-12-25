@@ -1,8 +1,8 @@
 basics:
   name: "Maxime Sainlot"
   label: "Senior Software Engineer"
-  email: "maxime.sainlot@gmail.com"
-  phone: "+41 78 240 30 18"
+  email: "[email redacted]"
+  phone: "[redacted]"
   url: "maximesainlot.com"
   summary: "Senior Software Engineer with strong expertise in System administration, C++, Python, and CI/CD. Experienced in embedded software, teaching, and research in computational geometry. Proven track record in infrastructure automation, database management, and parallel programming."
   location:
@@ -19,8 +19,8 @@ basics:
       username: "fritzip"
       url: "https://stackoverflow.com/users/2935371/fritzip"
     - network: "WhatsApp"
-      username: "+33 6 31 20 17 77"
-      url: "https://wa.me/33631201777"
+      username: "[phone redacted]"
+      url: "https://wa.me/[phone redacted]"
     - network: "Telegram"
       username: "fritzip"
       url: "https://t.me/fritzip"

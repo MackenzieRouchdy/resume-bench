@@ -2,8 +2,8 @@
 
 
 ## Contato
-+5569999629262 (Mobile)
-gladsonbrito@gmail.com
+[phone redacted] (Mobile)
+[email redacted]
 www.linkedin.com/in/gladson-s-
 brito (LinkedIn)
 github.com/gladson (Personal)
@@ -46,7 +46,7 @@ A minha satisfação e prazer em desenvolver soluções que tragam
 valor e impacto para facilitar a vida das pessoas.
 Se você enxergou em mim uma oportunidade bacana, não exite em
 entrar em contato:
-gladsonbrito@gmail.com
+[email redacted]
 Vamos conversar?
 ## Experiência
 ## Immensa

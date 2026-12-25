@@ -1,6 +1,6 @@
 # Aarab Nishchal
 
-+91-9546457837 | [aarab.nishchal@gmail.com](mailto:aarab.nishchal@gmail.com) | [aarab.me](https://aarab.me) | [LinkedIn](https://linkedin.com/in/aarab-nishchal) | [GitHub](https://github.com/aarabii)
+[aarab.me](https://aarab.me) | [LinkedIn](https://linkedin.com/in/aarab-nishchal) | [GitHub](https://github.com/aarabii)
 
 ## Technical Skills
 

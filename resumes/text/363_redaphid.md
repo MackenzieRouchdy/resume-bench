@@ -2,7 +2,7 @@
 
 **Platform Systems Engineer specializing in AI infrastructure, distributed systems, and developer tooling platforms**
 
-[iam@aaronherres.com](mailto:iam@aaronherres.com) | 1 602-420-3865 | Tempe, AZ, US
+Tempe, AZ, US
 
 - **github**: [redaphid](https://github.com/redaphid)
 - **twitter**: [redaphid](https://twitter.com/redaphid)

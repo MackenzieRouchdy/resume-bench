@@ -1,6 +1,6 @@
 # Nathan Nelson
 
-Software Engineer | [nathan@ratitack.dev](mailto:nathan@ratitack.dev) | @natitack | @nathanfnelson
+Software Engineer | @natitack | @nathanfnelson
 
 ## Education
 

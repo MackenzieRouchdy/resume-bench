@@ -2,7 +2,7 @@
 
 **Senior Software Engineer**
 
-[lalitkumar.meena.lk@gmail.com](mailto:lalitkumar.meena.lk@gmail.com) | +91 9712618438 | Bangalore, IN
+Bangalore, IN
 
 - **GitHub**: [lalitmee](https://github.com/lalitmee)
 - **LinkedIn**: [lalitmee](https://www.linkedin.com/in/lalitmee)

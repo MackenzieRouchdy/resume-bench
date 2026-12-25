@@ -2,7 +2,7 @@
 
 **Software Engineer**
 
-[illia@tkachuk.xyz](mailto:illia@tkachuk.xyz) | <https://resume.tkachuk.xyz> | Amsterdam, North Holland, NL
+<https://resume.tkachuk.xyz> | Amsterdam, North Holland, NL
 
 - **LinkedIn**: [illia-tkachuk](https://www.linkedin.com/in/illia-tkachuk/)
 - **Github**: [jctim](https://github.com/jctim)

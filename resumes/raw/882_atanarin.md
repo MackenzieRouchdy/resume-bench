@@ -1,5 +1,5 @@
 Alp Ata Narin 
-alp.ata.narin@gmail.com • +1 (408) 858-8671 • www.linkedin.com/in/alpatanarin • Los Gatos, CA 
+[email redacted] • +1 [phone redacted] • www.linkedin.com/in/alpatanarin • Los Gatos, CA 
 EXPERIENCE  
 Lab Researcher                                                       
 Fay Lab at the University of Rochester Computational Biology Department                             

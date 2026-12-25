@@ -2,7 +2,7 @@
 
 **Web Developer**
 
-[caglarturali@pm.me](mailto:caglarturali@pm.me) | <https://turali.ng> | Ankara, TR
+<https://turali.ng> | Ankara, TR
 
 - **GitHub**: [turaling](https://github.com/turaling)
 - **LinkedIn**: [caglarturali](https://linkedin.com/in/caglarturali)

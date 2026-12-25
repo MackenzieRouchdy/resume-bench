@@ -2,7 +2,7 @@
 Title:   Ervin Szilágyi - Résumé
 Summary: My CV/Résumé.
 Author:  Ervin Szilagyi
-Email:   ervin_szilagh[at]outlook.com
+Email:   [email redacted]
 Twitter: @ervin_szilagyi
 Tags:    cv
          resume
@@ -27,7 +27,7 @@ I consider myself an advocate of open-source technology. Some of my open-source 
 
 ### Contact
 
-- Email: *ervin_szilagyi[at]outlook.com*
+- Email: *[email redacted]*
 
 ### Social
 
@@ -43,7 +43,7 @@ I consider myself an advocate of open-source technology. Some of my open-source 
 ### Personal Information
 
 - Address: *Târgu Mureș, Romania*
-- Date of birth: *15/01/1993*
+- Date of birth: *[redacted]*
 - Nationality: *Romanian*
 - Languages: *English,* *Hungarian,* *Romanian*
 ___

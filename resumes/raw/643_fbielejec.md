@@ -8,7 +8,7 @@ permalink: /cv/
 
 **Engineer-Scientist** -- bridging software engineering, applied cryptography and computational research
 
-[Email](mailto:filip.bielejec@pm.me) | [Github](https://github.com/fbielejec) | [Blog](https://www.blog.nodrama.io/) | [Google Scholar](https://scholar.google.com/citations?user=5xTmvcYAAAAJ) | [Telegram](https://t.me/FilipBielejec) | Poland (UTC+1)
+[Email](mailto:[email redacted]) | [Github](https://github.com/fbielejec) | [Blog](https://www.blog.nodrama.io/) | [Google Scholar](https://scholar.google.com/citations?user=5xTmvcYAAAAJ) | [Telegram](https://t.me/FilipBielejec) | Poland (UTC+1)
 
 ---
 

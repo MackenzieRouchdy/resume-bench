@@ -2,7 +2,7 @@
 
 **Web Developer**
 
-[nguyenchicuong2402@gmail.com](mailto:nguyenchicuong2402@gmail.com) | (+84) 945 767 420 | <https://doora.cloud> | Ho Chi Minh, VN
+<https://doora.cloud> | Ho Chi Minh, VN
 
 - **LinkedIn**: [nguyenchicuong2402](https://www.linkedin.com/in/nguyenchicuong2402)
 - **Github**: [nguyenchicuong2402](https://github.com/nguyenchicuong2402)

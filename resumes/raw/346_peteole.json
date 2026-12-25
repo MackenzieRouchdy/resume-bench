@@ -3,7 +3,7 @@
   "basics": {
     "name": "Ole Petersen",
     "label": "Founding Engineer @ Listen Labs",
-    "email": "peteole2707@gmail.com",
+    "email": "[email redacted]",
     "summary": "Founding engineer and ML researcher at Listen Labs in San Francisco, building the core agent behind Listen's platform along with its eval infrastructure, durable workflows, and statistical modeling. First-author ICLR 2026 paper (GraphBSI), with a background spanning scientific computing, HPC, ML, and game theory.",
     "url": "https://ole-petersen.vercel.app",
     "location": {
@@ -24,8 +24,8 @@
       },
       {
         "network": "Email",
-        "username": "peteole2707@gmail.com",
-        "url": "mailto:peteole2707@gmail.com"
+        "username": "[email redacted]",
+        "url": "mailto:[email redacted]"
       }
     ]
   },

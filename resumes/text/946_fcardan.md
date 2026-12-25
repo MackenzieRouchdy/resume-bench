@@ -57,7 +57,7 @@ I am passionate about **data analysis**, **machine learning**, **artificial inte
 
 ### Postman
 
-- **04/2025** – [Postman API Fundamentals Student Expert](https://badgr.com/public/assertions/cu0oiHJdTbKtyJ4FjfJgKw?identity__email=fecardan@gmail.com)
+- **04/2025** – Postman API Fundamentals Student Expert
 
 ### AWS
 

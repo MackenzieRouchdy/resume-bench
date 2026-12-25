@@ -1,8 +1,6 @@
 # CV
 
 **Lee Thompson**  
-+44 7700 700000  
-Email: lee.thompson@email.com  
 LinkedIn: flinkedin.com/in/leethompson  
 Location: Leeds, UK
 

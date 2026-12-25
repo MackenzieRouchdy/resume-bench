@@ -25,8 +25,8 @@ and databases, and ensuring cross-platform optimization and
 responsiveness for projects such as video conferencing
 systems, CRM, and scheduling systems
 CONTACT
-+63967 945 5698
-itdalde@gmail.com
+[phone redacted]
+[email redacted]
 Nasipit, Agusan del Norte
 SKILLS
 Node JS, PHP, Python

@@ -21,7 +21,7 @@ author:
 subject: 'Frontend Engineer Resume for Jason Toups'
 ---
 
-##### [me@jasontoups.com](mailto:me@jasontoups.com) . [LinkedIn](https://www.linkedin.com/in/jasontoups/) . [Portfolio](https://jasontoups.github.io/) . [Github](https://github.com/JasonToups) . [404.625.6530](tel:4046256530)
+##### [[email redacted]](mailto:[email redacted]) . [LinkedIn](https://www.linkedin.com/in/jasontoups/) . [Portfolio](https://jasontoups.github.io/) . [Github](https://github.com/JasonToups) . [[phone redacted]](tel:[phone redacted])
 
 ##### Senior Frontend Engineer specializing in scalable, accessible, and production-ready applications, with 20+ years delivering reliable software systems across AI, financial, and enterprise platforms
 

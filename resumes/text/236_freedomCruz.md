@@ -2,7 +2,7 @@
 
 **Java Backend Developer | Spring Boot | SCRUM PSFC**
 
-[williamalcruz77@gmail.com](mailto:williamalcruz77@gmail.com) | +57 3506340804 | <https://midu.dev> | Bogotá, Colombia, ES
+<https://midu.dev> | Bogotá, Colombia, ES
 
 - **LinkedIn**: [williamcruzwc](https://www.linkedin.com/in/williamcruzwc/)
 - **X**: [willycruzdo](https://x.com/willycruzdo)

@@ -5,7 +5,6 @@
 - Name: Robert "Rob" Wiscount
 - Title: Software Developer (front end / full stack)
 - Location: South Jersey, USA (Philadelphia area)
-- Email: robertwiscount@gmail.com
 - Website: https://robwiscount.org
 - GitHub: https://github.com/robwizzie
 - LinkedIn: https://www.linkedin.com/in/rob-wiscount-275a2218a/

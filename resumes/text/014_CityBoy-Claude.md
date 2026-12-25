@@ -2,7 +2,7 @@
 
 **Software Engineer**
 
-[cenhao.li@outlook.com](mailto:cenhao.li@outlook.com) | <https://cityboy-claude.github.io/>
+<https://cityboy-claude.github.io/>
 
 - **LinkedIn**: [AlbertEinstein](https://twitter.com/AlbertEinstein)
 

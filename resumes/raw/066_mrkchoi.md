@@ -5,8 +5,8 @@ author: "Kenneth"
 permalink: /resume/
 ---
 
-408-239-3088\
-kennethichoi@gmail.com\
+[phone redacted]\
+[email redacted]\
 www.kchoi.io
 
 <a href="https://www.linkedin.com/in/kenneth-choi-42502a35/" target="_blank">LinkedIn</a>  

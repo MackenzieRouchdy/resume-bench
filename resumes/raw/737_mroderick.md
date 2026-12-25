@@ -5,12 +5,11 @@ Full stack senior software engineer with 20+ years experience
 ## Contact
 
 | Morgan Roderick
-| Raumerstr. 40
-| 10437 Berlin
+| [address redacted] Berlin
 | Germany
 
-| E-mail: [morgan@roderick.dk](mailto:morgan@roderick.dk)
-| Phone: +49 (0) 152 0723 9351
+| E-mail: [[email redacted]](mailto:[email redacted])
+| Phone: [phone redacted]
 | Web: https://roderick.dk
 
 I prefer e-mail over phone calls for most things.

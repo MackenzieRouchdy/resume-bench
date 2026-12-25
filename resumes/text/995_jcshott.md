@@ -1,6 +1,6 @@
 # Corey Shott
 
-Full Stack Software developer based in Boulder, Colorado | [jcshott@gmail.com](mailto:jcshott@gmail.com) | [github.com/jcshott](https://github.com/jcshott) | [linkedin.com/in/coreyshott](https://linkedin.com/in/coreyshott)
+Full Stack Software developer based in Boulder, Colorado | [github.com/jcshott](https://github.com/jcshott) | [linkedin.com/in/coreyshott](https://linkedin.com/in/coreyshott)
 
 ## Technical Skills
 

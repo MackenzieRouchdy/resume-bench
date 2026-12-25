@@ -1,6 +1,6 @@
 # Aarush Goyal
 
-+91 877 966 2139 | [aarush.work@icloud.com](mailto:aarush.work@icloud.com) | [LinkedIn](https://www.linkedin.com/in/aarush-goyal/) | [GitHub](https://github.com/Aarush-Goyal)
+[LinkedIn](https://www.linkedin.com/in/aarush-goyal/) | [GitHub](https://github.com/Aarush-Goyal)
 
 ## Experience
 

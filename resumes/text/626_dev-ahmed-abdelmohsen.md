@@ -2,7 +2,7 @@
 
 **Software Engineer** | **Full-Stack Developer** | **Cloud Solutions Architect**
 
-**Email:** ashams3719262@gmail.com | **Phone:** +20 123 456 7890 | **Location:** Cairo, Egypt  
+**Location:** Cairo, Egypt
 **LinkedIn:** [https://www.linkedin.com/in/dev-ahmed-abdelmohsen/](https://www.linkedin.com/in/dev-ahmed-abdelmohsen/) | **GitHub:** [https://github.com/dev-ahmed-abdelmohsen/](https://github.com/dev-ahmed-abdelmohsen) | **Portfolio:** [ahmed-abd-elmohsen.tech](https://ahmed-abd-elmohsen.tech)
 
 ## Professional Summary

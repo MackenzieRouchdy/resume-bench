@@ -1,6 +1,6 @@
 # Jake Silver
 
-[me@silverjake.com](mailto:me@silverjake.com) | [github.com/jakesilver](http://www.github.com/jakesilver) | [linkedin.com/in/jakesilver](https://www.linkedin.com/in/jake-silver/)
+[github.com/jakesilver](http://www.github.com/jakesilver) | [linkedin.com/in/jakesilver](https://www.linkedin.com/in/jake-silver/)
 
 ## Professional Experience
 

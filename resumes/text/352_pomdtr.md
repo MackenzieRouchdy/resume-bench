@@ -2,7 +2,7 @@
 
 **Software Engineer**
 
-[achille.lacoin@gmail.com](mailto:achille.lacoin@gmail.com) | Paris, FR
+Paris, FR
 
 - **LinkedIn**: [https://www.linkedin.com/in/achille-lacoin-90713114b/](https://www.linkedin.com/in/achille-lacoin-90713114b/)
 - **Twitter**: [pomdtrr](https://twitter.com/pomdtrr)

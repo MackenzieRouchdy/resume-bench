@@ -1,7 +1,5 @@
 # Michael Yu-Ping Chang
 
-michaelychang [@] berkeley [dot] edu | 408-221-5689
-
 ## Education
 
 ### B.S. Electrical Engineering and Computer Sciences with Honors — UC Berkeley (May 2011)

@@ -1,6 +1,6 @@
 # Maximiliano Dalla Porta
 
-Taquara, Rio Grande do Sul - Brazil | [gigamax13@gmail.com](mailto:gigamax13@gmail.com) | [+55 51 99692-6803](https://wa.me/5551996926803) | [LinkedIn](https://www.linkedin.com/in/maximilianodallaporta/) | [GitHub](https://github.com/GigaMax13/)
+Taquara, Rio Grande do Sul - Brazil | [LinkedIn](https://www.linkedin.com/in/maximilianodallaporta/) | [GitHub](https://github.com/GigaMax13/)
 
 ## Summary
 

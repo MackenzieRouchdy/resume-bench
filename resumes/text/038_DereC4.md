@@ -1,6 +1,6 @@
 # Derek Chen
 
-[derec0614@gmail.com](mailto:derec0614@gmail.com) | [linkedin.com/in/derekyujirchen](https://www.linkedin.com/in/derekyujirchen) | [github.com/DereC4](https://github.com/DereC4) | [https://www.derekchen.dev/](https://derekchen.dev)
+[linkedin.com/in/derekyujirchen](https://www.linkedin.com/in/derekyujirchen) | [github.com/DereC4](https://github.com/DereC4) | [https://www.derekchen.dev/](https://derekchen.dev)
 
 ## Education
 

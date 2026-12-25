@@ -1,6 +1,6 @@
 # Sardak Serhii
 
-Zabergäustr. 4, 74193 Schwaigern | [sardakserhii@gmail.com](mailto:sardakserhii@gmail.com) | +49 176 80655618
+ Schwaigern
 
 - **GitHub**: sardakserhii
 

@@ -2,8 +2,8 @@ $schema: "https://raw.githubusercontent.com/jsonresume/resume-schema/master/sche
 
 basics:
   name: "William Rudenmalm"
-  email: "me@whn.se"
-  phone: "+46702638633"
+  email: "[email redacted]"
+  phone: "[redacted]"
   summary: Experienced engineering leader and full-stack developer, focused on distributed systems, databases and data-science. I know the entire stack from Infra to Frontend, to product management and budgeting.
   url: "https://whn.se"
   location:

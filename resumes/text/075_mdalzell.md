@@ -2,7 +2,7 @@
 
 Experienced Software Engineer and Technical Leader
 
-contact@mattdalzell.com | <https://mattdalzell.com> | <https://github.com/mdalzell>
+<https://mattdalzell.com> | <https://github.com/mdalzell>
 
 ## Technical Skills
 

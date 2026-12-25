@@ -2,7 +2,7 @@
 
 **Software Engineer & IT Specialist**
 
-[vbraziel@hotmail.com](mailto:vbraziel@hotmail.com) | <https://vbraziel.github.io/> | Jacksonville, FL, US
+<https://vbraziel.github.io/> | Jacksonville, FL, US
 
 - **GitHub**: [vbraziel](https://github.com/vbraziel)
 - **LinkedIn**: [vance-braziel-saios](https://www.linkedin.com/in/vance-braziel-saios)

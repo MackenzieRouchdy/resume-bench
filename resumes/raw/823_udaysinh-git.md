@@ -7,7 +7,7 @@ title: Resume
 
 **CEO · AI Engineer · Software Developer**
 
-udaysinhsapate19@gmail.com | [udaysinh.me](https://udaysinh.me) | Pune, India
+[email redacted] | [udaysinh.me](https://udaysinh.me) | Pune, India
 
 ---
 

@@ -2,7 +2,7 @@
 
 **Senior Software Engineer - Web Development, Frontend**
 
-[rosa@lucas.limited](mailto:rosa@lucas.limited) | +55 (62) 98225-2109 | Goiânia, GO, BR
+Goiânia, GO, BR
 
 - **LinkedIn**: [lucas-de-assis-rosa-861193a8](https://www.linkedin.com/in/lucas-de-assis-rosa-861193a8)
 - **GitHub**: [lucasassisrosa](https://github.com/lucasassisrosa)

@@ -1,6 +1,6 @@
 # Carlos Chao Cortes
 
-ElFrontend | elfrontendoficial@gmail.com | [GitHub](https://github.com/el-frontend) | [LinkedIn](https://www.linkedin.com/in/carlos-chao) | [Website](https://elfrontend.com) | [YouTube](https://www.youtube.com/@ElFrontend)
+ElFrontend | [GitHub](https://github.com/el-frontend) | [LinkedIn](https://www.linkedin.com/in/carlos-chao) | [Website](https://elfrontend.com) | [YouTube](https://www.youtube.com/@ElFrontend)
 
 ## Summary
 

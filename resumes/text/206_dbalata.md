@@ -2,7 +2,7 @@
 
 **Software Engineer**
 
-[dbalata95@gmail.com](mailto:dbalata95@gmail.com) | Albuquerque, New Mexico, US
+Albuquerque, New Mexico, US
 
 ## Summary
 

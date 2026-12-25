@@ -8,7 +8,7 @@ permalink: /cv
 
 Name | Email
 -|-
-Alli Allfrey | alliallfrey@live.com
+Alli Allfrey | [email redacted]
 
 ## Introduction
 

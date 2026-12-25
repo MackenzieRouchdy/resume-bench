@@ -1,6 +1,6 @@
 # Yannis Lam
 
-Braintree, MA | [email@yannislam.org](mailto:email@yannislam.org) | [yannislam.org](https://yannislam.org) | [linkedin.com/in/yannis-lam](https://www.linkedin.com/in/yannis-lam)
+Braintree, MA | [yannislam.org](https://yannislam.org) | [linkedin.com/in/yannis-lam](https://www.linkedin.com/in/yannis-lam)
 
 ## Summary
 

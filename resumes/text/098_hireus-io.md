@@ -1,6 +1,6 @@
 # Jarrod B Miller
 
-[jarrmill@outlook.com](mailto:jarrmill@outlook.com) | 8067903464 | AUSTIN, TX, United States
+AUSTIN, TX, United States
 
 ## Experience
 

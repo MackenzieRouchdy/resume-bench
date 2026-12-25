@@ -2,7 +2,7 @@
 
 **MERN Stack Developer**
 
-Ahmedabad, Gujarat | 6354635550 | kailashsonar63@gmail.com | [GitHub](https://github.com/kailashsonar) | [LinkedIn](https://linkedin.com/in/kailash-sonar-709956311) | [Portfolio](https://kailash-developer-portfolio.netlify.app)
+Ahmedabad, Gujarat | [GitHub](https://github.com/kailashsonar) | [LinkedIn](https://linkedin.com/in/kailash-sonar-709956311) | [Portfolio](https://kailash-developer-portfolio.netlify.app)
 
 ## Professional Summary
 

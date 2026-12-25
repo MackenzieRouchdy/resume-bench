@@ -1,6 +1,6 @@
 # Garvit Joshi
 
-Bengaluru, Karnataka, India | garvitjoshi9@gmail.com | +91-7983856395 | [Portfolio](https://garvit-joshi.github.io) | [LinkedIn](https://www.linkedin.com/in/garvitjoshi9/) | [GitHub](https://github.com/garvit-joshi/)
+Bengaluru, Karnataka, India | [Portfolio](https://garvit-joshi.github.io) | [LinkedIn](https://www.linkedin.com/in/garvitjoshi9/) | [GitHub](https://github.com/garvit-joshi/)
 
 ## Technical Skills
 

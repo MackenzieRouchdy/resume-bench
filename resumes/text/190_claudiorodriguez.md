@@ -2,7 +2,7 @@
 
 **Software Architect**
 
-[cjrodr@yahoo.com](mailto:cjrodr@yahoo.com) | +44 20 8123 1722 | <http://claudiorodriguez.io> | London, UK
+<http://claudiorodriguez.io> | London, UK
 
 - **Github**: [claudiorodriguez](http://github.com/claudiorodriguez)
 - **LinkedIn**: [claudiojoserodriguez](https://www.linkedin.com/in/claudiojoserodriguez)

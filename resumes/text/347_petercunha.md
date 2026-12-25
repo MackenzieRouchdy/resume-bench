@@ -1,7 +1,5 @@
 # Peter Cunha
 
-[peter@alumni.purdue.edu](mailto:peter@alumni.purdue.edu)
-
 ## Experience
 
 ### Software Engineer — AT&T (2019 – 2020)

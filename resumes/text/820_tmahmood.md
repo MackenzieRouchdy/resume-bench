@@ -24,7 +24,6 @@ Location Dhaka, Bangladesh
 - HATEOAS
 - Automated media processing
 
-
 ## Technical Skills
 
 ### Programming Languages

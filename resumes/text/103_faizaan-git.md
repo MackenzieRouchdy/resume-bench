@@ -1,6 +1,6 @@
 # Mohammed Faizaan Shariff
 
-Bengaluru, India | +91-9538930518 | faizaan1634@gmail.com | LinkedIn | Github
+Bengaluru, India | LinkedIn | Github
 
 ## Professional Summary
 

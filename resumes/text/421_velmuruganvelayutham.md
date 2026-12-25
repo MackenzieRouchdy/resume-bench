@@ -2,7 +2,7 @@
 
 **Technical Lead | Java | Spring Boot | ReactJS | NextJS | Cloud-Native Solutions**
 
-[mailtovelmuruga@gmail.com](mailto:mailtovelmuruga@gmail.com) | +917406097360 | <https://velmuruganvelayutham.github.io/> | Bengaluru, Karnataka, IN
+<https://velmuruganvelayutham.github.io/> | Bengaluru, Karnataka, IN
 
 - **LinkedIn**: [velmuruganv](https://www.linkedin.com/in/velmuruganv/)
 - **GitHub**: [velmuruganvelayutham](https://github.com/velmuruganvelayutham)

@@ -3,8 +3,8 @@
     "name": "James Stone",
     "label": "Software Developer",
     "picture": "https://avatars2.githubusercontent.com/u/4206501?v=4&s=460",
-    "email": "jamesmstone@hotmail.com",
-    "phone": "+61 488 720 346",
+    "email": "[email redacted]",
+    "phone": "[redacted]",
     "website": "https://blog.jamesst.one",
     "summary": "Hi, my name is James Stone. I am a full time Software Developer at Arcitecta. I recently completed my undergraduate degree in Computing & Software Systems at the University of Melbourne.",
     "location": {
@@ -259,11 +259,11 @@
   "references": [
     {
       "name": "Richard King",
-      "reference": "Manager at Creative Analytics, please contact me for Richard's contact details (+61 488 720 346 or jamesmstone@hotmail.com)"
+      "reference": "Manager at Creative Analytics, please contact me for Richard's contact details ([phone redacted] or [email redacted])"
     },
     {
       "name": "Paul Stockdale",
-      "reference": "Point of Contact for Contracting work at Mentone Grammar, please contact me for Paul's contact details (+61 488 720 346 or jamesmstone@hotmail.com)"
+      "reference": "Point of Contact for Contracting work at Mentone Grammar, please contact me for Paul's contact details ([phone redacted] or [email redacted])"
     }
   ]
 }

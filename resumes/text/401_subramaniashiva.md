@@ -2,7 +2,7 @@
 
 **Senior Software Engineer**
 
-[vengaishiva@gmail.com](mailto:vengaishiva@gmail.com) | <https://medium.com/til-js> | London, UK
+<https://medium.com/til-js> | London, UK
 
 - **Github**: [subramaniashiva](http://github.com/subramaniashiva)
 - **Linkedin**: [subramaniamsiva](https://www.linkedin.com/in/subramaniamsiva/)

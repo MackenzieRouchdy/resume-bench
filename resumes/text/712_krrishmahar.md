@@ -1,6 +1,6 @@
 # Krrish Mahar
 
-**Email:** [krrishmahar5@gmail.com](mailto:krrishmahar5@gmail.com) | **Phone:** +91-84540 66177 | **Location:** Mumbai, India  
+**Location:** Mumbai, India
 **GitHub:** [github.com/krrishmahar](https://github.com/krrishmahar) | **LinkedIn:** [linkedin.com/in/krrishmahar](https://linkedin.com/in/krrishmahar)  
 **Education:** Bachelor in Computer Engineering, Mumbai University (2023 – 2027) | **CGPA:** 7.77
 

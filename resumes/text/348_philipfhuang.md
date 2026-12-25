@@ -1,7 +1,5 @@
 # Feiran (Philip) Huang
 
-[philiphuang439@gmail.com](mailto:philiphuang439@gmail.com)
-
 ## Experience
 
 ### Teaching Assistant — University of Toronto (2024-01 – 2024-04)

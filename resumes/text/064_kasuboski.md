@@ -1,6 +1,6 @@
 # Josh Kasuboski
 
-[josh.kasuboski@gmail.com](mailto:josh.kasuboski@gmail.com) | <https://www.joshkasuboski.com> | Austin, Texas, US
+<https://www.joshkasuboski.com> | Austin, Texas, US
 
 - **https://www.joshkasuboski.com**: [https://www.joshkasuboski.com](https://www.joshkasuboski.com)
 - **https://github.com/kasuboski**: [https://github.com/kasuboski](https://github.com/kasuboski)

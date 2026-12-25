@@ -1,6 +1,6 @@
 # Tudor Popa
 
-[tdr.popa@gmail.com](mailto:tdr.popa@gmail.com) | +40744582116 | tudorpopa.com
+tudorpopa.com
 
 ## Summary
 

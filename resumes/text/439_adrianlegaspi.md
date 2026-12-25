@@ -1,6 +1,6 @@
 # Adrian Legaspi
 
-Monterrey, Mexico | [adrian.luball@gmail.com](mailto:adrian.luball@gmail.com) | +526647809152 | <https://legaspi.dev>
+Monterrey, Mexico | <https://legaspi.dev>
 
 - **LinkedIn**: adrian-legaspi
 - **GitHub**: adrianlegaspi

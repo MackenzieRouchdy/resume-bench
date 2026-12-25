@@ -2,7 +2,7 @@
 
 **Software Engineer**
 
-[hi@nickgraffis.me](mailto:hi@nickgraffis.me) | <https://nickgraffis.me> | Long Beach, San Fransisco, Remote, California, USA
+<https://nickgraffis.me> | Long Beach, San Fransisco, Remote, California, USA
 
 - **GitHub**: [nickgraffis](https://github.com/nickgraffis)
 - **LinkedIn**: [nickgraffis](https://www.linkedin.com/in/nickgraffis)

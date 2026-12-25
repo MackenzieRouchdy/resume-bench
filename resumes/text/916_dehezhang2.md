@@ -1,6 +1,6 @@
 # Deheng Zhang
 
-Sofia, Bulgaria | deheng.zhang@insait.ai | [dehezhang2.github.io](https://dehezhang2.github.io/)
+Sofia, Bulgaria | [dehezhang2.github.io](https://dehezhang2.github.io/)
 
 ## Education
 

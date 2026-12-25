@@ -1,7 +1,5 @@
 # Alex Kedryk
 
-[alexander.kedrik@gmail.com](mailto:alexander.kedrik@gmail.com)
-
 - **LinkedIn**: alex-kedryk
 - **GitHub**: alkedr
 

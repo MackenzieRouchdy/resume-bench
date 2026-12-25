@@ -1,6 +1,5 @@
 # Mahesh Cheemalapati — Resume
 
-mcheemalapati@gmail.com
 LinkedIn: https://www.linkedin.com/in/mahesh-cheemalapati
 GitHub: https://github.com/Mahesh-Cheemalapati
 

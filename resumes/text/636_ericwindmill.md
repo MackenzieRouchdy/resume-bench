@@ -1,9 +1,5 @@
 ERIC WINDMILL 
 
-eric@ericwindmill.com
-
-502-608-2287
-
 > NOTE: thes should be links
 
 Github 

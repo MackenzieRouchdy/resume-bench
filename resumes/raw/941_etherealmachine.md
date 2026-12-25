@@ -3,7 +3,7 @@ summary: A brief summary of my technical achievements, abilities, and qualificat
 published: true
 
 <pre class="pull-left"><code class="nohighlight">James Pettit
-\<james.l.pettit@gmail.com\>
+\<[email redacted]\>
 [https://github.com/etherealmachine](https://github.com/etherealmachine)</code></pre>
 
 <style scoped>

@@ -2,7 +2,7 @@
 
 **Senior AL/ML Software Engineer**
 
-[allenzeng@berkeley.edu](mailto:allenzeng@berkeley.edu) | (661) 317-0068 | <https://allenjzeng.github.io>
+<https://allenjzeng.github.io>
 
 - **LinkedIn**: [Allen Zeng](https://www.linkedin.com/in/zealng/)
 

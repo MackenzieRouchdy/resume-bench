@@ -2,7 +2,6 @@
 
 **Software Engineer**  
 Bangpli, Samut Prakarn  
-📧 punyaphat.sura@gmail.com | 📞 (+66) 65-730-7657  
 Portfolio: [punyaphat-portfolio.vercel.app](https://punyaphat-portfolio.vercel.app/) | GitHub: [punyaphatsura](https://github.com/punyaphatsura) | LinkedIn: [Punyaphat Surakiatkamjorn](https://www.linkedin.com/in/punyaphat-surakiatkamjorn-91a1842a2/)
 
 ## Summary

@@ -5,8 +5,8 @@ are stable evidence references; preserve them when expanding this document.
 
 AI Systems
 
-- [identity-02] Phone: +1 (934)-219-4495
-- [identity-03] Email: anshumaanvsingh@gmail.com
+- [identity-02] Phone: [phone redacted]
+- [identity-03] Email: [email redacted]
 - [identity-04] LinkedIn: https://www.linkedin.com/in/anshumaanvsingh
 - [identity-05] GitHub: https://github.com/KrossKinetic
 - [identity-06] Portfolio: https://krosskinetic.github.io

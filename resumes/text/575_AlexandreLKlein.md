@@ -2,7 +2,7 @@
 
 > **Senior Software Engineer** — Full-Stack, Embedded & IoT Systems · Technical Leadership · Startup & Deep Tech
 >
-> 📍 Novo Hamburgo, Brazil · ✉️ [contact@alexandre.dev](mailto:contact@alexandre.dev) · 🌐 [alexandre.dev](https://alexandre.dev)
+> 📍 Novo Hamburgo, Brazil | 🌐 [alexandre.dev](https://alexandre.dev)
 
 ---
 

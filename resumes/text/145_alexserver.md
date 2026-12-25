@@ -2,7 +2,7 @@
 
 **Software Engineer focused on making great UIs**
 
-[alejandro@gomezarceo.mx](mailto:alejandro@gomezarceo.mx) | <https://gomezarceo.mx> | Mérida, México, MX
+<https://gomezarceo.mx> | Mérida, México, MX
 
 - **LinkedIn**: [alejandrogomezarceo](https://www.linkedin.com/in/alejandrogomezarceo/)
 - **GitHub**: [alexserver](https://github.com/alexserver)

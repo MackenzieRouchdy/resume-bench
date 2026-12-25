@@ -2,7 +2,7 @@
 
 **Software Engineer**
 
-[anuraaga@gmail.com](mailto:anuraaga@gmail.com) | +81-80-****-****
++81-80-****-****
 
 - **GitHub**: [anuraaga](https://github.com/anuraaga)
 - **GitHub**: [curioswitch](https://github.com/curioswitch/curiostack)

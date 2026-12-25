@@ -2,7 +2,7 @@
 
 **Full-Stack Software Engineer with Technical Leadership Experience**
 
-[me@david.mn](mailto:me@david.mn) | <https://david.mn/>
+<https://david.mn/>
 
 - **GitHub**: [dmnelson](https://github.com/dmnelson)
 - **LinkedIn**: [davidmichaelnelson](https://www.linkedin.com/in/davidmichaelnelson)

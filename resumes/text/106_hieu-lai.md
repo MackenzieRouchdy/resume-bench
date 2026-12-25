@@ -1,6 +1,6 @@
 # Hieu Lai
 
-hieuqlai@gmail.com | 0413 859 538 | [GitHub](https://github.com/hieu-lai) | [hieulai.com](https://hieulai.com)
+[GitHub](https://github.com/hieu-lai) | [hieulai.com](https://hieulai.com)
 
 Experienced software developer focused on building intuitive & accessible digital products
 

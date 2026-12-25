@@ -2,7 +2,7 @@
 
 **I'm a Software Engineer specializing in building exceptional, high-quality solutions for businesses.**
 
-[ayoub@oudmane.me](mailto:ayoub@oudmane.me) | <https://oudmane.me> | Seoul, KR
+<https://oudmane.me> | Seoul, KR
 
 - **LinkedIn**: [oudmane](https://www.linkedin.com/in/oudmane)
 - **Twitter**: [oudmane](https://twitter.com/oudmane)

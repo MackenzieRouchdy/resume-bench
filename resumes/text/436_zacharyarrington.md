@@ -2,7 +2,7 @@
 
 **Software Developer**
 
-[Zachary.Arrington37@gmail.com](mailto:Zachary.Arrington37@gmail.com) | (817) 526-4437 | <http://www.zacharyarrington.com/>
+<http://www.zacharyarrington.com/>
 
 ## Summary
 

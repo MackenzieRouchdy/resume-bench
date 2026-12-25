@@ -4,7 +4,7 @@ layout: default
 
 # Joel Hawksley
 
-Email: joel@hawksley.org
+Email: [email redacted]
 
 Action-oriented, pragmatic technical leader who cultivates innovation and drives results
 

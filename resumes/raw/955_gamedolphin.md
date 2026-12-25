@@ -6,7 +6,7 @@ Senior Software Engineer
 
 <img class="resume-img" src="/me.jpg"></img>
 
-[contact@sandeepnambiar.com](mailto:contact@sandeepnambiar.com)
+[[email redacted]](mailto:[email redacted])
 
 [website](https://www.sandeepnambiar.com), [github](https://www.github.com/gamedolphin), [youtube](https://www.youtube.com/@_sandeepnambiar), [linkedin](https://www.linkedin.com/in/nambiarsandeep)
 

@@ -1,6 +1,5 @@
 # Bryan Julius  
-Peachtree Corners, GA 30092  
-Email: [bryanjulius77@gmail.com](mailto:bryanjulius77@gmail.com)  
+Peachtree Corners, GA  
 GitHub: [github.com/Bryan-Julius](https://github.com/Bryan-Julius)  
 
 ---

@@ -2,7 +2,7 @@
 
 **Full Stack Engineer (FE-heavy) | Javascript | React | Node**
 
-[aulloan93@gmail.com](mailto:aulloan93@gmail.com) | +51 993138952 | Lima, Peru, PE
+Lima, Peru, PE
 
 - **LinkedIn**: [Anthony Ulloa](https://www.linkedin.com/in/anthony-ulloa-navarro)
 - **GitHub**: [aUlloaN](https://github.com/aUlloaN)

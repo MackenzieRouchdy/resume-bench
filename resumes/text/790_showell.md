@@ -1,6 +1,5 @@
 # Steve Howell
 
-showell285@gmail.com · 202-213-7553
 Chambersburg, PA · US-based, willing to relocate
 [lynrummy.com](https://lynrummy.com) · [github.com/showell](https://github.com/showell)
 

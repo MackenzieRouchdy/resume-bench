@@ -2,7 +2,7 @@
 
 **{'default': 'Senior Backend and DevOps Engineer', 'ai': 'Senior Backend Engineer, agentic engineering on production systems', 'fde': 'Senior Backend Engineer, production systems end to end', 'linkedin': 'Senior Backend and DevOps Engineer | PHP, Laravel, AWS, Linux | Runs AWS infrastructure and releases for a 25M+ pageviews/day platform | Agentic engineering with Claude Code and MCP | Root cause analysis'}**
 
-[cv@carlosapenas.dev](mailto:cv@carlosapenas.dev) | <https://carlosapenas.dev> | Ponta Grossa, BR
+<https://carlosapenas.dev> | Ponta Grossa, BR
 
 - **LinkedIn**: [ocarlosapenas](https://www.linkedin.com/in/ocarlosapenas)
 - **GitHub**: [ocarlosapenas](https://github.com/ocarlosapenas)

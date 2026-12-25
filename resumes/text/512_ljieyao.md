@@ -1,6 +1,6 @@
 # JY Liu
 
-Kuala Lumpur, Malaysia | [ljieyao0210@gmail.com](mailto:ljieyao0210@gmail.com) | +60164110281 | <https://ljieyao.com/>
+Kuala Lumpur, Malaysia | <https://ljieyao.com/>
 
 - **LinkedIn**: ljieyao
 - **GitHub**: ljieyao

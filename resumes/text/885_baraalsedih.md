@@ -1,6 +1,6 @@
 # Bara Al-Sedih
 
-+972 59940 7644 | [baraalsedih@gmail.com](mailto:baraalsedih@gmail.com) | [LinkedIn](https://www.linkedin.com/in/bara-alsedih/) | [Portfolio](https://baraalsedih.netlify.app/)
+[LinkedIn](https://www.linkedin.com/in/bara-alsedih/) | [Portfolio](https://baraalsedih.netlify.app/)
 
 ## Summary
 

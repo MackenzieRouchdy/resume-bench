@@ -2,7 +2,7 @@
 
 **Software Engineer · React & Node.js · AI Agents & Automation**
 
-Bergara, Gipuzkoa, Basque Country (Spain) | mounirbella32@gmail.com | +34 631 10 69 94 | github.com/mounirb-dev | portfolio-ten-tawny-98.vercel.app
+Bergara, Gipuzkoa, Basque Country (Spain) | github.com/mounirb-dev | portfolio-ten-tawny-98.vercel.app
 
 ## Profile
 

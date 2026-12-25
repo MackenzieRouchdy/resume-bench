@@ -1,6 +1,6 @@
 # Eric Seidel
 
-[eric@seidel.io](mailto:eric@seidel.io) | +1 225 276 2830 | <https://eric.seidel.io>
+<https://eric.seidel.io>
 
 - **LinkedIn**: ericlseidel
 - **GitHub**: gridaphobe

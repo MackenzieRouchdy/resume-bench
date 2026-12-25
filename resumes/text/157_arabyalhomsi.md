@@ -1,8 +1,8 @@
 # Arabi Alhumsi
 
-[arabi.alhumsi@gmail.com](mailto:arabi.alhumsi@gmail.com) | +31 687 470 437 | <https://arabi.alhumsi.me>
+<https://arabi.alhumsi.me>
 
-- **Link**: mailto:arabi.alhumsi@gmail.com
+- **Link**:
 - **Link**: [arabyalhomsi](https://www.linkedin.com/in/arabyalhomsi/)
 - **Link**: [arabi.alhumsi.me](https://arabi.alhumsi.me)
 - **Link**: [arabyalhomsi](https://github.com/arabyalhomsi)

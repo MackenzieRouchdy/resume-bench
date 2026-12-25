@@ -2,7 +2,7 @@
 
 **Machine Learning Engineer**
 
-[james.dvance@gmail.com](mailto:james.dvance@gmail.com) | <https://jamesdvance.com>
+<https://jamesdvance.com>
 
 - **LinkedIn**: [JamesDVance](https://www.linkedin.com/in/jamesdvance/)
 

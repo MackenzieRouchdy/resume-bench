@@ -1,6 +1,6 @@
 # Samuel Hinton
 
-[samuelreay@gmail.com](mailto:samuelreay@gmail.com) | <https://cosmiccoding.com.au/>
+<https://cosmiccoding.com.au/>
 
 - **LinkedIn**: samuelreay
 - **GitHub**: samreay

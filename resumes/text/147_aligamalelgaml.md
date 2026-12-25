@@ -2,7 +2,7 @@
 
 **Software Engineer @ ITWorx**
 
-[ali.gamal.elgaml@gmail.com](mailto:ali.gamal.elgaml@gmail.com) | +20 100 3685 771 | <https://johndoe.dev> | Cairo, Egypt, EG
+<https://johndoe.dev> | Cairo, Egypt, EG
 
 - **LinkedIn**: [aligamalelgaml](https://linkedin.com/in/aligamalelgaml)
 - **GitHub**: [aligamalelgaml](https://github.com/aligamalelgaml)

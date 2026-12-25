@@ -1,6 +1,6 @@
 # Ade Pangestu
 
-Purworejo Regency, Central Java, Indonesia | +6282322254063 | adepanges@gmail.com | [LinkedIn](https://www.linkedin.com/in/adepanges)
+Purworejo Regency, Central Java, Indonesia | [LinkedIn](https://www.linkedin.com/in/adepanges)
 
 ## Professional Summary
 

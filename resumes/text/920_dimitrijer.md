@@ -1,6 +1,6 @@
 # Dimitrije Radojević
 
-me@dimitrije.website | Website: [dimitrije.website](https://dimitrije.website) | GitHub: dimitrijer | LinkedIn: dimitrijer | Twitter: dradojevic | [Download in PDF](/files/CV_Dimitrije_Radojevic.pdf)
+Website: [dimitrije.website](https://dimitrije.website) | GitHub: dimitrijer | LinkedIn: dimitrijer | Twitter: dradojevic | [Download in PDF](/files/CV_Dimitrije_Radojevic.pdf)
 
 ## Summary
 

@@ -2,7 +2,7 @@
 
 **Staff Software Engineer**
 
-[cv@julioguti.dev](mailto:cv@julioguti.dev) | <https://julioguti.dev> | Austin, Texas, US
+<https://julioguti.dev> | Austin, Texas, US
 
 - **GitHub**: [bubuntux](https://github.com/bubuntux)
 - **LinkedIn**: [julio-guti](https://www.linkedin.com/in/julio-guti)

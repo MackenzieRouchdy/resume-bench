@@ -2,7 +2,7 @@
 
 **Lookin' for a home, not a job**
 
-[jobs@randytarampi.ca](mailto:jobs@randytarampi.ca) | +49 176 56927128 | <https://www.randytarampi.ca/blog> | Berlin, DE
+<https://www.randytarampi.ca/blog> | Berlin, DE
 
 - **GitHub**: [randytarampi](https://github.com/randytarampi)
 - **LinkedIn**: [randytarampi](https://linkedin.com/in/randytarampi)

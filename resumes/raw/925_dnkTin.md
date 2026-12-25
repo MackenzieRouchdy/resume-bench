@@ -7,7 +7,7 @@ permalink: /resume/
 <div class="section resume-page">
 
 # Dang Ngoc Khanh Tin
-Danang, VietNam | +84 905 093 894 | dnkt182@gmail.com
+Danang, VietNam | [phone redacted] | [email redacted]
 
 ## Summary
 Senior frontend engineer with leadership experience delivering Vue, React, and Next.js applications, guiding teams through migrations, and shipping reliable interfaces with strong testing discipline.

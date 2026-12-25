@@ -2,7 +2,7 @@
 
 **Full Stack Developer / Site Reliability Engineer**
 
-[tyler@rivera.io](mailto:tyler@rivera.io) | (609) 532-7571 | <https://rivera.io> | Philadelphia, US
+<https://rivera.io> | Philadelphia, US
 
 ## Summary
 

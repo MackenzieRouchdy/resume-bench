@@ -1,5 +1,5 @@
 Aniket Mandloi
-+91-78984-46115 | aniketmandloi900@gmail.com | LinkedIn | GitHub | Portfolio
+[phone redacted] | [email redacted] | LinkedIn | GitHub | Portfolio
 Technical Skills
 Languages: TypeScript, Python, Go (Golang), SQL, JavaScript, Java, HTML/CSS, C++.
 Frameworks: React.js, Next.js, Node.js, React Native (Android/iOS), Express.js/Fastify.js, Shadcn UI, Material UI.

@@ -1,5 +1,5 @@
 # Anson Chen
-Pleasanton, CA • ansonuisutheubest@gmail.com • GitHub: https://github.com/AnsonIsTheBest • [Portfolio](https://ansonisthebest.github.io/resume.md) • [LinkedIn](https://www.linkedin.com/in/%E9%82%95%E5%AE%89-%E9%99%88-0baa48368/?locale=en-US)
+Pleasanton, CA | GitHub: https://github.com/AnsonIsTheBest • [Portfolio](https://ansonisthebest.github.io/resume.md) • [LinkedIn](https://www.linkedin.com/in/%E9%82%95%E5%AE%89-%E9%99%88-0baa48368/?locale=en-US)
 
 ## Profile
 High school student and aspiring software engineer with hands-on experience building web projects and automation tools. Interested in internships focused on software development, web applications, and practical problem-solving.

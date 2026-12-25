@@ -2,7 +2,7 @@
 
 **Software Engineer**
 
-[tony@tonydiaz.me](mailto:tony@tonydiaz.me) | (305) 928-4426 | <http://tonydiaz.me> | Raleigh, North Carolina
+<http://tonydiaz.me> | Raleigh, North Carolina
 
 - **LinkedIn**: [anthonydiaz](https://www.linkedin.com/in/anthonydiaz)
 - **GitHub**: [tonydiaz](https://github.com/tonydiaz)

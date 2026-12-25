@@ -4,7 +4,7 @@
 
 Full-Stack Software Engineer with 2+ years of experience building production-grade SaaS applications using Django, Django REST Framework, React, and TypeScript. Experienced in designing scalable backend architectures, REST APIs, authentication systems, real-time applications, and modern frontend interfaces.
 
-##### <u>saifayman3021@gmail.com</u> | +201225528115 | Egypt, Alexandria
+##### | Egypt, Alexandria
 
 ##### <u>LinkedIn</u> | GitHub
 

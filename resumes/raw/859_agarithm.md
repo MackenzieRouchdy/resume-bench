@@ -1,8 +1,8 @@
 % Mike Agar
 
 **Location:** Kitchener, Ontario  
-**Email:** [agarithm@gmail.com](mailto:agarithm@gmail.com?subject=Inquiry%20from%20online%20resume)  
-**Phone:** +1.226.339.4486  
+**Email:** [[email redacted]](mailto:[email redacted]?subject=Inquiry%20from%20online%20resume)  
+**Phone:** [phone redacted]  
 **LinkedIn:** [linkedin.com/in/mikeagar](https://linkedin.com/in/mikeagar)  
 
 ---

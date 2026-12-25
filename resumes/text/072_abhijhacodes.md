@@ -1,6 +1,6 @@
 # Abhishek Jha
 
-[abhijha.in](https://www.abhijha.in/) | [xyz@gmail.com](mailto:abhi.jha.cs@gmail.com) | [Linkedin](https://linkedin.com/in/abhijhacodes) | [Github](https://github.com/abhijhacodes) | +91 XXXXXXXXXX
+[abhijha.in](https://www.abhijha.in/) | [Linkedin](https://linkedin.com/in/abhijhacodes) | [Github](https://github.com/abhijhacodes) | +91 XXXXXXXXXX
 
 ## Education
 

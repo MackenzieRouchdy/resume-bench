@@ -2,7 +2,7 @@
 
 **Full Stack Developer**
 
-[nathanmahnke@proton.me](mailto:nathanmahnke@proton.me) | (253)-370-0851 | <https://nathanmahnke.github.io/> | Seattle, WA, US
+<https://nathanmahnke.github.io/> | Seattle, WA, US
 
 - **LinkedIn**: [nathanmahnke](https://www.linkedin.com/in/nathan-mahnke-515b64229/)
 - **Github**: [nathanmahnke](https://github.com/nathanmahnke/)

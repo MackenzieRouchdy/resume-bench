@@ -2,7 +2,7 @@
 
 **Software Engineer**
 
-[bsin1807@gmail.com](mailto:bsin1807@gmail.com) | <https://briansinkovec.dev> | Aachen, Germany, DE
+<https://briansinkovec.dev> | Aachen, Germany, DE
 
 - **Website**: [https://briansinkovec.dev](https://briansinkovec.dev)
 - **GitHub**: [https://www.github.com/sinkovec](https://www.github.com/sinkovec)

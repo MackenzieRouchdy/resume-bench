@@ -3,8 +3,8 @@
 
 <!-- The unordered list immediately after the h1 will be formatted on a single
 line. It is intended to be used for contact details -->
-- <jacob.nisnevich@mail.com>
-- (818) 519-0127
+- <[email redacted]>
+- [phone redacted]
 - [github.com/jacobnisnevich](https://github.com/jacobnisnevich/)
 - Seattle, WA
 

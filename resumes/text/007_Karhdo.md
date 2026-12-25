@@ -1,6 +1,6 @@
 # Do Trong Khanh
 
-Software Engineer | Ho Chi Minh City, Vietnam | +84 947 590 572 | [dotrongkhanh.dev@gmail.com](mailto:dotrongkhanh.dev@gmail.com) | [karhdo.dev](https://karhdo.dev) | [github.com/Karhdo](https://github.com/Karhdo) | [linkedin.com/in/karhdo](https://www.linkedin.com/in/karhdo)
+Software Engineer | Ho Chi Minh City, Vietnam | [karhdo.dev](https://karhdo.dev) | [github.com/Karhdo](https://github.com/Karhdo) | [linkedin.com/in/karhdo](https://www.linkedin.com/in/karhdo)
 
 ## Summary
 

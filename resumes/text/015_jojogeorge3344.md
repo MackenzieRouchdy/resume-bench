@@ -1,6 +1,6 @@
 # Jojo George
 
-Senior Software Engineer | Palakkad, India 678501 | jojogeorge3344@gmail.com | 9526624166 | [LinkedIn](https://www.linkedin.com/in/jojo-g) | [GitHub](https://github.com/jojogeorge3344)
+Senior Software Engineer | Palakkad, India 678501 | [LinkedIn](https://www.linkedin.com/in/jojo-g) | [GitHub](https://github.com/jojogeorge3344)
 
 ## About Me
 

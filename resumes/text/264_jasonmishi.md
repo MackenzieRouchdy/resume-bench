@@ -2,7 +2,7 @@
 
 **Senior Software Engineer**
 
-[jasonmishi@gmail.com](mailto:jasonmishi@gmail.com) | <https://jason.lk> | Wattala, Colombo, LK
+<https://jason.lk> | Wattala, Colombo, LK
 
 - **GitHub**: [jasonmishi](https://github.com/jasonmishi)
 - **LinkedIn**: [jasonmishi](https://www.linkedin.com/in/jasonmishi/)

@@ -2,7 +2,7 @@
 
 **Software Engineer & Data Scientist**
 
-[caesar.wongw@gmail.com](mailto:caesar.wongw@gmail.com) | <https://caesarw0.github.io/> | Vancouver, British Columbia, CA
+<https://caesarw0.github.io/> | Vancouver, British Columbia, CA
 
 - **Github**: [caesarw0](https://github.com/caesarw0)
 - **LinkedIn**: [caesar-wong](https://www.linkedin.com/in/caesar-wong)

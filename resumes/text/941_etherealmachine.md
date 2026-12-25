@@ -1,6 +1,6 @@
 # James Pettit
 
-james.l.pettit@gmail.com | [GitHub](https://github.com/etherealmachine)
+[GitHub](https://github.com/etherealmachine)
 
 ## Summary
 

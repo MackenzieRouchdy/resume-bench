@@ -1,6 +1,6 @@
 # Seth Michael Holloway, PhD
 
-[http://www.SethHolloway.com/](http://www.SethHolloway.com/) | [Seth@SethHolloway.com](mailto:Seth@SethHolloway.com)
+[http://www.SethHolloway.com/](http://www.SethHolloway.com/)
 
 ## Personal Statement
 

@@ -1,7 +1,6 @@
 # Elijah Enuem-Udogu
 
-📧 koppter.kom@gmail.com | 📞 +2349030012436
-📍 87, Karimu Laka Street, Egbeda, Lagos
+📍 Egbeda, Lagos
 🔗 [GitHub](https://github.com/eliheyz) | [LinkedIn](https://www.linkedin.com/in/eliheyz)
 
 ---
@@ -148,6 +147,6 @@ Experienced software developer seeking employment with a fast-growing company, b
 
 | Name | Company / Role | Contact |
 |---|---|---|
-| **Ikechukwu Okorie** | Credipay – Founder | ik.okorie@outlook.com |
-| **Serkan Durusoy** | — | serkan@serkandurusoy.com |
-| **Hamza Zia** | GitStart – Founder & CEO | hamza@gitstart.com |
+| **Ikechukwu Okorie** | Credipay – Founder |
+| **Serkan Durusoy** | — |
+| **Hamza Zia** | GitStart – Founder & CEO |

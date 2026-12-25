@@ -1,6 +1,6 @@
 # Surya Ravikumar
 
-Hyderabad, India | [+91 9012345678](tel:+9012345678) | [suryaravikumar1729@gmail.com](mailto:suryaravikumar1729@gmail.com) | [LinkedIn](https://www.linkedin.com/in/suryaravikumar/) | [GitHub](https://github.com/suryaravikumar-space)
+Hyderabad, India | [LinkedIn](https://www.linkedin.com/in/suryaravikumar/) | [GitHub](https://github.com/suryaravikumar-space)
 
 ## Objective
 

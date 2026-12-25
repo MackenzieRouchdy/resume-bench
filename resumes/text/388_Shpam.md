@@ -2,7 +2,7 @@
 
 **Data Engineer**
 
-[shpam@mykolab.com](mailto:shpam@mykolab.com) | (513) 519-8753 | <https://shpam.github.io/slakes.github.io/>
+<https://shpam.github.io/slakes.github.io/>
 
 - **linkedin**: [Samuel Lakes](https://www.linkedin.com/in/samuel-lakes-97b099129/)
 - **github**: [Shpam](https://github.com/Shpam)

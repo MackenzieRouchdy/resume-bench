@@ -2,7 +2,7 @@
 
 **Senior Software Engineer (Backend)**
 
-[claudiu.nicola@protonmail.com](mailto:claudiu.nicola@protonmail.com) | Remote, CJ, RO
+Remote, CJ, RO
 
 - **GitHub**: [claudiunicolaa](https://github.com/claudiunicolaa)
 - **LinkedIn**: [claudiugnicola](https://www.linkedin.com/in/claudiugnicola)

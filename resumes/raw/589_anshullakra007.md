@@ -1,6 +1,6 @@
 # Anshul Kumar
 **Full Stack & Distributed Systems Engineer**  
-📞 +91 8307815380 | 📧 [anshullakra8@gmail.com](mailto:anshullakra8@gmail.com)  
+📞 [phone redacted] | 📧 [[email redacted]](mailto:[email redacted])  
 🌐 [LinkedIn](https://linkedin.com/in/anshulkumar07) | 🐙 [GitHub](https://github.com/anshullakra007) | 🏆 [Codeforces](https://codeforces.com/profile/anshullakra8)
 
 ---

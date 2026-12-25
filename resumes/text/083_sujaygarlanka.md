@@ -1,6 +1,6 @@
 # Sujay Garlanka
 
-Software Engineer | [sujaygarlanka.com](https://sujaygarlanka.com/) | [GitHub](https://github.com/sujaygarlanka) | [LinkedIn](https://www.linkedin.com/in/sujay-garlanka/) | sujay.garlanka@gmail.com
+Software Engineer | [sujaygarlanka.com](https://sujaygarlanka.com/) | [GitHub](https://github.com/sujaygarlanka) | [LinkedIn](https://www.linkedin.com/in/sujay-garlanka/)
 
 ## Summary
 
@@ -64,5 +64,5 @@ Robotics and Dynamics, Autonomous Cyber-Physical Systems, Machine Learning, Arti
 
 ## References
 
-- **[Cem Gokmen](https://www.linkedin.com/in/cgokmen/)**, Ph.D, Stanford — cgokmen@stanford.edu | [cemgokmen.com](https://www.cemgokmen.com/)
-- **[Cary Cheng](https://www.linkedin.com/in/carycheng/)**, Software Architect, Stripe — ccheng@stripe.com | [in/carycheng](https://www.linkedin.com/in/carycheng/)
+- **[Cem Gokmen](https://www.linkedin.com/in/cgokmen/)**, Ph.D, Stanford —  | [cemgokmen.com](https://www.cemgokmen.com/)
+- **[Cary Cheng](https://www.linkedin.com/in/carycheng/)**, Software Architect, Stripe —  | [in/carycheng](https://www.linkedin.com/in/carycheng/)

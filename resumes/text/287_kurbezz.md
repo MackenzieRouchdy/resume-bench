@@ -2,7 +2,7 @@
 
 **Senior Backend Developer**
 
-[me@kurbezz.me](mailto:me@kurbezz.me) | RS
+RS
 
 - **LinkedIn**: [bulat-kurbanov-1089ab146](https://www.linkedin.com/in/bulat-kurbanov-1089ab146/)
 - **GitHub**: [kurbezz](https://github.com/kurbezz)

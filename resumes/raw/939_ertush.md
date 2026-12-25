@@ -37,11 +37,11 @@ I am also the founder and developer of an award winning innovation dubbed Agrari
     <h4 class="header-4">Contacts</h4>
 <p>
     PHONE:
-+254 707649392
+[phone redacted]
 
 WEBSITE: https://eric-mutua.vercel.app
 
-EMAIL: eromtush@gmail.com
+EMAIL: [email redacted]
 </p>
 <br>
 <h4 class="header-4">Social Profiles</h4>

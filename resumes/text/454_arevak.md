@@ -1,6 +1,6 @@
 # Andrew Revak
 
-31385 Brae Burn Ave., Hayward, CA 94544 | [andy.revak@gmail.com](mailto:andy.revak@gmail.com) | tel:+1-510-688-3211
+Hayward, CA
 
 - **LinkedIn**: andrewrevak
 

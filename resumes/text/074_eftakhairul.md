@@ -1,6 +1,6 @@
 # Md Eftakhairul Islam
 
-95 Rue De Valognes, Laval, QC, H7M 4A8, Canada | [eftakhairul@gmail.com](mailto:eftakhairul@gmail.com) | +1 (438) 985 2516 | [linkedin.com/in/eftakhairul](https://www.linkedin.com/in/eftakhairul) | [github.com/eftakhairul](https://github.com/eftakhairul)
+Laval, QC, Canada | +1  | [linkedin.com/in/eftakhairul](https://www.linkedin.com/in/eftakhairul) | [github.com/eftakhairul](https://github.com/eftakhairul)
 
 ## Brief
 

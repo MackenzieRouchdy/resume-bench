@@ -1,7 +1,7 @@
 # Wahyu Akhmad Fadillah
 
 **Full‑Stack Web Developer**  
-Pekalongan, Central Java, Indonesia · [fadils.xyz](https://www.fadils.xyz) · wahyufadil1140@gmail.com
+Pekalongan, Central Java, Indonesia · [fadils.xyz](https://www.fadils.xyz) · [email redacted]
 
 ---
 
@@ -86,7 +86,7 @@ SMK Muhammadiyah 1 Tegal _(2020 - 2023)_
 ## Contact & Links
 
 📍 Pekalongan, Central Java  
-📧 wahyufadil1140@gmail.com  
+📧 [email redacted]  
 🌐 [fadils.xyz](https://www.fadils.xyz)  
 💼 [LinkedIn](https://linkedin.com/in/wahyu-akhmad-fadillah)  
 🐙 [GitHub](https://github.com/fadilsflow)

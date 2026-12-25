@@ -1,5 +1,5 @@
 # KIM DE LEON
-Philippines | +63 945 607 5151 | deleonkimberlynelle@gmail.com | linkedin.com/in/kimdeleon | github.com/kimdeleon
+Philippines | [phone redacted] | [email redacted] | linkedin.com/in/kimdeleon | github.com/kimdeleon
 
 ---
 

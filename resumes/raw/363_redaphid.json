@@ -3,15 +3,15 @@
     "name": "Aaron Herres",
     "label": "Platform Systems Engineer specializing in AI infrastructure, distributed systems, and developer tooling platforms",
     "picture": "",
-    "email": "iam@aaronherres.com",
-    "phone": "1 602-420-3865",
+    "email": "[email redacted]",
+    "phone": "[redacted]",
     "website": "",
     "summary": "Full-stack Platform Systems Engineer with 20+ years building complex distributed systems, from IoT platforms to AI-powered developer tooling. Pioneer in Model Context Protocol (MCP) development with production MCP servers deployed at scale. Expert in TypeScript, React, Node.js, serverless architectures, GraphQL federation, and event-driven systems. Led platform engineering initiatives serving 45+ microservices and established cloud Infrastructure as Code patterns for hybrid deployments. Passionate about creating developer-first tooling that bridges AI and traditional systems.",
     "location": {
       "countryCode": "US",
       "city": "Tempe",
       "region": "AZ",
-      "address": "Tempe, XX"
+      "address": "[redacted]"
     },
     "profiles": [
       {
@@ -328,15 +328,15 @@
   "references": [
     {
       "name": "Roy van de Water",
-      "email": "roy.vwater@gmail.com"
+      "email": "[email redacted]"
     },
     {
       "name": "Peter DeMartini",
-      "email": "thepeterdemartini@gmail.com"
+      "email": "[email redacted]"
     },
     {
       "name": "Gage Irving",
-      "email": "gage.irving@gmail.com"
+      "email": "[email redacted]"
     }
   ],
   "languages": [

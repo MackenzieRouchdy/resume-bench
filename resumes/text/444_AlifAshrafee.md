@@ -1,6 +1,6 @@
 # Alif Ashrafee
 
-[aa5264@rit.edu](mailto:aa5264@rit.edu) | <https://alifashrafee.github.io>
+<https://alifashrafee.github.io>
 
 - **LinkedIn**: alif-ashrafee
 - **GitHub**: AlifAshrafee

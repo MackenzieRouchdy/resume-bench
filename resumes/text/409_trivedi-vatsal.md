@@ -2,7 +2,7 @@
 
 **Principal Engineer · Generative AI Platforms · Enterprise Integrations**
 
-[trivedivatsal005@gmail.com](mailto:trivedivatsal005@gmail.com) | +91 76006 35053 | <https://vatsal.xyz> | Bengaluru, India, IN
+<https://vatsal.xyz> | Bengaluru, India, IN
 
 - **Github**: [trivedi-vatsal](https://github.com/trivedi-vatsal)
 - **LinkedIn**: [trivedi-vatsal](https://linkedin.com/in/trivedi-vatsal)

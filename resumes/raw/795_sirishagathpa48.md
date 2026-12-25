@@ -2,8 +2,8 @@
 
 # Sirisha Gathpa
 
-*Email:* kg86292@umbc.edu  
-*Phone:* (443) 636-7728  
+*Email:* [email redacted]  
+*Phone:* [phone redacted]  
 *LinkedIn:*(https://www.linkedin.com/in/sirishagathpa48/)  
 *GitHub:* (https://github.com/sirishagathpa48/)
 

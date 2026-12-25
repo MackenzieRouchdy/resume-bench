@@ -2,7 +2,7 @@
 
 **Tech Lead / Web Development**
 
-[victornabatov@gmail.com](mailto:victornabatov@gmail.com) | +79168708352 | <http://vnabatov.ru> | RU
+<http://vnabatov.ru> | RU
 
 - **LinkedIn**: [vicnbt](https://www.linkedin.com/in/vicnbt/)
 

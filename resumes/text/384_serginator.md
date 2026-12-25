@@ -2,7 +2,7 @@
 
 **Senior Software Developer**
 
-[serginator@gmail.com](mailto:serginator@gmail.com) | <http://www.serginator.com>
+<http://www.serginator.com>
 
 - **GitHub**: [serginator](https://github.com/serginator)
 - **Twitter**: [serginator](https://twitter.com/serginator)

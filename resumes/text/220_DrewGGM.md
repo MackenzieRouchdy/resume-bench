@@ -2,7 +2,7 @@
 
 **Software Engineer · Founder of Lyroo**
 
-[contact@andrewgarcia.dev](mailto:contact@andrewgarcia.dev) | +57 320 657 4470 | <https://andrewgarcia.dev> | Armenia, Quindio, CO
+<https://andrewgarcia.dev> | Armenia, Quindio, CO
 
 - **LinkedIn**: [andrewgarciam](https://linkedin.com/in/andrewgarciam)
 - **GitHub**: [DrewGGM](https://github.com/DrewGGM)

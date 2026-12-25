@@ -1,6 +1,6 @@
 # Subhajit Pradhan
 
-Bhubaneswar, India | +91 8093555348 | subhajitpradhan310@gmail.com | LinkedIn | GitHub | Portfolio
+Bhubaneswar, India | LinkedIn | GitHub | Portfolio
 
 ## Summary
 

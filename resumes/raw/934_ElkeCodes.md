@@ -3,10 +3,10 @@ name: Elke Heymans
 header:
   - text: |
       <span style="font-size: 1.4em; font-weight: bold;">Senior Fullstack Developer</span>
-  - text: <span class="iconify" data-icon="tabler:phone"></span> (+32) 495 42 78 19
+  - text: <span class="iconify" data-icon="tabler:phone"></span> [phone redacted]
     newLine: true
-  - text: <span class="iconify" data-icon="tabler:mail"></span> el.heymans@gmail.com
-    link: mailto:el.heymans@gmail.com
+  - text: <span class="iconify" data-icon="tabler:mail"></span> [email redacted]
+    link: mailto:[email redacted]
   - text: <span class="iconify" data-icon="tabler:brand-github"></span> ElkeCodes
     link: https://github.com/ElkeCodes
   - text: <span class="iconify" data-icon="charm:person"></span> elkecodes.dev

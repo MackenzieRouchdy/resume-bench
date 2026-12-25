@@ -1,4 +1,4 @@
-Singapore - [jasonm23@gmail.com](mailto:jasonm23@gmail.com) - +65 8717 4344 - skype: jasonm23
+Singapore - [[email redacted]](mailto:[email redacted]) - [phone redacted] - skype: jasonm23
 
 # Online
 

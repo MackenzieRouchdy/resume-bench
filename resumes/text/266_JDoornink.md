@@ -2,7 +2,7 @@
 
 **Senior SRE/Platform Engineer**
 
-[jdoorarg@gmail.com](mailto:jdoorarg@gmail.com) | 1.503.927.0358 | <https://jdoornink.github.io/>
+<https://jdoornink.github.io/>
 
 - **LinkedIn**: [josefdoornink](https://www.linkedin.com/in/josefdoornink/)
 - **GitHub**: [JDoornink](https://github.com/JDoornink)

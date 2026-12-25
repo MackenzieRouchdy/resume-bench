@@ -2,7 +2,7 @@
 
 Senior Software Engineer · Tech Lead · Software Architect
 
-Mexico City (UTC-6) | [ing.ezcurdia@gmail.com](mailto:ing.ezcurdia@gmail.com) | [GitHub](https://github.com/3zcurdia)
+Mexico City (UTC-6) | [GitHub](https://github.com/3zcurdia)
 
 ## Experience
 

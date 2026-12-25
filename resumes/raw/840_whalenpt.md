@@ -6,8 +6,8 @@ draft = false
 
 # Patrick Whalen
 
-San Diego, CA, 92101  
-[whalenpt@gmail.com](mailto:whalenpt@gmail.com)  
+San Diego, CA  
+[[email redacted]](mailto:[email redacted])  
 [LinkedIn](https://www.linkedin.com/in/whalenpt/)  
 [GitHub](https://github.com/whalenpt)
 

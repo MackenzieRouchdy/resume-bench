@@ -2,7 +2,7 @@
 
 **Scientific Software Developer**
 
-[aleksei.belonovskii@gmail.com](mailto:aleksei.belonovskii@gmail.com) | <https://abelonovskii.github.io/> | Germany, DE
+<https://abelonovskii.github.io/> | Germany, DE
 
 - **LinkedIn**: [aleksei-belonovskii](https://www.linkedin.com/in/aleksei-belonovskii/)
 - **GitHub**: [ABelonovskii](https://github.com/ABelonovskii)

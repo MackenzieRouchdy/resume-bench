@@ -1,6 +1,6 @@
 # Adrien Joly
 
-[contact@adrienjoly.com](mailto:contact@adrienjoly.com) | <https://adrienjoly.com> | Montreuil / Paris, France, FR
+<https://adrienjoly.com> | Montreuil / Paris, France, FR
 
 - **Github**: [adrienjoly](https://twitter.com/adrienjoly)
 - **Twitter**: [adrienjoly](https://twitter.com/adrienjoly)

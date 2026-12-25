@@ -1,6 +1,6 @@
 # Hope Atina
 
-Houston, TX · hopeatina@gmail.com · (713) 480-7762
+Houston, TX
 [GitHub](https://github.com/hopeatina) · [Portfolio](https://hopeatina.com) · [LinkedIn](https://linkedin.com/in/hopeatina) · [useorgx.com](https://useorgx.com)
 
 ## Summary

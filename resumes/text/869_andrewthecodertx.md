@@ -1,6 +1,6 @@
 # Andrew S. Erwin
 
-Kiel, WI | (920) 306-5189 | andrewerwin73@gmail.com | [andrewthecoder.com](https://andrewthecoder.com) | [github.com/andrewthecodertx](https://github.com/andrewthecodertx) | [linkedin.com/in/andrewthecoder](https://linkedin.com/in/andrewthecoder)
+Kiel, WI | [andrewthecoder.com](https://andrewthecoder.com) | [github.com/andrewthecodertx](https://github.com/andrewthecodertx) | [linkedin.com/in/andrewthecoder](https://linkedin.com/in/andrewthecoder)
 
 ## Summary
 

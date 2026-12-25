@@ -2,7 +2,7 @@
 *Software Developer - Full-Stack Web & Mobile Applications*
 
 **Contact Information:**  
-Doha, Qatar &#x2022; +974 5073-3502 &#x2022; tahsinismail@icloud.com
+Doha, Qatar &#x2022;  &#x2022;
 
 **Profiles and Links:**  
 [Website](https://tahsinismail.vercel.app) &#x2022; [Github](https://github.com/tahsinismail) &#x2022; [LinkedIn](https://linkedin.com/in/tahsinismail)  &#x2022;
@@ -11,8 +11,6 @@ Doha, Qatar &#x2022; +974 5073-3502 &#x2022; tahsinismail@icloud.com
 ## Professional Summary
 
 Full-stack software developer with 4+ years of experience building web and mobile applications using React, React Native, Flutter, Remix.js, and Shopify. Proven track record of improving user engagement, optimizing performance, and delivering impactful digital solutions. Passionate about adopting agile methodologies and AI-driven workflows to enhance productivity.
-
-
 
 ## Work Experience
 
@@ -49,7 +47,6 @@ Full-stack software developer with 4+ years of experience building web and mobil
 
 - **Tech Stack:** Shopify, Google Merchant, Google Business Profile, Google Ads, IT Support.
 
-
 ## Projects
 
 ### Back-End Developer Capstone
@@ -66,8 +63,6 @@ Full-stack software developer with 4+ years of experience building web and mobil
 
 [View Project](https://github.com/tahsinismail/little-lemon-frontend-capstone)
 
-
-
 ## Certifications
 
 - **AI Fundamentals Certification** — DataCamp (May, 2025)
@@ -79,7 +74,6 @@ Full-stack software developer with 4+ years of experience building web and mobil
 - **The Fundamentals of Digital Marketing** - Google Digital Garage (Aug, 2019)
 
 - **Introduction to Computer Science & Programming Using Python** — edX (Jul, 2018)
-
 
 ## Education
 

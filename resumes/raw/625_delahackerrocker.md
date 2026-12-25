@@ -2,7 +2,7 @@
 
 **Systems Designer · Software Developer · UX & Interactive Designer**
 
-Columbus, OH · (614) 802-7774 · SteveDeLaTorre@gmail.com  
+Columbus, OH · [phone redacted] · [email redacted]  
 [Portfolio](https://practitioner.digital) · [LinkedIn](https://www.linkedin.com/in/delahackerrocker/)
 
 ## Professional Summary

@@ -2,7 +2,7 @@
 
 **Software engineer**
 
-[mohamed@gharsallah.com](mailto:mohamed@gharsallah.com) | <https://gharsallah.com> | Hamburg, DE
+<https://gharsallah.com> | Hamburg, DE
 
 - **GitHub**: [mogharsallah](https://github.com/mogharsallah)
 - **LinkedIn**: [gharsallah-m](https://linkedin.com/in/gharsallah-m)

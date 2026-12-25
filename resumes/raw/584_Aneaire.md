@@ -4,8 +4,8 @@
 
 ### CONTACT
 
-- gelosantiago.dev@gmail.com
-- 09757051714
+- [email redacted]
+- [phone redacted]
 - Bacolor, Pampanga, Philippines
 - gelo-santiago-dev.vercel.app
 - aneaire.xyz
@@ -90,4 +90,4 @@ Don Honorio Ventura Technological University
 ### REFERENCES
 
 Danny B Cubacub – Senior Operations Manager | Expert Solution Outsourcing
-support@expertsolutionoutsourcing.com | 09973710953
+[email redacted] | [phone redacted]

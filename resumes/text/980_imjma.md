@@ -1,6 +1,6 @@
 # Jie Ma
 
-Sydney | <codejma@gmail.com> | 0433 808 445 | <http://jma.im> | <http://github.com/sthtodo>
+Sydney | <http://jma.im> | <http://github.com/sthtodo>
 
 ## Summary
 

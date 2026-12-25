@@ -2,7 +2,7 @@
 
 **Senior Staff Software Engineer**
 
-[harlowja@gmail.com](mailto:harlowja@gmail.com) | (408) 679-7845 | Campbell, California, US
+Campbell, California, US
 
 - **LinkedIn**: [jshharlow](https://www.linkedin.com/in/jshharlow/)
 - **Facebook**: [jshharlow](https://www.facebook.com/jshharlow)

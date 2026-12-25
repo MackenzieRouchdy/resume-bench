@@ -1,6 +1,6 @@
 # Luke Weiler
 
-Columbus, OH | lukew25073@gmail.com | [GitHub](https://github.com/lukew3) | [LinkedIn](https://linkedin.com/in/lukew3)
+Columbus, OH | [GitHub](https://github.com/lukew3) | [LinkedIn](https://linkedin.com/in/lukew3)
 
 ## Education
 

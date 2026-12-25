@@ -1,7 +1,7 @@
 # Swayam Prakash Sahoo
 
-**Phone:** +91-9776204137  
-**Email:** swayam.prof@gmail.com  
+**Phone:** [phone redacted]  
+**Email:** [email redacted]  
 **Portfolio:** https://swayam-op.web.app  
 **LinkedIn:** [Add URL]  
 **LeetCode:** [Add URL]

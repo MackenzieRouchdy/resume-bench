@@ -5,7 +5,7 @@ permalink: /applications/resumes/app-20260705-arctic-wolf-senior-staff-devops-aa
 ---
 # Rohit Verma
 
-Bengaluru, India | rohitatiit@gmail.com | +91 99888 44215
+Bengaluru, India | [email redacted] | [phone redacted]
 linkedin.com/in/rohit-verma-24084718 | github.com/rverma-dev
 
 

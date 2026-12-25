@@ -2,7 +2,7 @@
 
 **Front-End Developer**
 
-[MCZbrozek@gmail.com](mailto:MCZbrozek@gmail.com) | (303) 895-7521 | Albuquerque, New Mexico, US
+Albuquerque, New Mexico, US
 
 - **LinkedIn**: [Michael Zbrozek](https://www.linkedin.com/in/michaelzbrozek)
 - **Github**: [Michael Zbrozek](https://github.com/MCZbrozek)

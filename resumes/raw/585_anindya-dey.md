@@ -22,7 +22,7 @@ meta:
 # Anindya Dey
 
 **Senior Machine Learning Engineer** · Mumbai, India
-[hello@anindyadey.com](mailto:hello@anindyadey.com) · [anindyadey.com](https://www.anindyadey.com) · [blog.anindyadey.com](https://blog.anindyadey.com) · [github.com/anindya-dey](https://github.com/anindya-dey) · [linkedin.com/in/anindyadey](https://www.linkedin.com/in/anindyadey)
+[[email redacted]](mailto:[email redacted]) · [anindyadey.com](https://www.anindyadey.com) · [blog.anindyadey.com](https://blog.anindyadey.com) · [github.com/anindya-dey](https://github.com/anindya-dey) · [linkedin.com/in/anindyadey](https://www.linkedin.com/in/anindyadey)
 
 ## Summary
 

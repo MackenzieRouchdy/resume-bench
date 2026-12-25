@@ -2,7 +2,7 @@
 
 **Software Engineer | MSc Quantum Student | Founder**
 
-[teodor.neagoe.climber@gmail.com](mailto:teodor.neagoe.climber@gmail.com) | +40 773 837 073 | <https://github.com/Teoneag> | Delft, South Holland, NL
+<https://github.com/Teoneag> | Delft, South Holland, NL
 
 - **GitHub**: [Teoneag](https://github.com/Teoneag)
 - **LinkedIn**: [teodor-neagoe](https://www.linkedin.com/in/teodor-neagoe)

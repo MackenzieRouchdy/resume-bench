@@ -2,7 +2,7 @@
 
 **Student & Developer**
 
-[hinesnoa@msu.edu](mailto:hinesnoa@msu.edu) | (616) 916-8722 | <http://NoahHines.com> | Ada, Michigan, US
+<http://NoahHines.com> | Ada, Michigan, US
 
 - **Personal Site**: [http://NoahHines.com](http://NoahHines.com)
 - **GitHub**: [NoahHines](http://github.com/NoahHines)

@@ -2,7 +2,7 @@
 
 **Small Satellite Embedded Software Engineer**
 
-[samallari22@gmail.com](mailto:samallari22@gmail.com) | <https://samallari.github.io> | Honolulu, HI
+<https://samallari.github.io> | Honolulu, HI
 
 - **github**: [samallari](http://github.com/samallari)
 - **linkedin**: [samallari](http://linkedin.com/in/samallari)

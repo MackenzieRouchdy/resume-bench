@@ -1,7 +1,6 @@
 # Name and Contact
 * Name: Akira Fukunaga
 * Residence: Tokyo, Japan
-* Email: kagemiku `at` gmail.com
 * LinkedIn: https://www.linkedin.com/in/kagemiku/
 * Portfolio: https://kagemiku.dev/
 
@@ -61,13 +60,11 @@ I'm good at both conducting quick PoCs and diving into huge codebases.
 * Worked on iOS application with SwiftUI and Combine framework
 * The Comopsable Architecture (a.k.a. TCA) was used as basic architecture
 
-
 ## Cland, Inc. - A company about Japanese Sake (2020/5 ~ 2021/1)
 ### iOS App Developer - Subcontractor
 * Developed iOS application with Swift and UIKit (App: camo)
 * Used PromiseKit framework for asynchorous processing
 * Only 2 iOS Engineers attended at that time, and I focued on business logics and UI implementations.
-
 
 ## 3-shake (2018/05 ~ 2018/07)
 ### Software Engineer - Subcontractor

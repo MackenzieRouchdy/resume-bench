@@ -1,6 +1,6 @@
 # Harper Reed
 
-[harper+resume@modest.com](mailto:harper+resume@modest.com) | <https://harperreed.com> | Chicago, IL
+<https://harperreed.com> | Chicago, IL
 
 - **blog**: [harper](https://harper.blog)
 - **github**: [harperreed](https://github.com/harperreed)

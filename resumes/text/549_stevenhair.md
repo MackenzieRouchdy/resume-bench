@@ -2,7 +2,7 @@
 
 **Software Engineering Manager**
 
-[me@stevenhair.com](mailto:me@stevenhair.com) | Santa Monica, California
+Santa Monica, California
 
 - **GitHub**: [stevenhair](https://github.com/stevenhair/)
 - **LinkedIn**: [Steven Hair](https://www.linkedin.com/in/steven-hair-597b3b28/)

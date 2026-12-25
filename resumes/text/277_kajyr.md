@@ -1,6 +1,6 @@
 # Carlo Panzi
 
-[carlo.panzi@gmail.com](mailto:carlo.panzi@gmail.com) | +39 3280208091 | <https://nightdrops.com>
+<https://nightdrops.com>
 
 - **github**: [kajyr](https://github.com/kajyr)
 - **linkedIn**: [carlopanzi](https://www.linkedin.com/in/carlopanzi)

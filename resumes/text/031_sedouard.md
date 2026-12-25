@@ -2,7 +2,7 @@
 
 **Software Engineer**
 
-[steven.edouard1@gmail.com](mailto:steven.edouard1@gmail.com) | <http://stevenedouard.com> | San Francisco, California, US
+<http://stevenedouard.com> | San Francisco, California, US
 
 - **Resume Source**: [This Resume is built from this Github Repo](http://github.com/sedouard/resume)
 - **Twitter**: [sedouard](http://twitter.com/sedouard)

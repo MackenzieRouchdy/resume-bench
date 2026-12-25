@@ -2,7 +2,7 @@
 
 **Software Engineer | C++ Systems, AI Infrastructure & Backend Tooling**
 
-[pipyakas@gmail.com](mailto:pipyakas@gmail.com) | +84 918 211 296 | <https://quynn.dev>
+<https://quynn.dev>
 
 ## Summary
 

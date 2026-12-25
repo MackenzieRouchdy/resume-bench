@@ -2,7 +2,7 @@
 
 **Team Leader & Senior Frontend Developer**
 
-[marcin@grochulski.net](mailto:marcin@grochulski.net) | (+48) 796 868 875 | <http://grochulski.net> | Opoczno, Łódzkie, PL
+<http://grochulski.net> | Opoczno, Łódzkie, PL
 
 - **Twitter**: [_sptq](https://twitter.com/_sptq)
 - **Github**: [sptq](https://github.com/sptq)

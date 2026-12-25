@@ -4,7 +4,7 @@
 
 #### Senior Software Engineer
 
-Maringá, PR, Brazil · contact@nferdica.me · +55 (44) 98441-7008 · [GitHub](https://github.com/nferdica) · [Portfolio](https://nferdica.me)
+Maringá, PR, Brazil · [email redacted] · [phone redacted] · [GitHub](https://github.com/nferdica) · [Portfolio](https://nferdica.me)
 
 ## Summary
 

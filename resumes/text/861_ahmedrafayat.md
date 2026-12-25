@@ -1,7 +1,5 @@
 # Ahmed Rafayat
 
-[ahmed.rafayat97@gmail.com](mailto:ahmed.rafayat97@gmail.com) | [+8801954916806](tel:+8801954916806)
-
 For pdf version [click here](/portfolio)
 
 ## About me

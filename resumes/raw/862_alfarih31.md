@@ -8,8 +8,8 @@
     </div>
     <p>&ensp;</p>
     <div class="row border-top border-bottom pt-1 pb-1 border-dark">
-        <a class="col-sm-3 text-nowrap text-center" href="https://wa.me/+6285695010075" target="_blank">(+62) 85695010075</a>
-        <a class="col-sm-3 text-nowrap text-center" href="mailto:alfarihfz@gmail.com" target="_blank">alfarihfz@gmail.com</a>
+        <a class="col-sm-3 text-nowrap text-center" href="https://wa.me/[phone redacted]" target="_blank">[phone redacted]</a>
+        <a class="col-sm-3 text-nowrap text-center" href="mailto:[email redacted]" target="_blank">[email redacted]</a>
         <a class="col-sm-3 text-nowrap text-center" href="https://www.linkedin.com/in/alfarih-faza/" target="_blank">linkedin.com/in/alfarih-faza</a>
         <a class="col-sm-3 text-nowrap text-center" href="https://github.com/alfarih31" target="_blank">github.com/alfarih31</a>
     </div>

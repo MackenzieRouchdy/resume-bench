@@ -2,7 +2,7 @@
 
 Technical Founder | Full-Stack AI Engineer
 
-Seoul, South Korea | untilhamza@gmail.com | https://untilhamza.com
+Seoul, South Korea | https://untilhamza.com
 
 Updated 2026-12-17. Generated from `_data/cv.yml` by `bin/build_resume.py`.
 

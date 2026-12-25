@@ -1,6 +1,6 @@
 # Sebastião Leonardo Ribeiro Junior
 
-São Paulo, SP, Brazil | [me@sebastiao.me](mailto:me@sebastiao.me) | +55-17-9-9645-7741 | <https://sebastiao.me>
+São Paulo, SP, Brazil | <https://sebastiao.me>
 
 - **LinkedIn**: sebastiaome
 - **GitHub**: sebastiaome

@@ -1,6 +1,6 @@
 # Mostafa Hany
 
-Giza, Egypt | [mstfa.hanyy@gmail.com](mailto:mstfa.hanyy@gmail.com) | +201028322108
+Giza, Egypt
 
 - **LinkedIn**: catbit
 - **GitHub**: CatB1t

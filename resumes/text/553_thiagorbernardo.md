@@ -1,6 +1,6 @@
 # Thiago Ramos Bernardo
 
-Curitiba, Brazil | [thiago.ramos.bernardo@gmail.com](mailto:thiago.ramos.bernardo@gmail.com) | +55 (41) 98807-4237 | <https://armazenai.app.br/>
+Curitiba, Brazil | <https://armazenai.app.br/>
 
 - **LinkedIn**: thiagorbernardo
 - **GitHub**: thiagorbernardo

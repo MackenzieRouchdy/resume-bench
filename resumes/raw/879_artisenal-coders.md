@@ -4,8 +4,8 @@ To help you build a 360-degree view for branding yourself, here is your latest r
 
 **Contact Information:**
 
-- [cite_start]**Phone:** +1 709 771 4804 [cite: 5]
-- [cite_start]**Email:** codegeek@outlook.com [cite: 5]
+- [cite_start]**Phone:** [phone redacted] [cite: 5]
+- [cite_start]**Email:** [email redacted] [cite: 5]
 - [cite_start]**LinkedIn:** [linkedin.com/in/codeg33k](https://www.google.com/url?sa=E&source=gmail&q=https://linkedin.com/in/codeg33k) [cite: 5]
 
 **Professional Summary:**

@@ -2,7 +2,7 @@
 
 **Full-stack Senior Developer**
 
-[TelmoAPMiranda@hotmail.com](mailto:TelmoAPMiranda@hotmail.com) | <https://cv.TelmoAPMiranda.net> | Portugal, PT
+<https://cv.TelmoAPMiranda.net> | Portugal, PT
 
 - **Linkedin**: [TelmoAPMiranda](https://www.linkedin.com/in/telmoapmiranda)
 - **Github**: [TelmoAPMiranda](https://github.com/telmoapmiranda)

@@ -80,7 +80,7 @@ Cidade El Shadai – Santo André, SP - Brazil.
 - **04/2025** – [Datadog Foundation](https://learn.datadoghq.com/certificates/w7l0yg9d8r)
 
 ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
-- **04/2025** – [Postman API Fundamentals Student Expert](https://badgr.com/public/assertions/cu0oiHJdTbKtyJ4FjfJgKw?identity__email=fecardan@gmail.com)
+- **04/2025** – [Postman API Fundamentals Student Expert](https://badgr.com/public/assertions/cu0oiHJdTbKtyJ4FjfJgKw?identity__email=[email redacted])
 
 ![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=for-the-badge&logo=amazon-aws&logoColor=white)
 - **03/2025** – [AWS Cloud Quest: Cloud Practitioner](https://www.credly.com/badges/eac33eb3-5ce1-4c8d-b6d1-309e0256f147)

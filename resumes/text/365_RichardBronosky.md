@@ -2,7 +2,7 @@
 
 **Principal DevOps Engineer | Team Lead & Trainer**
 
-[job-application@bronosky.com](mailto:job-application@bronosky.com) | (404) 992-7866 | <https://bronosky.com/resume/> | New Orleans, LA, US
+<https://bronosky.com/resume/> | New Orleans, LA, US
 
 - **Not a Cover Letter**: [Community Involvement](https://bronosky.com/resume/community/)
 - **Github**: [RichardBronosky](https://github.com/RichardBronosky)

@@ -1,7 +1,7 @@
 ---
 name: "Ben Harvey"
 position: "Senior Software Engineer"
-email: "ben@harvey.onl"
+email: "[email redacted]"
 github: "https://github.com/bendharvey"
 location: "Australia, NSW, Newcastle"
 ---
@@ -9,7 +9,7 @@ location: "Australia, NSW, Newcastle"
 
 ## Senior Software Engineer
 
-📧 [ben@harvey.onl](mailto:ben@harvey.onl)  
+📧 [[email redacted]](mailto:[email redacted])  
 🌐 [GitHub: bendharvey](https://github.com/bendharvey)  
 📍 Location: Australia, NSW, Newcastle
 

@@ -2,8 +2,8 @@
 
 # Sahasra Kamatam
 
-**Email:** ak67771@umbc.edu  
-**Phone:** (667) 406-6966  
+**Email:** [email redacted]  
+**Phone:** [phone redacted]  
 **LinkedIn:**(https://www.linkedin.com/in/sahasra-kamatam-851763197/)  
 **GitHub:** (https://github.com/sahasrask)
 

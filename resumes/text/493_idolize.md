@@ -1,6 +1,6 @@
 # David Idol
 
-Raleigh, NC | [david.idol@gmail.com](mailto:david.idol@gmail.com) | +19193082755
+Raleigh, NC
 
 - **LinkedIn**: rdidol
 - **GitHub**: idolize

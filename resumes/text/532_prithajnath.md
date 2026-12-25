@@ -1,6 +1,6 @@
 # Prithaj Nath
 
-Burlington, VT | [prithajnath@gmail.com](mailto:prithajnath@gmail.com) | +15186451487 | <https://www.prithaj.dev/>
+Burlington, VT | <https://www.prithaj.dev/>
 
 - **LinkedIn**: iamprithaj
 - **GitHub**: prithajnath

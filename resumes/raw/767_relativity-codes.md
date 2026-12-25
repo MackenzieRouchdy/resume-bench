@@ -5,9 +5,9 @@
 
 Abuja, Nigeria
 
-📞 +234 810 950 2584
+📞 [phone redacted]
 
-✉️ [ukweheverest@gmail.com](mailto:ukweheverest@gmail.com)
+✉️ [[email redacted]](mailto:[email redacted])
 
 🔗 linkedin.com/in/ukweheverest
 

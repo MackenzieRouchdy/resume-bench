@@ -2,7 +2,7 @@
 
 **Software Engineer**
 
-[jamwjam@gmail.com](mailto:jamwjam@gmail.com) | <https://jamwjam.github.io> | Dulles Tech Corridor, Virginia, US
+<https://jamwjam.github.io> | Dulles Tech Corridor, Virginia, US
 
 - **Linkedin**: [linkedin.com/in/jamwjam](https://www.linkedin.com/in/jamwjam)
 - **Github**: [github.com/jamwjam](https://github.com/jamwjam)

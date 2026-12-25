@@ -2,7 +2,7 @@
 
 **Software engineer | Professor | AI PhD student**
 
-[bpesquet@gmail.com](mailto:bpesquet@gmail.com) | <https://www.bpesquet.fr> | Bordeaux, FR
+<https://www.bpesquet.fr> | Bordeaux, FR
 
 - **GitHub**: [bpesquet](https://github.com/bpesquet)
 - **LinkedIn**: [bpesquet](https://www.linkedin.com/in/bpesquet)

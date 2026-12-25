@@ -1,6 +1,6 @@
 # Michael Lee
 
-Hong Kong | [ckmichael8@gmail.com](mailto:ckmichael8@gmail.com) | <https://michaellee8.com>
+Hong Kong | <https://michaellee8.com>
 
 - **LinkedIn**: michaellee88
 - **GitHub**: michaellee8

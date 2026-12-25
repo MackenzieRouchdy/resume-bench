@@ -1,6 +1,6 @@
 # Simmon Li
 
-Toronto, Ontario, Canada | [hello@crespire.dev](mailto:hello@crespire.dev) | [GitHub](https://github.com/crespire) | [LinkedIn](https://www.linkedin.com/in/simmonli/)
+Toronto, Ontario, Canada | [GitHub](https://github.com/crespire) | [LinkedIn](https://www.linkedin.com/in/simmonli/)
 
 ## Summary
 

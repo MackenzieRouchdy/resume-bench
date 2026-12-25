@@ -1,6 +1,6 @@
 # Arnav Gautam
 
-[arnavg@iitbhilai.ac.in](mailto:arnavg@iitbhilai.ac.in) | arnavwinner.github.io | Durg, Bhilai, IND
+arnavwinner.github.io | Durg, Bhilai, IND
 
 - **Twitter**: [ArnavGautam24](https://twitter.com/ArnavGautam24)
 - **Github**: [arnavwinner](https://github.com/arnavwinner)

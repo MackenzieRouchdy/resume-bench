@@ -9,8 +9,8 @@ permalink: /cv/
 
 Sun S. D. Tan
 
-+33 621 024 173
-sunix@sunix.org
+[phone redacted]
+[email redacted]
 [@__sunix_](https://x.com/__sunix_)
 
 

@@ -2,7 +2,7 @@
 
 **PhD Student**
 
-[david@davidhhagan.com](mailto:david@davidhhagan.com) | 707-227-6695 | <https://www.davidhagan.me> | Cambridge, MA, US
+<https://www.davidhagan.me> | Cambridge, MA, US
 
 - **GitHub**: [dhhagn](https://github.com/dhhagan)
 

@@ -3,7 +3,7 @@
   "basics": {
     "name": "Konrad Odell",
     "label": "Staff Engineer, Architecture · Applied AI & Healthcare Data",
-    "email": "contact@konradodell.com",
+    "email": "[email redacted]",
     "url": "https://konradodell.com",
     "summary": "I've been shipping software for twenty years and setting technical direction since 2018. I'm on the architecture team at Moxe Health, a HIPAA-regulated clinical data exchange (joined 2022, architecture team since 2024), working on the Databricks lakehouse, FHIR pipelines, and evaluating LLM and agent approaches against real clinical and billing workloads. On my own time I built and run ElectricityFinder, which runs an LLM extraction pipeline in production in a regulated market, and the tooling I build with: MCP servers, agent skills, and evaluation harnesses. I build with coding agents in a worker and verifier loop: a separate agent with fresh context has to prove the work runs before I accept it.",
     "location": {

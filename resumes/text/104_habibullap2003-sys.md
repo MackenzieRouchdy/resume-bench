@@ -2,7 +2,7 @@
 
 **Frontend Developer | Aspiring Full-Stack Developer | GenAI**
 
-9705769547 | habibullap2003@gmail.com | LinkedIn | GitHub
+LinkedIn | GitHub
 
 ## Professional Summary
 

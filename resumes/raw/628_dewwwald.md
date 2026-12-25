@@ -1,7 +1,7 @@
 # Dewald Laubscher
 
 **Senior / Lead Software Engineer — Full-Stack · Platform, Distributed Systems & Applied AI**  
-Atlanta, GA · Open to Remote · laubscher.dewald@gmail.com  
+Atlanta, GA · Open to Remote · [email redacted]  
 linkedin.com/in/dewaldlaubscher · github.com/dewwwald
 
 ## Summary

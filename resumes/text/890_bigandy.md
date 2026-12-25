@@ -1,7 +1,5 @@
 # Andrew Hudson
 
-[ahudson@gmail.com](mailto:ahudson@gmail.com)
-
 I am a senior software engineer with 12+ years experience creating custom products, websites, desktop applications, and browser extensions.
 
 ## Skills

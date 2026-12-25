@@ -1,14 +1,11 @@
 Marcin Czenko  
-Tovermolen 9  
-5629LH Eindhoven  
+ Eindhoven
 The Netherlands  
-Phone: +31 624 337 063  
-email: mczenko@me.com  
 linkedIn: [nl.linkedin.com/in/marcinczenko]  
 github: [github.com/mczenko]  
 slideshare: [www.slideshare.net/MarcinCzenko]  
 
-*Born in Szczecinek, Poland on 25th of October 1978.*
+*Born in Szczecinek, Poland on .*
 
 # Resume
 

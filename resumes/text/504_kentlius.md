@@ -1,6 +1,6 @@
 # Kent Liusudarso
 
-Shizuoka, Japan | [kent.liusudarso@gmail.com](mailto:kent.liusudarso@gmail.com) | +81-70-1513-6395
+Shizuoka, Japan
 
 - **LinkedIn**: kentlius
 - **GitHub**: kentlius

@@ -1,6 +1,6 @@
 # Venkat Rao Manavarthi
 **Software Engineer**  
-manavarthivenkat@icloud.com | +1 816-577-0765  
+[email redacted] | [phone redacted]  
 [linkedin.com/in/venkatrao-manavarthi](https://linkedin.com/in/venkatrao-manavarthi) | [github.com/venkatmanavarthi](https://github.com/venkatmanavarthi) | [venkatmanav.com](https://venkatmanav.com) | DC, United States  
 
 ---

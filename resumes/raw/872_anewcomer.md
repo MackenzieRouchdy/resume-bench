@@ -1,5 +1,5 @@
 **Aaron Newcomer**  
-resume@aaronnewcomer.net • \+1 (720) 446-8093
+[email redacted] • \+1 [phone redacted]
 
 **Technical Skills**
 

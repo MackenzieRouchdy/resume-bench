@@ -2,7 +2,7 @@
 
 **Software Developer**
 
-endiZXR6QGdtYWlsLmNvbQ== | <https://zwbetz.com/> | Baton Rouge, Louisiana, US
+<https://zwbetz.com/> | Baton Rouge, Louisiana, US
 
 - **GitHub**: [zwbetz-gh](https://github.com/zwbetz-gh)
 - **GitHub**: [zach-betz-hln](https://github.com/zach-betz-hln)

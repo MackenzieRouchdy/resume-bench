@@ -3,7 +3,7 @@
 > Each bullet shows a **primary** wording; expand **⌄ toggle wording** under it to see
 > alternates. Pick the phrasing you like and paste it into the résumé canvas.
 
-Brooklyn, NY · [kiracheung.space](https://www.kiracheung.space/) · [linkedin.com/in/kira-cheung](https://www.linkedin.com/in/kira-cheung) · [x.com/CheungKira](https://x.com/CheungKira) · kiracheung0211@gmail.com
+Brooklyn, NY · [kiracheung.space](https://www.kiracheung.space/) · [linkedin.com/in/kira-cheung](https://www.linkedin.com/in/kira-cheung) · [x.com/CheungKira](https://x.com/CheungKira)
 
 ## Summary
 

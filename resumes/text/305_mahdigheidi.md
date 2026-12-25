@@ -2,7 +2,7 @@
 
 **MSc Student in AI, University of Freiburg**
 
-[gheidimahdi@gmail.com](mailto:gheidimahdi@gmail.com) | <https://mahdigheidi.github.io> | Freiburg, Baden-Württemberg, DE
+<https://mahdigheidi.github.io> | Freiburg, Baden-Württemberg, DE
 
 - **LinkedIn**: [mahdi-gheidi](https://www.linkedin.com/in/mahdi-gheidi/)
 - **GitHub**: [mahdigheidi](https://github.com/mahdigheidi)

@@ -2,7 +2,7 @@
 
 **Fullstack Developer**
 
-[sharun@sharunkumar.com](mailto:sharun@sharunkumar.com) | +1 857-891-9600 | <https://sharunkumar.com> | Bay Area, United States, USA
+<https://sharunkumar.com> | Bay Area, United States, USA
 
 - **LinkedIn**: [sharun-kumar-ks](https://www.linkedin.com/in/sharun-kumar-ks/)
 - **X**: [roonshady](https://x.com/roonshady)

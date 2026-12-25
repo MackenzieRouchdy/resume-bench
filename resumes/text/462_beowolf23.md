@@ -1,6 +1,6 @@
 # Mihai Ciocan
 
-Bucharest, Romania | [mihaiciocan44@gmail.com](mailto:mihaiciocan44@gmail.com) | +40 737 605 900 | <https://ciocmih.dev/>
+Bucharest, Romania | <https://ciocmih.dev/>
 
 - **LinkedIn**: mihai-ciocan
 - **GitHub**: beowolf23

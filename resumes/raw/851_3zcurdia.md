@@ -13,7 +13,7 @@ current_nav: about
 **Luis Ezcurdia**
 Senior Software Engineer · Tech Lead · Software Architect
 
-[ing.ezcurdia@gmail.com](mailto:ing.ezcurdia@gmail.com) · Mexico City (UTC-6) · [https://github.com/3zcurdia](https://github.com/3zcurdia){: .resume-url }
+[[email redacted]](mailto:[email redacted]) · Mexico City (UTC-6) · [https://github.com/3zcurdia](https://github.com/3zcurdia){: .resume-url }
 
 ## {% render "icon", name: "briefcase" %} Experience
 

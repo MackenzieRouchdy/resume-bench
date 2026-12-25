@@ -1,6 +1,6 @@
 # Salem Nabil Salem
 
-Sharjah, UAE | [isalemnabeelsalem@gmail.com](mailto:isalemnabeelsalem@gmail.com) | +971558878215 | <https://portfolio.isalem.dev>
+Sharjah, UAE | <https://portfolio.isalem.dev>
 
 - **LinkedIn**: isalem-nabeel
 - **GitHub**: SalemNabeelSalem

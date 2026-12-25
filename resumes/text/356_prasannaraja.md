@@ -2,7 +2,7 @@
 
 **Senior Software Engineer · Technical Architecture · AI Engineering**
 
-[prasannaraja@msn.com](mailto:prasannaraja@msn.com) | <https://prasannaraja.github.io/> | Marsa, MT
+<https://prasannaraja.github.io/> | Marsa, MT
 
 - **LinkedIn**: [prasannaraja](https://www.linkedin.com/in/prasannaraja/)
 - **GitHub**: [prasannaraja](https://github.com/prasannaraja)

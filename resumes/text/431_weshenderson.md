@@ -2,7 +2,7 @@
 
 **Staff Systems Engineer**
 
-[whendersonii@gmail.com](mailto:whendersonii@gmail.com) | (210) 589-0628 | <https://weshenderson.info> | San Antonio, Texas, US
+<https://weshenderson.info> | San Antonio, Texas, US
 
 - **LinkedIn**: [https://linkedin.com/in/wes-henderson](https://linkedin.com/in/wes-henderson)
 - **GitHub**: [https://github.com/necrux](https://github.com/necrux)

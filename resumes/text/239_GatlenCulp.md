@@ -2,7 +2,7 @@
 
 **Computer Science Student**
 
-[gculp@mit.edu](mailto:gculp@mit.edu) | +1 (843) 754-0521 | <http://gatlen.me> | Cambridge, MA, US
+<http://gatlen.me> | Cambridge, MA, US
 
 - **GitHub**: [GatlenCulp](https://github.com/GatlenCulp)
 - **Google Scholar**: [Gatlen_Culp](https://scholar.google.com/citations?user=Gatlen_Culp)

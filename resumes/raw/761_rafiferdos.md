@@ -8,7 +8,7 @@ Do not add, inflate or rephrase claims beyond what is written here. Ask when som
 ## Contact
 
 - Title: Full Stack AI Engineer (Rafi's choice, 2026-11-13; the v5 PDF still says Full Stack Developer, and roles named below keep their own titles)
-- Email: rafiferdos@gmail.com
+- Email: [email redacted]
 - Location: Dhaka, Bangladesh
 - Portfolio: https://rafiferdos.vercel.app
 - GitHub: https://github.com/rafiferdos

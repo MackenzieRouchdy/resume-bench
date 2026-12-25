@@ -2,7 +2,7 @@
 
 **uOttawa CS Student, Hitachi Intern**
 
-[HamedTava@outlook.com](mailto:HamedTava@outlook.com) | (613) 294-6363 | <https://Qerope.co> | Ottawa, Ontario, CA
+<https://Qerope.co> | Ottawa, Ontario, CA
 
 - **GitHub**: [Qerope](https://Github.com/Qerope)
 - **Linkedin**: [/Qerope](https://linkedin.com/in/Qerope)

@@ -1,6 +1,6 @@
 # Mitchell (Mitch) A. Cox
 
-[mitchell.cox@wits.ac.za](mailto:mitchell.cox@wits.ac.za) | +27 (0) 74 173 2692 | <https://linkedin.com/in/mitchellarijcox> | Johannesburg, ZA
+<https://linkedin.com/in/mitchellarijcox> | Johannesburg, ZA
 
 - **LinkedIn**: [mitchellarijcox](https://linkedin.com/in/mitchellarijcox)
 - **ResearchGate**: [Mitchell_Cox](https://researchgate.net/profile/Mitchell_Cox)

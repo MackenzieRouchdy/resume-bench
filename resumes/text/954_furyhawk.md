@@ -1,6 +1,6 @@
 # Wong Teck Meng
 
-Nationality: Singaporean | [gfuryhawk@gmail.com](mailto:gfuryhawk@gmail.com) | [GitHub](https://github.com/furyhawk) | [Kaggle](https://www.kaggle.com/teckmengwong) | [Resume](https://furyhawk.github.io/124c41/resume/)
+Nationality: Singaporean | [GitHub](https://github.com/furyhawk) | [Kaggle](https://www.kaggle.com/teckmengwong) | [Resume](https://furyhawk.github.io/124c41/resume/)
 
 ## Summary
 

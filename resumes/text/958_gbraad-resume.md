@@ -1,6 +1,6 @@
 # Gerard Braad
 
-Date of Birth: 22 February, 1981 | Nationality: Dutch | [me@gbraad.nl](mailto:me@gbraad.nl) | Website: [http://gbraad.nl/](http://gbraad.nl) | LinkedIn: [http://linkedin.com/in/gbraad](http://linkedin.com/in/gbraad/)
+Nationality: Dutch | Website: [http://gbraad.nl/](http://gbraad.nl) | LinkedIn: [http://linkedin.com/in/gbraad](http://linkedin.com/in/gbraad/)
 
 ## Background
 

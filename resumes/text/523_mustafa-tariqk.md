@@ -1,7 +1,5 @@
 # Mustafa Tariq
 
-[mustafa.tariqk@icloud.com](mailto:mustafa.tariqk@icloud.com)
-
 - **LinkedIn**: [linkedin.com/in/mustafa-tariqk](https://www.linkedin.com/in/mustafa-tariqk/)
 - **GitHub**: [github.com/mustafa-tariqk](https://www.github.com/mustafa-tariqk)
 

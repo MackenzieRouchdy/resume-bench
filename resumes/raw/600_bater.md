@@ -3,7 +3,7 @@
 > Delivering real user value with AI, crafted through tidy, maintainable code.
 
 📍 Taipei, Taiwan
-📧 baterme[at]gmail.com
+📧 [email redacted]
 🔗 [LinkedIn](https://www.linkedin.com/in/baterchen)
 📝 [Blog](https://bater.github.io/blog)
 📝 [Smells to Refactoring](https://smells-to-refactorings.gitbook.io/smells)

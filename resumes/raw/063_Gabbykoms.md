@@ -1,5 +1,5 @@
 GABRIEL KOOMSON
-gkoomson@trincoll.edu • linkedin.com/in/gkoomson • github.com/gabbykoms 
+[email redacted] • linkedin.com/in/gkoomson • github.com/gabbykoms 
 EDUCATION
 Trinity College – Hartford, CT                                                                                    		                      Expected May 2027  
 Bachelor of Science in Computer Science & Economics  

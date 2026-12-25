@@ -2,7 +2,7 @@
 
 **Software Engineer**
 
-[leo@leolabs.org](mailto:leo@leolabs.org) | +31 6 82728713 | <https://leolabs.org> | Utrecht, Netherlands
+<https://leolabs.org> | Utrecht, Netherlands
 
 - **LinkedIn**: [leolabs](https://linkedin.com/in/leolabs/)
 - **GitHub**: [leolabs](https://github.com/leolabs/)

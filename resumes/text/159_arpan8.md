@@ -1,6 +1,6 @@
 # ARPAN MAJI
 
-[arpanmajibally@gmail.com](mailto:arpanmajibally@gmail.com) | 7044970070 | <https://www.linkedin.com/in/arpan-maji-59579b147/>
+<https://www.linkedin.com/in/arpan-maji-59579b147/>
 
 ## Experience
 

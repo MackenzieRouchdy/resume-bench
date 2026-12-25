@@ -1,6 +1,6 @@
 # Kevin Kelly
 
-[kevin@kevinjkelly.net](mailto:kevin@kevinjkelly.net) | kevinjkelly.net
+kevinjkelly.net
 
 - **github**: github.com/kevin-k
 

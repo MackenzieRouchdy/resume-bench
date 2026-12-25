@@ -2,7 +2,7 @@
 
 **Problem Solver || Software Modernization | Data Engineering | Cloud Computing | Cybersecurity & Risk Management | Agile Leadership (改善) ||**
 
-[andreas.biberacher@linux.com](mailto:andreas.biberacher@linux.com) | +49 1774 330306 | Stuttgart, DE
+Stuttgart, DE
 
 - **LinkedIn**: [andreas-biberacher](https://www.linkedin.com/in/andreas-biberacher/)
 - **GitHub**: [bibAtWork](https://github.com/bibAtWork/)

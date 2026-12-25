@@ -3,13 +3,13 @@
     "name": "Daniel Riley",
     "label": "Full Stack Developer",
     "picture": "",
-    "email": "driley3@gmail.com",
-    "phone": "(901) 626-0345",
+    "email": "[email redacted]",
+    "phone": "[redacted]",
     "website": "http://danielriley.tech",
     "summary": "After working with closely with developers earlier in my career, it occurred to me that I was ready for a career change. I spent the past two years self-teaching and then enrolled in the Flatiron School's Full Stack Developer program. I am eagerly working daily towards mastering Node, React, and JavaScript, while improving upon my front-end and Ruby skills. I recently completed a React-Redux application served by a Rails API that utilizes Webpack, Babel, ImmutableJS, Lodash, Material-UI components, and ChartJS.",
     "location": {
-      "address": "175 Main Street Apt B-Rt",
-      "postalCode": "NJ 07041",
+      "address": "[redacted]",
+      "postalCode": "[redacted]",
       "city": "Millburn",
       "countryCode": "US"
     },

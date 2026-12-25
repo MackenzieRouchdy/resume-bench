@@ -4,7 +4,7 @@ Lead Software Developer specializing in scalable web and mobile app development,
 
 C O N T A C T
 
-| 			 Email: hello@dani-rodriguez.info | 			 Linkedin: [Daniel Rodríguez Ramírez](https://www.linkedin.com/in/daniel-rodriguez-ramirez-6373a391/) |
+| 			 Email: [email redacted] | 			 Linkedin: [Daniel Rodríguez Ramírez](https://www.linkedin.com/in/daniel-rodriguez-ramirez-6373a391/) |
 | :---- | :---- |
 | Github: [https://github.com/erperejildo](https://github.com/erperejildo) | Stackoverflow: [4858133](https://stackoverflow.com/users/4858133/dani) |
 

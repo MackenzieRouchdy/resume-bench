@@ -3,8 +3,8 @@ title: Résumé
 ---
 # Sebastián Arrieta Villarreal
 
-📞 +57 3022624576  
-✉️ [sarrietav@protonmail.com](mailto:sarrietav@protonmail.com)  
+📞 [phone redacted]  
+✉️ [[email redacted]](mailto:[email redacted])  
 🌐 [https://sarrietav.dev](https://sarrietav.dev)  
 
 **Social Media:**  

@@ -2,7 +2,7 @@
 
 **Senior Android Developer & Team/Tech Lead**
 
-[msn.mirhoseini@gmail.com](mailto:msn.mirhoseini@gmail.com) | +4915732197325 | <https://mohsenoid.com> | DE
+<https://mohsenoid.com> | DE
 
 - **LinkedIn**: [mohsenoid](https://linkedin.com/in/mohsenoid/)
 - **Twitter**: [mohsenoid](https://twitter.com/mohsenoid)

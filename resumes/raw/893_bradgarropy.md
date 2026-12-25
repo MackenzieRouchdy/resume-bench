@@ -1,6 +1,6 @@
 **Brad Garropy**  
 _817-266-5629_  
-[_bradgarropy@gmail.com_][email]  
+[[email redacted]][email]  
 _Austin, Texas_
 
 ## Summary
@@ -308,7 +308,7 @@ _04/23/2020_ | [Headless vs Embedded CMS][cms] with James Quick
 [cloudflare-dashboard]: https://dash.cloudflare.com
 [raycast-stripe]: https://raycast.com/pradeepb28/stripe
 [link]: https://link.com
-[email]: mailto:bradgarropy@gmail.com
+[email]: mailto:[email redacted]
 [prex]: https://magento.com/products/product-recommendations
 [recommendations-js-sdk]: https://npmjs.com/package/@magento/recommendations-js-sdk
 [side-projects]: https://youtu.be/iIxk8ebUC_g

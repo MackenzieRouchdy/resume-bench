@@ -1,7 +1,5 @@
 # Rafael de Morais Pinto
 
-[rrafaelpinto@gmail.com](mailto:rrafaelpinto@gmail.com)
-
 ## Summary
 
 Senior Software Engineer with 15+ years of experience building scalable backend and full-stack applications with Python, Django, Django REST Framework, PostgreSQL, React, TypeScript and REST APIs. I specialize in backend architecture, API design, domain modeling, database optimization, asynchronous processing with Celery and Redis, automated testing and production debugging. I have led engineering teams in healthcare and the public sector, running sprint planning, code reviews and mentoring, and have coordinated SUAP technology transfer projects between Brazilian federal institutions. On SUAP, a Django ERP used across the federal network, I cut execution time of critical workflows by more than 70% and API latency from about 3.5 s to under 500 ms. I hold a PhD in Computer Science and use AI coding agents (Claude Code, OpenAI Codex) daily with human review.

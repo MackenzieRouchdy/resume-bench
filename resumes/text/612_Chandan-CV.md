@@ -1,27 +1,18 @@
 # Chandan's CV
 
-- Phone: +91 76766 54906
-- Email: [chandancvp08@gmail.com](mailto:chandancvp08@gmail.com)
 - Location: Bangalore, India
 - Website: [iamchandan.vercel.app](https://iamchandan.vercel.app/)
 - LinkedIn: [chandan-cv-3320441b4](https://linkedin.com/in/chandan-cv-3320441b4)
 - GitHub: [Chandan-CV](https://github.com/Chandan-CV)
 
-
 # Education
 ## **Manipal Institute of Technology**, B.Tech in Computer Science and Engineering with Specialization in AI
 
-
-
-
 Bangalore
-
 
 Sept 2022 – May 2026
 
 - Courses: Generative AI, Data Mining, Neural Networks and Deep Learning, Natural Language Processing, Pattern Recognition, Machine Learning, Data Structures, Algorithms, Database Management Systems, Object-Oriented Programming, Discrete Mathematics, Probability and Statistics, Linear Algebra, Calculus, Essentials of Management, Computer vision
-
-
 
 # Experience
 ## **Airbus**, Associate Systems Engineer
@@ -30,23 +21,17 @@ Bangalore, India
 
 July 2026 – present
 
-
-
 4 months
 
 - Working on the Vendor Information Manual (VIM) to enable airlines resolve Aircraft on Ground (AOG) situations as quickly as possible.
 
 - Tech: TypeScript, AWS (CDK, Lambda, API Gateway, CloudFront, SQS, EventBridge), React, Jenkins CI/CD, SonarQube
 
-
-
 ## **Airbus**, Software Engineering Intern
 
 Bangalore, India
 
 Jan 2026 – July 2026
-
-
 
 7 months
 
@@ -62,15 +47,11 @@ Jan 2026 – July 2026
 
 - Integrated the new Multizone feature on CV-Forge, enabling users to create multiple zones of interest on their video feeds and get analytics for each zone separately
 
-
-
 ## **Segwise.ai**, Software Engineering Intern
 
 Bangalore, India
 
 June 2025 – Dec 2025
-
-
 
 7 months
 
@@ -90,15 +71,11 @@ June 2025 – Dec 2025
 
 - Handling deployments on AWS Fargate with end-to-end responsibility for features
 
-
-
 ## **Andwemet**, Software Development and Machine Learning Engineering Intern
 
 Bangalore, India
 
 Apr 2024 – Oct 2024
-
-
 
 7 months
 
@@ -114,15 +91,11 @@ Apr 2024 – Oct 2024
 
 - Built an admin dashboard to manage the posts and verify users using retool
 
-
-
 ## **Footloose Labs**, Robotics Intern
 
 Bangalore, India
 
 May 2024 – July 2024
-
-
 
 3 months
 
@@ -133,8 +106,6 @@ May 2024 – July 2024
 - Worked on the project to control the local swarm using an Elastic Compute Cloud (EC2) instance
 
 - Used REST APIs, Flask, Node, Linux, AWS Elastic Compute Cloud (EC2)
-
-
 
 # Projects
 ## **SIMS - Offline Semantic Image Search for Android**
@@ -151,8 +122,6 @@ May 2024 – July 2024
 
 - Tools Used: Flutter + Dart + ONNX Runtime + libSQL + Python (model export)
 
-
-
 ## **Signo**
 
 [Devfolio project page](https://devfolio.co/projects/signo-9244)
@@ -162,8 +131,6 @@ May 2024 – July 2024
 - Tools Used: Python + Tensorflow + Keras + Mediapipe + kivy + opencv
 
 - Achievements: Came 2nd in JIT Hacks, Bangalore
-
-
 
 ## **Diarama**
 
@@ -176,8 +143,6 @@ May 2024 – July 2024
 - Built for a video series Weekend builds: [ep 1](https://www.linkedin.com/posts/chandan-cv-3320441b4_webdev-computerscience-gemini-activity-7271385419609468928-eusd?utm_source=share&utm_medium=member_desktop)
 
 - Currently building in public
-
-
 
 ## **Turse**
 
@@ -193,8 +158,6 @@ May 2024 – July 2024
 
 - Built using NextJS, Firebase, MySQL, Prisma, and Railway.
 
-
-
 ## **Freelance projects**
 
 - [ICRAFMN 2024](https://www.icrafmn2024.com/): built for Manipal University Jaipur | Svelte + Tailwind
@@ -204,8 +167,6 @@ May 2024 – July 2024
 - [Yoga With Manu](https://www.yogawithmanu.in) | Next.js + Tailwind
 
 - [MAHE BLR MUN](https://www.maheblrmun.com/) built for MAHE BLR
-
-
 
 # leadership experience
 ## **Head @ Hack Solstice**
@@ -222,8 +183,6 @@ May 2023
 
 - built the [Hack Solstice website](https://hacksolstice.vercel.app/) using Next.js and Tailwind
 
-
-
 ## **IT Head @ Falak, MIT Bengaluru**
 
 May 2023
@@ -236,8 +195,6 @@ May 2023
 
 - Built the [Falak website](https://falak-mitblr.vercel.app/) using Next.js and Firebase
 
-
-
 ## **Head, OpenSource @ CodeX, MITBLR**
 
 May 2023
@@ -245,8 +202,6 @@ May 2023
 - Largest club of college with 900+ members
 
 - Conducted multiple workshops and competitions to help the community
-
-
 
 # Technologies
 **Languages:** Python, JavaScript, TypeScript, Dart, Golang, Java

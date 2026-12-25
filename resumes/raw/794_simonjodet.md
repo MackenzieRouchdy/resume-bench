@@ -1,7 +1,7 @@
 # Simon Jodet
 **Developer and software architect** - 38 years old  
 Bordeaux, France  
-[simon@jodet.com](mailto:simon@jodet.com) — +33 659 089 259
+[[email redacted]](mailto:[email redacted]) — [phone redacted]
 
 
 ## Technical skills

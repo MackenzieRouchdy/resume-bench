@@ -2,7 +2,7 @@
 
 **Software Engineering Student**
 
-[drakeaxelrod@gmail.com](mailto:drakeaxelrod@gmail.com) | +46 0724034462 | <https://www.drakeaxelrod.com> | Göteborg, Västra Götalands län, SE
+<https://www.drakeaxelrod.com> | Göteborg, Västra Götalands län, SE
 
 - **linkedin**: [drakeaxelrod](https://www.linkedin.com/in/drakeaxelrod)
 - **github**: [DrakeAxelrod](https://github.com/DrakeAxelrod)

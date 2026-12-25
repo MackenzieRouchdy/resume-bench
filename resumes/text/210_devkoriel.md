@@ -2,7 +2,7 @@
 
 **DevOps Engineer**
 
-[dev.koriel@gmail.com](mailto:dev.koriel@gmail.com) | +82 10-8975-9546 | <https://koriel.kr> | Seoul, KR
+<https://koriel.kr> | Seoul, KR
 
 - **GitHub**: [devkoriel](https://github.com/devkoriel)
 - **LinkedIn**: [devkoriel](https://www.linkedin.com/in/devkoriel)

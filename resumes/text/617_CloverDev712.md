@@ -1,9 +1,7 @@
 # Diego Antunez
 ## Full Stack Developer & Digital Strategist
 
-**Location:** 913 Northeast 7th Street, Hallandale Beach, FL 33009  
-**Phone:** +1 (754) 201-9266  
-**Email:** antmark.00023@gmail.com  
+**Location:** , Hallandale Beach, FL
 **Languages:** English (Native/Bilingual), Spanish (Conversational)
 
 ---

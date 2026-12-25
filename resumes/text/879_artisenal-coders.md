@@ -1,6 +1,6 @@
 # Alvin Tolentino
 
-+1 709 771 4804 | <codegeek@outlook.com> | [linkedin.com/in/codeg33k](https://linkedin.com/in/codeg33k)
+[linkedin.com/in/codeg33k](https://linkedin.com/in/codeg33k)
 
 *Latest Resume (Jan 2025)*
 

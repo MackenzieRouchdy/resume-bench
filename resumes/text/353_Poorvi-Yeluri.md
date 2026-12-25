@@ -1,6 +1,6 @@
 # Poorvi Kaarthikeya Yeluri
 
-[poorvi.yeluri@gmail.com](mailto:poorvi.yeluri@gmail.com) | 0416125418 | <https://poorviyeluri.netlify.app/>
+<https://poorviyeluri.netlify.app/>
 
 ## Summary
 

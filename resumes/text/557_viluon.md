@@ -1,6 +1,6 @@
 # Ondřej Kvapil
 
-[viluon@pm.me](mailto:viluon@pm.me) | <https://viluon.me>
+<https://viluon.me>
 
 - **Telegram**: viluon
 - **GitHub**: viluon

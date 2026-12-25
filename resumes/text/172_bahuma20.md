@@ -2,7 +2,7 @@
 
 **Software-Entwickler, Backend Developer, Full-Stack-Developer, Serien-Junkie, Kolpingjugendlicher, Open Source Liebhaber, Early Adopter, Smart Home Spezialist**
 
-[max.bachhuber@bahuma.io](mailto:max.bachhuber@bahuma.io) | +49 175 422 4666 | <https://bahuma.de> | Breitenbrunn, Bayern, DE
+<https://bahuma.de> | Breitenbrunn, Bayern, DE
 
 - **Github**: [bahuma20](https://github.com/bahuma20)
 - **Mastodon**: [bahuma20@noitl.space](https://noitl.space/@bahuma20)

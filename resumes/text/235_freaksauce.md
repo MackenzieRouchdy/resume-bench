@@ -2,7 +2,7 @@
 
 **Lead Front End Developer**
 
-[jonbloomer@gmail.com](mailto:jonbloomer@gmail.com) | 0403933281 | <http://jonbloomer.com.au> | Sydney, NSW, Aus
+<http://jonbloomer.com.au> | Sydney, NSW, Aus
 
 - **Twitter**: jonbloomer
 - **Github**: freaksauce

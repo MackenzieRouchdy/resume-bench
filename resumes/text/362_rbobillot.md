@@ -2,7 +2,7 @@
 
 **Senior Software Engineer**
 
-[raphael.bobillot@gmail.com](mailto:raphael.bobillot@gmail.com) | <https://fansbinder.com> | Paris, Ile-de-France, FR
+<https://fansbinder.com> | Paris, Ile-de-France, FR
 
 - **LinkedIn**: [raphaelbobillot](https://linkedin.com/in/raphaelbobillot)
 - **GitHub**: [rbobillot](https://github.com/rbobillot)

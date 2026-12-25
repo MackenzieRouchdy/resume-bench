@@ -2,7 +2,7 @@
 layout: default
 ---
 # Chris Willmore
-[chris@treedub.org](mailto:chris@treedub.org)
+[[email redacted]](mailto:[email redacted])
 
 <!--
 * [Profile](#profile)

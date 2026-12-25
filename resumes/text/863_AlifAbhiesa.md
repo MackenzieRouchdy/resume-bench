@@ -2,7 +2,7 @@
 
 LEAD SOFTWARE ENGINEER LARAVEL & AI SOLUTIONS
 
-Bekasi Timur, Indonesia, 17111 | abhiesa24@gmail.com | +62 85175460815
+Bekasi Timur, Indonesia, 17111
 
 ## Professional Summary
 

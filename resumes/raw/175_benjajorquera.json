@@ -3,12 +3,12 @@
     "name": "Benjamín Alberto Jorquera Jorquera",
     "label": "Computer and Informatics Engineer",
     "image": "",
-    "email": "benja.jorquera.j@gmail.com",
-    "phone": "(+569) 93362209",
+    "email": "[email redacted]",
+    "phone": "[redacted]",
     "url": "https://benjajorquera.github.io/",
     "summary": "Computer and Informatics Engineer with three years of software development experience, skilled in data science, algorithms, and agile teamwork, active in communities like GitHub and StackOverflow, and known for being proactive, adaptable, and solution-oriented.",
     "location": {
-      "address": "Ñuñoa",
+      "address": "[redacted]",
       "postalCode": "",
       "city": "Santiago",
       "countryCode": "CL",
@@ -156,7 +156,7 @@
   ],
   "references": [
     {
-      "name": "Sebastian Rozas (+569 76180286)",
+      "name": "Sebastian Rozas ([phone redacted])",
       "icon": "fa-solid fa-laptop",
       "reference": "Seba is Product Owner (or Product Manager) of Cuprum Advice team, I have been working with him for more than a year, we have developed a great variety of projects together."
     }

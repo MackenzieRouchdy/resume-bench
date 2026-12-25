@@ -3,7 +3,7 @@
 ## Personal Information
 
 - **Name**: Nikhil Agrahari
-- **Email**: nikhilagrahari530@gmail.com
+- **Email**: [email redacted]
 - **Portfolio**: https://nikhilxagr.vercel.app
 - **GitHub**: github.com/nikhilxagr (30+ public repositories)
 - **LinkedIn**: linkedin.com/in/nikhilxagr
@@ -13,7 +13,7 @@
 
 - **Full Stack / Web Developer Resume**: https://nikhilxagr.vercel.app/images/resume/WebDev_Resume.pdf
 - **Cybersecurity Resume**: https://nikhilxagr.vercel.app/images/resume/CyberSecurity_Resume.pdf
-- **Or request by email**: nikhilagrahari530@gmail.com
+- **Or request by email**: [email redacted]
 
 ## Professional Summary
 

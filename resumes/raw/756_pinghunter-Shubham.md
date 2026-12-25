@@ -2,8 +2,8 @@
 
 ## Contact
 - Location: West Bengal, India
-- Email: Shubhamking201@gmail.com
-- Phone: +91 9330771682
+- Email: [email redacted]
+- Phone: "[redacted]"
 - LinkedIn: linkedin.com/in/shubham-singh
 - GitHub: github.com/Shubhamking201
 

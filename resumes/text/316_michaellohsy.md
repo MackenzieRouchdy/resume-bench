@@ -2,7 +2,7 @@
 
 **Staff Software Engineer at Visa**
 
-[michaellohsy@gmail.com](mailto:michaellohsy@gmail.com) | 97986543 | <https://michaellohsy.github.io/> | Singapore, Singapore, SG
+<https://michaellohsy.github.io/> | Singapore, Singapore, SG
 
 - **LinkedIn**: [michael-loh-sy](https://www.linkedin.com/in/michael-loh-sy/)
 

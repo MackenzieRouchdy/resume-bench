@@ -8,8 +8,8 @@
     </div>
 
 <h1>[Emil Kerrén]</h1>
-<p>[Soluppgången 22]  [Lund, Skåne, 224 81]  [070-00 98 575]</p>
-<p><a href="mailto:emil.kerren@gmail.com">[emil.kerren@gmail.com]</a></p>
+<p>[Soluppgången 22]  [Lund, Skåne, 224 81]  [[phone redacted]]</p>
+<p><a href="mailto:[email redacted]">[[email redacted]]</a></p>
 
 
 <h2>[Profile Summary]  </h2>

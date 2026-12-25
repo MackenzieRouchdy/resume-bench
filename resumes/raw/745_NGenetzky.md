@@ -21,7 +21,7 @@ Software and Hardware
 
 ## Contact
 
-- nathan@genetzky.us
+- [email redacted]
 - academic.genetzky.us
 - linkedin.com/in/genetzky
 - github.com/NGenetzky

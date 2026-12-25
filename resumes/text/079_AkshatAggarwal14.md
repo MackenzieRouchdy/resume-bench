@@ -1,6 +1,6 @@
 # Akshat Aggarwal
 
-[7876212728](tel:+917876212728) | [akshataggarwal1411@gmail.com](mailto:akshataggarwal1411@gmail.com) | [linkedin.com/in/akshataggarwal1411](https://www.linkedin.com/in/akshataggarwal1411/) | [github.com/AkshatAggarwal14](https://github.com/AkshatAggarwal14)
+[linkedin.com/in/akshataggarwal1411](https://www.linkedin.com/in/akshataggarwal1411/) | [github.com/AkshatAggarwal14](https://github.com/AkshatAggarwal14)
 
 ## Work Experience
 

@@ -2,7 +2,7 @@
 
 **Full Stack Web Developer**
 
-[contacto@rubenmate.com](mailto:contacto@rubenmate.com) | [redacted] | <https://rubenmate.com> | Madrid, ES
+<https://rubenmate.com> | Madrid, ES
 
 - **LinkedIn**: [ruben-mate](https://www.linkedin.com/in/ruben-mate/)
 - **github**: [rubenmate](https://github.com/rubenmate/)

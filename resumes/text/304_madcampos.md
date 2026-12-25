@@ -2,7 +2,7 @@
 
 **Staff Developer - Full Stack**
 
-[me@madcampos.dev](mailto:me@madcampos.dev) | +1 647 867-6157 | <https://madcampos.dev/> | Toronto, Ontario, CA
+<https://madcampos.dev/> | Toronto, Ontario, CA
 
 - **LinkedIn**: [madcampos](https://linkedin.com/in/madcampos)
 - **GitHub**: [madcampos](https://github.com/madcampos)

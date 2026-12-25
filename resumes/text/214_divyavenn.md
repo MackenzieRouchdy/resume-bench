@@ -2,8 +2,6 @@
 
 **software developer, writer, lover of good design**
 
-[divyavenkatraman234@gmail.com ](mailto:divyavenkatraman234@gmail.com ) | (647) 395-1926
-
 - **Twitter**: [divya_venn](https://twitter.com/divya_venn)
 - **LinkedIn**: [Divya Venkatraman](https://www.linkedin.com/in/divya-v-257632120/)
 - **Github**: [divyavenkatraman](https://github.com/divyavenkatraman)

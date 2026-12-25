@@ -2,7 +2,7 @@
 
 **Full-Stack Software Engineer**
 
-[xsenia.gulyaeva@gmail.com](mailto:xsenia.gulyaeva@gmail.com) | +31633636096 | <https://ksinia.net/cv/> | Amsterdam area, NL
+<https://ksinia.net/cv/> | Amsterdam area, NL
 
 - **GitHub**: [Ksinia](https://github.com/Ksinia)
 - **LinkedIn**: [Ksenia Gulyaeva](https://www.linkedin.com/in/ksenia-g/)

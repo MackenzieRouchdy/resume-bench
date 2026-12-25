@@ -10,7 +10,7 @@ permalink: /resume/
 
 My focus has always been on the human side of development - I love to bring unknown techniques to the forefront and make them accessible for everyone. I work best in diverse teams, and have worked remotely for over 10 years. Let's create something amazing together!
 
-Check out [my GitHub](https://github.com/qrush) for more, and please bug me via email: [nick@quaran.to](mailto:nick@quaran.to).
+Check out [my GitHub](https://github.com/qrush) for more, and please bug me via email: [[email redacted]](mailto:[email redacted]).
 
 — Nick ([@qrush](https://twitter.com/qrush))
 
@@ -163,7 +163,7 @@ B.S. in Software Engineering, B.S. in Computer Science
   <header class="resume-print-header">
     <h1>Nick Quaranto</h1>
     <p>Director, Platform Engineering · Boston, MA</p>
-    <p><a href="mailto:nick@quaran.to">nick@quaran.to</a> · <a href="https://github.com/qrush">github.com/qrush</a> · <a href="https://quaran.to/resume/">quaran.to/resume</a></p>
+    <p><a href="mailto:[email redacted]">[email redacted]</a> · <a href="https://github.com/qrush">github.com/qrush</a> · <a href="https://quaran.to/resume/">quaran.to/resume</a></p>
   </header>
 
   <section>

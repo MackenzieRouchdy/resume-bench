@@ -2,7 +2,7 @@
 
 **Front-End Engineer | React, TypeScript & React Native**
 
-[hi@valentin.io](mailto:hi@valentin.io) | +40 721 809 508 | <https://valentin.io> | Bucharest, RO
+<https://valentin.io> | Bucharest, RO
 
 - **GitHub**: [RadValentin](https://github.com/RadValentin)
 - **LinkedIn**: [valentinrad](https://www.linkedin.com/in/valentinrad/)

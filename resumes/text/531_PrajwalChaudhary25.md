@@ -1,6 +1,6 @@
 # Prajwal Chaudhary
 
-Kirtipur | [prajwalchy25@gmail.com](mailto:prajwalchy25@gmail.com) | +977 9862991087 | <https://prajwalchaudhary25.com.np/>
+Kirtipur | <https://prajwalchaudhary25.com.np/>
 
 - **LinkedIn**: prajwal-chaudhary-50596a239
 - **GitHub**: PrajwalChaudhary25

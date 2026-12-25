@@ -2,7 +2,7 @@
 
 **A Venezuelan bilingual developer based in the U.S, dedicated to delivering high-quality software solutions.**
 
-[j3leonardodelgado@gmail.com](mailto:j3leonardodelgado@gmail.com) | +1 614-881-8723 | Columbus, Ohio, USA
+Columbus, Ohio, USA
 
 - **LinkedIn**: [jleonardod](https://linkedin.com/in/jleonardod)
 - **GitHub**: [Lealdos](https://github.com/lealdos)

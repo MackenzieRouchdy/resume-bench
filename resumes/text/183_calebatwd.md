@@ -2,7 +2,7 @@
 
 **Software Developer**
 
-[calebatwd@gmail.com](mailto:calebatwd@gmail.com) | (307) 262-8579 | <https://calebatwd.com> | Seattle, Washington, US
+<https://calebatwd.com> | Seattle, Washington, US
 
 - **LinkedIn**: [calebatwd](https://www.linkedin.com/in/calebatwd)
 - **GitHub**: [calebatwd](https://github.com/calebatwd)

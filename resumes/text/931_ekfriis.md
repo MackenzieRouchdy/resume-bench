@@ -1,6 +1,6 @@
 # Evan Friis
 
-Los Angeles, CA | ekfriis@gmail.com | 530 207 0353
+Los Angeles, CA
 
 ## Summary
 

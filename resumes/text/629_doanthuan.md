@@ -1,6 +1,6 @@
 # Thuan Doan
 
-(+84)902727231 | doanvuthuan@gmail.com | [LinkedIn](https://www.linkedin.com/in/doan-thuan-16ab1a61/) | [Profile](https://doanthuan.github.io)
+[LinkedIn](https://www.linkedin.com/in/doan-thuan-16ab1a61/) | [Profile](https://doanthuan.github.io)
 
 ---
 
@@ -116,7 +116,6 @@ AI Engineer with 10+ years of software engineering experience, including 5 years
 - Efficient Finetuning Large Language Models For Vietnamese Chatbot (first author) — MAPR 2023
 
 ---
-
 
 ## Additional
 

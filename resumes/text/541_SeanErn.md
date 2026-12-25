@@ -1,6 +1,6 @@
 # Sean Ernstes
 
-Kalamazoo, MI 49009 | [seanern@gatech.edu](mailto:seanern@gatech.edu) | ${CV_PHONE}
+Kalamazoo, MI | ${CV_PHONE}
 
 - **GitHub**: SeanErn
 - **LinkedIn**: seanernstes

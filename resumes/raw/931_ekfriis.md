@@ -6,8 +6,8 @@ margin-bottom: 2cm
 title: Evan Friis
 ---
 
-ekfriis@gmail.com  
-530 207 0353  
+[email redacted]  
+[phone redacted]  
 Los Angeles, CA
 
 ## Summary

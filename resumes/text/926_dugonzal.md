@@ -2,7 +2,7 @@
 
 Software Engineer · Networks and Transport · FCAPS · Backend in 24/7 production · Santander, Cantabria · Remote (Spain)
 
-[dugonzal@protonmail.com](mailto:dugonzal@protonmail.com) | [github.com/dugonzal](https://github.com/dugonzal)
+[github.com/dugonzal](https://github.com/dugonzal)
 
 ## Profile
 

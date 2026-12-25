@@ -1,7 +1,7 @@
 # Jared Bake
 
 Software Developer | Computer Science
-208-740-9053 | 18jabake@gmail.com | [LinkedIn](https://linkedin.com/in/jared-bake) | [GitHub](https://github.com/JaredBake)
+[LinkedIn](https://linkedin.com/in/jared-bake) | [GitHub](https://github.com/JaredBake)
 
 ## Education
 

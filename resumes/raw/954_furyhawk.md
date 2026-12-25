@@ -23,7 +23,7 @@
             <td>Nationality: <strong>Singaporean</strong></td>
         </tr>
         <tr>
-            <td>Email: <a href="mailto:gfuryhawk@gmail.com">gfuryhawk@gmail.com</a></td>
+            <td>Email: <a href="mailto:[email redacted]">[email redacted]</a></td>
         </tr>
     </tbody>
 </table>

@@ -1,6 +1,6 @@
 # Ramachandran G
 
-Chennai, Tamil Nadu | +91 9600101738 | rahulda053@gmail.com | [LinkedIn](https://www.linkedin.com/in/ramachandran-g-618b37251) | [GitHub](https://github.com/Ramachandran-0017)
+Chennai, Tamil Nadu | [LinkedIn](https://www.linkedin.com/in/ramachandran-g-618b37251) | [GitHub](https://github.com/Ramachandran-0017)
 
 ## Summary
 

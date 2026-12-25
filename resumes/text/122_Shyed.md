@@ -2,7 +2,7 @@
 
 Software Engineering Student / Full-Stack and Backend Development
 
-Fresh Meadows, NY | (929) 532-9265 | demonteverdesheila8@gmail.com | [GitHub](https://github.com/Shyed) | Portfolio | [LinkedIn](https://linkedin.com/in/sheilademonteverde)
+Fresh Meadows, NY | [GitHub](https://github.com/Shyed) | Portfolio | [LinkedIn](https://linkedin.com/in/sheilademonteverde)
 
 ## Profile
 

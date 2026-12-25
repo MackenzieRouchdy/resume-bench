@@ -2,7 +2,7 @@
 
 **Senior Application Engineer at GitHub**
 
-[work@keithcirkel.co.uk](mailto:work@keithcirkel.co.uk) | London, GB
+London, GB
 
 - **Website**: [https://keithcirkel.co.uk](https://keithcirkel.co.uk)
 - **GitHub**: [keithamus](https://github.com/keithamus)

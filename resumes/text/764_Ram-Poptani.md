@@ -1,6 +1,6 @@
 # RAM POPTANI | SOFTWARE DEVELOPER
 
-**Mumbai** | +91 9518317113 | ram.poptani.work@gmail.com | LinkedIn | GitHub
+**Mumbai** | LinkedIn | GitHub
 
 ---
 

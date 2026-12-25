@@ -1,6 +1,6 @@
 # Dan Kaplun
 
-[dbkaplun@gmail.com](mailto:dbkaplun@gmail.com) | (216) 236-4601 | <http://dbkaplun.com>
+<http://dbkaplun.com>
 
 - **Github**: [github.com/dbkaplun](https://github.com/dbkaplun)
 - **LinkedIn**: [linkedin.com/in/dbkaplun](https://linkedin.com/in/dbkaplun)

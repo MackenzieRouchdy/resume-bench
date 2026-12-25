@@ -1,6 +1,6 @@
 # Daniel Cousineau
 
-New York, NY | (979) 492-6488 | [dcousineau@gmail.com](mailto:dcousineau@gmail.com)
+New York, NY
 
 *LaTeX source for this résumé located at [github.com/dcousineau/resume](https://github.com/dcousineau/resume)*
 

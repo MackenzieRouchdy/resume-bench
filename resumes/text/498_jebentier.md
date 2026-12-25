@@ -2,7 +2,7 @@
 
 **Software Architect at Invoca**
 
-[jebentier@gmail.com](mailto:jebentier@gmail.com) | +49 (0) 175 1060289 | <https://jamesebentier.com> | Berlin, Berlin, DE
+<https://jamesebentier.com> | Berlin, Berlin, DE
 
 - **github**: [jebentier](https://github.com/jebentier)
 - **linkedin**: [jebentier](https://www.linkedin.com/in/jebentier)

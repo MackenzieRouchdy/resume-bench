@@ -5,8 +5,8 @@ author: 'Ahmed Rafayat'
 path: '/resume'
 ---
 
-> [ahmed.rafayat97@gmail.com](mailto:ahmed.rafayat97@gmail.com) |
-> [+8801954916806](tel:+8801954916806)
+> [[email redacted]](mailto:[email redacted]) |
+> [[phone redacted]](tel:[phone redacted])
 
 <!-- # Ahmed Rafayat &ndash; Software Engineer -->
 

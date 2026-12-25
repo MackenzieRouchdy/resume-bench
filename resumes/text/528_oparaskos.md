@@ -2,7 +2,7 @@
 
 **Senior Software Engineer**
 
-[oparaskos@gmail.com](mailto:oparaskos@gmail.com) | (+44) 07784 196 221 | <https://oliver.paraskos.me.uk> | Bicester, Oxfordshire, GB
+<https://oliver.paraskos.me.uk> | Bicester, Oxfordshire, GB
 
 - **Codeberg**: [oparaskos](https://codeberg.org/oparaskos)
 

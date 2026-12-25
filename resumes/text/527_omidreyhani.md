@@ -2,7 +2,7 @@
 
 **Senior Software Engineer @ Betsson Group | Developing High-Performance Systems**
 
-[omid.reyhani@gmail.com](mailto:omid.reyhani@gmail.com) | +35679760086 | <http://omidreyhani.github.io/> | US
+<http://omidreyhani.github.io/> | US
 
 - **LinkedIn**: [reyhani](https://www.linkedin.com/in/reyhani/)
 - **Twitter**: [omidreyhani](https://twitter.com/omidreyhani)

@@ -2,7 +2,7 @@
 
 **Staff Software Engineer**
 
-[jesus@jmherzo.com](mailto:jesus@jmherzo.com) | <https://jmherzo.com> | Puebla, MX
+<https://jmherzo.com> | Puebla, MX
 
 - **LinkedIn**: [jmherzo](https://linkedin.com/in/jmherzo/)
 - **GitHub**: [jmherzo](https://github.com/jmherzo)

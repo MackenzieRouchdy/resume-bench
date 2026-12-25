@@ -8,8 +8,8 @@ Sven Andersson
 * ### Bio ###
 I'm a software professional with a Master's degree in _Computer Science: Algorithms, Languages and Logic_. My main focus is game engine development, graphics and realtime rendering. I'm interested in design and user interfaces. Outside of work I spend much of my free time developing games and tools.  <br>
 <br>
-tel.: +46 (0)73 680 86 29<br>
-email: jobs@svenandersson.se
+tel.: [phone redacted]<br>
+email: [email redacted]
 
 * ### Experience ###
 	*  2022 -- **Software Engineer** at [Figma](https://www.figma.com).<br>

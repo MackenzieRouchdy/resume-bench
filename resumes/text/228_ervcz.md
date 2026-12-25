@@ -2,7 +2,7 @@
 
 **Senior Software Engineer (Full Stack: Java, TS & React)**
 
-[ervin.racz@protonmail.com](mailto:ervin.racz@protonmail.com) | +40 770 315 098 | Cluj-Napoca, RO
+Cluj-Napoca, RO
 
 - **YouTube**: [Old Hobby Projects](https://www.youtube.com/user/gombike95/videos)
 

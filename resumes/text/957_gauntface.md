@@ -1,6 +1,6 @@
 # Matt Gaunt-Seo
 
-[matt@gaunt.dev](mailto:matt@gaunt.dev) | [linkedin.com/in/mattgaunt/](https://www.linkedin.com/in/mattgaunt/) | [github.com/gauntface](https://github.com/gauntface)
+[linkedin.com/in/mattgaunt/](https://www.linkedin.com/in/mattgaunt/) | [github.com/gauntface](https://github.com/gauntface)
 
 ## Work Experience
 

@@ -2,7 +2,7 @@
 
 **Senior Software Engineer**
 
-[wagnerdmike@gmail.com](mailto:wagnerdmike@gmail.com) | Los Angeles, California, US
+Los Angeles, California, US
 
 - **Linkedin**: [mikeywagner](https://www.linkedin.com/in/mikeywagner/)
 - **Github**: [michaelwagner](https://github.com/michaelWagner)

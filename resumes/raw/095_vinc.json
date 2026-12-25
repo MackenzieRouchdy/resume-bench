@@ -2,12 +2,12 @@
   "basics": {
     "name": "Vincent Ollivier",
     "label": "Software Engineer",
-    "email": "contact@vincentollivier.com",
+    "email": "[email redacted]",
     "website": "https://vincentollivier.com",
     "summary": "Software engineer with a passion for the web at any level of the stack and a love for clean, secure, and efficient code. Writing Rails APIs, implementing algorithms, discussing caching strategies, and debugging TCP errors during the day. Reading RFCs, playing with microcontrollers, and learning Haskell or Rust during the night.",
     "location": {
-      "address": "9 rue de pen an run",
-      "postalCode": "22500",
+      "address": "[redacted]",
+      "postalCode": "[redacted]",
       "city": "Paimpol",
       "region": "Bretagne",
       "countryCode": "FR"

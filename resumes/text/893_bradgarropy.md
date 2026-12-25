@@ -1,6 +1,6 @@
 # Brad Garropy
 
-Austin, Texas | 817-266-5629 | [bradgarropy@gmail.com](mailto:bradgarropy@gmail.com)
+Austin, Texas
 
 ## Summary
 

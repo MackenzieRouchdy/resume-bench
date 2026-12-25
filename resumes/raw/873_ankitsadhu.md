@@ -2,7 +2,7 @@ Ankit Sadhu
 
 Fullstack (Frontend | Backend | Cloud)
 
-Banglore, India | 7477665453 | ankitsadhu3@gmail.com | linkedprofile
+Banglore, India | [phone redacted] | [email redacted] | linkedprofile
 
 [Summary]()
 

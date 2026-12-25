@@ -2,7 +2,7 @@
 
 ## SENIOR SOFTWARE ENGINEER
 
-Cochabamba, Bolivia | hi@nicobytes.com | +591 77926002 | LinkedIn
+Cochabamba, Bolivia | [email redacted] | [phone redacted] | LinkedIn
 
 ## PROFILE
 

@@ -1,6 +1,6 @@
 # Mihail "Szaby" Szabolcs
 
-Email: [me(at)mihail(dot)co](mailto:me(at)mihail(dot)co?subject=Resume) | Web: [mihail.co](https://mihail.co) | GitHub: [github.com/icebreaker](https://github.com/icebreaker)
+Web: [mihail.co](https://mihail.co) | GitHub: [github.com/icebreaker](https://github.com/icebreaker)
 
 ## Résumé
 

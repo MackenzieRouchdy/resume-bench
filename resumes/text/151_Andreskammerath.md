@@ -2,8 +2,6 @@
 
 **Senior Software Engineer | Data Engineer**
 
-[andreskammerath@gmail.com](mailto:andreskammerath@gmail.com) | (+54) 9 351-3466657
-
 - **GitHub**: [Andreskammerath](https://github.com/Andreskammerath)
 - **LinkedIn**: [andresk](https://linkedin.com/in/andresk)
 - **GitLab**: [akammerath](https://gitlab.com/akammerath)

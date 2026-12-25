@@ -4,7 +4,7 @@
 
 **Ruby on Rails Developer | Hotwire | ReactJS | RSpec | Sidekiq | GraphQL**
 <br>
-Brazil | +55 11 95390-7832 | fpr@fastmail.com | [linkedin.com/in/fagner-rosa-ruby-on-rails-developer](http://linkedin.com/in/fagner-rosa-ruby-on-rails-developer)
+Brazil | [phone redacted] | [email redacted] | [linkedin.com/in/fagner-rosa-ruby-on-rails-developer](http://linkedin.com/in/fagner-rosa-ruby-on-rails-developer)
 
 ---
 

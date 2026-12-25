@@ -1,6 +1,6 @@
 # ARINJAY WYAWHARE
 
-[LinkedIn](https://www.linkedin.com/in/arinjay-wyawhare) | [Website](https://jaywyawhare-github-io.vercel.app/) | awyawhare@gmail.com | [GitHub](https://github.com/jaywyawhare)
+[LinkedIn](https://www.linkedin.com/in/arinjay-wyawhare) | [Website](https://jaywyawhare-github-io.vercel.app/) | [GitHub](https://github.com/jaywyawhare)
 
 ## Skills
 Python | PyTorch | Streamlit | Git | Hugging Face | FastAPI | Flask | Django | AWS | Java | Scrapy | ComfyUI | Postgres | RAG

@@ -1,10 +1,10 @@
 ---
 fullname: Jorge Barata
-address: Madrid, Spain
+address: "[redacted]"
 title: Full Stack Software Engineer
 
-phone: 34 619 98 15 38
-mail: contact@jorgebg.com
+phone: "[redacted]"
+mail: [email redacted]
 github: github.com/jorgebg
 linkedin: linkedin.com/in/baratajorge
 stackoverflow: stackoverflow.com/u/959819

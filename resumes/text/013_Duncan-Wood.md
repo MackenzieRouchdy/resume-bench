@@ -1,6 +1,6 @@
 # Duncan Wood
 
-Washington, D.C. Metro Area | [duncanwoodpro@gmail.com](mailto:duncanwoodpro@gmail.com) | Portfolio: [duncanwoodpro.netlify.app](https://duncanwoodpro.netlify.app) | LinkedIn: [linkedin.com/in/duncanwoodpro](https://linkedin.com/in/duncanwoodpro) | GitHub: [github.com/Duncan-Wood](https://github.com/Duncan-Wood)
+Washington, D.C. Metro Area | Portfolio: [duncanwoodpro.netlify.app](https://duncanwoodpro.netlify.app) | LinkedIn: [linkedin.com/in/duncanwoodpro](https://linkedin.com/in/duncanwoodpro) | GitHub: [github.com/Duncan-Wood](https://github.com/Duncan-Wood)
 
 ## Summary
 

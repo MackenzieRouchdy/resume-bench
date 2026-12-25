@@ -3,7 +3,7 @@
     "name": "Franco G. Riberi",
     "label": "Full Stack Developer",
     "picture": "./profile_image.jpg",
-    "email": "fgriberi@gmail.com",
+    "email": "[email redacted]",
     "phone": "",
     "website": "",
     "summary": {
@@ -11,8 +11,8 @@
       "brief" : "Hi, I’m Franco Riberi. I’m passionate about what I do. Nothing is more fulfilling than being part of a team with similar interests. I consider myself a very proactive and dynamic person that enjoys teamwork and challenges."
     },
     "location": {
-      "address": "Intendente Froute 131",
-      "postalCode": "5923",
+      "address": "[redacted]",
+      "postalCode": "[redacted]",
       "city": "General Deheza",
       "countryCode": "Arg",
       "region": "Cordoba"
@@ -95,17 +95,17 @@
       "highlights": [
         {
           "title": "ULearn",
-          "description": "I worked hourly in this startup as a developer. Ulearn is a platform to take courses online. Technologies: MEAN.io stack, javascript, git, bitbucket and bugheard. Reference: facundomartinmunoz@gmail.com.",
+          "description": "I worked hourly in this startup as a developer. Ulearn is a platform to take courses online. Technologies: MEAN.io stack, javascript, git, bitbucket and bugheard. Reference: [email redacted].",
           "link": "http://www.ulearn.pe"
         },
         {
           "title": "Sivasdescalzo",
-          "description": "I worked on this project for Koodu Software as a developer. I integrated this application with MRW platform using web services. Technologies: java, openbravo ERP, bitbucket and mercurial. Referece: salvador.zapata@gmail.com",
+          "description": "I worked on this project for Koodu Software as a developer. I integrated this application with MRW platform using web services. Technologies: java, openbravo ERP, bitbucket and mercurial. Referece: [email redacted]",
           "link": "http://www.sivasdescalzo.es/"
         },
         {
           "title": "Retails POS",
-          "description": "I worked on this project for Koodu Software as a developer. I fixed some issues and bugs. Technologies: java, javascript, openbravo, bitbucket and mercurial. Referece: salvador.zapata@gmail.com",
+          "description": "I worked on this project for Koodu Software as a developer. I fixed some issues and bugs. Technologies: java, javascript, openbravo, bitbucket and mercurial. Referece: [email redacted]",
           "link": ""
         },
         {
@@ -204,7 +204,7 @@
       "website": "",
       "startDate": "2011-05-01",
       "endDate": "2011-08-31",
-      "summary": "I designed and completely developed a software based system for keeping track of stock, supplies and printing receipts for a small local company called Comunicaciones Móviles, Agente Oficial de Personal. San Martín y Esq. Constitución. Tel: (0358)-(154015409). Río Cuarto, Córdoba.",
+      "summary": "I designed and completely developed a software based system for keeping track of stock, supplies and printing receipts for a small local company called Comunicaciones Móviles, Agente Oficial de Personal. San Martín y Esq. Constitución. Tel: [phone redacted]). Río Cuarto, Córdoba.",
       "highlights": []
     }
   ],

@@ -4,8 +4,8 @@
     "name": "Julien Dauliac",
     "label": "Senior Platform Engineer  -  Developer Experience",
     "image": "",
-    "email": "joen@fake.me",
-    "phone": "+33000000",
+    "email": "[email redacted]",
+    "phone": "[redacted]",
     "url": "https://github.com/Dauliac",
     "summary": "Senior platform engineer (7+ years across SRE, DevOps and backend) who treats the platform as a product: developer-facing abstractions hiding Kubernetes, cloud and pipeline complexity behind declarative, self-service interfaces. GitOps delivery (ArgoCD, Crossplane), ephemeral review environments, CI/CD telemetry and performance, agentic automation that keeps platforms up to date without human toil. Open source author and contributor in the Nix and cloud-native ecosystems. Rust and Go by preference, TypeScript and Python in practice.",
     "location": {

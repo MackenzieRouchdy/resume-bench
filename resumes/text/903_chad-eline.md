@@ -1,6 +1,6 @@
 # Charles E. Eline
 
-Asheville, NC | (770)653-8626 | charleseline@gmail.com | [LinkedIn](https://www.linkedin.com/in/charles-eline-30829241/) | [Personal](https://chad-eline.github.io/) | [GitHub](https://github.com/chad-eline)
+Asheville, NC | [LinkedIn](https://www.linkedin.com/in/charles-eline-30829241/) | [Personal](https://chad-eline.github.io/) | [GitHub](https://github.com/chad-eline)
 
 ## Professional Summary
 

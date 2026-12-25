@@ -2,7 +2,7 @@
 
 **Developer**
 
-[tolpa1@gmail.com](mailto:tolpa1@gmail.com) | <http://ahmgeek.github.io> | Cairo, Cairo, Egypt
+<http://ahmgeek.github.io> | Cairo, Cairo, Egypt
 
 - **Github**: [ahmgeek](http://github.com/ahmgeek)
 - **Twitter**: [@ahmgeek](http://twitter.com/ahmgeek)

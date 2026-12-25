@@ -9,8 +9,8 @@
       "description": "Julio César Díaz is a software engineer in West Palm Beach, Florida, specializing in frontend: production web apps with React, Next.js, and TypeScript."
     },
     "image": "/og.png",
-    "email": "juliocesar97db@gmail.com",
-    "phone": "+1 561-543-5788",
+    "email": "[email redacted]",
+    "phone": "[redacted]",
     "url": "https://www.juliocesardb.com",
     "summary": "I'm a software engineer specializing in frontend, with six years of building web apps in React, Next.js, and TypeScript. I usually start from an empty repo and stay through launch: authentication, role-based dashboards, internationalization, and load times. When a feature needs it, I work on the FastAPI, Node, and Postgres side too.",
     "resumeSummary": "Software engineer specializing in frontend, with six years of building web apps in React, Next.js, and TypeScript. Usually starts from an empty repo and stays through launch, and works on the FastAPI, Node, and Postgres side when a feature needs it. Bilingual in English and Spanish.",
@@ -21,7 +21,7 @@
     ],
     "location": {
       "address": "",
-      "postalCode": "33401",
+      "postalCode": "[redacted]",
       "city": "West Palm Beach",
       "countryCode": "US",
       "region": "Florida"

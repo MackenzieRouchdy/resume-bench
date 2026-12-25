@@ -2,7 +2,7 @@
 
 **Principal Software Engineer**
 
-[amatyushentsev@gmail.com](mailto:amatyushentsev@gmail.com) | <https://alexmt.github.io> | California, US
+<https://alexmt.github.io> | California, US
 
 - **Twitter**: [a_matyushentsev](https://twitter.com/a_matyushentsev)
 - **GitHub**: [alexmt](https://github.com/alexmt)

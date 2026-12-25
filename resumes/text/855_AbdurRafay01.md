@@ -1,6 +1,6 @@
 # Abdur Rafay
 
-Software Engineer | Karachi, Pakistan | +92-3062004306 | contact.arafay@gmail.com
+Software Engineer | Karachi, Pakistan
 
 ## Summary
 

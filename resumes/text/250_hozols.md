@@ -2,7 +2,7 @@
 
 **Designer & Full stack developer**
 
-[h11ozols@gmail.com](mailto:h11ozols@gmail.com) | ../ | Enschede, NL
+../ | Enschede, NL
 
 - **Twitter**: [hermanisozols](https://twitter.com/hermanisozols)
 - **GitHub**: [hozols](https://github.com/hozols)

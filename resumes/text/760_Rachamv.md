@@ -1,10 +1,8 @@
 # Adewunmi Victor Oladele
 
-**Email:** [rachamvictor@gmail.com](mailto:rachamvictor@gmail.com)  
 **LinkedIn:** [Adewunmi Oladele](https://linkedin.com/in/adewunmi-oladele-77a846215)  
 **GitHub:** [Rachamv](https://github.com/Rachamv)  
 **Website:** [tnsbase.tech](https://tnsbase.tech/)  
-**Phone:** +2347085488324  
 **Location:** Lagos, Nigeria
 
 ---

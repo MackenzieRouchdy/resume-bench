@@ -2,7 +2,7 @@
 
 **Turning ideas into reality.**
 
-[cdr@cdr2.com](mailto:cdr@cdr2.com) | (415) 810-6991 | <https://cdr2.com> | San Francisco, CA
+<https://cdr2.com> | San Francisco, CA
 
 - **LinkedIn**: [crobison](https://www.linkedin.com/in/crobison)
 - **Twitter**: [thechrisrobison](https://twitter.com/thechrisrobison)

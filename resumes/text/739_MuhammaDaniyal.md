@@ -1,5 +1,5 @@
 # Muhammad Daniyal
-**BS CS'27 | Full-Stack & AI Engineering** daniyal2771@gmail.com | +923165605744 | Islamabad, Pakistan | Portfolio | LinkedIn | Github  
+**BS CS'27 | Full-Stack & AI Engineering** | Islamabad, Pakistan | Portfolio | LinkedIn | Github
 
 ***
 
@@ -51,7 +51,6 @@ CS undergraduate with experience in AI-powered applications, full-stack developm
 * Built a multi-tenant AI chatbot SaaS that embeds on external websites via Shadow DOM and iframe, enabling real-time customer chat, automated booking management, and natural-language availability checking
 * Engineered a hybrid 2-step AI architecture that injects live database state into LLM calls to eliminate hallucinations for calendar availability queries
 * Implemented atomic usage tracking with MongoDB $inc, TTL-based data lifecycle management, $bsonSize storage aggregation, and strict CORS domain whitelisting for cross-origin widget security
-
 
 ### Parallel K-Means Optimization
 *(C++, OpenMP, AVX2 Intrinsics SIMD, perf)* *05/2026* * Optimized K-Means clustering using OpenMP parallelization, SIMD vectorization, and cache-aware memory layouts, achieving up to 10x speedup over baseline implementation  

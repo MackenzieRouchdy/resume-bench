@@ -2,7 +2,7 @@
 
 **Staff QA Engineer**
 
-[izaac@linux.com](mailto:izaac@linux.com) | <https://www.izaac.me> | Remote, USA, US
+<https://www.izaac.me> | Remote, USA, US
 
 - **GitHub**: [izaac](https://github.com/izaac)
 - **Website**: [izaac](https://www.izaac.me)

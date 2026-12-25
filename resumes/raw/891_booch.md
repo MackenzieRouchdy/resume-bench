@@ -1,9 +1,9 @@
 Craig Buchek
 ============
 
-craig.buchek@gmail.com
+[email redacted]
 
-314-374-5780
+[phone redacted]
 
 https://craigbuchek.com
 

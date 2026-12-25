@@ -1,7 +1,5 @@
 # Arik Rahman
 
-[arik@tamu.edu](mailto:arik@tamu.edu) | +1 832-709-3931
-
 - **LinkedIn**: arikrahman
 - **GitHub**: arikrahman
 

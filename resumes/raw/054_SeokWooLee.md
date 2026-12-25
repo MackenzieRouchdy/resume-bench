@@ -2,11 +2,11 @@
 
 ### PHONE:
 
-+82-10-6419-6373
+[phone redacted]
 
 ### EMAIL:
 
-[skwu658@gmail.com](mailto:skwu658@gmail.com)
+[[email redacted]](mailto:[email redacted])
 
 ## PROFESSIONAL SUMMARY
 

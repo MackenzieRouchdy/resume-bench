@@ -2,7 +2,7 @@
 name: Carlos Chao Cortes
 title: ElFrontend
 contact:
-  email: elfrontendoficial@gmail.com
+  email: [email redacted]
   github: https://github.com/el-frontend
   linkedin: https://www.linkedin.com/in/carlos-chao
   website: https://elfrontend.com

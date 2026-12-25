@@ -2,7 +2,7 @@
 
 **Software Engineer**
 
-[john.deja.vu.rogers@gmail.com](mailto:john.deja.vu.rogers@gmail.com) | <https://john-rogers.com> | Round Lake Beach, Illinois, US
+<https://john-rogers.com> | Round Lake Beach, Illinois, US
 
 - **LinkedIn**: [john-e-rogers](https://www.linkedin.com/in/john-e-rogers)
 - **GitHub**: [14traits](https://github.com/14traits)

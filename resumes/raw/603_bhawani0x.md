@@ -1,7 +1,7 @@
 # Bhawani Singh
-**Email:** bs01rathore@gmail.com  
+**Email:** [email redacted]  
 **GitHub:** [bhawani0x](https://github.com/bhawani0x)  
-**Mobile:** +91 7375848100  
+**Mobile:** [phone redacted]  
 
 ## SUMMARY
 

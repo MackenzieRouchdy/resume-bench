@@ -1,6 +1,6 @@
 # Kieran Klukas
 
-Columbus, OH | kieran@dunkirk.sh | [linkedin.com/in/kieran-klukas](https://linkedin.com/in/kieran-klukas) | [github.com/taciturnaxolotl](https://github.com/taciturnaxolotl)
+Columbus, OH | [linkedin.com/in/kieran-klukas](https://linkedin.com/in/kieran-klukas) | [github.com/taciturnaxolotl](https://github.com/taciturnaxolotl)
 
 ## Education
 

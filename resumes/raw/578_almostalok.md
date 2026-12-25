@@ -2,8 +2,8 @@
 
 **Full Stack Developer · React · Node.js · PostgreSQL · REST APIs**
 
--   📞 9999344961
--   ✉️ almostalok@gmail.com
+-   📞 [phone redacted]
+-   ✉️ [email redacted]
 -   🌐 https://almostalok.tech
 -   💻 https://github.com/almostalok
 -   🔗 https://linkedin.com/in/almostalok

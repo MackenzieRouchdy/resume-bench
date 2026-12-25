@@ -1,7 +1,7 @@
 ## Contact Information
 
-* **Mobile:** +6282322254063
-* **Email:** adepanges@gmail.com
+* **Mobile:** [phone redacted]
+* **Email:** [email redacted]
 * **LinkedIn:** www.linkedin.com/in/adepanges 
 
 ## Personal Details

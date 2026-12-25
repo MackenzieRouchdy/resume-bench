@@ -1,6 +1,6 @@
 # GABRIEL KOOMSON
 
-[gkoomson@trincoll.edu](mailto:gkoomson@trincoll.edu) | [linkedin.com/in/gkoomson](https://linkedin.com/in/gkoomson) | [github.com/gabbykoms](https://github.com/gabbykoms)
+[linkedin.com/in/gkoomson](https://linkedin.com/in/gkoomson) | [github.com/gabbykoms](https://github.com/gabbykoms)
 
 ## Education
 

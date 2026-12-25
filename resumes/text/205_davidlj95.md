@@ -2,7 +2,7 @@
 
 **Full stack software engineer: from scratch to production**
 
-[mail@davidlj95.com](mailto:mail@davidlj95.com) | +34 644 449 360 | <https://davidlj95.com> | Barcelona, ES
+<https://davidlj95.com> | Barcelona, ES
 
 - **Github**: [davidlj95](https://github.com/davidlj95)
 - **Linkedin**: [davidlj95](https://www.linkedin.com/in/davidlj95)

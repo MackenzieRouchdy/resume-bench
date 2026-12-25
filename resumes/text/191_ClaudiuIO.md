@@ -2,11 +2,10 @@
 
 **Senior Full Stack Engineer**
 
-[claudijon@gmail.com](mailto:claudijon@gmail.com) | +1-609-800-2528 | <https://claudiu.io> | Miami, Florida, US
+<https://claudiu.io> | Miami, Florida, US
 
 - **LinkedIn**: [claudiu-io](https://www.linkedin.com/in/claudiu-io/)
 - **GitHub**: [ClaudiuIO](https://github.com/ClaudiuIO/)
-- **Email**: mailto:hello@claudiu.io
 
 ## Summary
 

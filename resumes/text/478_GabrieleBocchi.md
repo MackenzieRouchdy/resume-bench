@@ -1,6 +1,6 @@
 # Gabriele Bocchi
 
-Italy | [gabrielebocchi02@gmail.com](mailto:gabrielebocchi02@gmail.com) | +393922044393
+Italy
 
 - **LinkedIn**: gabrielebocchi
 - **GitHub**: GabrieleBocchi

@@ -2,7 +2,7 @@
 
 **Software engineer**
 
-[connect@pandac.in](mailto:connect@pandac.in) | <https://www.pandac.in/>
+<https://www.pandac.in/>
 
 ## Summary
 

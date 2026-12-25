@@ -2,8 +2,6 @@
 
 # **Isabelle Carter**
 📍 London, UK
-📧 isabelle.carter@gmail.com
-📞 +44 7890 654321
 🔗 [linkedin.com/in/isabellecarter](https://linkedin.com/in/isabellecarter)
 🔗 [github.com/isabelle-carter](https://github.com/isabelle-carter)
 

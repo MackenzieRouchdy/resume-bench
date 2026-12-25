@@ -1,6 +1,6 @@
 # Dang Ngoc Khanh Tin
 
-Danang, VietNam | +84 905 093 894 | dnkt182@gmail.com
+Danang, VietNam
 
 ## Summary
 

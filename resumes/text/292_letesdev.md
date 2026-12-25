@@ -2,7 +2,7 @@
 
 **Ingeniero de Telecomunicaciones y Robótica, turned Developer 🚀**
 
-[carlosantos2807@gmail.com](mailto:carlosantos2807@gmail.com) | +34 676040034 | <https://letesdev.github.io/portfolio> | Valladolid, España, ES
+<https://letesdev.github.io/portfolio> | Valladolid, España, ES
 
 - **LinkedIn**: [Carlos Santos](https://linkedin.com/in/carlossantosseisdedos)
 - **GitHub**: [letesdev](https://github.com/letesdev)

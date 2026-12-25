@@ -2,7 +2,7 @@
 
 **Staff Engineer, Architecture · Applied AI & Healthcare Data**
 
-[contact@konradodell.com](mailto:contact@konradodell.com) | <https://konradodell.com> | Dallas-Fort Worth, TX
+<https://konradodell.com> | Dallas-Fort Worth, TX
 
 - **GitHub**: [konradish](https://github.com/konradish)
 - **LinkedIn**: [konrad-odell](https://www.linkedin.com/in/konrad-odell/)

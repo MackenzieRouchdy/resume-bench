@@ -2,7 +2,7 @@
 
 **Computer Science & Engineering Student | Aspiring Software Engineer**
 
-Karaikudi, Sivaganga, Tamil Nadu | +91 9688230079 | balajiv052005@gmail.com | [LinkedIn](https://linkedin.com/in/balaji-v-2962bb291)
+Karaikudi, Sivaganga, Tamil Nadu | [LinkedIn](https://linkedin.com/in/balaji-v-2962bb291)
 
 ## Professional Summary
 

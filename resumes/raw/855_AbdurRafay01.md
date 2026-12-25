@@ -2,7 +2,7 @@
 
 ## Software Engineer
 
-## +92-3062004306 | contact.arafay@gmail.com | Karachi, Pakistan
+## [phone redacted] | [email redacted] | Karachi, Pakistan
 
 ## SUMMARY
 

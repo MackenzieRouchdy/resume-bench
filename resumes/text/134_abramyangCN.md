@@ -2,7 +2,7 @@
 
 **Senior Frontend Engineer / Frontend Lead**
 
-[abram.yang@outlook.com](mailto:abram.yang@outlook.com) | +86 159-2109-8538 | <https://gh.abramyang.com/resume> | Shanghai, Shanghai, CN
+<https://gh.abramyang.com/resume> | Shanghai, Shanghai, CN
 
 - **LinkedIn**: [abramyang](https://www.linkedin.com/in/abramyang)
 - **Github**: [abramyangCN](https://www.github.com/abramyangCN)

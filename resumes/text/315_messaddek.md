@@ -2,7 +2,7 @@
 
 **Ingénieur logiciel senior | Expert Technique .NET**
 
-[mohammed@essaddek.com](mailto:mohammed@essaddek.com) | +212 6 64 26 16 12 | <https://essaddek.com> | Casablanca, Casablanca-Settat, MA
+<https://essaddek.com> | Casablanca, Casablanca-Settat, MA
 
 - **LinkedIn**: [ACoAAA1Mo44BQvVi8ztw0krJL8dKyacuNTQnQL4](https://www.linkedin.com/in/ACoAAA1Mo44BQvVi8ztw0krJL8dKyacuNTQnQL4/)
 

@@ -1,6 +1,6 @@
 # William Rudenmalm
 
-[me@whn.se](mailto:me@whn.se) | +46702638633 | <https://whn.se> | Stockholm, SE
+<https://whn.se> | Stockholm, SE
 
 - **twitter**: [w_hgm](https://twitter.com/w_hgm)
 - **github**: [williamhogman](https://github.com/williamhogman)

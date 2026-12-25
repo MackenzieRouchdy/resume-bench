@@ -2,7 +2,7 @@
 
 **Staff Engineering Manager**
 
-[lbieda@gmail.com](mailto:lbieda@gmail.com) | (402) 784-1337 | <https://lindsey.codes> | Bay Area, CA, US
+<https://lindsey.codes> | Bay Area, CA, US
 
 - **GitHub**: [LindseyB](https://github.com/LindseyB)
 - **LinkedIn**: [lindsey-bieda-05ab44314](https://www.linkedin.com/in/lindsey-bieda-05ab44314)

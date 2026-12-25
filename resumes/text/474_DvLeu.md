@@ -1,6 +1,6 @@
 # David León Salas
 
-Veracruz, Mexico (open to remote) | [davidleonsalasdev@gmail.com](mailto:davidleonsalasdev@gmail.com) | +52 2291779456
+Veracruz, Mexico (open to remote)
 
 - **GitHub**: DvLeu
 

@@ -2,7 +2,7 @@
 
 **Software Engineer**
 
-[ngsimi.work@gmail.com](mailto:ngsimi.work@gmail.com) | <https://www.gcxstudio.cn> | Ho Chi Minh, Vietnam, VN
+<https://www.gcxstudio.cn> | Ho Chi Minh, Vietnam, VN
 
 - **Linkedin**: [simi-larity](https://www.linkedin.com/in/simi-larity/)
 - **Facebook**: [simi.larity.08](https://www.facebook.com/simi.larity.08/)

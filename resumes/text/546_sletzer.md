@@ -1,6 +1,6 @@
 # Sean Letzer
 
-Los Angeles, CA, USA | [seanletzer@gmail.com](mailto:seanletzer@gmail.com) | +1(818) 224-9948
+Los Angeles, CA, USA
 
 - **LinkedIn**: sletzer
 - **GitHub**: sletzer

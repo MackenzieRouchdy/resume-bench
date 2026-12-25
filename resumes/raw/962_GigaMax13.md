@@ -6,8 +6,8 @@ Senior Software Engineer with over 21 years in JavaScript, TypeScript, NodeJS, a
 
 <a href="https://www.linkedin.com/in/maximilianodallaporta/" target="_blank">LinkedIn</a> |
 <a href="https://github.com/GigaMax13/" target="_blank">GitHub</a> |
-<a href="mailto:gigamax13@gmail.com" target="_blank">gigamax13@gmail.com</a> |
-<a href="https://wa.me/5551996926803" target="_blank">+55 51 99692-6803</a>
+<a href="mailto:[email redacted]" target="_blank">[email redacted]</a> |
+<a href="https://wa.me/[phone redacted]" target="_blank">[phone redacted]</a>
 
 ---
 

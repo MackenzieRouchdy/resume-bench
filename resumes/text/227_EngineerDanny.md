@@ -2,7 +2,7 @@
 
 **Machine Learning Engineer**
 
-[da2343@nau.edu](mailto:da2343@nau.edu) | (520) 491-0072 | <https://engineerdanny.github.io> | Flagstaff, Arizona, US
+<https://engineerdanny.github.io> | Flagstaff, Arizona, US
 
 - **LinkedIn**: [engineerdanny](https://www.linkedin.com/in/engineerdanny/)
 

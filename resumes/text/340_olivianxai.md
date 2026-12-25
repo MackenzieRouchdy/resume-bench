@@ -1,6 +1,6 @@
 # Olivia Wang
 
-[pwang95@ucsc.edu](mailto:pwang95@ucsc.edu) | <https://olivianxai.github.io> | Santa Cruz, CA, US
+<https://olivianxai.github.io> | Santa Cruz, CA, US
 
 - **ORCID**: [http://orcid.org/0000-0003-4024-9153](http://orcid.org/0000-0003-4024-9153)
 - **GitHub**: [olivianxai](https://github.com/olivianxai)

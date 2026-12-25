@@ -1,8 +1,8 @@
 # Eric (Chen-Chien) Chang
 
 **Contact Information:**
-- Email: e850506@gmail.com
-- Phone: +886-932786506
+- Email: [email redacted]
+- Phone: "[redacted]"
 - Github: https://github.com/unknowntpo/
 
 ## DESCRIPTION

@@ -1,7 +1,7 @@
 # Amit Bhati
 
 **Full Stack Engineer — Voice AI Systems**
-📧 [amitr3245@gmail.com](mailto:amitr3245@gmail.com)
+📧 [[email redacted]](mailto:[email redacted])
 🔗 LinkedIn | GitHub
 📍 Faridabad, Haryana
 

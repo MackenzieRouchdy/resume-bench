@@ -2,7 +2,7 @@
 
 **AI/ML Engineer & Full-Stack Developer**
 
-[sohailgidwani15@gmail.com](mailto:sohailgidwani15@gmail.com) | <https://sohailgidwani.app> | Los Angeles, CA, US
+<https://sohailgidwani.app> | Los Angeles, CA, US
 
 - **GitHub**: [SohailGidwani](https://github.com/SohailGidwani)
 - **LinkedIn**: [sohail-gidwani](https://linkedin.com/in/sohail-gidwani/)

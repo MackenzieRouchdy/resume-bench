@@ -2,7 +2,7 @@
 
 **A Software Developer**
 
-[samuedson@gmail.com](mailto:samuedson@gmail.com) | +5581986434064 | <https://mstred.net> | BR
+<https://mstred.net> | BR
 
 - **LinkedIn**: [edson-samuel-jr-47b51b14](https://www.linkedin.com/in/edson-samuel-jr-47b51b14/)
 - **Twitter**: [mstred](https://twitter.com/mstred)

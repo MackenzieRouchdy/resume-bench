@@ -2,7 +2,7 @@
 
 Senior Web Developer
 
-[brian@bweave.rocks](mailto:brian@bweave.rocks) | 404.993.6917 | [GitHub](https://github.com/bweave) | [CodePen](https://codepen.io/brianweaver) | [Blog](https://bweave.rocks)
+[GitHub](https://github.com/bweave) | [CodePen](https://codepen.io/brianweaver) | [Blog](https://bweave.rocks)
 
 ## Summary
 
@@ -123,4 +123,4 @@ I'm a husband and father of 3 beautiful girls. Family and faith are the cornerst
 
 ---
 
-Brian Weaver — [brian@bweave.rocks](mailto:brian@bweave.rocks) — 404.993.6917
+Brian Weaver —  —

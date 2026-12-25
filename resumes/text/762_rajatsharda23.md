@@ -1,7 +1,5 @@
 # Rajat Sharda
 
-**Email:** rajatsharda23@gmail.com  
-**Phone:** +91 7982503475  
 **Portfolio:** https://rajat-portfolio23.netlify.app/  
 **LinkedIn:** https://www.linkedin.com/in/rajat-sharda-3b562622b/  
 **GitHub:** https://github.com/rajatsharda23

@@ -2,7 +2,7 @@
 *Software Developer - Full-Stack Web & Mobile Applications*
 
 **Contact Information:**  
-Doha, Qatar &#x2022; +974 5073-3502 &#x2022; tahsinismail@icloud.com
+Doha, Qatar &#x2022; [phone redacted] &#x2022; [email redacted]
 
 **Profiles and Links:**  
 [Website](https://tahsinismail.vercel.app) &#x2022; [Github](https://github.com/tahsinismail) &#x2022; [LinkedIn](https://linkedin.com/in/tahsinismail)  &#x2022;

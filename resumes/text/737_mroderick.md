@@ -5,12 +5,9 @@ Full stack senior software engineer with 20+ years experience
 ## Contact
 
 | Morgan Roderick
-| Raumerstr. 40
-| 10437 Berlin
+Berlin
 | Germany
 
-| E-mail: [morgan@roderick.dk](mailto:morgan@roderick.dk)
-| Phone: +49 (0) 152 0723 9351
 | Web: https://roderick.dk
 
 I prefer e-mail over phone calls for most things.
@@ -66,7 +63,6 @@ Since 2001 I have worked mostly as a freelance frontend specialist and have expe
 * [Valtech A/S][valtech]
 * [Software Innovation][s-i]
 * [7N a/s][7n]
-
 
 ## Recommendations
 

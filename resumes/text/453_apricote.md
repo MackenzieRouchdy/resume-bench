@@ -2,7 +2,7 @@
 
 **Infrastructure & Backend**
 
-[julian.toelle97@gmail.com](mailto:julian.toelle97@gmail.com) | Bielefeld, Germany
+Bielefeld, Germany
 
 - **GitHub**: [apricote](https://github.com/apricote)
 - **LinkedIn**: [Julian Tölle](https://www.linkedin.com/in/julian-toelle/)

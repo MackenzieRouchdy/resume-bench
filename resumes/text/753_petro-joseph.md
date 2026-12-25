@@ -2,7 +2,7 @@
 
 ---
 
-(+255) 657 824 541 | [josephalley67@gmail.com](mailto:josephalley67@gmail.com) | 🔗 \[LinkedIn] *(provide link)*
+🔗 \[LinkedIn] *(provide link)*
 Dar es Salaam, Tanzania
 
 ---

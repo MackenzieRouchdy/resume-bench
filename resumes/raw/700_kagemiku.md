@@ -1,7 +1,7 @@
 # Name and Contact
 * Name: Akira Fukunaga
 * Residence: Tokyo, Japan
-* Email: kagemiku `at` gmail.com
+* Email: [email redacted]
 * LinkedIn: https://www.linkedin.com/in/kagemiku/
 * Portfolio: https://kagemiku.dev/
 

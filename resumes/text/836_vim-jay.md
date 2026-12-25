@@ -1,6 +1,6 @@
 # Vijaysurya Mandala
 
-+91-9493111857 · mandalavijaysurya2@gmail.com · [linkedin.com/in/mandalavijaysurya](https://linkedin.com/in/mandalavijaysurya) · Hyderabad, India
+[linkedin.com/in/mandalavijaysurya](https://linkedin.com/in/mandalavijaysurya) · Hyderabad, India
 
 ---
 

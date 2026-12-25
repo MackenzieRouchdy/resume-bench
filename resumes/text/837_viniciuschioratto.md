@@ -5,7 +5,6 @@
 ## Contact Information
 
 * **Location**: Munich, Germany
-* **Email**: [viniciusmchioratto@gmail.com](mailto:viniciusmchioratto@gmail.com)
 * **Website**: [viniciuschioratto.github.io](https://viniciuschioratto.github.io/)
 * **GitHub**: [viniciuschioratto](https://github.com/viniciuschioratto)
 * **LinkedIn**: [Vinicius Chioratto](https://www.linkedin.com/in/vinicius-chioratto)

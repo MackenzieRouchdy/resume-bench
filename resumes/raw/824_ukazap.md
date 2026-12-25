@@ -2,7 +2,7 @@
 
 <https://ukaza.perdana.dev>
 
-<mailto:ukaza@perdana.dev>
+<mailto:[email redacted]>
 
 [LinkedIn](https://www.linkedin.com/in/ukazap)
 

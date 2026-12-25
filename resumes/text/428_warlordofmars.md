@@ -2,7 +2,7 @@
 
 **DevOps Engineer / Cloud Architect**
 
-[johncarter@warlordofmars.net](mailto:johncarter@warlordofmars.net) | (617) 334-5110 | <https://github.com/warlordofmars> | Boston, Massachusetts, US
+<https://github.com/warlordofmars> | Boston, Massachusetts, US
 
 ## Summary
 

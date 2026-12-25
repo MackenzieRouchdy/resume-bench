@@ -2,7 +2,7 @@
 
 **Digital Innovation Evangelist**
 
-[rao.srinivasa.s@gmail.com](mailto:rao.srinivasa.s@gmail.com) | +1.647.716.3221 | <https://c2vasu.github.io> | Oshawa, ON, CA
+<https://c2vasu.github.io> | Oshawa, ON, CA
 
 - **linkedin**: [https://www.linkedin.com/in/sodavaram](https://www.linkedin.com/in/sodavaram)
 - **twitter**: [https://twitter.com/c2vasu](https://twitter.com/c2vasu)

@@ -1,7 +1,7 @@
 # Oscar Chang
 
 ## Contact Information
-- **Email:** oscarchang1226@gmail.com
+- **Email:** [email redacted]
 - **LinkedIn:** [linkedin.com/in/oscarchang1226](https://linkedin.com/in/oscarchang1226)
 - **GitHub:** [github.com/oscarchang1226](https://github.com/oscarchang1226)
 

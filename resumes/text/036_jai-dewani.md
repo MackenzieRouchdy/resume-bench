@@ -1,6 +1,6 @@
 # Jai Kumar Dewani
 
-9340422023 | jai.dewani.99@gmail.com | [linkedin.com/in/jai-dewani](https://www.linkedin.com/in/jai-dewani/) | [github.com/jai-dewani](https://github.com/jai-dewani)
+[linkedin.com/in/jai-dewani](https://www.linkedin.com/in/jai-dewani/) | [github.com/jai-dewani](https://github.com/jai-dewani)
 
 ## Summary
 

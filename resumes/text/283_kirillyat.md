@@ -2,7 +2,7 @@
 
 **Software Engineer — high-load systems, distributed computing, backend (C++ / Go / Python)**
 
-[kirillyat@gmail.com](mailto:kirillyat@gmail.com) | Moscow
+Moscow
 
 - **Telegram**: [@kirillyat](https://t.me/kirillyat)
 - **GitHub**: [github.com/kirillyat](https://github.com/kirillyat)

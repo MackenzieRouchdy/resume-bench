@@ -1,7 +1,5 @@
 # Pavlo Ivanichenko  
 Austin, TX  
-+1 424-409-6580  
-pasha.proton@me.com  
 [LinkedIn](https://www.linkedin.com/in/pashaproton)
 
 ---

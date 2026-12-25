@@ -1,7 +1,7 @@
 # Riwaz Udas
 
 Melbourne, VIC, Australia  
-0451337510 | udasriwaz@gmail.com  
+[phone redacted] | [email redacted]  
 
 [LinkedIn](https://www.linkedin.com/in/riwaz-udas-7aab521b1/) | [GitHub](https://github.com/riwazudas) | [Portfolio](https://portfolio-website-496606.web.app)
 

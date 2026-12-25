@@ -2,7 +2,7 @@
 
 **Software Engineer · Full-Stack · AI/ML · Data Science**
 
-Delhi, India | Phone: +91 6281865771 | Email: harshitindigibilli@gmail.com | [Portfolio](https://indigibilliharshit.github.io) | [LinkedIn](https://linkedin.com/in/indigibilliharshit) | [GitHub](https://github.com/indigibilliharshit)
+Delhi, India | [Portfolio](https://indigibilliharshit.github.io) | [LinkedIn](https://linkedin.com/in/indigibilliharshit) | [GitHub](https://github.com/indigibilliharshit)
 
 ## Summary
 

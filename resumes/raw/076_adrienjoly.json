@@ -2,12 +2,12 @@
   "basics": {
     "name": "Adrien Joly",
     "picture": "https://adrienjoly.com/img/photo.jpg",
-    "email": "contact@adrienjoly.com",
+    "email": "[email redacted]",
     "website": "https://adrienjoly.com",
     "summary": "I help development teams produce useful, bug-free software for the long term.",
     "location": {
-      "address": "129 avenue du Président Wilson",
-      "postalCode": "93100",
+      "address": "[redacted]",
+      "postalCode": "[redacted]",
       "city": "Montreuil / Paris, France",
       "countryCode": "FR"
     },

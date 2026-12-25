@@ -2,7 +2,6 @@
 # Minjae Lee  
 **Senior Software Engineer (Backend Focus, Go & API)**
 
-📧 plusbeauxjours@gmail.com | 📱 +82-10-8520-1031  
 🔗 github.com/plusbeauxjours | 💼 linkedin.com/in/plusbeauxjours  
 
 ---

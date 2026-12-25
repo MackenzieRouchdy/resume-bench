@@ -1,6 +1,6 @@
 # Maxime Letellier
 
-Paris, France | [maxime.eliot.letellier@gmail.com](mailto:maxime.eliot.letellier@gmail.com) | +33 6 77 72 76 92
+Paris, France
 
 - **LinkedIn**: maxime-letellier
 - **GitHub**: Maxioum

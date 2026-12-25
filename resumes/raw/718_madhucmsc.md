@@ -1,6 +1,6 @@
 # MADHUSUDAN C
 
-Mobile: +91-8328364797 | E-mail: madhusudan.chilamakuru@gmail.com
+Mobile: "[redacted]" | E-mail: [email redacted]
 
 ## Professional Summary
 

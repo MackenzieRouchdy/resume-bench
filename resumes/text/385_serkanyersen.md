@@ -2,7 +2,7 @@
 
 **Senior Software Engineer**
 
-[serkanyersen@gmail.com](mailto:serkanyersen@gmail.com) | (650) 293-1206 | <http://serkan.io> | San Mateo, California, United States
+<http://serkan.io> | San Mateo, California, United States
 
 - **Twitter**: [@serkanyersen](http://twitter.com/SerkanYersen)
 - **Github**: [serkanyersen](http://github.com/serkanyersen)

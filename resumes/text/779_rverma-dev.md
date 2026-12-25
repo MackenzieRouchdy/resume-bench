@@ -1,8 +1,7 @@
 # Rohit Verma
 
-Bengaluru, India | rohitatiit@gmail.com | +91 99888 44215
+Bengaluru, India
 linkedin.com/in/rohit-verma-24084718 | github.com/rverma-dev
-
 
 Position as a Senior Staff production/platform engineer for secure cloud releases, SRE automation, observability, Hyperforce-scale operations, and AI-assisted developer systems.
 Built and operated 0->1 systems at scale including $240M/month payments infrastructure, approximately $6M annualized observability cost reduction, and enterprise-grade SaaS systems on Salesforce Hyperforce.

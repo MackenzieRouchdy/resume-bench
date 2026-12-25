@@ -2,7 +2,7 @@
 
 **Senior Full Stack Developer**
 
-[wwaruni@gmail.com](mailto:wwaruni@gmail.com) | 0416 040 030 | <http://waruniwickramanayake.com> | Melbourne, VIC, AUS
+<http://waruniwickramanayake.com> | Melbourne, VIC, AUS
 
 - **Twitter**: WaruniWick
 - **LinkedIn**: Waruni Wickramanayake

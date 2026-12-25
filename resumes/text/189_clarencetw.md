@@ -2,7 +2,7 @@
 
 **Senior Backend Developer / LLM & Infrastructure Engineer**
 
-[me@clarence.tw](mailto:me@clarence.tw) | <https://clarence.tw>
+<https://clarence.tw>
 
 - **Website**: [clarence.tw](https://clarence.tw)
 - **Technical Blog**: [blog.clarence.tw](https://blog.clarence.tw)

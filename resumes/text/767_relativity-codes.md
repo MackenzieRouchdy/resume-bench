@@ -4,10 +4,6 @@
 
 Abuja, Nigeria
 
-📞 +234 810 950 2584
-
-✉️ [ukweheverest@gmail.com](mailto:ukweheverest@gmail.com)
-
 🔗 linkedin.com/in/ukweheverest
 
 🌐 relativity-codes.vercel.app

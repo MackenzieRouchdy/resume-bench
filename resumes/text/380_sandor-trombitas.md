@@ -2,7 +2,7 @@
 
 **Programmer**
 
-[tis.sandor@gmail.com](mailto:tis.sandor@gmail.com) | (+40) 773 954 699 | Cluj-Napoca, Cluj, RO
+Cluj-Napoca, Cluj, RO
 
 ## Summary
 

@@ -1,6 +1,6 @@
 # Haroon Naseer
 
-[haroon.naseer@iust.ac.in](mailto:haroon.naseer@iust.ac.in) | [LinkedIn](https://www.linkedin.com/in/haroon-naseer-6a44a6240) | [Github](https://github.com/Haroon-64) | [Kaggle](https://www.kaggle.com/haroon222221)
+[[email redacted]](mailto:[email redacted]) | [LinkedIn](https://www.linkedin.com/in/haroon-naseer-6a44a6240) | [Github](https://github.com/Haroon-64) | [Kaggle](https://www.kaggle.com/haroon222221)
 
 Applied ML and Backend Engineer with experience in building ML systems and backend services. Experienced in Python, FastAPI, and cloud-integrated microservices. Strong foundation in ML algorithms, system design, and scalable architectures.
 

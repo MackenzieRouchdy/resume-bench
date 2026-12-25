@@ -2,7 +2,7 @@
 
 **HKUCS@2024**
 
-[me@yaucp.dev](mailto:me@yaucp.dev) | +852 51136393 | <https://yaucp.dev> | Hong Kong
+<https://yaucp.dev> | Hong Kong
 
 - **LinkedIn**: [yaucp](https://www.linkedin.com/in/yaucp/)
 - **GitHub**: [yaucp](https://github.com/yaucp/)

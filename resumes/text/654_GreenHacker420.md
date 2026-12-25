@@ -1,7 +1,7 @@
 # HARSH HIRAWAT
 **AI Engineer & Full-Stack Developer**
 
-[harsh@greenhacker.in](mailto:harsh@greenhacker.in) | [+91-9479733955](tel:+919479733955) | [greenhacker.in](https://greenhacker.in) | [github.com/GreenHacker420](https://github.com/GreenHacker420)
+[greenhacker.in](https://greenhacker.in) | [github.com/GreenHacker420](https://github.com/GreenHacker420)
 
 ---
 

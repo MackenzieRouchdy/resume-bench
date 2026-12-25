@@ -7,8 +7,8 @@ design:
 # The built-in design.theme values are: classic (default), engineeringclassic, engineeringresumes, moderncv, and sb2nov.
 cv:
   name: Arik Rahman
-  phone: "+1 832-709-3931"
-  email: arik@tamu.edu
+  phone: "[redacted]"
+  email: [email redacted]
 
   social_networks:
     - network: LinkedIn

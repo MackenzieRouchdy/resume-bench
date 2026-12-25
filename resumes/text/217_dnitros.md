@@ -2,7 +2,7 @@
 
 **Developer | Senior Consultant**
 
-[im-digvijay@outlook.com](mailto:im-digvijay@outlook.com) | Varanasi, IN
+Varanasi, IN
 
 - **GitHub**: [dnitros](https://github.com/dnitros)
 - **LinkedIn**: [dnitros](https://www.linkedin.com/in/dnitros/)

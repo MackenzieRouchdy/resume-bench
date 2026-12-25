@@ -9,7 +9,7 @@ date: 2018-01-01
 themeColor: 'hotpink'
 ---
 
-<div class="contact"><a href="mailto:ahudson@gmail.com">ahudson@gmail.com</a></div>
+<div class="contact"><a href="mailto:[email redacted]">[email redacted]</a></div>
 
 <!-- <h2 id="personal-statement">Personal Statement</h2> -->
 

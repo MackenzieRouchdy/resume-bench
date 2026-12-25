@@ -1,7 +1,7 @@
 # RIPAS SORKER RIFAT
 **Full Stack Developer**
 
-📧 ripassorkerrifat@gmail.com | 📱 +880 1744876681 | 🌐 ripassorkerrifat.me  
+📧 [email redacted] | 📱 [phone redacted] | 🌐 ripassorkerrifat.me  
 📍 Dhaka, Bangladesh | 💼 LinkedIn: ripas-sorker-rifat-b42a01257 | 🐙 GitHub: ripassorkerrifat
 
 ---

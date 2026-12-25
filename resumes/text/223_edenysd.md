@@ -2,7 +2,7 @@
 
 **Computer Scientist | Software Engineer**
 
-[edenys.denis@outlook.com](mailto:edenys.denis@outlook.com) | <https://johndoe.dev> | Milan, Italy, IT
+<https://johndoe.dev> | Milan, Italy, IT
 
 - **LinkedIn**: [edenys-deniz-gonzalez](https://linkedin.com/in/edenys-deniz-gonzalez)
 - **X**: [denizedenis99](https://x.com/denizedenis99)

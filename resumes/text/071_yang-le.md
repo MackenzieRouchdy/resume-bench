@@ -1,6 +1,6 @@
 # Le Yang
 
-Senior software engineer | 18742026096 | qtxzh0125@gmail.com | yangle0125@qq.com | [GitHub](https://github.com/yang-le)
+Senior software engineer | [GitHub](https://github.com/yang-le)
 
 ## Education
 

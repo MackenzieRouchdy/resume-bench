@@ -7,12 +7,12 @@ I bring a strong combination of deep Laravel expertise and practical AI engineer
 experience, backed by leadership in delivering scalable, production-ready systems. I have a proven track record of accelerating development cycles, reducing technical debt, and building high-performance Laravel applications integrated with AI/ML solutions. With hands-on experience across backend architecture, DevOps, and AI integration.
 
 Phone:
-+62 85175460815
+[phone redacted]
 
 Email:
-abhiesa24@gmail.com
+[email redacted]
 
-Address: Bekasi Timur,
+Address: "[redacted]",
 Indonesia, 17111.
 
 EDUCATION

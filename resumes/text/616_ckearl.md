@@ -3,7 +3,7 @@
 ## INTRODUCTION
 
 Christopher Kearl
-(801) 809-1905 | <ctrkearl@gmail.com> |/in/christopher-kearl | ckearl.com
+/in/christopher-kearl | ckearl.com
 
 ## EDUCATION
 

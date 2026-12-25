@@ -1,6 +1,6 @@
 # Alp Ata Narin
 
-Los Gatos, CA | <alp.ata.narin@gmail.com> | +1 (408) 858-8671 | [www.linkedin.com/in/alpatanarin](https://www.linkedin.com/in/alpatanarin)
+Los Gatos, CA | +1  | [www.linkedin.com/in/alpatanarin](https://www.linkedin.com/in/alpatanarin)
 
 ## Experience
 

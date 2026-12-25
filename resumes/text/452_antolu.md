@@ -1,6 +1,6 @@
 # Anton Lu
 
-Geneva, Switzerland | [anton@haochen.lu](mailto:anton@haochen.lu) | +41 76 562 56 70
+Geneva, Switzerland
 
 - **LinkedIn**: antolu
 - **GitHub**: antolu

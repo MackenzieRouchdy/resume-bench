@@ -2,7 +2,7 @@
 
 **Frontend Architect**
 
-[scott@scottnath.com](mailto:scott@scottnath.com) | <https://scottnath.com> | New Paltz, Hudson Valley, US
+<https://scottnath.com> | New Paltz, Hudson Valley, US
 
 - **LinkedIn**: [scottnath](https://linkedin.com/in/scottnath)
 - **GitHub**: [scottnath](https://github.com/scottnath)

@@ -1,13 +1,13 @@
 {
   "basics": {
     "name": "Ke Wang",
-    "email": "wangke971111@gmail.com",
+    "email": "[email redacted]",
     "phone": "",
     "website": "https://skyelves.github.io",
     "summary": "Software Engineer at Meta, working on open source database query engine Presto and Velox",
     "location": {
-      "address": "1 Meta Way",
-      "postalCode": "94025",
+      "address": "[redacted]",
+      "postalCode": "[redacted]",
       "city": "Menlo Park",
       "countryCode": "US",
       "region": "CA"

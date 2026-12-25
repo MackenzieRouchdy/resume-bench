@@ -1,6 +1,6 @@
 # Anton Ugarov
 
-Stockholm, Sweden | [augarov.swe@gmail.com](mailto:augarov.swe@gmail.com)
+Stockholm, Sweden
 
 - **LinkedIn**: augarov
 - **Telegram**: augarov_swe

@@ -5,7 +5,7 @@ title: Resume
 ---
 
 # Marcos Bellucci
-_Montevideo, UY GMT-3_   _&#9742; (+598) 98-613-144 &#9993; delbetu@gmail.com_{:.float-right}
+_Montevideo, UY GMT-3_   _&#9742; [phone redacted] &#9993; [email redacted]{:.float-right}
 [:printer:](){:.no-print.print-button onclick="window.print();"}
 
  Portfolio: [delbetu.github.io](https://delbetu.github.io) &nbsp;&middot;&nbsp;
@@ -144,16 +144,16 @@ Programming Professor at Bios  <sub>part-time</sub>    *Mar '12 - Dec '14*{:.flo
 **Vaidehi Kulkarni**
 Manager at Salesforce, Trailhead
 Chicago, Illinois
-vkulkarni@salesforce.com
-+1 630-235-1168
+[email redacted]
+[phone redacted]
 
 Vaidehi was my direct manager while I worked as Software Engineer for Salesforce at Trailhead from 2018 to 2019.
 
 **Carlos Ghan**
 Technical leader, Oktana
 Montevideo, Uruguay
-cgahn@oktana.com
-+598 99-038-590
+[email redacted]
+[phone redacted]
 
 Carlos was my boss and teammate while working at Trailhead.
 

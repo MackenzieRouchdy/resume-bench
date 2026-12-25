@@ -1,6 +1,6 @@
 # Henry Leou
 
-Senior Software Engineer | henryleou@berkeley.edu | [LinkedIn](https://linkedin.com/in/henryleou) | [GitHub](https://github.com/henryleou) | [Download full resume (PDF)](assets/henryleou_resume_2025.pdf)
+Senior Software Engineer | [LinkedIn](https://linkedin.com/in/henryleou) | [GitHub](https://github.com/henryleou) | [Download full resume (PDF)](assets/henryleou_resume_2025.pdf)
 
 ## Work Experience
 

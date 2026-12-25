@@ -3,12 +3,12 @@
     "name": "Pei-Chen Lee",
     "label": "Cybersecurity Engineer & DevOps Specialist",
     "image": "./public/IMG_2626 2.JPG",
-    "email": "pcleegood@gmail.com",
-    "phone": "0909258032",
+    "email": "[email redacted]",
+    "phone": "[redacted]",
     "url": "https://next-js-portfolio-pi-ten.vercel.app/",
     "summary": "Cybersecurity and DevOps engineer with expertise in cloud-based security, automation, and infrastructure as code (IaC). Experienced in investigating security incidents, automating deployments, and securing cloud platforms such as GCP, AWS, OCI, and Cloudflare. Adept at leveraging Terraform, GitHub Actions, and Cloudflare Zero Trust to optimize security operations.",
     "location": {
-      "address": "Taipei, Taiwan",
+      "address": "[redacted]",
       "city": "Taipei",
       "countryCode": "TW",
       "region": "Asia"

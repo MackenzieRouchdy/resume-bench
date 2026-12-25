@@ -2,7 +2,7 @@
 
 Software Engineer
 
-[(+62) 85695010075](https://wa.me/+6285695010075) | [alfarihfz@gmail.com](mailto:alfarihfz@gmail.com) | [linkedin.com/in/alfarih-faza](https://www.linkedin.com/in/alfarih-faza/) | [github.com/alfarih31](https://github.com/alfarih31)
+[linkedin.com/in/alfarih-faza](https://www.linkedin.com/in/alfarih-faza/) | [github.com/alfarih31](https://github.com/alfarih31)
 
 ## Summary
 

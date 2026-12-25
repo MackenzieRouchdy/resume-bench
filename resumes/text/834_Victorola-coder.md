@@ -1,7 +1,7 @@
 # Victor Olatunji
 
 Fullstack Software Engineer
-+2349075789680 | victoluolatunji@gmail.com | Ile-Ife, Osun State 220101
+Ile-Ife, Osun State 220101
 
 ## Professional Summary
 

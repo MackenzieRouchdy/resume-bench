@@ -2,7 +2,7 @@
 
 **Full Stack Software Engineer**
 
-[antonioitalo.xzz@gmail.com](mailto:antonioitalo.xzz@gmail.com) | +593 994688464 | Quito, Ecuador, EC
+Quito, Ecuador, EC
 
 - **LinkedIn**: [Italo Antonio Zambrano](https://www.linkedin.com/in/italo-antonio-zambrano-25ab71268/)
 - **GitHub**: [antonioxzz](https://github.com/antonioxzz)

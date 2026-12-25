@@ -3,12 +3,12 @@
 #show: cv.with(
   author: "Bas Nijholt, PhD",
   contacts: (
-    [#icon("envelope.svg") #link("mailto:bas@nijho.lt")],
+    [#icon("envelope.svg") #link("mailto:[email redacted]")],
     [#icon("house-chimney.svg") #link("https://nijho.lt")[nijho.lt]],
     [#icon("github.svg") #link("https://github.com/basnijholt")[GitHub]],
     [#icon("linkedin.svg") #link("https://www.linkedin.com/in/basnijholt/")[LinkedIn]],
     [#icon("map-location-dot.svg") #link("https://goo.gl/maps/W1zKYYEFjKA2HuyW8")[Kirkland, WA, USA]],
-    [#icon("phone.svg") #link("tel:+14255314341")[+1 (425) 531-4341]],
+    [#icon("phone.svg") #link("tel:[phone redacted]")[+1 [phone redacted]]],
   )
 )
 

@@ -1,7 +1,6 @@
 ```markdown
 # Juan Srisaiwong  
 **Senior Backend Developer (Golang Enthusiast)**  
-📧 juan.srisaiwong@email.com | 📱 +34 612 345 678  
 🌐 linkedin.com/in/srisaiwong | github.com/srisaiwong  
 📍 Copenhagen, Denmark
 

@@ -1,6 +1,6 @@
 # Kartikeya Rajput
 
-New Delhi, India | [kartikeyarajput7@gmail.com](mailto:kartikeyarajput7@gmail.com) | [+91 9821557639](tel:+919821557639) | [LinkedIn](https://www.linkedin.com/in/kartikeyarajput7)
+New Delhi, India | [LinkedIn](https://www.linkedin.com/in/kartikeyarajput7)
 
 ## Summary
 

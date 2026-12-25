@@ -2,8 +2,8 @@
     "basics": {
         "name": "Jake Snell",
         "label": "Web Developer",
-        "email": "jeremiahjakesnell@gmail.com",
-        "phone": "(325) 428-8427",
+        "email": "[email redacted]",
+        "phone": "[redacted]",
         "picture": "JS_Logo.svg",
         "job1": "Developer",
         "job2": "Engineer",
@@ -12,8 +12,8 @@
         "keywords": "personal,website,portfolio,template,jake,snell,jeremiahsnell,webdev,web,developer,clyde,texas,react,github,linkedin,google,jeremiah.snell,material,design,ui,webapp,angular,javascript",
         "url": "https://jakesnell.dev/",
         "location": {
-            "address": "6201 CR 223",
-            "postalCode": "79510",
+            "address": "[redacted]",
+            "postalCode": "[redacted]",
             "city": "Clyde",
             "country": "United States",
             "countryCode": "USA",
@@ -22,8 +22,8 @@
         "profiles": [
             {
                 "network": "Google",
-                "username": "jeremiahjakesnell@gmail.com",
-                "url": "mailto:jeremiahjakesnell@gmail.com",
+                "username": "[email redacted]",
+                "url": "mailto:[email redacted]",
                 "x_icon": "fab fa-google"
             },
             {

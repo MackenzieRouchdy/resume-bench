@@ -2,7 +2,7 @@
 
 **A Full Stack Developer that's better at talking to computers than humans.**
 
-[contact@reaper.is](mailto:contact@reaper.is) | <https://reaper.is> | IN
+<https://reaper.is> | IN
 
 - **LinkedIn**: [reaperim](https://www.linkedin.com/in/reaperim/)
 - **Github**: [barleyhuman](https://www.github.com/barelyhuman/)

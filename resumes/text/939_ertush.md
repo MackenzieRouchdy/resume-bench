@@ -1,6 +1,6 @@
 # Eric Mutua
 
-+254 707649392 | eromtush@gmail.com | [Website](https://eric-mutua.vercel.app) | [GitHub](https://github.com/ertush) | [Twitter](https://twitter.com/eromtush) | [LinkedIn](https://www.linkedin.com/in/eric-mutua-r77/)
+[Website](https://eric-mutua.vercel.app) | [GitHub](https://github.com/ertush) | [Twitter](https://twitter.com/eromtush) | [LinkedIn](https://www.linkedin.com/in/eric-mutua-r77/)
 
 ## About Me
 

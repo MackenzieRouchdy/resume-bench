@@ -1,7 +1,5 @@
 # John Duhamel
 
-Email: john dot duhamel at gmail dot com
-
 ## Summary
 
 Software Professional with broad experience in Full Stack, Fintech, Cryptocurrency, Operating Systems, Firmware, and Embedded Systems. Currently, my primary area of focus is on Blockchain and Web3 applications.

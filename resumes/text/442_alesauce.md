@@ -1,6 +1,6 @@
 # Alexander Sauceda
 
-Parker, CO | [alexander@alexandersauceda.dev](mailto:alexander@alexandersauceda.dev) | +17145046677 | <https://alexandersauceda.dev/>
+Parker, CO | <https://alexandersauceda.dev/>
 
 - **LinkedIn**: alexander-matthew-sauceda
 - **GitHub**: alesauce

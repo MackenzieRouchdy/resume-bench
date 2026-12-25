@@ -2,9 +2,9 @@
 
 ------------------------------------------------------------------------
 
-###### 971-207-1376
+###### [phone redacted]
 
-###### [adamwong246@gmail.com](adamwong246@gmail.com)
+###### [[email redacted]]([email redacted])
 
 ###### [LinkedIn](https://www.linkedin.com/in/adam-wong-4634421b) | [GitHub](http://github.com/adamwong246)
 

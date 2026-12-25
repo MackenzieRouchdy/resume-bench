@@ -2,7 +2,7 @@
 
 **Principal Software Developer**
 
-[mike@mikejuniper.com](mailto:mike@mikejuniper.com) | 970.430.6685 | <https://www.mikejuniper.com> | Fort Collins, CO, US
+<https://www.mikejuniper.com> | Fort Collins, CO, US
 
 - **github**: [mjuniper](https://github.com/mjuniper/)
 - **linkedin**: [mjuniper](https://www.linkedin.com/in/mjuniper)

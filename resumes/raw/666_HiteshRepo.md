@@ -2,8 +2,8 @@
 
 Senior Software Engineer | Backend Systems, Data Engineering & AI
 
-📧 <pattanayak.hitesh03@gmail.com>
-📱 +91 9503955631
+📧 <[email redacted]>
+📱 [phone redacted]
 📍 Bhubaneswar, Odisha, India
 🔗 [GitHub](https://github.com/HiteshRepo) | [LinkedIn](https://www.linkedin.com/in/hitesh-pattanayak/)
 🌐 [Portfolio](https://hiteshpattanayak.com/)

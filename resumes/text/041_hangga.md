@@ -3,7 +3,6 @@
 Greater Yogyakarta, Indonesia
 🔗 [LinkedIn](https://www.linkedin.com/in/hanggaajisayekti) | [Portfolio](https://hangga.web.id) | [Blog](https://hangga.github.io/blog)
 
-
 Writings:
 [Baeldung](https://www.baeldung.com/author/hanggaajisayekti) | [CircleCI Blog](https://circleci.com/blog/author/hangga-aji-sayekti/) | [LinuxHandbook](https://linuxhandbook.com/author/hangga/)
 

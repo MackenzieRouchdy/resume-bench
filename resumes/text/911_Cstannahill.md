@@ -1,6 +1,6 @@
 # Christian Tannahill
 
-Full Stack Software Engineer | Illinois, USA | [christiantannahill2@gmail.com](mailto:christiantannahill2@gmail.com) | [github.com/Cstannahill](https://github.com/Cstannahill) | [linkedin.com/in/christian-tannahill](https://linkedin.com/in/christian-tannahill) | [cstannahill-software-dev](https://cstannahill-software-dev.vercel.app/en)
+Full Stack Software Engineer | Illinois, USA | [github.com/Cstannahill](https://github.com/Cstannahill) | [linkedin.com/in/christian-tannahill](https://linkedin.com/in/christian-tannahill) | [cstannahill-software-dev](https://cstannahill-software-dev.vercel.app/en)
 
 ## Summary
 

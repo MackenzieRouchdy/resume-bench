@@ -1,6 +1,6 @@
 # Shaiq Iqbal
 
-your-email@gmail.com | +912222333000 | [LinkedIn](https://www.linkedin.com/in/shaiqkar/)
+[LinkedIn](https://www.linkedin.com/in/shaiqkar/)
 
 ## Education
 

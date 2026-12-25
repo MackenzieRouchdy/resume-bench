@@ -2,7 +2,6 @@
 
 Software and Hardware
 
-
 ## Career Profile
 
 - Recent Electrical Engineer graduate with honors distinction.
@@ -13,12 +12,10 @@ Software and Hardware
 
 ## Contact
 
-- nathan@genetzky.us
 - academic.genetzky.us
 - linkedin.com/in/genetzky
 - github.com/NGenetzky
 - @NGenetzky
-
 
 ## Education
 
@@ -66,26 +63,17 @@ creating, updating, and using RRDs (Round Robin Databases).
 
 Classroom Technology Services at SDSU (08.2013 - 05.2016)
 
-
-
 ### Research Assistant
 
 EECS Department at SDSU (03.2013 - 05.2016)
-
-
 
 ### Software Developer Resident
 
 Subcontractor for Earth Resources Observation Systems (06.2015 - 12.2015)
 
-
-
 ### Sputtering System Lab Technician
 
 NASCENTechnology (09.2014 - 02.2015)
-
-
-
 
 ## Projects
 
@@ -109,7 +97,6 @@ NASCENTechnology (09.2014 - 02.2015)
 - Firmware for micro controllers sold by particle.io for use with wifi or cellular cloud devices.
 - http://academic.genetzky.us/project/particle-projects/
 
-
 ## Skills & Proficiency
 
 - Yocto (Build System, Embedded Distro, BSP Support) (70%)
@@ -119,7 +106,6 @@ NASCENTechnology (09.2014 - 02.2015)
 - Python Middleware (45%)
 - FPGA Development (SW Interface, Reusable Verilog, Automated Builds) (30%)
 
-
 ## Lauguages
 
 - Cpp (~5 years)
@@ -128,7 +114,6 @@ NASCENTechnology (09.2014 - 02.2015)
 - C (~2 year)
 - Verilog (~2 years)
 - Java for Android (~1 year)
-
 
 ## Interests
 

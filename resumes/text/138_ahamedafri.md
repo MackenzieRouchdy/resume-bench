@@ -2,7 +2,7 @@
 
 **Associate Software Engineer**
 
-[ahamedafricontact@gmail.com](mailto:ahamedafricontact@gmail.com) | Western Province, Sri Lanka, LK
+Western Province, Sri Lanka, LK
 
 - **GitHub**: [Yaseer Ahamed Afri](https://github.com/ahamedafri)
 - **LinkedIn**: [Yaseer Ahamed Afri](https://www.linkedin.com/in/ahamedafri/)

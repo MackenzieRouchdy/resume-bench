@@ -1,8 +1,8 @@
 # **SAMI ALZEIN**
 
-📍 Herriedener Str. 90, 90449 Nuremberg
-📧 **Email**: [sami.alzein@hotmail.com](mailto:sami.alzein@hotmail.com)
-📞 **Phone**: +49 (0) 177 4737348
+📍  Nuremberg
+📧 **Email**:
+📞 **Phone**:
 
 ---
 
@@ -25,10 +25,8 @@
 
 | Field                   | Details                                                   |
 | ----------------------- | --------------------------------------------------------- |
-| **Address**             | Herriedener Str. 90, 90449 Nuremberg                      |
-| **Phone**               | 0177 / 4737348                                            |
-| **Email**               | [sami.alzein@t-online.de](mailto:sami.alzein@t-online.de) |
-| **Date/Place of Birth** | 01 September 1997 / Homs                                  |
+ | Nuremberg                      |
+| **Date/Place of Birth** |  / Homs                                  |
 | **Marital Status**      | Single                                                    |
 | **Nationality**         | German                                                    |
 

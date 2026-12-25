@@ -1,7 +1,7 @@
 # Iris Li
 ### Contact
-Email irismanli@yahoo.com<br>
-Phone (408) 569-9763<br>
+Email [email redacted]<br>
+Phone [phone redacted]<br>
 <a href="https://jamespwagner.github.io/IrisLi_Samples" target="_blank">eLearning, Tutorials, and Video Samples</a><br>
 <a href="https://jamespwagner.github.io/Iris_Li_resume.docx">Resume in Word format</a>
 

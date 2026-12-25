@@ -1,6 +1,6 @@
 # Luca Domeniconi
 
-[luca24ever@gmail.com](mailto:luca24ever@gmail.com) | <https://liuktc.github.io/>
+<https://liuktc.github.io/>
 
 - **LinkedIn**: [LinkedIn](https://www.linkedin.com/in/lucadomeniconi01/)
 - **GitHub**: [liuktc](https://github.com/liuktc)

@@ -2,8 +2,8 @@
 
 LinkedIn: https://linkedin.com/in/olivmath  
 GitHub: https://github.com/olivmath  
-Email: olivmath@protonmail.com  
-Phone: +55 48 99901-3089  
+Email: [email redacted]  
+Phone: "[redacted]"  
 
 ---
 

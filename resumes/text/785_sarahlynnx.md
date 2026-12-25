@@ -1,6 +1,6 @@
 # SARAH OLSON
 **Software Developer**
-Seattle, WA | 701.331.4416 | saraholsonx@gmail.com
+Seattle, WA
 lynnx.dev | github.com/sarahlynnx
 
 ---

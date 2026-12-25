@@ -2,7 +2,7 @@
 
 **Software Engineer - frontend-heavy web and mobile, 5+ years**
 
-[bbilgin.erdem@gmail.com](mailto:bbilgin.erdem@gmail.com) | +90 545 932 4879 | <https://behzatbilginerdem.com>
+<https://behzatbilginerdem.com>
 
 - **LinkedIn**: [bbilginerdem](https://www.linkedin.com/in/bbilginerdem)
 - **GitHub**: [bbilginerdem](https://github.com/bbilginerdem)

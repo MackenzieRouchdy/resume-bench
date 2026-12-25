@@ -1,6 +1,6 @@
 # Madeline Mathis
 
-📞 +1 801-473-8343 | 📧 madelinemathis79@gmail.com | [LinkedIn](https://www.linkedin.com/in/madeline-mary-mathis)
+📞 [phone redacted] | 📧 [email redacted] | [LinkedIn](https://www.linkedin.com/in/madeline-mary-mathis)
 
 ---
 

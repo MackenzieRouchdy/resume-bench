@@ -1,6 +1,6 @@
 # Joseph Chuquipiondo Robles
 
-Lima, Peru | [petter.chuquipiondo@uni.pe](mailto:petter.chuquipiondo@uni.pe) | +51 955 329 623
+Lima, Peru
 
 - **LinkedIn**: joseph-chuquipiondo-robles-230733256
 - **GitHub**: JosephRobles23

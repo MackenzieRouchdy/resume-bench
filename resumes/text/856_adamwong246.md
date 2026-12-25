@@ -1,6 +1,6 @@
 # Adam Wong
 
-Portland, OR | 971-207-1376 | [adamwong246@gmail.com](mailto:adamwong246@gmail.com) | [LinkedIn](https://www.linkedin.com/in/adam-wong-4634421b) | [GitHub](http://github.com/adamwong246)
+Portland, OR | [LinkedIn](https://www.linkedin.com/in/adam-wong-4634421b) | [GitHub](http://github.com/adamwong246)
 
 ## Summary
 

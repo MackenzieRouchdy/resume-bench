@@ -1,6 +1,6 @@
 # Thuan Doan
 
-(+84)902727231 | doanvuthuan@gmail.com | [LinkedIn](https://www.linkedin.com/in/doan-thuan-16ab1a61/) | [Profile](https://doanthuan.github.io)
+[phone redacted] | [email redacted] | [LinkedIn](https://www.linkedin.com/in/doan-thuan-16ab1a61/) | [Profile](https://doanthuan.github.io)
 
 ---
 

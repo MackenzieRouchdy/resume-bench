@@ -1,6 +1,6 @@
 <h1 align="center" > <bold> Aarush Goyal </bold> </h1>
 
- <p align="center"> +91 877 966 2139 | <a href="mailto:aarush.work@icloud.com">aarush.work@icloud.com</a> | <a href="https://www.linkedin.com/in/aarush-goyal/">linkedin</a> | <a href="https://github.com/Aarush-Goyal">github</a> </p>
+ <p align="center"> [phone redacted] | <a href="mailto:[email redacted]">[email redacted]</a> | <a href="https://www.linkedin.com/in/aarush-goyal/">linkedin</a> | <a href="https://github.com/Aarush-Goyal">github</a> </p>
 
 ---
 

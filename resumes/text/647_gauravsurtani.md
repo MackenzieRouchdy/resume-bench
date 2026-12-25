@@ -1,15 +1,13 @@
 # Gaurav Surtani
 AI Engineer, Product Builder
 
-San Francisco Bay Area | [gaurav.surtani.tech@gmail.com](mailto:gaurav.surtani.tech@gmail.com) | [gauravsurtani.github.io](https://gauravsurtani.github.io) | [linkedin.com/in/gaurav-surtani](https://linkedin.com/in/gaurav-surtani) | [github.com/gauravsurtani](https://github.com/gauravsurtani)
-
+San Francisco Bay Area | [gauravsurtani.github.io](https://gauravsurtani.github.io) | [linkedin.com/in/gaurav-surtani](https://linkedin.com/in/gaurav-surtani) | [github.com/gauravsurtani](https://github.com/gauravsurtani)
 
 ## Summary
 
 AI engineer with eight years in full-stack, data and ML engineering, building LLM applications. Currently the founding and sole engineer on DeepLearning.AI's three AI recruiting products.
 
 ## Experience
-
 
 ### DeepLearning.AI — Founding AI Engineer
 *Sep 2025 – Present | San Francisco Bay Area*

@@ -1,6 +1,6 @@
 # Matthew Altus
 
-Melrose Park, South Australia | [matt@altus.id.au](mailto:matt@altus.id.au) | tel:+61-408-644-469
+Melrose Park, South Australia
 
 - **LinkedIn**: matthew-altus-9769b6259
 - **GitHub**: mattaltus

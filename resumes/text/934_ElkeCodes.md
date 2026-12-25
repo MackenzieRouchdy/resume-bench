@@ -1,6 +1,6 @@
 # Elke Heymans
 
-Senior Fullstack Developer | Lokeren, Belgium | (+32) 495 42 78 19 | [el.heymans@gmail.com](mailto:el.heymans@gmail.com) | [GitHub](https://github.com/ElkeCodes) | [elkecodes.dev](https://elkecodes.dev)
+Senior Fullstack Developer | Lokeren, Belgium | [GitHub](https://github.com/ElkeCodes) | [elkecodes.dev](https://elkecodes.dev)
 
 ## Summary
 

@@ -1,6 +1,6 @@
 # Nikolay Nemshilov
 
-nemshilov@gmail.com | [GitHub/MadRabbit](https://github.com/MadRabbit) | [@nemshilov](https://twitter.com/nemshilov) | [LinkedIn](https://au.linkedin.com/pub/nikolay-nemshilov/14/78b/78)
+[GitHub/MadRabbit](https://github.com/MadRabbit) | [@nemshilov](https://twitter.com/nemshilov) | [LinkedIn](https://au.linkedin.com/pub/nikolay-nemshilov/14/78b/78)
 
 ## Summary
 

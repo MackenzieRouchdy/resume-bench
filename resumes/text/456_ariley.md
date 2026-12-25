@@ -1,6 +1,6 @@
 # Agnes B. Riley
 
-Sacramento, CA | [ariley@gmail.com](mailto:ariley@gmail.com) | +1 917 660 7221 | <https://www.credly.com/users/agnes-riley>
+Sacramento, CA | <https://www.credly.com/users/agnes-riley>
 
 - **LinkedIn**: agnesriley
 

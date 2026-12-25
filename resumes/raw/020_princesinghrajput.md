@@ -10,7 +10,7 @@ of ⁨2⁩
 
 
 Prince Kumar
- +91-8292222569 | # psr8084@gmail.com | ï LinkedIn | § GitHub |  Porfolio
+ [phone redacted] | # [email redacted] | ï LinkedIn | § GitHub |  Porfolio
 Mohali, Punjab, India
 Professional Experience 3+ Years Experience
 Software Engineer (Team Lead) Aug 2025 – Present

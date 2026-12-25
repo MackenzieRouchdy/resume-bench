@@ -1,6 +1,6 @@
 # Sofia Biurganovskaia
 
-Berlin, Germany | [biurganovskaia@gmail.com](mailto:biurganovskaia@gmail.com) | tel:+4915259003023
+Berlin, Germany
 
 - **GitHub**: SonyaBurg
 - **LinkedIn**: sofia-biurganovskaia

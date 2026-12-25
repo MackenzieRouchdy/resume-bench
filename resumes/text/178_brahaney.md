@@ -2,7 +2,7 @@
 
 **Senior Quality/DevOps Engineer**
 
-[daniel@brahaney.io](mailto:daniel@brahaney.io) | 603.674.3635 | US
+US
 
 - **LinkedIn**: [brahaney](https://www.linkedin.com/in/brahaney/)
 - **GitHub**: [brahaney](https://github.com/brahaney)

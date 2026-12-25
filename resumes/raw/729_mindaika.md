@@ -1,6 +1,6 @@
 # RANDALL SEWELL
 
-+1 (917) 620-9366 | [randallsewell@fastmail.com](mailto:randallsewell@fastmail.com) | Portland, OR | [github.com/mindaika](https://github.com/mindaika)
++1 [phone redacted] | [[email redacted]](mailto:[email redacted]) | Portland, OR | [github.com/mindaika](https://github.com/mindaika)
 
 ---
 

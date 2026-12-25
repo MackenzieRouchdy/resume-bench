@@ -2,8 +2,6 @@
 ## Full Stack Developer Junior | HTML | JavaScript | PHP | MySQL | React | Next.js | Tailwind CSS
 
 **Location:** São Paulo, Brazil  
-**Email:** thiagolaranjeiramaciel@hotmail.com  
-**Phone:** +55 11 98513-8727  
 **LinkedIn:** [linkedin.com/in/thiagolmaciel](https://www.linkedin.com/in/thiagolmaciel)
 
 ---

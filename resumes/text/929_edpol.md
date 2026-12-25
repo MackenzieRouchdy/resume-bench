@@ -1,6 +1,6 @@
 # Edward Pol
 
-Software Engineer | Hollywood, FL | edpol03@gmail.com | 305-215-5503 | [linkedin.com/in/EdwardPol](https://linkedin.com/in/EdwardPol)
+Software Engineer | Hollywood, FL | [linkedin.com/in/EdwardPol](https://linkedin.com/in/EdwardPol)
 
 ## Highlights
 

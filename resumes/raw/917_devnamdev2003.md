@@ -1,7 +1,7 @@
 # Personal Information:
 
 - **Full Name:** Dev Namdev
-- **Email:** devnamdevcse@gmail.com
+- **Email:** [email redacted]
 - **LinkedIn:** [LinkedIn Profile](https://www.linkedin.com/in/devnamdev/)
 - **GitHub:** [GitHub Profile](https://github.com/devnamdev2003)
 

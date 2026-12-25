@@ -2,10 +2,8 @@
 
 **Software Developer**
 
-[ankit.mishra@outlook.in](mailto:ankit.mishra@outlook.in) | +47 93929574 | Oslo, NO
+Oslo, NO
 
-- **email**: mailto:ankit.mishra@outlook.in
-- **phone**: tel:+4793929574
 - **Github**: [https://github.com/mishra-ankit](https://github.com/mishra-ankit)
 - **Stackoverflow**: [https://stackoverflow.com/users/1150183/ankit](https://stackoverflow.com/users/1150183/ankit)
 - **Linkedin**: [https://www.linkedin.com/in/amishra13](https://www.linkedin.com/in/amishra13)

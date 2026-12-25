@@ -2,7 +2,7 @@
 
 Full Stack Developer | Data Analytics Engineer
 
-Kallakurichi, Tamil Nadu | +91 6369491502 | vijai1718@gmail.com | [linkedin.com/in/vijai-t](https://linkedin.com/in/vijai-t) | [github.com/Vijaivj17](https://github.com/Vijaivj17) | [leetcode.com/u/vijia17](https://leetcode.com/u/vijia17)
+Kallakurichi, Tamil Nadu | [linkedin.com/in/vijai-t](https://linkedin.com/in/vijai-t) | [github.com/Vijaivj17](https://github.com/Vijaivj17) | [leetcode.com/u/vijia17](https://leetcode.com/u/vijia17)
 
 ## Professional Summary
 

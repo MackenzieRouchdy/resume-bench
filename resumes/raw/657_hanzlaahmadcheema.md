@@ -1,6 +1,6 @@
 # HANZLA AHMAD
 **Full-Stack & Systems Software Engineer**  
-Lahore, Pakistan | +92 326 6900001 | hello@hanzlaahmad.com  
+Lahore, Pakistan | [phone redacted] | [email redacted]  
 [Portfolio: hanzlaahmad.com](https://hanzlaahmad.com) | [LinkedIn: linkedin.com/in/hanzlaahmadcheema](https://linkedin.com/in/hanzlaahmadcheema) | [GitHub: github.com/hanzlaahmadcheema](https://github.com/hanzlaahmadcheema)
 
 ---

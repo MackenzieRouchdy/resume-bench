@@ -1,7 +1,7 @@
 # Chandan's CV
 
-- Phone: +91 76766 54906
-- Email: [chandancvp08@gmail.com](mailto:chandancvp08@gmail.com)
+- Phone: "[redacted]"
+- Email: [[email redacted]](mailto:[email redacted])
 - Location: Bangalore, India
 - Website: [iamchandan.vercel.app](https://iamchandan.vercel.app/)
 - LinkedIn: [chandan-cv-3320441b4](https://linkedin.com/in/chandan-cv-3320441b4)

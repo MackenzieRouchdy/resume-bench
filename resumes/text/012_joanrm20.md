@@ -2,7 +2,7 @@
 
 **Staff Software Engineer**
 
-[jo.chicho@gmail.com](mailto:jo.chicho@gmail.com) | <https://joanrm20.me> | Amsterdam, NL
+<https://joanrm20.me> | Amsterdam, NL
 
 - **LinkedIn**: [joanrm20](https://www.linkedin.com/in/joanrm20)
 - **Github**: [joanrm20](https://github.com/joanrm20)

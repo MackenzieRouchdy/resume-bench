@@ -2,7 +2,7 @@
 
 **Senior Backend Engineer | TypeScript • Node.js**
 
-[poschuler@gmail.com](mailto:poschuler@gmail.com) | <https://poschuler.com> | Lima, Peru, PE
+<https://poschuler.com> | Lima, Peru, PE
 
 - **GitHub**: [poschuler](https://github.com/poschuler)
 - **LinkedIn**: [poschuler](https://www.linkedin.com/in/poschuler/)

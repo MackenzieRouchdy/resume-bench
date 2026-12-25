@@ -2,7 +2,7 @@
 
 **Cybersecurity Engineer & DevOps Specialist**
 
-[pcleegood@gmail.com](mailto:pcleegood@gmail.com) | 0909258032 | <https://next-js-portfolio-pi-ten.vercel.app/> | Taipei, Asia, TW
+<https://next-js-portfolio-pi-ten.vercel.app/> | Taipei, Asia, TW
 
 - **GitHub**: [dennislee928](https://github.com/dennislee928)
 - **LinkedIn**: [pei-chen-lee](https://www.linkedin.com/in/pei-chen-lee-4a3a352a2/)

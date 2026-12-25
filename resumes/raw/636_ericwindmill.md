@@ -1,8 +1,8 @@
 ERIC WINDMILL 
 
-eric@ericwindmill.com
+[email redacted]
 
-502-608-2287
+[phone redacted]
 
 > NOTE: thes should be links
 

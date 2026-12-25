@@ -2,7 +2,7 @@
 
 **Associate Consultant (Java Full Stack Developer) @ Infosys**
 
-[azhagu.swe@gmail.com](mailto:azhagu.swe@gmail.com) | <https://azhag-aie.github.io> | Chennai, Tamil Nadu, IN
+<https://azhag-aie.github.io> | Chennai, Tamil Nadu, IN
 
 - **LinkedIn**: [azhagu-swe](https://www.linkedin.com/in/azhagu-swe/)
 - **GitHub**: [azhag-aie](https://github.com/azhag-aie)

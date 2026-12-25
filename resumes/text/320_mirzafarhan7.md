@@ -2,7 +2,7 @@
 
 **Ph.D. Student**
 
-[mfarhan@udel.edu](mailto:mfarhan@udel.edu) | <https://mirzafarhan7.github.io> | Newark, Delaware, US
+<https://mirzafarhan7.github.io> | Newark, Delaware, US
 
 - **LinkedIn**: [mirzafarhanbintarek](https://www.linkedin.com/in/mirzafarhanbintarek/)
 

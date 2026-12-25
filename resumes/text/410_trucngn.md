@@ -2,7 +2,7 @@
 
 **DevOps Engineer**
 
-[truc.ngn@gmail.com](mailto:truc.ngn@gmail.com) | <https://trucngn.github.io/resume> | Grenoble, France
+<https://trucngn.github.io/resume> | Grenoble, France
 
 - **Linkedin**: [trucngn](https://www.linkedin.com/in/trucngn/)
 - **Github**: [@trucngn](https://github.com/trucngn)

@@ -4,9 +4,9 @@
 > height="0.1388888888888889in"}*Front-End Software Engineer*
 >
 > ![](media/image4.png){width="0.1388888888888889in"
-> height="0.1388888888888889in"}bryan.guner\@gmail.com
+> height="0.1388888888888889in"}[email redacted]
 >
-> *551-254-5505*
+> *[phone redacted]*
 >
 > https://goofy-euclid-1cd736.netlify.app
 >

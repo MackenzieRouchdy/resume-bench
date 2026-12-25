@@ -2,7 +2,7 @@
 
 **Frontend Developer**
 
-[Juancmm88@gmail.com](mailto:Juancmm88@gmail.com) | +56 9 45766111 | juancamm01.netlify.app | Santiago, Region Metropolitana, CL
+juancamm01.netlify.app | Santiago, Region Metropolitana, CL
 
 - **LinkedIn**: [Juancmm01](https://www.linkedin.com/in/juancmm01/)
 - **X**: [Juancmm01](https://x.com/Juancmm01)

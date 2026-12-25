@@ -2,7 +2,7 @@
 
 **Full Stack Developer**
 
-[fgriberi@gmail.com](mailto:fgriberi@gmail.com) | General Deheza, Cordoba, Arg
+General Deheza, Cordoba, Arg
 
 - **Linkedin**: fgriberi
 - **Github**: fgriberi
@@ -30,9 +30,9 @@ I have worked for Arris as a member of WHS Core Team. I was responsible for main
 
 ### Freelance Software Developer (2014-11-01 – Present)
 
-- {'title': 'ULearn', 'description': 'I worked hourly in this startup as a developer. Ulearn is a platform to take courses online. Technologies: MEAN.io stack, javascript, git, bitbucket and bugheard. Reference: facundomartinmunoz@gmail.com.', 'link': 'http://www.ulearn.pe'}
-- {'title': 'Sivasdescalzo', 'description': 'I worked on this project for Koodu Software as a developer. I integrated this application with MRW platform using web services. Technologies: java, openbravo ERP, bitbucket and mercurial. Referece: salvador.zapata@gmail.com', 'link': 'http://www.sivasdescalzo.es/'}
-- {'title': 'Retails POS', 'description': 'I worked on this project for Koodu Software as a developer. I fixed some issues and bugs. Technologies: java, javascript, openbravo, bitbucket and mercurial. Referece: salvador.zapata@gmail.com', 'link': ''}
+- {'title': 'ULearn', 'description': 'I worked hourly in this startup as a developer. Ulearn is a platform to take courses online. Technologies: MEAN.io stack, javascript, git, bitbucket and bugheard. Reference: .', 'link': 'http://www.ulearn.pe'}
+- {'title': 'Sivasdescalzo', 'description': 'I worked on this project for Koodu Software as a developer. I integrated this application with MRW platform using web services. Technologies: java, openbravo ERP, bitbucket and mercurial. Referece: , 'link': 'http://www.sivasdescalzo.es/'}
+- {'title': 'Retails POS', 'description': 'I worked on this project for Koodu Software as a developer. I fixed some issues and bugs. Technologies: java, javascript, openbravo, bitbucket and mercurial. Referece: , 'link': ''}
 - {'title': 'MSS-Report', 'description': 'I participated in the development of this private project not only as a developer but also as TL and SM. MSS-Report is a web platform that manages and synchronizes the information of specific accounts of Amazon and Channel Advisor using their respective APIs. Technologies: MySQL, JS, HTML5, CSS3, Bootstrap, Spring, Maven, JEE, Amazon, Amazon Marketplace Web Service, ChannelAdvisor, JUnit, Scrum, Jmeter, SOAP, Bitbucket.', 'link': 'http://mss-reports.com:8080'}
 - {'title': 'SDCA', 'description': 'I developed the first part of this project. SDCA is a web system that allows the management of a large flow of information relating to the contingency of boats. It uses web services to communicate with other systems and integrates with SAP. Technologies: JEE, spring, SOAP, SAP PI, JS, Boostrap, HTML5, CSS3, JUnit, SQL Server, Jira, Bitbucket, scrum', 'link': ''}
 
@@ -64,7 +64,7 @@ I worked for four months on maintenance and development of administrative system
 
 ### Administrative Software Development — Freelance (2011-05-01 – 2011-08-31)
 
-I designed and completely developed a software based system for keeping track of stock, supplies and printing receipts for a small local company called Comunicaciones Móviles, Agente Oficial de Personal. San Martín y Esq. Constitución. Tel: (0358)-(154015409). Río Cuarto, Córdoba.
+I designed and completely developed a software based system for keeping track of stock, supplies and printing receipts for a small local company called Comunicaciones Móviles, Agente Oficial de Personal. San Martín y Esq. Constitución. Tel: ). Río Cuarto, Córdoba.
 
 ## Education
 

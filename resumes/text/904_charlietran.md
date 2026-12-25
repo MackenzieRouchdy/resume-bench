@@ -1,7 +1,5 @@
 # Charlie Tran
 
-(858) 829-2148 | [hi@charlietran.com](mailto:hi@charlietran.com)
-
 ## Summary
 
 **Engineering lead and full stack developer**

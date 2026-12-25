@@ -1,6 +1,6 @@
 # Sandeep Nambiar
 
-Senior Software Engineer | [contact@sandeepnambiar.com](mailto:contact@sandeepnambiar.com) | [website](https://www.sandeepnambiar.com) | [github](https://www.github.com/gamedolphin) | [youtube](https://www.youtube.com/@_sandeepnambiar) | [linkedin](https://www.linkedin.com/in/nambiarsandeep)
+Senior Software Engineer | [website](https://www.sandeepnambiar.com) | [github](https://www.github.com/gamedolphin) | [youtube](https://www.youtube.com/@_sandeepnambiar) | [linkedin](https://www.linkedin.com/in/nambiarsandeep)
 
 ## Skills
 

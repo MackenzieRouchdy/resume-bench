@@ -1,6 +1,6 @@
 # Suganeshwara Anand
 
-Sterling Heights, MI | (248) 525-8543 | sugianand89@gmail.com | LinkedIn | GitHub | Portfolio
+Sterling Heights, MI | LinkedIn | GitHub | Portfolio
 
 ## Education
 

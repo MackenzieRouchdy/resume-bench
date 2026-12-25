@@ -1,6 +1,4 @@
 # Noah Williams
-- Email: noah.williams@example.dev
-- Phone: +44 11 111 11111
 
 ## Profile
 Noah Williams is a seasoned and adaptable Software Engineering Leader with a robust 18-year tenure in the technology industry. His experience spans across software development, process innovation, UX design, and database management. He is proficient in a variety of programming languages such as Ruby, Python, JavaScript, TypeScript, CSS, HTML, and Elixir. His ability to quickly learn and adapt to new technologies has been demonstrated by his rapid mastery of diverse programming languages and his readiness to embrace WordPress. 

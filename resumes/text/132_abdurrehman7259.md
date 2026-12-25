@@ -2,7 +2,7 @@
 
 **Full Stack Developer · Agentic AI Workflows**
 
-[donabdurrehman12@gmail.com](mailto:donabdurrehman12@gmail.com) | Karachi
+Karachi
 
 - **LinkedIn**: [Abdur Rehman Khan](https://www.linkedin.com/in/abdur-rehman-khan-4b4baa328/)
 - **GitHub**: [abdurrehman7259](https://github.com/abdurrehman7259)

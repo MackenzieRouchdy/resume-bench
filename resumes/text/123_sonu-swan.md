@@ -2,7 +2,7 @@
 
 Full-Stack Developer
 
-Rawatbhata, Rajasthan, India | +91-9511315100 | sonupaswan9511@gmail.com | LinkedIn | GitHub
+Rawatbhata, Rajasthan, India | LinkedIn | GitHub
 
 ## Professional Summary
 

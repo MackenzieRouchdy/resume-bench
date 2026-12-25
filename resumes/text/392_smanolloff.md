@@ -2,7 +2,7 @@
 
 **Software & ML Engineer**
 
-[s.manolloff@gmail.com](mailto:s.manolloff@gmail.com) | <https://smanolloff.github.io>
+<https://smanolloff.github.io>
 
 - **LinkedIn**: [simeon-manolov-08a21781](https://www.linkedin.com/in/simeon-manolov-08a21781)
 - **GitHub**: [smanolloff](https://github.com/smanolloff)

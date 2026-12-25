@@ -1,6 +1,6 @@
 # Carlos Filoteo
 
-[c.filoteo12@gmail.com](mailto:c.filoteo12@gmail.com) | [LinkedIn](https://linkedin.com/in/carlosfiloteo) | [GitHub](https://github.com/filoxo)
+[LinkedIn](https://linkedin.com/in/carlosfiloteo) | [GitHub](https://github.com/filoxo)
 
 ## Experience
 

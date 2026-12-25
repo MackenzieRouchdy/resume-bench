@@ -1,6 +1,6 @@
 # Iris Li
 
-irismanli@yahoo.com | (408) 569-9763 | [eLearning, Tutorials, and Video Samples](https://jamespwagner.github.io/IrisLi_Samples) | [Resume in Word format](https://jamespwagner.github.io/Iris_Li_resume.docx)
+[eLearning, Tutorials, and Video Samples](https://jamespwagner.github.io/IrisLi_Samples) | [Resume in Word format](https://jamespwagner.github.io/Iris_Li_resume.docx)
 
 ## Summary
 

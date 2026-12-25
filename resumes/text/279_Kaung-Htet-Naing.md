@@ -2,7 +2,7 @@
 
 **Frontend Developer**
 
-[11kaungkaung99@gmail.com](mailto:11kaungkaung99@gmail.com) | +66 80 557 3473 | Chiang Mai, Thailand, TH
+Chiang Mai, Thailand, TH
 
 - **GitHub**: [Kaung-Htet-Naing](https://github.com/Kaung-Htet-Naing)
 - **LinkedIn**: [kaung-htet-naing-7b252](https://www.linkedin.com/in/kaung-htet-naing-7b252)

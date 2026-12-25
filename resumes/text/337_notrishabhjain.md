@@ -2,7 +2,7 @@
 
 **Applied AI Project Manager**
 
-[rishabh.jain@outlook.in](mailto:rishabh.jain@outlook.in) | <https://notrishabhjain.github.io/> | New Delhi, Delhi, IN
+<https://notrishabhjain.github.io/> | New Delhi, Delhi, IN
 
 - **LinkedIn**: [notrishabhjain](https://www.linkedin.com/in/notrishabhjain/)
 - **GitHub**: [notrishabhjain](https://github.com/notrishabhjain)

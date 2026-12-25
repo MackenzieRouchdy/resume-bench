@@ -1,6 +1,6 @@
 # Danaid Sinani
 
-danaidsinani01@gmail.com | (917) 972-4855 | linkedin.com/in/mrsinani/ | github.com/mrsinani | danaidsinani.com
+[email redacted] | [phone redacted] | linkedin.com/in/mrsinani/ | github.com/mrsinani | danaidsinani.com
 **EXPERIENCE
 Software Engineer Intern** | Civera Jan 2026 – Present
 ● Engineered a natural-language-to-SQL analytics platform enabling non-technical users to query millions of Massachusetts

@@ -2,8 +2,6 @@
 
 **Junior Software Engineer · Python · Backend · DevOps · Security**
 
-* **Phone:** +8801316014105
-* **Email:** [myself.walid@gmail.com](mailto:myself.walid@gmail.com)
 * **Location:** Mirpur 10, Dhaka – 1205
 * **Profiles:** [LinkedIn](https://www.linkedin.com/in/shrekbytes) | [GitHub](https://github.com/shrekbytes) | [Portfolio Website](https://shrekbytes.me)
 
@@ -138,7 +136,6 @@ Delivered and maintained 12+ end-to-end projects with 4,000+ combined downloads,
 
 * **Bug Bounty — $600+ in Earnings** (*HackerOne & Bugcrowd*) | **2022 – Present**
 * Discovered and responsibly disclosed multiple OWASP Top 10 vulnerabilities across HackerOne and Bugcrowd.
-
 
 * **Merit-based Scholarship — SSC** (*Board of Education, Bangladesh*) | **2019**
 * **Merit-based Talent Pool Scholarship — PSC** (*Board of Education, Bangladesh*) | **2013**

@@ -2,8 +2,8 @@
   "basics": {
     "name": "Ankit Mishra",
     "label": "Software Developer",
-    "email": "ankit.mishra@outlook.in",
-    "phone": "+47 93929574",
+    "email": "[email redacted]",
+    "phone": "[redacted]",
     "summary": "A programmer with 7+ years experience developing applications from frontend to backend, working primarily with frontend technologies. I enjoy building interesting products, with emphasis on good engineering principles and clean code.",
     "points": [
       "Proficient in creating responsive UI/UX design, aligned with latest standards and accessibility at its core",
@@ -19,13 +19,13 @@
     "profiles": [
       {
         "network": "email",
-        "username": "ankit.mishra@outlook.in",
-        "url": "mailto:ankit.mishra@outlook.in"
+        "username": "[email redacted]",
+        "url": "mailto:[email redacted]"
       },
       {
         "network": "phone",
-        "username": "+47 93929574",
-        "url": "tel:+4793929574"
+        "username": "[phone redacted]",
+        "url": "tel:[phone redacted]"
       },
       {
         "network": "Github",

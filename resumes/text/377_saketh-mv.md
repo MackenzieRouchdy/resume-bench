@@ -1,6 +1,6 @@
 # Sakethram Madhuvarasu
 
-[sakethmvsaketh@gmail.com](mailto:sakethmvsaketh@gmail.com) | (858)267-8170 | <https://saketh-mv.github.io> | Sausalito, California, US
+<https://saketh-mv.github.io> | Sausalito, California, US
 
 ## Summary
 

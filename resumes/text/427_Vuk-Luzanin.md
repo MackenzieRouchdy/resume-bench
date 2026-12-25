@@ -2,7 +2,7 @@
 
 **PhD Student and Researcher**
 
-[vluzanin@utexas.edu](mailto:vluzanin@utexas.edu) | +1 (512) 839-6717 | <https://vuk-luzanin.github.io> | Austin, TX, USA
+<https://vuk-luzanin.github.io> | Austin, TX, USA
 
 - **LinkedIn**: [https://www.linkedin.com/in/vuk-lu%C5%BEanin-735913244](https://www.linkedin.com/in/vuk-lu%C5%BEanin-735913244)
 - **GitHub**: [Vuk-Luzanin](https://github.com/Vuk-Luzanin)
