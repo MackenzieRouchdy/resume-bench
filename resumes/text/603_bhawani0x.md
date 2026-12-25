@@ -1,7 +1,5 @@
 # Bhawani Singh
-**Email:** [email redacted]  
 **GitHub:** [bhawani0x](https://github.com/bhawani0x)  
-**Mobile:** [phone redacted]  
 
 ## SUMMARY
 

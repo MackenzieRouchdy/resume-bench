@@ -1,8 +1,6 @@
 # Soham Himanshubhai Padia
 
 Boston, MA  
-[phone redacted]  
-[email redacted]  
 [soham-padia.github.io](https://soham-padia.github.io)  
 [linkedin.com/in/soham-padia](https://linkedin.com/in/soham-padia)  
 Visa: F-1 student (CPT-eligible for internships)

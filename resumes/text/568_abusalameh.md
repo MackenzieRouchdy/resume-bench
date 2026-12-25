@@ -3,9 +3,7 @@
 **Senior Software Engineer**
 
 📍 Palestine, Jenin  
-📞 [phone redacted] | [phone redacted]  
 🌐 [abusalameh.dev](https://abusalameh.dev)  
-✉️ [email redacted]  
 
 ---
 

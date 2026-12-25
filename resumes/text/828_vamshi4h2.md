@@ -1,10 +1,7 @@
 # Vamshi Konapuram
 
 ![ProfilePic](./ProfilePic.jpg)  
-[phone redacted]  
-[email redacted]  
-[address redacted], Baltimore, MD  
-
+Baltimore, MD
 
 Motivated and dedicated graduate student pursuing a Master’s degree in Data Science at UMBC, seeking a Grader opportunity to leverage academic knowledge and 1.5+ years of professional experience gained at Cognizant, to contribute effectively to students and professors.
 

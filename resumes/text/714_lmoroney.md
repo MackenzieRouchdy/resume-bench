@@ -1,7 +1,6 @@
 # Christopher Moroney
 
-Seattle, WA - [phone redacted] 
-[email redacted]
+Seattle, WA -
 
 [https://github.com/chrismoroney](https://github.com/chrismoroney) - [https://www.linkedin.com/in/christopher-moroney-36baa11a3/](https://www.linkedin.com/in/christopher-moroney-36baa11a3/)
 

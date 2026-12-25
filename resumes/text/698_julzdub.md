@@ -1,6 +1,6 @@
 # Julian Welge
 
-Spokane, WA | Open to remote, hybrid, or relocation | [[phone redacted]](tel:[phone redacted]) | [[email redacted]](mailto:[email redacted])
+Spokane, WA | Open to remote, hybrid, or relocation
 
 [LinkedIn](https://www.linkedin.com/in/julian-welge-193b44132) | [GitHub](https://github.com/julzdub) | [Portfolio](https://julzdub.github.io)
 

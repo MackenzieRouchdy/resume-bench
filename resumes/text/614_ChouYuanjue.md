@@ -2,7 +2,7 @@
 
 **Research & Engineering CV** · November 2026
 
-**Email:** [[email redacted]](mailto:[email redacted]) · **GitHub:** [ChouYuanjue](https://github.com/ChouYuanjue) · **ORCID:** [0009-0005-7611-3583](https://orcid.org/0009-0005-7611-3583)
+**GitHub:** [ChouYuanjue](https://github.com/ChouYuanjue) · **ORCID:** [0009-0005-7611-3583](https://orcid.org/0009-0005-7611-3583)
 
 ## Education
 ### Nanjing University

@@ -2,8 +2,6 @@
 
 Senior Software Engineer | Backend Systems, Data Engineering & AI
 
-📧 <[email redacted]>
-📱 [phone redacted]
 📍 Bhubaneswar, Odisha, India
 🔗 [GitHub](https://github.com/HiteshRepo) | [LinkedIn](https://www.linkedin.com/in/hitesh-pattanayak/)
 🌐 [Portfolio](https://hiteshpattanayak.com/)

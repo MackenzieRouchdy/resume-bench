@@ -1,7 +1,7 @@
 # Joe Svatek
 
 **Senior Angular Developer | Full-Stack Web Developer | Angular Specialist**\
-Austin, TX | [email redacted] | [github.com/sushi-a-gogo](https://github.com/sushi-a-gogo)
+Austin, TX | [github.com/sushi-a-gogo](https://github.com/sushi-a-gogo)
 
 ## Profile
 

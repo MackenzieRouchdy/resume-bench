@@ -1,6 +1,6 @@
 # Aarab Nishchal
 
-[phone redacted] | [[email redacted]](mailto:[email redacted]) | [aarab.me](https://aarab.me) | [LinkedIn](https://linkedin.com/in/aarab-nishchal) | [GitHub](https://github.com/aarabii)
+[aarab.me](https://aarab.me) | [LinkedIn](https://linkedin.com/in/aarab-nishchal) | [GitHub](https://github.com/aarabii)
 
 ## Technical Skills
 

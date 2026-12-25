@@ -1,10 +1,6 @@
 # Bassel El Mabsout 
 ## Software Developer
 
-> [[email redacted]](mailto:[email redacted])  
-> [phone redacted]
-
-
 > [PDF Output](resume.pdf)
 
 ------

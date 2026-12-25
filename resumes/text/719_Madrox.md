@@ -4,8 +4,6 @@
 
 Seattle, WA
 https://horn.gg
-[email redacted]
-[phone redacted]
 
 ---
 

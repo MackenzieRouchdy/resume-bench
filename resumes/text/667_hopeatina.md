@@ -1,6 +1,6 @@
 # Hope Atina
 
-Houston, TX · [email redacted] · [phone redacted]
+Houston, TX
 [GitHub](https://github.com/hopeatina) · [Portfolio](https://hopeatina.com) · [LinkedIn](https://linkedin.com/in/hopeatina) · [useorgx.com](https://useorgx.com)
 
 ## Summary

@@ -2,7 +2,7 @@
 
 **Full Stack Developer**
 
-Mayangone, Yangon, Myanmar | [email redacted] | [phone redacted]
+Mayangone, Yangon, Myanmar
 [Portfolio](https://yanmyoaung.vercel.app) | [GitHub](https://github.com/YanMyoAungg) | [LinkedIn](https://www.linkedin.com/in/yan-myo-aung-3111b830a/)
 
 ## Profile

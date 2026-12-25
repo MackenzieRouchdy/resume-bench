@@ -1,8 +1,6 @@
 # Simon Jodet
 **Developer and software architect** - 38 years old  
 Bordeaux, France  
-[[email redacted]](mailto:[email redacted]) — [phone redacted]
-
 
 ## Technical skills
   * JavaScript, ES 5 & 6 (expert) / VueJS 2.x (expert) / NodeJS (expert) / AngularJS 1.x (expert) / Angular (average)

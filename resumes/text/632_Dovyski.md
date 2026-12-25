@@ -10,7 +10,7 @@ Software Engineer and technical leader with 20+ years of experience building sof
 
 ## Contact
 
-Chapecó, Brazil · [[email redacted]](mailto:[email redacted]) · [[phone redacted]](tel:[phone redacted])
+Chapecó, Brazil
 
 [Website](https://fernandobevilacqua.com) · [GitHub](https://github.com/Dovyski) · [LinkedIn](https://linkedin.com/in/fernandobevilacqua) · [Google Scholar](https://scholar.google.se/citations?user=GOWYhzwAAAAJ&hl=en&oi=ao)
 

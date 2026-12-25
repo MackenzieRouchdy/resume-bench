@@ -2,7 +2,7 @@
 
 **Full-Stack Software Engineer | Node.js • React • TypeScript**
 
-Lagos, Nigeria | [phone redacted] | [[email redacted]](mailto:[email redacted])
+Lagos, Nigeria
 GitHub: github.com/horlartundhey
 
 ---

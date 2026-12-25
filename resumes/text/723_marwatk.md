@@ -1,6 +1,6 @@
 # Marcus Watkins - Software Engineer
 
-[email redacted] / github: [marwatk](https://github.com/marwatk/) / HN: [marwatk](https://news.ycombinator.com/user?id=marwatk)
+ / github: [marwatk](https://github.com/marwatk/) / HN: [marwatk](https://news.ycombinator.com/user?id=marwatk)
 
 ## [About Me](https://github.com/marwatk/about-me)
 

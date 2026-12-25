@@ -3,8 +3,6 @@
 ## Summary
 
 * Name: Xiaofan Hu
-* Email: [email redacted]
-* Phone: [phone redacted]
 * GitHub: https://github.com/bom-d-van
 * Blog: https://www.xhu.buzz/
 

@@ -1,6 +1,6 @@
 # Yogeash Nehra
 
-Auckland, NZ | [phone redacted] | [email redacted]  
+Auckland, NZ
 LinkedIn: https://linkedin.com/in/yogeash-nehra | GitHub: https://github.com/yogeash-nehra | Portfolio: https://yogeashnehra.com
 
 ## Profile

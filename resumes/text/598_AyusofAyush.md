@@ -3,8 +3,6 @@
 ## Contact Information
 
 - **Name:** John Developer
-- **Email:** <[email redacted]>
-- **Phone:** [phone redacted]
 - **Location:** San Francisco, CA
 - **LinkedIn:** linkedin.com/in/johndeveloper
 - **GitHub:** github.com/johndeveloper

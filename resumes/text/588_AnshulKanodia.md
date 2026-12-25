@@ -1,5 +1,5 @@
 # Anshul Kanodia
-**New Delhi, India** | [phone redacted] | [[email redacted]](mailto:[email redacted])
+**New Delhi, India**
 [Portfolio](https://anshulkanodia.vercel.app/) | [GitHub](https://github.com/AnshulKanodia) | [LinkedIn](https://www.linkedin.com/in/anshulkanodia/)
 
 ---

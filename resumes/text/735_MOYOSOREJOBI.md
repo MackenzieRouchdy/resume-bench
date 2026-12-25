@@ -1,6 +1,6 @@
 # Moyosore Ogunjobi
 Software Engineering Undergraduate | University of Calgary
-Calgary, AB | [phone redacted] | [email redacted] | linkedin.com/in/moyosore-ogunjobi-b187b8205 | github.com/MOYOSOREJOBI | moyosore.dev
+Calgary, AB | linkedin.com/in/moyosore-ogunjobi-b187b8205 | github.com/MOYOSOREJOBI | moyosore.dev
 
 ## Summary
 Software Engineering student with strong backend and systems depth. Built APIs, distributed services, and cloud-backed tooling with a focus on reliability, clean execution, and practical delivery. Experienced with Python, Java, AWS, and production software systems.

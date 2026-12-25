@@ -1,6 +1,6 @@
 # Mason Galusha
 
-[email redacted] | [phone redacted] | Raleigh, NC
+Raleigh, NC
 github.com/MLGalusha | linkedin.com/in/masonlgalusha | voicesthatremain.com
 
 ## Summary

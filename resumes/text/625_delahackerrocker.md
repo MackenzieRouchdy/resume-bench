@@ -2,7 +2,7 @@
 
 **Systems Designer · Software Developer · UX & Interactive Designer**
 
-Columbus, OH · [phone redacted] · [email redacted]  
+Columbus, OH
 [Portfolio](https://practitioner.digital) · [LinkedIn](https://www.linkedin.com/in/delahackerrocker/)
 
 ## Professional Summary

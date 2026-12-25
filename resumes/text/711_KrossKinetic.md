@@ -5,8 +5,8 @@ are stable evidence references; preserve them when expanding this document.
 
 AI Systems
 
-- [identity-02] Phone: [phone redacted]
-- [identity-03] Email: [email redacted]
+- [identity-02] Phone:
+- [identity-03] Email:
 - [identity-04] LinkedIn: https://www.linkedin.com/in/anshumaanvsingh
 - [identity-05] GitHub: https://github.com/KrossKinetic
 - [identity-06] Portfolio: https://krosskinetic.github.io

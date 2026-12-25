@@ -1,8 +1,6 @@
 # Nathan Espejo - Resume
 
 ## Contact
-- Phone: "[redacted]"
-- Email: [email redacted]
 - LinkedIn: linkedin.com/in/nathan-espejo
 - GitHub: github.com/HasNate618
 - Portfolio: nathanespejo.com

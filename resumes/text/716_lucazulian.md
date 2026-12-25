@@ -1,8 +1,6 @@
 # Luca Zulian — Staff Engineer
 
-- Phone: "[redacted]"
 - Location: Milan, Italy
-- Email: [email redacted]
 - LinkedIn: https://www.linkedin.com/in/zulianluca
 - GitHub: https://github.com/lucazulian
 - Last updated: November 2026

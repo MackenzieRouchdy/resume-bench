@@ -2,7 +2,7 @@
 
 ## SENIOR SOFTWARE ENGINEER
 
-Cochabamba, Bolivia | [email redacted] | [phone redacted] | LinkedIn
+Cochabamba, Bolivia | LinkedIn
 
 ## PROFILE
 

@@ -3,8 +3,6 @@
 
 > [buegling.com](http://buegling.com)
 > [github.com/neonichu](https://github.com/neonichu)
-> [[email redacted]](mailto:[email redacted])
-> [phone redacted]
 
 ------
 

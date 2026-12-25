@@ -73,7 +73,6 @@ Publishing house specialized in children's educational content. Hired as a QA te
 * **Game Prototyping:** Developed proof-of-concept educational games using Unity and GameMaker8.
 * **Interactive Design:** Conceptualized and created a desktop tool to transform static books into interactive e-books.
 
-
 ---
 
 ## Lessons
@@ -119,6 +118,6 @@ I used to live in Latin America with my wife, but after two kids we became subst
 
 > GitHub: github.com/JasonHorsleyTech
 >
-> Email: [email redacted]
+> Email:
 >
-> Phone: [phone redacted]
+> Phone:

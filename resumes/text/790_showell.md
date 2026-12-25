@@ -1,6 +1,5 @@
 # Steve Howell
 
-[email redacted] · [phone redacted]
 Chambersburg, PA · US-based, willing to relocate
 [lynrummy.com](https://lynrummy.com) · [github.com/showell](https://github.com/showell)
 

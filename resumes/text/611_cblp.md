@@ -8,7 +8,6 @@
 # Yury Syrovetsky
 
 Montenegro (UTC+1/+2) • Remote • Open to relocation \
-[email redacted] • [phone redacted]                     \
 linkedin.com/in/cblpsu • github.com/cblp
 
 ## Professional Summary

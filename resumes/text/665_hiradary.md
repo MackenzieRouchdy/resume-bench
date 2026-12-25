@@ -2,7 +2,7 @@
 
 **Full-Stack Software Engineer**
 
-Vancouver, BC | [[email redacted]](mailto:[email redacted]) | [phone redacted] | [GitHub](https://github.com/hiradary) | [LinkedIn](https://www.linkedin.com/in/hiradarshadi/) | [X](https://x.com/hiradary) | [CodePen](https://codepen.io/hiradary)
+Vancouver, BC | [GitHub](https://github.com/hiradary) | [LinkedIn](https://www.linkedin.com/in/hiradarshadi/) | [X](https://x.com/hiradary) | [CodePen](https://codepen.io/hiradary)
 
 ## Summary
 

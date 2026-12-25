@@ -1,5 +1,5 @@
 # KIM DE LEON
-Philippines | [phone redacted] | [email redacted] | linkedin.com/in/kimdeleon | github.com/kimdeleon
+Philippines | linkedin.com/in/kimdeleon | github.com/kimdeleon
 
 ---
 

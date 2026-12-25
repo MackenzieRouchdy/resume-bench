@@ -1,7 +1,7 @@
 # RIPAS SORKER RIFAT
 **Full Stack Developer**
 
-📧 [email redacted] | 📱 [phone redacted] | 🌐 ripassorkerrifat.me  
+🌐 ripassorkerrifat.me
 📍 Dhaka, Bangladesh | 💼 LinkedIn: ripas-sorker-rifat-b42a01257 | 🐙 GitHub: ripassorkerrifat
 
 ---

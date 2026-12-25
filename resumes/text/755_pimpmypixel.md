@@ -1,7 +1,5 @@
 # Andreas Hesse
 
-📞 [phone redacted]  
-✉️ [email redacted]  
 📍 Based just outside Copenhagen  
 🗓️ September 2025
 
@@ -34,7 +32,7 @@ I enjoy fast-moving environments where knowledge-sharing, automation, and contin
 - Delivered tested, scalable platform with strong focus on lifecycle ownership and performance.  
 - Managed integration of AI and data visualization to create actionable insights.  
 - Drove enterprise resource automation.  
-**Reference:** Richard Blundell, CEO — [email redacted]
+**Reference:** Richard Blundell, CEO —
 
 ---
 
@@ -44,7 +42,7 @@ I enjoy fast-moving environments where knowledge-sharing, automation, and contin
 - Optimized systems and workflows for performance, scalability, and maintainability.  
 - Managed structured data design, storage, and retrieval strategies.  
 - Supported full project lifecycle from planning to deployment and optimization.  
-**Reference:** Anne Dvinge — [email redacted]
+**Reference:** Anne Dvinge —
 
 ---
 
@@ -54,7 +52,7 @@ I enjoy fast-moving environments where knowledge-sharing, automation, and contin
 - Led development of multiple full-stack applications: Node.js, React, PHP Laravel, Python.  
 - Implemented DevOps practices, tooling, and CI/CD pipelines.  
 - Managed cloud deployments with Kubernetes and self-hosted GitLab on AWS EKS.  
-**Reference:** Ulrik Hjarnaa, CTO — [email redacted]
+**Reference:** Ulrik Hjarnaa, CTO —
 
 ---
 
@@ -62,14 +60,14 @@ I enjoy fast-moving environments where knowledge-sharing, automation, and contin
 **Danish Broadcasting DR, Copenhagen** — 2017–2018  
 - Maintained Drupal CMS using Symfony, React, and Storybook.  
 - Deployed CI/CD pipelines with Jenkins to AWS infrastructure.  
-**Reference:** Jacob Soldath — [email redacted]
+**Reference:** Jacob Soldath —
 
 ---
 
 ### Backend Engineer  
 **Vaimo, Copenhagen** — 2016–2017  
 - Full-stack development & Magento data migration.  
-**Reference:** Christian Tornsberg Birkmose — [email redacted]
+**Reference:** Christian Tornsberg Birkmose —
 
 ---
 

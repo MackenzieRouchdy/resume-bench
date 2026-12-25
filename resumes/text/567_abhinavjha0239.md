@@ -2,8 +2,6 @@
 
 ## Contact
 - Location: Bangalore, India
-- Phone: "[redacted]"
-- Email: [email redacted]
 - GitHub: github.com/abhinavjha0239
 
 ## Summary

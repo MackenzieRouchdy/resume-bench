@@ -1,6 +1,6 @@
 # Venkata Lakshmi Parimala Pasupuleti
 
-[email redacted] | [phone redacted] | Fairfax, Virginia
+Fairfax, Virginia
 [LinkedIn](https://www.linkedin.com/in/venkata-lakshmi-parimala) | [GitHub](https://github.com/venkatalakshmiparimala) | [Portfolio](https://venkatalakshmiparimala.github.io/Portfolio/about.html)
 
 ---

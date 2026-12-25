@@ -2,8 +2,6 @@
 
 LinkedIn: https://linkedin.com/in/olivmath  
 GitHub: https://github.com/olivmath  
-Email: [email redacted]  
-Phone: "[redacted]"  
 
 ---
 

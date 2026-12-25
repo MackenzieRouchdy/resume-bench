@@ -1,6 +1,6 @@
 # Shivam Kumar Verma
 
-> [phone redacted] | [email redacted] | [LinkedIn](https://www.linkedin.com/in/shivamv99/) | [GitHub](https://github.com/shivamxverma) | [Portfolio](https://www.shivamworks.dev/)
+> | [LinkedIn](https://www.linkedin.com/in/shivamv99/) | [GitHub](https://github.com/shivamxverma) | [Portfolio](https://www.shivamworks.dev/)
 
 ## Experience
 
